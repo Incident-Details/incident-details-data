@@ -1,0 +1,84 @@
+{
+  "id": "INC-2026-13616",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-mixpanel",
+    "hash": "c08c69e77fafae6c7da408004c597953338a43c4b851538ab79ccd5f59cf77e3"
+  },
+  "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-11-26",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "victim": {
+    "name": "Mixpanel"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03665",
+      "name": "Mixpanel"
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+    "https://trust.mixpanel.com/updates"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mixpanel: flaw in open-source component exploited, some customers hit",
+      "summary": "Analytics company Mixpanel said in a security update on 4 December 2026 that attackers had exploited a vulnerability in third-party open-source software used by its web application, starting on 26 November through a media upload endpoint; it blocked a malicious IP address on 30 November, found the root cause on 1 December and says it has seen no related activity since. It says a subset of customers was affected and has emailed those it has evidence about, but has not said how many or what data was accessed, and declined to tell BleepingComputer whether data was stolen. As precautions it signed out all users, rotated internal credentials, disabled project API secrets for its export and query APIs and revoked third-party OAuth access.",
+      "timeline": [
+        {
+          "date": "2026-11-26",
+          "event": "Exploitation of the vulnerable upload endpoint begins."
+        },
+        {
+          "date": "2026-11-30",
+          "event": "Suspicious activity spotted; a malicious IP address is blocked."
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Root cause identified."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Security update published and affected customers emailed."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Mixpanel : une faille d’un composant libre exploitée, des clients touchés",
+      "summary": "La société d’analyse Mixpanel a indiqué dans une note de sécurité du 4 décembre 2026 que des attaquants avaient exploité une vulnérabilité d’un logiciel libre tiers utilisé par son application web, à partir du 26 novembre via un point d’envoi de médias ; elle a bloqué une adresse IP malveillante le 30 novembre, identifié la cause le 1er décembre et dit n’avoir vu aucune activité liée depuis. Elle indique qu’une partie de ses clients est touchée et a écrit à ceux pour lesquels elle en a la preuve, sans dire combien ni quelles données ont été consultées, et a refusé de dire à BleepingComputer si des données ont été volées. Par précaution, elle a déconnecté tous les utilisateurs, renouvelé ses identifiants internes, désactivé les secrets d’API de projet pour ses API d’export et de requête et révoqué les accès OAuth d’applications tierces.",
+      "timeline": [
+        {
+          "date": "2026-11-26",
+          "event": "Début de l’exploitation du point d’envoi vulnérable."
+        },
+        {
+          "date": "2026-11-30",
+          "event": "Activité suspecte repérée ; une adresse IP malveillante est bloquée."
+        },
+        {
+          "date": "2026-12-01",
+          "event": "Cause identifiée."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Note de sécurité publiée et clients concernés prévenus."
+        }
+      ]
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:07.797Z",
+  "createdAt": "2026-12-06T05:50:07.798Z",
+  "updatedAt": "2026-12-06T05:50:58.406Z"
+}

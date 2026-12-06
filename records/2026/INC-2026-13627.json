@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-13627",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-05-les-produits-naturels",
+    "hash": "e7e2b24ea3846bd4c3e34fd46226ef0cffb6b5879a235143da8be639c14a877e"
+  },
+  "disclosedOn": "2026-12-05",
+  "claim": {
+    "claimedOn": "2026-12-05"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 89989
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Les Produits Naturels"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49079",
+      "name": "Les Produits Naturels"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://frenchbreaches.com/alertes/les-produits-naturels-piratage-fuite-donnees-clients-mxapf873iewlm5z1wr"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-12-05-les-produits-naturels",
+    "https://frenchbreaches.com/alertes/les-produits-naturels-piratage-fuite-donnees-clients-mxapf873iewlm5z1wr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Les Produits Naturels: online shop's customer database released",
+      "summary": "On 5 December 2026 a forum user calling himself Chimera shared, through a series of links, what he presented as a 463 MB database of lesproduitsnaturels.com, a French online shop selling food supplements, cosmetics and herbal products, claiming more than 6.3 million rows and 92,014 email addresses. Fuites Infos analysed the files and counted 89,989 distinct email addresses, about 21,400 of them tied to a customer account, with names, some dates of birth, contact and postal details, hashed passwords, orders and amounts, IP addresses and messages, but no card or bank details; the data runs from April 2010 to 12 August 2025. Fuites Infos says the files come from the shop's former site, built by the agency Arobases and replaced in summer 2025; Arobases has acknowledged a backup-server breach, but FrenchBreaches says the link remains to be confirmed, and the shop has not publicly confirmed the leak."
+    },
+    "fr": {
+      "title": "Les Produits Naturels : la base clients de la boutique en ligne diffusée",
+      "summary": "Le 5 décembre 2026, un utilisateur de forum se faisant appeler Chimera a partagé, via une série de liens, ce qu’il présente comme une base de 463 Mo de lesproduitsnaturels.com, boutique en ligne française de compléments alimentaires, cosmétiques et produits à base de plantes, en revendiquant plus de 6,3 millions de lignes et 92 014 adresses e-mail. Fuites Infos a analysé les fichiers et compté 89 989 adresses e-mail distinctes, dont environ 21 400 liées à un compte client, avec noms, parfois dates de naissance, coordonnées et adresses postales, mots de passe hachés, commandes et montants, adresses IP et messages, mais aucune donnée de carte ou bancaire ; les données vont d’avril 2010 au 12 août 2025. Selon Fuites Infos, les fichiers proviennent de l’ancien site de la boutique, réalisé par l’agence Arobases et remplacé à l’été 2025 ; Arobases a reconnu le piratage d’un serveur de sauvegarde, mais FrenchBreaches indique que le lien reste à confirmer, et la boutique n’a pas confirmé publiquement la fuite."
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:08.821Z",
+  "createdAt": "2026-12-06T05:50:08.821Z",
+  "updatedAt": "2026-12-06T05:50:08.821Z"
+}

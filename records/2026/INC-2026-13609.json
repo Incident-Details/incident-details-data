@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-13609",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-26-hotelnet",
+    "hash": "75e8239d7c20252a277278a9cfb4c92f58dc207f81f1adfcc15508633dd6a7b3"
+  },
+  "eventKey": "2026-11-25-resanetwork-partners-hotel-bookings",
+  "disclosedOn": "2026-11-26",
+  "occurredOn": "2026-11-25",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Hotelnet"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49061",
+      "name": "Hotelnet"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-11-26-d-edge"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hotelnet: hotel guests' booking data stolen and used in scams",
+      "summary": "ResaNetWork, a Nanterre company selling software to hoteliers, told its clients on 26 November 2026 in a notice on its customer portal, reproduced by Fuites Infos, that a cyberattack on 25 November hit its partners D-EDGE and Hotelnet and gave access to hotel guests' names, email addresses, phone numbers, stay dates and booking details, but no card data, and that the access path was identified and closed the same day. The notice says the data has already been used in WhatsApp scams in which guests were asked, in their hotel's name, to confirm details or pay through a link, and that some paid. No number of hotels or guests is given, no attacker is named, and Fuites Infos found no statement from D-EDGE or Hotelnet."
+    },
+    "fr": {
+      "title": "Hotelnet : des données de réservation hôtelière volées et utilisées pour des arnaques",
+      "summary": "ResaNetWork, société de Nanterre qui vend des logiciels aux hôteliers, a indiqué à ses clients le 26 novembre 2026, dans un avis publié sur son portail client et reproduit par Fuites Infos, qu’une cyberattaque survenue le 25 novembre a touché ses partenaires D-EDGE et Hotelnet et donné accès aux noms, adresses e-mail, numéros de téléphone, dates de séjour et détails de réservation de clients d’hôtels, mais pas aux données de carte, et que la voie d’accès a été identifiée et fermée le jour même. L’avis précise que ces données ont déjà servi à des escroqueries sur WhatsApp, des clients étant invités au nom de leur hôtel à confirmer des informations ou à payer via un lien, et que certains ont payé. Aucun nombre d’hôtels ou de clients n’est donné, aucun attaquant n’est nommé, et Fuites Infos n’a trouvé aucune communication de D-EDGE ni de Hotelnet."
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:06.771Z",
+  "createdAt": "2026-12-06T05:50:06.772Z",
+  "updatedAt": "2026-12-06T05:50:06.772Z"
+}

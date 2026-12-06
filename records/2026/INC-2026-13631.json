@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-13631",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-05-un-jour-un-homme",
+    "hash": "e72adb07341519cdfb7e759074386929796788e6f31472a5594a6488081eb0e0"
+  },
+  "disclosedOn": "2026-12-05",
+  "claim": {
+    "claimedOn": "2026-12-05"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Un Jour un Homme"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49083",
+      "name": "Un Jour un Homme"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-12-05-un-jour-un-homme"
+  ],
+  "texts": {
+    "en": {
+      "title": "Un Jour un Homme: shaving shop's customer database leaked",
+      "summary": "On 5 December 2026 an unnamed actor posted on a cybercriminal forum what he presented as the database of unjourunhomme.com, a Normandy online shop for traditional shaving and men's grooming products, claiming 124 files and 37,667 email addresses. Fuites Infos analysed the data and counted about 36,000 customer accounts with names, contact and postal details, some dates of birth, hashed passwords (and readable passwords in a few thousand customer emails), orders, invoices, order IP addresses and emails sent to customers, but no bank data; it covers 2016 to 2021, the copy dating from 26 April 2021. The shop is built and hosted by the agency Arobases, which acknowledged a backup-server breach, and Fuites Infos notes the same actor has published databases of other Arobases client shops; Un Jour un Homme has not publicly confirmed the breach."
+    },
+    "fr": {
+      "title": "Un Jour un Homme : la base clients d’une boutique de rasage en fuite",
+      "summary": "Le 5 décembre 2026, un acteur non nommé a publié sur un forum cybercriminel ce qu’il présente comme la base de unjourunhomme.com, boutique en ligne normande de rasage traditionnel et de soins pour hommes, en revendiquant 124 fichiers et 37 667 adresses e-mail. Fuites Infos a analysé les données et compté environ 36 000 comptes clients avec noms, coordonnées et adresses postales, parfois dates de naissance, mots de passe hachés (et lisibles dans quelques milliers de courriels clients), commandes, factures, adresses IP de commande et courriels envoyés aux clients, mais aucune donnée bancaire ; elles couvrent 2016 à 2021, la copie datant du 26 avril 2021. La boutique est réalisée et hébergée par l’agence Arobases, qui a reconnu le piratage d’un serveur de sauvegarde, et Fuites Infos relève que le même acteur a publié les bases d’autres boutiques clientes d’Arobases ; Un Jour un Homme n’a pas confirmé publiquement l’incident."
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:09.162Z",
+  "createdAt": "2026-12-06T05:50:09.162Z",
+  "updatedAt": "2026-12-06T05:50:09.162Z"
+}

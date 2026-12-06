@@ -1,0 +1,100 @@
+{
+  "id": "INC-2026-13614",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-crooz",
+    "hash": "44eeab3310cce4688b32231ebc80acd7b55c0b1578e1aa639b7f08401eca7245"
+  },
+  "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-11-23",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "accommodation-food",
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "cloud",
+    "passport numbers"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "CROOZ",
+    "hq": {
+      "lat": 35.6467,
+      "lng": 139.7101,
+      "city": "Tokyo"
+    }
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49067",
+      "name": "CROOZ"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=209999",
+    "https://crooz.co.jp/wp-content/uploads/2026/12/%E3%80%90%E9%81%A9%E6%99%82%E9%96%8B%E7%A4%BA%E3%80%9120261204_%E4%B8%8D%E6%AD%A3%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%AB%E3%82%88%E3%82%8B%E5%80%8B%E4%BA%BA%E6%83%85%E5%A0%B1%E6%BC%8F%E6%B4%A9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B.pdf",
+    "https://www.traicy.com/?p=395186"
+  ],
+  "texts": {
+    "en": {
+      "title": "CROOZ: cloud files stolen, hotel guests' passport numbers leaked",
+      "summary": "Tokyo-listed CROOZ disclosed on 4 December 2026 that a third party accessed its group's cloud server environment from 23 to 26 November and took some files stored on a business cloud service, which it found on 3 December when checking internal accounts and spotting a suspicious one. The files held about 4,000 records on hotel guests of its hotel conversion business (names, dates of birth, gender, nationality, passport numbers), about 150 records on contractors of its Ada. e-commerce business including bank account details, about 1,000 records on current and former staff including payroll transfer details, and internal documents; no card data leak was found. The company disabled the rogue accounts, cut the access route, is investigating with outside experts and plans to report to the Personal Information Protection Commission.",
+      "timeline": [
+        {
+          "date": "2026-11-23",
+          "event": "Unauthorised access begins."
+        },
+        {
+          "date": "2026-11-26",
+          "event": "Unauthorised access ends."
+        },
+        {
+          "date": "2026-12-03",
+          "event": "Suspicious account found during an internal review."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Timely disclosure published."
+        }
+      ]
+    },
+    "fr": {
+      "title": "CROOZ : fichiers cloud volés, numéros de passeport de clients d’hôtel exposés",
+      "summary": "CROOZ, société cotée à Tokyo, a annoncé le 4 décembre 2026 qu’un tiers avait accédé du 23 au 26 novembre à l’environnement de serveurs cloud de son groupe et emporté une partie des fichiers stockés sur un service cloud professionnel, ce qu’elle a découvert le 3 décembre en repérant un compte suspect lors d’un contrôle interne. Ces fichiers contenaient environ 4 000 enregistrements de clients d’hôtels de son activité de conversion hôtelière (noms, dates de naissance, sexe, nationalité, numéros de passeport), environ 150 enregistrements de prestataires de son activité de commerce en ligne Ada., avec coordonnées bancaires, environ 1 000 enregistrements de salariés actuels et anciens, avec informations de virement des salaires, ainsi que des documents internes ; aucune fuite de données de carte n’a été constatée. L’entreprise a désactivé les comptes frauduleux, coupé la voie d’accès, enquête avec des experts externes et prévoit de faire rapport à la Commission de protection des informations personnelles.",
+      "timeline": [
+        {
+          "date": "2026-11-23",
+          "event": "Début de l’accès non autorisé."
+        },
+        {
+          "date": "2026-11-26",
+          "event": "Fin de l’accès non autorisé."
+        },
+        {
+          "date": "2026-12-03",
+          "event": "Compte suspect repéré lors d’un contrôle interne."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Publication d’une information réglementée."
+        }
+      ]
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:07.534Z",
+  "createdAt": "2026-12-06T05:50:07.534Z",
+  "updatedAt": "2026-12-06T05:50:07.534Z"
+}

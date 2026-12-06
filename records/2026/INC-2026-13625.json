@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-13625",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-05-kha-home-design",
+    "hash": "b5ac7ad42f6de9712336fa80d281ea46e765cd182d1af90665ba76c419a21dbb"
+  },
+  "disclosedOn": "2026-12-05",
+  "claim": {
+    "claimedOn": "2026-12-05"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 2922
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Kha Home Design"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49077",
+      "name": "Kha Home Design"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-12-05-kha-home-design"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kha Home Design: teak furniture retailer's customer data leaked",
+      "summary": "On 5 December 2026 an unnamed actor posted on a cybercriminal forum what he presented as the database of Kha Home Design, a solid-teak furniture retailer that sold online and through a shop in Vélizy-Villacoublay (Yvelines), claiming 807,100 rows and 4,656 email addresses. Fuites Infos analysed the data and counted 2,922 customer accounts and 6,266 invoices, with names, dates of birth for about three in four accounts, contact and postal details, hashed passwords (147 also readable), order history, IP addresses and some business data, but no bank details; the newest data dates from 18 July 2023. The company behind the brand, KHD, was placed in liquidation in 2023 and struck off in September 2026; its site was built and hosted by Arobases, which acknowledged a backup-server breach, but no link to this file is established and the breach has not been publicly confirmed."
+    },
+    "fr": {
+      "title": "Kha Home Design : les données clients d’un vendeur de meubles en teck en fuite",
+      "summary": "Le 5 décembre 2026, un acteur non nommé a publié sur un forum cybercriminel ce qu’il présente comme la base de Kha Home Design, vendeur de meubles en teck massif en ligne et dans un magasin de Vélizy-Villacoublay (Yvelines), en revendiquant 807 100 lignes et 4 656 adresses e-mail. Fuites Infos a analysé les données et compté 2 922 comptes clients et 6 266 factures, avec noms, dates de naissance pour environ trois comptes sur quatre, coordonnées et adresses postales, mots de passe hachés (147 également lisibles), historique des commandes, adresses IP et quelques données professionnelles, mais aucune coordonnée bancaire ; les données les plus récentes datent du 18 juillet 2023. La société qui exploitait la marque, KHD, a été placée en liquidation en 2023 et radiée en septembre 2026 ; son site était réalisé et hébergé par Arobases, qui a reconnu le piratage d’un serveur de sauvegarde, mais aucun lien avec ce fichier n’est établi et l’incident n’a pas été confirmé publiquement."
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:08.642Z",
+  "createdAt": "2026-12-06T05:50:08.643Z",
+  "updatedAt": "2026-12-06T05:50:08.643Z"
+}

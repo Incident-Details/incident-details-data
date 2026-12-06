@@ -1,0 +1,81 @@
+{
+  "id": "INC-2026-13619",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-osaka-gas",
+    "hash": "b348ba4b259e78ad9dded09f43a6f5d4e3708b84885d2aa213bfc7e28584e894"
+  },
+  "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-12-03",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "online services"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Osaka Gas",
+    "hq": {
+      "lat": 34.6937,
+      "lng": 135.5023,
+      "city": "Osaka"
+    }
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49071",
+      "name": "Osaka Gas"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=209998",
+    "https://www.sbbit.jp/article/cont1/189041"
+  ],
+  "texts": {
+    "en": {
+      "title": "Osaka Gas: intrusion forces nine online services offline",
+      "summary": "Osaka Gas said on 4 December 2026 that a third party had gained unauthorised access to its systems on 3 December, and that it cut external access to the affected system and suspended nine online services, among them the My Osaka Gas customer portal settings, the Daigas online store and several business services such as Hello OG!, ekul and Sky Remote, to limit damage and assess the impact. Whether information leaked is still being investigated; the company says city gas and electricity supply are not affected. It has not described the attacker, the method or when the services will resume.",
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "event": "Unauthorised access to the company's systems."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Osaka Gas announces the incident and the suspension of nine services."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Osaka Gas : une intrusion met hors ligne neuf services en ligne",
+      "summary": "Osaka Gas a annoncé le 4 décembre 2026 qu’un tiers avait accédé sans autorisation à ses systèmes le 3 décembre, et qu’elle avait coupé l’accès externe au système concerné et suspendu neuf services en ligne, dont les réglages du portail client My Osaka Gas, la boutique en ligne Daigas et plusieurs services professionnels comme Hello OG!, ekul et Sky Remote, pour limiter les dégâts et évaluer l’impact. Une éventuelle fuite d’informations est encore à l’étude ; l’entreprise précise que la distribution de gaz et d’électricité n’est pas touchée. Elle n’a décrit ni l’attaquant, ni la méthode, ni la date de reprise des services.",
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "event": "Accès non autorisé aux systèmes de l’entreprise."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Osaka Gas annonce l’incident et la suspension de neuf services."
+        }
+      ]
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:08.123Z",
+  "createdAt": "2026-12-06T05:50:08.123Z",
+  "updatedAt": "2026-12-06T05:50:08.123Z"
+}

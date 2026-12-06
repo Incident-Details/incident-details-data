@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-13623",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-05-containers-du-monde",
+    "hash": "11cd908bb54bb6848b5532ad5d7a1cdb266140f17c9e0b3bd996dfc0e1827d23"
+  },
+  "disclosedOn": "2026-12-05",
+  "claim": {
+    "claimedOn": "2026-12-05"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 2571
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Containers du Monde"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49075",
+      "name": "Containers du Monde"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-12-05-containers-du-monde"
+  ],
+  "texts": {
+    "en": {
+      "title": "Containers du Monde: furniture shop's customer database released",
+      "summary": "On 5 December 2026 an unnamed actor released for free on a cybercriminal forum what he presented as the database of Containers du Monde, a furniture and decoration shop in Biganos (Gironde) selling Indonesian-made goods online and in store, claiming 94 files, 5,721 email addresses and 2,609 phone numbers. Fuites Infos analysed the data and counted 2,571 customer accounts and 5,721 distinct email addresses, with names, contact and postal details, some dates of birth, hashed passwords, order and payment history, IP addresses, session cookies and contact-form messages; the newest data dates from late October 2026. The site was built by the agency Arobases, which acknowledged a backup-server breach, without it being shown that this file comes from it; Containers du Monde has not publicly confirmed the breach."
+    },
+    "fr": {
+      "title": "Containers du Monde : la base clients d’un magasin de meubles diffusée",
+      "summary": "Le 5 décembre 2026, un acteur non nommé a diffusé gratuitement sur un forum cybercriminel ce qu’il présente comme la base de Containers du Monde, magasin de meubles et de décoration fabriqués en Indonésie situé à Biganos (Gironde) et vendant en ligne et en boutique, en revendiquant 94 fichiers, 5 721 adresses e-mail et 2 609 numéros de téléphone. Fuites Infos a analysé les données et compté 2 571 comptes clients et 5 721 adresses e-mail distinctes, avec noms, coordonnées et adresses postales, parfois dates de naissance, mots de passe hachés, historique des commandes et paiements, adresses IP, cookies de session et messages du formulaire de contact ; les données les plus récentes datent de fin octobre 2026. Le site a été réalisé par l’agence Arobases, qui a reconnu le piratage d’un serveur de sauvegarde, sans qu’il soit établi que ce fichier en provienne ; Containers du Monde n’a pas confirmé publiquement l’incident."
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:08.470Z",
+  "createdAt": "2026-12-06T05:50:08.470Z",
+  "updatedAt": "2026-12-06T05:50:08.470Z"
+}

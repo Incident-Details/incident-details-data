@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-13628",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-05-sesp-espirito-santo",
+    "hash": "0a1ff669dca9ce9571608529727278bb918f44daf70daefb301e791ccfacfa3e"
+  },
+  "disclosedOn": "2026-12-05",
+  "confirmedOn": "2026-12-05",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "phishing"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "harm": {
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Secretaria de Estado da Segurança Pública do Espírito Santo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49080",
+      "name": "Secretaria de Estado da Segurança Pública do Espírito Santo"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/deon",
+      "name": "Deon"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxORm1wd011THlNQ0pxODZ0SEpidlNuU0FZcmdhMHFPeTZBS2QtdE5SbENEUldUUWE2dGdqWHJQd0s4dmVrcm96NDhqa0xiRkVxNGlNYWlwWmRkVDNfWW80MnUtS2RGSnBqWWNwd1FiVjJVN0o0RTAwN3pjdnU0UXZ0aTlVYW1WeFRYSVFDT3daRE04TldwdEwzSVZmeWxFelJCcHpBQndUekhUSTRwMXdIQlNhaDBEZlJ2V1E?oc=5",
+    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNck1kWTZRbFY4QmxPT1hqc1lTSWY0cHZGUFc1N3ZTUFdONVVrOEhsV3hiOGJEUGlmeWsybnA1Ml9XblRHNXRYWVJaNUYyWkswSzJibXlnVG1DY3hzN0gwVU1QTWYyUHZpbVlFVldDVndwX1h6R3VIMlJKaTkxWXpoQ09IZEZ0MnQwNzBtY256dXBBNTN0bXVEaFJ3NWgzQnNJSWZHNkJaX1o5MVpDVFE0S0xiajlIUUdzYTUzVDRfWXJSV2xOYnhOSmIzNGtzMFRaTGlBaTVscURNcHBIZC1RNTdNd2g3RGxpeWh0eXcyYnp5cDdlbGEwRmlra9IBigJBVV95cUxOQzc5Smhyalp2REtNRmtIR2JEWDktbnpPci1fRWpQbWtLVVk3bGw1bURHYU9UZzVmcDVxbHZkdENob0Yzb0VWQ0NQb2tSMTVWbFgtZ053T0hzZFJXajFZOEYtRTh1Q0poQWk2Yk85cEZqZW44elNIWF9VSFd6UkIzQzBZUXlmV1BGUk9xYW9Ia3NiUFprcWxuMDNfX1ZHc05POUhLeHQ2R0FRckhfSThWNzI5azc4aFduTFJyRGZmMVFya2tNQXBSMHRLMlhCNGRCaXM1dFlGQlJhVWJFUFpuc3A3UTBqUVpvazI0Y0UwYVpyeGdUazdEWjJydHhSajBROGkyd0ZENVVnZw?oc=5",
+    "https://www.agazeta.com.br/agora/portal-de-registro-de-ocorrencias-policiais-da-sesp-e-alvo-de-ataque-cibernetico-1226",
+    "https://simnoticias.com.br/cidades/hackers-atacam-sistema-de-ocorrencias-policiais-do-es/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Espírito Santo police reporting portal hit by credential-phishing attack",
+      "summary": "The public security secretariat of the Brazilian state of Espírito Santo (Sesp) said that on the morning of 5 December 2026 an intruder replaced a link on Deon, the portal used to access and register police reports, in order to collect the credentials of officers who use it. The secretariat says it removed the link immediately, found no access to sensitive or internal data, and blocked external access to the portal while a technical report is prepared; the system kept working inside police units, A Gazeta and Sim Notícias reported. No attacker has been named."
+    },
+    "fr": {
+      "title": "Espírito Santo : le portail des plaintes de police visé par un hameçonnage",
+      "summary": "Le secrétariat à la sécurité publique de l’État brésilien d’Espírito Santo (Sesp) a indiqué que le matin du 5 décembre 2026 un intrus avait remplacé un lien sur Deon, le portail servant à consulter et enregistrer les procès-verbaux de police, afin de recueillir les identifiants des agents qui l’utilisent. Le secrétariat dit avoir retiré le lien aussitôt, n’avoir constaté aucun accès à des données sensibles ou internes, et avoir bloqué l’accès externe au portail le temps d’un rapport technique ; le système a continué de fonctionner dans les unités de police, ont rapporté A Gazeta et Sim Notícias. Aucun attaquant n’a été nommé."
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:08.907Z",
+  "createdAt": "2026-12-06T05:50:08.908Z",
+  "updatedAt": "2026-12-06T05:50:08.908Z"
+}

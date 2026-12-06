@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-13610",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-01-adeena",
+    "hash": "33db73e55c6612bffc8c74d7e72e45f78202251a702a3ada029f5043c712819c"
+  },
+  "disclosedOn": "2026-12-01",
+  "occurredOn": "2026-11-24",
+  "confirmedOn": "2026-12-01",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "ADEENA"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49062",
+      "name": "ADEENA"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/odicee",
+      "name": "OdiCEE"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/adeena-odicee-abokine-dossiers-de-primes-energie-francais/",
+    "https://www.leto.legal/news/adeena-cyberattaque-odicee-dossiers-primes-energie-cee-avis-imposition-2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "ADEENA: intrusion on energy-premium file platform OdiCEE",
+      "summary": "ADEENA, a French group that finances energy-renovation work and has belonged to Edeis since 2023, emailed beneficiaries of energy-saving certificate (CEE) premiums, as reported by Cyberattaque.org on 1 December 2026, that a cyberattack on 24 November 2026 hit OdiCEE, its own platform for recording and tracking CEE renovation files, some of them handled by its residential subsidiary ABOKINE. ADEENA says an unauthorised party may have been able to access personal data and supporting documents, that it contained the intrusion, regained control of the server and found no ongoing malicious activity, and that no extraction is confirmed; it has not said which data categories, how many files or how the intruder got in. It urges beneficiaries to be wary of unusual calls, emails and text messages."
+    },
+    "fr": {
+      "title": "ADEENA : intrusion sur OdiCEE, la plateforme des dossiers de primes énergie",
+      "summary": "ADEENA, groupe français de financement de la rénovation énergétique appartenant à Edeis depuis 2023, a informé par courriel des bénéficiaires de primes liées aux certificats d’économies d’énergie (CEE), comme l’a rapporté Cyberattaque.org le 1er décembre 2026, qu’une cyberattaque a touché le 24 novembre 2026 OdiCEE, sa propre plateforme d’enregistrement et de suivi des dossiers de rénovation CEE, dont une partie est traitée par sa filiale résidentielle ABOKINE. ADEENA indique qu’un tiers non autorisé a pu potentiellement accéder à des données personnelles et à des pièces justificatives, qu’elle a contenu l’intrusion, repris le contrôle du serveur et ne détecte aucune activité malveillante en cours, et qu’aucune extraction n’est confirmée ; elle n’a précisé ni les catégories de données, ni le nombre de dossiers, ni le mode d’intrusion. Elle invite les bénéficiaires à se méfier des appels, courriels et SMS inhabituels."
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:06.935Z",
+  "createdAt": "2026-12-06T05:50:06.936Z",
+  "updatedAt": "2026-12-06T05:50:06.936Z"
+}

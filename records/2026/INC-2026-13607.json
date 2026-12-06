@@ -1,0 +1,76 @@
+{
+  "id": "INC-2026-13607",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-20-gl-inet",
+    "hash": "0224f887f6936ac57604b353769cd928a63c86576d0a0642766582049ced23ca"
+  },
+  "disclosedOn": "2026-11-20",
+  "confirmedOn": "2026-11-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "GL.iNet"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49059",
+      "name": "GL.iNet"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/goodcloud",
+      "name": "GoodCloud"
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20",
+    "https://bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210001"
+  ],
+  "texts": {
+    "en": {
+      "title": "GL.iNet: GoodCloud flaw abused to plant malware on routers and KVMs",
+      "summary": "Router maker GL.iNet said on 20 November 2026 that an unauthorised party had abused its GoodCloud remote-management service to install malware on some customers' routers and KVM devices; it blamed a permission error in the service's messaging system, blocked the attack path that day and issued security firmware, but has not said how many devices were affected or whether data was taken. Researchers at RemoteToHome Consulting reported root reverse shells to an outside IP address on many devices they examined; on 4 December GL.iNet acknowledged that those connections, made on 20 and 21 November, were its own remediation work, and BleepingComputer reported it. The company says an independent firm is reviewing its systems and that a forensic investigation is being arranged; no attacker has been named.",
+      "timeline": [
+        {
+          "date": "2026-11-20",
+          "event": "GL.iNet discloses the abuse of GoodCloud and blocks the attack path."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "GL.iNet says the reverse-shell connections of 20-21 November were its own remediation."
+        }
+      ]
+    },
+    "fr": {
+      "title": "GL.iNet : une faille de GoodCloud exploitée pour infecter routeurs et KVM",
+      "summary": "Le fabricant de routeurs GL.iNet a indiqué le 20 novembre 2026 qu’un tiers non autorisé avait détourné son service de gestion à distance GoodCloud pour installer un logiciel malveillant sur des routeurs et des boîtiers KVM de clients ; il met en cause une erreur de permissions dans la messagerie du service, a bloqué la voie d’attaque le jour même et publié des micrologiciels correctifs, mais n’a pas dit combien d’appareils sont touchés ni si des données ont été prises. Des chercheurs de RemoteToHome Consulting ont signalé, sur de nombreux appareils examinés, des shells inversés avec droits root vers une adresse IP extérieure ; le 4 décembre, GL.iNet a reconnu que ces connexions, établies les 20 et 21 novembre, relevaient de sa propre remédiation, a rapporté BleepingComputer. L’entreprise dit faire examiner ses systèmes par un cabinet indépendant et préparer une enquête forensique ; aucun attaquant n’a été nommé.",
+      "timeline": [
+        {
+          "date": "2026-11-20",
+          "event": "GL.iNet révèle le détournement de GoodCloud et bloque la voie d’attaque."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "GL.iNet dit que les shells inversés des 20 et 21 novembre étaient sa propre remédiation."
+        }
+      ]
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:06.391Z",
+  "createdAt": "2026-12-06T05:50:06.392Z",
+  "updatedAt": "2026-12-06T05:50:06.392Z"
+}

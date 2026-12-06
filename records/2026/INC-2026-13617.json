@@ -1,0 +1,77 @@
+{
+  "id": "INC-2026-13617",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-mooney",
+    "hash": "c2fa591197fa33f556c322f2d0e226ba23a3c98bdc05f437fd0ea1b738c3a9dd"
+  },
+  "disclosedOn": "2026-12-04",
+  "confirmedOn": "2026-12-05",
+  "claim": {
+    "claimedOn": "2026-12-04",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-05",
+    "responseSource": "https://www.cybersecurity360.it/nuove-minacce/mooney-conferma-lattacco-informatico-e-il-furto-di-dati-cosa-sappiamo/",
+    "checkedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "IT"
+  ],
+  "figures": {
+    "ransomPaidUsd": 0
+  },
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Mooney"
+  },
+  "actorNames": [
+    "h4x0r LAaB"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49069",
+      "name": "Mooney"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01611",
+      "name": "h4x0r LAaB",
+      "basis": "self-claimed",
+      "source": "https://www.cybersecurity360.it/nuove-minacce/mooney-conferma-lattacco-informatico-e-il-furto-di-dati-cosa-sappiamo/"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/mymooney",
+      "name": "MyMooney"
+    }
+  ],
+  "references": [
+    "https://www.cybersecurity360.it/nuove-minacce/mooney-conferma-lattacco-informatico-e-il-furto-di-dati-cosa-sappiamo/",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWlRsT3BhZGREU09aX0pQVHFPdzZhQk5wLVVyQy1Sc29VQ1QyZ2tsVTE2ZldHeGMtUWhjTjFrcVFJWkhhb0tNTWstbW5ZYVg1cW42SWJHNDEzd2V4b1dKS1pPLXdLNDhNZlpvREU5WWpvTE5fY01RTXl1dXNWdVdubnlZeVllZWNyR3Ryc09KV0d0aHFGUVE?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mooney confirms data theft after extortion claim, refuses ransom",
+      "summary": "The h4x0r LAaB group claimed on 4 December 2026 to have taken about 66 GB of data from Mooney, the Italian payments and services network, mainly from its MyMooney merchant platform; it cites identity documents, tax codes, IBANs and anti-money-laundering files concerning more than 100,000 people and entities, figures Mooney has not confirmed. In a statement on 5 December, Mooney S.p.A. and Mooney Servizi S.p.A. confirmed an intrusion with data exfiltration, said they had detected and blocked it with no effect on operations, notified the competent authorities and the parties concerned, and refused the ransom demands, reporting the extortion attempts to the authorities, Cybersecurity360 reported."
+    },
+    "fr": {
+      "title": "Mooney confirme un vol de données après une revendication et refuse la rançon",
+      "summary": "Le groupe h4x0r LAaB a affirmé le 4 décembre 2026 avoir dérobé environ 66 Go de données à Mooney, réseau italien de paiements et de services, surtout depuis sa plateforme MyMooney destinée aux commerçants ; il évoque des pièces d’identité, codes fiscaux, IBAN et dossiers de lutte contre le blanchiment concernant plus de 100 000 personnes et entités, chiffres que Mooney n’a pas confirmés. Dans une déclaration du 5 décembre, Mooney S.p.A. et Mooney Servizi S.p.A. ont confirmé une intrusion avec exfiltration de données, indiqué l’avoir détectée et bloquée sans effet sur l’activité, avoir prévenu les autorités compétentes et les personnes concernées, et refusé les demandes de rançon, en signalant la tentative d’extorsion aux autorités, a rapporté Cybersecurity360."
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:07.954Z",
+  "createdAt": "2026-12-06T05:50:07.955Z",
+  "updatedAt": "2026-12-06T05:50:07.955Z"
+}

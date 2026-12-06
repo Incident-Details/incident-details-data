@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-13608",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-26-d-edge",
+    "hash": "b5d90b4c8d074058be4c769980430d0c788c21a5efc0e504e8df989382736807"
+  },
+  "eventKey": "2026-11-25-resanetwork-partners-hotel-bookings",
+  "disclosedOn": "2026-11-26",
+  "occurredOn": "2026-11-25",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "D-EDGE"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49060",
+      "name": "D-EDGE"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-11-26-d-edge",
+    "https://fuitesinfos.fr/article/2026-11-21-d-edge"
+  ],
+  "texts": {
+    "en": {
+      "title": "D-EDGE: hotel guests' booking data stolen and used in scams",
+      "summary": "ResaNetWork, a Nanterre company selling software to hoteliers, told its clients on 26 November 2026 in a notice on its customer portal, reproduced by Fuites Infos, that a cyberattack on 25 November hit its partners D-EDGE and Hotelnet and gave access to hotel guests' names, email addresses, phone numbers, stay dates and booking details, but no card data, and that the access path was identified and closed the same day. The notice says the data has already been used in WhatsApp scams in which guests were asked, in their hotel's name, to confirm details or pay through a link, and that some paid. No number of hotels or guests is given, no attacker is named, and Fuites Infos found no statement from D-EDGE or Hotelnet. D-EDGE, a Paris hotel distribution software publisher, had separately warned hotels of a configuration problem that exposed booking data on 20 and 21 October 2026, according to La Tribune de l'Hôtellerie as cited by Fuites Infos."
+    },
+    "fr": {
+      "title": "D-EDGE : des données de réservation hôtelière volées et utilisées pour des arnaques",
+      "summary": "ResaNetWork, société de Nanterre qui vend des logiciels aux hôteliers, a indiqué à ses clients le 26 novembre 2026, dans un avis publié sur son portail client et reproduit par Fuites Infos, qu’une cyberattaque survenue le 25 novembre a touché ses partenaires D-EDGE et Hotelnet et donné accès aux noms, adresses e-mail, numéros de téléphone, dates de séjour et détails de réservation de clients d’hôtels, mais pas aux données de carte, et que la voie d’accès a été identifiée et fermée le jour même. L’avis précise que ces données ont déjà servi à des escroqueries sur WhatsApp, des clients étant invités au nom de leur hôtel à confirmer des informations ou à payer via un lien, et que certains ont payé. Aucun nombre d’hôtels ou de clients n’est donné, aucun attaquant n’est nommé, et Fuites Infos n’a trouvé aucune communication de D-EDGE ni de Hotelnet. D-EDGE, éditeur parisien de logiciels de distribution hôtelière, avait par ailleurs averti des hôtels d’un problème de configuration ayant exposé des données de réservation les 20 et 21 octobre 2026, selon La Tribune de l’Hôtellerie citée par Fuites Infos."
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:06.599Z",
+  "createdAt": "2026-12-06T05:50:06.600Z",
+  "updatedAt": "2026-12-06T05:50:06.600Z"
+}

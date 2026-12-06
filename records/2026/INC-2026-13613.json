@@ -1,0 +1,94 @@
+{
+  "id": "INC-2026-13613",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-03-hokkoku-bank",
+    "hash": "1f53475b8546f9eeeeb8374a5c3a51faebe0169ce6bc40ae5611a675e1188a98"
+  },
+  "disclosedOn": "2026-12-03",
+  "occurredOn": "2026-12-01",
+  "confirmedOn": "2026-12-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "bank",
+    "reservation system"
+  ],
+  "figures": {
+    "recordsAffected": 10368
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Hokkoku Bank",
+    "hq": {
+      "lat": 36.5613,
+      "lng": 136.6562,
+      "city": "Kanazawa"
+    }
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49066",
+      "name": "Hokkoku Bank"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210004",
+    "https://www.hokkokubank.co.jp/other/news/2026/pdf/20261203.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hokkoku Bank: branch booking system breached, 10,368 bookings leaked",
+      "summary": "Hokkoku Bank said on 3 December 2026 that outsiders accessed the branch visit reservation system on its website from the night of 1 December to the morning of 2 December, and that customer information leaked for bookings with visit dates from 21 October 2026 to 28 February 2027, a cumulative 10,368 customers. The data include names, addresses, phone numbers, email addresses, booking times, the business planned and, where entered, account numbers, including bookings staff took by phone; the bank says they cannot be used alone to transfer money or view balances and that no secondary harm had been seen. It noticed unusual bookings on 2 December, shut the system down at 14:50 that day and is reporting to the authorities.",
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "event": "Suspicious access begins overnight."
+        },
+        {
+          "date": "2026-12-02",
+          "event": "Unusual bookings noticed; system shut down at 14:50."
+        },
+        {
+          "date": "2026-12-03",
+          "event": "The bank announces the leak."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Hokkoku Bank : le système de rendez-vous piraté, 10 368 réservations exposées",
+      "summary": "La Hokkoku Bank a annoncé le 3 décembre 2026 que des tiers avaient accédé au système de réservation de rendez-vous en agence de son site entre la nuit du 1er décembre et le matin du 2 décembre, et que les informations des clients ayant réservé une visite entre le 21 octobre 2026 et le 28 février 2027, soit 10 368 clients en cumul, avaient fuité. Les données comprennent noms, adresses, téléphones, adresses e-mail, horaires de rendez-vous, opération prévue et, s’ils avaient été saisis, numéros de compte, y compris pour les réservations prises par téléphone par le personnel ; la banque précise qu’elles ne permettent pas à elles seules de virer de l’argent ni de consulter un solde et qu’aucun préjudice secondaire n’a été constaté. Elle a repéré des réservations inhabituelles le 2 décembre, arrêté le système à 14 h 50 le même jour et fait rapport aux autorités.",
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "event": "Début des accès suspects dans la nuit."
+        },
+        {
+          "date": "2026-12-02",
+          "event": "Réservations inhabituelles repérées ; système arrêté à 14 h 50."
+        },
+        {
+          "date": "2026-12-03",
+          "event": "La banque annonce la fuite."
+        }
+      ]
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:07.445Z",
+  "createdAt": "2026-12-06T05:50:07.446Z",
+  "updatedAt": "2026-12-06T05:50:07.446Z"
+}

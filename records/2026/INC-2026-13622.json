@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-13622",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-05-clark",
+    "hash": "645d77adb5da4c39d8314a44af0dd1921aafce1ea847605f359d98da0c1184e0"
+  },
+  "disclosedOn": "2026-12-05",
+  "confirmedOn": "2026-12-05",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "tags": [
+    "insurance broker",
+    "customer portal"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "CLARK",
+    "hq": {
+      "lat": 50.1109,
+      "lng": 8.6821,
+      "city": "Frankfurt am Main"
+    }
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49074",
+      "name": "CLARK"
+    }
+  ],
+  "references": [
+    "https://borncity.com/blog/2026/12/05/cybervorfall-bei-versicherungsmakler-clark/",
+    "https://stadt-bremerhaven.de/clark-sicherheitsvorfall-betrifft-kunden-und-bankdaten/"
+  ],
+  "texts": {
+    "en": {
+      "title": "CLARK: customer and bank data taken via portal provider's flaw",
+      "summary": "CLARK, a Frankfurt digital insurance broker, told affected customers by email, as Caschys Blog and Borns IT-Blog reported on 5 December 2026, that unknown attackers exploited a vulnerability in software of a technical service provider used to run its customer portal sach.clark.de and retrieved personal data without authorisation. According to those reports the data include names, addresses, customer numbers, dates of birth, email addresses, IBANs and premium amounts, as well as offers, emails with attachments, insurance applications and broker mandates. CLARK shut down the affected systems, the provider closed the flaw and the data protection authority was informed; the company says app login credentials were not affected and insurance cover continues. No number of affected customers was given."
+    },
+    "fr": {
+      "title": "CLARK : données clients et bancaires dérobées via la faille d’un prestataire",
+      "summary": "CLARK, courtier d’assurance numérique de Francfort, a indiqué par courriel à ses clients concernés, comme l’ont rapporté Caschys Blog et Borns IT-Blog le 5 décembre 2026, que des attaquants inconnus ont exploité une vulnérabilité dans le logiciel d’un prestataire technique servant à exploiter son portail client sach.clark.de et ont récupéré sans autorisation des données personnelles. Selon ces articles, il s’agit de noms, adresses, numéros de client, dates de naissance, adresses e-mail, IBAN et montants de primes, ainsi que d’offres, de courriels avec pièces jointes, de demandes d’assurance et de mandats de courtage. CLARK a coupé les systèmes touchés, le prestataire a corrigé la faille et l’autorité de protection des données a été informée ; l’entreprise affirme que les identifiants de l’application ne sont pas concernés et que les contrats restent en vigueur. Aucun nombre de clients touchés n’a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:08.386Z",
+  "createdAt": "2026-12-06T05:50:08.386Z",
+  "updatedAt": "2026-12-06T05:50:08.386Z"
+}

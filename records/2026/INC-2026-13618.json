@@ -1,0 +1,85 @@
+{
+  "id": "INC-2026-13618",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-omniconnect",
+    "hash": "f8be048cee1f73616060d55879ceb3c257e2c725648cc6b0f6e623937fd8abc3"
+  },
+  "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-12-01",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "tags": [
+    "psychological testing"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Omniconnect"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49070",
+      "name": "Omniconnect"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=209993"
+  ],
+  "texts": {
+    "en": {
+      "title": "Omniconnect: MindGaze users' passwords and test results leaked",
+      "summary": "Omniconnect, the South Korean company behind the MindGaze psychological testing service, posted a notice and apology on 4 December 2026 saying an external attacker accessed its systems from the afternoon of 1 December to the morning of 2 December, when it confirmed the intrusion and suspended the service, Daily Secu reported. Leaked data include some members' IDs, passwords and email addresses, some customers' names, phone numbers, orders and payment details, and some test takers' names, gender, age group, personality test results and eye-tracking test records. The company blocked the intrusion path and logins with old passwords, replaced key credentials and reported to the authorities; it has not said how many people are affected, how the attacker got in or whether the passwords were encrypted.",
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "event": "Unauthorised access begins in the afternoon."
+        },
+        {
+          "date": "2026-12-02",
+          "event": "Intrusion confirmed; service suspended."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Notice and apology published."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Omniconnect : mots de passe et résultats de tests de MindGaze dérobés",
+      "summary": "Omniconnect, l’entreprise sud-coréenne qui exploite le service de tests psychologiques MindGaze, a publié le 4 décembre 2026 un avis et des excuses indiquant qu’un attaquant externe avait accédé à ses systèmes de l’après-midi du 1er décembre au matin du 2 décembre, date à laquelle elle a confirmé l’intrusion et suspendu le service, selon Daily Secu. Les données divulguées comprennent identifiants, mots de passe et adresses e-mail de certains membres, noms, téléphones, commandes et informations de paiement de certains clients, ainsi que noms, sexe, tranche d’âge, résultats de tests de personnalité et enregistrements de suivi oculaire de certains participants. L’entreprise a bloqué la voie d’intrusion et la connexion avec les anciens mots de passe, remplacé les principaux identifiants et prévenu les autorités ; elle n’a précisé ni le nombre de personnes touchées, ni le mode d’intrusion, ni si les mots de passe étaient chiffrés.",
+      "timeline": [
+        {
+          "date": "2026-12-01",
+          "event": "Début de l’accès non autorisé dans l’après-midi."
+        },
+        {
+          "date": "2026-12-02",
+          "event": "Intrusion confirmée ; service suspendu."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Publication d’un avis et d’excuses."
+        }
+      ]
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:08.037Z",
+  "createdAt": "2026-12-06T05:50:08.038Z",
+  "updatedAt": "2026-12-06T05:50:08.038Z"
+}

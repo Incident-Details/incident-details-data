@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13635",
+  "state": "published",
+  "source": {
+    "key": "rl:lamashtu:mudajayagroupberhad",
+    "hash": "fee9090875aad29642b5904e674ce5d2dbe14b985787a4e321a8ed2791d7cfd0"
+  },
+  "disclosedOn": "2026-12-05",
+  "claim": {
+    "claimedOn": "2026-12-05"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "lamashtu"
+  ],
+  "victim": {
+    "name": "Mudajaya Group Berhad"
+  },
+  "actorNames": [
+    "Lamashtu"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49087",
+      "name": "Mudajaya Group Berhad"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00692",
+      "name": "Lamashtu",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "lamashtu|Mudajaya Group Berhad"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/lamashtu"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mudajaya Group Berhad ransomware attack (Lamashtu, 2026)",
+      "summary": "Mudajaya Group Berhad was named on the Lamashtu data-leak (extortion) site on 5 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mudajaya Group Berhad (Lamashtu, 2026)",
+      "summary": "Mudajaya Group Berhad a été désigné sur le site de fuite (extorsion) du groupe Lamashtu le 5 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-05T12:00:00.000Z",
+  "createdAt": "2026-12-06T05:50:48.478Z",
+  "updatedAt": "2026-12-06T05:50:48.478Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-13630",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-05-toys-shopping",
+    "hash": "87b2acd366e46a300f5df9dab0410990e3f8b9c71a8ea8cdf01cdc3cad4af39c"
+  },
+  "disclosedOn": "2026-12-05",
+  "claim": {
+    "claimedOn": "2026-12-05"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 1717
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Toys Shopping"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49082",
+      "name": "Toys Shopping"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-12-05-toys-shopping"
+  ],
+  "texts": {
+    "en": {
+      "title": "Toys Shopping: model-car shop's customer database released",
+      "summary": "On 5 December 2026 an unnamed actor released for free download on a cybercriminal forum what he presented as the database of toys-shopping.fr, an online shop for die-cast model cars and collector vehicles based in Vigneux-sur-Seine (Essonne), claiming over 2.6 million rows and 21,874 email addresses, mostly from the contact form and newsletter according to Fuites Infos. Fuites Infos analysed 59 CSV files and counted 6,715 accounts, 1,717 of them genuine customer accounts, with names, dates of birth, contact and postal details, order history, order IP addresses, messages and unsalted password hashes, but no card numbers; sign-ups run from July 2009 to late October 2026. The site is built and hosted by the agency Arobases, which acknowledged a backup-server breach, but nothing shows the file comes from it; Toys Shopping has not publicly confirmed the breach."
+    },
+    "fr": {
+      "title": "Toys Shopping : la base clients d’une boutique de miniatures diffusée",
+      "summary": "Le 5 décembre 2026, un acteur non nommé a mis en téléchargement gratuit sur un forum cybercriminel ce qu’il présente comme la base de toys-shopping.fr, boutique en ligne de voitures miniatures et de véhicules de collection basée à Vigneux-sur-Seine (Essonne), en revendiquant plus de 2,6 millions de lignes et 21 874 adresses e-mail, issues surtout du formulaire de contact et de la lettre d’information selon Fuites Infos. Fuites Infos a analysé 59 fichiers CSV et compté 6 715 comptes, dont 1 717 véritables comptes clients, avec noms, dates de naissance, coordonnées et adresses postales, historique des commandes, adresses IP de commande, messages et empreintes de mots de passe sans sel, mais aucun numéro de carte ; les inscriptions vont de juillet 2009 à fin octobre 2026. Le site est réalisé et hébergé par l’agence Arobases, qui a reconnu le piratage d’un serveur de sauvegarde, mais rien n’établit que le fichier en provienne ; Toys Shopping n’a pas confirmé publiquement l’incident."
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:09.079Z",
+  "createdAt": "2026-12-06T05:50:09.080Z",
+  "updatedAt": "2026-12-06T05:50:09.080Z"
+}

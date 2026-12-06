@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-13624",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-05-interac",
+    "hash": "d18124aadb5d3b781a388638403bfd887c024173a6c0f9f9397a8246f8b67e71"
+  },
+  "disclosedOn": "2026-12-05",
+  "confirmedOn": "2026-12-05",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Interac"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49076",
+      "name": "Interac"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRk40Z21WU1V4eTdTZkZGR1hlMHJUNjd3QW1OZkRCSnkzMnRfNjB3RWdBekltNnpNWnhKMmxDajBlNENuNWV1alB0N1M0M19iY0JtT1Bfby15RGtiUDZEOHJrMElmRHpseGVueV94ZEZDTXhkM3V0eDM0ZDZJSEt2V09LUzA4N28tNlFhNjVwR1dIRlJsZDdWYVV3MVBoNU1JNjlrS0l1N1hYajdUWVpCcQ?oc=5",
+    "https://www.theglobeandmail.com/business/article-interac-ai-assisted-cyberattack-exposed-personal-or-sensitive/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Interac: intruder reaches two portals used by financial institutions",
+      "summary": "Interac, the Canadian payments network, said in a statement posted on 5 December 2026 that it detected unauthorised activity in part of its environment on 23 November and contained it within 24 hours; according to its letter to those affected, reported by The Globe and Mail, the intruder reached a fraud-alert system and a document portal that financial institutions use. Interac says the personal information of fewer than 8,000 people was accessed, mostly business contact details such as names and email addresses, along with some payment card numbers not linked to names, and that fewer than 3,600 financial-institution customers and fewer than 4,300 of their employees are concerned. It says debit, e-Transfer and verification services were not affected, describes the attack as AI-assisted and has not named an attacker."
+    },
+    "fr": {
+      "title": "Interac : un intrus atteint deux portails utilisés par les institutions financières",
+      "summary": "Interac, le réseau de paiement canadien, a indiqué dans une déclaration publiée le 5 décembre 2026 avoir détecté le 23 novembre une activité non autorisée dans une partie de son environnement et l’avoir circonscrite en 24 heures ; selon sa lettre aux personnes touchées, rapportée par The Globe and Mail, l’intrus a atteint un système d’alertes de fraude et un portail documentaire utilisés par les institutions financières. Interac dit que les renseignements personnels de moins de 8 000 personnes ont été consultés, surtout des coordonnées professionnelles comme noms et adresses e-mail, ainsi que des numéros de cartes de paiement non liés à des noms, et que moins de 3 600 clients d’institutions financières et moins de 4 300 de leurs employés sont concernés. Elle affirme que les services de débit, de virement et de vérification n’ont pas été touchés, qualifie l’attaque d’assistée par l’IA et n’a nommé aucun attaquant."
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:08.553Z",
+  "createdAt": "2026-12-06T05:50:08.553Z",
+  "updatedAt": "2026-12-06T05:50:08.553Z"
+}

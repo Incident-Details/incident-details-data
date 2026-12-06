@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-13626",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-05-la-boite-a-pizza",
+    "hash": "ed6f43a3f6ceafb03766d0d2330fcac1fd2f6d6ba39dba1b6f9c15acf4e00152"
+  },
+  "disclosedOn": "2026-12-05",
+  "claim": {
+    "claimedOn": "2026-12-05"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 21707
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "La Boîte à Pizza"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49078",
+      "name": "La Boîte à Pizza"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/la-boite-a-pizza-21-000-commandes-diffusees-par-un-hacker/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/la-boite-a-pizza-21-000-commandes-diffusees-par-un-hacker/",
+    "https://fuitesinfos.fr/article/2026-12-05-la-boite-a-pizza"
+  ],
+  "texts": {
+    "en": {
+      "title": "La Boîte à Pizza: about 21,700 customer orders released",
+      "summary": "On 5 December 2026 a forum user calling himself Chimera released for free an archive titled \"21K LABOITEAPIZZA.COM\", claiming 21,709 rows from the French pizza delivery and takeaway chain La Boîte à Pizza, whose website is published by KEATCHEN. Cyberattaque.org and Fuites Infos examined the file: about 21,700 customer orders from January to October 2026 across 27 restaurants in mainland France and La Réunion, with names, emails, phones, postal addresses, order details and amounts, payment method, IP addresses and, for 969 records, building entry or gate codes, but no passwords or card numbers; Cyberattaque.org verified the contents but not their origin and flags anomalies such as 7,557 orders with a zero amount. How the data was obtained is unknown, and La Boîte à Pizza has not publicly confirmed the breach."
+    },
+    "fr": {
+      "title": "La Boîte à Pizza : environ 21 700 commandes clients diffusées",
+      "summary": "Le 5 décembre 2026, un utilisateur de forum se faisant appeler Chimera a diffusé gratuitement une archive intitulée « 21K LABOITEAPIZZA.COM », en revendiquant 21 709 lignes provenant de l’enseigne française de pizzas en livraison et à emporter La Boîte à Pizza, dont le site est édité par KEATCHEN. Cyberattaque.org et Fuites Infos ont examiné le fichier : environ 21 700 commandes clients de janvier à octobre 2026 dans 27 restaurants de métropole et de La Réunion, avec noms, e-mails, téléphones, adresses postales, détail et montant des commandes, mode de paiement, adresses IP et, pour 969 fiches, des codes de portail ou d’entrée d’immeuble, mais ni mots de passe ni numéros de carte ; Cyberattaque.org a vérifié le contenu mais pas son origine et relève des anomalies, dont 7 557 commandes au montant nul. Le mode d’obtention des données est inconnu, et La Boîte à Pizza n’a pas confirmé publiquement l’incident."
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:08.731Z",
+  "createdAt": "2026-12-06T05:50:08.732Z",
+  "updatedAt": "2026-12-06T05:50:08.732Z"
+}

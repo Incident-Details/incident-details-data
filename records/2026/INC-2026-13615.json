@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-13615",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-hkicpa",
+    "hash": "e917d570a404e2997f7c89fcca03c510c6101b1be8d34444fcc4bbac40bf86c1"
+  },
+  "disclosedOn": "2026-12-04",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "HK"
+  ],
+  "figures": {
+    "peopleAffected": 110000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Hong Kong Institute of Certified Public Accountants"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49068",
+      "name": "Hong Kong Institute of Certified Public Accountants"
+    }
+  ],
+  "references": [
+    "https://www.hkicpa.org.hk/en/News/News-Release/20261204_Data-Security-Incident",
+    "https://news.tvb.com/tc/1210250-HackersStealDataof110000FromHKAccountingInstitute",
+    "https://beinsure.com/news/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/"
+  ],
+  "texts": {
+    "en": {
+      "title": "HKICPA: hackers take data of about 110,000 members and students",
+      "summary": "The Hong Kong Institute of Certified Public Accountants said it learned on 4 December 2026 that hackers had breached some of its systems and taken data on about 110,000 current and former members and student members, including names, identity document numbers, postal addresses, phone numbers and email addresses. It reported the incident to the Privacy Commissioner for Personal Data, the Accounting and Financial Reporting Council and the police, reset passwords and tightened its network defences; the privacy commissioner said it would investigate. TVB News reported that part of the data had been put up for sale on the dark web; no attacker has been named.",
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "event": "The institute becomes aware of the breach and notifies the privacy commissioner."
+        }
+      ]
+    },
+    "fr": {
+      "title": "HKICPA : des pirates dérobent les données d’environ 110 000 membres",
+      "summary": "L’Institut des experts-comptables de Hong Kong (HKICPA) a indiqué avoir appris le 4 décembre 2026 que des pirates s’étaient introduits dans certains de ses systèmes et avaient dérobé les données d’environ 110 000 membres, anciens membres et étudiants, dont noms, numéros de pièce d’identité, adresses postales, numéros de téléphone et adresses e-mail. Il a signalé l’incident au commissaire à la protection des données personnelles, à l’Accounting and Financial Reporting Council et à la police, réinitialisé des mots de passe et renforcé la surveillance de son réseau ; le commissaire a annoncé une enquête. Selon TVB News, une partie des données a été mise en vente sur le dark web ; aucun attaquant n’a été nommé.",
+      "timeline": [
+        {
+          "date": "2026-12-04",
+          "event": "L’institut découvre l’intrusion et prévient le commissaire à la protection des données."
+        }
+      ]
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:07.646Z",
+  "createdAt": "2026-12-06T05:50:07.647Z",
+  "updatedAt": "2026-12-06T05:50:07.647Z"
+}

@@ -1,0 +1,91 @@
+{
+  "id": "INC-2026-13621",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-webgo",
+    "hash": "ccdddc5357eb620a47007626cf1d04a4ec6d4d8729411e4dd59828c07497acd9"
+  },
+  "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-12-03",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "tags": [
+    "web hosting"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "webgo",
+    "hq": {
+      "lat": 53.5511,
+      "lng": 9.9937,
+      "city": "Hamburg"
+    }
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49073",
+      "name": "webgo"
+    }
+  ],
+  "references": [
+    "https://borncity.com/blog/2026/12/05/cyberangriff-auf-die-webgo-gmbh/",
+    "https://webgo.de/blog/cyberangriff-auf-webgo"
+  ],
+  "texts": {
+    "en": {
+      "title": "webgo: intruders reach hosting provider's customer management system",
+      "summary": "Hamburg web host webgo said on 4 December 2026 that unauthorised parties had accessed its customer and contract management system on 3 December, which it detected the next day; depending on the account, contact, bank, order, invoice and dunning data, domain information, some domain transfer codes, service PINs, user names, order IP addresses and in some cases dates of birth, company details and VAT numbers may be affected. The company closed the exploited vulnerability, reset service PINs, deactivated affected transfer codes and some portal passwords, and says it found no sign of access to hosting infrastructure, websites or backups. It informed the Hamburg data protection authority, filed a criminal complaint and is working with investigators and the BSI; the extent of any data outflow is still under investigation and no number of customers was given.",
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "event": "Unauthorised access to the customer and contract management system."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Access detected; webgo publishes a notice."
+        },
+        {
+          "date": "2026-12-05",
+          "event": "Update: no further attack attempts observed."
+        }
+      ]
+    },
+    "fr": {
+      "title": "webgo : intrusion dans le système de gestion clients de l’hébergeur",
+      "summary": "L’hébergeur web hambourgeois webgo a annoncé le 4 décembre 2026 que des personnes non autorisées avaient accédé le 3 décembre à son système de gestion des clients et des contrats, ce qu’il a détecté le lendemain ; selon les comptes, des coordonnées, données bancaires, de commande, de facturation et de relance, des informations de domaine, certains codes de transfert, des codes PIN de service, des noms d’utilisateur, des adresses IP de commande et parfois des dates de naissance, des informations d’entreprise et des numéros de TVA peuvent être concernés. L’entreprise a corrigé la vulnérabilité exploitée, réinitialisé les codes PIN, désactivé les codes de transfert touchés et une partie des mots de passe du portail, et dit n’avoir trouvé aucun signe d’accès à l’infrastructure d’hébergement, aux sites ni aux sauvegardes. Elle a informé l’autorité de protection des données de Hambourg, porté plainte et collabore avec les enquêteurs et le BSI ; l’ampleur d’une éventuelle fuite reste à l’étude et aucun nombre de clients n’a été donné.",
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "event": "Accès non autorisé au système de gestion des clients et des contrats."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Accès détecté ; webgo publie un avis."
+        },
+        {
+          "date": "2026-12-05",
+          "event": "Mise à jour : aucune nouvelle tentative d’attaque observée."
+        }
+      ]
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:08.297Z",
+  "createdAt": "2026-12-06T05:50:08.297Z",
+  "updatedAt": "2026-12-06T05:50:08.297Z"
+}

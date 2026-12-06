@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13636",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:estesexpresslines",
+    "hash": "8c427b6bd76b37c4d5669552a904456bf69036543b004a5d8342d4498ee5e988"
+  },
+  "disclosedOn": "2026-12-06",
+  "claim": {
+    "claimedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "Estes Express Lines"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-11227",
+      "name": "Estes Express Lines"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|Estes Express Lines"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "Estes Express Lines ransomware attack (Emperador, 2026)",
+      "summary": "Estes Express Lines was named on the Emperador data-leak (extortion) site on 6 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Estes Express Lines (Emperador, 2026)",
+      "summary": "Estes Express Lines a été désigné sur le site de fuite (extorsion) du groupe Emperador le 6 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-06T12:00:00.000Z",
+  "createdAt": "2026-12-06T05:50:48.564Z",
+  "updatedAt": "2026-12-06T05:50:48.564Z"
+}

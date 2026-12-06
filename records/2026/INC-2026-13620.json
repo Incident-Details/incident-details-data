@@ -1,0 +1,104 @@
+{
+  "id": "INC-2026-13620",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-pyeonggang-jeil-church",
+    "hash": "8dad8b557ac9b5f622cb037a42949b3eef366a48de74302672a1fd64302f76d3"
+  },
+  "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-10-04",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "tags": [
+    "church",
+    "contractor"
+  ],
+  "figures": {
+    "peopleAffected": 4788
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Pyeonggang Jeil Church"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49072",
+      "name": "Pyeonggang Jeil Church"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210006"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pyeonggang Jeil Church: 4,788 members' data leaked via contractor",
+      "summary": "Pyeonggang Jeil Church in South Korea said on its website on 4 December 2026 that personal data of 4,788 members leaked after an attacker took over an email account of the contractor that manages its membership and offering records on 4 October and copied the contractor's work-document storage on 6 October, Daily Secu reported. The documents included names, family relations, phone numbers, addresses, dates of birth, email addresses, membership numbers, church positions, baptism status, hashed resident-number values and some offering records; the church says its own database showed no outside access and no account, card or password data were included. The contractor found the breach on 8 October and reported it to KISA and the Personal Information Protection Commission on 9 October; the church apologised for weak oversight and the two-month delay in telling members.",
+      "timeline": [
+        {
+          "date": "2026-10-04",
+          "event": "Contractor email account taken over."
+        },
+        {
+          "date": "2026-10-06",
+          "event": "Contractor's document storage copied."
+        },
+        {
+          "date": "2026-10-08",
+          "event": "Contractor finds the breach and informs the church."
+        },
+        {
+          "date": "2026-10-09",
+          "event": "Reported to KISA and the Personal Information Protection Commission."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "Church publishes a notice."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Église Pyeonggang Jeil : données de 4 788 fidèles volées via un prestataire",
+      "summary": "L’Église Pyeonggang Jeil, en Corée du Sud, a annoncé sur son site le 4 décembre 2026 que les données personnelles de 4 788 fidèles avaient fuité après qu’un attaquant eut pris le contrôle, le 4 octobre, d’un compte de messagerie du prestataire qui gère ses registres de membres et d’offrandes, puis copié le 6 octobre l’espace de documents de travail de ce prestataire, selon Daily Secu. Les documents contenaient noms, liens familiaux, téléphones, adresses, dates de naissance, adresses e-mail, numéros de membre, fonctions dans l’Église, statut de baptême, empreintes liées au numéro d’identité et certains relevés d’offrandes ; l’Église affirme que sa propre base n’a pas été consultée et qu’aucun numéro de compte, de carte ni mot de passe n’était concerné. Le prestataire a découvert l’intrusion le 8 octobre et l’a signalée au KISA et à la Commission de protection des informations personnelles le 9 octobre ; l’Église s’est excusée d’un contrôle insuffisant et d’avoir prévenu ses fidèles deux mois plus tard.",
+      "timeline": [
+        {
+          "date": "2026-10-04",
+          "event": "Prise de contrôle d’un compte de messagerie du prestataire."
+        },
+        {
+          "date": "2026-10-06",
+          "event": "Copie de l’espace documentaire du prestataire."
+        },
+        {
+          "date": "2026-10-08",
+          "event": "Le prestataire découvre l’intrusion et prévient l’Église."
+        },
+        {
+          "date": "2026-10-09",
+          "event": "Signalement au KISA et à la Commission de protection des informations personnelles."
+        },
+        {
+          "date": "2026-12-04",
+          "event": "L’Église publie un avis."
+        }
+      ]
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:08.207Z",
+  "createdAt": "2026-12-06T05:50:08.208Z",
+  "updatedAt": "2026-12-06T05:50:08.208Z"
+}

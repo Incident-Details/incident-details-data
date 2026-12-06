@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13632",
+  "state": "published",
+  "source": {
+    "key": "rl:lamashtu:hunzagroup",
+    "hash": "bf4c20fa06a75be80adac1d64e0dfefedfbe4af33a468115806468156be0ff0c"
+  },
+  "disclosedOn": "2026-12-05",
+  "claim": {
+    "claimedOn": "2026-12-05"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "lamashtu"
+  ],
+  "victim": {
+    "name": "Hunza Group"
+  },
+  "actorNames": [
+    "Lamashtu"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49084",
+      "name": "Hunza Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00692",
+      "name": "Lamashtu",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "lamashtu|Hunza Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/lamashtu"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hunza Group ransomware attack (Lamashtu, 2026)",
+      "summary": "Hunza Group was named on the Lamashtu data-leak (extortion) site on 5 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Hunza Group (Lamashtu, 2026)",
+      "summary": "Hunza Group a été désigné sur le site de fuite (extorsion) du groupe Lamashtu le 5 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-05T12:00:00.000Z",
+  "createdAt": "2026-12-06T05:50:48.177Z",
+  "updatedAt": "2026-12-06T05:50:48.177Z"
+}

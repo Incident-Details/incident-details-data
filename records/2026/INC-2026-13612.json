@@ -1,0 +1,80 @@
+{
+  "id": "INC-2026-13612",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-03-business-engineering",
+    "hash": "830c031d9071ae15da44617b95d3dfd0b8682eca519a8a1f567f4181c99da0f7"
+  },
+  "disclosedOn": "2026-12-03",
+  "confirmedOn": "2026-12-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "ransomware",
+    "cloud service"
+  ],
+  "harm": {
+    "integrity": "altered",
+    "disrupted": true,
+    "downstreamOrgs": 4
+  },
+  "victim": {
+    "name": "Business Engineering"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49065",
+      "name": "Business Engineering"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210005",
+    "https://www.b-en-g.co.jp/jp/news/2026-12-03-news2.html",
+    "https://www.sbbit.jp/article/cont1/189023"
+  ],
+  "texts": {
+    "en": {
+      "title": "Business Engineering: ransomware halts cloud services for four clients",
+      "summary": "Japanese business software vendor Business Engineering (B-EN-G) said on 3 December 2026 that on 30 November it found some customer-facing services hit by ransomware: an outside party gained unauthorised access and encrypted the data of the cloud version of its accounting and sales management system for three customers and of a hosted supply chain management system for one customer, leaving those four unable to use them. Whether data were leaked is under investigation; other services run normally. The company is moving customer data to a separate environment and rebuilding the services, is investigating with outside specialists and has reported to the police; it named no attacker and gave no recovery date.",
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "event": "Ransomware damage to customer environments confirmed."
+        },
+        {
+          "date": "2026-12-03",
+          "event": "First public notice."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Business Engineering : un rançongiciel coupe des services cloud de 4 clients",
+      "summary": "L’éditeur japonais de logiciels de gestion Business Engineering (B-EN-G) a annoncé le 3 décembre 2026 avoir constaté le 30 novembre qu’une partie de ses services destinés aux clients avait été touchée par un rançongiciel : un tiers a obtenu un accès non autorisé et chiffré les données de la version cloud de son système de comptabilité et de gestion commerciale pour trois clients, et d’un système de gestion de la chaîne d’approvisionnement hébergé pour un client, privant ces quatre clients de ces services. Une éventuelle fuite de données est en cours d’examen ; les autres services fonctionnent normalement. L’entreprise transfère les données des clients vers un environnement distinct et reconstruit les services, enquête avec des spécialistes externes et a porté l’affaire à la connaissance de la police ; elle ne nomme aucun attaquant et ne donne pas de date de rétablissement.",
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "event": "Dégâts du rançongiciel constatés sur les environnements clients."
+        },
+        {
+          "date": "2026-12-03",
+          "event": "Première annonce publique."
+        }
+      ]
+    }
+  },
+  "publishedAt": "2026-12-06T05:50:07.289Z",
+  "createdAt": "2026-12-06T05:50:07.290Z",
+  "updatedAt": "2026-12-06T05:50:07.290Z"
+}
