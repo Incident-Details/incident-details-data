@@ -7,6 +7,7 @@
     "hash": "01ce6b23a73b554f5546b8a7e54ddfc61e25baeda2228ee811bc3a22125fedf6"
   },
   "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-11-30",
   "confirmedOn": "2026-12-04",
   "classification": {
     "confidence": "confirmed",
@@ -37,19 +38,20 @@
     }
   ],
   "references": [
-    "https://www.security-next.com/193707"
+    "https://www.security-next.com/193707",
+    "https://scan.netsecurity.ne.jp/article/2026/12/07/56981.html"
   ],
   "texts": {
     "en": {
       "title": "View Card: member site breached, data of 4,838 members leaked",
-      "summary": "View Card, the credit card company of the JR East group, said in December 2026 that an outside party broke into its VIEW's NET member website on 30 November and that the names, addresses, phone numbers, dates of birth and gender of 4,838 members leaked; card numbers were not included, Security NEXT reported on 4 December. The intrusion was detected on 1 December; the company suspended the View Card app, said card payments and its station ATMs work normally, and is investigating the cause."
+      "summary": "View Card, the credit card company of the JR East group, said on 2 December 2026 that an outside party broke into its VIEW's NET member website on 30 November and that the names, addresses, phone numbers, dates of birth and gender of 4,838 members leaked; card numbers were not included, Security NEXT reported on 4 December. The intrusion was detected on 1 December; the company suspended the VIEW's NET site and the View Card app, said card payments and its station ATMs work normally, and is investigating the cause. According to ScanNetSecurity, it will contact the affected members individually and is reviewing its security measures with a specialist security firm."
     },
     "fr": {
       "title": "View Card : le site des membres piraté, les données de 4 838 membres ont fuité",
-      "summary": "View Card, la société de cartes de crédit du groupe JR East, a indiqué en décembre 2026 qu’un tiers s’était introduit le 30 novembre dans son site membres VIEW’s NET et que les noms, adresses, téléphones, dates de naissance et sexe de 4 838 membres avaient fuité ; les numéros de carte ne sont pas concernés, selon Security NEXT le 4 décembre. L’intrusion a été détectée le 1er décembre ; l’entreprise a suspendu l’application View Card, indique que les paiements par carte et ses distributeurs en gare fonctionnent normalement et enquête sur la cause."
+      "summary": "View Card, la société de cartes de crédit du groupe JR East, a indiqué le 2 décembre 2026 qu’un tiers s’était introduit le 30 novembre dans son site membres VIEW’s NET et que les noms, adresses, téléphones, dates de naissance et sexe de 4 838 membres avaient fuité ; les numéros de carte ne sont pas concernés, selon Security NEXT le 4 décembre. L’intrusion a été détectée le 1er décembre ; l’entreprise a suspendu le site VIEW’s NET et l’application View Card, indique que les paiements par carte et ses distributeurs en gare fonctionnent normalement et enquête sur la cause. Selon ScanNetSecurity, elle contactera individuellement les membres concernés et revoit ses mesures de sécurité avec une société spécialisée."
     }
   },
   "publishedAt": "2026-12-05T15:06:19.779Z",
   "createdAt": "2026-12-05T15:06:19.780Z",
-  "updatedAt": "2026-12-05T15:06:19.780Z"
+  "updatedAt": "2026-12-07T07:00:00.000Z"
 }

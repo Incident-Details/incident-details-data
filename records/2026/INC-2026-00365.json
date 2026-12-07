@@ -6,8 +6,9 @@
     "hash": "1d234cb8b0ac08d9b43841c58f47bd94dc414d4e14179ab638813b2862856ef5"
   },
   "disclosedOn": "2026-04-11",
+  "confirmedOn": "2026-04-14",
   "classification": {
-    "confidence": "reported",
+    "confidence": "confirmed",
     "impact": "data-theft"
   },
   "sectors": [
@@ -21,6 +22,10 @@
     "government",
     "education"
   ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
   "rated": "PB:U/PS:U/OB:U/OS:U/SB:U/SS:U",
   "victim": {
     "name": "EduConnect",
@@ -44,19 +49,21 @@
     "https://www.cyberattaque.org/educonnect-plus-de-31-millions-de-comptes-deleves-en-fuite/",
     "https://www.cyberattaque.org/education-nationale-243-000-agents-victimes-dun-piratage-massif/",
     "https://www.education.gouv.fr/incident-de-securite-affectant-les-donnees-de-certains-eleves-de-l-education-nationale-504443",
-    "https://educonnect.education.gouv.fr/educt-aide/violation_donnees_educonnect.html"
+    "https://educonnect.education.gouv.fr/educt-aide/violation_donnees_educonnect.html",
+    "https://frenchbreaches.com/alertes/educonnect-mnw545yji0dchbbduil",
+    "https://fuitesinfos.fr/article/2026-04-14-educonnect"
   ],
   "texts": {
     "en": {
       "title": "EduConnect: more than 3.1 million student accounts leaked on the State platform",
-      "summary": "A hacker claims to hold a database tied to EduConnect, the official Ministry of Education system used to track schooling of"
+      "summary": "In April 2026 a hacker group offered for sale on a cybercriminal forum a database it said came from EduConnect, the Ministry of National Education's login service for pupils and their parents, claiming data on more than 3.5 million pupils, most of them minors. The ministry confirmed the leak on 14 April 2026, Fuites Infos reported, attributing it to the misuse of an administrator account in late 2025, without validating the claimed volume; according to FrenchBreaches, it later said names, EduConnect identifiers, schools, classes, email addresses and some activation codes were exposed, blocked accounts as a precaution, notified the CNIL and filed a complaint. FrenchBreaches reported that on 6 December 2026 the database, put at 3,692,329 pupil records, was released free of charge on a forum; that count and the plain-text passwords it says the file contains have not been confirmed by the ministry."
     },
     "fr": {
       "title": "EduConnect : plus de 3,1 millions de comptes d’élèves en fuite sur la plateforme de l’État",
-      "summary": "Un hacker affirme détenir une base de données associée à EduConnect, le système officiel de l’Éducation nationale permettant de suivre la scolarité des"
+      "summary": "En avril 2026, un groupe de pirates a mis en vente sur un forum cybercriminel une base de données qu’il attribuait à EduConnect, le service de connexion de l’Éducation nationale pour les élèves et leurs parents, en revendiquant les données de plus de 3,5 millions d’élèves, mineurs pour la plupart. Le ministère a confirmé la fuite le 14 avril 2026, selon Fuites Infos, en l’attribuant au détournement d’un compte administrateur fin 2025, sans valider le volume revendiqué ; d’après FrenchBreaches, il a ensuite indiqué que les noms, identifiants EduConnect, établissements, classes, adresses e-mail et certains codes d’activation étaient exposés, bloqué des comptes par précaution, prévenu la CNIL et porté plainte. FrenchBreaches a rapporté que le 6 décembre 2026 la base, évaluée à 3 692 329 fiches d’élèves, a été publiée gratuitement sur un forum ; ce chiffre et les mots de passe en clair que contiendrait le fichier n’ont pas été confirmés par le ministère."
     }
   },
   "publishedAt": "2026-04-11T12:00:00.000Z",
   "createdAt": "2026-11-27T23:27:14.824Z",
-  "updatedAt": "2026-11-30T21:00:47.206Z"
+  "updatedAt": "2026-12-07T07:00:00.000Z"
 }

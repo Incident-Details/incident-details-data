@@ -6,17 +6,25 @@
     "hash": "4f9ade4a7c34d5fda6afaf5419c750c0c77fe19fbf445687a6f3c3be86ac2f80"
   },
   "disclosedOn": "2026-12-04",
+  "confirmedOn": "2026-12-06",
   "claim": {
-    "claimedOn": "2026-12-04"
+    "claimedOn": "2026-12-04",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-06",
+    "responseSource": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+    "checkedOn": "2026-12-07"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
     "finance"
+  ],
+  "countries": [
+    "US"
   ],
   "tags": [
     "ransomware",
@@ -46,19 +54,20 @@
     "ransomlook": "redwire|Liberty Mutual"
   },
   "references": [
-    "https://www.ransomlook.io/group/redwire"
+    "https://www.ransomlook.io/group/redwire",
+    "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
   ],
   "texts": {
     "en": {
-      "title": "Liberty Mutual ransomware attack (Redwire, 2026)",
-      "summary": "Liberty Mutual was named on the Redwire data-leak (extortion) site on 4 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Liberty Mutual investigates breach at claims-photo vendor after Redwire claim",
+      "summary": "The Redwire extortion group listed Liberty Mutual on its leak site on 4 December 2026 and emailed customers that day claiming to hold names, addresses, property and claim details and photos of homes; the group's own figures (about 165,000 records and 257,000 photos) are unverified. Liberty Mutual told BleepingComputer on 6 December that it is investigating a security incident at a third-party vendor that handles photos submitted for homeowners claims in its mobile app, that only customers who used that in-app service are concerned, that its own systems were not affected and that it has suspended the vendor's access. It has not named the vendor or given a count."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Liberty Mutual (Redwire, 2026)",
-      "summary": "Liberty Mutual a été désigné sur le site de fuite (extorsion) du groupe Redwire le 4 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Liberty Mutual enquête sur une intrusion chez un prestataire photo après une revendication de Redwire",
+      "summary": "Le groupe d'extorsion Redwire a inscrit Liberty Mutual sur son site de fuite le 4 décembre 2026 et a écrit le même jour à des clients en affirmant détenir noms, adresses, informations sur les biens et les sinistres ainsi que des photos de logements ; les chiffres du groupe (environ 165 000 enregistrements et 257 000 photos) ne sont pas vérifiés. Liberty Mutual a indiqué à BleepingComputer le 6 décembre enquêter sur un incident de sécurité chez un prestataire qui traite les photos envoyées pour les sinistres habitation via son application mobile, que seuls les clients ayant utilisé ce service sont concernés, que ses propres systèmes n'ont pas été touchés et qu'elle a suspendu l'accès du prestataire. Elle n'a ni nommé le prestataire ni donné de nombre."
     }
   },
   "publishedAt": "2026-12-04T12:00:00.000Z",
   "createdAt": "2026-12-05T13:59:56.431Z",
-  "updatedAt": "2026-12-05T13:59:56.431Z"
+  "updatedAt": "2026-12-07T07:30:00.000Z"
 }
