@@ -1,0 +1,78 @@
+{
+  "id": "INC-2026-13654",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-06-nhn-cloud",
+    "hash": "0239c5d13a92190d8e58726e8e2c8d2de6ce86b251f1e998449c641473effe01"
+  },
+  "disclosedOn": "2026-12-06",
+  "occurredOn": "2026-11-29",
+  "confirmedOn": "2026-12-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "NHN Cloud"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49122",
+      "name": "NHN Cloud"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/nvidia-gpu-driver",
+      "name": "NVIDIA GPU driver"
+    }
+  ],
+  "iocs": [
+    {
+      "type": "ipv4",
+      "value": "66.165.226.43",
+      "note": "Published by NHN Cloud as an IP used in the intrusion",
+      "source": "https://www.dailysecu.com/news/articleView.html?idxno=210011",
+      "createdAt": "2026-12-07T05:49:27.445Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "84.32.70.155",
+      "note": "Published by NHN Cloud as an IP used in the intrusion",
+      "source": "https://www.dailysecu.com/news/articleView.html?idxno=210011",
+      "createdAt": "2026-12-07T05:49:27.445Z"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210011",
+    "https://www.boannews.com/news/articleView.html?idxno=147808",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210023"
+  ],
+  "texts": {
+    "en": {
+      "title": "NHN Cloud: intruders reach Gwangju region hypervisor via NVIDIA driver flaw",
+      "summary": "NHN Cloud, the South Korean cloud provider, said in a notice of 6 December 2026 that an outsider had exploited a vulnerability in some NVIDIA GPU drivers on 29 November to break into a container in its Gwangju region, install malware and reach a hypervisor, where some customer instances showed traces of outside communication, as reported by Daily Secu and Boannews. The company says it blocked the attackers' IP addresses, which it published for customers to check, suspended the API of a compromised operations tool, isolated the relay node, deleted permissions it believes leaked, reported the incident to KISA and is notifying affected customers one by one; it has found no personal-data leak and has not said how many customers are affected or which CVE was used. Daily Secu reports that a tracking site saw a console of the AI intrusion tool ARTEX on one of those IPs on 1 December, which does not show it was used; NHN Cloud separately reported a DDoS attack on its Pyeongchon public-sector region on 5 December, with no link established."
+    },
+    "fr": {
+      "title": "NHN Cloud : un hyperviseur de Gwangju atteint via une faille NVIDIA",
+      "summary": "NHN Cloud, fournisseur sud-coréen d’informatique en nuage, a indiqué dans un avis du 6 décembre 2026 qu’un tiers avait exploité le 29 novembre une vulnérabilité de certains pilotes GPU NVIDIA pour pénétrer un conteneur de sa région de Gwangju, y installer un logiciel malveillant et atteindre un hyperviseur, où des instances de clients présentaient des traces de communication avec l’extérieur, comme l’ont rapporté Daily Secu et Boannews. L’entreprise dit avoir bloqué les adresses IP des attaquants, qu’elle a publiées pour que ses clients les vérifient, suspendu l’API d’un outil d’exploitation compromis, isolé le nœud relais, supprimé les droits qu’elle croit divulgués, signalé l’incident à la KISA et prévenir un à un les clients touchés ; elle n’a constaté aucune fuite de données personnelles et n’a précisé ni le nombre de clients touchés ni la CVE en cause. Selon Daily Secu, un site de veille a vu le 1er décembre la console de l’outil d’intrusion par IA ARTEX sur l’une de ces IP, sans que cela prouve son usage ; NHN Cloud a par ailleurs signalé une attaque DDoS le 5 décembre contre sa région publique de Pyeongchon, sans lien établi."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:27.435Z",
+  "createdAt": "2026-12-07T05:49:27.436Z",
+  "updatedAt": "2026-12-07T05:49:27.436Z"
+}

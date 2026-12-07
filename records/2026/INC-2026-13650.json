@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-13650",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-06-avatacar",
+    "hash": "bd77e4e98278b450422771ed3990e1ac4013531676c0879ca784be85c7e179d6"
+  },
+  "disclosedOn": "2026-12-06",
+  "confirmedOn": "2026-12-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Avatacar"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49117",
+      "name": "Avatacar"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/avatacar-une-cyberattaque-expose-les-donnees-des-clients-et-de-leurs-vehicules/",
+    "https://frenchbreaches.com/alertes/avatacar-cyberattaque-fuite-donnees-clients-vehicules-mxbuxsyh9cj1wd65d9q",
+    "https://bonjourlafuite.eu.org/#avatacar-2026-12-06"
+  ],
+  "texts": {
+    "en": {
+      "title": "Avatacar: customer and vehicle data copied in a cyberattack",
+      "summary": "Avatacar, a French online seller of tyres and car parts that also books servicing at partner garages and is run by Massa Online, told customers by email, as reported by Cyberattaque.org and FrenchBreaches on 6 December 2026, that an unauthorised party had got into its IT environment and extracted copies of customer data. The company lists names, postal and email addresses, landline and mobile numbers, purchase details and information on customers' vehicles, and says card data was not affected because only its payment providers hold it. Avatacar says it brought in outside cybersecurity experts, found and partly fixed several vulnerabilities and is tightening access controls and detection; it has not said when the intrusion happened or how many customers are concerned."
+    },
+    "fr": {
+      "title": "Avatacar : des données de clients et de véhicules copiées lors d’une cyberattaque",
+      "summary": "Avatacar, enseigne française de vente en ligne de pneus et de pièces automobiles qui propose aussi l’entretien dans des garages partenaires et qu’édite Massa Online, a informé ses clients par courriel, comme l’ont rapporté Cyberattaque.org et FrenchBreaches le 6 décembre 2026, qu’un tiers non autorisé avait accédé à son environnement informatique et extrait des copies de données clients. L’entreprise cite les noms et prénoms, adresses postales et électroniques, numéros de téléphone fixe et mobile, informations d’achat et informations sur les véhicules des clients, et indique que les données de carte bancaire ne sont pas touchées, seuls ses prestataires de paiement les détenant. Avatacar dit avoir fait appel à des experts externes en cybersécurité, identifié et en partie corrigé plusieurs vulnérabilités, et renforcer le contrôle des accès et la détection ; elle n’a précisé ni la date de l’intrusion ni le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:26.984Z",
+  "createdAt": "2026-12-07T05:49:26.985Z",
+  "updatedAt": "2026-12-07T05:49:26.985Z"
+}

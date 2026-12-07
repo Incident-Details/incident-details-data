@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13665",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:grebinglaw",
+    "hash": "a2ceda39a872ccc892145a9936ed3177076548092df8f615b48624b3db88d599"
+  },
+  "disclosedOn": "2026-12-06",
+  "claim": {
+    "claimedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Grebing Law"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49131",
+      "name": "Grebing Law"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Grebing Law"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Grebing Law ransomware attack (Qilin, 2026)",
+      "summary": "Grebing Law was named on the Qilin data-leak (extortion) site on 6 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Grebing Law (Qilin, 2026)",
+      "summary": "Grebing Law a été désigné sur le site de fuite (extorsion) du groupe Qilin le 6 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-06T12:00:00.000Z",
+  "createdAt": "2026-12-07T05:50:03.273Z",
+  "updatedAt": "2026-12-07T05:50:03.273Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-13645",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-03-principal-financial-group",
+    "hash": "9c31341ab3e229203fff0b03726baf287f9fc0343a1d8aadafeb3c5113726d03"
+  },
+  "disclosedOn": "2026-12-03",
+  "occurredOn": "2026-12-02",
+  "confirmedOn": "2026-12-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Principal Financial Group"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49110",
+      "name": "Principal Financial Group"
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+    "https://www.kcci.com/article/principal-financial-reports-technology-disruption-in-des-moines/74624871",
+    "https://dysruptionhub.com/incidents/watchlist/3cb73c8a-4b56-4f73-ab2c-2ed948ea604c/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Principal Financial Group takes systems offline after suspicious activity",
+      "summary": "Principal Financial Group, the Des Moines insurer and retirement-plan provider, told BleepingComputer and KCCI that it detected suspicious activity in its technology environment late on 2 December 2026 and took its systems offline as a precaution; its website, customer portals, mobile app and call centres were unavailable for several days, and a notice first describing a system disruption was later updated to mention a security incident. The company said on 6 December that it had contained the activity, that its investigation so far had found no impact on customer data or accounts, and that services were being restored with some delays. It has not said what kind of attack it was or how its systems were reached, and no group has claimed it."
+    },
+    "fr": {
+      "title": "Principal Financial Group coupe ses systèmes après une activité suspecte",
+      "summary": "Principal Financial Group, assureur et gestionnaire de plans de retraite basé à Des Moines, a indiqué à BleepingComputer et à KCCI avoir détecté une activité suspecte dans son environnement informatique tard le 2 décembre 2026 et mis ses systèmes hors ligne par précaution ; son site web, ses portails clients, son application mobile et ses centres d’appels sont restés indisponibles plusieurs jours, et un avis évoquant d’abord une perturbation des systèmes a ensuite été modifié pour mentionner un incident de sécurité. L’entreprise a déclaré le 6 décembre avoir maîtrisé cette activité, que son enquête n’avait jusqu’ici relevé aucune atteinte aux données ni aux comptes des clients, et que les services étaient en cours de rétablissement, avec quelques retards. Elle n’a précisé ni la nature de l’attaque ni la manière dont ses systèmes ont été atteints, et aucun groupe ne l’a revendiquée."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:26.389Z",
+  "createdAt": "2026-12-07T05:49:26.389Z",
+  "updatedAt": "2026-12-07T05:49:26.389Z"
+}

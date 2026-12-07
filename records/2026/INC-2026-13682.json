@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13682",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:triangleindustries",
+    "hash": "6bd848444083e8b3f851777a90d97ff0526e20b1d3fcc97cd070fc892d4625ef"
+  },
+  "disclosedOn": "2026-12-06",
+  "claim": {
+    "claimedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Triangle Industries"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49148",
+      "name": "Triangle Industries"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Triangle Industries"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Triangle Industries ransomware attack (Qilin, 2026)",
+      "summary": "Triangle Industries was named on the Qilin data-leak (extortion) site on 6 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Triangle Industries (Qilin, 2026)",
+      "summary": "Triangle Industries a été désigné sur le site de fuite (extorsion) du groupe Qilin le 6 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-06T12:00:00.000Z",
+  "createdAt": "2026-12-07T05:50:04.674Z",
+  "updatedAt": "2026-12-07T05:50:04.674Z"
+}

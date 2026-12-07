@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13643",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-30-internet-initiative-japan",
+    "hash": "684938fe25b4a4356b9492a536369544103ac41e94bef33b19d95b116bf7c623"
+  },
+  "disclosedOn": "2026-11-30",
+  "confirmedOn": "2026-11-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Internet Initiative Japan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49108",
+      "name": "Internet Initiative Japan"
+    }
+  ],
+  "references": [
+    "https://www.iij.ad.jp/news/pressrelease/2026/1130.html",
+    "https://scan.netsecurity.ne.jp/article/2026/12/07/56982.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "IIJ: mail credentials exposed in its MailSaaS service for ISPs",
+      "summary": "Internet Initiative Japan (IIJ) said on 30 November 2026 that a server of its MailSaaS solution, which some ISPs and cable-TV operators use to provide e-mail to their subscribers, had been accessed by a third party and that information on it had been viewed from outside. IIJ says an operator reported suspicious mail usage on 19 November, that it found traces of intrusion on 26 November and disconnected the server, and that e-mail addresses and mail passwords of up to 13 operators and up to 309,342 accounts may have leaked, the actual extent being still under investigation. It says its other corporate, ISP-platform and consumer services such as IIJmio were not affected, and that operators have begun asking users to change passwords."
+    },
+    "fr": {
+      "title": "IIJ : identifiants de messagerie exposés dans son service MailSaaS pour FAI",
+      "summary": "Internet Initiative Japan (IIJ) a annoncé le 30 novembre 2026 qu’un serveur de sa solution MailSaaS, utilisée par certains fournisseurs d’accès et câblo-opérateurs pour fournir la messagerie à leurs abonnés, avait été visité par un tiers et que des informations qu’il contenait avaient été consultées depuis l’extérieur. Selon IIJ, un opérateur a signalé le 19 novembre une utilisation suspecte de la messagerie ; l’entreprise a trouvé des traces d’intrusion le 26 novembre et a isolé le serveur, et les adresses électroniques et mots de passe de messagerie de 13 opérateurs au plus et de 309 342 comptes au plus pourraient avoir fuité, l’ampleur réelle restant à établir. IIJ précise que ses autres services aux entreprises, aux FAI et aux particuliers, comme IIJmio, ne sont pas touchés, et que les opérateurs ont commencé à inviter leurs utilisateurs à changer de mot de passe."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:26.228Z",
+  "createdAt": "2026-12-07T05:49:26.229Z",
+  "updatedAt": "2026-12-07T05:49:26.229Z"
+}

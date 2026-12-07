@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13676",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:berrysmith",
+    "hash": "938df7e94e001b82e45ce3f2c958632aa6215149bdf5c5450ebecef1b9f8e9a8"
+  },
+  "disclosedOn": "2026-12-06",
+  "claim": {
+    "claimedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "Berry Smith"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49142",
+      "name": "Berry Smith"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|Berry Smith"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Berry Smith ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "Berry Smith was named on the 2027 Dataleaks data-leak (extortion) site on 6 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Berry Smith (2027 Dataleaks, 2026)",
+      "summary": "Berry Smith a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 6 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-06T12:00:00.000Z",
+  "createdAt": "2026-12-07T05:50:04.186Z",
+  "updatedAt": "2026-12-07T05:50:04.186Z"
+}

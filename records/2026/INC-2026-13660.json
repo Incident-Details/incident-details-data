@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13660",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:caseygerry",
+    "hash": "61a0d3f1a4eccffb936e0dcfa1ad284f7dfcc2f4309744c4271ed815ae39f634"
+  },
+  "disclosedOn": "2026-12-06",
+  "claim": {
+    "claimedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Casey Gerry"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49126",
+      "name": "Casey Gerry"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Casey Gerry"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Casey Gerry ransomware attack (Qilin, 2026)",
+      "summary": "Casey Gerry was named on the Qilin data-leak (extortion) site on 6 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Casey Gerry (Qilin, 2026)",
+      "summary": "Casey Gerry a été désigné sur le site de fuite (extorsion) du groupe Qilin le 6 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-06T12:00:00.000Z",
+  "createdAt": "2026-12-07T05:50:02.837Z",
+  "updatedAt": "2026-12-07T05:50:02.837Z"
+}

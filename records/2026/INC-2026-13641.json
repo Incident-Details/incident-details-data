@@ -1,0 +1,111 @@
+{
+  "id": "INC-2026-13641",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-29-3tecnos",
+    "hash": "4bda4382ad97b08233609b475ed362cf2ef644a7e02def701ee2cdd90d7ee04d"
+  },
+  "disclosedOn": "2026-11-29",
+  "classification": {
+    "confidence": "reported",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "harm": {
+    "disrupted": true,
+    "downstreamOrgs": 18
+  },
+  "victim": {
+    "name": "3Tecnos"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49095",
+      "name": "3Tecnos"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/contabilis",
+      "name": "Contabilis"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49096",
+      "name": "Aracaju"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49097",
+      "name": "Nossa Senhora do Socorro"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49098",
+      "name": "Lagarto"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49099",
+      "name": "Itabaiana"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49100",
+      "name": "Barra dos Coqueiros"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49101",
+      "name": "Tomar do Geru"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49102",
+      "name": "Divina Pastora"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49103",
+      "name": "Fundação de Saúde Parreiras Horta"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49104",
+      "name": "Ipiaú"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49105",
+      "name": "Cairu"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49106",
+      "name": "Nova Soure"
+    }
+  ],
+  "references": [
+    "https://lagartoagora.com.br/municipios/tentativa-de-ataque-cibernetico-derruba-sistemas-de-18-prefeituras-em-sergipe-e-afeta-folha-de-pagamento/",
+    "https://infosaj.com.br/possivel-ataque-hacker-compromete-pagamentos-a-da-folha-salarial-de-novembro-de-prefeituras-da-bahia-e-de-sergipe/"
+  ],
+  "texts": {
+    "en": {
+      "title": "3Tecnos: suspected intrusion halts municipal payroll systems",
+      "summary": "A suspected intrusion into the servers of 3Tecnos, the Brazilian company behind the Contabilis public-finance and HR platform, took down the accounting and financial systems of at least 18 municipalities in Sergipe between 25 and 26 November 2026 and delayed the November payroll, Lagarto Agora reported on 29 November; Bahia towns including Ipiaú, Cairu and Nova Soure also reported payroll delays, and the system came back on 27 November according to the bahia.ba report cited by INFOSAJ. Tomar do Geru suspended its payroll after finding improper records and unrecognised financial movements, it and Barra dos Coqueiros filed police reports, and Sergipe's public-security secretariat is following the case. 3Tecnos said its databases were protected by containment measures and that no data leak had been confirmed."
+    },
+    "fr": {
+      "title": "3Tecnos : une intrusion présumée paralyse la paie de communes",
+      "summary": "Une intrusion présumée dans les serveurs de 3Tecnos, l’entreprise brésilienne qui édite la plateforme de finances publiques et de ressources humaines Contabilis, a mis hors service entre le 25 et le 26 novembre 2026 les systèmes comptables et financiers d’au moins 18 communes du Sergipe et retardé la paie de novembre, selon Lagarto Agora le 29 novembre ; des communes de Bahia, dont Ipiaú, Cairu et Nova Soure, ont aussi signalé des retards de paie, et le système est revenu le 27 novembre selon le site bahia.ba cité par INFOSAJ. Tomar do Geru a suspendu sa paie après avoir trouvé des enregistrements indus et des mouvements financiers non reconnus ; cette commune et Barra dos Coqueiros ont porté plainte, et le secrétariat à la sécurité publique du Sergipe suit l’affaire. 3Tecnos affirme que ses bases de données ont été protégées par des mesures de confinement et qu’aucune fuite n’est confirmée."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:26.067Z",
+  "createdAt": "2026-12-07T05:49:26.068Z",
+  "updatedAt": "2026-12-07T05:49:26.068Z"
+}

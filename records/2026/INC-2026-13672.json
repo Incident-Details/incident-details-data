@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13672",
+  "state": "published",
+  "source": {
+    "key": "rl:h4x0r-laab:pantaeniusyachtinsurance",
+    "hash": "b55ee1b8280617916ca0524a1123eedf8519b0923828359a082b66b9fe0c4b6f"
+  },
+  "disclosedOn": "2026-12-06",
+  "claim": {
+    "claimedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "h4x0rlaab"
+  ],
+  "victim": {
+    "name": "Pantaenius Yacht Insurance"
+  },
+  "actorNames": [
+    "h4x0r LAaB"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49138",
+      "name": "Pantaenius Yacht Insurance"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01611",
+      "name": "h4x0r LAaB",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "h4x0r laab|Pantaenius Yacht Insurance "
+  },
+  "references": [
+    "https://www.ransomlook.io/group/h4x0r%20laab"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pantaenius Yacht Insurance ransomware attack (h4x0r LAaB, 2026)",
+      "summary": "Pantaenius Yacht Insurance was named on the h4x0r LAaB data-leak (extortion) site on 6 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Pantaenius Yacht Insurance (h4x0r LAaB, 2026)",
+      "summary": "Pantaenius Yacht Insurance a été désigné sur le site de fuite (extorsion) du groupe h4x0r LAaB le 6 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-06T12:00:00.000Z",
+  "createdAt": "2026-12-07T05:50:03.859Z",
+  "updatedAt": "2026-12-07T05:50:03.859Z"
+}

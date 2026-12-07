@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13647",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-vox",
+    "hash": "ee77abf3d5d219cf003c745b295eb721996847ed0963638ee42ab92ec5cb4e57"
+  },
+  "disclosedOn": "2026-12-04",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Vox"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49112",
+      "name": "Vox"
+    }
+  ],
+  "references": [
+    "https://www.elplural.com/politica/espana/vox-denuncia-haber-sido-victima-hackeo-afecta-datos-personales-afiliados_806387102",
+    "https://beinsure.com/news/spains-vox-reports-data-breach-amid-financial-audit-scrutiny/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Vox: members' data taken from a file via one of its providers",
+      "summary": "Vox, the Spanish political party, told its members in a message from its national leadership, reported by El País and El Plural on 4 December 2026, that data had been extracted without authorisation from an internal file used for territorial coordination, through an incident at one of its service providers, which it did not name. The party says the file holds information on members that could reveal their role in the party and be used for fraudulent messages; it was still establishing which fields were affected, has notified the Spanish data protection agency (AEPD), informed the competent authorities and filed a complaint. Vox has not said how many members are concerned; Beinsure reports that police cybercrime specialists are investigating."
+    },
+    "fr": {
+      "title": "Vox : des données d’adhérents dérobées via l’un de ses prestataires",
+      "summary": "Vox, le parti politique espagnol, a informé ses adhérents par un message de sa direction nationale, rapporté par El País et El Plural le 4 décembre 2026, que des données avaient été extraites sans autorisation d’un fichier interne de coordination territoriale, à la suite d’un incident chez l’un de ses prestataires, qu’il ne nomme pas. Le parti indique que ce fichier contient des informations sur les adhérents susceptibles de révéler leur fonction au sein du parti et d’être utilisées pour des messages frauduleux ; il précisait encore les champs concernés, a notifié l’agence espagnole de protection des données (AEPD), informé les autorités compétentes et porté plainte. Vox n’a pas dit combien d’adhérents sont touchés ; selon Beinsure, des policiers spécialisés en cybercriminalité enquêtent."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:26.569Z",
+  "createdAt": "2026-12-07T05:49:26.569Z",
+  "updatedAt": "2026-12-07T05:49:26.569Z"
+}

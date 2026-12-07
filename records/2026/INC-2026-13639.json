@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-13639",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-25-yamato-holdings",
+    "hash": "196eb7a0b62c53d9ce5cbdf294186b99d5a21441b07abbdd1e857319465c1c6c"
+  },
+  "disclosedOn": "2026-11-25",
+  "occurredOn": "2026-11-13",
+  "confirmedOn": "2026-11-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Yamato Holdings"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49091",
+      "name": "Yamato Holdings"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49092",
+      "name": "Chatplus"
+    }
+  ],
+  "references": [
+    "https://www.yamato-hd.co.jp/important/info_261125_1.html",
+    "https://scan.netsecurity.ne.jp/article/2026/12/07/56980.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Yamato Holdings: customer chat data exposed via its chat provider",
+      "summary": "Yamato Holdings said on 25 November 2026 that Chatplus, the provider of the web chat service it uses for customer inquiries, told it on 17 November that some of the servers behind that service had been accessed by a third party on 13 November. Yamato stopped the same day four chats used for parcel forwarding, pickup at offices, collection of misdelivered parcels and requests in foreign languages, and says that, according to Chatplus, the names, addresses and phone numbers given in the foreign-language chat may have leaked. It says card and password data were not collected through these chats, that its delivery services run normally, and that Chatplus is still investigating with specialists."
+    },
+    "fr": {
+      "title": "Yamato Holdings : données de chat client exposées chez son prestataire",
+      "summary": "Yamato Holdings a annoncé le 25 novembre 2026 que Chatplus, fournisseur du service de chat en ligne qu’il utilise pour les demandes des clients, l’avait informé le 17 novembre que certains serveurs de ce service avaient été visités par un tiers le 13 novembre. Yamato a suspendu le jour même quatre chats servant au réacheminement de colis, au retrait en agence, à la reprise de colis mal livrés et aux demandes en langue étrangère, et indique que, selon Chatplus, les noms, adresses et numéros de téléphone saisis dans le chat en langue étrangère ont pu fuiter. Il précise que ces chats ne recueillaient ni données de carte ni mots de passe, que ses services de livraison fonctionnent normalement et que Chatplus poursuit son enquête avec des spécialistes."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:24.983Z",
+  "createdAt": "2026-12-07T05:49:24.984Z",
+  "updatedAt": "2026-12-07T05:49:24.984Z"
+}

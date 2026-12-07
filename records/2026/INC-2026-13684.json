@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13684",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:nycers",
+    "hash": "593cc8a654faf7102cd6b21e232f0f60004bf655cb5ca57d72eb215abf6d7cb0"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "nycers.org"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49150",
+      "name": "nycers.org"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|Nycers.org"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "nycers.org ransomware attack (Inc Ransom, 2026)",
+      "summary": "nycers.org was named on the Inc Ransom data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre nycers.org (Inc Ransom, 2026)",
+      "summary": "nycers.org a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-07T05:50:04.837Z",
+  "updatedAt": "2026-12-07T05:50:04.837Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13685",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:shipmonk",
+    "hash": "9145502b86de6eca64f29b62c1b67c702713a2826ae193a8314b76d284dc4d5d"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "ShipMonk"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49151",
+      "name": "ShipMonk"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|ShipMonk"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "ShipMonk ransomware attack (Emperador, 2026)",
+      "summary": "ShipMonk was named on the Emperador data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ShipMonk (Emperador, 2026)",
+      "summary": "ShipMonk a été désigné sur le site de fuite (extorsion) du groupe Emperador le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-07T05:50:04.919Z",
+  "updatedAt": "2026-12-07T05:50:04.919Z"
+}

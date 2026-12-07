@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13648",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-05-kontist",
+    "hash": "84b4486ad04b4cf06543af72dce629edeb5f3439b29060a3023b13fdc50c64a3"
+  },
+  "disclosedOn": "2026-12-05",
+  "confirmedOn": "2026-12-05",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Kontist"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49113",
+      "name": "Kontist"
+    }
+  ],
+  "references": [
+    "https://kontist.com/product/statement-zum-aktuellen-kontist-vorfall/",
+    "https://borncity.com/blog/2026/12/05/cybervorfall-bei-kontist-app-und-online-banking/",
+    "https://coinzeitung.com/kontist-nimmt-plattform-vom-netz/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kontist takes its banking app offline after an incident",
+      "summary": "Kontist, a Berlin fintech that offers business accounts to freelancers and small firms through its partner bank Solaris, took its platform offline as a precaution after an incident affecting some of its systems, leaving its app and online banking unavailable; customers reported failing transfers from 3 December and no login from 4 December 2026, and Born's Tech and Windows World reported the outage on 5 December. In a statement updated on 6 December Kontist says it is analysing the incident with outside experts, has informed the competent authorities, has found no sign of fraudulent transfers so far and will inform affected people where required, and gives no timetable for restoring service; card payments up to 500 euros a day, incoming transfers and direct debits still work. Coinzeitung reports a customer email saying unauthorised parties accessed customer data; Kontist's public statement names no data and no cause."
+    },
+    "fr": {
+      "title": "Kontist met son application bancaire hors ligne après un incident",
+      "summary": "Kontist, fintech berlinoise qui propose des comptes professionnels aux indépendants et aux petites entreprises par l’intermédiaire de sa banque partenaire Solaris, a mis sa plateforme hors ligne par précaution après un incident touchant certains de ses systèmes, rendant son application et sa banque en ligne indisponibles ; des clients ont signalé des virements bloqués dès le 3 décembre et l’impossibilité de se connecter dès le 4 décembre 2026, et le blog Born’s Tech and Windows World a fait état de la panne le 5 décembre. Dans une déclaration mise à jour le 6 décembre, Kontist indique analyser l’incident avec des experts externes, avoir informé les autorités compétentes, n’avoir à ce stade aucun indice de virements frauduleux et informer les personnes concernées si nécessaire, sans donner de calendrier de rétablissement ; les paiements par carte jusqu’à 500 euros par jour, les virements entrants et les prélèvements fonctionnent toujours. Coinzeitung rapporte un courriel aux clients évoquant un accès non autorisé à des données clients ; la déclaration publique de Kontist ne mentionne ni données ni cause."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:26.660Z",
+  "createdAt": "2026-12-07T05:49:26.660Z",
+  "updatedAt": "2026-12-07T05:49:26.660Z"
+}

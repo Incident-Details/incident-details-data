@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-13656",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-06-transnet-soc",
+    "hash": "8e2d362482704fbe7b7db9e8d90a10fe46d06a1e1ae0ba944d35dbf3ddd2c692"
+  },
+  "disclosedOn": "2026-12-06",
+  "confirmedOn": "2026-12-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "harm": {
+    "data": "none",
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Transnet SOC"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00782",
+      "name": "Transnet SOC"
+    }
+  ],
+  "references": [
+    "https://www.sowetan.co.za/news/2026-12-06-transnet-port-terminals-hit-by-cybersecurity-incident/",
+    "https://cyprus-mail.com/2026/12/06/south-africas-transnet-declares-force-majeure-after-cybersecurity-incident",
+    "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html",
+    "https://www.insider.gr/epiheiriseis/435663/n-afriki-i-kratiki-etaireia-logistics-kiryxe-katastasi-anoteras-bias-logo"
+  ],
+  "texts": {
+    "en": {
+      "title": "Transnet declares force majeure at its container terminals",
+      "summary": "Transnet Port Terminals, the port-terminal division of South Africa's state-owned Transnet, declared force majeure on 6 December 2026 after detecting malicious software on one of its operating systems on 4 December, according to its statement reported by Reuters. The company said it isolated a terminal operating system as a precaution, which disrupted operations at all five of its container terminals in the country, while the independently run Durban Gateway Terminal was not affected. Transnet said the threat was contained, that early detection prevented any compromise of company data according to its latest assessment, and that recovery had begun with external specialists, refrigerated containers first and manual continuity measures in place; it has not described the malware or named an attacker."
+    },
+    "fr": {
+      "title": "Transnet déclare la force majeure sur ses terminaux à conteneurs",
+      "summary": "Transnet Port Terminals, la division des terminaux portuaires de l’entreprise publique sud-africaine Transnet, a déclaré la force majeure le 6 décembre 2026 après avoir détecté le 4 décembre un logiciel malveillant sur l’un de ses systèmes d’exploitation, selon son communiqué relayé par Reuters. L’entreprise indique avoir isolé par précaution un système d’exploitation de terminal, ce qui a perturbé l’activité de ses cinq terminaux à conteneurs du pays, tandis que le Durban Gateway Terminal, exploité de façon indépendante, n’a pas été touché. Transnet affirme que la menace est contenue, que la détection précoce a empêché toute compromission des données de l’entreprise selon sa dernière évaluation, et que la remise en service a commencé avec des spécialistes externes, en donnant la priorité aux conteneurs frigorifiques et avec des procédures manuelles de continuité ; elle n’a ni décrit le logiciel malveillant ni désigné d’attaquant."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:27.624Z",
+  "createdAt": "2026-12-07T05:49:27.624Z",
+  "updatedAt": "2026-12-07T05:49:27.624Z"
+}

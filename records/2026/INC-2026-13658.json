@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-13658",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-lg-cns",
+    "hash": "1b609a36e2bca8e3e71b042d5a4c6761ca385b16b9ccaa0f896bb25c2b7026e8"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "LG CNS"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49125",
+      "name": "LG CNS"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210017",
+    "https://www.boannews.com/news/articleView.html?idxno=147815",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210019"
+  ],
+  "texts": {
+    "en": {
+      "title": "LG CNS suspends LG affiliates' cloud PCs after a suspected intrusion",
+      "summary": "LG CNS, the IT services company of the LG group, said on 7 December 2026 that it had found signs of a suspected intrusion on 6 December in the cloud PC (VDI) environment it runs for some LG affiliates, as reported by Daily Secu and Boannews. It says it blocked the affected systems at once, temporarily cut affiliate employees' access to their cloud PCs, reported the incident to KISA and other authorities, has found no leak of personal or customer data so far and has restored some systems; it has not named the affiliates concerned, the attack method or an attacker. Daily Secu reports that LG Electronics moved staff off cloud PCs and LG Display blocked outside access after abnormal attempts, while LG CNS says it is still checking whether the incident is linked to the cyberattack that halted LG Energy Solution's production the same day."
+    },
+    "fr": {
+      "title": "LG CNS suspend les PC cloud de filiales de LG après une intrusion suspectée",
+      "summary": "LG CNS, la société de services informatiques du groupe LG, a déclaré le 7 décembre 2026 avoir relevé le 6 décembre des signes d’intrusion suspectée dans l’environnement de PC cloud (VDI) qu’elle exploite pour certaines filiales de LG, comme l’ont rapporté Daily Secu et Boannews. Elle dit avoir aussitôt isolé les systèmes concernés, suspendu temporairement l’accès des employés des filiales à leurs PC cloud, signalé l’incident à la KISA et à d’autres autorités, n’avoir constaté à ce stade aucune fuite de données personnelles ou de clients et avoir rétabli une partie des systèmes ; elle n’a nommé ni les filiales concernées, ni le mode d’attaque, ni un attaquant. Selon Daily Secu, LG Electronics a fait basculer ses employés hors des PC cloud et LG Display a bloqué les accès externes après des tentatives anormales, tandis que LG CNS vérifie encore si l’incident est lié à la cyberattaque qui a arrêté la production de LG Energy Solution le même jour."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:27.889Z",
+  "createdAt": "2026-12-07T05:49:27.890Z",
+  "updatedAt": "2026-12-07T05:49:27.890Z"
+}

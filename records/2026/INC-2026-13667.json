@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13667",
+  "state": "published",
+  "source": {
+    "key": "rl:spirals:kurumeintelligencesystem",
+    "hash": "8bd953636020f7733877d074a33221f4289ae4aa1485fcc4aa2b0e7dd8cbc188"
+  },
+  "disclosedOn": "2026-12-06",
+  "claim": {
+    "claimedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "spirals"
+  ],
+  "victim": {
+    "name": "Kurume Intelligence System"
+  },
+  "actorNames": [
+    "Spirals"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49133",
+      "name": "Kurume Intelligence System"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01451",
+      "name": "Spirals",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "spirals|Kurume Intelligence System"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/spirals"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kurume Intelligence System ransomware attack (Spirals, 2026)",
+      "summary": "Kurume Intelligence System was named on the Spirals data-leak (extortion) site on 6 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Kurume Intelligence System (Spirals, 2026)",
+      "summary": "Kurume Intelligence System a été désigné sur le site de fuite (extorsion) du groupe Spirals le 6 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-06T12:00:00.000Z",
+  "createdAt": "2026-12-07T05:50:03.433Z",
+  "updatedAt": "2026-12-07T05:50:03.433Z"
+}

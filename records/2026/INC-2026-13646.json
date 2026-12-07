@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-13646",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-pipedream",
+    "hash": "7ef333e1edb96bb98533d03b8a2baf6e853345cd202f1fc0cdd984406dcaba73"
+  },
+  "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-12-02",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Pipedream"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49111",
+      "name": "Pipedream"
+    }
+  ],
+  "references": [
+    "https://status.pipedream.com/incidents/b0z0nrj3gdk9",
+    "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+    "https://www.stepsecurity.io/blog/pipedream-security-incident",
+    "https://www.dailysecu.com/news/articleView.html?idxno=209994"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pipedream: stored customer API keys stolen, service taken offline",
+      "summary": "Pipedream, the US integration and workflow platform, said on its status page that an attacker exploited a vulnerability on 2 December 2026 to reach its development environment and a copy of some of its code, then on 3 December used a separate flaw in its workspace invitation system to join a limited number of customer workspaces, take static API keys and make calls to third-party systems in some end users' names. Pipedream says it fixed the flaw, rotated credentials, took the whole service offline on 4 December after renewed attempts, brought in outside forensic experts and asked vendors to revoke the exposed keys; it has not said how many customers or keys are affected, and on 6 December it aimed to restore Connect by 8 December. Perplexity says it spotted malicious use of keys stored on Pipedream and disabled its Pipedream-powered connectors, while its own systems were not compromised; Daily Secu reports that Slack keys of some Perplexity customers were accessed."
+    },
+    "fr": {
+      "title": "Pipedream : des clés d’API de clients volées, le service mis hors ligne",
+      "summary": "Pipedream, plateforme américaine d’intégration et d’automatisation, a indiqué sur sa page d’état qu’un attaquant a exploité une vulnérabilité le 2 décembre 2026 pour accéder à son environnement de développement et à une copie d’une partie de son code, puis le 3 décembre une autre faille de son système d’invitation aux espaces de travail pour rejoindre un nombre limité d’espaces clients, emporter des clés d’API statiques et appeler des systèmes tiers au nom de certains utilisateurs finaux. Pipedream dit avoir corrigé la faille, renouvelé des identifiants, mis tout le service hors ligne le 4 décembre après de nouvelles tentatives, fait appel à des experts en investigation et demandé aux éditeurs de révoquer les clés exposées ; elle n’a pas précisé le nombre de clients ou de clés touchés et visait le 6 décembre un retour de Connect le 8 décembre. Perplexity dit avoir repéré un usage malveillant de clés stockées chez Pipedream et désactivé ses connecteurs Pipedream, ses propres systèmes n’étant pas compromis ; Daily Secu rapporte que des clés Slack de clients de Perplexity ont été consultées."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:26.470Z",
+  "createdAt": "2026-12-07T05:49:26.471Z",
+  "updatedAt": "2026-12-07T05:49:26.471Z"
+}

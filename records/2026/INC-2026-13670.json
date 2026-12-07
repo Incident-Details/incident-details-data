@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13670",
+  "state": "published",
+  "source": {
+    "key": "rl:h4x0r-laab:schmidtandschmidt",
+    "hash": "91950150013363f7dfb7c0add2b46457a65168e7d997c260dc2b776a9e4fb3cf"
+  },
+  "disclosedOn": "2026-12-06",
+  "claim": {
+    "claimedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "h4x0rlaab"
+  ],
+  "victim": {
+    "name": "Schmidt and Schmidt"
+  },
+  "actorNames": [
+    "h4x0r LAaB"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49136",
+      "name": "Schmidt and Schmidt"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01611",
+      "name": "h4x0r LAaB",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "h4x0r laab|Schmidt and Schmidt"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/h4x0r%20laab"
+  ],
+  "texts": {
+    "en": {
+      "title": "Schmidt and Schmidt ransomware attack (h4x0r LAaB, 2026)",
+      "summary": "Schmidt and Schmidt was named on the h4x0r LAaB data-leak (extortion) site on 6 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Schmidt and Schmidt (h4x0r LAaB, 2026)",
+      "summary": "Schmidt and Schmidt a été désigné sur le site de fuite (extorsion) du groupe h4x0r LAaB le 6 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-06T12:00:00.000Z",
+  "createdAt": "2026-12-07T05:50:03.696Z",
+  "updatedAt": "2026-12-07T05:50:03.696Z"
+}

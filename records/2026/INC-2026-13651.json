@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-13651",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-06-educagri",
+    "hash": "c6ba4faade4e482a0b46c081cb961172cf0910d92531d28bb3932c7a5acf722d"
+  },
+  "disclosedOn": "2026-12-06",
+  "claim": {
+    "claimedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 101465
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Educagri"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49118",
+      "name": "Educagri"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/educagri-les-donnees-de-100-000-personnes-en-fuite-apres-une-cyberattaque/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/educagri-les-donnees-de-100-000-personnes-en-fuite-apres-une-cyberattaque/",
+    "https://frenchbreaches.com/alertes/educagri-piratage-fuite-donnees-enseignement-agricole-mxcfv6op4ki3a707k7e"
+  ],
+  "texts": {
+    "en": {
+      "title": "Educagri: file of 101,465 people attributed to the portal released",
+      "summary": "On 6 December 2026 a forum user calling himself Chimera released a file he attributed to Educagri, the portal of French public agricultural education run under the Ministry of Agriculture's directorate for education and research (DGER), claiming about 100,000 people. Cyberattaque.org and FrenchBreaches examined the file: 101,465 records with an identifier, surname, first name, date of birth and postal address, but no email addresses, phone numbers, passwords or bank details; Cyberattaque.org found some 2,559 duplicate entries, so the number of distinct people is lower and uncertain. Neither Educagri, the ministry nor the Institut Agro Dijon, which helps build and host the portal, has commented, and the origin of the file and the date of any intrusion are not established."
+    },
+    "fr": {
+      "title": "Educagri : un fichier de 101 465 personnes attribué au portail publié",
+      "summary": "Le 6 décembre 2026, un utilisateur de forum se faisant appeler Chimera a publié un fichier qu’il attribue à Educagri, le portail de l’enseignement agricole public français placé sous la direction générale de l’enseignement et de la recherche (DGER) du ministère de l’Agriculture, en revendiquant environ 100 000 personnes. Cyberattaque.org et FrenchBreaches ont examiné le fichier : 101 465 enregistrements comportant un identifiant, nom, prénom, date de naissance et adresse postale, sans adresse e-mail, téléphone, mot de passe ni coordonnées bancaires ; Cyberattaque.org relève quelque 2 559 doublons, si bien que le nombre de personnes distinctes est inférieur et incertain. Ni Educagri, ni le ministère, ni l’Institut Agro Dijon, qui contribue à la réalisation et à l’hébergement du portail, ne se sont exprimés, et l’origine du fichier comme la date d’une éventuelle intrusion ne sont pas établies."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:27.089Z",
+  "createdAt": "2026-12-07T05:49:27.089Z",
+  "updatedAt": "2026-12-07T05:49:27.089Z"
+}

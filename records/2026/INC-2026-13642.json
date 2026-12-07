@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13642",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-30-fnguide",
+    "hash": "1b154155e411c0697451f2c6b1c0e16f6a4d361ba7a9a24d3ff49db4ec76e516"
+  },
+  "disclosedOn": "2026-11-30",
+  "confirmedOn": "2026-11-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "FnGuide"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49107",
+      "name": "FnGuide"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210008"
+  ],
+  "texts": {
+    "en": {
+      "title": "FnGuide: customers' phone numbers leak from four financial data services",
+      "summary": "FnGuide, a South Korean provider of financial data and analyst reports, said in a notice on its customer support page on 30 November 2026 that it had found abnormal outside access to some of its web services on 29 November, and later told customers by text message that mobile phone numbers collected through use of its WiseReport, Retamin, QuantiWise and FnSpace services or through customer enquiries had leaked, and no other personal data, as reported by Daily Secu on 6 December. The company says it took emergency measures, patched the vulnerabilities it identified, keeps the services running and is investigating with outside security firms and the authorities; it has not said how many people are affected or how the intruder got in. It advises customers to change reused passwords and to beware of phishing messages and calls in its name."
+    },
+    "fr": {
+      "title": "FnGuide : fuite de numéros de clients de quatre services financiers",
+      "summary": "FnGuide, fournisseur sud-coréen de données financières et de rapports d’analystes, a indiqué dans un avis publié sur sa page d’assistance le 30 novembre 2026 avoir constaté le 29 novembre un accès externe anormal à certains de ses services web, puis a informé ses clients par SMS que des numéros de téléphone mobile recueillis via ses services WiseReport, Retamin, QuantiWise et FnSpace ou lors de demandes de clients avaient fuité, à l’exclusion de toute autre donnée personnelle, comme l’a rapporté Daily Secu le 6 décembre. L’entreprise dit avoir pris des mesures d’urgence, corrigé les vulnérabilités identifiées, maintenir ses services en fonctionnement et enquêter avec des sociétés de sécurité externes et les autorités ; elle n’a précisé ni le nombre de personnes touchées ni le mode d’intrusion. Elle conseille de changer les mots de passe réutilisés et de se méfier des messages et appels frauduleux en son nom."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:26.148Z",
+  "createdAt": "2026-12-07T05:49:26.149Z",
+  "updatedAt": "2026-12-07T05:49:26.149Z"
+}

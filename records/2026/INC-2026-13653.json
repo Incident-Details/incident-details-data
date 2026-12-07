@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-13653",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-06-ma-cave-a-vin",
+    "hash": "9f437960c9a3c7d8cb262b6a333230aa9329500cc17f1d66ac16fae626ff4d5d"
+  },
+  "disclosedOn": "2026-12-06",
+  "claim": {
+    "claimedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 88047
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Ma Cave à Vin"
+  },
+  "actorNames": [
+    "4me1"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49121",
+      "name": "Ma Cave à Vin"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01592",
+      "name": "4me1",
+      "basis": "self-claimed",
+      "source": "https://frenchbreaches.com/alertes/ma-cave-a-vin-piratage-fuite-donnees-clients-mxcejjl7cyys00d1715"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/ma-cave-a-vin-les-donnees-et-les-achats-de-88-000-clients-exposes-dans-une-fuite-de-donnees/",
+    "https://frenchbreaches.com/alertes/ma-cave-a-vin-piratage-fuite-donnees-clients-mxcejjl7cyys00d1715"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ma Cave à Vin: customer file of 88,000 records released",
+      "summary": "On 6 December 2026 a forum user calling himself 4me1 claimed to have compromised the website of Ma Cave à Vin, a Lyon company founded in 2004 that sells and installs wine cellars for individuals and professionals, and posted what he presented as 91,695 rows of its data. Cyberattaque.org analysed the file and counted 88,047 main customer records plus 3,646 linked contacts, with 82,956 distinct email addresses, names, phone numbers, postal addresses, company names and VAT numbers, professions, order counts and cumulative purchase amounts for sign-ups from 2008 to April 2025; it found no passwords, card numbers or IBANs. The company has not commented, and how the file was obtained is not established."
+    },
+    "fr": {
+      "title": "Ma Cave à Vin : un fichier de 88 000 fiches clients publié",
+      "summary": "Le 6 décembre 2026, un utilisateur de forum se faisant appeler 4me1 a affirmé avoir compromis le site de Ma Cave à Vin, entreprise lyonnaise fondée en 2004 qui vend et installe des caves à vin pour particuliers et professionnels, et publié ce qu’il présente comme 91 695 lignes de ses données. Cyberattaque.org a analysé le fichier et compté 88 047 fiches clients principales et 3 646 contacts liés, avec 82 956 adresses e-mail distinctes, noms, téléphones, adresses postales, raisons sociales et numéros de TVA, professions, nombres de commandes et montants d’achats cumulés pour des inscriptions de 2008 à avril 2025 ; il n’y a trouvé ni mot de passe, ni numéro de carte, ni IBAN. L’entreprise ne s’est pas exprimée et l’origine du fichier n’est pas établie."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:27.342Z",
+  "createdAt": "2026-12-07T05:49:27.343Z",
+  "updatedAt": "2026-12-07T05:49:27.343Z"
+}

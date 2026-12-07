@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-13644",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-03-highlands-school-district",
+    "hash": "54f2203c8a7c2be5254762473cc4d7308ee1a393ec9275ae36f011f1ac1112bf"
+  },
+  "disclosedOn": "2026-12-03",
+  "classification": {
+    "confidence": "reported",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Highlands School District"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49109",
+      "name": "Highlands School District"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/highlands-school-district-pennsylvania-cyber-incident-closures/?utm_source=rss",
+    "https://www.wpxi.com/news/local/highlands-school-district-closed-friday-because-complex-technology-issues/TDQGGJH2SNGS7LBDT2DHLOTTUM/",
+    "https://www.wpxi.com/news/local/highlands-school-district-closes-schools-another-day-following-computer-service-disruption/K66H3K3Y55GIRC5LV3LZKTMJVU/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Highlands School District shuts schools after IT systems go down",
+      "summary": "Highlands School District, north-east of Pittsburgh in Pennsylvania, closed its schools on 4 December 2026 over what it called a complex technology issue, a spokesperson telling WPXI it had lost access to the internet and its software systems. On 6 December the district said it had taken some computer systems offline, kept schools closed on 7 December, cancelled after-school activities for the week and brought in outside consultants experienced with similar incidents; it said it would notify people if personal information was accessed or taken without authorisation. The district has not called it a cyberattack, named a cause or said whether data was taken."
+    },
+    "fr": {
+      "title": "Highlands School District ferme ses écoles après une panne informatique",
+      "summary": "Le district scolaire de Highlands, au nord-est de Pittsburgh en Pennsylvanie, a fermé ses écoles le 4 décembre 2026 en raison de ce qu’il a qualifié de problème technique complexe, un porte-parole indiquant à WPXI que le district n’avait plus accès à internet ni à ses logiciels. Le 6 décembre, le district a indiqué avoir mis certains systèmes informatiques hors ligne, a maintenu les écoles fermées le 7 décembre, annulé les activités périscolaires de la semaine et fait appel à des consultants externes habitués à ce type d’incident ; il a précisé qu’il informerait les personnes concernées si des données personnelles avaient été consultées ou prises sans autorisation. Le district n’a pas parlé de cyberattaque, n’a nommé aucune cause et n’a pas dit si des données avaient été dérobées."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:26.308Z",
+  "createdAt": "2026-12-07T05:49:26.308Z",
+  "updatedAt": "2026-12-07T05:49:26.308Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13663",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:sunlandrvresorts",
+    "hash": "04b5575e8a9a82c0716db3b3fec9607d817f6cd0ae8e8705251d4410d7bc60c0"
+  },
+  "disclosedOn": "2026-12-06",
+  "claim": {
+    "claimedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Sunland RV Resorts"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49129",
+      "name": "Sunland RV Resorts"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Sunland RV Resorts"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sunland RV Resorts ransomware attack (Qilin, 2026)",
+      "summary": "Sunland RV Resorts was named on the Qilin data-leak (extortion) site on 6 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Sunland RV Resorts (Qilin, 2026)",
+      "summary": "Sunland RV Resorts a été désigné sur le site de fuite (extorsion) du groupe Qilin le 6 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-06T12:00:00.000Z",
+  "createdAt": "2026-12-07T05:50:03.109Z",
+  "updatedAt": "2026-12-07T05:50:03.109Z"
+}

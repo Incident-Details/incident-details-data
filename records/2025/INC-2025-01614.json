@@ -5,6 +5,7 @@
     "key": "cb:pornhub-2025-12-16-blf",
     "hash": "53c1ba5c0e6d239cee264bef46724c5b311496045250671eb587e845f8c93e33"
   },
+  "eventKey": "chain:id-2026-12-04-mixpanel",
   "disclosedOn": "2025-12-16",
   "classification": {
     "confidence": "confirmed",
@@ -40,6 +41,13 @@
       "ref": "ORG-03665",
       "name": "Mixpanel",
       "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13616",
+      "createdAt": "2026-12-07T05:50:08.690Z"
     }
   ],
   "crosswalk": {

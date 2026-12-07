@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-13659",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-lg-energy-solution",
+    "hash": "95714d1f6024ecb7d2645f85abd4aeb9455fc2ce246e7c9bdf67e26ae7843bbe"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "KR",
+    "US",
+    "CA",
+    "PL",
+    "CN",
+    "ID"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "LG Energy Solution"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-22132",
+      "name": "LG Energy Solution"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210018",
+    "https://www.boannews.com/news/articleView.html?idxno=147814",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210019",
+    "https://www.rte.ie/news/world/2026/1207/1601908-korea-cyber-attack/",
+    "https://www.derstandard.at/story/3000000352905/lg-stoppt-wegen-cyberangriff-weltweite-batterieproduktion?ref=rss",
+    "https://www.svt.se/nyheter/utrikes/batterijatte-stoppar-produktion-efter-cyberattack"
+  ],
+  "texts": {
+    "en": {
+      "title": "LG Energy Solution halts battery production worldwide after a cyberattack",
+      "summary": "LG Energy Solution, the South Korean battery maker, told the Korea Exchange on 7 December 2026 that it had detected an external cyberattack in the early hours of 6 December and had taken its network systems offline around the world about two and a half hours later, suspending production at all its plants, including Ochang 1 and 2 in Korea and its sites in the United States, Canada, Poland, China and Indonesia, according to Daily Secu, Boannews and AFP. The company says it reported the attack to the authorities, including KISA, judges a personal-data leak unlikely given how quickly it cut the network, is deploying a remedy and will restart plants in stages, with no date set as of 7 December; it has not named an attacker or said whether data was encrypted or taken, and press reports that it may be ransomware are unconfirmed. Daily Secu also reports a separate earlier intrusion, on 27 November, that exposed employee contact details; no link between the two has been established, nor with the suspected intrusion LG CNS found the same day in cloud PCs used by LG affiliates."
+    },
+    "fr": {
+      "title": "LG Energy Solution arrête sa production mondiale après une cyberattaque",
+      "summary": "LG Energy Solution, fabricant sud-coréen de batteries, a indiqué à la Bourse de Corée le 7 décembre 2026 avoir détecté une cyberattaque externe aux premières heures du 6 décembre et avoir coupé ses systèmes réseau dans le monde entier environ deux heures et demie plus tard, suspendant la production de toutes ses usines, dont Ochang 1 et 2 en Corée et ses sites aux États-Unis, au Canada, en Pologne, en Chine et en Indonésie, selon Daily Secu, Boannews et l’AFP. L’entreprise dit avoir signalé l’attaque aux autorités, dont la KISA, juge une fuite de données personnelles peu probable vu la rapidité de la coupure, déploie une solution et redémarrera les usines par étapes, sans date fixée au 7 décembre ; elle n’a nommé aucun attaquant ni dit si des données ont été chiffrées ou emportées, et la piste d’un rançongiciel évoquée par la presse n’est pas confirmée. Daily Secu signale aussi une intrusion antérieure distincte, le 27 novembre, qui a exposé les coordonnées d’employés ; aucun lien n’est établi entre les deux, ni avec l’intrusion suspectée découverte le même jour par LG CNS dans les PC cloud de filiales de LG."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:27.991Z",
+  "createdAt": "2026-12-07T05:49:27.992Z",
+  "updatedAt": "2026-12-07T05:49:27.992Z"
+}

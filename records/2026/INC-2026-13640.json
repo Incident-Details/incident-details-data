@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-13640",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-26-wehunt",
+    "hash": "41e2ee01fa02547664391a92118ce7fead9e7c6c471631c670bdb941e36c15eb"
+  },
+  "disclosedOn": "2026-11-26",
+  "confirmedOn": "2026-11-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "SE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "WeHunt"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49093",
+      "name": "WeHunt"
+    }
+  ],
+  "references": [
+    "https://tv4.se/artikel/7xNk61rVdS05bOcnJQD1Ag/jaktapp-hackad-vapenlicenser-laeckta-mycket-allvarligt",
+    "https://frenchbreaches.com/alertes/wehunt-cyberattaque-fuite-donnees-chasseurs-mxbt32ubfy0twauslp"
+  ],
+  "texts": {
+    "en": {
+      "title": "WeHunt: hunters' ID numbers and firearm licences downloaded",
+      "summary": "WeHunt, the Swedish hunting and mapping app owned by Natlink, told TV4 on 26 November 2026 that a security flaw, found and fixed on 23 November, let users reach material shared by other hunting teams, and that profile pictures, contact details, Swedish personal identity numbers and firearm licences may have been taken; it put the users possibly concerned at about 70,000 (FrenchBreaches cites a first assessment of 71,400), mostly through documents and pictures shared within teams. According to FrenchBreaches, investigators date the start of unauthorised automated downloads to around 4 November, and WeHunt identified 271 users who may have shared documents containing weapon permits. WeHunt says it has reported the access to the police, is working with outside specialists, is still checking which files were downloaded and whether they spread, and has apologised to users."
+    },
+    "fr": {
+      "title": "WeHunt : numéros d’identité et permis d’armes de chasseurs téléchargés",
+      "summary": "WeHunt, application suédoise de chasse et de cartographie détenue par Natlink, a indiqué à TV4 le 26 novembre 2026 qu’une faille de sécurité, découverte et corrigée le 23 novembre, permettait à des utilisateurs d’accéder aux contenus partagés par d’autres équipes de chasse, et que photos de profil, coordonnées, numéros d’identité personnels suédois et permis d’armes ont pu être dérobés ; elle estime à environ 70 000 le nombre d’utilisateurs possiblement concernés (FrenchBreaches cite une première évaluation de 71 400), surtout par des documents et images partagés au sein des équipes. Selon FrenchBreaches, les enquêteurs font remonter le début de téléchargements automatisés non autorisés au 4 novembre environ, et WeHunt a identifié 271 utilisateurs ayant pu partager des documents contenant des autorisations de détention d’armes. WeHunt dit avoir porté plainte, travailler avec des spécialistes externes, vérifier encore quels fichiers ont été téléchargés et s’ils ont circulé, et a présenté ses excuses."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:25.070Z",
+  "createdAt": "2026-12-07T05:49:25.070Z",
+  "updatedAt": "2026-12-07T05:49:25.070Z"
+}

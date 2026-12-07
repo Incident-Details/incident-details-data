@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13679",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:ackroydlegal",
+    "hash": "413c94c970644b888365d26a5aff02a7524b81629a5cef87c36c003b9e77d1d8"
+  },
+  "disclosedOn": "2026-12-06",
+  "claim": {
+    "claimedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "Ackroyd Legal LLP"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49145",
+      "name": "Ackroyd Legal LLP"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|Ackroyd Legal LLP"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ackroyd Legal LLP ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "Ackroyd Legal LLP was named on the 2027 Dataleaks data-leak (extortion) site on 6 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Ackroyd Legal LLP (2027 Dataleaks, 2026)",
+      "summary": "Ackroyd Legal LLP a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 6 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-06T12:00:00.000Z",
+  "createdAt": "2026-12-07T05:50:04.431Z",
+  "updatedAt": "2026-12-07T05:50:04.431Z"
+}

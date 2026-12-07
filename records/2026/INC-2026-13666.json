@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13666",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:spineinstituteofcentralflorida",
+    "hash": "2e494808923522066bd02e2112520ffd8e545fe8763cfe63871dbd80a2245907"
+  },
+  "disclosedOn": "2026-12-06",
+  "claim": {
+    "claimedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Spine Institute of Central Florida"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49132",
+      "name": "Spine Institute of Central Florida"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Spine Institute of Central Florida"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Spine Institute of Central Florida ransomware attack (Qilin, 2026)",
+      "summary": "Spine Institute of Central Florida was named on the Qilin data-leak (extortion) site on 6 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Spine Institute of Central Florida (Qilin, 2026)",
+      "summary": "Spine Institute of Central Florida a été désigné sur le site de fuite (extorsion) du groupe Qilin le 6 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-06T12:00:00.000Z",
+  "createdAt": "2026-12-07T05:50:03.355Z",
+  "updatedAt": "2026-12-07T05:50:03.355Z"
+}

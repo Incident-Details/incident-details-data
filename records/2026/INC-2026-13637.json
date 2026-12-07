@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-13637",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-19-archipel-habitat",
+    "hash": "37707d747504cda168ab6d6c429038b6e24c4935e26afb694eb1ec086a9de192"
+  },
+  "eventKey": "chain:id-2026-10-09-maileva",
+  "disclosedOn": "2026-11-19",
+  "confirmedOn": "2026-11-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "peopleAffected": 19
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Archipel Habitat"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49088",
+      "name": "Archipel Habitat"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48298",
+      "name": "Maileva"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-12881",
+      "source": "https://www.archipel-habitat.fr/mieux-nous-connaitre/actualites/cyberattaque-maileva",
+      "createdAt": "2026-12-07T05:49:24.716Z"
+    }
+  ],
+  "references": [
+    "https://www.archipel-habitat.fr/mieux-nous-connaitre/actualites/cyberattaque-maileva",
+    "https://frenchbreaches.com/alertes/archipel-habitat-fuite-donnees-cyberattaque-maileva-mxbstslt357own4apuy"
+  ],
+  "texts": {
+    "en": {
+      "title": "Archipel Habitat: tenant and staff details exposed via Maileva",
+      "summary": "Archipel Habitat, the public social-housing office of Rennes Métropole, said in a notice on its website, dated 19 November 2026 by FrenchBreaches, that the September 2026 cyberattack on Maileva, the La Poste group's mailing provider, compromised the contact details of 19 of its tenants as well as the names and contact details of several of its employees. The landlord says the breach was outside its control, that it is writing to each tenant concerned, and warns tenants to check any call from someone claiming to be an Archipel Habitat employee by ringing their agency or head office. It has not said how many employees are concerned."
+    },
+    "fr": {
+      "title": "Archipel Habitat : coordonnées de locataires et de salariés exposées via Maileva",
+      "summary": "Archipel Habitat, office public de l’habitat de Rennes Métropole, a indiqué dans un avis publié sur son site, daté du 19 novembre 2026 par FrenchBreaches, que la cyberattaque subie en septembre 2026 par Maileva, le prestataire d’envoi de courrier du groupe La Poste, a compromis les coordonnées de 19 de ses locataires ainsi que les noms et coordonnées de plusieurs de ses salariés. Le bailleur affirme que cette faille échappe à son contrôle, qu’il écrit individuellement à chaque locataire concerné, et invite les locataires à vérifier tout appel d’une personne se présentant comme salariée d’Archipel Habitat en contactant leur agence ou le siège. Il n’a pas précisé le nombre de salariés concernés."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:24.692Z",
+  "createdAt": "2026-12-07T05:49:24.693Z",
+  "updatedAt": "2026-12-07T05:49:24.693Z"
+}

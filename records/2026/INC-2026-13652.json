@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-13652",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-06-ichange",
+    "hash": "79f9ce035e52f2b02b0beacd41947b5d6e4ed5e7ebe4140e25af52a772732114"
+  },
+  "disclosedOn": "2026-12-06",
+  "confirmedOn": "2026-12-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "iChange"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49119",
+      "name": "iChange"
+    }
+  ],
+  "references": [
+    "https://www.asiaone.com/money/multi-currency-mobile-wallet-ichange-hit-cyber-breach-card-services-remain-down"
+  ],
+  "texts": {
+    "en": {
+      "title": "iChange shuts payment services after unauthorised server access",
+      "summary": "Singapore-listed Intraco told the Singapore Exchange on 6 December 2026 that its subsidiary iChange, a multi-currency wallet and payments firm licensed by the Monetary Authority of Singapore, was alerted on 4 December by its infrastructure provider to unauthorised access to servers supporting its business, and temporarily shut down card use, remittances and wallet access as a precaution. iChange says it has identified unauthorised access to certain database environments but not yet whether customer information was accessed, that it does not store full card numbers, security codes or PINs, and that customer funds sit in safeguarded accounts at a licensed bank. The app, wallets and remittances were restored by 6 December while card services remained down; MAS has been informed and an independent forensic firm is being appointed."
+    },
+    "fr": {
+      "title": "iChange coupe ses services de paiement après un accès non autorisé",
+      "summary": "Intraco, société cotée à Singapour, a indiqué à la Bourse de Singapour le 6 décembre 2026 que sa filiale iChange, portefeuille multidevise et prestataire de paiement agréé par l’Autorité monétaire de Singapour (MAS), avait été alertée le 4 décembre par son fournisseur d’infrastructure d’un accès non autorisé aux serveurs qui soutiennent son activité, et avait suspendu par précaution l’usage des cartes, les transferts et l’accès aux portefeuilles. iChange dit avoir constaté un accès non autorisé à certains environnements de bases de données, sans savoir encore si des informations de clients ont été consultées, ne pas conserver les numéros complets de carte, codes de sécurité ni codes PIN, et détenir les fonds des clients sur des comptes protégés dans une banque agréée. L’application, les portefeuilles et les transferts étaient rétablis le 6 décembre, mais pas les services de carte ; la MAS a été informée et un cabinet indépendant d’investigation est en cours de désignation."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:27.174Z",
+  "createdAt": "2026-12-07T05:49:27.174Z",
+  "updatedAt": "2026-12-07T05:49:27.174Z"
+}

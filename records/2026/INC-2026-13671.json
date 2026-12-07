@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13671",
+  "state": "published",
+  "source": {
+    "key": "rl:h4x0r-laab:superyachtscrew",
+    "hash": "a3bac7c883dcb97909ded1587cc163bc9b1ce133f3fc174b34524fdf73f16375"
+  },
+  "disclosedOn": "2026-12-06",
+  "claim": {
+    "claimedOn": "2026-12-06"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "h4x0rlaab"
+  ],
+  "victim": {
+    "name": "SUPERYACHTSCREW"
+  },
+  "actorNames": [
+    "h4x0r LAaB"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49137",
+      "name": "SUPERYACHTSCREW"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01611",
+      "name": "h4x0r LAaB",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "h4x0r laab|SUPERYACHTSCREW (MarineMax / Northrop and Johnson)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/h4x0r%20laab"
+  ],
+  "texts": {
+    "en": {
+      "title": "SUPERYACHTSCREW ransomware attack (h4x0r LAaB, 2026)",
+      "summary": "SUPERYACHTSCREW was named on the h4x0r LAaB data-leak (extortion) site on 6 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre SUPERYACHTSCREW (h4x0r LAaB, 2026)",
+      "summary": "SUPERYACHTSCREW a été désigné sur le site de fuite (extorsion) du groupe h4x0r LAaB le 6 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-06T12:00:00.000Z",
+  "createdAt": "2026-12-07T05:50:03.778Z",
+  "updatedAt": "2026-12-07T05:50:03.778Z"
+}

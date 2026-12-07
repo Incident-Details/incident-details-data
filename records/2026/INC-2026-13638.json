@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13638",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-24-mjs-m-a-partners",
+    "hash": "9b5de496482390c398b226db98ce321686fdfd765897facafad076d9e69857bc"
+  },
+  "disclosedOn": "2026-11-24",
+  "confirmedOn": "2026-11-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "MJS M&A Partners"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49089",
+      "name": "MJS M&A Partners"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/07/56983.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "MJS M&A Partners: intruder plants admin settings on its firewall",
+      "summary": "MJS M&A Partners, the M&A advisory subsidiary of Japanese software firm Miroku Jyoho Service (MJS), said on 24 November 2026 that an employee had found on 6 November suspicious settings, including administrator accounts, apparently created by a third party on its firewall, and that some credentials of its officers and staff were confirmed stolen. The company says it cut the access route, disabled the settings and reset all staff credentials; it has found no successful login to its file server or confirmed exfiltration, but because some logs are missing it cannot rule out a leak of client M&A documents and of personal data of staff at clients and partners, which could concern several thousand companies, as reported by ScanNetSecurity. A forensic investigation with outside specialists is under way."
+    },
+    "fr": {
+      "title": "MJS M&A Partners : un intrus crée des comptes admin sur son pare-feu",
+      "summary": "MJS M&A Partners, filiale de conseil en fusions-acquisitions de l’éditeur japonais Miroku Jyoho Service (MJS), a annoncé le 24 novembre 2026 qu’un employé avait découvert le 6 novembre sur son pare-feu des réglages suspects, dont des comptes administrateur, apparemment créés par un tiers, et que des identifiants de dirigeants et d’employés avaient bien été dérobés. L’entreprise dit avoir coupé la voie d’accès, désactivé ces réglages et renouvelé les identifiants de tout le personnel ; elle n’a trouvé ni connexion réussie à son serveur de fichiers ni exfiltration avérée, mais, des journaux manquant sur une période, elle ne peut exclure une fuite de documents de fusions-acquisitions de clients et de données personnelles de salariés de clients et partenaires, ce qui pourrait concerner plusieurs milliers d’entreprises, selon ScanNetSecurity. Une investigation numérique est en cours avec des spécialistes externes."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:24.811Z",
+  "createdAt": "2026-12-07T05:49:24.811Z",
+  "updatedAt": "2026-12-07T05:49:24.811Z"
+}

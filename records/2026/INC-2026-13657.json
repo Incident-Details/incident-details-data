@@ -1,0 +1,78 @@
+{
+  "id": "INC-2026-13657",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-couleur-tropiques",
+    "hash": "2bab03c0c44ea11985ef1b0d7c75d0b542d08a49a7249e8fa7ebd3b4f386d5ad"
+  },
+  "eventKey": "chain:id-2026-11-23-arobases",
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Couleur Tropiques"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49124",
+      "name": "Couleur Tropiques"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://frenchbreaches.com/alertes/couleur-tropiques-piratage-arobases-fuite-donnees-clients-mxciu2valuzv0tqscf"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48365",
+      "name": "Arobases"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-12917",
+      "source": "https://frenchbreaches.com/alertes/couleur-tropiques-piratage-arobases-fuite-donnees-clients-mxciu2valuzv0tqscf",
+      "createdAt": "2026-12-07T05:49:27.806Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/couleur-tropiques-piratage-arobases-fuite-donnees-clients-mxciu2valuzv0tqscf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Couleur Tropiques: shop's customer data released in Arobases leaks",
+      "summary": "On 7 December 2026 a forum user calling himself Chimera published 634 MB of data he attributed to Couleur Tropiques, a French online retailer of Hawaiian shirts and tropical clothing, claiming about 4.1 million rows including some 38,700 email addresses, 33,000 invoices and 20,000 user accounts. FrenchBreaches, which reported it the same day, counts the shop among the casualties of the breach of the Lyon web agency Arobases, which has acknowledged that some databases offered for sale come from one of its backup servers accessed between 29 October and 1 November; the published extracts include names, contact details, dates of birth, account identifiers, possibly hashed passwords, orders, invoices and parcel tracking, with orders dating from October 2026. The shop has not commented publicly, and FrenchBreaches notes the scope and the link to the backups are still to be confirmed."
+    },
+    "fr": {
+      "title": "Couleur Tropiques : données clients publiées dans les fuites Arobases",
+      "summary": "Le 7 décembre 2026, un utilisateur de forum se faisant appeler Chimera a publié 634 Mo de données qu’il attribue à Couleur Tropiques, boutique française en ligne de chemises hawaïennes et de prêt-à-porter tropical, en revendiquant environ 4,1 millions de lignes dont quelque 38 700 adresses e-mail, 33 000 factures et 20 000 comptes utilisateurs. FrenchBreaches, qui l’a rapporté le jour même, range la boutique parmi les victimes du piratage de l’agence web lyonnaise Arobases, qui a reconnu que certaines bases mises en vente proviennent d’un de ses serveurs de sauvegarde visité entre le 29 octobre et le 1er novembre ; les extraits publiés contiennent noms, coordonnées, dates de naissance, identifiants de compte, mots de passe vraisemblablement hachés, commandes, factures et suivi de colis, avec des commandes d’octobre 2026. La boutique ne s’est pas exprimée publiquement et FrenchBreaches indique que le périmètre et le lien avec les sauvegardes restent à confirmer."
+    }
+  },
+  "publishedAt": "2026-12-07T05:49:27.800Z",
+  "createdAt": "2026-12-07T05:49:27.800Z",
+  "updatedAt": "2026-12-07T05:49:27.800Z"
+}
