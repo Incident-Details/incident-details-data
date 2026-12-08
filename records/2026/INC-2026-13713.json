@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13713",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:dave",
+    "hash": "a9825528f0d1b5e1379d4909d57d48c26be95f11b425677559be718ccb136ff0"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Dave"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00650",
+      "name": "Dave"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Dave"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dave ransomware attack (n0n, 2026)",
+      "summary": "Dave was named on the n0n data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Dave (n0n, 2026)",
+      "summary": "Dave a été désigné sur le site de fuite (extorsion) du groupe n0n le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:36.883Z",
+  "updatedAt": "2026-12-08T05:55:36.883Z"
+}

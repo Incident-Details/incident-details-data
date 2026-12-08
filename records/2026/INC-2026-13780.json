@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13780",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:skynetitalia",
+    "hash": "5c3f3a016b3a3f00052c4d6dd1bf2010923d0796c6f7500d3021f7b3a0042ba1"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "SkyNet Italia"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49243",
+      "name": "SkyNet Italia"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|SkyNet Italia"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "SkyNet Italia ransomware attack (Emperador, 2026)",
+      "summary": "SkyNet Italia was named on the Emperador data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre SkyNet Italia (Emperador, 2026)",
+      "summary": "SkyNet Italia a été désigné sur le site de fuite (extorsion) du groupe Emperador le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:43.908Z",
+  "updatedAt": "2026-12-08T05:55:43.908Z"
+}

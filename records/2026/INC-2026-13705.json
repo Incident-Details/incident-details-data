@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13705",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-lf-corp",
+    "hash": "16fe3bb29d5773ae15738abe7a0d462ba67a521b130a8c95356bbeed559e9ffa"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "LF Corp"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49173",
+      "name": "LF Corp"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210040",
+    "https://www.boannews.com/news/articleView.html?idxno=147825"
+  ],
+  "texts": {
+    "en": {
+      "title": "LF Mall: intruder takes customer IDs, encrypted passwords and phone numbers",
+      "summary": "LF Mall, the fashion and lifestyle online shop of South Korea's LF, posted a notice on 7 December 2026 saying it had found that an unauthorised outsider accessed its personal-data processing system at about 2 pm on 4 December, according to Daily Secu. The data leaked comprises user IDs, encrypted passwords, names, dates of birth, mobile numbers, gender and email addresses; the company has not said how many customers are affected or what weakness was used. It blocked the IP addresses involved and reported the incident to the Personal Information Protection Commission, KISA and the police."
+    },
+    "fr": {
+      "title": "LF Mall : identifiants, mots de passe chiffrés et téléphones de clients dérobés",
+      "summary": "LF Mall, boutique en ligne de mode et d’art de vivre du groupe sud-coréen LF, a publié le 7 décembre 2026 un avis indiquant avoir constaté qu’un tiers non autorisé avait accédé à son système de traitement des données personnelles vers 14 heures le 4 décembre, selon Daily Secu. Les données fuitées sont les identifiants, mots de passe chiffrés, noms, dates de naissance, numéros de mobile, sexe et adresses e-mail ; l’entreprise n’a pas dit combien de clients sont touchés ni quelle faiblesse a été exploitée. Elle a bloqué les adresses IP en cause et signalé l’incident à la Commission de protection des informations personnelles, à la KISA et à la police."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:57.323Z",
+  "createdAt": "2026-12-08T05:54:57.324Z",
+  "updatedAt": "2026-12-08T05:54:57.324Z"
+}

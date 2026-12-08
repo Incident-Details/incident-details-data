@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-13704",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-koka-city",
+    "hash": "09ec1d939ea0969fa60904e96092a54b52a7dea09265ee5e60a9a922165b37e1"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "vector": "malware",
+    "motive": "financial"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "ransomware"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Koka City"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49172",
+      "name": "Koka City"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/193816"
+  ],
+  "texts": {
+    "en": {
+      "title": "Koka City: ransomware silences municipal broadcast system",
+      "summary": "Koka, a city in Shiga Prefecture, said the server of its audio broadcasting system had been hit by a ransomware attack, leaving household broadcast receivers and outdoor loudspeakers unusable from 12 November 2026, according to Security NEXT on 7 December. The city resumed broadcasts, including emergency and safety information, on a provisional basis from 26 November and plans a full recovery after its investigation. It says the names of people and businesses that have receivers installed may have leaked, and is investigating the cause and route of the attack."
+    },
+    "fr": {
+      "title": "Ville de Koka : un rançongiciel coupe le système de diffusion municipal",
+      "summary": "Koka, ville de la préfecture de Shiga, a indiqué que le serveur de son système de diffusion sonore avait été touché par une attaque par rançongiciel, rendant inutilisables les récepteurs des foyers et les haut-parleurs extérieurs à partir du 12 novembre 2026, selon Security NEXT le 7 décembre. La ville a repris les diffusions, dont les informations d’urgence et de sécurité, de façon provisoire depuis le 26 novembre et prévoit un rétablissement complet après son enquête. Elle indique que les noms des particuliers et entreprises équipés de récepteurs ont pu fuiter et enquête sur la cause et le chemin de l’attaque."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:57.229Z",
+  "createdAt": "2026-12-08T05:54:57.230Z",
+  "updatedAt": "2026-12-08T05:54:57.230Z"
+}

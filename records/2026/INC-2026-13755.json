@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-13755",
+  "state": "published",
+  "source": {
+    "key": "rl:lockbit5:homeinstead",
+    "hash": "96d116692f9acb59e2b5b9603d73bde6a9d05c901c0729ef14c65606887bec85"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "lockbit5"
+  ],
+  "victim": {
+    "name": "homeinstead.co.uk"
+  },
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49218",
+      "name": "homeinstead.co.uk"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "lockbit5|homeinstead.co.uk"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/lockbit5"
+  ],
+  "texts": {
+    "en": {
+      "title": "homeinstead.co.uk ransomware attack (LockBit, 2026)",
+      "summary": "homeinstead.co.uk was named on the LockBit data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre homeinstead.co.uk (LockBit, 2026)",
+      "summary": "homeinstead.co.uk a été désigné sur le site de fuite (extorsion) du groupe LockBit le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:41.124Z",
+  "updatedAt": "2026-12-08T05:56:10.087Z"
+}

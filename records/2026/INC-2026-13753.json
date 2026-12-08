@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-13753",
+  "state": "published",
+  "source": {
+    "key": "rl:lockbit5:cypress",
+    "hash": "0d6beb533dd92987a5a5ebbc6db984815948852e630152a8a21f7d6b334e7d6a"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "TW"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "lockbit5"
+  ],
+  "victim": {
+    "name": "cypress.com.tw"
+  },
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49216",
+      "name": "cypress.com.tw"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "lockbit5|cypress.com.tw"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/lockbit5"
+  ],
+  "texts": {
+    "en": {
+      "title": "cypress.com.tw ransomware attack (LockBit, 2026)",
+      "summary": "cypress.com.tw was named on the LockBit data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre cypress.com.tw (LockBit, 2026)",
+      "summary": "cypress.com.tw a été désigné sur le site de fuite (extorsion) du groupe LockBit le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:40.925Z",
+  "updatedAt": "2026-12-08T05:56:10.080Z"
+}

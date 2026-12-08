@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-13700",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-fc-lorient",
+    "hash": "0a402f140456da35c38730c75ed93090135b0eadd1f2369f3da3f03ae94f4bd0"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-11-25",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "FC Lorient"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49168",
+      "name": "FC Lorient"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/le-fc-lorient-alerte-a-son-tour-ses-supporters-dune-cyberattaque/",
+    "https://frenchbreaches.com/alertes/fc-lorient-cyberattaque-fuite-donnees-supporters-bfan-sports-mxdkolbaq97bpns8cr"
+  ],
+  "texts": {
+    "en": {
+      "title": "FC Lorient: supporters' app data exposed in a provider incident",
+      "summary": "FC Lorient emailed supporters on 7 December 2026 that a security incident on 25 November at a provider involved in running its mobile app, used for tickets and season passes, may have exposed their names, email and postal addresses, gender, dates of birth and phone numbers, according to Cyberattaque.org. The club says passwords, bank details and tickets are not concerned and that the flaw was fixed the day it was found; the number of people affected is not known. FC Nantes and Olympique Lyonnais reported incidents at a provider on the same date, and Cyberattaque.org says the club's app is supported by bFAN Sports, which also serves the other two."
+    },
+    "fr": {
+      "title": "FC Lorient : données de l’appli des supporters exposées chez un prestataire",
+      "summary": "Le FC Lorient a écrit à ses supporters le 7 décembre 2026 qu’un incident de sécurité survenu le 25 novembre chez un prestataire intervenant dans le fonctionnement de son application mobile, qui sert à gérer billets et abonnements, a pu exposer leurs noms, adresses e-mail et postales, genre, dates de naissance et numéros de téléphone, selon Cyberattaque.org. Le club précise que les mots de passe, coordonnées bancaires et billets ne sont pas concernés et que la faille a été corrigée le jour de sa découverte ; le nombre de personnes touchées n’est pas connu. Le FC Nantes et l’Olympique Lyonnais ont signalé un incident chez un prestataire à la même date, et Cyberattaque.org indique que l’application du club est assurée par bFAN Sports, qui travaille aussi pour les deux autres."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:56.668Z",
+  "createdAt": "2026-12-08T05:54:56.668Z",
+  "updatedAt": "2026-12-08T05:54:56.668Z"
+}

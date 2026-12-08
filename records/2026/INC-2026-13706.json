@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-13706",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-megalis-bretagne",
+    "hash": "2935fdaa975d8f7428a922b94942ba2bda860b9278296536be6f97554f7bec4f"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published"
+  },
+  "victim": {
+    "name": "Mégalis Bretagne"
+  },
+  "actorNames": [
+    "BlackHatSect0r"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49174",
+      "name": "Mégalis Bretagne"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01574",
+      "name": "BlackHatSect0r",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/megalis-bretagne-84-340-comptes-utilisateurs-et-des-milliers-de-documents-en-fuite/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/megalis-bretagne-84-340-comptes-utilisateurs-et-des-milliers-de-documents-en-fuite/",
+    "https://frenchbreaches.com/alertes/megalis-bretagne-cyberattaque-fuite-donnees-mxdd8hu3vrixzo2ej4g"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mégalis Bretagne: BlackHatSect0r claims and posts user accounts and files",
+      "summary": "The BlackHatSect0r group claimed on 7 December 2026 to have entered a pre-production environment of Mégalis Bretagne, the public syndicate that provides digital services to the Brittany region, its four departments and their local authorities, and posted an archive it presents as holding about 84,000 user accounts with hashed passwords, contact details and roles, two SQL exports and some 2,400 files from the Pastell document-exchange service, according to Cyberattaque.org. The group says the files include identity documents, bank details, tax notices and payslips; these figures are the group's and the content had not been independently verified. Mégalis Bretagne had not commented in the reports."
+    },
+    "fr": {
+      "title": "Mégalis Bretagne : BlackHatSect0r revendique et diffuse comptes et fichiers",
+      "summary": "Le groupe BlackHatSect0r a affirmé le 7 décembre 2026 avoir pénétré un environnement de préproduction de Mégalis Bretagne, le syndicat mixte qui fournit des services numériques à la Région Bretagne, aux quatre départements et aux collectivités bretonnes, et a diffusé une archive présentée comme contenant environ 84 000 comptes utilisateurs avec mots de passe hachés, coordonnées et fonctions, deux exports SQL et quelque 2 400 fichiers du service d’échange de documents Pastell, selon Cyberattaque.org. Le groupe dit que ces fichiers comprennent des pièces d’identité, RIB, avis d’imposition et bulletins de paie ; ces chiffres sont ceux du groupe et le contenu n’avait pas été vérifié de façon indépendante. Mégalis Bretagne ne s’était pas exprimé dans ces articles."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:57.428Z",
+  "createdAt": "2026-12-08T05:54:57.428Z",
+  "updatedAt": "2026-12-08T05:54:57.428Z"
+}

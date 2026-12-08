@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13714",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:farfetch",
+    "hash": "e15cded16c2845e95ea2c9145b37decbdc7d3bdbedfc12efafd5184f6b7666e9"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Farfetch"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49182",
+      "name": "Farfetch"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Farfetch (Coupang group)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Farfetch ransomware attack (n0n, 2026)",
+      "summary": "Farfetch was named on the n0n data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Farfetch (n0n, 2026)",
+      "summary": "Farfetch a été désigné sur le site de fuite (extorsion) du groupe n0n le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:36.981Z",
+  "updatedAt": "2026-12-08T05:55:36.981Z"
+}

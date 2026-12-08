@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13696",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-busan-facilities-corporation",
+    "hash": "b113cfccdf3d71a5b51b2425ce8ca576c14d1234c6b3c7449d46697f7c753022"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "malware"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Busan Facilities Corporation"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49163",
+      "name": "Busan Facilities Corporation"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210046"
+  ],
+  "texts": {
+    "en": {
+      "title": "Busan Facilities Corporation: malware on public car-park system",
+      "summary": "Busan Facilities Corporation, which runs the city's public car parks, published a notice on 7 December 2026 saying that around 4 December it found signs that malware on the old parking information system of its public car parks had leaked personal data, according to Daily Secu. The data possibly leaked includes users' names, vehicle numbers, mobile numbers and some credit card numbers; the corporation says it cannot yet identify the people affected and has apologised to users of the system."
+    },
+    "fr": {
+      "title": "Busan Facilities Corporation : logiciel malveillant dans le système des parkings",
+      "summary": "Busan Facilities Corporation, qui gère les parkings publics de la ville, a publié le 7 décembre 2026 un avis indiquant avoir relevé vers le 4 décembre des signes de fuite de données personnelles causée par un logiciel malveillant dans l’ancien système d’information de ses parkings publics, selon Daily Secu. Les données susceptibles d’avoir fuité comprennent noms, numéros d’immatriculation, numéros de mobile et certains numéros de carte bancaire ; l’organisme dit ne pas pouvoir encore identifier les personnes touchées et a présenté ses excuses aux usagers."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:56.157Z",
+  "createdAt": "2026-12-08T05:54:56.158Z",
+  "updatedAt": "2026-12-08T05:54:56.158Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-13692",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-unhcr",
+    "hash": "2b6297c924488cf1b7b747560411d945b726fbb4c1a83b9b48976f28913a16db"
+  },
+  "disclosedOn": "2026-12-04",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BD",
+    "BF",
+    "BI",
+    "CM",
+    "CD",
+    "ET",
+    "KE",
+    "CG",
+    "RW",
+    "SS",
+    "TZ"
+  ],
+  "figures": {
+    "peopleAffected": 660000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "UNHCR"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49160",
+      "name": "UNHCR"
+    }
+  ],
+  "references": [
+    "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees"
+  ],
+  "texts": {
+    "en": {
+      "title": "UNHCR: refugee health platform breach affects 660,000 people",
+      "summary": "The UN Refugee Agency said on 4 December 2026 that attackers breached its Integrated Refugee Health Information System (iRHIS), used to track health and nutrition data, through a vulnerability, exposing the personal information of 660,000 people in 11 countries, among them Bangladesh, Ethiopia, Kenya, South Sudan and Tanzania. According to UNHCR, 140,000 of them had health information exposed, including details of the care they received; a spokesperson told Recorded Future News the data also includes names, emails and employment details. UNHCR has not said when the attack happened, says it does not know who was behind it, and has set up a website for the people affected; no group has claimed it."
+    },
+    "fr": {
+      "title": "HCR : une brèche dans sa plateforme de santé touche 660 000 personnes",
+      "summary": "Le Haut-Commissariat des Nations unies pour les réfugiés a indiqué le 4 décembre 2026 que des attaquants avaient pénétré, par une vulnérabilité, son système d’information sanitaire sur les réfugiés (iRHIS), qui sert au suivi des données de santé et de nutrition, exposant les informations personnelles de 660 000 personnes dans 11 pays, dont le Bangladesh, l’Éthiopie, le Kenya, le Soudan du Sud et la Tanzanie. Selon le HCR, 140 000 d’entre elles ont vu exposées des informations de santé, dont les soins reçus ; un porte-parole a précisé à Recorded Future News que les données comprennent aussi noms, e-mails et informations professionnelles. Le HCR n’a pas dit quand l’attaque a eu lieu, dit ignorer qui en est l’auteur et a ouvert un site pour les personnes concernées ; aucun groupe ne l’a revendiquée."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:55.652Z",
+  "createdAt": "2026-12-08T05:54:55.652Z",
+  "updatedAt": "2026-12-08T05:54:55.652Z"
+}

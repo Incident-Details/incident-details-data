@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13777",
+  "state": "published",
+  "source": {
+    "key": "rl:deadlock:mandommalaysiasdnbhd",
+    "hash": "f8001e2e809da48299c8c80711dd9dad13e5f515128116eed3d7a07220e2e4b9"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "deadlock"
+  ],
+  "victim": {
+    "name": "Mandom (Malaysia) Sdn. Bhd"
+  },
+  "actorNames": [
+    "Deadlock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49240",
+      "name": "Mandom (Malaysia) Sdn. Bhd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01424",
+      "name": "Deadlock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "deadlock|Mandom (Malaysia) Sdn. Bhd"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/deadlock"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mandom (Malaysia) Sdn. Bhd ransomware attack (Deadlock, 2026)",
+      "summary": "Mandom (Malaysia) Sdn. Bhd was named on the Deadlock data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mandom (Malaysia) Sdn. Bhd (Deadlock, 2026)",
+      "summary": "Mandom (Malaysia) Sdn. Bhd a été désigné sur le site de fuite (extorsion) du groupe Deadlock le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:43.572Z",
+  "updatedAt": "2026-12-08T05:55:43.572Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13731",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:roadrunnersports",
+    "hash": "77440dfb246e694203e580128210aba1f23553e475743a2b256cfd4b535dbd35"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Road Runner Sports"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49195",
+      "name": "Road Runner Sports"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Road Runner Sports"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Road Runner Sports ransomware attack (n0n, 2026)",
+      "summary": "Road Runner Sports was named on the n0n data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Road Runner Sports (n0n, 2026)",
+      "summary": "Road Runner Sports a été désigné sur le site de fuite (extorsion) du groupe n0n le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:38.623Z",
+  "updatedAt": "2026-12-08T05:55:38.623Z"
+}

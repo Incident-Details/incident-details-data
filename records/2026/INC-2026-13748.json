@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13748",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:arabunionglass",
+    "hash": "18a82e67f17a9b48a72958cb60fdd294852c99c7e3e8b1f4041aee3298aa9942"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Arab Union Glass"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49211",
+      "name": "Arab Union Glass"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Arab Union Glass"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Arab Union Glass ransomware attack (TheGentlemen, 2026)",
+      "summary": "Arab Union Glass was named on the TheGentlemen data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Arab Union Glass (TheGentlemen, 2026)",
+      "summary": "Arab Union Glass a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:40.420Z",
+  "updatedAt": "2026-12-08T05:55:40.420Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-13699",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-dhl-korea",
+    "hash": "68bb3ff12ea5db2a0c3e6d621a116417db4e15306690c358b188835ac91c6687"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-11-06",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 1031
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "DHL Korea"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49167",
+      "name": "DHL Korea"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210048"
+  ],
+  "texts": {
+    "en": {
+      "title": "DHL Korea: staff training portal breached, 1,031 employees' data leaked",
+      "summary": "DHL Korea suffered two intrusions affecting its employees' personal data, Daily Secu reported on 7 December 2026: the first between 29 August and 8 October 2026 at an outside contractor running its staff satisfaction survey, and the second on 6 and 9 to 10 November in its CIS Portal training-management system, where the names, staff numbers, user IDs, work emails, ranks, departments and workplaces of 1,031 employees leaked. According to the report, DHL Korea notified the Personal Information Protection Commission on 7 and 25 November; the company has not commented publicly."
+    },
+    "fr": {
+      "title": "DHL Korea : portail de formation piraté, données de 1 031 salariés",
+      "summary": "DHL Korea a subi deux intrusions touchant les données personnelles de ses salariés, a rapporté Daily Secu le 7 décembre 2026 : la première du 29 août au 8 octobre 2026 chez un sous-traitant chargé de son enquête de satisfaction interne, la seconde les 6, 9 et 10 novembre dans son système de gestion des formations CIS Portal, d’où ont fuité les noms, matricules, identifiants, e-mails professionnels, grades, services et lieux de travail de 1 031 salariés. Selon l’article, DHL Korea a notifié la Commission de protection des informations personnelles les 7 et 25 novembre ; l’entreprise ne s’est pas exprimée publiquement."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:56.571Z",
+  "createdAt": "2026-12-08T05:54:56.572Z",
+  "updatedAt": "2026-12-08T05:54:56.572Z"
+}

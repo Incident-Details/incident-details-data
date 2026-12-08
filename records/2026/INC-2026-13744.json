@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13744",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:grupoetilux",
+    "hash": "de6ed57ab9ab6ab87806552db70a2813e9ac63e777df3046cb1d71ed5ef8b57f"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Grupo Etilux"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49207",
+      "name": "Grupo Etilux"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Grupo Etilux"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Grupo Etilux ransomware attack (TheGentlemen, 2026)",
+      "summary": "Grupo Etilux was named on the TheGentlemen data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Grupo Etilux (TheGentlemen, 2026)",
+      "summary": "Grupo Etilux a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:39.993Z",
+  "updatedAt": "2026-12-08T05:55:39.993Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-13701",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-hashicorp",
+    "hash": "8913b60bc2e676b70da392e42619287697c50106da4fdd7637d687a6a14e1fc1"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-12-05",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "HashiCorp"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49169",
+      "name": "HashiCorp"
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+  ],
+  "texts": {
+    "en": {
+      "title": "HashiCorp: hijacked GitHub bot accounts steal release-signing keys",
+      "summary": "The security firm Aikido reported on 7 December 2026 that on 5 December two HashiCorp bot accounts pushed branches with credential-stealing GitHub Actions workflows and tests to 12 HashiCorp repositories, including Vault, Packer and the Terraform AWS, Google and Azure providers, according to BleepingComputer. Aikido says secrets were taken from at least six repositories, among them production and staging release keys, signing-service credentials, an Artifactory token, a Terraform Registry token, GitHub tokens and a Vercel token, which could be used to sign and distribute malicious releases; it found no malicious code in published releases or default branches. HashiCorp and its owner IBM had not commented when the report was published."
+    },
+    "fr": {
+      "title": "HashiCorp : des comptes robots GitHub détournés volent des clés de signature",
+      "summary": "La société de sécurité Aikido a signalé le 7 décembre 2026 que, le 5 décembre, deux comptes robots de HashiCorp avaient poussé dans 12 dépôts de l’éditeur, dont Vault, Packer et les fournisseurs Terraform pour AWS, Google et Azure, des branches contenant des workflows GitHub Actions et des tests conçus pour voler des secrets, selon BleepingComputer. D’après Aikido, des secrets ont été dérobés dans au moins six dépôts, dont des clés de publication de production et de préproduction, des identifiants du service de signature, des jetons Artifactory, Terraform Registry, GitHub et Vercel, de quoi signer et diffuser des versions malveillantes ; elle n’a trouvé aucun code malveillant dans les versions publiées ni dans les branches principales. HashiCorp et sa maison mère IBM n’avaient pas réagi à la publication."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:56.761Z",
+  "createdAt": "2026-12-08T05:54:56.762Z",
+  "updatedAt": "2026-12-08T05:54:56.762Z"
+}

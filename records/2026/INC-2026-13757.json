@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13757",
+  "state": "published",
+  "source": {
+    "key": "rl:soul:genelhavaclkas",
+    "hash": "2c4c443566b8e3262af7aa6e5d7c048901cea084c18ba2bb6da51f96eeb7153a"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "soul"
+  ],
+  "victim": {
+    "name": "Genel Havacılık A.Ş"
+  },
+  "actorNames": [
+    "Soul"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49220",
+      "name": "Genel Havacılık A.Ş"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01465",
+      "name": "Soul",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "soul|Genel Havacılık A.Ş."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/soul"
+  ],
+  "texts": {
+    "en": {
+      "title": "Genel Havacılık A.Ş ransomware attack (Soul, 2026)",
+      "summary": "Genel Havacılık A.Ş was named on the Soul data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Genel Havacılık A.Ş (Soul, 2026)",
+      "summary": "Genel Havacılık A.Ş a été désigné sur le site de fuite (extorsion) du groupe Soul le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:41.330Z",
+  "updatedAt": "2026-12-08T05:55:41.330Z"
+}

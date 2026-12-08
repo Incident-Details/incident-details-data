@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-13690",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-26-afc",
+    "hash": "137b3609f5c3860452e144ea8994f21dcb87ca73014f385c85b8f5af92f2ddbe"
+  },
+  "disclosedOn": "2026-11-26",
+  "occurredOn": "2026-11-22",
+  "confirmedOn": "2026-11-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 302580
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "AFC"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49158",
+      "name": "AFC"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/08/56988.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "AFC: intruder downloads data of 302,580 online-shop customers",
+      "summary": "The Japanese company AFC said on 26 November 2026 that on 22 November a third party logged into its online shop with one of its administrator accounts, viewed customer information and downloaded data, which the operator of its e-commerce platform spotted while monitoring on 23 November, according to ScanNetSecurity. The data of 302,580 customers may have leaked: names, emails, addresses, phone numbers, gender, dates of birth, membership details and order and subscription information, including the payment method. The company has not said how the administrator account was obtained."
+    },
+    "fr": {
+      "title": "AFC : un intrus télécharge les données de 302 580 clients de sa boutique",
+      "summary": "L’entreprise japonaise AFC a indiqué le 26 novembre 2026 que, le 22 novembre, un tiers s’était connecté à sa boutique en ligne avec l’un de ses comptes d’administration, avait consulté des informations clients et téléchargé des données, ce que l’exploitant de sa plateforme de commerce a repéré lors de sa surveillance le 23 novembre, selon ScanNetSecurity. Les données de 302 580 clients ont pu fuiter : noms, e-mails, adresses, téléphones, sexe, dates de naissance, informations d’adhésion et de commandes, y compris le mode de paiement. L’entreprise n’a pas dit comment le compte d’administration a été obtenu."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:55.398Z",
+  "createdAt": "2026-12-08T05:54:55.398Z",
+  "updatedAt": "2026-12-08T05:54:55.398Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13718",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:lagence",
+    "hash": "494314fe8210b2ca926950ef47e62f20d7eba651a3f943b5af7cadb85d0cb6f9"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "L'Agence"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49185",
+      "name": "L'Agence"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|L'Agence"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "L'Agence ransomware attack (n0n, 2026)",
+      "summary": "L'Agence was named on the n0n data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre L'Agence (n0n, 2026)",
+      "summary": "L'Agence a été désigné sur le site de fuite (extorsion) du groupe n0n le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:37.373Z",
+  "updatedAt": "2026-12-08T05:55:37.373Z"
+}

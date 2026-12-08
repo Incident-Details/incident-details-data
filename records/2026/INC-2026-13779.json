@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13779",
+  "state": "published",
+  "source": {
+    "key": "rl:vortex:meridianbioscience",
+    "hash": "045bb57fb00aefada5e20e6f5d6b042013f0849437d445643ee9616b8486d725"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vortex"
+  ],
+  "victim": {
+    "name": "Meridian Bioscience"
+  },
+  "actorNames": [
+    "Vortex"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49242",
+      "name": "Meridian Bioscience"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01467",
+      "name": "Vortex",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vortex|Meridian Bioscience"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vortex"
+  ],
+  "texts": {
+    "en": {
+      "title": "Meridian Bioscience ransomware attack (Vortex, 2026)",
+      "summary": "Meridian Bioscience was named on the Vortex data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Meridian Bioscience (Vortex, 2026)",
+      "summary": "Meridian Bioscience a été désigné sur le site de fuite (extorsion) du groupe Vortex le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:43.811Z",
+  "updatedAt": "2026-12-08T05:55:43.811Z"
+}

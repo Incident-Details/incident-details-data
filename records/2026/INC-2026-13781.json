@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13781",
+  "state": "published",
+  "source": {
+    "key": "rl:whitearmor:exxonmobil",
+    "hash": "a3f83211493a1aea2b25031df5bf99608c68ae0340a2995fbf0bd759797d0e4a"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "whitearmor"
+  ],
+  "victim": {
+    "name": "ExxonMobil"
+  },
+  "actorNames": [
+    "WhiteArmor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49244",
+      "name": "ExxonMobil"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00280",
+      "name": "WhiteArmor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "whitearmor|ExxonMobil"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/whitearmor"
+  ],
+  "texts": {
+    "en": {
+      "title": "ExxonMobil ransomware attack (WhiteArmor, 2026)",
+      "summary": "ExxonMobil was named on the WhiteArmor data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ExxonMobil (WhiteArmor, 2026)",
+      "summary": "ExxonMobil a été désigné sur le site de fuite (extorsion) du groupe WhiteArmor le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:44.007Z",
+  "updatedAt": "2026-12-08T05:55:44.007Z"
+}

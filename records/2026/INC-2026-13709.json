@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-13709",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-oro",
+    "hash": "66b7b3de7998b2cae0bd3bfe1e6af7bfdfdaf07b0441a048df0630a3da308b0f"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-12-04",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Oro"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49178",
+      "name": "Oro"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261207592698.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Oro: applog SaaS breach leaks customers' stored credentials",
+      "summary": "Oro told the Tokyo Stock Exchange on 7 December 2026 that it detected unauthorised access to its cloud service applog (formerly dxeco), used to manage companies' SaaS accounts, at about 5:53 am on 6 December, and that a third party had been accessing the service and stealing customer information since 4 December. Confirmed as leaked are customers' organisation and contract details, users' emails, departments and permissions, and the credentials customers had registered to connect external services, including IDs, passwords, API keys, client secrets and two-factor settings. Oro stopped the service, is changing credentials, is notifying customers and consulting the police, and has not set a restart date."
+    },
+    "fr": {
+      "title": "Oro : la fuite du service applog expose des identifiants de clients",
+      "summary": "Oro a indiqué à la Bourse de Tokyo le 7 décembre 2026 avoir détecté vers 5 h 53 le 6 décembre un accès non autorisé à son service cloud applog (anciennement dxeco), qui sert aux entreprises à gérer leurs comptes SaaS, et qu’un tiers y accédait et volait des informations clients depuis le 4 décembre. Ont fuité de façon confirmée les informations d’organisation et de contrat des clients, les e-mails, services et droits des utilisateurs, et les identifiants que les clients avaient enregistrés pour relier des services externes, dont identifiants, mots de passe, clés d’API, secrets client et réglages d’authentification à deux facteurs. Oro a arrêté le service, change les identifiants, prévient ses clients et consulte la police, sans date de reprise."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:57.818Z",
+  "createdAt": "2026-12-08T05:54:57.818Z",
+  "updatedAt": "2026-12-08T05:54:57.818Z"
+}

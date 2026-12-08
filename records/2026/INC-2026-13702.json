@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-13702",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-helsana",
+    "hash": "6f5797ffbcb8a9cac4e4cadf2ed90929209c7ea96dca01b357d3dc299f5e1ca6"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-12-04",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "phishing",
+    "causes": [
+      "ICE-301"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "figures": {
+    "peopleAffected": 100
+  },
+  "harm": {
+    "data": "stolen",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Helsana"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49170",
+      "name": "Helsana"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/schweiz/digital/974808685-wurde-helsana-gehackt-das-sagt-die-krankenkasse"
+  ],
+  "texts": {
+    "en": {
+      "title": "Helsana: phished logins used to download insured members' data",
+      "summary": "The Swiss health insurer Helsana confirmed to watson on 7 December 2026 that on 4 December unknown people accessed individual myHelsana customer accounts with login details obtained through a phishing campaign aimed at the customers themselves, and downloaded personal data. Helsana says about 100 of the portal's roughly 1.3 million users are affected and have been told to reset their passwords, that its own systems were not hacked, and that it took the myHelsana portal and app offline from the afternoon of 4 December as a precaution until 7 December."
+    },
+    "fr": {
+      "title": "Helsana : des identifiants hameçonnés servent à télécharger des données d’assurés",
+      "summary": "L’assureur maladie suisse Helsana a confirmé à watson le 7 décembre 2026 que, le 4 décembre, des inconnus ont accédé à des comptes clients myHelsana avec des identifiants obtenus par une campagne d’hameçonnage visant les assurés eux-mêmes, et y ont téléchargé des données personnelles. Selon Helsana, une centaine des quelque 1,3 million d’utilisateurs du portail sont concernés et ont été invités à changer leur mot de passe ; l’assureur affirme que ses propres systèmes n’ont pas été piratés et a mis le portail et l’application myHelsana hors ligne par précaution de l’après-midi du 4 décembre au 7 décembre."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:56.947Z",
+  "createdAt": "2026-12-08T05:54:56.948Z",
+  "updatedAt": "2026-12-08T05:54:56.948Z"
+}

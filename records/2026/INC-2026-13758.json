@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13758",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:longislandpanelingcenters",
+    "hash": "1bb9521b6e1caca21ad7b156e9f15555d45979aca563482de1056610861bbaf9"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Long Island Paneling Centers"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49221",
+      "name": "Long Island Paneling Centers"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Long Island Paneling Centers"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Long Island Paneling Centers ransomware attack (TheGentlemen, 2026)",
+      "summary": "Long Island Paneling Centers was named on the TheGentlemen data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Long Island Paneling Centers (TheGentlemen, 2026)",
+      "summary": "Long Island Paneling Centers a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:41.428Z",
+  "updatedAt": "2026-12-08T05:55:41.428Z"
+}

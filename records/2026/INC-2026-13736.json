@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13736",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:udorennerassociates",
+    "hash": "2ed83c802b5f777975ae67e620bc72c3da0b8a8ef1ef750eecfdbb559df9ced4"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Udo Renner & Associates"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49199",
+      "name": "Udo Renner & Associates"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Udo Renner & Associates"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Udo Renner & Associates ransomware attack (n0n, 2026)",
+      "summary": "Udo Renner & Associates was named on the n0n data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Udo Renner & Associates (n0n, 2026)",
+      "summary": "Udo Renner & Associates a été désigné sur le site de fuite (extorsion) du groupe n0n le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:39.163Z",
+  "updatedAt": "2026-12-08T05:55:39.163Z"
+}

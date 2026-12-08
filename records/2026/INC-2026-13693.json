@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-13693",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-agco",
+    "hash": "d5cb9803c9e2def81d7f3024ed6509aba3244af7e89567023fe321825c854460"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "AGCO"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-35239",
+      "name": "AGCO"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/agco-ptx-cyber-intrusion-delays-orders/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "AGCO: intrusion at its PTx precision-farming unit delays orders",
+      "summary": "AGCO, the US maker of Massey Ferguson, Fendt and Valtra farm machinery, said in a securities filing on 7 December 2026 that it had detected unauthorised access by a third party to some business and manufacturing systems of PTx, its precision-agriculture business, on 15 November. It said the intrusion had delayed orders and left some facility operations unavailable as of 6 December, and that the delays were reasonably likely to have a material impact on its fourth-quarter and full-year results. AGCO says it believes the intrusion was contained to PTx, has notified law enforcement and insurers, and has not said who was responsible, how access was gained or whether data was taken."
+    },
+    "fr": {
+      "title": "AGCO : une intrusion dans sa division PTx retarde des commandes",
+      "summary": "AGCO, fabricant américain de machines agricoles Massey Ferguson, Fendt et Valtra, a indiqué dans un document boursier du 7 décembre 2026 avoir détecté le 15 novembre un accès non autorisé d’un tiers à certains systèmes de gestion et de production de PTx, sa division d’agriculture de précision. Selon l’entreprise, l’intrusion a retardé des commandes et rendait encore indisponibles certaines opérations de sites au 6 décembre, et ces retards auront vraisemblablement un effet significatif sur ses résultats du quatrième trimestre et de l’année. AGCO pense que l’intrusion est restée limitée à PTx, a prévenu les forces de l’ordre et ses assureurs, et n’a dit ni qui en est l’auteur, ni comment l’accès a été obtenu, ni si des données ont été emportées."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:55.786Z",
+  "createdAt": "2026-12-08T05:54:55.787Z",
+  "updatedAt": "2026-12-08T05:54:55.787Z"
+}

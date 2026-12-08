@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13769",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:allianzlifeinsuranceofnorthamerica",
+    "hash": "af58455c0eee7bc68eef2b5bcc755b5202bd47c424f1f2a5450ec901ba120cca"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Allianz Life Insurance Company of North America"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49232",
+      "name": "Allianz Life Insurance Company of North America"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Allianz Life Insurance Company of North America "
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Allianz Life Insurance Company of North America ransomware attack (TheGentlemen, 2026)",
+      "summary": "Allianz Life Insurance Company of North America was named on the TheGentlemen data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Allianz Life Insurance Company of North America (TheGentlemen, 2026)",
+      "summary": "Allianz Life Insurance Company of North America a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:42.740Z",
+  "updatedAt": "2026-12-08T05:55:42.740Z"
+}

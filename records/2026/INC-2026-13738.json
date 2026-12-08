@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13738",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:kearfott",
+    "hash": "0a0407c91b06f37d977cd316c709942ddd48efcb539f6687a484c44083bd36a0"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Kearfott Corporation"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49201",
+      "name": "Kearfott Corporation"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Kearfott Corporation"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kearfott Corporation ransomware attack (TheGentlemen, 2026)",
+      "summary": "Kearfott Corporation was named on the TheGentlemen data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Kearfott Corporation (TheGentlemen, 2026)",
+      "summary": "Kearfott Corporation a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:39.378Z",
+  "updatedAt": "2026-12-08T05:55:39.378Z"
+}

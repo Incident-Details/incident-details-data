@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13766",
+  "state": "published",
+  "source": {
+    "key": "rl:ransomhouse:southwestrecoveryservices",
+    "hash": "aa486ea3458c49c72717b9ce340aa791d6ae89aad716427e2d623bc89ab978e9"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ransomhouse"
+  ],
+  "victim": {
+    "name": "Southwest Recovery Services"
+  },
+  "actorNames": [
+    "RansomHouse"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49229",
+      "name": "Southwest Recovery Services"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00143",
+      "name": "RansomHouse",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ransomhouse|Southwest Recovery Services"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ransomhouse"
+  ],
+  "texts": {
+    "en": {
+      "title": "Southwest Recovery Services ransomware attack (RansomHouse, 2026)",
+      "summary": "Southwest Recovery Services was named on the RansomHouse data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Southwest Recovery Services (RansomHouse, 2026)",
+      "summary": "Southwest Recovery Services a été désigné sur le site de fuite (extorsion) du groupe RansomHouse le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:42.395Z",
+  "updatedAt": "2026-12-08T05:55:42.395Z"
+}

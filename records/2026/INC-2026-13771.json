@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13771",
+  "state": "published",
+  "source": {
+    "key": "rl:lamashtu:collischan",
+    "hash": "f17a1974dd05b109db4f584470c36f78d7fcf0f491dfe8b5d1a0c572a8dcc0d6"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "lamashtu"
+  ],
+  "victim": {
+    "name": "Collischan GmbH & Co. KG"
+  },
+  "actorNames": [
+    "Lamashtu"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49234",
+      "name": "Collischan GmbH & Co. KG"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00692",
+      "name": "Lamashtu",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "lamashtu|Collischan GmbH & Co. KG"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/lamashtu"
+  ],
+  "texts": {
+    "en": {
+      "title": "Collischan GmbH & Co. KG ransomware attack (Lamashtu, 2026)",
+      "summary": "Collischan GmbH & Co. KG was named on the Lamashtu data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Collischan GmbH & Co. KG (Lamashtu, 2026)",
+      "summary": "Collischan GmbH & Co. KG a été désigné sur le site de fuite (extorsion) du groupe Lamashtu le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:42.960Z",
+  "updatedAt": "2026-12-08T05:55:42.960Z"
+}

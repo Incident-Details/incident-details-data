@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-13695",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-broadway-circuit",
+    "hash": "5970cade820be0ab6d4a066bb8bcade81f131522acfdc530e58ada439445f253"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "HK"
+  ],
+  "figures": {
+    "peopleAffected": 30000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Broadway Circuit"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49162",
+      "name": "Broadway Circuit"
+    }
+  ],
+  "references": [
+    "https://unwire.hk/2026/12/07/broadway-circuit-member-data-breach/tech-secure/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Broadway Circuit: cyberattack on member system affects 30,000",
+      "summary": "Hong Kong cinema chain Broadway Circuit emailed members that it detected a cyberattack on its membership system on 5 December 2026 and that the names, phone numbers, emails and dates of birth of about 30,000 members were affected, with membership numbers, points balances and ticket purchase history possibly involved for some, according to unwire.hk on 7 December. The chain says no card data is held or concerned, that it reset the affected members' passwords and that it has informed the police and the Privacy Commissioner for Personal Data; ticket sales continue."
+    },
+    "fr": {
+      "title": "Broadway Circuit : attaque contre le système des membres, 30 000 touchés",
+      "summary": "La chaîne de cinémas hongkongaise Broadway Circuit a écrit à ses membres avoir détecté le 5 décembre 2026 une cyberattaque contre son système d’adhérents, touchant les noms, numéros de téléphone, e-mails et dates de naissance d’environ 30 000 membres, et pour certains peut-être leur numéro de membre, leur solde de points et leur historique d’achats de billets, selon unwire.hk le 7 décembre. La chaîne affirme ne détenir aucune donnée de carte, avoir réinitialisé les mots de passe des membres concernés et avoir prévenu la police et le commissaire à la protection des données personnelles ; la vente de billets continue."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:56.009Z",
+  "createdAt": "2026-12-08T05:54:56.010Z",
+  "updatedAt": "2026-12-08T05:54:56.010Z"
+}

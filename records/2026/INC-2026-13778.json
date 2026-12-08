@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13778",
+  "state": "published",
+  "source": {
+    "key": "rl:the-cabal:nestlepartial",
+    "hash": "fe33b269f175d0237aacd3f0111ca1c88beed6ef8fc329a6a7780f57ac225791"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thecabal"
+  ],
+  "victim": {
+    "name": "Nestle - Partial"
+  },
+  "actorNames": [
+    "The Cabal"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49241",
+      "name": "Nestle - Partial"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01586",
+      "name": "The Cabal",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the cabal|Nestle - Partial"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20cabal"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nestle - Partial ransomware attack (The Cabal, 2026)",
+      "summary": "Nestle - Partial was named on the The Cabal data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Nestle - Partial (The Cabal, 2026)",
+      "summary": "Nestle - Partial a été désigné sur le site de fuite (extorsion) du groupe The Cabal le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:43.715Z",
+  "updatedAt": "2026-12-08T05:55:43.715Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13756",
+  "state": "published",
+  "source": {
+    "key": "rl:lamashtu:impactarenaexhibitionandconventioncenter",
+    "hash": "c8db45354e7be250e35e31876ab9cea1fff6dac6552e20dfdfde1e59cf96eaab"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "lamashtu"
+  ],
+  "victim": {
+    "name": "IMPACT Arena, Exhibition and Convention Center"
+  },
+  "actorNames": [
+    "Lamashtu"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49219",
+      "name": "IMPACT Arena, Exhibition and Convention Center"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00692",
+      "name": "Lamashtu",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "lamashtu|IMPACT Arena, Exhibition and Convention Center"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/lamashtu"
+  ],
+  "texts": {
+    "en": {
+      "title": "IMPACT Arena, Exhibition and Convention Center ransomware attack (Lamashtu, 2026)",
+      "summary": "IMPACT Arena, Exhibition and Convention Center was named on the Lamashtu data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre IMPACT Arena, Exhibition and Convention Center (Lamashtu, 2026)",
+      "summary": "IMPACT Arena, Exhibition and Convention Center a été désigné sur le site de fuite (extorsion) du groupe Lamashtu le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:41.226Z",
+  "updatedAt": "2026-12-08T05:55:41.226Z"
+}

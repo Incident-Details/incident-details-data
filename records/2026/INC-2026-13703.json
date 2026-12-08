@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-13703",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-internetx",
+    "hash": "2295d26ae9362e907c475b3bc165b4e51668cefd0e7185152b26659a68cbf68c"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "InterNetX"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49171",
+      "name": "InterNetX"
+    }
+  ],
+  "references": [
+    "https://borncity.com/blog/2026/12/07/internetx-meldet-cybervorfall-bei-autodns-7-12-2026/"
+  ],
+  "texts": {
+    "en": {
+      "title": "InterNetX: intruders alter customers' DNS records in AutoDNS",
+      "summary": "InterNetX, the Regensburg domain registrar and DNS provider owned by IONOS, said on 7 December 2026 that it had identified unauthorised access to its systems and that the attackers had manipulated the AutoDNS records of individual customers, according to its statement reported by Borns IT-Blog. The company says it reversed the short-lived change, blocked further attempts and informed the customers concerned; as a precaution it is replacing all domain auth codes, which suspends domain transfers meanwhile, and has temporarily shut down some services, including login at times. It has not said how many customers were affected, how access was gained or who was behind it."
+    },
+    "fr": {
+      "title": "InterNetX : des intrus modifient des enregistrements DNS de clients",
+      "summary": "InterNetX, registraire de noms de domaine et fournisseur DNS de Ratisbonne appartenant à IONOS, a indiqué le 7 décembre 2026 avoir détecté un accès non autorisé à ses systèmes et que les attaquants avaient modifié les enregistrements AutoDNS de certains clients, selon sa déclaration relayée par Borns IT-Blog. L’entreprise dit avoir annulé cette modification de courte durée, bloqué d’autres tentatives et prévenu les clients concernés ; par précaution, elle remplace tous les codes d’autorisation des domaines, ce qui suspend les transferts entre-temps, et a temporairement arrêté certains services, dont par moments la connexion. Elle n’a dit ni combien de clients sont touchés, ni comment l’accès a été obtenu, ni qui est derrière."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:57.043Z",
+  "createdAt": "2026-12-08T05:54:57.043Z",
+  "updatedAt": "2026-12-08T05:54:57.043Z"
+}

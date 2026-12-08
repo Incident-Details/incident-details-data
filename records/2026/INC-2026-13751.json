@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13751",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:modulargeneralcontracting",
+    "hash": "ff95c6fe6e184765adc97102d8912679963100c394a7dda7ac9a8d16b6e079e1"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "construction"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Modular General Contracting LLC"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49214",
+      "name": "Modular General Contracting LLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Modular General Contracting LLC "
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Modular General Contracting LLC ransomware attack (TheGentlemen, 2026)",
+      "summary": "Modular General Contracting LLC was named on the TheGentlemen data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Modular General Contracting LLC (TheGentlemen, 2026)",
+      "summary": "Modular General Contracting LLC a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:40.725Z",
+  "updatedAt": "2026-12-08T05:55:40.725Z"
+}

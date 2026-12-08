@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-13694",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-autobacs-seven",
+    "hash": "1f9d62afb09cdcb4b770e7ea22f66533f17a7c7ac5bfd5603e072d6c39ec1ed8"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-11-28",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 38510
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Autobacs Seven"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49161",
+      "name": "Autobacs Seven"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/193813"
+  ],
+  "texts": {
+    "en": {
+      "title": "Autobacs Seven: Auto Style web shop breached, member data leaked",
+      "summary": "Autobacs Seven said its Auto Style mail-order site was accessed without authorisation between 28 and 30 November 2026 through a vulnerability in the site, and that members' personal information may have leaked, according to Security NEXT on 7 December. The data concerned is 38,510 member records with names, addresses, phone numbers and emails, and 117,170 delivery-address entries; the intruder also abused the site's mail function to send about 32,700 customers notices such as password-reset and account-closure messages. The company cut the server's external connections and suspended the site."
+    },
+    "fr": {
+      "title": "Autobacs Seven : boutique Auto Style piratée, données de membres fuitées",
+      "summary": "Autobacs Seven a indiqué que son site de vente par correspondance Auto Style avait fait l’objet d’accès non autorisés du 28 au 30 novembre 2026 par une vulnérabilité du site, et que des informations personnelles de membres ont pu fuiter, selon Security NEXT le 7 décembre. Sont concernés 38 510 fiches de membres avec noms, adresses, téléphones et e-mails, et 117 170 entrées d’adresses de livraison ; l’intrus a aussi détourné la fonction d’envoi de messages du site pour adresser à environ 32 700 clients des avis de réinitialisation de mot de passe ou de clôture de compte. L’entreprise a coupé les connexions externes du serveur et suspendu le site."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:55.889Z",
+  "createdAt": "2026-12-08T05:54:55.889Z",
+  "updatedAt": "2026-12-08T05:54:55.889Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13767",
+  "state": "published",
+  "source": {
+    "key": "rl:ransomhouse:accuratefasteners",
+    "hash": "46abba9d2dd0e521f50a1b2b5cba234ca6995352082f42a97851e0ffadb9de0f"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ransomhouse"
+  ],
+  "victim": {
+    "name": "ACCURATE FASTENERS LTD"
+  },
+  "actorNames": [
+    "RansomHouse"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49230",
+      "name": "ACCURATE FASTENERS LTD"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00143",
+      "name": "RansomHouse",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ransomhouse|ACCURATE FASTENERS LTD"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ransomhouse"
+  ],
+  "texts": {
+    "en": {
+      "title": "ACCURATE FASTENERS LTD ransomware attack (RansomHouse, 2026)",
+      "summary": "ACCURATE FASTENERS LTD was named on the RansomHouse data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ACCURATE FASTENERS LTD (RansomHouse, 2026)",
+      "summary": "ACCURATE FASTENERS LTD a été désigné sur le site de fuite (extorsion) du groupe RansomHouse le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:42.508Z",
+  "updatedAt": "2026-12-08T05:55:42.508Z"
+}

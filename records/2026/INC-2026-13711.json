@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-13711",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-woolworths-group",
+    "hash": "3d89fb046eac36295c6bf193cd127ff73d6a2b9554bd582e607c46505e3d0eea"
+  },
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "AU",
+    "NZ"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Woolworths Group"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-48254",
+      "name": "Woolworths Group"
+    }
+  ],
+  "references": [
+    "https://www.itnews.com.au/news/woolworths-shuts-web-properties-as-second-cyber-incident-detected-630975"
+  ],
+  "texts": {
+    "en": {
+      "title": "Woolworths Group shuts online shopping after a further cyber incident",
+      "summary": "Woolworths Group told the ASX on 8 December 2026 that it had identified a further cyber security incident, with potential unauthorised activity by cybercriminals across additional systems, and had isolated the systems concerned as a precaution, according to iTnews. Online shopping and Everyday Rewards services for Woolworths supermarkets in Australia and New Zealand, and the Big W and Milkrun sites, were temporarily shut; the company said in-store shopping was normal and that government cyber authorities were involved. It follows the breach of the group's customer database disclosed on 4 December; the company has not said whether the two are linked or whether data was taken this time."
+    },
+    "fr": {
+      "title": "Woolworths Group ferme ses ventes en ligne après un nouvel incident",
+      "summary": "Woolworths Group a indiqué à l’ASX le 8 décembre 2026 avoir identifié un nouvel incident de cybersécurité, une activité potentiellement non autorisée de cybercriminels sur d’autres systèmes, et avoir isolé ces systèmes par précaution, selon iTnews. Les achats en ligne et les services Everyday Rewards des supermarchés Woolworths en Australie et en Nouvelle-Zélande, ainsi que les sites Big W et Milkrun, ont été temporairement fermés ; l’entreprise précise que les achats en magasin se déroulent normalement et que les autorités cyber de l’État sont associées. Cela fait suite à l’intrusion dans la base clients du groupe annoncée le 4 décembre ; l’entreprise n’a pas dit si les deux sont liées ni si des données ont été emportées cette fois."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:58.085Z",
+  "createdAt": "2026-12-08T05:54:58.086Z",
+  "updatedAt": "2026-12-08T05:54:58.086Z"
+}

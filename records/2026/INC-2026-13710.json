@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-13710",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-pal",
+    "hash": "6a746c5a50cb0acd7659382423c135ead97bf737456823df54c29e40c2613eff"
+  },
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 9600000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Pal"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49179",
+      "name": "Pal"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261208593063.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pal: PAL CLOSET breach leaks about 9.6 million member accounts",
+      "summary": "Pal Group Holdings told the Tokyo Stock Exchange on 8 December 2026 that on 1 December its subsidiary Pal found unauthorised access by a third party to the systems of its PAL CLOSET online store, made through a vulnerability in part of the system, and has concluded that about 9.6 million member accounts stored on the server were taken, including about 4.08 million with order data. The data includes names, emails, hashed passwords, gender, dates of birth, membership details, delivery names, addresses and phone numbers, and covers former members; card data is not held. Pal fixed the flaw and reopened the site on 2 December, and says no misuse has been found so far."
+    },
+    "fr": {
+      "title": "Pal : la fuite de PAL CLOSET touche environ 9,6 millions de comptes",
+      "summary": "Pal Group Holdings a indiqué à la Bourse de Tokyo le 8 décembre 2026 que, le 1er décembre, sa filiale Pal avait constaté un accès non autorisé d’un tiers aux systèmes de sa boutique en ligne PAL CLOSET, obtenu par une vulnérabilité d’une partie du système, et a conclu au vol d’environ 9,6 millions de comptes de membres stockés sur le serveur, dont environ 4,08 millions avec des données de commande. Les données comprennent noms, e-mails, mots de passe hachés, sexe, dates de naissance, informations d’adhésion, noms, adresses et téléphones de livraison, y compris d’anciens membres ; aucune donnée de carte n’est conservée. Pal a corrigé la faille et rouvert le site le 2 décembre, et dit n’avoir constaté aucun usage frauduleux à ce stade."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:57.912Z",
+  "createdAt": "2026-12-08T05:54:57.912Z",
+  "updatedAt": "2026-12-08T05:54:57.912Z"
+}

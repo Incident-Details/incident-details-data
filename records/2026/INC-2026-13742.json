@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13742",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:louisianacourtofappealthirdcircuit",
+    "hash": "b5099f23ba7beffb912ac4cd9de9b8c0d1856a831a34f1b36d3ec4a50b35d887"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Louisiana Court of Appeal Third Circuit"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49205",
+      "name": "Louisiana Court of Appeal Third Circuit"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Louisiana Court of Appeal Third Circuit"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Louisiana Court of Appeal Third Circuit ransomware attack (TheGentlemen, 2026)",
+      "summary": "Louisiana Court of Appeal Third Circuit was named on the TheGentlemen data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Louisiana Court of Appeal Third Circuit (TheGentlemen, 2026)",
+      "summary": "Louisiana Court of Appeal Third Circuit a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:39.794Z",
+  "updatedAt": "2026-12-08T05:55:39.794Z"
+}

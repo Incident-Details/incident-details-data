@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13782",
+  "state": "published",
+  "source": {
+    "key": "rl:redwire:ochsnerhealth",
+    "hash": "0978de8009f80c571ecd75efd5e6520be8a521d60e1159c1b751f22be59a4456"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redwire"
+  ],
+  "victim": {
+    "name": "Ochsner Health"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-32025",
+      "name": "Ochsner Health"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redwire|Ochsner Health"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redwire"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ochsner Health ransomware attack (Redwire, 2026)",
+      "summary": "Ochsner Health was named on the Redwire data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Ochsner Health (Redwire, 2026)",
+      "summary": "Ochsner Health a été désigné sur le site de fuite (extorsion) du groupe Redwire le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:44.102Z",
+  "updatedAt": "2026-12-08T05:55:44.102Z"
+}

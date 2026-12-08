@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13735",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:thomastechnologypartners",
+    "hash": "ae950f02a39ff7e0a359dc7dc92f87558a5a95b0d23be255df58fb55e53e4117"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "information"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Thomas Technology Partners"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49198",
+      "name": "Thomas Technology Partners"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Thomas Technology Partners"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Thomas Technology Partners ransomware attack (n0n, 2026)",
+      "summary": "Thomas Technology Partners was named on the n0n data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Thomas Technology Partners (n0n, 2026)",
+      "summary": "Thomas Technology Partners a été désigné sur le site de fuite (extorsion) du groupe n0n le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:39.064Z",
+  "updatedAt": "2026-12-08T05:55:39.064Z"
+}

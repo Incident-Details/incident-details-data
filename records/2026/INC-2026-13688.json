@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-13688",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-20-triple-whale",
+    "hash": "3332a507349666fd63f1789b56cea61afaa56a04cc430cece9e6842832834429"
+  },
+  "disclosedOn": "2026-11-20",
+  "confirmedOn": "2026-11-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US",
+    "IT",
+    "JP"
+  ],
+  "tags": [
+    "ai-enabled"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Triple Whale"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49154",
+      "name": "Triple Whale"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49155",
+      "name": "Alessi"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49156",
+      "name": "Tsuchiya Kaban"
+    }
+  ],
+  "references": [
+    "https://www.ithome.com.tw/news/181081"
+  ],
+  "texts": {
+    "en": {
+      "title": "Triple Whale: AI-driven intrusion exposes merchants' customer data",
+      "summary": "Triple Whale, a US e-commerce analytics company, disclosed a security incident on 20 November 2026; in an update of 3 December its co-founder said it found unauthorised access to some internal systems on 31 October, stopped it on 1 November and began notifying brands on 3 November, and that the attackers used AI agents of the ARTEX framework, according to iThome. About a third of its business customers are affected to some degree, with shoppers' names, emails, phone numbers, addresses, spending and order details taken; Triple Whale says no passwords, bank accounts or full card data were accessed. On 2 December it found the attackers had also reached its CRM and may hold staff email addresses of up to 74,000 merchants; Alessi and Tsuchiya Kaban's objcts.io notified their own customers."
+    },
+    "fr": {
+      "title": "Triple Whale : une intrusion pilotée par IA expose des données de clients de marchands",
+      "summary": "Triple Whale, société américaine d’analyse pour le commerce en ligne, a annoncé un incident de sécurité le 20 novembre 2026 ; dans une mise à jour du 3 décembre, son cofondateur indique avoir découvert le 31 octobre un accès non autorisé à des systèmes internes, l’avoir stoppé le 1er novembre et avoir commencé à prévenir les marques le 3 novembre, les attaquants ayant utilisé des agents d’IA du framework ARTEX, selon iThome. Environ un tiers de ses clients professionnels sont touchés à des degrés divers, avec vol de noms, e-mails, téléphones, adresses, montants d’achat et détails de commandes de consommateurs ; Triple Whale affirme qu’aucun mot de passe, compte bancaire ni numéro de carte complet n’a été consulté. Le 2 décembre, elle a découvert que les attaquants avaient aussi atteint son CRM et pourraient détenir les adresses e-mail de salariés de jusqu’à 74 000 marchands ; Alessi et objcts.io, marque de Tsuchiya Kaban, ont prévenu leurs propres clients."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:55.064Z",
+  "createdAt": "2026-12-08T05:54:55.065Z",
+  "updatedAt": "2026-12-08T05:54:55.065Z"
+}

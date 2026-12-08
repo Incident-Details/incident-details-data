@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13762",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:cardialysisbv",
+    "hash": "151da888cb4a1a528cf415aed91fcfcbff8311dc7026c9fd13fb4c22bb069272"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "Cardialysis B.V"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49225",
+      "name": "Cardialysis B.V"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|Cardialysis B.V."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cardialysis B.V ransomware attack (Inc Ransom, 2026)",
+      "summary": "Cardialysis B.V was named on the Inc Ransom data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Cardialysis B.V (Inc Ransom, 2026)",
+      "summary": "Cardialysis B.V a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:41.850Z",
+  "updatedAt": "2026-12-08T05:55:41.850Z"
+}

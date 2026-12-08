@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13697",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-change-vivienne",
+    "hash": "7837390245825a98dac748b0ae6889f73aa83ef5a7dde2be59c9f752f91de497"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Change Vivienne"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49164",
+      "name": "Change Vivienne"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/change-vivienne-une-cyberattaque-menace-les-donnees-et-la-securite-des-acheteurs-dor/",
+    "https://frenchbreaches.com/alertes/change-vivienne-cyberattaque-fuite-donnees-clients-or-mxdkxw0s4gpgad01dgq"
+  ],
+  "texts": {
+    "en": {
+      "title": "Change Vivienne: gold buyers' addresses and invoices exposed",
+      "summary": "Change Vivienne, a Paris dealer in gold, silver and precious metals, told customers that a security audit on 27 November 2026 found unauthorised access by a third party to part of its information system, which has been cut off, and that personal data linked to orders, including postal addresses and some invoices, may have been exposed, according to the notice Cyberattaque.org published on 7 December. The company warns customers to be wary of unusual visits to their homes and never to disclose what valuables they hold or where; it has not said how long the access lasted, how it was gained or how many customers are concerned, and its investigation continues."
+    },
+    "fr": {
+      "title": "Change Vivienne : adresses et factures d’acheteurs d’or exposées",
+      "summary": "Change Vivienne, négociant parisien en or, argent et métaux précieux, a informé ses clients qu’un audit de sécurité réalisé le 27 novembre 2026 avait révélé l’accès non autorisé d’un tiers à une partie de son système d’information, depuis neutralisé, et que des données personnelles liées aux commandes, dont des adresses postales et certaines factures, ont pu être exposées, selon la notification publiée par Cyberattaque.org le 7 décembre. L’entreprise appelle ses clients à se méfier de visites inhabituelles à leur domicile et à ne jamais dire quels biens ils détiennent ni où ; elle n’a précisé ni la durée de l’accès, ni la façon dont il a été obtenu, ni le nombre de clients concernés, et son enquête se poursuit."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:56.272Z",
+  "createdAt": "2026-12-08T05:54:56.273Z",
+  "updatedAt": "2026-12-08T05:54:56.273Z"
+}

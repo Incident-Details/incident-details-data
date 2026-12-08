@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-13689",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-25-mext",
+    "hash": "b16b729e110556fb8ae71451eed09a5de42a023d2c0d6a6eca41933940dd5322"
+  },
+  "disclosedOn": "2026-11-25",
+  "confirmedOn": "2026-11-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 163953
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Ministry of Education, Culture, Sports, Science and Technology"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49157",
+      "name": "Ministry of Education, Culture, Sports, Science and Technology"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/08/56990.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Japan's education ministry: procurement system server breached",
+      "summary": "Japan's Ministry of Education, Culture, Sports, Science and Technology said on 25 November 2026 that it detected unauthorised access by a third party to a server of its government procurement information system on 1 October, and that an investigation with outside specialists found the contents of the server's database may have leaked, according to ScanNetSecurity. The information concerned is up to 1,778 email addresses and up to 163,953 entries of supplier company names and representatives' names. The ministry has cut the system's internal and external communications and is still investigating the cause."
+    },
+    "fr": {
+      "title": "Ministère japonais de l’Éducation : serveur du système d’achats piraté",
+      "summary": "Le ministère japonais de l’Éducation, de la Culture, des Sports, des Sciences et de la Technologie a indiqué le 25 novembre 2026 avoir détecté le 1er octobre un accès non autorisé d’un tiers à un serveur de son système d’information sur les marchés publics, et qu’une enquête menée avec des spécialistes externes a montré que le contenu de la base de données du serveur a pu fuiter, selon ScanNetSecurity. Sont concernées jusqu’à 1 778 adresses e-mail et jusqu’à 163 953 entrées de noms d’entreprises fournisseurs et de leurs représentants. Le ministère a coupé les communications internes et externes du système et poursuit l’enquête sur la cause."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:55.271Z",
+  "createdAt": "2026-12-08T05:54:55.271Z",
+  "updatedAt": "2026-12-08T05:54:55.271Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-13707",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-odk-solutions",
+    "hash": "91e9e3068871e637527cd949971e7ef21b7d2ebaa7c975b793c06f76850b9ceb"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 42000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "ODK Solutions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49175",
+      "name": "ODK Solutions"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49176",
+      "name": "PWM Japan Securities"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261207592730.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "ODK Solutions: flaw in KIZUNA-X exposes PWM Japan Securities accounts",
+      "summary": "ODK Solutions told the Tokyo Stock Exchange on 7 December 2026 that a third party had accessed KIZUNA-X, the web trading system for independent financial advisers it provides only to PWM Japan Securities, after server load and errors on 2 December led it to detect the intrusion. Some screens that should have required authentication could be viewed without it: up to about 42,000 accounts' numbers, names, buying power and holdings totals may have been viewed, with emails and user IDs for about 12,000 and full details, including addresses, bank accounts and declared income and assets, for 303. Passwords and My Number were not included, and no fraudulent trades or withdrawals have been found."
+    },
+    "fr": {
+      "title": "ODK Solutions : une faille de KIZUNA-X expose des comptes de PWM Japan Securities",
+      "summary": "ODK Solutions a indiqué à la Bourse de Tokyo le 7 décembre 2026 qu’un tiers avait accédé à KIZUNA-X, le système de courtage en ligne pour conseillers financiers indépendants qu’elle fournit uniquement à PWM Japan Securities, une surcharge et des erreurs du serveur le 2 décembre l’ayant conduite à détecter l’intrusion. Certains écrans censés exiger une authentification étaient consultables sans : jusqu’à environ 42 000 comptes ont pu être vus avec numéro, nom, pouvoir d’achat et total des avoirs, avec e-mail et identifiant pour environ 12 000 d’entre eux et le détail complet, dont adresse, comptes bancaires et revenus et patrimoine déclarés, pour 303. Les mots de passe et numéros My Number ne sont pas concernés, et aucune opération ou retrait frauduleux n’a été constaté."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:57.607Z",
+  "createdAt": "2026-12-08T05:54:57.608Z",
+  "updatedAt": "2026-12-08T05:54:57.608Z"
+}

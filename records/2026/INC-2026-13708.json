@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-13708",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-olympique-lyonnais",
+    "hash": "1bcfde3f1df517d4700a3543332e701fe3dd20dd7f6030d6c1a2775872fecafa"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-11-25",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Olympique Lyonnais"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49177",
+      "name": "Olympique Lyonnais"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/olympique-lyonnais-les-donnees-personnelles-des-supporters-exposees-apres-une-cyberattaque/",
+    "https://frenchbreaches.com/alertes/olympique-lyonnais-ol-cyberattaque-fuite-donnees-supporters-mxdguppds50mzdaaykq"
+  ],
+  "texts": {
+    "en": {
+      "title": "Olympique Lyonnais: Groupama Stadium app users' data exposed at a provider",
+      "summary": "Olympique Lyonnais emailed users of its Groupama Stadium app that an intrusion attempt on 25 November 2026, in an environment run by one of its technical providers, may have exposed their names, email and postal addresses, phone numbers, dates of birth, ticketing identifiers and consent preferences, according to the copy Cyberattaque.org published on 7 December. The club says it was told only on 3 December, that no passwords, bank details or tickets are concerned, and that the access was blocked and the flaws fixed; it has not named the provider or said how many people are affected. FC Nantes and FC Lorient reported incidents at a provider on the same date, and Cyberattaque.org says all three use the app developer bFAN Sports."
+    },
+    "fr": {
+      "title": "Olympique Lyonnais : données d’utilisateurs de l’appli Groupama Stadium exposées",
+      "summary": "L’Olympique Lyonnais a écrit aux utilisateurs de son application Groupama Stadium qu’une tentative d’intrusion survenue le 25 novembre 2026 dans un environnement géré par l’un de ses prestataires techniques a pu exposer leurs noms, adresses e-mail et postales, numéros de téléphone, dates de naissance, identifiants de billetterie et préférences de consentement, selon la copie publiée par Cyberattaque.org le 7 décembre. Le club dit n’avoir été prévenu que le 3 décembre, précise qu’aucun mot de passe, coordonnée bancaire ni billet n’est concerné et que l’accès a été bloqué et les failles corrigées ; il n’a ni nommé le prestataire ni dit combien de personnes sont touchées. Le FC Nantes et le FC Lorient ont signalé un incident chez un prestataire à la même date, et Cyberattaque.org indique que les trois clubs font appel au développeur d’applications bFAN Sports."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:57.708Z",
+  "createdAt": "2026-12-08T05:54:57.709Z",
+  "updatedAt": "2026-12-08T05:54:57.709Z"
+}

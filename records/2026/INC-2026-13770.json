@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13770",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:maerkibaumann",
+    "hash": "c08766cb75f0532e176f908043122fc9311ed9618907a48f79812415eeb238d0"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "Maerki Baumann & Co. AG"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49233",
+      "name": "Maerki Baumann & Co. AG"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|Maerki Baumann & Co. AG"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "Maerki Baumann & Co. AG ransomware attack (Inc Ransom, 2026)",
+      "summary": "Maerki Baumann & Co. AG was named on the Inc Ransom data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Maerki Baumann & Co. AG (Inc Ransom, 2026)",
+      "summary": "Maerki Baumann & Co. AG a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:42.851Z",
+  "updatedAt": "2026-12-08T05:55:42.851Z"
+}

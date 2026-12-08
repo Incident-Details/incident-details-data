@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13734",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:tractorsupply",
+    "hash": "a46713ada763e4cd274ad7986b87ae6f03378603a2db959ab058bdf0d3c91a87"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Tractor Supply Company"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49197",
+      "name": "Tractor Supply Company"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Tractor Supply Company"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tractor Supply Company ransomware attack (n0n, 2026)",
+      "summary": "Tractor Supply Company was named on the n0n data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Tractor Supply Company (n0n, 2026)",
+      "summary": "Tractor Supply Company a été désigné sur le site de fuite (extorsion) du groupe n0n le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-07T12:00:00.000Z",
+  "createdAt": "2026-12-08T05:55:38.967Z",
+  "updatedAt": "2026-12-08T05:55:38.967Z"
+}

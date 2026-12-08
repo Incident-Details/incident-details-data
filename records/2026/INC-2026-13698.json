@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-13698",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-clinique-bizet",
+    "hash": "de619d7dd2157922eb40f04e743bd450aff90bfc42fd902fb9a939b1de98c608"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Clinique Bizet"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49165",
+      "name": "Clinique Bizet"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/clinique-bizet-paris-cyberattaque-annulation-operations-chirurgicales-mxdl5svrplpjg9iziy",
+    "https://www.cyberattaque.org/cyberattaque-la-clinique-bizet-annule-toutes-ses-operations-pendant-deux-jours/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Clinique Bizet cancels all surgery after a cyberattack",
+      "summary": "The Clinique Bizet, a private hospital in Paris's 16th arrondissement belonging to the Hexagone Santé Paris group, said on its website on 7 December 2026 that a major IT incident had forced it to cancel all surgery scheduled for 7 and 8 December, while keeping consultations, and that its usual phone lines and internet connections were down. France Inter reported, from the clinic, that close to 150 operations were cancelled on the first day, that all the software used by care staff was affected and that the attackers had demanded a ransom; according to Radio France, the clinic did not yet know on 7 December whether its backups were usable. No theft of data has been confirmed and no attacker named."
+    },
+    "fr": {
+      "title": "La clinique Bizet annule toute la chirurgie après une cyberattaque",
+      "summary": "La clinique Bizet, établissement privé du 16e arrondissement de Paris appartenant au groupe Hexagone Santé Paris, a annoncé sur son site le 7 décembre 2026 qu’un incident informatique majeur l’obligeait à annuler toutes les interventions chirurgicales prévues les 7 et 8 décembre, les consultations étant maintenues, et que ses lignes téléphoniques et connexions Internet habituelles étaient coupées. France Inter a rapporté, auprès de la clinique, que près de 150 opérations avaient été annulées le premier jour, que l’ensemble des logiciels des soignants était touché et que les attaquants avaient demandé une rançon ; selon Radio France, la clinique ignorait encore le 7 décembre si ses sauvegardes étaient exploitables. Aucun vol de données n’a été confirmé et aucun attaquant n’a été nommé."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:56.373Z",
+  "createdAt": "2026-12-08T05:54:56.374Z",
+  "updatedAt": "2026-12-08T05:54:56.374Z"
+}

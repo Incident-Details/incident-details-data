@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-13691",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-02-fukoku-life",
+    "hash": "c5a9a1943be4204d649ae2508d6382fe10418a7bf688092688e1e3848f187f74"
+  },
+  "disclosedOn": "2026-12-02",
+  "confirmedOn": "2026-12-02",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 520000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Fukoku Life"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49159",
+      "name": "Fukoku Life"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/08/56991.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fukoku Life: customer portal breach may expose 520,000 customers",
+      "summary": "Fukoku Mutual Life Insurance said on 2 December 2026 that after detecting an unusually large volume of access to its Fukoku Life customer My Page on 1 December, it found that a third party had gained unauthorised access and confirmed a leak of customers' personal information, according to ScanNetSecurity. About 520,000 people may be affected: names of policyholders and insured persons, dates of birth, gender, addresses, phone numbers, policy numbers and, for contracts paid by direct debit, bank account details. The insurer suspended the My Page service, is contacting the customers concerned and has not said how access was gained."
+    },
+    "fr": {
+      "title": "Fukoku Life : intrusion dans l’espace client, 520 000 clients concernés",
+      "summary": "L’assureur vie japonais Fukoku Mutual Life a indiqué le 2 décembre 2026 qu’après avoir détecté le 1er décembre un volume d’accès anormalement élevé sur son espace client en ligne, il avait constaté un accès non autorisé d’un tiers et une fuite de données personnelles de clients, selon ScanNetSecurity. Environ 520 000 personnes pourraient être concernées : noms des souscripteurs et des assurés, dates de naissance, sexe, adresses, numéros de téléphone, numéros de contrat et, pour les contrats payés par prélèvement, coordonnées bancaires. L’assureur a suspendu l’espace client, contacte les personnes concernées et n’a pas dit comment l’accès a été obtenu."
+    }
+  },
+  "publishedAt": "2026-12-08T05:54:55.525Z",
+  "createdAt": "2026-12-08T05:54:55.526Z",
+  "updatedAt": "2026-12-08T05:54:55.526Z"
+}
