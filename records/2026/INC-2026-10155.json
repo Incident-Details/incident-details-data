@@ -6,23 +6,30 @@
     "hash": "349daa4e1354b59caa1d18e9d9ffa2f5b00a0e3360b7fff9cb9b2ea672759dba"
   },
   "disclosedOn": "2026-09-25",
+  "confirmedOn": "2026-09-29",
   "claim": {
     "claimedOn": "2026-09-25"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "information"
+  ],
+  "countries": [
+    "JP"
   ],
   "tags": [
     "ransomware",
     "leak-site",
     "everest"
   ],
+  "harm": {
+    "data": "published"
+  },
   "victim": {
     "name": "UNIRITA"
   },
@@ -46,19 +53,20 @@
     "ransomlook": "everest|UNIRITA"
   },
   "references": [
-    "https://www.ransomlook.io/group/everest"
+    "https://www.ransomlook.io/group/everest",
+    "https://www.release.tdnet.info/inbs/140120261207592745.pdf"
   ],
   "texts": {
     "en": {
-      "title": "UNIRITA ransomware attack (Everest, 2026)",
-      "summary": "UNIRITA was named on the Everest data-leak (extortion) site on 25 September 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "UNIRITA: document-management system breached, stolen files posted online",
+      "summary": "The Everest extortion group named the Japanese software company UNIRITA on its leak site on 25 September 2026. UNIRITA has reported since 29 September an intrusion by a third party into its internal document-management system; in its sixth update, filed with the Tokyo Stock Exchange on 7 December, it says outside monitors found on 30 November that information believed stolen in the attack had been posted again at another address of a file-sharing service, which was taken down on 4 December after its requests. The company's filings do not name the attacker."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre UNIRITA (Everest, 2026)",
-      "summary": "UNIRITA a été désigné sur le site de fuite (extorsion) du groupe Everest le 25 septembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "UNIRITA : système de gestion documentaire piraté, fichiers volés publiés",
+      "summary": "Le groupe d’extorsion Everest a désigné l’éditeur de logiciels japonais UNIRITA sur son site de fuite le 25 septembre 2026. UNIRITA fait état depuis le 29 septembre d’une intrusion d’un tiers dans son système interne de gestion documentaire ; dans sa sixième mise à jour, déposée à la Bourse de Tokyo le 7 décembre, elle indique que des prestataires de surveillance ont constaté le 30 novembre que des informations vraisemblablement volées lors de l’attaque avaient de nouveau été publiées à une autre adresse d’un service de partage de fichiers, supprimée le 4 décembre à sa demande. Les déclarations de l’entreprise ne nomment pas l’attaquant."
     }
   },
   "publishedAt": "2026-09-25T12:00:00.000Z",
   "createdAt": "2026-12-01T13:37:27.194Z",
-  "updatedAt": "2026-12-01T13:37:27.194Z"
+  "updatedAt": "2026-12-08T05:42:51.000Z"
 }

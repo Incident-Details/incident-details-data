@@ -10,13 +10,16 @@
     "claimedOn": "2026-12-06"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "manufacturing"
+  ],
+  "countries": [
+    "CH"
   ],
   "tags": [
     "ransomware",
@@ -46,19 +49,21 @@
     "ransomlook": "emperador|Nestle"
   },
   "references": [
-    "https://www.ransomlook.io/group/emperador"
+    "https://www.ransomlook.io/group/emperador",
+    "https://www.watson.ch/wirtschaft/schweiz/806686628-80-millionen-dollar-gefordert-nestle-untersucht-moeglichen-cyberangriff",
+    "https://www.kathimerini.gr/world/564638389/pithani-kyvernoepithesi-sti-nestle-chaker-apeilisan-na-dimosiopoiisoyn-esoterika-dedomena-tis/"
   ],
   "texts": {
     "en": {
-      "title": "Nestle ransomware attack (Emperador, 2026)",
-      "summary": "Nestle was named on the Emperador data-leak (extortion) site on 6 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Nestlé investigates a data theft claimed by the Emperador group",
+      "summary": "The Emperador extortion group listed Nestlé on its leak site on 6 December 2026 and, according to Cyberattaque.org as relayed by the Swiss agency AWP, says it holds several hundred thousand internal files, including employee records, customer personal data and IT material on the NestPay payment system, and demands 80 million US dollars. A Nestlé spokesperson told AFP the company is investigating a possible cybersecurity incident with outside experts and has seen no impact on its business so far; it neither confirmed nor denied the claim to AWP. The figures are the group's own and have not been verified."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Nestle (Emperador, 2026)",
-      "summary": "Nestle a été désigné sur le site de fuite (extorsion) du groupe Emperador le 6 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Nestlé enquête sur un vol de données revendiqué par le groupe Emperador",
+      "summary": "Le groupe d’extorsion Emperador a inscrit Nestlé sur son site de fuite le 6 décembre 2026 et, selon Cyberattaque.org cité par l’agence suisse AWP, affirme détenir plusieurs centaines de milliers de fichiers internes, dont des dossiers d’employés, des données personnelles de clients et des éléments informatiques liés au système de paiement NestPay, et réclame 80 millions de dollars. Un porte-parole de Nestlé a déclaré à l’AFP que l’entreprise enquête avec des experts externes sur un possible incident de cybersécurité et n’a constaté à ce stade aucun effet sur ses activités ; il n’a ni confirmé ni démenti la revendication auprès d’AWP. Les chiffres sont ceux du groupe et n’ont pas été vérifiés."
     }
   },
   "publishedAt": "2026-12-06T12:00:00.000Z",
   "createdAt": "2026-12-07T05:50:04.756Z",
-  "updatedAt": "2026-12-07T05:50:04.756Z"
+  "updatedAt": "2026-12-08T05:42:41.000Z"
 }
