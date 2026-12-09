@@ -6,11 +6,13 @@
     "hash": "002493f4cc0fee8728b523aa0e4a254796b634c74e81b4a154a91c58f93cc85b"
   },
   "disclosedOn": "2026-10-01",
+  "occurredOn": "2026-05-31",
+  "confirmedOn": "2026-12-07",
   "claim": {
     "claimedOn": "2026-10-01"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
@@ -23,6 +25,10 @@
     "leak-site",
     "genesis"
   ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
   "victim": {
     "name": "TLC Perinatal"
   },
@@ -46,19 +52,20 @@
     "ransomlook": "genesis|TLC Perinatal"
   },
   "references": [
-    "https://www.ransomlook.io/group/genesis"
+    "https://www.ransomlook.io/group/genesis",
+    "https://www.hipaajournal.com/five-healthcare-providers-data-breaches/"
   ],
   "texts": {
     "en": {
       "title": "TLC Perinatal ransomware attack (GENESIS, 2026)",
-      "summary": "TLC Perinatal was named on the GENESIS data-leak (extortion) site on 1 October 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "summary": "TLC Perinatal was named on the GENESIS data-leak (extortion) site on 1 October 2026. The record rests on the group's listing, as RansomLook recorded it. TLC Perinatal reported to the US health department that an unauthorised party accessed its network and copied patient information between 31 May and 21 August 2026, including diagnoses, insurance details and some Social Security numbers, according to the HIPAA Journal on 7 December."
     },
     "fr": {
       "title": "Attaque par rançongiciel contre TLC Perinatal (GENESIS, 2026)",
-      "summary": "TLC Perinatal a été désigné sur le site de fuite (extorsion) du groupe GENESIS le 1 octobre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "summary": "TLC Perinatal a été désigné sur le site de fuite (extorsion) du groupe GENESIS le 1 octobre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée. Selon le HIPAA Journal du 7 décembre, TLC Perinatal a signalé au ministère américain de la Santé qu’un tiers non autorisé avait accédé à son réseau et copié des données de patients entre le 31 mai et le 21 août 2026, dont des diagnostics, des informations d’assurance et des numéros de sécurité sociale."
     }
   },
   "publishedAt": "2026-10-01T12:00:00.000Z",
   "createdAt": "2026-12-01T13:37:39.888Z",
-  "updatedAt": "2026-12-01T22:58:31.263Z"
+  "updatedAt": "2026-12-09T20:00:00.000Z"
 }

@@ -26,6 +26,10 @@
     "leak-site",
     "emperador"
   ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "financial"
+  },
   "victim": {
     "name": "Afflelou"
   },
@@ -49,19 +53,20 @@
     "ransomlook": "emperador|Afflelou"
   },
   "references": [
-    "https://www.ransomlook.io/group/emperador"
+    "https://www.ransomlook.io/group/emperador",
+    "https://frenchbreaches.com/alertes/afflelou-rw_UVdabWJHVnNiM1ZBWlcxd1pYSmhaRzl5"
   ],
   "texts": {
     "en": {
       "title": "Afflelou ransomware attack (Emperador, 2026)",
-      "summary": "Afflelou was named on the Emperador data-leak (extortion) site on 26 October 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "summary": "Afflelou was named on the Emperador data-leak (extortion) site on 26 October 2026. The record rests on the group's listing, as RansomLook recorded it. FrenchBreaches, which examined the file Emperador published, counted 921 customer accounts and payment records with partly masked card numbers on 8 December 2026; Afflelou has not confirmed."
     },
     "fr": {
       "title": "Attaque par rançongiciel contre Afflelou (Emperador, 2026)",
-      "summary": "Afflelou a été désigné sur le site de fuite (extorsion) du groupe Emperador le 26 octobre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "summary": "Afflelou a été désigné sur le site de fuite (extorsion) du groupe Emperador le 26 octobre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée. FrenchBreaches, qui a examiné le fichier publié par Emperador, y a compté le 8 décembre 2026 921 comptes clients et des enregistrements de paiement avec des numéros de carte partiellement masqués ; Afflelou n’a pas confirmé."
     }
   },
   "publishedAt": "2026-10-26T12:00:00.000Z",
   "createdAt": "2026-12-01T13:38:17.660Z",
-  "updatedAt": "2026-12-01T22:58:31.263Z"
+  "updatedAt": "2026-12-09T20:00:00.000Z"
 }

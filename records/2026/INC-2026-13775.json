@@ -6,11 +6,12 @@
     "hash": "f3b10cc4c4274fedea3b3fbaaa7be1a07515c84a959270027640016813d77aa7"
   },
   "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-08",
   "claim": {
     "claimedOn": "2026-12-07"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
@@ -46,19 +47,20 @@
     "ransomlook": "vortex|CompuGroup Medical"
   },
   "references": [
-    "https://www.ransomlook.io/group/vortex"
+    "https://www.ransomlook.io/group/vortex",
+    "https://borncity.com/blog/2026/12/08/vortex-ransomware-gruppe-listet-compugroup-medical-dez-2026/"
   ],
   "texts": {
     "en": {
       "title": "CompuGroup Medical ransomware attack (Vortex, 2026)",
-      "summary": "CompuGroup Medical was named on the Vortex data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "summary": "CompuGroup Medical was named on the Vortex data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it. A CompuGroup Medical spokesperson told Borncity on 8 December 2026 that it had detected a security incident at its US site, by current knowledge affecting a single account, and was checking whether data had left its systems."
     },
     "fr": {
       "title": "Attaque par rançongiciel contre CompuGroup Medical (Vortex, 2026)",
-      "summary": "CompuGroup Medical a été désigné sur le site de fuite (extorsion) du groupe Vortex le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "summary": "CompuGroup Medical a été désigné sur le site de fuite (extorsion) du groupe Vortex le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée. Un porte-parole de CompuGroup Medical a indiqué à Borncity le 8 décembre 2026 qu’un incident de sécurité avait été détecté sur son site américain, touchant à ce stade un seul compte, et que l’entreprise vérifiait si des données étaient sorties de ses systèmes."
     }
   },
   "publishedAt": "2026-12-07T12:00:00.000Z",
   "createdAt": "2026-12-08T05:55:43.363Z",
-  "updatedAt": "2026-12-08T05:55:43.363Z"
+  "updatedAt": "2026-12-09T20:00:00.000Z"
 }

@@ -6,12 +6,14 @@
     "hash": "c08766cb75f0532e176f908043122fc9311ed9618907a48f79812415eeb238d0"
   },
   "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-01",
   "claim": {
     "claimedOn": "2026-12-07"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
+    "vector": "supply-chain",
     "motive": "financial",
     "actorType": "criminal"
   },
@@ -23,6 +25,9 @@
     "leak-site",
     "incransom"
   ],
+  "harm": {
+    "data": "stolen"
+  },
   "victim": {
     "name": "Maerki Baumann & Co. AG"
   },
@@ -46,19 +51,20 @@
     "ransomlook": "inc ransom|Maerki Baumann & Co. AG"
   },
   "references": [
-    "https://www.ransomlook.io/group/inc%20ransom"
+    "https://www.ransomlook.io/group/inc%20ransom",
+    "https://www.maerki-baumann.ch/en/our-bank/media-releases/cyber-attack-external-it-service-provider"
   ],
   "texts": {
     "en": {
       "title": "Maerki Baumann & Co. AG ransomware attack (Inc Ransom, 2026)",
-      "summary": "Maerki Baumann & Co. AG was named on the Inc Ransom data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "summary": "Maerki Baumann & Co. AG was named on the Inc Ransom data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it. Maerki Baumann said on 1 December 2026 that criminals took archived client and employee data by attacking an external IT service provider, that they had no access to accounts or login credentials, and that it informed the police and FINMA; the number of client records is INC Ransom's claim."
     },
     "fr": {
       "title": "Attaque par rançongiciel contre Maerki Baumann & Co. AG (Inc Ransom, 2026)",
-      "summary": "Maerki Baumann & Co. AG a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "summary": "Maerki Baumann & Co. AG a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée. Maerki Baumann a indiqué le 1er décembre 2026 que des criminels avaient emporté des données archivées de clients et de salariés en attaquant un prestataire informatique externe, sans accès aux comptes ni aux identifiants, et qu’elle avait prévenu la police et la FINMA ; le nombre de dossiers clients est celui avancé par INC Ransom."
     }
   },
   "publishedAt": "2026-12-07T12:00:00.000Z",
   "createdAt": "2026-12-08T05:55:42.851Z",
-  "updatedAt": "2026-12-08T05:55:42.851Z"
+  "updatedAt": "2026-12-09T20:00:00.000Z"
 }

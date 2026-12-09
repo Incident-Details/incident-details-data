@@ -16,7 +16,7 @@
     "actorType": "criminal"
   },
   "sectors": [
-    "manufacturing"
+    "education"
   ],
   "countries": [
     "CL"
@@ -26,6 +26,10 @@
     "leak-site",
     "wallstreet"
   ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "special"
+  },
   "victim": {
     "name": "Integra Chile"
   },
@@ -49,19 +53,20 @@
     "ransomlook": "wallstreet|Integra Chile"
   },
   "references": [
-    "https://www.ransomlook.io/group/wallstreet"
+    "https://www.ransomlook.io/group/wallstreet",
+    "https://www.security-chu.com/2026/12/WallStreet-ransomware-ataca-Chile.html"
   ],
   "texts": {
     "en": {
       "title": "Integra Chile ransomware attack (WallStreet, 2026)",
-      "summary": "Integra Chile was named on the WallStreet data-leak (extortion) site on 1 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "summary": "Integra Chile was named on the WallStreet data-leak (extortion) site on 1 December 2026. The record rests on the group's listing, as RansomLook recorded it. The Chilean security blog Security-Chu reported on 8 December 2026 that WallStreet had posted the data, including staff payrolls, criminal-record certificates and identity cards; Integra's own statement has not been read."
     },
     "fr": {
       "title": "Attaque par rançongiciel contre Integra Chile (WallStreet, 2026)",
-      "summary": "Integra Chile a été désigné sur le site de fuite (extorsion) du groupe WallStreet le 1 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "summary": "Integra Chile a été désigné sur le site de fuite (extorsion) du groupe WallStreet le 1 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée. Le blog chilien Security-Chu a indiqué le 8 décembre 2026 que WallStreet avait publié les données, dont des fiches de paie, des extraits de casier judiciaire et des pièces d’identité de salariés ; la déclaration d’Integra n’a pas été consultée."
     }
   },
   "publishedAt": "2026-12-01T12:00:00.000Z",
   "createdAt": "2026-12-01T22:41:57.331Z",
-  "updatedAt": "2026-12-01T22:58:31.263Z"
+  "updatedAt": "2026-12-09T20:00:00.000Z"
 }

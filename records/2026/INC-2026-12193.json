@@ -6,17 +6,23 @@
     "hash": "fcd3777929fc8a05984e826c9539fcc324af4da54d1aae4b72cc325093f73aaf"
   },
   "disclosedOn": "2026-11-24",
+  "occurredOn": "2026-11-15",
+  "confirmedOn": "2026-11-25",
   "claim": {
     "claimedOn": "2026-11-24"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
+    "vector": "credential-abuse",
     "motive": "financial",
-    "actorType": "criminal"
+    "actorType": "criminal",
+    "causes": [
+      "ICE-101"
+    ]
   },
   "sectors": [
-    "unknown"
+    "information"
   ],
   "countries": [
     "JP"
@@ -26,6 +32,11 @@
     "leak-site",
     "incransom"
   ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "special",
+    "downstreamOrgs": 10
+  },
   "victim": {
     "name": "WHI Holdings / Works Human Intelligence"
   },
@@ -49,19 +60,24 @@
     "ransomlook": "inc ransom|WHI Holdings / Works Human Intelligence"
   },
   "references": [
-    "https://www.ransomlook.io/group/inc%20ransom"
+    "https://www.ransomlook.io/group/inc%20ransom",
+    "https://www.whi-holdings.co.jp/ja/news/news-20261125.html",
+    "https://www.whi-holdings.co.jp/ja/news/news-20261201.html",
+    "https://www.issoh.co.jp/tech/details/20665/",
+    "https://www.thestar.com.my/tech/tech-news/2026/12/07/exclusive-cyberattack-disrupts-bain-backed-software-firm-whi039s-ipo-plan-sources-say",
+    "https://aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack"
   ],
   "texts": {
     "en": {
       "title": "WHI Holdings / Works Human Intelligence ransomware attack (Inc Ransom, 2026)",
-      "summary": "WHI Holdings / Works Human Intelligence was named on the Inc Ransom data-leak (extortion) site on 24 November 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "summary": "WHI Holdings / Works Human Intelligence was named on the Inc Ransom data-leak (extortion) site on 24 November 2026. The record rests on the group's listing, as RansomLook recorded it. WHI Holdings said on 25 November and 1 December 2026 that on 15 November an outsider logged in from abroad to an employee account of its subsidiary CyDAS on a cloud storage service that had no multi-factor authentication, took 2,222 files belonging to 10 client companies, including employee data with some sensitive personal information, and posted part of them on a site the attacker runs; on 7 December it withdrew its planned Tokyo listing. WHI did not name Inc Ransom."
     },
     "fr": {
       "title": "Attaque par rançongiciel contre WHI Holdings / Works Human Intelligence (Inc Ransom, 2026)",
-      "summary": "WHI Holdings / Works Human Intelligence a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 24 novembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "summary": "WHI Holdings / Works Human Intelligence a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 24 novembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée. WHI Holdings a indiqué les 25 novembre et 1er décembre 2026 que, le 15 novembre, un tiers s’est connecté depuis l’étranger au compte d’un salarié de sa filiale CyDAS sur un service de stockage en ligne sans authentification multifacteur, a emporté 2 222 fichiers de 10 entreprises clientes, dont des données de salariés comprenant des informations sensibles, et en a publié une partie sur un site qu’il exploite ; le 7 décembre, le groupe a renoncé à son introduction en Bourse à Tokyo. WHI n’a pas nommé Inc Ransom."
     }
   },
   "publishedAt": "2026-11-24T12:00:00.000Z",
   "createdAt": "2026-12-01T13:39:02.791Z",
-  "updatedAt": "2026-12-01T22:58:31.262Z"
+  "updatedAt": "2026-12-09T20:00:00.000Z"
 }
