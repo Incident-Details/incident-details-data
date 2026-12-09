@@ -1,0 +1,56 @@
+{
+  "id": "INC-2008-00005",
+  "state": "published",
+  "source": {
+    "key": "id:2008-03-17-hannaford-bros",
+    "hash": "f1374b35b204b29cc42d862dca53170e162b587128bf6c13c258e86539ee8838"
+  },
+  "disclosedOn": "2008-03-17",
+  "occurredOn": "2007-12-07",
+  "confirmedOn": "2008-03-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "malware",
+    "motive": "financial"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "recordsAffected": 4200000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Hannaford Bros."
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49456",
+      "name": "Hannaford Bros."
+    }
+  ],
+  "references": [
+    "https://www.nbcnews.com/id/wbna23678909"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hannaford: 4.2 million card numbers stolen during authorisation",
+      "summary": "Hannaford Bros. announced on 17 March 2008 that card numbers were stolen during card authorisation at all 165 Hannaford stores in the Northeast, 106 Sweetbay stores in Florida and some independent grocers selling its products, exposing about 4.2 million unique credit and debit card numbers. The intrusion began on 7 December 2007, was found on 27 February 2008 and contained on 10 March; about 1,800 fraud cases had been reported. The company said no names, addresses or phone numbers were exposed."
+    },
+    "fr": {
+      "title": "Hannaford : 4,2 millions de numéros de carte volés",
+      "summary": "Hannaford Bros. a annoncé le 17 mars 2008 que des numéros de carte avaient été dérobés lors de l'autorisation des paiements dans ses 165 magasins Hannaford du Nord-Est, 106 magasins Sweetbay en Floride et certains épiciers indépendants vendant ses produits, exposant environ 4,2 millions de numéros uniques de cartes de crédit et de débit. L'intrusion a commencé le 7 décembre 2007, a été découverte le 27 février 2008 et contenue le 10 mars ; environ 1 800 cas de fraude avaient été signalés. L'entreprise a précisé qu'aucun nom, adresse ni téléphone n'avait été exposé."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:44.525Z",
+  "createdAt": "2026-12-09T21:52:44.526Z",
+  "updatedAt": "2026-12-09T21:52:44.526Z"
+}

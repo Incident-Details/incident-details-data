@@ -1,0 +1,55 @@
+{
+  "id": "INC-2007-00007",
+  "state": "published",
+  "source": {
+    "key": "id:2007-09-14-td-ameritrade",
+    "hash": "6d491f8a3de9e5fe49179ee7e9bfea3661e60cd10d3dead72bb00c856c0a9b90"
+  },
+  "disclosedOn": "2007-09-14",
+  "confirmedOn": "2007-09-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "malware"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 6300000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "TD Ameritrade"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49450",
+      "name": "TD Ameritrade"
+    }
+  ],
+  "references": [
+    "https://isc.sans.edu/diary/TD+Ameritrade+info+stolen/3386/",
+    "https://www.theregister.com/2007/09/15/ameritrade_database_burgled/"
+  ],
+  "texts": {
+    "en": {
+      "title": "TD Ameritrade: client contact database stolen via backdoor",
+      "summary": "TD Ameritrade said on 14 September 2007 that intruders had planted unauthorised code in its network and taken contact information (names, addresses, email addresses, phone numbers) of its more than 6.3 million clients; the theft surfaced in an investigation into stock spam sent to clients. It said user IDs, passwords and assets were not taken and it had no evidence that Social Security numbers, birth dates or account numbers held in the same database were retrieved."
+    },
+    "fr": {
+      "title": "TD Ameritrade : la base de contacts clients volée via une porte dérobée",
+      "summary": "TD Ameritrade a annoncé le 14 septembre 2007 que des intrus avaient implanté du code non autorisé dans son réseau et dérobé les coordonnées (noms, adresses, e-mails, téléphones) de ses plus de 6,3 millions de clients ; le vol est apparu lors d’une enquête sur des spams boursiers reçus par des clients. Selon l’entreprise, identifiants, mots de passe et avoirs n’ont pas été pris, et rien n’indique que les numéros de sécurité sociale, dates de naissance ou numéros de compte de la même base aient été extraits."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:44.021Z",
+  "createdAt": "2026-12-09T21:52:44.022Z",
+  "updatedAt": "2026-12-09T21:52:44.022Z"
+}

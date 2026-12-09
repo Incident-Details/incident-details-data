@@ -1,0 +1,55 @@
+{
+  "id": "INC-2019-00692",
+  "state": "published",
+  "source": {
+    "key": "id:2019-05-13-fast-retailing",
+    "hash": "21f85dcad78e86fb526ae9ef303153e5be4ad7e45f9836fd1b8f9332af4dd6bd"
+  },
+  "disclosedOn": "2019-05-13",
+  "occurredOn": "2019-04-23",
+  "confirmedOn": "2019-05-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 461091
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Fast Retailing"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49541",
+      "name": "Fast Retailing"
+    }
+  ],
+  "references": [
+    "https://www.retaildive.com/news/460k-accounts-accessed-in-uniqlo-japan-hack/554781/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fast Retailing: 461,091 Uniqlo and GU online accounts accessed",
+      "summary": "Fast Retailing announced in May 2019 that third parties had logged into customer accounts on its Uniqlo Japan and GU Japan online stores between 23 April and 10 May 2019, with 461,091 unauthorised logins. The accessible data included names, addresses, phone numbers, email addresses, gender, dates of birth, purchase history, clothing measurements and partial card information. The company disabled the affected passwords and asked customers to reset them."
+    },
+    "fr": {
+      "title": "Fast Retailing : 461 091 comptes Uniqlo et GU consultés",
+      "summary": "Fast Retailing a annoncé en mai 2019 que des tiers s'étaient connectés à des comptes clients de ses boutiques en ligne Uniqlo Japan et GU Japan entre le 23 avril et le 10 mai 2019, avec 461 091 connexions non autorisées. Les données accessibles comprenaient noms, adresses, téléphones, e-mails, sexe, dates de naissance, historique d'achats, mensurations et données partielles de carte. L'entreprise a désactivé les mots de passe concernés et demandé aux clients de les réinitialiser."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:52.784Z",
+  "createdAt": "2026-12-09T21:52:52.784Z",
+  "updatedAt": "2026-12-09T21:52:52.784Z"
+}

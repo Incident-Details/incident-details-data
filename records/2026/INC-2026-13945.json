@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-13945",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-20-new-zealand-defence-force",
+    "hash": "f49699e00687f5dc51da7ff97606fd561d6b025fabeb2cbf21fb22a9953dff9c"
+  },
+  "disclosedOn": "2026-11-20",
+  "occurredOn": "2026-11-20",
+  "confirmedOn": "2026-11-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "NZ"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "New Zealand Defence Force"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49587",
+      "name": "New Zealand Defence Force"
+    }
+  ],
+  "references": [
+    "https://www.rnz.co.nz/news/business_media/2711202/new-zealand-defence-force-confirms-database-compromised-websites-removed-from-service",
+    "https://www.nzherald.co.nz/nz/new-zealand-defence-force-confirms-database-compromised-websites-removed-from-service/EAOBVC4YVZD4DGBVOLEPC3K5ZU/",
+    "https://www.cyberdaily.au/security/14478-new-zealand-defence-force-website-remains-down-days-after-data-breach-disclosure",
+    "https://idm.net.au/article/0015898-nz-defence-offline-after-provider-breach",
+    "https://www.nzdf.mil.nz/force4families/discounts/register/"
+  ],
+  "texts": {
+    "en": {
+      "title": "NZDF: Force4Families discount database accessed, websites taken down",
+      "summary": "The New Zealand Defence Force said on 20 November 2026 that its website provider, which it has not named, had told it that morning of unauthorised access to its website systems early that day. Preliminary inquiries showed a database of the Force4Families Defence Discounts scheme, which the NZDF runs for service members, their families and veterans, was accessed, exposing registered users' names and email addresses. The NZDF took its public websites offline for days, began a forensic investigation, contacted those affected and informed the Privacy Commissioner; no count was given and no group claimed the attack."
+    },
+    "fr": {
+      "title": "NZDF : base du programme de réductions Force4Families consultée",
+      "summary": "La Force de défense néo-zélandaise a annoncé le 20 novembre 2026 que son prestataire de sites web, non nommé, l’avait avertie le matin même d’un accès non autorisé à ses systèmes web survenu tôt ce jour-là. Selon les premières vérifications, une base de données du programme de réductions Force4Families, que la NZDF gère pour les militaires, leurs familles et les anciens combattants, a été consultée, exposant les noms et adresses e-mail des inscrits. La NZDF a retiré ses sites publics pendant plusieurs jours, lancé une enquête forensique, contacté les personnes concernées et informé le Commissaire à la vie privée ; aucun chiffre n’a été donné et aucun groupe n’a revendiqué l’attaque."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:56.524Z",
+  "createdAt": "2026-12-09T21:52:56.525Z",
+  "updatedAt": "2026-12-09T21:52:56.525Z"
+}

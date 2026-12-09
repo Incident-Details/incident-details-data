@@ -1,0 +1,54 @@
+{
+  "id": "INC-2006-00006",
+  "state": "published",
+  "source": {
+    "key": "id:2006-12-12-boeing",
+    "hash": "bc8cd7d24022f0b8459497f9ad0c821a17b85011436864f60f4cd5a760f4ac91"
+  },
+  "disclosedOn": "2006-12-12",
+  "confirmedOn": "2006-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 382000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Boeing"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49443",
+      "name": "Boeing"
+    }
+  ],
+  "references": [
+    "https://www.nbcnews.com/news/amp/wbna16189432"
+  ],
+  "texts": {
+    "en": {
+      "title": "Boeing: stolen laptop held data on 382,000 staff and retirees",
+      "summary": "Boeing confirmed in December 2006 that a laptop stolen earlier that month after an employee left it unattended held names and Social Security numbers, plus addresses, phone numbers, birth dates and in some files salaries, of 382,000 current and former workers and retirees. It was the company's third such loss in about a year, after about 160,000 people in November 2005 and 3,600 in April 2006; Boeing offered three years of credit monitoring."
+    },
+    "fr": {
+      "title": "Boeing : portable volé avec les données de 382 000 salariés et retraités",
+      "summary": "Boeing a confirmé en décembre 2006 qu'un ordinateur portable volé plus tôt dans le mois, laissé sans surveillance par un employé, contenait noms et numéros de sécurité sociale, ainsi qu'adresses, téléphones, dates de naissance et parfois salaires, de 382 000 salariés, anciens salariés et retraités. C'était la troisième perte de ce type en un an environ, après environ 160 000 personnes en novembre 2005 et 3 600 en avril 2006 ; Boeing a offert trois ans de surveillance du crédit."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:43.459Z",
+  "createdAt": "2026-12-09T21:52:43.459Z",
+  "updatedAt": "2026-12-09T21:52:43.459Z"
+}

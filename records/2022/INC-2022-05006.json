@@ -1,0 +1,48 @@
+{
+  "id": "INC-2022-05006",
+  "state": "published",
+  "source": {
+    "key": "id:2022-08-07-twilio",
+    "hash": "ff4a78f5a5666a4b9d7a5bf612ec19ea87e971087b7ce95a7a4be673c28aa382"
+  },
+  "disclosedOn": "2022-08-07",
+  "confirmedOn": "2022-08-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "phishing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Twilio"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49564",
+      "name": "Twilio"
+    }
+  ],
+  "references": [
+    "https://www.twilio.com/en-us/blog/archive/2022/august-2022-social-engineering-attack"
+  ],
+  "texts": {
+    "en": {
+      "title": "Twilio: SMS-phishing of staff led to customer data access",
+      "summary": "Twilio said on 7 August 2022 that it had detected on 4 August that attackers, after SMS-phishing current and former employees from mid-July, used stolen credentials to reach internal systems and customer data; the last unauthorised activity was on 9 August. Its final report (27 October) put the impact at 209 customers out of over 270,000, and 93 Authy users whose accounts had attacker devices added; it found no access to customers' console credentials, API keys or tokens."
+    },
+    "fr": {
+      "title": "Twilio : l’hameçonnage SMS de salariés ouvre l’accès à des données clients",
+      "summary": "Twilio a indiqué le 7 août 2022 avoir détecté le 4 août que des attaquants, après avoir hameçonné par SMS des salariés et anciens salariés depuis mi-juillet, avaient utilisé leurs identifiants pour accéder à des systèmes internes et à des données clients ; la dernière activité non autorisée date du 9 août. Son rapport final (27 octobre) chiffre l’impact à 209 clients sur plus de 270 000 et 93 utilisateurs Authy dont les comptes ont reçu des appareils des attaquants ; aucun accès aux identifiants de console, clés d’API ou jetons n’a été trouvé."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:54.605Z",
+  "createdAt": "2026-12-09T21:52:54.605Z",
+  "updatedAt": "2026-12-09T21:52:54.605Z"
+}

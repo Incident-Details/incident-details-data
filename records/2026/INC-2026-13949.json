@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-13949",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-26-flight-centre-travel-group",
+    "hash": "d2faeeb644874bb3c7309970f3ef8bdc27f960ac1df6ffc285f2263461ced058"
+  },
+  "disclosedOn": "2026-11-26",
+  "confirmedOn": "2026-11-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "AU",
+    "NZ"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Flight Centre Travel Group"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49598",
+      "name": "Flight Centre Travel Group"
+    }
+  ],
+  "references": [
+    "https://karryon.com.au/industry-news/flight-centre-data-breach/",
+    "https://www.1news.co.nz/2026/11/26/flight-centre-customer-records-hit-by-potential-cyberattack/",
+    "https://www.rnz.co.nz/news/world/2804955/flight-centre-investigating-cyber-incident-that-exposed-personal-data-and-passport-details",
+    "https://ia.acs.org.au/article/2026/flight-centre-investigates-massive-data-breach.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Flight Centre: customer records accessed in a supplier's booking system",
+      "summary": "Flight Centre Travel Group told the ASX on 26 November 2026 that unknown persons may have accessed a significant number of customer records in an unnamed overseas third-party accommodation booking system used by its Flight Centre, Travel Associates and Cruiseabout brands and some independent agents; its New Zealand operation is also affected. Most records hold names and basic travel details, while a small share include limited passport details, contact details, dates of birth or, rarely, health or mobility information; no card or bank details were found to be accessed and flight and corporate bookings were not affected. The company is working with the vendor and Mandiant and has notified authorities; it has not given a count, and a reported estimate of about half a million names is not confirmed by its own statements."
+    },
+    "fr": {
+      "title": "Flight Centre : dossiers clients consultés chez un fournisseur de réservation",
+      "summary": "Flight Centre Travel Group a indiqué à l’ASX le 26 novembre 2026 que des inconnus avaient pu accéder à un nombre important de dossiers clients dans un système de réservation d’hébergement d’un fournisseur étranger non nommé, utilisé par ses marques Flight Centre, Travel Associates et Cruiseabout et certains agents indépendants ; sa filiale néo-zélandaise est aussi touchée. La plupart des dossiers contiennent des noms et des informations de voyage de base, une petite partie des éléments de passeport, des coordonnées, des dates de naissance ou, rarement, des informations de santé ou de mobilité ; aucun accès aux données de carte ou bancaires n’a été constaté et les vols et voyages d’affaires ne sont pas concernés. Le groupe travaille avec le fournisseur et Mandiant et a prévenu les autorités ; il n’a donné aucun chiffre, et l’estimation d’environ un demi-million de noms rapportée par la presse n’est pas confirmée par ses communiqués."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:57.250Z",
+  "createdAt": "2026-12-09T21:52:57.250Z",
+  "updatedAt": "2026-12-09T21:52:57.250Z"
+}

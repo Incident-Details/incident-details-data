@@ -1,0 +1,57 @@
+{
+  "id": "INC-2010-00017",
+  "state": "published",
+  "source": {
+    "key": "id:2010-05-06-millennium-medical-management-resources",
+    "hash": "bfeb597a656b2f6854f85f0ec1d3fac3f013095ddde4fb7a5ddef5c536e96bf2"
+  },
+  "disclosedOn": "2010-05-06",
+  "confirmedOn": "2010-05-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "physical"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "downstreamOrgs": 1
+  },
+  "victim": {
+    "name": "Millennium Medical Management Resources"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49471",
+      "name": "Millennium Medical Management Resources"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49472",
+      "name": "Emergency Healthcare Physicians"
+    }
+  ],
+  "references": [
+    "http://www.healthcareinfosecurity.com/chicago-breach-affects-180000-a-2496"
+  ],
+  "texts": {
+    "en": {
+      "title": "Billing firm's stolen drive exposed Emergency Healthcare Physicians patients",
+      "summary": "Emergency Healthcare Physicians Ltd., a suburban Chicago emergency physician group, disclosed in May 2010 that an unencrypted portable hard drive had been stolen on 27 February from its billing service, Millennium Medical Management Resources of Westmont, Illinois. The drive held records from 2003 to 2006 with patient names, addresses, phone numbers, dates of birth, Social Security numbers and in some cases driver's licence numbers; the group reported 180,000 affected patients to federal regulators. No identity theft had been reported, and the billing service said it now encrypts portable storage."
+    },
+    "fr": {
+      "title": "Disque volé chez un prestataire : patients d'Emergency Healthcare exposés",
+      "summary": "Emergency Healthcare Physicians Ltd., groupe de médecins urgentistes de la banlieue de Chicago, a révélé en mai 2010 qu'un disque dur portable non chiffré avait été volé le 27 février chez son prestataire de facturation, Millennium Medical Management Resources (Westmont, Illinois). Le disque contenait des dossiers de 2003 à 2006 avec noms, adresses, téléphones, dates de naissance, numéros de sécurité sociale et parfois numéros de permis de conduire ; le groupe a déclaré 180 000 patients concernés aux autorités fédérales. Aucun vol d'identité n'avait été signalé, et le prestataire a dit chiffrer désormais ses supports amovibles."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:46.067Z",
+  "createdAt": "2026-12-09T21:52:46.067Z",
+  "updatedAt": "2026-12-09T21:52:46.067Z"
+}

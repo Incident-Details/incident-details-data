@@ -1,0 +1,50 @@
+{
+  "id": "INC-2022-05007",
+  "state": "published",
+  "source": {
+    "key": "id:2022-10-27-twilio",
+    "hash": "69da06c488dfe1d35bfc9afa6aa5326f4b4cf79d900071f76be8880dc0574279"
+  },
+  "disclosedOn": "2022-10-27",
+  "occurredOn": "2022-06-29",
+  "confirmedOn": "2022-10-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "social-engineering"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Twilio"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49564",
+      "name": "Twilio"
+    }
+  ],
+  "references": [
+    "https://www.twilio.com/en-us/blog/archive/2022/august-2022-social-engineering-attack",
+    "https://www.bleepingcomputer.com/news/security/twilio-discloses-another-hack-from-june-blames-voice-phishing/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Twilio: June 2022 voice-phishing exposed customer contacts",
+      "summary": "Twilio disclosed on 27 October 2022 that on 29 June 2022 an employee had been tricked by voice phishing into giving up credentials, which an attacker used to access contact information of a limited number of customers before being removed within 12 hours. Affected customers had been notified on 2 July; Twilio said the actors were likely the same as in its August 2022 SMS-phishing incident and gave no count."
+    },
+    "fr": {
+      "title": "Twilio : un hameçonnage vocal en juin 2022 expose des contacts clients",
+      "summary": "Twilio a révélé le 27 octobre 2022 que le 29 juin 2022 un salarié avait livré ses identifiants lors d’un hameçonnage vocal, utilisés pour accéder aux coordonnées d’un nombre limité de clients avant que l’accès soit coupé en moins de 12 heures. Les clients concernés avaient été prévenus le 2 juillet ; Twilio estime que les auteurs sont probablement ceux de l’incident d’hameçonnage par SMS d’août 2022 et ne donne aucun chiffre."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:54.668Z",
+  "createdAt": "2026-12-09T21:52:54.668Z",
+  "updatedAt": "2026-12-09T21:52:54.668Z"
+}

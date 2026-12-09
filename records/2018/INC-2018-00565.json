@@ -1,0 +1,50 @@
+{
+  "id": "INC-2018-00565",
+  "state": "published",
+  "source": {
+    "key": "id:2018-01-23-bell-canada",
+    "hash": "c00cd0ee28f46a54473e617531c78c8098fe477e85fc10ff119e61a0462653ae"
+  },
+  "disclosedOn": "2018-01-23",
+  "confirmedOn": "2018-01-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Bell Canada"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03555",
+      "name": "Bell Canada"
+    }
+  ],
+  "references": [
+    "https://globalnews.ca/news/3982235/bell-canada-data-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bell Canada: customer names and emails illegally accessed",
+      "summary": "Bell Canada told some customers on 23 January 2018 that their information had been illegally accessed, and told Global News fewer than 100,000 customers were affected. Names and email addresses were involved; Bell said no credit card or banking data was. It notified the federal Privacy Commissioner, added identity checks, and did not say when the breach occurred or whether it was linked to its May 2017 incident."
+    },
+    "fr": {
+      "title": "Bell Canada : noms et e-mails de clients consultés illégalement",
+      "summary": "Bell Canada a informé certains clients le 23 janvier 2018 que leurs informations avaient été consultées illégalement, et a indiqué à Global News que moins de 100 000 clients étaient touchés. Noms et adresses e-mail sont concernés ; Bell précise qu'aucune donnée bancaire ou de carte ne l'est. L'entreprise a prévenu le Commissariat à la protection de la vie privée, renforcé les vérifications d'identité, sans dire quand l'intrusion avait eu lieu ni si elle était liée à l'incident de mai 2017."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:51.553Z",
+  "createdAt": "2026-12-09T21:52:51.553Z",
+  "updatedAt": "2026-12-09T21:52:51.553Z"
+}

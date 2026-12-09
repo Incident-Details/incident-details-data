@@ -1,0 +1,58 @@
+{
+  "id": "INC-2018-00567",
+  "state": "published",
+  "source": {
+    "key": "id:2018-05-28-simplii-financial",
+    "hash": "c47a5a2fcacc5ab15c361d2c2f9efaf08e86d7091520204c1d86bf561f49f199"
+  },
+  "eventKey": "2018-05-28-bmo-simplii",
+  "eventFigures": {
+    "peopleAffected": 90000
+  },
+  "disclosedOn": "2018-05-28",
+  "confirmedOn": "2018-05-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "figures": {
+    "peopleAffected": 40000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Simplii Financial"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49530",
+      "name": "Simplii Financial"
+    }
+  ],
+  "references": [
+    "https://www.eset.com/blog/en/miscellaneous/two-canadian-banks-attackers-customer-data"
+  ],
+  "texts": {
+    "en": {
+      "title": "Simplii Financial: customer data accessed, ransom demanded",
+      "summary": "Simplii Financial, CIBC's direct bank, said on 28 May 2018 it had been told the previous day that attackers may have accessed personal and account information of about 40,000 customers, and that it had added monitoring and security measures. Fields reported include name, date of birth, social insurance number and account balance; emails to Canadian media demanded $1 million from each of Simplii and Bank of Montreal."
+    },
+    "fr": {
+      "title": "Simplii Financial : données clients consultées, rançon exigée",
+      "summary": "Simplii Financial, banque directe de la CIBC, a indiqué le 28 mai 2018 avoir été avertie la veille que des attaquants avaient pu accéder aux données personnelles et bancaires d'environ 40 000 clients, et avoir renforcé surveillance et sécurité. Les champs cités comprennent nom, date de naissance, numéro d'assurance sociale et solde ; des e-mails envoyés aux médias canadiens exigeaient un million de dollars de Simplii et de la Banque de Montréal."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:51.737Z",
+  "createdAt": "2026-12-09T21:52:51.737Z",
+  "updatedAt": "2026-12-09T21:52:51.737Z"
+}

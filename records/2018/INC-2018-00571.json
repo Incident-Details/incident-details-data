@@ -1,0 +1,55 @@
+{
+  "id": "INC-2018-00571",
+  "state": "published",
+  "source": {
+    "key": "id:2018-08-29-air-canada",
+    "hash": "4d342a8144a2e56a7bba1fd2dabb3258fcbb04a0eec2b3e6346d43382cae5276"
+  },
+  "disclosedOn": "2018-08-29",
+  "occurredOn": "2018-08-22",
+  "confirmedOn": "2018-08-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "figures": {
+    "peopleAffected": 20000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Air Canada"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-29841",
+      "name": "Air Canada"
+    }
+  ],
+  "references": [
+    "https://globalnews.ca/news/4415993/air-canada-mobile-app-data-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "Air Canada: mobile app profiles accessed, all users locked out",
+      "summary": "Air Canada said on 29 August 2018 that it had detected unusual login activity on its mobile app between 22 and 24 August and that the personal information of about 20,000 app users may have been accessed. Profiles can hold names and contact details and, where stored, passport and NEXUS numbers, nationality and date of birth; card data is encrypted. All of the app's roughly 1.7 million users were locked out until they reset their passwords."
+    },
+    "fr": {
+      "title": "Air Canada : profils de l'application mobile consultés",
+      "summary": "Air Canada a annoncé le 29 août 2018 avoir détecté une activité de connexion inhabituelle sur son application mobile entre le 22 et le 24 août, et que les données d'environ 20 000 utilisateurs avaient pu être consultées. Les profils contiennent noms et coordonnées et, le cas échéant, numéros de passeport et NEXUS, nationalité et date de naissance ; les données de carte sont chiffrées. Les quelque 1,7 million d'utilisateurs de l'application ont été bloqués jusqu'à la réinitialisation de leur mot de passe."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:52.530Z",
+  "createdAt": "2026-12-09T21:52:52.530Z",
+  "updatedAt": "2026-12-09T21:52:52.530Z"
+}

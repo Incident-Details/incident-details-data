@@ -1,0 +1,54 @@
+{
+  "id": "INC-2011-00052",
+  "state": "published",
+  "source": {
+    "key": "id:2011-06-24-morgan-stanley-smith-barney",
+    "hash": "99072ff0a7f7b3c11f26e11ebee6c1503c5858f0ccc1662cbbe9d0992e4c1399"
+  },
+  "disclosedOn": "2011-06-24",
+  "confirmedOn": "2011-06-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 34000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Morgan Stanley Smith Barney"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49491",
+      "name": "Morgan Stanley Smith Barney"
+    }
+  ],
+  "references": [
+    "https://www.investmentnews.com/industry-news/personal-info-on-34000-mssb-clients-goes-missing-in-the-mail/37384"
+  ],
+  "texts": {
+    "en": {
+      "title": "Morgan Stanley Smith Barney: CDs with 34,000 clients’ tax data lost",
+      "summary": "Morgan Stanley Smith Barney told about 34,000 clients in June 2011 that two password-protected but unencrypted CDs mailed to the New York State Department of Taxation and Finance had gone missing: the package arrived intact but the discs were gone. They held names, addresses, account and tax ID numbers, tax-exempt interest data and, for some, Social Security numbers. The firm said it saw no sign of criminal intent or misuse and offered a year of credit monitoring."
+    },
+    "fr": {
+      "title": "Morgan Stanley Smith Barney : perte de CD contenant les données fiscales de 34 000 clients",
+      "summary": "Morgan Stanley Smith Barney a informé en juin 2011 environ 34 000 clients de la disparition de deux CD protégés par mot de passe mais non chiffrés, envoyés à l’administration fiscale de l’État de New York : le colis est arrivé intact mais sans les disques. Ils contenaient noms, adresses, numéros de compte et d’identification fiscale, revenus exonérés et, pour certains, numéros de sécurité sociale. La firme a dit n’avoir vu aucun signe d’intention criminelle ni d’usage frauduleux et offert un an de surveillance de crédit."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:47.712Z",
+  "createdAt": "2026-12-09T21:52:47.712Z",
+  "updatedAt": "2026-12-09T21:52:47.712Z"
+}

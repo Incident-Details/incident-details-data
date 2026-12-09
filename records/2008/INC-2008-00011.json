@@ -1,0 +1,55 @@
+{
+  "id": "INC-2008-00011",
+  "state": "published",
+  "source": {
+    "key": "id:2008-10-04-t-mobile-deutschland",
+    "hash": "d294ceccd7f0d682fe732bd94df2ececbd26d236a4009c803d8796946e3f1da9"
+  },
+  "disclosedOn": "2008-10-04",
+  "confirmedOn": "2008-10-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "figures": {
+    "peopleAffected": 17000000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "T-Mobile Deutschland"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49463",
+      "name": "T-Mobile Deutschland"
+    }
+  ],
+  "references": [
+    "https://www.teltarif.de/arch/2008/kw40/s31505.html",
+    "https://www.theregister.com/2008/10/06/t_mobile_records_lost/",
+    "https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2008/10/pressekonferenz"
+  ],
+  "texts": {
+    "en": {
+      "title": "T-Mobile Deutschland: 17 million customer records stolen in 2006",
+      "summary": "Deutsche Telekom confirmed on 4 October 2008, after a Der Spiegel report, that more than 17 million customer records of its mobile arm T-Mobile Deutschland had been stolen in 2006, with names, addresses, mobile numbers and in some cases birth dates and email addresses, including unlisted contacts of public figures. It said no bank or call data was included, that prosecutors had been involved in 2006 and that it had no evidence of misuse; a storage medium with the data remained in unknown hands."
+    },
+    "fr": {
+      "title": "T-Mobile Deutschland : 17 millions de fiches clients volées en 2006",
+      "summary": "Deutsche Telekom a confirmé le 4 octobre 2008, après un article du Spiegel, que plus de 17 millions de fiches clients de sa filiale mobile T-Mobile Deutschland avaient été volées en 2006, avec noms, adresses, numéros de mobile et parfois dates de naissance et e-mails, dont des coordonnées confidentielles de personnalités. Le groupe a indiqué qu’aucune donnée bancaire ni de communication n’était concernée, que le parquet avait été saisi en 2006 et qu’aucun usage n’était constaté ; un support contenant les données restait entre des mains inconnues."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:45.099Z",
+  "createdAt": "2026-12-09T21:52:45.100Z",
+  "updatedAt": "2026-12-09T21:52:45.100Z"
+}

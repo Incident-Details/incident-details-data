@@ -1,0 +1,52 @@
+{
+  "id": "INC-2020-02028",
+  "state": "published",
+  "source": {
+    "key": "id:2020-09-10-razer",
+    "hash": "5cf1aba5cf78a1910b08dec645b88f5efac77ef351f39da8f091ac6ccb4aada3"
+  },
+  "disclosedOn": "2020-09-10",
+  "occurredOn": "2020-08-18",
+  "confirmedOn": "2020-09-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Razer"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49554",
+      "name": "Razer"
+    }
+  ],
+  "references": [
+    "https://securityaffairs.com/108207/data-breach/razer-data-leak.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Razer: misconfigured server exposed online-store customers’ orders",
+      "summary": "Researcher Bob Diachenko reported in September 2020 that an Elasticsearch cluster of Razer’s online store had been publicly accessible from 18 August 2020, exposing names, e-mail addresses, phone numbers, order details and billing and shipping addresses; he estimated about 100,000 customers based on the e-mails. Razer said the misconfiguration was fixed on 9 September, that no card numbers or passwords were exposed, and apologised."
+    },
+    "fr": {
+      "title": "Razer : un serveur mal configuré exposait les commandes de clients de sa boutique",
+      "summary": "Le chercheur Bob Diachenko a signalé en septembre 2020 qu’un cluster Elasticsearch de la boutique en ligne de Razer était accessible publiquement depuis le 18 août 2020, exposant noms, e-mails, téléphones, détails de commande et adresses de facturation et de livraison ; il estimait le nombre de clients à environ 100 000 d’après les e-mails. Razer a indiqué avoir corrigé la configuration le 9 septembre, assuré qu’aucun numéro de carte ni mot de passe n’était exposé et présenté ses excuses."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:53.962Z",
+  "createdAt": "2026-12-09T21:52:53.962Z",
+  "updatedAt": "2026-12-09T21:52:53.962Z"
+}

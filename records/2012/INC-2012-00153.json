@@ -1,0 +1,50 @@
+{
+  "id": "INC-2012-00153",
+  "state": "published",
+  "source": {
+    "key": "id:2012-01-15-zappos",
+    "hash": "94731fde241bd9b7bee87f1d71cfdfa535655942db135288d59b83f2fd866db8"
+  },
+  "disclosedOn": "2012-01-15",
+  "confirmedOn": "2012-01-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Zappos"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49496",
+      "name": "Zappos"
+    }
+  ],
+  "references": [
+    "https://abcnews.com/blogs/technology/2012/01/zappos-online-shoe-store-hit-by-hackers"
+  ],
+  "texts": {
+    "en": {
+      "title": "Zappos: customer database hacked, 24 million passwords reset",
+      "summary": "Zappos CEO Tony Hsieh told customers on 15 January 2012 that hackers may have obtained names, email and billing addresses, phone numbers, the last four digits of cards and scrambled passwords, and that the database holding full card and payment data was not accessed. Zappos expired and reset the passwords of its 24 million customer accounts without saying how many records were taken."
+    },
+    "fr": {
+      "title": "Zappos : base clients piratée, 24 millions de mots de passe réinitialisés",
+      "summary": "Le PDG de Zappos, Tony Hsieh, a indiqué aux clients le 15 janvier 2012 que des pirates avaient pu obtenir noms, adresses e-mail et de facturation, téléphones, quatre derniers chiffres des cartes et mots de passe brouillés, mais que la base des cartes et paiements n’avait pas été touchée. Zappos a invalidé et réinitialisé les mots de passe de ses 24 millions de comptes clients sans dire combien de fiches avaient été dérobées."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:48.295Z",
+  "createdAt": "2026-12-09T21:52:48.295Z",
+  "updatedAt": "2026-12-09T21:52:48.295Z"
+}

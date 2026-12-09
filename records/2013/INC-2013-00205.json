@@ -1,0 +1,52 @@
+{
+  "id": "INC-2013-00205",
+  "state": "published",
+  "source": {
+    "key": "id:2013-07-22-ovh",
+    "hash": "3336dbf68eb8abb008945cf7c950a09f7c7b3f54ea898a6760800d17282587ce"
+  },
+  "disclosedOn": "2013-07-22",
+  "confirmedOn": "2013-07-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR",
+    "CA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "OVH"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00162",
+      "name": "OVH"
+    }
+  ],
+  "references": [
+    "https://www.lemondeinformatique.fr/actualites/lireamp-base-de-donnees-des-clients-europe-d-ovh-piratee-54482.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "OVH: European customer database accessed after admin e-mail hack",
+      "summary": "OVH founder Octave Klaba said on 22 July 2013 that its internal network in Roubaix had been compromised: an attacker got into a system administrator’s e-mail, then another employee’s VPN and the account of a back-office administrator, reaching the European customer database (names, NIC handles, addresses, phone and fax numbers, encrypted passwords) and the system delivering servers in Canada. OVH stores no bank data, asked customers to change passwords and filed a criminal complaint."
+    },
+    "fr": {
+      "title": "OVH : base clients européenne consultée après le piratage d’une messagerie d’administrateur",
+      "summary": "Octave Klaba, fondateur d’OVH, a annoncé le 22 juillet 2013 que le réseau interne de Roubaix avait été compromis : un attaquant a pris la messagerie d’un administrateur système, puis le VPN d’un autre salarié et le compte d’un administrateur du back-office, atteignant la base clients Europe (noms, identifiants NIC, adresses, téléphones et fax, mots de passe chiffrés) ainsi que le système de livraison des serveurs au Canada. OVH ne stocke pas de données bancaires ; il a demandé de changer les mots de passe et porté plainte."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:49.552Z",
+  "createdAt": "2026-12-09T21:52:49.553Z",
+  "updatedAt": "2026-12-09T21:52:49.553Z"
+}

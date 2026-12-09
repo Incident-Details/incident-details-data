@@ -1,0 +1,57 @@
+{
+  "id": "INC-2022-05003",
+  "state": "published",
+  "source": {
+    "key": "id:2022-03-22-morinaga",
+    "hash": "d948539203a6d14066a419813ea88dee7c4765cbe6c8c9cd93da75942d0ec0d2"
+  },
+  "disclosedOn": "2022-03-22",
+  "occurredOn": "2022-03-13",
+  "confirmedOn": "2022-03-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 1648922
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Morinaga & Co."
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49560",
+      "name": "Morinaga & Co."
+    }
+  ],
+  "references": [
+    "https://www.morinaga.co.jp/public/newsrelease/web/fix/file62394f1f01e72.pdf",
+    "https://internet.watch.impress.co.jp/docs/news/1397379.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Morinaga & Co.: server intrusion locks data, 1.65 million customers at risk",
+      "summary": "Morinaga & Co. said on 22 March 2022 that several of its servers had failed late on 13 March and that it had found traces of intrusion, probably through a vulnerable network device on an internet line; some internal data was locked and some systems, including production systems, were disrupted. Personal data of 1,648,922 customers of its Morinaga Direct Store mail-order service since May 2018 may have leaked (names, addresses, phones, birth dates, genders, purchase history, some e-mails), with no card data; no exfiltration had been found. It reported to the data protection commission and police."
+    },
+    "fr": {
+      "title": "Morinaga : intrusion sur des serveurs, données verrouillées, 1,65 million de clients concernés",
+      "summary": "Morinaga a annoncé le 22 mars 2022 que plusieurs de ses serveurs étaient tombés en panne tard le 13 mars et qu’il y avait trouvé des traces d’intrusion, probablement via un équipement réseau vulnérable ; une partie des données internes avait été verrouillée et certains systèmes, dont la production, perturbés. Les données de 1 648 922 clients de sa boutique de vente par correspondance Morinaga Direct Store depuis mai 2018 ont pu fuiter (noms, adresses, téléphones, dates de naissance, sexe, historique d’achat, quelques e-mails), sans données de carte ; aucune exfiltration n’avait été constatée. L’entreprise a saisi l’autorité de protection des données et la police."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:54.343Z",
+  "createdAt": "2026-12-09T21:52:54.344Z",
+  "updatedAt": "2026-12-09T21:52:54.344Z"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "INC-2025-11118",
+  "state": "published",
+  "source": {
+    "key": "id:2025-08-19-iinet",
+    "hash": "a1e50ecac5fcd635db403c914cdc0f0ec9ad4bb2ca5bdc88b454986c2444063d"
+  },
+  "disclosedOn": "2025-08-19",
+  "confirmedOn": "2025-08-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "iiNet"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49577",
+      "name": "iiNet"
+    }
+  ],
+  "references": [
+    "https://help.iinet.net.au/information-on-cyber-incident"
+  ],
+  "texts": {
+    "en": {
+      "title": "iiNet order system breached: 280,000 customer emails taken",
+      "summary": "TPG Telecom said on 19 August 2025 that an unknown third party had accessed iiNet's order management system, a breach confirmed on 16 August, and extracted a list of about 280,000 active iiNet email addresses and about 20,000 active landline numbers, plus inactive ones. About 10,000 usernames, street addresses and phone numbers and about 1,700 modem set-up passwords were also affected; no identity documents or card or bank details were involved. The access was removed and the ACSC, the National Office of Cyber Security and the OAIC were notified."
+    },
+    "fr": {
+      "title": "iiNet : système de commandes piraté, 280 000 e-mails dérobés",
+      "summary": "TPG Telecom a indiqué le 19 août 2025 qu'un tiers inconnu avait accédé au système de gestion des commandes d'iiNet, intrusion confirmée le 16 août, et en avait extrait une liste d'environ 280 000 adresses e-mail iiNet actives et 20 000 lignes fixes actives, ainsi que d'autres inactives. Environ 10 000 noms d'utilisateur, adresses et téléphones et environ 1 700 mots de passe de configuration de modem étaient aussi concernés ; aucune pièce d'identité ni donnée bancaire ou de carte n'était en cause. L'accès a été coupé et l'ACSC, le National Office of Cyber Security et l'OAIC ont été prévenus."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:55.772Z",
+  "createdAt": "2026-12-09T21:52:55.772Z",
+  "updatedAt": "2026-12-09T21:52:55.772Z"
+}

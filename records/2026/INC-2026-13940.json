@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-13940",
+  "state": "published",
+  "source": {
+    "key": "id:2026-03-10-loblaw",
+    "hash": "fbaa8169558576fdcbadd69e3d5775d1b50ba480d9acb6d43b134e96565fec91"
+  },
+  "disclosedOn": "2026-03-10",
+  "confirmedOn": "2026-03-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "figures": {
+    "peopleAffected": 2000000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Loblaw"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49579",
+      "name": "Loblaw"
+    }
+  ],
+  "references": [
+    "https://www.loblaw.ca/en/loblaw-notifies-customers-of-a-low-level-data-breach/",
+    "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261026/",
+    "https://www.bnnbloomberg.ca/business/company-news/2026/10/23/loblaw-says-march-data-breach-affected-about-two-million-canadians/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Loblaw: hackers access account data of about two million customers",
+      "summary": "Loblaw Companies said on 10 March 2026 that a criminal third party had accessed basic customer information, names, phone numbers and email addresses, on a contained, non-critical part of its IT network, and logged all customers out of its digital services. In October it began notifying about two million Canadians, saying data could include names, email and home addresses, dates of birth, loyalty card numbers, some order details and partial payment card information, and offered TransUnion credit monitoring. The Privacy Commissioner of Canada said a hacking group gained access in February 2026; Loblaw signed a compliance letter on 21 October committing to further security measures, and a class action was filed in Ontario."
+    },
+    "fr": {
+      "title": "Loblaw : des pirates accèdent aux données de deux millions de clients",
+      "summary": "Les Compagnies Loblaw ont annoncé le 10 mars 2026 qu’un tiers malveillant avait accédé à des informations de base de clients (noms, téléphones, adresses e-mail) sur une partie isolée et non critique de leur réseau, et ont déconnecté tous les clients de leurs services numériques. En octobre, l’entreprise a commencé à prévenir environ deux millions de Canadiens, indiquant que les données pouvaient comprendre noms, adresses e-mail et postales, dates de naissance, numéros de carte de fidélité, détails de commandes et données partielles de carte de paiement, et a offert une surveillance du crédit TransUnion. Le Commissariat à la protection de la vie privée du Canada indique qu’un groupe de pirates est entré en février 2026 ; Loblaw a signé le 21 octobre une lettre de conformité l’engageant à renforcer sa sécurité, et une action collective a été déposée en Ontario."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:55.898Z",
+  "createdAt": "2026-12-09T21:52:55.898Z",
+  "updatedAt": "2026-12-09T21:52:55.898Z"
+}

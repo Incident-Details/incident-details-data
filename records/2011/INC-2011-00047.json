@@ -1,0 +1,55 @@
+{
+  "id": "INC-2011-00047",
+  "state": "published",
+  "source": {
+    "key": "id:2011-06-11-southern-california-medical-legal-consultants",
+    "hash": "1cfda62af257563a0f4a2d5fdc57f64a72d6d5f2c7a06d022e8c68cf9c83e7f5"
+  },
+  "disclosedOn": "2011-06-11",
+  "confirmedOn": "2011-06-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 300000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Southern California Medical-Legal Consultants"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49484",
+      "name": "Southern California Medical-Legal Consultants"
+    }
+  ],
+  "references": [
+    "https://www.securityweek.com/southern-california-medical-legal-consultants-exposes-300k-records/",
+    "https://www.kpbs.org/news/2011/aug/22/health-records-300000-californians-exposed-online"
+  ],
+  "texts": {
+    "en": {
+      "title": "SCMLC: workers' compensation files indexed by Google",
+      "summary": "Southern California Medical-Legal Consultants announced in June 2011 that files meant for internal use had been reachable online and partly indexed by Google, after a security firm alerted it. The firm said about 300,000 people who had applied for California workers' compensation were affected, with names and Social Security numbers; later reporting said the files also held claim and medical details. Its president said internal security policies had not been followed."
+    },
+    "fr": {
+      "title": "SCMLC : des dossiers d’accidents du travail indexés par Google",
+      "summary": "Southern California Medical-Legal Consultants a annoncé en juin 2011 que des fichiers à usage interne étaient accessibles en ligne et en partie indexés par Google, après l’alerte d’une société de sécurité. Selon l’entreprise, environ 300 000 personnes ayant demandé une indemnisation pour accident du travail en Californie sont concernées, avec noms et numéros de sécurité sociale ; des articles ultérieurs ont indiqué que les fichiers contenaient aussi des éléments médicaux. Son président a reconnu que les règles internes de sécurité n’avaient pas été respectées."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:47.159Z",
+  "createdAt": "2026-12-09T21:52:47.159Z",
+  "updatedAt": "2026-12-09T21:52:47.159Z"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "INC-2009-00007",
+  "state": "published",
+  "source": {
+    "key": "id:2009-12-16-rockyou",
+    "hash": "34a69def088d38d993460f450c75a8f5661ab47584f8d853ac4cf3a01e17a7ad"
+  },
+  "disclosedOn": "2009-12-16",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "RockYou"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49467",
+      "name": "RockYou"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2009/12/16/rockyou_password_snafu/"
+  ],
+  "texts": {
+    "en": {
+      "title": "RockYou: SQL injection exposed 32 million plain-text passwords",
+      "summary": "In December 2009 Imperva’s chief technology officer said an SQL injection flaw on RockYou.com, the social-app developer, could have let attackers reach about 32 million usernames and passwords stored in plain text, along with e-mail addresses, and that some accounts had been compromised before the flaw was fixed. The passwords often matched users’ webmail ones; RockYou had reportedly fixed the flaw."
+    },
+    "fr": {
+      "title": "RockYou : une injection SQL exposait 32 millions de mots de passe en clair",
+      "summary": "En décembre 2009, le directeur technique d’Imperva a indiqué qu’une faille d’injection SQL sur RockYou.com, éditeur d’applications sociales, pouvait donner accès à environ 32 millions de noms d’utilisateur et mots de passe stockés en clair, avec les adresses e-mail, et que certains comptes avaient été compromis avant la correction. Ces mots de passe étaient souvent ceux des messageries des utilisateurs ; RockYou aurait corrigé la faille."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:45.740Z",
+  "createdAt": "2026-12-09T21:52:45.741Z",
+  "updatedAt": "2026-12-09T21:52:45.741Z"
+}

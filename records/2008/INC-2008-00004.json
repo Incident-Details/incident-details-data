@@ -1,0 +1,54 @@
+{
+  "id": "INC-2008-00004",
+  "state": "published",
+  "source": {
+    "key": "id:2008-02-12-auction-co-kr",
+    "hash": "6f20de037656ae546b473a50ee95418d0b153145de34ba382d6db6b923bbd8b1"
+  },
+  "disclosedOn": "2008-02-12",
+  "confirmedOn": "2008-02-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 18600000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Internet Auction Co."
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49455",
+      "name": "Internet Auction Co."
+    }
+  ],
+  "references": [
+    "https://attrition.org/pipermail/dataloss/2008-February/001981.html",
+    "https://www.koreatimes.co.kr/business/companies/20100326/auction-slammed-over-data-theft"
+  ],
+  "texts": {
+    "en": {
+      "title": "Auction.co.kr: hackers stole data on millions of members",
+      "summary": "South Korean online marketplace Auction, eBay's local unit, disclosed in February 2008 that its website had been hacked earlier that month; it then put the victims at 10.81 million. In March 2010 police said the hackers, reported to be based in China, had taken the data of more than 18.6 million people, including names, IDs, home addresses and resident registration numbers, and Auction said it had been told of 7.8 million additional victims."
+    },
+    "fr": {
+      "title": "Auction.co.kr : des pirates ont volé les données de millions de membres",
+      "summary": "La place de marché sud-coréenne Auction, filiale locale d'eBay, a révélé en février 2008 le piratage de son site survenu plus tôt dans le mois ; elle évaluait alors les victimes à 10,81 millions. En mars 2010, la police a indiqué que les pirates, présentés comme basés en Chine, avaient pris les données de plus de 18,6 millions de personnes, dont noms, identifiants, adresses et numéros d'enregistrement de résident, et Auction a dit avoir été informée de 7,8 millions de victimes supplémentaires."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:44.400Z",
+  "createdAt": "2026-12-09T21:52:44.401Z",
+  "updatedAt": "2026-12-09T21:52:44.401Z"
+}

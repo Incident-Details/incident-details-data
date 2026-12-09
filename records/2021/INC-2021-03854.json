@@ -1,0 +1,52 @@
+{
+  "id": "INC-2021-03854",
+  "state": "published",
+  "source": {
+    "key": "id:2021-02-23-dedalus-biologie",
+    "hash": "326ae72b788ce4cfc0c5bb58cc7e7420d0886410b2e49263d8d26b0611fffc5a"
+  },
+  "disclosedOn": "2021-02-23",
+  "confirmedOn": "2022-04-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Dedalus Biologie"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49557",
+      "name": "Dedalus Biologie"
+    }
+  ],
+  "references": [
+    "https://osborneclarke.com/insights/health-data-leak-15-million-euro-fine-against-dedalus-biologie",
+    "https://www.lequotidiendumedecin.fr/actus-medicales/esante/les-donnees-medico-administratives-de-500-000-patients-fuitent-la-cnil-ouvre-une-enquete"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dedalus Biologie: medical data of nearly 500,000 people leaked",
+      "summary": "In February 2021 the French press revealed that medical data on about 500,000 patients of medical laboratories was circulating online, and the CNIL opened an inquiry. The CNIL later traced the leak to laboratory software publisher Dedalus Biologie, which, while migrating two laboratories to another tool, had extracted more data than required and lacked a migration procedure or automatic deletion; the data included health information. In April 2022 the CNIL fined the company 1.5 million euros for security failings and breaches of its duties as a processor under GDPR articles 28, 29 and 32, citing the leak of medical data of nearly 500,000 people."
+    },
+    "fr": {
+      "title": "Dedalus Biologie : fuite de données médicales de près de 500 000 personnes",
+      "summary": "En février 2021, la presse française a révélé que des données médicales d'environ 500 000 patients de laboratoires d'analyses circulaient en ligne, et la CNIL a ouvert une enquête. La CNIL a ensuite rattaché la fuite à l'éditeur de logiciels pour laboratoires Dedalus Biologie qui, lors de la migration de deux laboratoires vers un autre outil, avait extrait plus de données que nécessaire, sans procédure de migration ni suppression automatique ; les données comprenaient des informations de santé. En avril 2022, la CNIL a infligé à l'entreprise une amende de 1,5 million d'euros pour défauts de sécurité et manquements à ses obligations de sous-traitant (articles 28, 29 et 32 du RGPD), en visant la fuite des données médicales de près de 500 000 personnes."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:54.148Z",
+  "createdAt": "2026-12-09T21:52:54.149Z",
+  "updatedAt": "2026-12-09T21:52:54.149Z"
+}

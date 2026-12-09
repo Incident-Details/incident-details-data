@@ -1,0 +1,48 @@
+{
+  "id": "INC-2013-00201",
+  "state": "published",
+  "source": {
+    "key": "id:2013-07-02-ubisoft",
+    "hash": "5e1ac6dbc94fbd90f783cad824b37846f9806f7d2a590edd25fec7e4567277bc"
+  },
+  "disclosedOn": "2013-07-02",
+  "confirmedOn": "2013-07-02",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Ubisoft"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49508",
+      "name": "Ubisoft"
+    }
+  ],
+  "references": [
+    "https://www.malwarebytes.com/blog/news/2013/07/game-company-ubisoft-hacked-user-accounts-compromised"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ubisoft: account database accessed with stolen credentials",
+      "summary": "Ubisoft said on 2 July 2013 that credentials had been stolen and used to access its online network illegally, and that user names, email addresses and encrypted passwords had been taken from its account database; it asked users to reset their passwords and said it stores no payment data. It gave no count and no further detail."
+    },
+    "fr": {
+      "title": "Ubisoft : la base des comptes consultée avec des identifiants volés",
+      "summary": "Ubisoft a indiqué le 2 juillet 2013 que des identifiants avaient été volés puis utilisés pour accéder illégalement à son réseau en ligne, et que noms d’utilisateur, adresses e-mail et mots de passe chiffrés avaient été dérobés dans sa base de comptes ; l’éditeur a demandé de réinitialiser les mots de passe et précisé ne conserver aucune donnée de paiement. Il n’a donné ni chiffre ni autre détail."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:49.278Z",
+  "createdAt": "2026-12-09T21:52:49.278Z",
+  "updatedAt": "2026-12-09T21:52:49.278Z"
+}

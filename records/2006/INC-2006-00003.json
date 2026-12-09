@@ -1,0 +1,60 @@
+{
+  "id": "INC-2006-00003",
+  "state": "published",
+  "source": {
+    "key": "id:2006-06-02-ernst-young",
+    "hash": "7e65bd4cc84255baa361a4eed733e698c10d21a8141dffb5227a7a8e06dc7dcb"
+  },
+  "disclosedOn": "2006-06-02",
+  "confirmedOn": "2006-06-02",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "physical"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 243000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "downstreamOrgs": 1
+  },
+  "victim": {
+    "name": "Ernst & Young"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03373",
+      "name": "Ernst & Young"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49439",
+      "name": "Hotels.com"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2006/06/01/ey_hotels_laptop"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ernst & Young laptop theft exposed 243,000 Hotels.com customers",
+      "summary": "A laptop belonging to an Ernst & Young employee was stolen from the employee's car in Texas, exposing transaction records of 243,000 Hotels.com customers from 2002 to 2004, which may have included names, addresses and some credit or debit card information. Ernst & Young told Hotels.com of the loss on 3 May 2006 and letters to customers followed; the theft became public in early June 2006. It followed other Ernst & Young laptop losses earlier that year involving data on employees of several of its clients."
+    },
+    "fr": {
+      "title": "Ernst & Young : vol d'un portable exposant 243 000 clients d'Hotels.com",
+      "summary": "Un ordinateur portable d'un employé d'Ernst & Young a été volé dans sa voiture au Texas, exposant les données de transactions de 243 000 clients d'Hotels.com entre 2002 et 2004, pouvant inclure noms, adresses et certaines informations de carte de crédit ou de débit. Ernst & Young a informé Hotels.com de la perte le 3 mai 2006, puis des courriers ont été envoyés aux clients ; le vol a été rendu public début juin 2006. Il faisait suite à d'autres pertes d'ordinateurs d'Ernst & Young plus tôt dans l'année, portant sur des données de salariés de plusieurs de ses clients."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:43.065Z",
+  "createdAt": "2026-12-09T21:52:43.065Z",
+  "updatedAt": "2026-12-09T21:52:43.065Z"
+}

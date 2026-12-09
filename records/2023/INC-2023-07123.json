@@ -1,0 +1,53 @@
+{
+  "id": "INC-2023-07123",
+  "state": "published",
+  "source": {
+    "key": "id:2023-12-11-donorview",
+    "hash": "c2679d033afe860b366644c31a8e59ef1cbd10e10f73e2d46917d53b0177d68e"
+  },
+  "disclosedOn": "2023-12-11",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "recordsAffected": 948029
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "DonorView"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49571",
+      "name": "DonorView"
+    }
+  ],
+  "references": [
+    "https://vpnmentor.com/news/report-donorview-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "DonorView: unprotected database exposed 948,029 donor records",
+      "summary": "Security researcher Jeremiah Fowler reported on 11 December 2023 that he had found a publicly accessible, unencrypted database of 948,029 records (465 GB) that appeared to belong to DonorView, a donation platform for non-profits owned by Massachusetts-based Connected View. The files held donor names, addresses, phone numbers and emails, donation records and payment methods, details of donating businesses, and a hospital charity document about a child's medical conditions. The database was secured several days after his disclosure notice; DonorView did not reply or comment, and how long the data was exposed is unknown."
+    },
+    "fr": {
+      "title": "DonorView : base non protégée de 948 029 fiches de donateurs",
+      "summary": "Le chercheur Jeremiah Fowler a signalé le 11 décembre 2023 avoir trouvé une base de données accessible au public et non chiffrée de 948 029 fiches (465 Go) qui semblait appartenir à DonorView, plateforme de dons pour associations détenue par Connected View (Massachusetts). Les fichiers contenaient noms, adresses, téléphones et e-mails de donateurs, historiques et moyens de paiement des dons, des informations sur des entreprises donatrices et un document d'une œuvre hospitalière sur l'état de santé d'un enfant. La base a été sécurisée quelques jours après son signalement ; DonorView n'a ni répondu ni commenté, et la durée d'exposition est inconnue."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:55.118Z",
+  "createdAt": "2026-12-09T21:52:55.118Z",
+  "updatedAt": "2026-12-09T21:52:55.118Z"
+}

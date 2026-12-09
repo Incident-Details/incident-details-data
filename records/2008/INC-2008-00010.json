@@ -1,0 +1,56 @@
+{
+  "id": "INC-2008-00010",
+  "state": "published",
+  "source": {
+    "key": "id:2008-09-07-gs-caltex",
+    "hash": "e9ff99bb6a27408a450f6fb057e207732958c2459c9f3da9e62f9be7c6477abe"
+  },
+  "disclosedOn": "2008-09-07",
+  "confirmedOn": "2008-09-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "insider",
+    "motive": "financial",
+    "actorType": "insider"
+  },
+  "sectors": [
+    "mining"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 11190000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "GS Caltex"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49462",
+      "name": "GS Caltex"
+    }
+  ],
+  "references": [
+    "https://www.koreatimes.co.kr/southkorea/20080907/4-caught-for-gs-caltex-data-theft"
+  ],
+  "texts": {
+    "en": {
+      "title": "GS Caltex: subcontractor staff stole data of 11.19 million customers",
+      "summary": "South Korean police detained four people on 7 September 2008 over the theft of personal data of 11.19 million GS Caltex customers, including resident registration numbers, home and company addresses and phone numbers, taken between July and August. Two employees of a GS Caltex subcontractor, one of them among the 12 people authorised to access the database, allegedly copied the data onto CDs to sell it; accomplices claimed to have found discs in a Seoul garbage dump and approached a newspaper. Police recovered several copies, including two held by journalists."
+    },
+    "fr": {
+      "title": "GS Caltex : des salariés d'un sous-traitant volent 11,19 millions de fiches",
+      "summary": "La police sud-coréenne a interpellé quatre personnes le 7 septembre 2008 pour le vol des données personnelles de 11,19 millions de clients de GS Caltex, dont numéros d'enregistrement de résident, adresses personnelles et professionnelles et téléphones, dérobées entre juillet et août. Deux salariés d'un sous-traitant de GS Caltex, dont l'un faisait partie des 12 personnes autorisées à accéder à la base, auraient copié les données sur CD pour les vendre ; des complices ont prétendu avoir trouvé des disques dans une décharge de Séoul et contacté un journal. La police a récupéré plusieurs copies, dont deux détenues par des journalistes."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:45.034Z",
+  "createdAt": "2026-12-09T21:52:45.034Z",
+  "updatedAt": "2026-12-09T21:52:45.034Z"
+}

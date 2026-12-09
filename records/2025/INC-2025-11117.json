@@ -1,0 +1,62 @@
+{
+  "id": "INC-2025-11117",
+  "state": "published",
+  "source": {
+    "key": "id:2025-08-18-canadian-investment-regulatory-organization",
+    "hash": "a2ad83a413def3d77b09268278ce9034fd9f764fec3257cd69592590f55596eb"
+  },
+  "disclosedOn": "2025-08-18",
+  "occurredOn": "2025-08-06",
+  "confirmedOn": "2025-08-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "phishing",
+    "causes": [
+      "ICE-301"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "figures": {
+    "peopleAffected": 750000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Canadian Investment Regulatory Organization"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49576",
+      "name": "Canadian Investment Regulatory Organization"
+    }
+  ],
+  "references": [
+    "https://www.newswire.ca/news-releases/ciro-detects-cybersecurity-threat-846179442.html",
+    "https://www.newswire.ca/news-releases/canadian-investment-regulatory-organization-update-regarding-unauthorized-access-to-some-canadian-investors-data-884731325.html",
+    "https://therecord.media/canada-ciro-investing-regulator-confirms-data-breach",
+    "https://www.advisor.ca/industry-news/regulation/ciro-to-pay-8-3m-to-resolve-data-breach-class-action/"
+  ],
+  "texts": {
+    "en": {
+      "title": "CIRO: phishing attack exposes data of 750,000 Canadian investors",
+      "summary": "The Canadian Investment Regulatory Organization said on 18 August 2025 that it had found a cybersecurity threat on 11 August, shut down some systems as a precaution and that personal information of member firms and their registered staff was affected. On 14 January 2026 it said a sophisticated phishing attack had exposed data of about 750,000 investors who are clients of its dealer members, including dates of birth, income, social insurance and ID numbers, account numbers and statements, with no misuse or dark web exposure found. In November 2026 CIRO proposed a C$8.3 million national settlement of a class action, covering more than one million notified people, before the Superior Court of Quebec, while denying liability."
+    },
+    "fr": {
+      "title": "OCRI : un hameçonnage expose les données de 750 000 investisseurs",
+      "summary": "L’Organisme canadien de réglementation des investissements (OCRI) a annoncé le 18 août 2025 avoir détecté une menace informatique le 11 août, coupé certains systèmes par précaution, et que des informations personnelles de sociétés membres et de leurs employés inscrits étaient touchées. Le 14 janvier 2026, il a indiqué qu’une attaque d’hameçonnage sophistiquée avait exposé les données d’environ 750 000 investisseurs clients de ses courtiers membres, dont dates de naissance, revenus, numéros d’assurance sociale et de pièce d’identité, numéros et relevés de compte, sans usage frauduleux ni publication sur le dark web constatés. En novembre 2026, l’OCRI a proposé un règlement national de 8,3 M$ CA d’une action collective visant plus d’un million de personnes notifiées, devant la Cour supérieure du Québec, tout en niant toute responsabilité."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:55.707Z",
+  "createdAt": "2026-12-09T21:52:55.707Z",
+  "updatedAt": "2026-12-09T21:52:55.707Z"
+}

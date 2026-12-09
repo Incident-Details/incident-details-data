@@ -5,6 +5,7 @@
     "key": "id:2026-11-18-legoland-japan",
     "hash": "a510608ba667fa9b46888f5f5226df98fb8debc42bd62edfa047112ab2b81053"
   },
+  "eventKey": "chain:id-2026-11-16-accesso-technology-group",
   "disclosedOn": "2026-11-18",
   "confirmedOn": "2026-11-18",
   "classification": {
@@ -40,7 +41,15 @@
     {
       "role": "third-party",
       "ref": "ORG-48951",
-      "name": "accesso Technology Group"
+      "name": "accesso Technology Group",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13943",
+      "createdAt": "2026-12-09T21:53:13.448Z"
     }
   ],
   "references": [

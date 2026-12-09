@@ -1,0 +1,50 @@
+{
+  "id": "INC-2013-00198",
+  "state": "published",
+  "source": {
+    "key": "id:2013-04-03-scribd",
+    "hash": "cef27e540e92a0aec3579413774e21a7b74f73ca56e33936ed75dca52943ec3b"
+  },
+  "disclosedOn": "2013-04-03",
+  "confirmedOn": "2013-04-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Scribd"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49506",
+      "name": "Scribd"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2013/04/05/scribd_security_snafu/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Scribd: attackers went after users’ e-mails and passwords",
+      "summary": "Scribd said in early April 2013 that its operations team had found and blocked suspicious activity that week aimed at users’ e-mail addresses and passwords, and that passwords of less than 1% of its users, stored salted and hashed, were potentially compromised along with usernames and e-mail addresses; no content, payment or sales data was accessed. Affected users were e-mailed reset instructions."
+    },
+    "fr": {
+      "title": "Scribd : des attaquants visaient les e-mails et mots de passe des utilisateurs",
+      "summary": "Scribd a indiqué début avril 2013 que son équipe d’exploitation avait repéré et bloqué cette semaine-là une activité suspecte visant les e-mails et mots de passe de ses utilisateurs, et que les mots de passe, salés et hachés, de moins de 1 % des utilisateurs avaient pu être compromis, avec noms d’utilisateur et adresses e-mail ; aucun contenu ni donnée de paiement ou de vente n’a été consulté. Les personnes concernées ont reçu des instructions de réinitialisation."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:49.084Z",
+  "createdAt": "2026-12-09T21:52:49.084Z",
+  "updatedAt": "2026-12-09T21:52:49.084Z"
+}

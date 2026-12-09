@@ -3,6 +3,13 @@
   "kind": "organization",
   "slug": "sutter-medical-foundation",
   "name": "Sutter Medical Foundation",
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-05020",
+      "createdAt": "2026-12-09T21:52:48.043Z"
+    }
+  ],
   "createdAt": "2026-11-28T16:55:13.999Z",
   "updatedAt": "2026-11-28T16:55:13.999Z"
 }

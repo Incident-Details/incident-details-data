@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-13953",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-03-nzme",
+    "hash": "4398b42bdb815352ee499fe1618be7992645aa098148ae981f58bdac48e8b83a"
+  },
+  "disclosedOn": "2026-12-03",
+  "confirmedOn": "2026-12-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "NZ"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "NZME"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49602",
+      "name": "NZME"
+    }
+  ],
+  "references": [
+    "https://www.odt.co.nz/news/national/unauthorised-access-nz-herald-owner-nzme-hit-in-cyber-attack-kfvjl048",
+    "https://asiapacificreport.nz/2026/12/08/whats-behind-all-the-cyber-hack-attacks-against-nz-media/",
+    "https://www.insurancebusinessmag.com/nz/news/cyber/run-of-nz-data-breaches-puts-thirdparty-cyber-risk-in-the-spotlight-600070.aspx"
+  ],
+  "texts": {
+    "en": {
+      "title": "NZME investigates unauthorised access to subscriber systems",
+      "summary": "NZME, owner of the New Zealand Herald and Newstalk ZB, said on 3 December 2026 that it was investigating unauthorised access to a limited number of its subscriber systems, including its online comments feature, which it switched off as a precaution. Chief executive Michael Boggs said only limited activity had been identified, other operations were unaffected and the National Cyber Security Centre had been told; the company said it believed customers' payment details were safe. NZME has not said what data, if any, was accessed or who was behind it; it was the third New Zealand media company hit in about eleven days."
+    },
+    "fr": {
+      "title": "NZME enquête sur un accès non autorisé à ses systèmes d’abonnés",
+      "summary": "NZME, propriétaire du New Zealand Herald et de Newstalk ZB, a annoncé le 3 décembre 2026 enquêter sur un accès non autorisé à un nombre limité de ses systèmes d’abonnés, dont la fonction de commentaires en ligne, désactivée par précaution. Le directeur général Michael Boggs a déclaré que seule une activité limitée avait été relevée, que les autres activités n’étaient pas touchées et que le National Cyber Security Centre avait été prévenu ; l’entreprise estime que les données de paiement des clients sont sûres. NZME n’a pas précisé quelles données auraient été consultées ni qui serait en cause ; c’était le troisième média néo-zélandais touché en onze jours environ."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:57.582Z",
+  "createdAt": "2026-12-09T21:52:57.582Z",
+  "updatedAt": "2026-12-09T21:52:57.582Z"
+}

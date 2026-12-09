@@ -1,0 +1,54 @@
+{
+  "id": "INC-2012-00158",
+  "state": "published",
+  "source": {
+    "key": "id:2012-07-29-kt",
+    "hash": "c34a462c46a98d3357339a34f6138471da90d4b6469c89e94fd52274c1657360"
+  },
+  "disclosedOn": "2012-07-29",
+  "confirmedOn": "2012-07-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "motive": "financial"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 8700000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "KT"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49500",
+      "name": "KT"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2012/07/29/kt_hackers_arrested/"
+  ],
+  "texts": {
+    "en": {
+      "title": "KT: personal data of 8.7 million mobile customers stolen and sold",
+      "summary": "South Korean police said in late July 2012 that two hackers had taken personal data of 8.7 million KT mobile customers, including names, phone numbers and resident registration numbers, between February and early July 2012, and sold it to telemarketing firms. KT detected signs of the intrusion in early July and apologised to its customers; police said the pair earned about 1 billion won."
+    },
+    "fr": {
+      "title": "KT : données de 8,7 millions d’abonnés mobiles volées et revendues",
+      "summary": "La police sud-coréenne a annoncé fin juillet 2012 que deux pirates avaient dérobé, entre février et début juillet 2012, les données personnelles de 8,7 millions d’abonnés mobiles de KT, dont noms, numéros de téléphone et numéros d’enregistrement de résident, puis les avaient vendues à des sociétés de télémarketing. KT a détecté l’intrusion début juillet et présenté ses excuses ; selon la police, les deux hommes ont gagné environ 1 milliard de wons."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:48.636Z",
+  "createdAt": "2026-12-09T21:52:48.637Z",
+  "updatedAt": "2026-12-09T21:52:48.637Z"
+}

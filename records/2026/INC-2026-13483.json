@@ -5,6 +5,7 @@
     "key": "id:2026-12-02-espace-produits-bio",
     "hash": "9d6a76bd345df7cca8bd4dafc1da96e50d33719e8f719481e12b3b529f95ca6f"
   },
+  "eventKey": "chain:id-2026-12-05-oxatis",
   "disclosedOn": "2026-12-02",
   "occurredOn": "2026-11-30",
   "confirmedOn": "2026-12-02",
@@ -35,6 +36,19 @@
       "role": "victim",
       "ref": "ORG-48914",
       "name": "Espace Produits Bio"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49384",
+      "name": "Oxatis",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13906",
+      "createdAt": "2026-12-09T21:53:13.327Z"
     }
   ],
   "references": [

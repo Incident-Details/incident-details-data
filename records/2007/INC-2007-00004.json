@@ -1,0 +1,77 @@
+{
+  "id": "INC-2007-00004",
+  "state": "published",
+  "source": {
+    "key": "id:2007-02-20-dai-nippon-printing",
+    "hash": "84a6429acc9115fbf77de7e9f16bdf615903dd5e823c584017b807f500d05ce7"
+  },
+  "disclosedOn": "2007-02-20",
+  "confirmedOn": "2007-03-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "insider",
+    "motive": "financial",
+    "actorType": "insider"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 8637405
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "downstreamOrgs": 43
+  },
+  "victim": {
+    "name": "Dai Nippon Printing"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49444",
+      "name": "Dai Nippon Printing"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-13437",
+      "name": "Aeon"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49445",
+      "name": "Toyota Motor"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49446",
+      "name": "American Home Assurance"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49447",
+      "name": "UFJ Nicos"
+    }
+  ],
+  "references": [
+    "https://attrition.org/dataloss/2007/03/dnpc01.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dai Nippon Printing: contract worker stole 8.6 million client records",
+      "summary": "Dai Nippon Printing announced on 20 February 2007 that a former contract worker had stolen customer data it processed for clients' direct mail and other printing jobs, and had been arrested. On 12 March 2007 the company put the total at 8,637,405 records from 43 clients, including Toyota and Aeon, copied to floppy disks and other media between May 2001 and March 2006; the records included names, addresses and credit card numbers. The worker allegedly sold 150,000 records to a criminal group; the company said it had no reports of the newly found data reaching third parties and was discussing compensation with clients."
+    },
+    "fr": {
+      "title": "Dai Nippon Printing : 8,6 millions de fiches clients volées",
+      "summary": "Dai Nippon Printing a annoncé le 20 février 2007 qu'un ancien travailleur sous contrat avait volé des données clients que l'imprimeur traitait pour le publipostage et d'autres travaux de ses clients, et qu'il avait été arrêté. Le 12 mars 2007, l'entreprise a porté le total à 8 637 405 fiches provenant de 43 clients, dont Toyota et Aeon, copiées sur disquettes et autres supports entre mai 2001 et mars 2006 ; elles comprenaient noms, adresses et numéros de carte bancaire. Le travailleur aurait vendu 150 000 fiches à un groupe criminel ; l'entreprise a dit n'avoir aucun signalement de transmission des nouvelles données à des tiers et discuter d'indemnisations avec ses clients."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:43.763Z",
+  "createdAt": "2026-12-09T21:52:43.763Z",
+  "updatedAt": "2026-12-09T21:52:43.763Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "INC-2013-00204",
+  "state": "published",
+  "source": {
+    "key": "id:2013-07-21-canonical",
+    "hash": "ceeae22b1ed7380f8c4da774a5edaff8fa409888d1a78f33a2903139a417ea18"
+  },
+  "disclosedOn": "2013-07-21",
+  "occurredOn": "2013-07-14",
+  "confirmedOn": "2013-07-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "figures": {
+    "recordsAffected": 1820000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Canonical"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03200",
+      "name": "Canonical"
+    }
+  ],
+  "references": [
+    "https://ubuntu.com/blog/ubuntu-forums-are-back-up-and-a-post-mortem",
+    "https://ubuntu.com/blog/notice-of-security-breach-on-ubuntu-forums-site"
+  ],
+  "texts": {
+    "en": {
+      "title": "Canonical: Ubuntu Forums user table of 1.82 million stolen",
+      "summary": "Canonical said on 21 July 2013 that Ubuntu Forums had been breached and taken offline after a defacement. Its post-mortem says the attacker logged into a moderator account on 14 July, used a cross-site scripting post to obtain administrator access, installed PHP shells through vBulletin and downloaded the user table with usernames, email addresses and salted MD5 password hashes of 1.82 million users. Other Canonical and Ubuntu services were not affected; the forums returned on 30 July."
+    },
+    "fr": {
+      "title": "Canonical : la table des 1,82 million d’utilisateurs d’Ubuntu Forums volée",
+      "summary": "Canonical a annoncé le 21 juillet 2013 que les Ubuntu Forums avaient été piratés et mis hors ligne après une défiguration. Selon son analyse, l’attaquant s’est connecté à un compte de modérateur le 14 juillet, a obtenu un accès administrateur via un message piégé (XSS), installé des shells PHP via vBulletin et téléchargé la table des utilisateurs : noms, e-mails et empreintes MD5 salées des mots de passe de 1,82 million de comptes. Les autres services Canonical et Ubuntu n’étaient pas touchés ; les forums ont rouvert le 30 juillet."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:49.486Z",
+  "createdAt": "2026-12-09T21:52:49.487Z",
+  "updatedAt": "2026-12-09T21:53:30.226Z"
+}

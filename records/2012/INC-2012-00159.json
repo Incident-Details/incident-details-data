@@ -1,0 +1,47 @@
+{
+  "id": "INC-2012-00159",
+  "state": "published",
+  "source": {
+    "key": "id:2012-08-09-blizzard-entertainment",
+    "hash": "3bdb74f988a2326f149400de716590b61fb593005a6c8b1200fd721f8ecc2404"
+  },
+  "disclosedOn": "2012-08-09",
+  "confirmedOn": "2012-08-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Blizzard Entertainment"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49501",
+      "name": "Blizzard Entertainment"
+    }
+  ],
+  "references": [
+    "https://www.engadget.com/2012/08/09/blizzard-security-breach-no-evidence-that-financial-data-was-co/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Blizzard: Battle.net network breached, emails and hashes taken",
+      "summary": "Blizzard president Mike Morhaime said on 9 August 2012 that unauthorised access to the company's internal network had been found and closed. Email addresses of Battle.net users outside China were taken, as were, for North American servers, answers to security questions, mobile and dial-in authenticator information and scrambled passwords. Blizzard saw no sign that card numbers, billing addresses or real names were taken and asked players to change passwords; it gave no count."
+    },
+    "fr": {
+      "title": "Blizzard : réseau de Battle.net pénétré, e-mails et empreintes dérobés",
+      "summary": "Le président de Blizzard, Mike Morhaime, a annoncé le 9 août 2012 qu'un accès non autorisé au réseau interne avait été découvert et fermé. Les adresses e-mail des utilisateurs de Battle.net hors de Chine ont été prises, ainsi que, pour les serveurs nord-américains, les réponses aux questions de sécurité, des données d'authentificateurs mobiles et téléphoniques et des mots de passe brouillés. Blizzard n'a vu aucun signe de vol de numéros de carte, d'adresses de facturation ou de vrais noms et a demandé de changer les mots de passe, sans donner de chiffre."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:48.702Z",
+  "createdAt": "2026-12-09T21:52:48.702Z",
+  "updatedAt": "2026-12-09T21:52:48.702Z"
+}

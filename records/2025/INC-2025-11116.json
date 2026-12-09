@@ -1,0 +1,64 @@
+{
+  "id": "INC-2025-11116",
+  "state": "published",
+  "source": {
+    "key": "id:2025-01-06-kingston-police",
+    "hash": "3b1637cced6a004abc5c7d23e73eab02e426ba83c93ba39ed59b240c4b29bfb5"
+  },
+  "disclosedOn": "2025-01-06",
+  "occurredOn": "2025-01-01",
+  "confirmedOn": "2025-01-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "vector": "credential-abuse",
+    "motive": "financial",
+    "causes": [
+      "ICE-101"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "figures": {
+    "recordsAffected": 345000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "integrity": "destroyed",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Kingston Police"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49575",
+      "name": "Kingston Police"
+    }
+  ],
+  "references": [
+    "https://www.kingstonpolice.ca/news/posts/cyber-incident/",
+    "https://www.kingstonpolice.ca/news/posts/notice-to-the-public-of-cybersecurity-incident/",
+    "https://globalnews.ca/news/12183997/kingston-police-ransomware-watchdog-report/",
+    "https://www.cp24.com/news/canada/2026/10/02/criminal-court-traffic-ticket-info-accessed-in-cyber-attack-targeting-police-in-kingston-ont/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kingston Police: ransomware attack steals 160 GB of police records",
+      "summary": "Kingston Police in Ontario said on 6 January 2025 that a cyber incident found on 3 January had disrupted non-emergency functions, and called in the OPP. In October 2026 it said an attacker had entered through the VPN on 1 January 2025 with compromised account credentials, then encrypted and extracted about 160 GB (some 345,000 documents) including court dockets, bail lists and tickets, with driver's licence, social insurance, health card and passport numbers for some; it estimates 310,000 to 380,000 people are affected and says the attacker agreed to delete the data. On 4 December 2026 Ontario's Information and Privacy Commissioner found the police services board lacked reasonable safeguards, including multi-factor authentication and tested backups, and made five recommendations."
+    },
+    "fr": {
+      "title": "Police de Kingston : un rançongiciel dérobe 160 Go de dossiers policiers",
+      "summary": "La police de Kingston, en Ontario, a annoncé le 6 janvier 2025 qu’un incident informatique découvert le 3 janvier perturbait ses fonctions non urgentes, et a fait appel à la Police provinciale de l’Ontario. En octobre 2026, elle a indiqué qu’un attaquant était entré par le VPN le 1er janvier 2025 avec des identifiants compromis, puis avait chiffré et extrait environ 160 Go (quelque 345 000 documents), dont rôles d’audience, listes de mises en liberté sous caution et contraventions, avec pour certains des numéros de permis, d’assurance sociale, de carte santé ou de passeport ; elle estime de 310 000 à 380 000 personnes touchées et dit que l’attaquant a accepté de supprimer les données. Le 4 décembre 2026, le Commissaire à l’information et à la protection de la vie privée de l’Ontario a conclu que la commission de police n’avait pas de mesures de sécurité raisonnables, dont l’authentification multifacteur et des sauvegardes testées, et a formulé cinq recommandations."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:55.641Z",
+  "createdAt": "2026-12-09T21:52:55.641Z",
+  "updatedAt": "2026-12-09T21:52:55.641Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2011-00046",
+  "state": "published",
+  "source": {
+    "key": "id:2011-06-03-citigroup",
+    "hash": "3ef023cbbb383210da2c644b4c0687da7cdb21b68d37844bc1bab551040baf47"
+  },
+  "disclosedOn": "2011-06-03",
+  "confirmedOn": "2011-06-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "recordsAffected": 360083
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Citigroup"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49434",
+      "name": "Citigroup"
+    }
+  ],
+  "references": [
+    "https://www.foxbusiness.com/features/citi-says-360000-customers-hacked-in-may-cyber-attack"
+  ],
+  "texts": {
+    "en": {
+      "title": "Citigroup: hackers reached 360,083 credit card accounts online",
+      "summary": "Citigroup said in June 2011 that hackers had accessed North American Citi-branded credit card accounts through its online account system by 24 May; it began notifying customers on 3 June and on 16 June put the count at 360,083 accounts, nearly twice its first estimate. Names, account numbers and contact details including email addresses were accessed; Citi said data critical to commit fraud was not, and reissued 217,657 cards."
+    },
+    "fr": {
+      "title": "Citigroup : des pirates ont atteint 360 083 comptes de cartes en ligne",
+      "summary": "Citigroup a indiqué en juin 2011 que des pirates avaient accédé, via son service de comptes en ligne et avant le 24 mai, à des comptes de cartes de crédit Citi nord-américains ; la banque a commencé à prévenir les clients le 3 juin et, le 16 juin, a chiffré à 360 083 les comptes touchés, près du double de sa première estimation. Noms, numéros de compte et coordonnées, dont e-mails, ont été consultés ; Citi dit que les données permettant la fraude ne l'ont pas été et a réémis 217 657 cartes."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:47.094Z",
+  "createdAt": "2026-12-09T21:52:47.094Z",
+  "updatedAt": "2026-12-09T21:52:47.094Z"
+}

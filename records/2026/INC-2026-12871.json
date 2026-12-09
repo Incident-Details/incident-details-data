@@ -6,6 +6,7 @@
     "key": "id:2026-12-04-naolib",
     "hash": "ac7c740ed3fa7e7264bb0910b31d7dc694e9afc94bd771db7f66d105917cadb4"
   },
+  "eventKey": "chain:id-2026-12-05-oxatis",
   "disclosedOn": "2026-12-04",
   "confirmedOn": "2026-12-04",
   "classification": {
@@ -35,6 +36,19 @@
       "role": "victim",
       "ref": "ORG-48301",
       "name": "Naolib"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49384",
+      "name": "Oxatis",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13906",
+      "createdAt": "2026-12-09T21:53:13.387Z"
     }
   ],
   "references": [

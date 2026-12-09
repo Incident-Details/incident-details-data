@@ -1,0 +1,55 @@
+{
+  "id": "INC-2009-00005",
+  "state": "published",
+  "source": {
+    "key": "id:2009-11-18-health-net",
+    "hash": "ceec53caa3e615574494153a5bc625ad7acc430c1e8e6749c658160500552325"
+  },
+  "disclosedOn": "2009-11-18",
+  "confirmedOn": "2009-11-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 1500000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Health Net"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-04040",
+      "name": "Health Net"
+    }
+  ],
+  "references": [
+    "https://www.nbcnews.com/news/amp/wbna34025575",
+    "https://portal.ct.gov/AG/Press-Releases-Archived/2010-Press-Releases/Attorney-General-Announces-Health-Net-Settlement-Involving-Massive-Security-Breach-Compromising-Priv"
+  ],
+  "texts": {
+    "en": {
+      "title": "Health Net loses unencrypted drive with 1.5 million members' data",
+      "summary": "Health insurer Health Net disclosed on 18 November 2009 that an unencrypted portable disk drive had gone missing from its Shelton, Connecticut office in May 2009; it said it took six months to determine who was affected. The Connecticut Attorney General said the drive held names, addresses, Social Security numbers, protected health information and financial information of 1.5 million consumers, including about half a million Connecticut residents. Connecticut sued under HIPAA, and Health Net settled in July 2010 with a $250,000 payment and a corrective action plan."
+    },
+    "fr": {
+      "title": "Health Net perd un disque non chiffré de 1,5 million d'assurés",
+      "summary": "L'assureur santé Health Net a révélé le 18 novembre 2009 qu'un disque dur portable non chiffré avait disparu de ses bureaux de Shelton (Connecticut) en mai 2009 ; il a dit avoir mis six mois à déterminer qui était concerné. Selon le procureur général du Connecticut, le disque contenait noms, adresses, numéros de sécurité sociale, données de santé protégées et informations financières de 1,5 million de personnes, dont environ un demi-million d'habitants du Connecticut. L'État a poursuivi l'assureur au titre de HIPAA, et Health Net a transigé en juillet 2010 contre 250 000 dollars et un plan de mesures correctives."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:45.612Z",
+  "createdAt": "2026-12-09T21:52:45.613Z",
+  "updatedAt": "2026-12-09T21:52:45.613Z"
+}

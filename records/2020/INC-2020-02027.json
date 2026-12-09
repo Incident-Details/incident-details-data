@@ -1,0 +1,53 @@
+{
+  "id": "INC-2020-02027",
+  "state": "published",
+  "source": {
+    "key": "id:2020-09-03-view-media",
+    "hash": "9249ba4f5cba5783cb3f9418d23bc3a81d631fd08cdcba1cd3a8a92ed356d8be"
+  },
+  "disclosedOn": "2020-09-03",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "recordsAffected": 38765297
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "View Media"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49553",
+      "name": "View Media"
+    }
+  ],
+  "references": [
+    "https://securityaffairs.com/107879/data-breach/online-marketing-company-exposes-38-million-us-citizen-records.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "View Media: open S3 bucket held 38.7 million US records",
+      "summary": "CyberNews reported in September 2020 that an unsecured Amazon S3 bucket of the US online-marketing firm View Media held 5,302 files, including 59 spreadsheets with 38,765,297 records of US residents (23,511,441 unique) with names, email and street addresses, ZIP codes and phone numbers, plus client marketing material. Amazon closed the bucket on 29 July after the researchers contacted it; View Media did not reply to requests for comment."
+    },
+    "fr": {
+      "title": "View Media : un bucket S3 ouvert contenait 38,7 millions de fiches",
+      "summary": "CyberNews a rapporté en septembre 2020 qu’un bucket Amazon S3 non protégé de la société de marketing en ligne américaine View Media contenait 5 302 fichiers, dont 59 tableurs avec 38 765 297 fiches de résidents américains (23 511 441 uniques) : noms, e-mails, adresses, codes postaux et téléphones, ainsi que des supports marketing de clients. Amazon a fermé le bucket le 29 juillet après le signalement des chercheurs ; View Media n’a pas répondu aux demandes de commentaire."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:53.897Z",
+  "createdAt": "2026-12-09T21:52:53.897Z",
+  "updatedAt": "2026-12-09T21:52:53.897Z"
+}

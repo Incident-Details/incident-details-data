@@ -1,0 +1,59 @@
+{
+  "id": "INC-2023-07119",
+  "state": "published",
+  "source": {
+    "key": "id:2023-04-17-evide",
+    "hash": "8b4a5f04bee32145976e81d0e9fa1e8208557d677c3f4cee34fe6fd5b76aebd7"
+  },
+  "disclosedOn": "2023-04-17",
+  "confirmedOn": "2023-04-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "vector": "malware",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "GB",
+    "IE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Evide"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49565",
+      "name": "Evide"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49566",
+      "name": "One in Four"
+    }
+  ],
+  "references": [
+    "https://www.rte.ie/news/2023/0417/1377329-data-ransomware"
+  ],
+  "texts": {
+    "en": {
+      "title": "Evide ransomware attack exposes Irish charities' data",
+      "summary": "Evide, a Derry-based firm that manages data for about 140 charities and non-profits in Ireland, Northern Ireland and Britain, was hit by a ransomware attack in March 2023, reported to police on 30 March. RTÉ reported on 17 April 2023 that nine organisations in the Republic of Ireland had data stolen, at least four of them supporting survivors of rape and sexual abuse; One in Four said it had contacted about 500 people. A ransom was sought and, RTÉ understood, not paid; the PSNI opened a criminal investigation and Ireland's Data Protection Commission received breach notifications."
+    },
+    "fr": {
+      "title": "Evide : rançongiciel et données d'associations irlandaises dérobées",
+      "summary": "Evide, société de Derry qui gère les données d'environ 140 associations en Irlande, en Irlande du Nord et en Grande-Bretagne, a été victime d'un rançongiciel en mars 2023, signalé à la police le 30 mars. RTÉ a rapporté le 17 avril 2023 que neuf organisations de la République d'Irlande s'étaient fait voler des données, dont au moins quatre venant en aide aux victimes de viol et d'abus sexuels ; One in Four a dit avoir contacté environ 500 personnes. Une rançon a été exigée et, selon RTÉ, non payée ; la PSNI a ouvert une enquête pénale et la Data Protection Commission irlandaise a reçu des notifications."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:54.801Z",
+  "createdAt": "2026-12-09T21:52:54.801Z",
+  "updatedAt": "2026-12-09T21:52:54.801Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2023-07120",
+  "state": "published",
+  "source": {
+    "key": "id:2023-10-04-lyca-mobile",
+    "hash": "69e2358efc252518b3bf5f8ecd768d0de1f48f77f87db83bc4ca0dc061b44a0e"
+  },
+  "disclosedOn": "2023-10-04",
+  "occurredOn": "2023-09-30",
+  "confirmedOn": "2023-10-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "global"
+  },
+  "victim": {
+    "name": "Lyca Mobile"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49567",
+      "name": "Lyca Mobile"
+    }
+  ],
+  "references": [
+    "https://techcrunch.com/2023/10/06/lyca-mobile-says-customer-data-was-stolen-during-cyberattack"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lyca Mobile: cyberattack disrupts network, customer data accessed",
+      "summary": "Lyca Mobile, a London-based mobile virtual network operator, said early in October 2023 that a cyberattack had caused widespread disruption to its services; it first detected the incident on 30 September. In an update on 6 October it said attackers had accessed at least some personal information held in its systems, without saying which; it holds names, dates of birth, addresses, copies of ID documents and the last four digits of cards. The UK ICO said Lyca had reported an incident."
+    },
+    "fr": {
+      "title": "Lyca Mobile : cyberattaque, réseau perturbé et données clients consultées",
+      "summary": "Lyca Mobile, opérateur mobile virtuel basé à Londres, a indiqué début octobre 2023 qu’une cyberattaque avait largement perturbé ses services ; l’incident avait été détecté le 30 septembre. Dans une mise à jour du 6 octobre, il a déclaré que les attaquants avaient eu accès à au moins une partie des données personnelles de ses systèmes, sans préciser lesquelles ; il détient noms, dates de naissance, adresses, copies de pièces d’identité et les quatre derniers chiffres des cartes. L’ICO britannique a confirmé avoir reçu un signalement."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:54.866Z",
+  "createdAt": "2026-12-09T21:52:54.866Z",
+  "updatedAt": "2026-12-09T21:52:54.866Z"
+}

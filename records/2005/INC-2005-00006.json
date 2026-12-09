@@ -1,0 +1,76 @@
+{
+  "id": "INC-2005-00006",
+  "state": "published",
+  "source": {
+    "key": "id:2005-06-17-cardsystems-solutions",
+    "hash": "8e8eee09e7d6b88133de049b905ad3dbc69a83642a1b0b958cb5028875f02296"
+  },
+  "disclosedOn": "2005-06-17",
+  "confirmedOn": "2006-02-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "recordsAffected": 40000000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "CardSystems Solutions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49435",
+      "name": "CardSystems Solutions"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-03716",
+      "name": "Mastercard"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-03717",
+      "name": "Visa"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49436",
+      "name": "Discover"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49437",
+      "name": "American Express"
+    }
+  ],
+  "references": [
+    "https://www.nbcnews.com/id/wbna8260050",
+    "https://www.schneier.com/blog/archives/2005/06/cardsystems_exp.html",
+    "https://www.theregister.com/2006/02/27/ftc_settles_with_cardsystems/"
+  ],
+  "texts": {
+    "en": {
+      "title": "CardSystems Solutions: hacker took card data, 40 million exposed",
+      "summary": "A breach of Tucson card processor CardSystems Solutions came to light in June 2005: a hacker got into its network and reached stored magnetic-stripe data, including card numbers and expiry dates, exposing about 40 million cards to fraud risk. The FTC said in February 2006 that the company kept data it had no reason to keep and lacked basic defences, that the breach led to millions of dollars in fraudulent purchases, and settled requiring a security programme and audits for 20 years."
+    },
+    "fr": {
+      "title": "CardSystems Solutions : un pirate a pris des données de 40 millions de cartes",
+      "summary": "Une intrusion chez CardSystems Solutions, processeur de cartes de Tucson, a été révélée en juin 2005 : un pirate a pénétré son réseau et atteint des données de piste magnétique stockées, dont numéros et dates d'expiration, exposant environ 40 millions de cartes à la fraude. La FTC a indiqué en février 2006 que l'entreprise conservait des données sans raison et manquait de protections élémentaires, que l'intrusion avait causé des millions de dollars d'achats frauduleux, et a conclu un accord imposant un programme de sécurité et des audits pendant 20 ans."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:42.745Z",
+  "createdAt": "2026-12-09T21:52:42.745Z",
+  "updatedAt": "2026-12-09T21:52:42.745Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "INC-2012-00154",
+  "state": "published",
+  "source": {
+    "key": "id:2012-03-27-esingles",
+    "hash": "cd12214f9191e2f7f3e5264d78db6e76c5b7664e1705366c31287a6eb6a40810"
+  },
+  "disclosedOn": "2012-03-27",
+  "claim": {
+    "claimedOn": "2012-03-27"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "eSingles"
+  },
+  "actorNames": [
+    "LulzSec Reborn"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49497",
+      "name": "eSingles"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01617",
+      "name": "LulzSec Reborn",
+      "basis": "self-claimed",
+      "source": "https://www.theregister.com/2012/03/27/military_dating_website_hack/"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2012/03/27/military_dating_website_hack/"
+  ],
+  "texts": {
+    "en": {
+      "title": "MilitarySingles.com: LulzSec Reborn claims user database theft",
+      "summary": "A group calling itself LulzSec Reborn posted on Pastebin in late March 2012 that it had hacked MilitarySingles.com, a dating site run by eSingles Inc., and dumped its user e-mail database, with usernames, passwords and some physical addresses of more than 170,000 profiles by its count. The Register reported the claim as unconfirmed; eSingles had not commented."
+    },
+    "fr": {
+      "title": "MilitarySingles.com : LulzSec Reborn revendique le vol de la base d’utilisateurs",
+      "summary": "Un groupe se présentant comme LulzSec Reborn a affirmé fin mars 2012 sur Pastebin avoir piraté MilitarySingles.com, site de rencontre exploité par eSingles Inc., et publié sa base d’e-mails d’utilisateurs, avec noms d’utilisateur, mots de passe et parfois adresses postales de plus de 170 000 profils selon lui. The Register a présenté la revendication comme non confirmée ; eSingles ne s’était pas exprimé."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:48.366Z",
+  "createdAt": "2026-12-09T21:52:48.366Z",
+  "updatedAt": "2026-12-09T21:52:48.366Z"
+}

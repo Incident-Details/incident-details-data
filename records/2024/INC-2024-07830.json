@@ -1,0 +1,50 @@
+{
+  "id": "INC-2024-07830",
+  "state": "published",
+  "source": {
+    "key": "id:2024-10-10-game-freak",
+    "hash": "1c52cea5798edfa0139fa3b9547d66bd269e8552a3a98ee5952c60696d7d094b"
+  },
+  "disclosedOn": "2024-10-10",
+  "confirmedOn": "2024-10-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Game Freak"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49574",
+      "name": "Game Freak"
+    }
+  ],
+  "references": [
+    "https://therecord.media/pokemon-video-game-developer-game-freak-confirms-data-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "Game Freak: hackers took names and emails of 2,600 staff",
+      "summary": "Pokémon developer Game Freak said in October 2024 that an outside party had gained unauthorised access to its servers in August 2024 and that names and company email addresses of current and former employees and contractors, more than 2,600 people, had been leaked. The company said it had rebuilt and re-inspected the server and was contacting those affected individually. Material presented as source code and unreleased game files appeared online afterwards; the company's statement did not address it."
+    },
+    "fr": {
+      "title": "Game Freak : noms et e-mails de 2 600 collaborateurs dérobés",
+      "summary": "Le développeur de Pokémon Game Freak a indiqué en octobre 2024 qu'un tiers avait accédé sans autorisation à ses serveurs en août 2024 et que les noms et adresses e-mail professionnelles d'employés, anciens employés et prestataires, plus de 2 600 personnes, avaient fuité. L'entreprise a dit avoir reconstruit et réinspecté le serveur et contacter individuellement les personnes concernées. Des fichiers présentés comme du code source et des jeux inédits sont ensuite apparus en ligne ; la déclaration de l'entreprise ne les évoquait pas."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:55.576Z",
+  "createdAt": "2026-12-09T21:52:55.577Z",
+  "updatedAt": "2026-12-09T21:52:55.577Z"
+}

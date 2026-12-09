@@ -1,0 +1,55 @@
+{
+  "id": "INC-2014-00254",
+  "state": "published",
+  "source": {
+    "key": "id:2014-08-01-mozilla",
+    "hash": "9274cdb0ab0ced543bd487ad970aee9bd11944b86808a86287aa6047006dac67"
+  },
+  "disclosedOn": "2014-08-01",
+  "occurredOn": "2014-06-23",
+  "confirmedOn": "2014-08-01",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 76000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Mozilla"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49511",
+      "name": "Mozilla"
+    }
+  ],
+  "references": [
+    "https://blog.mozilla.org/security/2014/08/01/mdn-database-disclosure/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mozilla: MDN database dump left on a public server",
+      "summary": "Mozilla said on 1 August 2014 that, because a data-sanitisation step had been failing, an unsanitised dump of the Mozilla Developer Network database sat on a publicly accessible server for about 30 days from around 23 June, exposing e-mail addresses of about 76,000 users and salted password hashes of about 4,000. A Mozilla developer found it about ten days earlier; the file was removed and Mozilla had seen no malicious activity but could not rule it out."
+    },
+    "fr": {
+      "title": "Mozilla : copie de la base MDN laissée sur un serveur public",
+      "summary": "Mozilla a indiqué le 1er août 2014 qu’en raison d’un processus d’anonymisation défaillant, une copie non expurgée de la base du Mozilla Developer Network était restée environ 30 jours, à partir du 23 juin environ, sur un serveur accessible au public, exposant les adresses e-mail d’environ 76 000 utilisateurs et les empreintes salées des mots de passe d’environ 4 000. Un développeur de Mozilla l’avait découvert une dizaine de jours plus tôt ; le fichier a été retiré et aucune activité malveillante n’a été constatée, sans pouvoir l’exclure."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:49.816Z",
+  "createdAt": "2026-12-09T21:52:49.816Z",
+  "updatedAt": "2026-12-09T21:52:49.816Z"
+}

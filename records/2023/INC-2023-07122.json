@@ -1,0 +1,60 @@
+{
+  "id": "INC-2023-07122",
+  "state": "published",
+  "source": {
+    "key": "id:2023-11-27-ly-corporation",
+    "hash": "0c0e1d1ad3082f514aaa4b8b9094211f7eced60c89053f2fb8ab022d6e2e11c8"
+  },
+  "disclosedOn": "2023-11-27",
+  "occurredOn": "2023-10-09",
+  "confirmedOn": "2023-11-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 440027
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "LY Corporation"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49569",
+      "name": "LY Corporation"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49570",
+      "name": "NAVER Cloud"
+    }
+  ],
+  "references": [
+    "https://www.lycorp.co.jp/ja/news/announcements/001002/"
+  ],
+  "texts": {
+    "en": {
+      "title": "LY Corporation: about 440,000 records leaked via NAVER Cloud",
+      "summary": "LY Corporation (LINE Yahoo) said on 27 November 2023 that intruders had reached its servers from 9 October 2023 through an affiliate, after malware infected the PC of a contractor working for both NAVER Cloud and the company; a shared authentication platform let them into former LINE systems. As of that date it counted 302,569 user records (129,894 in Japan), 86,105 business-partner records and 51,353 employee records; bank, card data and LINE chat content were not included. Suspicious access was detected on 17 October."
+    },
+    "fr": {
+      "title": "LY Corporation : environ 440 000 enregistrements fuités via NAVER Cloud",
+      "summary": "LY Corporation (LINE Yahoo) a annoncé le 27 novembre 2023 que des intrus avaient atteint ses serveurs à partir du 9 octobre 2023 via une société affiliée, après l’infection par un logiciel malveillant du PC d’un sous-traitant travaillant pour NAVER Cloud et pour l’entreprise ; une plateforme d’authentification partagée leur a ouvert les anciens systèmes de LINE. À cette date, elle recensait 302 569 enregistrements d’utilisateurs (129 894 au Japon), 86 105 de partenaires et 51 353 d’employés ; ni données bancaires ou de carte ni contenu des conversations LINE. L’accès suspect avait été détecté le 17 octobre."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:55.054Z",
+  "createdAt": "2026-12-09T21:52:55.054Z",
+  "updatedAt": "2026-12-09T21:52:55.054Z"
+}

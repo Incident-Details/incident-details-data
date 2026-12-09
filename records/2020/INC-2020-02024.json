@@ -1,0 +1,55 @@
+{
+  "id": "INC-2020-02024",
+  "state": "published",
+  "source": {
+    "key": "id:2020-04-24-nintendo",
+    "hash": "4817d1186d8496be8d709da9b44a0167aa04119c9690de2eeb51d8fca56c16d9"
+  },
+  "disclosedOn": "2020-04-24",
+  "confirmedOn": "2020-04-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "vector": "credential-abuse",
+    "motive": "financial"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 300000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Nintendo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49509",
+      "name": "Nintendo"
+    }
+  ],
+  "references": [
+    "https://www.cbsnews.com/miami/news/nintendo-accounts-hacked"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nintendo: 300,000 accounts accessed through linked Nintendo Network IDs",
+      "summary": "Nintendo said in April 2020 that about 160,000 accounts had been accessed through Nintendo Network IDs without permission, and raised the figure to about 300,000 in June. Nicknames, dates of birth, country or region and e-mail addresses could be seen, and a small number of hijacked accounts were used for fraudulent purchases through linked PayPal or card payment methods; Nintendo said card numbers were not exposed, disabled NNID log-ins and refunded the purchases."
+    },
+    "fr": {
+      "title": "Nintendo : 300 000 comptes piratés via les identifiants Nintendo Network",
+      "summary": "Nintendo a annoncé en avril 2020 qu’environ 160 000 comptes avaient été utilisés sans autorisation via des identifiants Nintendo Network (NNID), chiffre porté à environ 300 000 en juin. Pseudonymes, dates de naissance, pays ou région et e-mails étaient visibles, et un petit nombre de comptes ont servi à des achats frauduleux via PayPal ou une carte liée ; Nintendo a précisé que les numéros de carte n’étaient pas exposés, a désactivé la connexion par NNID et remboursé les achats."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:53.704Z",
+  "createdAt": "2026-12-09T21:52:53.705Z",
+  "updatedAt": "2026-12-09T21:52:53.705Z"
+}

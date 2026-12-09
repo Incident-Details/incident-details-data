@@ -1,0 +1,47 @@
+{
+  "id": "INC-2013-00206",
+  "state": "published",
+  "source": {
+    "key": "id:2013-09-25-lexisnexis",
+    "hash": "1e27eab7bf3cf6f475c1d71f7789bb5a84e79bd1d049851d47d86234ff012235"
+  },
+  "disclosedOn": "2013-09-25",
+  "occurredOn": "2013-04-10",
+  "confirmedOn": "2013-09-25",
+  "classification": {
+    "confidence": "confirmed",
+    "vector": "malware"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "victim": {
+    "name": "LexisNexis"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-26243",
+      "name": "LexisNexis"
+    }
+  ],
+  "references": [
+    "https://krebsonsecurity.com/2013/09/data-broker-giants-hacked-by-id-theft-service/"
+  ],
+  "texts": {
+    "en": {
+      "title": "LexisNexis: web servers controlled by an identity-theft botnet",
+      "summary": "KrebsOnSecurity reported on 25 September 2013 that two LexisNexis systems were among those controlled by a botnet run by the operators of SSNDOB, a service selling Social Security numbers and background reports, with malware on them since at least 10 April 2013. LexisNexis confirmed that two public-facing web servers had been compromised from April 2013 but said it found no evidence that customer or consumer data was reached or retrieved."
+    },
+    "fr": {
+      "title": "LexisNexis : des serveurs web contrôlés par un botnet d’usurpation d’identité",
+      "summary": "KrebsOnSecurity a révélé le 25 septembre 2013 que deux systèmes de LexisNexis figuraient parmi ceux contrôlés par un botnet des exploitants de SSNDOB, service vendant des numéros de sécurité sociale et des rapports d’antécédents, avec un logiciel malveillant présent depuis au moins le 10 avril 2013. LexisNexis a confirmé la compromission de deux serveurs web exposés à Internet depuis avril 2013, tout en disant n’avoir trouvé aucune trace d’accès ni de récupération de données de clients ou de consommateurs."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:49.619Z",
+  "createdAt": "2026-12-09T21:52:49.620Z",
+  "updatedAt": "2026-12-09T21:52:49.620Z"
+}

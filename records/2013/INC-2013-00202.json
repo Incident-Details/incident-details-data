@@ -1,0 +1,60 @@
+{
+  "id": "INC-2013-00202",
+  "state": "published",
+  "source": {
+    "key": "id:2013-07-05-nintendo",
+    "hash": "57714796652ec7370cdd61a04a9a95cd23ad32122096d1601553d0c4e2c09e30"
+  },
+  "disclosedOn": "2013-07-05",
+  "occurredOn": "2013-06-09",
+  "confirmedOn": "2013-07-05",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 23926
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Nintendo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49509",
+      "name": "Nintendo"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/club-nintendo",
+      "name": "Club Nintendo"
+    }
+  ],
+  "references": [
+    "https://www.gamebusiness.jp/article/2013/07/08/8225.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nintendo: 23,926 Club Nintendo accounts hit by credential stuffing",
+      "summary": "Nintendo said in July 2013 that 23,926 Club Nintendo accounts in Japan had been logged into without authorisation between 9 June and 4 July 2013, using IDs and passwords apparently leaked from other services; a surge of access errors on 2 July started the investigation. Names, addresses, phone numbers and e-mail addresses may have been viewed; the site holds no card data. The accounts were locked and users asked to reset their passwords."
+    },
+    "fr": {
+      "title": "Nintendo : 23 926 comptes Club Nintendo piratés par bourrage d’identifiants",
+      "summary": "Nintendo a indiqué en juillet 2013 que 23 926 comptes Club Nintendo au Japon avaient été utilisés sans autorisation entre le 9 juin et le 4 juillet 2013, avec des identifiants manifestement fuités d’autres services ; une vague d’erreurs d’accès le 2 juillet a déclenché l’enquête. Noms, adresses, téléphones et e-mails ont pu être consultés ; le site ne conserve pas de données de carte. Les comptes ont été bloqués et les utilisateurs invités à changer de mot de passe."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:49.356Z",
+  "createdAt": "2026-12-09T21:52:49.356Z",
+  "updatedAt": "2026-12-09T21:52:49.356Z"
+}

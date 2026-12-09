@@ -1,0 +1,54 @@
+{
+  "id": "INC-2011-00057",
+  "state": "published",
+  "source": {
+    "key": "id:2011-11-25-nexon-korea",
+    "hash": "29206e2e29aa09abf4a7afb82f5a75b955b06f4d2cd554034b7f4be5ac16bbd2"
+  },
+  "disclosedOn": "2011-11-25",
+  "occurredOn": "2011-11-18",
+  "confirmedOn": "2011-11-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 13200000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Nexon Korea"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49494",
+      "name": "Nexon Korea"
+    }
+  ],
+  "references": [
+    "https://www.koreajoongangdaily.com/korea/13-million-maplestory-users-private-info-hacked/10272514"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nexon Korea: MapleStory data of 13.2 million users stolen",
+      "summary": "South Korea’s Korea Communications Commission announced on 25 November 2011 that a MapleStory back-up server of Nexon Korea had been breached on 18 November, exposing user names, resident registration numbers and passwords of about 13.2 million players. Nexon said the registration numbers and passwords were encrypted, making their exposure unlikely; the KCC and police investigated and Nexon was ordered to notify users."
+    },
+    "fr": {
+      "title": "Nexon Korea : données de 13,2 millions de joueurs de MapleStory volées",
+      "summary": "La Korea Communications Commission a annoncé le 25 novembre 2011 qu’un serveur de sauvegarde de MapleStory de Nexon Korea avait été piraté le 18 novembre, exposant noms d’utilisateur, numéros d’enregistrement de résident et mots de passe d’environ 13,2 millions de joueurs. Nexon a indiqué que numéros et mots de passe étaient chiffrés, rendant leur divulgation peu probable ; la KCC et la police ont enquêté et Nexon a dû prévenir ses utilisateurs."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:48.104Z",
+  "createdAt": "2026-12-09T21:52:48.104Z",
+  "updatedAt": "2026-12-09T21:52:48.104Z"
+}

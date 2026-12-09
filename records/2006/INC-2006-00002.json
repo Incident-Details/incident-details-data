@@ -1,0 +1,60 @@
+{
+  "id": "INC-2006-00002",
+  "state": "published",
+  "source": {
+    "key": "id:2006-03-22-fidelity-investments",
+    "hash": "108ccf0a1745a32c21fe8e78cd4aa090d931ebfb890303c6f297fa7669c623c9"
+  },
+  "disclosedOn": "2006-03-22",
+  "confirmedOn": "2006-03-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "physical"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 196000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "downstreamOrgs": 1
+  },
+  "victim": {
+    "name": "Fidelity Investments"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-04038",
+      "name": "Fidelity Investments"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49438",
+      "name": "Hewlett-Packard"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2006/03/22/fidelity_laptop_hp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fidelity laptop with data on 196,000 HP employees stolen",
+      "summary": "Fidelity Investments said in March 2006 that a laptop holding data on 196,000 current and former Hewlett-Packard employees enrolled in the retirement plans it administers had been stolen that month; the files included names, addresses, Social Security numbers and compensation details. Fidelity said the data was scrambled by software whose temporary licence had expired, making it difficult to read, that it knew of no misuse, and that it had added authentication and monitoring on HP accounts."
+    },
+    "fr": {
+      "title": "Fidelity : vol d'un portable avec les données de 196 000 salariés d'HP",
+      "summary": "Fidelity Investments a indiqué en mars 2006 qu'un ordinateur portable contenant les données de 196 000 salariés et anciens salariés de Hewlett-Packard affiliés aux plans de retraite qu'elle gère avait été volé dans le mois ; les fichiers comprenaient noms, adresses, numéros de sécurité sociale et rémunérations. Fidelity a précisé que les données étaient brouillées par un logiciel dont la licence temporaire avait expiré, ce qui les rendait difficiles à lire, qu'elle n'avait connaissance d'aucun usage frauduleux et qu'elle avait renforcé l'authentification et la surveillance des comptes HP."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:42.936Z",
+  "createdAt": "2026-12-09T21:52:42.937Z",
+  "updatedAt": "2026-12-09T21:52:42.937Z"
+}

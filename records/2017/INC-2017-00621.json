@@ -1,0 +1,55 @@
+{
+  "id": "INC-2017-00621",
+  "state": "published",
+  "source": {
+    "key": "id:2017-10-25-appleby",
+    "hash": "2b998302289190601721b73b316f4aba0d68d70558b92a67a44bef407054092d"
+  },
+  "disclosedOn": "2017-10-25",
+  "confirmedOn": "2017-10-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "BM"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Appleby"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49527",
+      "name": "Appleby"
+    },
+    {
+      "role": "campaign",
+      "ref": "campaign/paradise-papers",
+      "name": "Paradise Papers"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2017/11/06/paradise_papers/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Appleby: 2016 intrusion behind the Paradise Papers",
+      "summary": "Offshore law firm Appleby acknowledged in October 2017, after questions from the ICIJ, that it had suffered a computer intrusion in 2016; documents from it formed most of the Paradise Papers published in November 2017. Appleby called it an illegal hack by someone using a professional hacker’s tactics, said its forensic review ruled out an insider and found no definitive evidence that data had left its systems, and criticised the coverage as politically driven."
+    },
+    "fr": {
+      "title": "Appleby : une intrusion de 2016 à l’origine des Paradise Papers",
+      "summary": "Le cabinet d’avocats offshore Appleby a reconnu en octobre 2017, après des questions de l’ICIJ, avoir subi une intrusion informatique en 2016 ; ses documents forment l’essentiel des Paradise Papers publiés en novembre 2017. Appleby a parlé d’un piratage illégal mené avec les méthodes d’un professionnel, affirmé que son enquête technique excluait un initié et n’avait trouvé aucune preuve définitive de sortie de données, et dénoncé une couverture politiquement motivée."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:51.487Z",
+  "createdAt": "2026-12-09T21:52:51.487Z",
+  "updatedAt": "2026-12-09T21:52:51.487Z"
+}

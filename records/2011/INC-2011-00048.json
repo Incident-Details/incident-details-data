@@ -1,0 +1,64 @@
+{
+  "id": "INC-2011-00048",
+  "state": "published",
+  "source": {
+    "key": "id:2011-06-13-bethesda-softworks",
+    "hash": "4e37634effd4e048e5cc2b18010a01f017d88b31b7eb8a7d300c67d99768befa"
+  },
+  "disclosedOn": "2011-06-13",
+  "confirmedOn": "2011-06-13",
+  "claim": {
+    "claimedOn": "2011-06-13"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "actorType": "hacktivist"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Bethesda Softworks"
+  },
+  "actorNames": [
+    "LulzSec"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49485",
+      "name": "Bethesda Softworks"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01616",
+      "name": "LulzSec",
+      "basis": "self-claimed",
+      "source": "https://www.nbcnews.com/tech/tech-news/bethesda-latest-game-company-hit-hackers-flna122848"
+    }
+  ],
+  "references": [
+    "https://www.nbcnews.com/tech/tech-news/bethesda-latest-game-company-hit-hackers-flna122848"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bethesda Softworks: websites breached, LulzSec claims it",
+      "summary": "Bethesda said on 13 June 2011 that its websites had suffered an unlawful intrusion over the weekend and that usernames, email addresses and/or passwords may have been accessed, but no financial data; it asked users to change passwords. LulzSec claimed the attack, saying it had been inside for weeks and held data on more than 200,000 Brink players, which it said it would not publish; that count is the group's claim."
+    },
+    "fr": {
+      "title": "Bethesda Softworks : sites piratés, LulzSec revendique",
+      "summary": "Bethesda a annoncé le 13 juin 2011 une intrusion illégale dans ses sites durant le week-end, par laquelle des identifiants, adresses e-mail et/ou mots de passe avaient pu être consultés, mais aucune donnée financière ; l'éditeur a demandé de changer les mots de passe. LulzSec a revendiqué l'attaque, disant être présent depuis des semaines et détenir les données de plus de 200 000 joueurs de Brink qu'il ne publierait pas ; ce chiffre n'est que celui du groupe."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:47.228Z",
+  "createdAt": "2026-12-09T21:52:47.229Z",
+  "updatedAt": "2026-12-09T21:52:47.229Z"
+}

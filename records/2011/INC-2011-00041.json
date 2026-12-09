@@ -1,0 +1,57 @@
+{
+  "id": "INC-2011-00041",
+  "state": "published",
+  "source": {
+    "key": "id:2011-02-11-new-york-city-health-and-hospitals-corporation",
+    "hash": "e90abc7823901d98fa3d668dc92d21a0e387ea4095b23f94c29a8ffe9c691a80"
+  },
+  "disclosedOn": "2011-02-11",
+  "occurredOn": "2010-12-23",
+  "confirmedOn": "2011-02-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "physical"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "New York City Health and Hospitals Corporation"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49478",
+      "name": "New York City Health and Hospitals Corporation"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49479",
+      "name": "GRM Information Management Services"
+    }
+  ],
+  "references": [
+    "https://www.nychealthandhospitals.org/pressrelease/hhc-reports-theft-of-personal-health-information/"
+  ],
+  "texts": {
+    "en": {
+      "title": "NYC Health and Hospitals Corp.: backup tapes stolen from vendor’s van",
+      "summary": "New York City Health and Hospitals Corporation (HHC) said on 11 February 2011 that unencrypted backup files were stolen on 23 December 2010 from an unattended, unlocked van of its records vendor GRM Information Management Services. They held names, addresses, Social Security numbers, medical histories and occupational-health data of nearly 1.7 million patients, staff, contractors and vendors of Jacobi Medical Center, North Central Bronx Hospital and two health centres over about 20 years. HHC ended the contract and sued GRM."
+    },
+    "fr": {
+      "title": "NYC Health and Hospitals Corp. : bandes de sauvegarde volées dans la camionnette d’un prestataire",
+      "summary": "La New York City Health and Hospitals Corporation (HHC) a annoncé le 11 février 2011 que des fichiers de sauvegarde non chiffrés avaient été volés le 23 décembre 2010 dans une camionnette laissée sans surveillance et non verrouillée de son prestataire d’archivage GRM Information Management Services. Ils contenaient noms, adresses, numéros de sécurité sociale, antécédents médicaux et données de santé au travail de près de 1,7 million de patients, salariés, sous-traitants et fournisseurs du Jacobi Medical Center, du North Central Bronx Hospital et de deux centres de santé sur une vingtaine d’années. HHC a rompu le contrat et poursuivi GRM."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:46.584Z",
+  "createdAt": "2026-12-09T21:52:46.585Z",
+  "updatedAt": "2026-12-09T21:52:46.585Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2010-00016",
+  "state": "published",
+  "source": {
+    "key": "id:2010-04-19-affinity-health-plan",
+    "hash": "fc623f561f9100141c0d44e548db2eb392031e81abbf4efbeb9fc45602149b20"
+  },
+  "disclosedOn": "2010-04-19",
+  "confirmedOn": "2013-08-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Affinity Health Plan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49470",
+      "name": "Affinity Health Plan"
+    }
+  ],
+  "references": [
+    "https://www.cbsnews.com/news/digital-photocopiers-loaded-with-secrets/",
+    "https://www.hunton.com/privacy-and-cybersecurity-law-blog/2013/08/15/hhs-settles-with-affinity-health-plan-over-photocopier-security-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Affinity Health Plan: medical records left on returned photocopiers",
+      "summary": "CBS News reported on 19 April 2010 that a photocopier formerly leased by New York insurer Affinity Health Plan, bought from a warehouse, still held about 300 pages of individual medical records on its hard drive. Affinity filed a breach report with the US health regulator in April 2010; on 14 August 2013 HHS announced a $1,215,780 settlement, saying the breach affected about 350,000 people because drives were not wiped before the copiers were returned to the leasing company."
+    },
+    "fr": {
+      "title": "Affinity Health Plan : dossiers médicaux sur des photocopieurs rendus",
+      "summary": "CBS News a rapporté le 19 avril 2010 qu'un photocopieur autrefois loué par l'assureur new-yorkais Affinity Health Plan, acheté dans un entrepôt, contenait encore sur son disque dur environ 300 pages de dossiers médicaux individuels. Affinity a déclaré l'incident au régulateur américain de la santé en avril 2010 ; le 14 août 2013, le HHS a annoncé un règlement de 1 215 780 dollars, indiquant que l'incident touchait environ 350 000 personnes faute d'effacement des disques avant le retour des machines au loueur."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:45.940Z",
+  "createdAt": "2026-12-09T21:52:45.941Z",
+  "updatedAt": "2026-12-09T21:52:45.941Z"
+}

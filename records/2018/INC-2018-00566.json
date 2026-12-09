@@ -1,0 +1,58 @@
+{
+  "id": "INC-2018-00566",
+  "state": "published",
+  "source": {
+    "key": "id:2018-05-28-bank-of-montreal",
+    "hash": "84e357981fe1afa9e1b710664b522bfa9728441cb03c3a307271d6dce83a1fc2"
+  },
+  "eventKey": "2018-05-28-bmo-simplii",
+  "eventFigures": {
+    "peopleAffected": 90000
+  },
+  "disclosedOn": "2018-05-28",
+  "confirmedOn": "2018-05-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "figures": {
+    "peopleAffected": 50000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Bank of Montreal"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49529",
+      "name": "Bank of Montreal"
+    }
+  ],
+  "references": [
+    "https://www.eset.com/blog/en/miscellaneous/two-canadian-banks-attackers-customer-data"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bank of Montreal: fraudsters claim customer data, demand ransom",
+      "summary": "Bank of Montreal said on 28 May 2018 that fraudsters had contacted it claiming to hold customers' personal data, that up to 50,000 of its eight million customers might be affected, and that it believed the attack came from outside Canada and was related to the Simplii Financial incident announced the same day. A ransom of $1 million was demanded from each bank; BMO said it does not pay fraudsters."
+    },
+    "fr": {
+      "title": "Banque de Montréal : des fraudeurs disent détenir des données clients",
+      "summary": "La Banque de Montréal a indiqué le 28 mai 2018 que des fraudeurs l'avaient contactée en affirmant détenir des données personnelles de clients, que jusqu'à 50 000 de ses huit millions de clients pouvaient être touchés, et qu'elle pensait l'attaque venue de l'étranger et liée à l'incident de Simplii Financial annoncé le même jour. Une rançon d'un million de dollars a été exigée de chaque banque ; BMO dit ne pas payer les fraudeurs."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:51.674Z",
+  "createdAt": "2026-12-09T21:52:51.674Z",
+  "updatedAt": "2026-12-09T21:52:51.674Z"
+}

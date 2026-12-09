@@ -3,6 +3,13 @@
   "kind": "organization",
   "slug": "ntt-data",
   "name": "NTT DATA",
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-49601",
+      "createdAt": "2026-12-09T21:52:57.511Z"
+    }
+  ],
   "createdAt": "2026-12-09T19:44:06.691Z",
   "updatedAt": "2026-12-09T19:44:06.691Z"
 }

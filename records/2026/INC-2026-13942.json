@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-13942",
+  "state": "published",
+  "source": {
+    "key": "id:2026-10-14-mspr-gdynia",
+    "hash": "4f8ec9852d981fd578744f98f219682c549c7a913db4b138868bda7222578bc7"
+  },
+  "eventKey": "chain:id-2026-09-17-nzoz-srodmiescie",
+  "disclosedOn": "2026-10-14",
+  "occurredOn": "2026-08-19",
+  "confirmedOn": "2026-10-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Miejska Stacja Pogotowia Ratunkowego w Gdyni"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49585",
+      "name": "Miejska Stacja Pogotowia Ratunkowego w Gdyni"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49580",
+      "name": "NZOZ Śródmieście",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13941",
+      "createdAt": "2026-12-09T21:53:13.627Z"
+    }
+  ],
+  "references": [
+    "https://pogotowie.gdynia.pl/zawiadomienie-o-naruszeniu-ochrony-danych-osobowych/",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-medicaldata-zagrozenie-moze-dotyczyc-tysiecy-osob"
+  ],
+  "texts": {
+    "en": {
+      "title": "Gdynia ambulance service: patient records exposed via MedicalData",
+      "summary": "Gdynia's municipal ambulance service (MSPR) published a notice on 14 October 2026, updated on 23 November, saying the operator of the MedicalData system it uses for patient records had told it on 17 September that an unauthorised party had queried the database between 19 August and 2 September and taken part of the results out. Its patient database in that system holds 301,022 people recorded since 2007, but the service says it has not established whether its patients' data was among what was taken, nor whose; names, PESEL numbers, addresses, health and treatment details and prescriptions may be involved. It reported the incident to the data protection authority UODO and published the notice because it lacks contact details for all patients."
+    },
+    "fr": {
+      "title": "Ambulances de Gdynia : dossiers de patients exposés via MedicalData",
+      "summary": "Le service municipal d’ambulances de Gdynia (MSPR) a publié le 14 octobre 2026, avec une mise à jour le 23 novembre, un avis indiquant que l’exploitant du système MedicalData qu’il utilise pour ses dossiers patients l’avait informé le 17 septembre qu’un tiers non autorisé avait interrogé la base entre le 19 août et le 2 septembre et en avait sorti une partie des résultats. Sa base de patients dans ce système compte 301 022 personnes enregistrées depuis 2007, mais le service dit ne pas avoir établi si des données de ses patients figuraient parmi celles extraites, ni lesquelles ; noms, numéros PESEL, adresses, données de santé et de traitement et prescriptions pourraient être concernés. Il a notifié l’autorité de protection des données UODO et a rendu l’avis public faute de coordonnées pour tous ses patients."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:56.332Z",
+  "createdAt": "2026-12-09T21:52:56.333Z",
+  "updatedAt": "2026-12-09T21:52:56.333Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2016-00503",
+  "state": "published",
+  "source": {
+    "key": "id:2016-02-23-eyewire",
+    "hash": "c29a7979a3171d9d57f9f84b3621886c6073ca1336b5761f95995f4158bb6b52"
+  },
+  "disclosedOn": "2016-02-23",
+  "occurredOn": "2016-02-11",
+  "confirmedOn": "2016-02-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "physical"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Eyewire"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49518",
+      "name": "Eyewire"
+    }
+  ],
+  "references": [
+    "https://blog.eyewire.org/security-data-breach-partial-password-expiration-2016-02-23"
+  ],
+  "texts": {
+    "en": {
+      "title": "Eyewire: stolen staff laptop held copy of player database",
+      "summary": "Eyewire, the online neuroscience game, disclosed on 23 February 2016 that a staff member's laptop stolen at a conference on 11 February held a copy of its database from mid to late 2015, made for statistical analysis. It said the copy's encrypted passwords had been deleted, but players' email addresses, chats and IP addresses may have been exposed. Eyewire deleted legacy SHA1 password hashes, expired the passwords of long-inactive players, asked users to change reused passwords and tightened rules on database copies on staff machines."
+    },
+    "fr": {
+      "title": "Eyewire : un portable volé contenait une copie de la base des joueurs",
+      "summary": "Eyewire, jeu en ligne de neurosciences, a révélé le 23 février 2016 qu'un ordinateur portable d'un membre de l'équipe, volé lors d'une conférence le 11 février, contenait une copie de sa base de données de mi-fin 2015 destinée à des analyses statistiques. Les mots de passe chiffrés avaient été retirés de la copie, mais les adresses e-mail, discussions et adresses IP des joueurs ont pu être exposées. Eyewire a supprimé les anciens hachages SHA1, fait expirer les mots de passe des joueurs inactifs de longue date, demandé de changer les mots de passe réutilisés et durci ses règles sur les copies de la base."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:50.761Z",
+  "createdAt": "2026-12-09T21:52:50.761Z",
+  "updatedAt": "2026-12-09T21:52:50.761Z"
+}

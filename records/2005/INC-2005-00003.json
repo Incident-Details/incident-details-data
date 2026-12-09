@@ -1,0 +1,53 @@
+{
+  "id": "INC-2005-00003",
+  "state": "published",
+  "source": {
+    "key": "id:2005-03-08-dsw",
+    "hash": "e7de980a07fab3eced52bbd2b8bced1f8025e26a40ff237f70b315beec83bfb9"
+  },
+  "disclosedOn": "2005-03-08",
+  "confirmedOn": "2005-03-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "motive": "financial"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "DSW"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49430",
+      "name": "DSW"
+    }
+  ],
+  "references": [
+    "https://seclists.org/isn/2005/Mar/48",
+    "https://www.ftc.gov/opa/2005/12/dsw.htm"
+  ],
+  "texts": {
+    "en": {
+      "title": "DSW Shoe Warehouse: card and checking data stolen from stores",
+      "summary": "Retail Ventures announced on 8 March 2005 that credit card and purchase data had been stolen from customers of 103 of its DSW Shoe Warehouse stores, mainly over the previous three months, after card companies flagged fraud. In its December 2005 settlement, the FTC said about 1.4 million credit and debit cards and 96,000 checking accounts were compromised, some with fraudulent charges, and cited unencrypted files, weakly protected wireless access points and poorly separated store and corporate networks. DSW agreed to a security programme with audits for 20 years without admitting the allegations; its filings put its exposure at $6.5 to $9.5 million."
+    },
+    "fr": {
+      "title": "DSW Shoe Warehouse : données de cartes et de chèques volées",
+      "summary": "Retail Ventures a annoncé le 8 mars 2005 le vol de données de cartes bancaires et d'achats de clients de 103 magasins DSW Shoe Warehouse, surtout au cours des trois mois précédents, après des alertes de fraude des émetteurs de cartes. Dans son accord de décembre 2005, la FTC a indiqué qu'environ 1,4 million de cartes de crédit et de débit et 96 000 comptes chèques avaient été compromis, certains avec des débits frauduleux, en pointant des fichiers non chiffrés, des points d'accès Wi-Fi mal protégés et une mauvaise séparation des réseaux des magasins et du siège. DSW a accepté un programme de sécurité audité pendant 20 ans sans reconnaître les faits ; ses documents financiers évaluaient son exposition entre 6,5 et 9,5 millions de dollars."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:42.122Z",
+  "createdAt": "2026-12-09T21:52:42.123Z",
+  "updatedAt": "2026-12-09T21:52:42.123Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2005-00002",
+  "state": "published",
+  "source": {
+    "key": "id:2005-02-25-bank-of-america",
+    "hash": "09783286338990b6780a4ff2400004e5d51e22de102d984ebed0a2e1b7738e25"
+  },
+  "disclosedOn": "2005-02-25",
+  "confirmedOn": "2005-02-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "recordsAffected": 1200000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Bank of America"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-05889",
+      "name": "Bank of America"
+    }
+  ],
+  "references": [
+    "https://govexec.com/technology/2005/02/bank-loses-federal-workers-charge-card-data/18653"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bank of America: tapes with federal charge card data lost",
+      "summary": "Bank of America said in February 2005 that backup tapes holding data on 1.2 million federal employees' SmartPay charge card accounts, including names, Social Security numbers, addresses and account numbers, had been lost late in 2004 during shipment to a backup data centre. The Pentagon said about 900,000 Defense Department workers might be affected. The bank said it had no evidence the data had been accessed or misused."
+    },
+    "fr": {
+      "title": "Bank of America : bandes de cartes de fonctionnaires fédéraux perdues",
+      "summary": "Bank of America a indiqué en février 2005 que des bandes de sauvegarde contenant les données de 1,2 million de comptes de cartes SmartPay de fonctionnaires fédéraux, dont noms, numéros de sécurité sociale, adresses et numéros de compte, avaient été perdues fin 2004 lors d'un envoi vers un centre de sauvegarde. Le Pentagone estimait qu'environ 900 000 agents de la Défense pouvaient être concernés. La banque dit n'avoir aucune preuve d'accès ou d'usage frauduleux."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:42.051Z",
+  "createdAt": "2026-12-09T21:52:42.052Z",
+  "updatedAt": "2026-12-09T21:52:42.052Z"
+}

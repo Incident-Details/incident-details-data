@@ -1,0 +1,53 @@
+{
+  "id": "INC-2011-00056",
+  "state": "published",
+  "source": {
+    "key": "id:2011-11-16-sutter-medical-foundation",
+    "hash": "138931da8c9a0696b1630542fabcab7a2e2173b4ae2e1276a069f9614047034b"
+  },
+  "disclosedOn": "2011-11-16",
+  "occurredOn": "2011-10-15",
+  "confirmedOn": "2011-11-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "physical"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Sutter Medical Foundation"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-04379",
+      "name": "Sutter Medical Foundation"
+    }
+  ],
+  "references": [
+    "https://cbsnews.com/sacramento/news/computer-with-patient-database-stolen-from-sutter-medical-foundation",
+    "https://insurancejournal.com/news/west/2011/11/18/224619.htm"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sutter Medical Foundation: stolen desktop held 4 million patients",
+      "summary": "Sutter Health announced on 16 November 2011 that an unencrypted, password-protected desktop computer had been stolen from Sutter Medical Foundation's Sacramento offices around the weekend of 15 October. It held demographic and insurance data on about 3.3 million patients of providers supported by Sutter Physician Services and, for about 943,000 Sutter Medical Foundation patients, dates of service and diagnosis or procedure descriptions; no Social Security numbers or financial records."
+    },
+    "fr": {
+      "title": "Sutter Medical Foundation : un ordinateur volé avec 4 millions de patients",
+      "summary": "Sutter Health a annoncé le 16 novembre 2011 qu’un ordinateur de bureau protégé par mot de passe mais non chiffré avait été volé dans les locaux de Sutter Medical Foundation à Sacramento vers le week-end du 15 octobre. Il contenait les données démographiques et d’assurance d’environ 3,3 millions de patients de praticiens soutenus par Sutter Physician Services et, pour environ 943 000 patients de Sutter Medical Foundation, les dates de soins et descriptions de diagnostics ou d’actes ; ni numéros de sécurité sociale ni données financières."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:47.979Z",
+  "createdAt": "2026-12-09T21:52:47.980Z",
+  "updatedAt": "2026-12-09T21:52:47.980Z"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "INC-2010-00020",
+  "state": "published",
+  "source": {
+    "key": "id:2010-11-29-triple-s-salud",
+    "hash": "fecaf6c48fbbe48650fc1542fdbeeddd2d292457a4ea8bba74dbd29591e4ad8b"
+  },
+  "disclosedOn": "2010-11-29",
+  "occurredOn": "2010-09-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "PR"
+  ],
+  "figures": {
+    "peopleAffected": 398000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Triple-S Salud"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49475",
+      "name": "Triple-S Salud"
+    }
+  ],
+  "references": [
+    "https://www.sec.gov/Archives/edgar/data/1171662/000114036116059220/ex10_23.htm",
+    "https://www.anti-malware.ru/news/2010-11-29/3349"
+  ],
+  "texts": {
+    "en": {
+      "title": "Triple-S Salud: ex-staff at a rival accessed member database",
+      "summary": "Triple-S Salud, Puerto Rico's largest health insurer, learned on 21 September 2010 that two former workforce members, then working for a competitor, had used access never revoked to enter restricted areas of its internet database managed with its subsidiary Triple-C, viewing member names, contract numbers, addresses and diagnosis and treatment codes; Triple-S said about 398,000 beneficiaries of the government health plan were affected. It reported the breach to HHS on 15 November 2010; HHS later settled this and other incidents for $3.5 million."
+    },
+    "fr": {
+      "title": "Triple-S Salud : d’ex-salariés passés chez un concurrent dans sa base",
+      "summary": "Triple-S Salud, premier assureur santé de Porto Rico, a appris le 21 septembre 2010 que deux anciens membres de son personnel, employés par un concurrent, avaient utilisé des accès jamais révoqués pour consulter des zones restreintes de sa base en ligne gérée avec sa filiale Triple-C : noms, numéros de contrat, adresses et codes de diagnostic et de traitement des assurés. Selon Triple-S, environ 398 000 bénéficiaires du régime public de santé sont concernés. L’incident a été déclaré au HHS le 15 novembre 2010, qui a ensuite réglé ce dossier et d’autres pour 3,5 millions de dollars."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:46.325Z",
+  "createdAt": "2026-12-09T21:52:46.326Z",
+  "updatedAt": "2026-12-09T21:52:46.326Z"
+}

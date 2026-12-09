@@ -1,0 +1,54 @@
+{
+  "id": "INC-2008-00014",
+  "state": "published",
+  "source": {
+    "key": "id:2008-12-23-rbs-worldpay",
+    "hash": "c97f7be82d2b68c67c3e8331bfcfbddfacb22f379615353420af89add0b3c2c3"
+  },
+  "disclosedOn": "2008-12-23",
+  "confirmedOn": "2008-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 1500000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "RBS WorldPay"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49466",
+      "name": "RBS WorldPay"
+    }
+  ],
+  "references": [
+    "https://www.bankinfosecurity.com/rbs-worldpay-hacked-a-1150"
+  ],
+  "texts": {
+    "en": {
+      "title": "RBS WorldPay: prepaid and payroll card data stolen in intrusion",
+      "summary": "RBS WorldPay, the US payment processor of the Royal Bank of Scotland, began notifying cardholders on 23 December 2008 that its computer system had been accessed without authorisation; it discovered the breach on 10 November. Information on about 1.5 million prepaid, payroll and gift cardholders was involved, with Social Security numbers of about 1.1 million; about 100 payroll cards were used fraudulently and deactivated, and PINs were reset on all PIN-enabled cards."
+    },
+    "fr": {
+      "title": "RBS WorldPay : vol de données de cartes prépayées et de paie",
+      "summary": "RBS WorldPay, processeur de paiement américain de la Royal Bank of Scotland, a commencé le 23 décembre 2008 à prévenir des porteurs de cartes d’un accès non autorisé à son système, découvert le 10 novembre. Les informations d’environ 1,5 million de porteurs de cartes prépayées, de paie et cadeaux étaient en cause, dont les numéros de sécurité sociale d’environ 1,1 million ; une centaine de cartes de paie ont été utilisées frauduleusement puis désactivées, et les codes PIN de toutes les cartes concernées réinitialisés."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:45.483Z",
+  "createdAt": "2026-12-09T21:52:45.484Z",
+  "updatedAt": "2026-12-09T21:52:45.484Z"
+}

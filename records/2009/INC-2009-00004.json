@@ -1,0 +1,54 @@
+{
+  "id": "INC-2009-00004",
+  "state": "published",
+  "source": {
+    "key": "id:2009-07-24-network-solutions",
+    "hash": "49be56347cce8558d43605b851129f4bf1b91b283484e2bcfaf85b6649da521e"
+  },
+  "disclosedOn": "2009-07-24",
+  "occurredOn": "2009-03-12",
+  "confirmedOn": "2009-07-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "malware",
+    "motive": "financial"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "downstreamOrgs": 4343
+  },
+  "victim": {
+    "name": "Network Solutions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49465",
+      "name": "Network Solutions"
+    }
+  ],
+  "references": [
+    "https://www.bankinfosecurity.com/network-solutions-data-breach-573000-cardholders-at-risk-a-1660"
+  ],
+  "texts": {
+    "en": {
+      "title": "Network Solutions: rogue code skimmed card data from hosted shops",
+      "summary": "Network Solutions notified 4,343 e-commerce merchants on 24 July 2009 that unauthorised code planted on its web servers, which host mainly small online stores, had intercepted transactions between 12 March and 8 June 2009, when it was discovered, putting payment card data of more than 573,000 cardholders at risk. The company would not say how the code got onto its servers, citing a law-enforcement investigation, and the card brands had reported no fraud."
+    },
+    "fr": {
+      "title": "Network Solutions : un code malveillant a capté les cartes des boutiques hébergées",
+      "summary": "Network Solutions a informé le 24 juillet 2009 4 343 marchands en ligne qu’un code non autorisé implanté sur ses serveurs web, qui hébergent surtout de petites boutiques, avait intercepté des transactions entre le 12 mars et le 8 juin 2009, date de sa découverte, mettant en risque les données de carte de plus de 573 000 porteurs. L’entreprise n’a pas dit comment le code était arrivé là, invoquant l’enquête judiciaire ; les réseaux de cartes n’avaient signalé aucune fraude."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:45.548Z",
+  "createdAt": "2026-12-09T21:52:45.548Z",
+  "updatedAt": "2026-12-09T21:52:45.548Z"
+}

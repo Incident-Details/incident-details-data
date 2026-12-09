@@ -5,10 +5,14 @@
     "key": "cb:reg:ca-ag:08fc90bed382feed",
     "hash": "ddd694e1e99b49df4956aa7b343e668d69c61dcdb049828f7e9c60147d7d31c1"
   },
+  "eventKey": "chain:id-2015-07-17-pni-digital-media",
   "disclosedOn": "2015-09-11",
   "occurredOn": "2014-06-19",
   "classification": {
-    "confidence": "confirmed"
+    "confidence": "confirmed",
+    "causes": [
+      "ICE-401"
+    ]
   },
   "sectors": [
     "retail"
@@ -21,6 +25,19 @@
       "role": "victim",
       "ref": "ORG-04378",
       "name": "CVS Pharmacy"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49514",
+      "name": "PNI Digital Media",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2015-00342",
+      "createdAt": "2026-12-09T21:53:13.685Z"
     }
   ],
   "references": [

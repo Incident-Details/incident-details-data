@@ -1,0 +1,52 @@
+{
+  "id": "INC-2008-00008",
+  "state": "published",
+  "source": {
+    "key": "id:2008-06-04-att",
+    "hash": "f03b27bd6c310d6def5269e6fa6ca02c0948a6c9030704d48d66dee9321a46ab"
+  },
+  "disclosedOn": "2008-06-04",
+  "occurredOn": "2008-05-15",
+  "confirmedOn": "2008-06-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "AT&T"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00792",
+      "name": "AT&T"
+    }
+  ],
+  "references": [
+    "https://attrition.org/pipermail/dataloss/2008-June/002368.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "AT&T: laptop with managers' pay data stolen from car",
+      "summary": "AT&T confirmed in June 2008 that a laptop stolen from an employee's car on 15 May 2008 held unencrypted records of management employees, including names, Social Security numbers and, for some, salary and bonus details. The company notified the employees concerned but would not say how many; it called the theft a property crime and disciplined the employee."
+    },
+    "fr": {
+      "title": "AT&T : portable contenant la paie de cadres volé dans une voiture",
+      "summary": "AT&T a confirmé en juin 2008 qu'un ordinateur portable volé dans la voiture d'un employé le 15 mai 2008 contenait des fiches non chiffrées de cadres, avec noms, numéros de sécurité sociale et, pour certains, salaires et primes. L'entreprise a prévenu les salariés concernés sans en donner le nombre ; elle a qualifié le vol d'atteinte aux biens et sanctionné l'employé."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:44.842Z",
+  "createdAt": "2026-12-09T21:52:44.842Z",
+  "updatedAt": "2026-12-09T21:52:44.842Z"
+}

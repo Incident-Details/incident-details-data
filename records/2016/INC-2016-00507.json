@@ -1,0 +1,55 @@
+{
+  "id": "INC-2016-00507",
+  "state": "published",
+  "source": {
+    "key": "id:2016-04-03-mossack-fonseca",
+    "hash": "bd578d113826e4eb577336701b3dc477a7ba549888c39cf8d4ed22e758d304a2"
+  },
+  "disclosedOn": "2016-04-03",
+  "confirmedOn": "2016-04-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "PA"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Mossack Fonseca"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49522",
+      "name": "Mossack Fonseca"
+    },
+    {
+      "role": "campaign",
+      "ref": "campaign/panama-papers",
+      "name": "Panama Papers"
+    }
+  ],
+  "references": [
+    "https://www.nbcnews.com/storyline/panama-papers/panama-papers-law-firm-says-data-hack-came-outside-n551556"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mossack Fonseca: Panama Papers came from a hack, firm says",
+      "summary": "After the Panama Papers, more than 11.5 million documents from the Panamanian law firm Mossack Fonseca, were published by media partners in early April 2016, co-founder Ramon Fonseca said on 6 April that the firm had been hacked by an outside party, ruled out an inside job and had filed a complaint with prosecutors. The firm said its e-mails had been taken out of context."
+    },
+    "fr": {
+      "title": "Mossack Fonseca : les Panama Papers viennent d’un piratage, selon le cabinet",
+      "summary": "Après la publication début avril 2016 par des médias partenaires des Panama Papers, plus de 11,5 millions de documents du cabinet d’avocats panaméen Mossack Fonseca, son cofondateur Ramon Fonseca a déclaré le 6 avril que le cabinet avait été piraté de l’extérieur, a écarté la piste interne et indiqué avoir porté plainte auprès du parquet. Le cabinet a estimé que ses e-mails avaient été sortis de leur contexte."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:51.079Z",
+  "createdAt": "2026-12-09T21:52:51.079Z",
+  "updatedAt": "2026-12-09T21:52:51.079Z"
+}

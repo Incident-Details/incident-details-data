@@ -1,0 +1,62 @@
+{
+  "id": "INC-2004-00001",
+  "state": "published",
+  "source": {
+    "key": "id:2004-06-23-aol",
+    "hash": "ff2bcc015c478344dd8149c90088410438a8682757b897278a496dc688804354"
+  },
+  "disclosedOn": "2004-06-23",
+  "confirmedOn": "2005-08-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "insider",
+    "motive": "financial",
+    "actorType": "insider"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "recordsAffected": 92000000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "AOL"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49428",
+      "name": "AOL"
+    },
+    {
+      "role": "individual",
+      "ref": "ACT-01615",
+      "name": "Jason Smathers"
+    }
+  ],
+  "references": [
+    "https://www.nbcnews.com/id/5279826/ns/technology_and_science-security/t/aol-customer-list-stolen-sold-spammer/",
+    "https://www.theregister.com/2005/08/18/aol_spam_man_jailed/"
+  ],
+  "texts": {
+    "en": {
+      "title": "AOL: engineer stole and sold subscriber list to spammers",
+      "summary": "Federal prosecutors charged a former AOL software engineer in June 2004 with stealing the company's subscriber list in 2003, with an update in 2004, and selling it to a spammer; the list held screen names, zip codes, telephone numbers and card types, but not card numbers. Jason Smathers pleaded guilty and was sentenced in August 2005 to 15 months in prison for taking 92 million screen names belonging to an estimated 30 million AOL members."
+    },
+    "fr": {
+      "title": "AOL : un ingénieur a volé et vendu la liste des abonnés",
+      "summary": "Les procureurs fédéraux ont inculpé en juin 2004 un ancien ingénieur logiciel d'AOL pour avoir volé en 2003, puis mis à jour en 2004, la liste des abonnés de l'entreprise et l'avoir vendue à un spammeur ; elle contenait pseudonymes, codes postaux, numéros de téléphone et types de carte, mais pas les numéros de carte. Jason Smathers a plaidé coupable et a été condamné en août 2005 à 15 mois de prison pour avoir pris 92 millions de pseudonymes appartenant à environ 30 millions de membres d'AOL."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:41.908Z",
+  "createdAt": "2026-12-09T21:52:41.909Z",
+  "updatedAt": "2026-12-09T21:52:41.909Z"
+}

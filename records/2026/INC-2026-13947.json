@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13947",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-25-radio-new-zealand",
+    "hash": "91490a5e87832ed88f57c590fae9de3b01ccc85017f135c3d9ec55c1afe6934a"
+  },
+  "disclosedOn": "2026-11-25",
+  "occurredOn": "2026-11-25",
+  "confirmedOn": "2026-11-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "NZ"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "RNZ"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49596",
+      "name": "RNZ"
+    }
+  ],
+  "references": [
+    "https://www.rnz.co.nz/news/political/2770474/rnz-investigating-potential-cyber-breach",
+    "https://asiapacificreport.nz/2026/12/08/whats-behind-all-the-cyber-hack-attacks-against-nz-media/",
+    "https://www.rnz.co.nz/news/science-and-technology/2772698/cyber-attacks-a-month-of-hacks-breaches-and-shutdowns"
+  ],
+  "texts": {
+    "en": {
+      "title": "RNZ: external access to its systems disrupts the public broadcaster",
+      "summary": "Radio New Zealand said on 25 November 2026 that its technical teams had found unusual activity in one of its systems and moved to restrict and contain it; that morning staff lost access to wi-fi, editorial systems and the VPN, and bulletins, audio recordings and automated programming were affected. Acting chief executive Mark Stevens later told staff the incident response team had confirmed external access to RNZ's technology environment, and all staff had to change their passwords. RNZ notified the National Cyber Security Centre and its minister; it has not said whether any data was taken or who was responsible."
+    },
+    "fr": {
+      "title": "RNZ : un accès extérieur perturbe les systèmes du radiodiffuseur public",
+      "summary": "Radio New Zealand a indiqué le 25 novembre 2026 que ses équipes techniques avaient repéré une activité inhabituelle dans l’un de ses systèmes et l’avaient restreinte et contenue ; ce matin-là, le personnel a perdu l’accès au wi-fi, aux outils éditoriaux et au VPN, et les bulletins, enregistrements audio et la programmation automatisée ont été touchés. Le directeur général par intérim, Mark Stevens, a ensuite confirmé au personnel un accès extérieur à l’environnement informatique de RNZ, et tous les employés ont dû changer leur mot de passe. RNZ a prévenu le National Cyber Security Centre et son ministre ; elle n’a pas dit si des données avaient été prises ni qui était en cause."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:57.060Z",
+  "createdAt": "2026-12-09T21:52:57.061Z",
+  "updatedAt": "2026-12-09T21:52:57.061Z"
+}

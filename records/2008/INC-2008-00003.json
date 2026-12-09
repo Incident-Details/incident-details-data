@@ -1,0 +1,65 @@
+{
+  "id": "INC-2008-00003",
+  "state": "published",
+  "source": {
+    "key": "id:2008-01-18-ge-money",
+    "hash": "a736145cf10381d8b6920fa07f8a9eebc954836bb79f15fb8f3dc0c8ce3a4a1b"
+  },
+  "disclosedOn": "2008-01-18",
+  "confirmedOn": "2008-01-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 650000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "downstreamOrgs": 230
+  },
+  "victim": {
+    "name": "GE Money"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49452",
+      "name": "GE Money"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-24037",
+      "name": "Iron Mountain"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49453",
+      "name": "J.C. Penney"
+    }
+  ],
+  "references": [
+    "https://www.infoworld.com/article/2648848/230-retailers-affected-by-data-breach-after-tape-lost.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "GE Money backup tape with 650,000 customers' data lost",
+      "summary": "GE Money, General Electric's retail credit card unit, said in January 2008 that an unencrypted backup tape holding data on about 650,000 retail customers of 230 retailers, including J.C. Penney, and some GE Money employees could not be located at an Iron Mountain storage facility, where it was found missing in October. About 150,000 of the records included Social Security numbers. GE Money said it had no evidence that the tape had been stolen or its data misused."
+    },
+    "fr": {
+      "title": "GE Money : une bande de sauvegarde de 650 000 clients perdue",
+      "summary": "GE Money, la filiale de cartes de crédit de distributeurs de General Electric, a indiqué en janvier 2008 qu'une bande de sauvegarde non chiffrée contenant les données d'environ 650 000 clients de 230 enseignes, dont J.C. Penney, et de salariés de GE Money restait introuvable dans un entrepôt d'Iron Mountain, où sa disparition avait été constatée en octobre. Environ 150 000 fiches comportaient un numéro de sécurité sociale. GE Money a dit n'avoir aucune preuve de vol de la bande ni d'usage des données."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:44.273Z",
+  "createdAt": "2026-12-09T21:52:44.273Z",
+  "updatedAt": "2026-12-09T21:52:44.273Z"
+}

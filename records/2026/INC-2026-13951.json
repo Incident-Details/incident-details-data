@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-13951",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-02-ministry-of-foreign-affairs-and-trade",
+    "hash": "c58e461f9961b395668da3dee85acb135e424b2549d16f791c08731431091726"
+  },
+  "disclosedOn": "2026-12-02",
+  "confirmedOn": "2026-12-02",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "NZ"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Ministry of Foreign Affairs and Trade"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49600",
+      "name": "Ministry of Foreign Affairs and Trade"
+    }
+  ],
+  "references": [
+    "https://www.rnz.co.nz/news/politics/2957174/mfat-hit-by-cyber-attack",
+    "https://www.insurancebusinessmag.com/nz/news/cyber/run-of-nz-data-breaches-puts-thirdparty-cyber-risk-in-the-spotlight-600070.aspx"
+  ],
+  "texts": {
+    "en": {
+      "title": "MFAT: aid contract system run by a supplier accessed without authorisation",
+      "summary": "New Zealand's Ministry of Foreign Affairs and Trade said on 2 December 2026 that it had found unauthorised access, on 22 November while testing an upgrade, to the system it uses to manage delivery partners of its International Development Cooperation programme, a system operated by an unnamed external company. The system holds supplier and partner contact details, contract information and, in some cases, bank account details, though MFAT said most of it is publicly available. The ministry called the incident isolated, said its other systems were not affected and contacted the partners concerned; it has not said how many were affected."
+    },
+    "fr": {
+      "title": "MFAT : accès non autorisé au système de contrats d’aide d’un prestataire",
+      "summary": "Le ministère néo-zélandais des Affaires étrangères et du Commerce a annoncé le 2 décembre 2026 avoir découvert le 22 novembre, en testant une mise à niveau, un accès non autorisé au système de gestion des partenaires de son programme de coopération internationale au développement, exploité par une société extérieure non nommée. Ce système contient les coordonnées de fournisseurs et partenaires, des informations contractuelles et parfois des coordonnées bancaires, le ministère précisant que l’essentiel est public. Le ministère parle d’un incident isolé, sans effet sur ses autres systèmes, et a prévenu les partenaires concernés ; il n’a pas dit combien le sont."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:57.384Z",
+  "createdAt": "2026-12-09T21:52:57.385Z",
+  "updatedAt": "2026-12-09T21:52:57.385Z"
+}

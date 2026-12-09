@@ -1,0 +1,54 @@
+{
+  "id": "INC-2011-00049",
+  "state": "published",
+  "source": {
+    "key": "id:2011-06-15-nhs-north-central-london",
+    "hash": "0a5ff8bfff08a7d38af13085cd24e246d90519511179bb7a693bf4c61009e581"
+  },
+  "disclosedOn": "2011-06-15",
+  "confirmedOn": "2011-06-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "figures": {
+    "recordsAffected": 8630000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "NHS North Central London"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49487",
+      "name": "NHS North Central London"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2011/06/15/eight_million_health_records/"
+  ],
+  "texts": {
+    "en": {
+      "title": "NHS North Central London: laptop with 8.63 million health records lost",
+      "summary": "NHS North Central London said in June 2011 that it was investigating the loss of laptops from a storeroom, one of which held about 8.63 million patient records without names but with age, gender, postcode and medical history, used by its London Health Programmes research unit; 20 laptops had gone, 12 were still missing. It said the laptops were password protected, and it reported the loss to police and the Information Commissioner, which made enquiries."
+    },
+    "fr": {
+      "title": "NHS North Central London : perte d’un ordinateur portable contenant 8,63 millions de dossiers",
+      "summary": "NHS North Central London a indiqué en juin 2011 enquêter sur la perte d’ordinateurs portables dans un local de stockage, dont l’un contenait environ 8,63 millions de dossiers de patients sans nom mais avec âge, sexe, code postal et antécédents médicaux, utilisés par son unité de recherche London Health Programmes ; 20 portables avaient disparu, 12 manquaient encore. L’organisme a affirmé qu’ils étaient protégés par mot de passe et a signalé la perte à la police et à l’Information Commissioner, qui a ouvert des vérifications."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:47.375Z",
+  "createdAt": "2026-12-09T21:52:47.375Z",
+  "updatedAt": "2026-12-09T21:52:47.375Z"
+}

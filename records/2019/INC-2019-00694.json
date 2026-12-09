@@ -1,0 +1,52 @@
+{
+  "id": "INC-2019-00694",
+  "state": "published",
+  "source": {
+    "key": "id:2019-06-03-westpac",
+    "hash": "722b871b0e6847d8316f1d234fa2ea20374d91abb75e0bf8994bb268c87b3c79"
+  },
+  "disclosedOn": "2019-06-03",
+  "occurredOn": "2019-04-07",
+  "confirmedOn": "2019-06-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Westpac"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49543",
+      "name": "Westpac"
+    }
+  ],
+  "references": [
+    "https://www.cio.com/article/213560/westpac-confirms-payid-look-up-mis-use.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Westpac: PayID look-ups abused to harvest account names",
+      "summary": "Westpac confirmed on 3 June 2019 that it had detected misuse of the PayID look-up of the New Payments Platform. A bank memo reported by the press said about 600,000 look-ups were made from seven compromised Westpac Live accounts from 7 April, of which about 98,000 returned an account holder's name; Westpac said no account numbers were compromised and further activity was blocked."
+    },
+    "fr": {
+      "title": "Westpac : la recherche PayID détournée pour collecter des noms",
+      "summary": "Westpac a confirmé le 3 juin 2019 avoir détecté un usage abusif de la recherche PayID de la New Payments Platform. Selon une note interne citée par la presse, environ 600 000 recherches ont été lancées depuis sept comptes Westpac Live compromis à partir du 7 avril, dont environ 98 000 ont renvoyé le nom d’un titulaire ; Westpac indique qu’aucun numéro de compte n’a été compromis et que l’activité a été bloquée."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:53.058Z",
+  "createdAt": "2026-12-09T21:52:53.058Z",
+  "updatedAt": "2026-12-09T21:52:53.058Z"
+}

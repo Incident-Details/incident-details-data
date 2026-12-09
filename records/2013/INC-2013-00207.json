@@ -1,0 +1,52 @@
+{
+  "id": "INC-2013-00207",
+  "state": "published",
+  "source": {
+    "key": "id:2013-11-12-macrumors",
+    "hash": "19d2edb3812a79b4bd21dadbaa7b3ca2a3414c6af785496e3dc997bb4feaf63a"
+  },
+  "disclosedOn": "2013-11-12",
+  "occurredOn": "2013-11-11",
+  "confirmedOn": "2013-11-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "MacRumors"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49510",
+      "name": "MacRumors"
+    }
+  ],
+  "references": [
+    "https://www.securityweek.com/macrumors-forums-hacked-860k-hashed-passwords-exposed/"
+  ],
+  "texts": {
+    "en": {
+      "title": "MacRumors forums breached through a moderator account",
+      "summary": "MacRumors founder Arnold Kim said on 12 November 2013 that an attacker had logged into the MacRumors Forums with a moderator account the day before and escalated privileges to obtain users’ credentials; usernames, e-mail addresses and hashed passwords of forum members (860,182 by the site’s count) should be assumed known. He told members to change their password there and anywhere it was reused, and compared the attack to the July 2013 Ubuntu Forums breach."
+    },
+    "fr": {
+      "title": "Forums MacRumors piratés via un compte de modérateur",
+      "summary": "Arnold Kim, fondateur de MacRumors, a indiqué le 12 novembre 2013 qu’un attaquant s’était connecté la veille aux forums MacRumors avec un compte de modérateur puis avait élevé ses privilèges pour obtenir les identifiants des utilisateurs ; les noms, adresses e-mail et empreintes de mots de passe des membres (860 182 selon le site) devaient être considérés comme connus. Il a demandé de changer ce mot de passe partout où il était réutilisé et a rapproché l’attaque de celle d’Ubuntu Forums en juillet 2013."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:49.685Z",
+  "createdAt": "2026-12-09T21:52:49.685Z",
+  "updatedAt": "2026-12-09T21:52:49.685Z"
+}

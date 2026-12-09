@@ -1,0 +1,52 @@
+{
+  "id": "INC-2003-00001",
+  "state": "published",
+  "source": {
+    "key": "id:2003-02-20-data-processors-international",
+    "hash": "ca4ee1d47a9ec1d81fffce3901843eddda5890824ef79ae5f902342ee0cf912a"
+  },
+  "disclosedOn": "2003-02-20",
+  "confirmedOn": "2003-02-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Data Processors International"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49426",
+      "name": "Data Processors International"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.com/article/1345571/rap-sheet.html",
+    "https://attrition.org/dataloss/2003/03/dpi01.html",
+    "https://archives.starbulletin.com/2003/02/26/news/story1.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Data Processors International: card numbers taken in 2003 intrusion",
+      "summary": "Omaha card processor Data Processors International, a subsidiary of TransFirst, confirmed in a statement dated 20 February 2003 that an outside intruder had reached its system, saying cardholder names, addresses, phone numbers and Social Security numbers were not obtained. The card networks said the intrusion exposed card account numbers: MasterCard put its share at about 2.2 million accounts, and card companies reported more than 5.4 million accounts in all, while early estimates ran as high as 8 million. Banks reissued cards as a precaution and no fraud had been reported at the time."
+    },
+    "fr": {
+      "title": "Data Processors International : numéros de cartes dérobés en 2003",
+      "summary": "Le processeur de paiements d'Omaha Data Processors International, filiale de TransFirst, a confirmé dans une déclaration datée du 20 février 2003 qu'un intrus extérieur avait atteint son système, précisant que les noms, adresses, téléphones et numéros de sécurité sociale des porteurs n'avaient pas été obtenus. Selon les réseaux de cartes, l'intrusion a exposé des numéros de comptes : MasterCard a évalué sa part à environ 2,2 millions de comptes et les émetteurs ont fait état de plus de 5,4 millions de comptes au total, les premières estimations allant jusqu'à 8 millions. Les banques ont réémis des cartes par précaution et aucune fraude n'avait été signalée."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:41.726Z",
+  "createdAt": "2026-12-09T21:52:41.727Z",
+  "updatedAt": "2026-12-09T21:52:41.727Z"
+}

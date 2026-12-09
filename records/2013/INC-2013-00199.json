@@ -1,0 +1,51 @@
+{
+  "id": "INC-2013-00199",
+  "state": "published",
+  "source": {
+    "key": "id:2013-05-29-drupal-association",
+    "hash": "785038d0e658f51a30ae92ed29b61a18ac0edb9420e8d4c31bcef7cebce8fc14"
+  },
+  "disclosedOn": "2013-05-29",
+  "confirmedOn": "2013-05-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Drupal Association"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49507",
+      "name": "Drupal Association"
+    }
+  ],
+  "references": [
+    "https://www.drupal.org/news/130529SecurityUpdate"
+  ],
+  "texts": {
+    "en": {
+      "title": "Drupal.org account data accessed via third-party software flaw",
+      "summary": "The Drupal Association announced on 29 May 2013 that intruders had gained unauthorised access to user account information on Drupal.org and groups.drupal.org, including usernames, email addresses, country and salted, hashed passwords. It said the entry point was a known vulnerability in third-party software on its server infrastructure, not a flaw in Drupal itself, and found no sign that Drupal core or contributed projects had been altered. All Drupal.org passwords were reset, association.drupal.org was shut down and the web servers rebuilt."
+    },
+    "fr": {
+      "title": "Drupal.org : données de comptes consultées via un logiciel tiers",
+      "summary": "La Drupal Association a annoncé le 29 mai 2013 que des intrus avaient obtenu un accès non autorisé aux informations de comptes des utilisateurs de Drupal.org et groups.drupal.org : noms d'utilisateur, adresses e-mail, pays et mots de passe hachés et salés. Elle a indiqué que l'intrusion venait d'une vulnérabilité connue d'un logiciel tiers installé sur ses serveurs, et non de Drupal lui-même, et n'a trouvé aucun signe de modification du cœur de Drupal ni des projets contribués. Tous les mots de passe ont été réinitialisés, association.drupal.org a été fermé et les serveurs web reconstruits."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:49.146Z",
+  "createdAt": "2026-12-09T21:52:49.147Z",
+  "updatedAt": "2026-12-09T21:52:49.147Z"
+}

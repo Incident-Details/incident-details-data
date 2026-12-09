@@ -1,0 +1,50 @@
+{
+  "id": "INC-2020-02021",
+  "state": "published",
+  "source": {
+    "key": "id:2020-02-26-clearview-ai",
+    "hash": "5e764929ad3474017ab2f70f5543d393230f76271c6294e99f88fbf65a898161"
+  },
+  "disclosedOn": "2020-02-26",
+  "confirmedOn": "2020-02-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Clearview AI"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49548",
+      "name": "Clearview AI"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2020/02/26/clearview_customer_list_stolen/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Clearview AI: intruder obtained its entire customer list",
+      "summary": "Facial recognition company Clearview AI told its clients in February 2020 that an intruder had gained unauthorised access to its customer list, the number of user accounts each customer had set up and the number of searches they had run. Its attorney said the servers were never accessed and the flaw had been patched; the company did not explain further."
+    },
+    "fr": {
+      "title": "Clearview AI : un intrus a obtenu toute sa liste de clients",
+      "summary": "La société de reconnaissance faciale Clearview AI a informé ses clients en février 2020 qu'un intrus avait obtenu un accès non autorisé à sa liste de clients, au nombre de comptes ouverts par chacun et au nombre de recherches effectuées. Son avocat a affirmé que les serveurs n'avaient jamais été atteints et que la faille avait été corrigée ; l'entreprise n'a pas donné d'autre explication."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:53.450Z",
+  "createdAt": "2026-12-09T21:52:53.450Z",
+  "updatedAt": "2026-12-09T21:52:53.450Z"
+}

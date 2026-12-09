@@ -1,0 +1,50 @@
+{
+  "id": "INC-2012-00157",
+  "state": "published",
+  "source": {
+    "key": "id:2012-07-11-formspring",
+    "hash": "02241b11aee54d2024b1fea8e1ee3eb8c16b71c472370f664d9261008a8c4785"
+  },
+  "disclosedOn": "2012-07-11",
+  "confirmedOn": "2012-07-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Formspring"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49499",
+      "name": "Formspring"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2012/07/11/formspring_security_breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Formspring resets 28 million passwords after hashes posted online",
+      "summary": "Formspring said on 11 July 2012 that about 420,000 password hashes posted online came from its systems, after someone broke into a poorly secured development server linked to a production database and extracted account information. The posted hashes, salted SHA-256, were not tied to usernames or other personal data. As a precaution the company disabled the passwords of its 28 million users, required resets and moved to bcrypt hashing."
+    },
+    "fr": {
+      "title": "Formspring réinitialise 28 millions de mots de passe",
+      "summary": "Formspring a indiqué le 11 juillet 2012 qu'environ 420 000 hachages de mots de passe publiés en ligne provenaient de ses systèmes, après l'intrusion d'un tiers dans un serveur de développement mal protégé relié à une base de production, d'où il avait extrait des informations de comptes. Les hachages publiés, en SHA-256 salé, n'étaient liés à aucun nom d'utilisateur ni autre donnée personnelle. Par précaution, l'entreprise a désactivé les mots de passe de ses 28 millions d'utilisateurs, imposé leur réinitialisation et adopté bcrypt."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:48.570Z",
+  "createdAt": "2026-12-09T21:52:48.570Z",
+  "updatedAt": "2026-12-09T21:52:48.570Z"
+}

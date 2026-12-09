@@ -1,0 +1,55 @@
+{
+  "id": "INC-2010-00014",
+  "state": "published",
+  "source": {
+    "key": "id:2010-03-29-educational-credit-management-corporation",
+    "hash": "3a07b0c0b90c9155717c947d83e244f8ec191673bc93fcc737138fe559323edb"
+  },
+  "disclosedOn": "2010-03-29",
+  "occurredOn": "2010-03-20",
+  "confirmedOn": "2010-03-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "physical"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 3300000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Educational Credit Management Corporation"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49468",
+      "name": "Educational Credit Management Corporation"
+    }
+  ],
+  "references": [
+    "https://www.infoworld.com/article/2302382/nonprofit-company-says-3-3-million-student-loan-records-stolen.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "ECMC: portable media with 3.3 million borrowers' data stolen",
+      "summary": "Educational Credit Management Corp., a non-profit student loan guarantor, said in late March 2010 that portable media holding personal information on about 3.3 million student loan borrowers had been stolen from its headquarters on 20 or 21 March. The data included names, addresses, dates of birth and Social Security numbers, but no credit card or bank account numbers. ECMC said it was cooperating with law enforcement, would notify borrowers in writing and offered free credit monitoring; it did not say whether the data was encrypted."
+    },
+    "fr": {
+      "title": "ECMC : support amovible avec les données de 3,3 millions d'emprunteurs volé",
+      "summary": "Educational Credit Management Corp., organisme à but non lucratif garant de prêts étudiants, a indiqué fin mars 2010 qu'un support amovible contenant les données personnelles d'environ 3,3 millions d'emprunteurs avait été volé à son siège les 20 ou 21 mars. Les données comprenaient noms, adresses, dates de naissance et numéros de sécurité sociale, sans numéros de carte ni de compte bancaire. ECMC a dit coopérer avec les forces de l'ordre, informer les emprunteurs par courrier et offrir une surveillance de crédit gratuite ; elle n'a pas précisé si les données étaient chiffrées."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:45.803Z",
+  "createdAt": "2026-12-09T21:52:45.804Z",
+  "updatedAt": "2026-12-09T21:52:45.804Z"
+}

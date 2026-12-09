@@ -1,0 +1,61 @@
+{
+  "id": "INC-2024-07826",
+  "state": "published",
+  "source": {
+    "key": "id:2024-07-01-twilio",
+    "hash": "74402c06f19defa8ab76457c470ae200c751dcd7851bcff1de175aef3f87ef04"
+  },
+  "disclosedOn": "2024-07-01",
+  "confirmedOn": "2024-07-01",
+  "claim": {
+    "claimedOn": "2024-07-01"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Twilio"
+  },
+  "actorNames": [
+    "ShinyHunters"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49564",
+      "name": "Twilio"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00173",
+      "name": "ShinyHunters",
+      "basis": "self-claimed",
+      "source": "https://techcrunch.com/2024/07/03/twilio-says-hackers-identified-cell-phone-numbers-of-two-factor-app-authy-users"
+    }
+  ],
+  "references": [
+    "https://techcrunch.com/2024/07/03/twilio-says-hackers-identified-cell-phone-numbers-of-two-factor-app-authy-users"
+  ],
+  "texts": {
+    "en": {
+      "title": "Twilio: Authy users' phone numbers harvested via open endpoint",
+      "summary": "Twilio posted a security alert on 1 July 2024 saying threat actors had used an unauthenticated endpoint to identify data tied to Authy accounts, including phone numbers; it secured the endpoint, asked users to update the apps and warned of phishing, and said it saw no access to its systems. A group calling itself ShinyHunters claimed to have 33 million Authy phone numbers and leaked a file; Twilio did not confirm a count."
+    },
+    "fr": {
+      "title": "Twilio : numéros d’utilisateurs Authy récoltés via une API ouverte",
+      "summary": "Twilio a publié le 1er juillet 2024 une alerte indiquant que des acteurs malveillants avaient utilisé une interface non authentifiée pour identifier des données liées aux comptes Authy, dont les numéros de téléphone ; l’interface a été sécurisée, les utilisateurs invités à mettre à jour l’application et mis en garde contre l’hameçonnage, sans accès constaté à ses systèmes. Un groupe se présentant comme ShinyHunters a revendiqué 33 millions de numéros Authy et diffusé un fichier ; Twilio n’a confirmé aucun chiffre."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:55.308Z",
+  "createdAt": "2026-12-09T21:52:55.308Z",
+  "updatedAt": "2026-12-09T21:52:55.308Z"
+}

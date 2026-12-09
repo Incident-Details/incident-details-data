@@ -1,0 +1,52 @@
+{
+  "id": "INC-2020-02023",
+  "state": "published",
+  "source": {
+    "key": "id:2020-03-06-koodo-mobile",
+    "hash": "66c1d39a934ceed4d8b202524f6c056075bd5d324c65f93a6a1d77860fc0ef15"
+  },
+  "disclosedOn": "2020-03-06",
+  "occurredOn": "2020-02-13",
+  "confirmedOn": "2020-03-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Koodo Mobile"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49550",
+      "name": "Koodo Mobile"
+    }
+  ],
+  "references": [
+    "https://mobilesyrup.com/2020/03/06/koodo-data-breach-account-phone-numbers/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Koodo Mobile: archived customer data accessed with stolen credentials",
+      "summary": "Telus said in March 2020 that an unauthorised party had used compromised credentials on 13 February 2020 to reach archived data of its Koodo Mobile brand from August and September 2017, mainly account and phone numbers. Telus said about 50 customers were judged at risk of harm and about 900 customers and 300 former customers had other information exposed; it notified law enforcement and the Office of the Privacy Commissioner and offered port protection."
+    },
+    "fr": {
+      "title": "Koodo Mobile : données clients archivées consultées avec des identifiants volés",
+      "summary": "Telus a indiqué en mars 2020 qu’un tiers non autorisé avait utilisé des identifiants compromis le 13 février 2020 pour accéder à des données archivées de sa marque Koodo Mobile datant d’août et septembre 2017, surtout des numéros de compte et de téléphone. Selon Telus, une cinquantaine de clients ont été jugés exposés à un risque de préjudice, et environ 900 clients et 300 anciens clients ont vu d’autres informations exposées ; l’entreprise a prévenu la police et le Commissariat à la protection de la vie privée et proposé une protection contre le transfert de numéro."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:53.581Z",
+  "createdAt": "2026-12-09T21:52:53.581Z",
+  "updatedAt": "2026-12-09T21:52:53.581Z"
+}

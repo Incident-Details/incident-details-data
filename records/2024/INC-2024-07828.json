@@ -1,0 +1,51 @@
+{
+  "id": "INC-2024-07828",
+  "state": "published",
+  "source": {
+    "key": "id:2024-08-07-adt",
+    "hash": "692fd454c40415e8ac026415f5a1c09fcf0c0b61dbe215a45a106abb19ca8925"
+  },
+  "disclosedOn": "2024-08-07",
+  "occurredOn": "2024-08-03",
+  "confirmedOn": "2024-08-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "ADT"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03147",
+      "name": "ADT"
+    }
+  ],
+  "references": [
+    "https://www.sec.gov/Archives/edgar/data/1703056/000095015724001064/form8k.htm"
+  ],
+  "texts": {
+    "en": {
+      "title": "ADT: customer order databases accessed",
+      "summary": "In a Form 8-K filed on 7 August 2024, ADT said unauthorised actors had accessed databases containing customer order information, with 3 August given as the date of the earliest event. Email addresses, phone numbers and postal addresses of a small percentage of subscribers were involved; ADT said it had no reason to believe credit card or banking data or home security systems were affected. ADT shut off the access, notified the customers concerned and gave no count; a figure of about 30,800 records circulated only from the attacker's post."
+    },
+    "fr": {
+      "title": "ADT : bases de commandes clients consultées",
+      "summary": "Dans un formulaire 8-K déposé le 7 août 2024, ADT a indiqué que des acteurs non autorisés avaient accédé à des bases contenant des informations de commandes clients, le premier événement étant daté du 3 août. Des adresses e-mail, numéros de téléphone et adresses postales d'un faible pourcentage d'abonnés sont concernés ; ADT dit n'avoir aucune raison de penser que des données bancaires ou de carte, ni les systèmes d'alarme, aient été touchés. ADT a coupé l'accès, prévenu les clients concernés et n'a donné aucun chiffre ; celui d'environ 30 800 enregistrements ne provient que de la publication de l'attaquant."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:55.438Z",
+  "createdAt": "2026-12-09T21:52:55.438Z",
+  "updatedAt": "2026-12-09T21:52:55.438Z"
+}

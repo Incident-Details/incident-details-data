@@ -1,0 +1,53 @@
+{
+  "id": "INC-2020-02025",
+  "state": "published",
+  "source": {
+    "key": "id:2020-05-19-easyjet",
+    "hash": "3a218eb1c4f409354c6e7ac44f7885530a6acc113a329d0418b57cbeeaecb347"
+  },
+  "disclosedOn": "2020-05-19",
+  "confirmedOn": "2020-05-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "figures": {
+    "peopleAffected": 9000000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "easyJet"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49551",
+      "name": "easyJet"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2020/05/19/easyjet_hack_9million_2000_credit_cards/"
+  ],
+  "texts": {
+    "en": {
+      "title": "easyJet: travel data of 9 million customers accessed",
+      "summary": "easyJet told the London Stock Exchange on 19 May 2020 that it had been the target of a highly sophisticated attack in which email addresses and travel details of about 9 million customers were accessed, and credit card details of 2,208 customers were taken. The airline said it had closed off the access, engaged forensic experts, and notified the National Cyber Security Centre and the Information Commissioner's Office, which opened an investigation. It planned to contact the affected customers by 26 May with advice on phishing."
+    },
+    "fr": {
+      "title": "easyJet : données de voyage de 9 millions de clients consultées",
+      "summary": "easyJet a déclaré à la Bourse de Londres le 19 mai 2020 avoir été visée par une attaque très sophistiquée au cours de laquelle les adresses e-mail et détails de voyage d'environ 9 millions de clients ont été consultés, et les données de carte bancaire de 2 208 clients dérobées. La compagnie a dit avoir coupé l'accès, mandaté des experts et prévenu le National Cyber Security Centre et l'Information Commissioner's Office, qui a ouvert une enquête. Elle comptait contacter les clients concernés d'ici le 26 mai avec des conseils contre l'hameçonnage."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:53.770Z",
+  "createdAt": "2026-12-09T21:52:53.770Z",
+  "updatedAt": "2026-12-09T21:52:53.770Z"
+}

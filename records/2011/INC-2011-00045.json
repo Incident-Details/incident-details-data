@@ -1,0 +1,50 @@
+{
+  "id": "INC-2011-00045",
+  "state": "published",
+  "source": {
+    "key": "id:2011-05-26-honda-canada",
+    "hash": "580500da7be0cb1f32a55487dec2329a48d95ae673fef2bb5715a5f0b1ccb361"
+  },
+  "disclosedOn": "2011-05-26",
+  "confirmedOn": "2011-05-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Honda Canada"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49483",
+      "name": "Honda Canada"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.com/article/2742723/honda-canada-warns-customers-of-data-breach.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Honda Canada warns of unauthorised access to customer data",
+      "summary": "Honda Canada posted an alert in May 2011 warning of unauthorised access to some customer data from a 2009 mailing list used for a marketing programme: names, addresses, vehicle identification numbers and, for a small number of customers, Honda Financial Services account numbers. The company said Social Security numbers, driver's licence details, dates of birth, phone numbers and card numbers were not involved, that it acted as soon as it detected the access, and that it had told federal and provincial privacy commissioners. Honda did not say how many customers were affected."
+    },
+    "fr": {
+      "title": "Honda Canada signale un accès non autorisé à des données clients",
+      "summary": "Honda Canada a publié en mai 2011 une alerte sur un accès non autorisé à des données clients issues d'une liste de diffusion de 2009 utilisée pour une opération marketing : noms, adresses, numéros d'identification de véhicule et, pour quelques clients, numéros de compte Honda Financial Services. L'entreprise a précisé que numéros de sécurité sociale, permis de conduire, dates de naissance, téléphones et numéros de carte n'étaient pas concernés, qu'elle avait agi dès la détection et prévenu les commissaires fédéral et provinciaux à la protection de la vie privée. Honda n'a pas dit combien de clients étaient touchés."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:46.970Z",
+  "createdAt": "2026-12-09T21:52:46.971Z",
+  "updatedAt": "2026-12-09T21:52:46.971Z"
+}

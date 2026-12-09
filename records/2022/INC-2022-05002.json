@@ -1,0 +1,67 @@
+{
+  "id": "INC-2022-05002",
+  "state": "published",
+  "source": {
+    "key": "id:2022-01-19-international-committee-of-the-red-cross",
+    "hash": "d430aaebeac5a5ed2e601593686276facae1f484feee1aa6853c8f5cbb57f6c0"
+  },
+  "disclosedOn": "2022-01-19",
+  "occurredOn": "2021-11-09",
+  "confirmedOn": "2022-01-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "figures": {
+    "peopleAffected": 515000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "International Committee of the Red Cross"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49559",
+      "name": "International Committee of the Red Cross"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/zoho-manageengine",
+      "name": "Zoho ManageEngine",
+      "enriched": true
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2021-40539"
+    }
+  ],
+  "references": [
+    "https://www.icrc.org/en/document/sophisticated-cyber-attack-targets-red-cross-red-crescent-data-500000-people",
+    "https://www.icrc.org/en/document/cyber-attack-icrc-what-we-know"
+  ],
+  "texts": {
+    "en": {
+      "title": "ICRC servers breached: data of 515,000 vulnerable people taken",
+      "summary": "The International Committee of the Red Cross announced on 19 January 2022 that an attack on its servers had compromised data on more than 515,000 highly vulnerable people, including missing persons and their families, detainees and people separated by conflict, migration or disaster, gathered by at least 60 Red Cross and Red Crescent societies for the Restoring Family Links service. The ICRC later said the breach began on 9 November 2021 through an unpatched vulnerability (CVE-2021-40539) in an authentication module and was confirmed on 18 January 2022. It presumes the names, locations and contact details were copied, but knows of no publication, had no contact with the attackers and cannot say who was behind it."
+    },
+    "fr": {
+      "title": "CICR : données de 515 000 personnes vulnérables dérobées",
+      "summary": "Le Comité international de la Croix-Rouge a annoncé le 19 janvier 2022 qu'une attaque contre ses serveurs avait compromis les données de plus de 515 000 personnes très vulnérables, dont des personnes disparues et leurs familles, des détenus et des personnes séparées par les conflits, les migrations ou les catastrophes, recueillies par au moins 60 sociétés de la Croix-Rouge et du Croissant-Rouge pour le service de rétablissement des liens familiaux. Le CICR a ensuite indiqué que l'intrusion avait commencé le 9 novembre 2021 par une vulnérabilité non corrigée (CVE-2021-40539) d'un module d'authentification et avait été confirmée le 18 janvier 2022. Il présume que les noms, localisations et coordonnées ont été copiés, mais n'a connaissance d'aucune publication, n'a eu aucun contact avec les attaquants et ne peut dire qui est derrière l'attaque."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:54.274Z",
+  "createdAt": "2026-12-09T21:52:54.274Z",
+  "updatedAt": "2026-12-09T21:52:54.274Z"
+}

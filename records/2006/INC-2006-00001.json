@@ -1,0 +1,54 @@
+{
+  "id": "INC-2006-00001",
+  "state": "published",
+  "source": {
+    "key": "id:2006-01-25-ameriprise-financial",
+    "hash": "43530d37a577f9e93e7389f3082f36943db4b16914e23567abb402269b52a356"
+  },
+  "disclosedOn": "2006-01-25",
+  "confirmedOn": "2006-01-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 228000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Ameriprise Financial"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-04640",
+      "name": "Ameriprise Financial"
+    }
+  ],
+  "references": [
+    "https://attrition.org/pipermail/isn/2006-January/002550.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ameriprise Financial: unencrypted laptop stolen from car",
+      "summary": "Ameriprise Financial said in January 2006 that a company laptop stolen from an employee's parked car in late December 2005 held lists covering about 158,000 customers (names and internal account numbers) and about 70,000 current and former financial advisers (names and Social Security numbers). The data was not encrypted, against company rules, and the employee was dismissed; the company called the risk of misuse very low."
+    },
+    "fr": {
+      "title": "Ameriprise Financial : ordinateur portable non chiffré volé",
+      "summary": "Ameriprise Financial a indiqué en janvier 2006 qu'un ordinateur portable volé fin décembre 2005 dans la voiture d'un employé contenait des listes portant sur environ 158 000 clients (noms et numéros de compte internes) et environ 70 000 conseillers financiers actuels et anciens (noms et numéros de sécurité sociale). Les données n'étaient pas chiffrées, contrairement aux règles internes, et l'employé a été licencié ; l'entreprise jugeait le risque d'usage frauduleux très faible."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:42.810Z",
+  "createdAt": "2026-12-09T21:52:42.811Z",
+  "updatedAt": "2026-12-09T21:52:42.811Z"
+}

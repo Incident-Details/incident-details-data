@@ -1,0 +1,47 @@
+{
+  "id": "INC-2016-00504",
+  "state": "published",
+  "source": {
+    "key": "id:2016-02-25-coast-central-credit-union",
+    "hash": "f37c5f4698afcac2359f572ec82eb4be1cb7bc290ac95122b61bb597887c3e5e"
+  },
+  "disclosedOn": "2016-02-25",
+  "occurredOn": "2015-12-29",
+  "confirmedOn": "2016-02-25",
+  "classification": {
+    "confidence": "confirmed",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "victim": {
+    "name": "Coast Central Credit Union"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49519",
+      "name": "Coast Central Credit Union"
+    }
+  ],
+  "references": [
+    "https://krebsonsecurity.com/2016/02/breached-credit-union-comes-out-of-its-shell/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Coast Central Credit Union: website backdoored for two months",
+      "summary": "KrebsOnSecurity reported on 25 February 2016 that the public website of Coast Central Credit Union in Eureka, California, had carried a web shell backdoor since about 29 December 2015, possibly installed through an outdated Joomla backup component. The credit union, which serves more than 60,000 customers, took the site offline and disabled the backdoor; it said online banking is separate and only the informational site was affected. No data theft was confirmed."
+    },
+    "fr": {
+      "title": "Coast Central Credit Union : porte dérobée sur le site pendant deux mois",
+      "summary": "KrebsOnSecurity a rapporté le 25 février 2016 que le site public de Coast Central Credit Union, à Eureka (Californie), hébergeait un web shell depuis le 29 décembre 2015 environ, peut-être installé via un composant de sauvegarde Joomla obsolète. La coopérative, qui compte plus de 60 000 clients, a mis le site hors ligne et désactivé la porte dérobée ; elle précise que la banque en ligne est séparée et que seul le site d'information était touché. Aucun vol de données n'a été confirmé."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:50.823Z",
+  "createdAt": "2026-12-09T21:52:50.823Z",
+  "updatedAt": "2026-12-09T21:52:50.823Z"
+}

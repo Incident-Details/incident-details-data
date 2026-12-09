@@ -1,0 +1,50 @@
+{
+  "id": "INC-2014-00253",
+  "state": "published",
+  "source": {
+    "key": "id:2014-04-28-aol",
+    "hash": "0d9a4387f106dd4bb868a47995cd11734ec249f6c4ca0f306f1747927c6d1c14"
+  },
+  "disclosedOn": "2014-04-28",
+  "confirmedOn": "2014-04-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "AOL"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49428",
+      "name": "AOL"
+    }
+  ],
+  "references": [
+    "https://www.nbcnews.com/tech/security/youve-got-hacked-aol-confirms-significant-number-mail-users-hit-n91701"
+  ],
+  "texts": {
+    "en": {
+      "title": "AOL: account data of a significant number of users accessed",
+      "summary": "AOL said on 28 April 2014 that there had been unauthorised access to information on a significant number of user accounts: email and postal addresses, contact lists, encrypted passwords and encrypted answers to security questions, plus some employee information. Spammers used the data to send spoofed mail from about 2 percent of AOL Mail accounts. AOL said no financial data appeared affected and asked users to reset passwords and security questions."
+    },
+    "fr": {
+      "title": "AOL : données de comptes d'un nombre important d'utilisateurs consultées",
+      "summary": "AOL a annoncé le 28 avril 2014 un accès non autorisé aux informations d'un nombre important de comptes : adresses e-mail et postales, carnets d'adresses, mots de passe chiffrés et réponses chiffrées aux questions de sécurité, ainsi que des données d'employés. Des spammeurs s'en sont servis pour envoyer des messages usurpés depuis environ 2 % des comptes AOL Mail. AOL dit qu'aucune donnée financière ne semble touchée et a demandé aux utilisateurs de changer mot de passe et questions de sécurité."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:49.750Z",
+  "createdAt": "2026-12-09T21:52:49.750Z",
+  "updatedAt": "2026-12-09T21:52:49.750Z"
+}

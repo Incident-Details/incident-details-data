@@ -1,0 +1,55 @@
+{
+  "id": "INC-2023-07121",
+  "state": "published",
+  "source": {
+    "key": "id:2023-10-17-ntt-business-solutions",
+    "hash": "c293294a5ef9f2d6d50685cbcbc9fe3f769767cd02ed5e9a575195e3b7d853f9"
+  },
+  "disclosedOn": "2023-10-17",
+  "confirmedOn": "2023-10-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "insider",
+    "actorType": "insider"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 9000000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "NTT Business Solutions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49568",
+      "name": "NTT Business Solutions"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2023/10/25/50146.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "NTT Business Solutions: insider took about 9 million call-centre records",
+      "summary": "NTT Marketing Act ProCX said on 17 October 2023 that a former temporary worker it had placed at NTT Business Solutions, who maintained the call-centre system NTT Business Solutions provides, had misused a system administrator account to reach the server holding its clients’ customer data and take about 9 million records, some with card information. Many client organisations, including local governments, later reported leaks."
+    },
+    "fr": {
+      "title": "NTT Business Solutions : un initié a soustrait environ 9 millions de fiches de centre d’appels",
+      "summary": "NTT Marketing Act ProCX a annoncé le 17 octobre 2023 qu’un ancien intérimaire qu’elle avait détaché chez NTT Business Solutions, chargé de maintenir le système de centre d’appels fourni par cette dernière, avait détourné un compte administrateur pour accéder au serveur des données clients de ses donneurs d’ordre et emporter environ 9 millions de fiches, dont certaines avec des informations de carte. De nombreux clients, dont des collectivités locales, ont ensuite signalé des fuites."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:54.931Z",
+  "createdAt": "2026-12-09T21:52:54.931Z",
+  "updatedAt": "2026-12-09T21:52:54.931Z"
+}

@@ -5,6 +5,7 @@
     "key": "id:2026-12-02-kyoto-bank",
     "hash": "806e44855b172f58ecc528933bbaf36353e82fa9c8068d3cf44c795070893ea2"
   },
+  "eventKey": "chain:id-2026-12-02-ntt-data",
   "disclosedOn": "2026-12-02",
   "confirmedOn": "2026-12-02",
   "classification": {
@@ -41,7 +42,15 @@
     {
       "role": "third-party",
       "ref": "ORG-49374",
-      "name": "NTT DATA"
+      "name": "NTT DATA",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13952",
+      "createdAt": "2026-12-09T21:53:13.570Z"
     }
   ],
   "references": [

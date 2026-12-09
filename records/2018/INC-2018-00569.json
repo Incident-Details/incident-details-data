@@ -1,0 +1,65 @@
+{
+  "id": "INC-2018-00569",
+  "state": "published",
+  "source": {
+    "key": "id:2018-06-27-ticketmaster-uk",
+    "hash": "9a324c0424f9843637c583f9b44f2566cabf22eb6c237fa128fd06c51e1c1a24"
+  },
+  "eventKey": "inbenta-chatbot-2018",
+  "eventFigures": {
+    "peopleAffected": 9400000
+  },
+  "disclosedOn": "2018-06-27",
+  "confirmedOn": "2018-06-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "motive": "financial"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "figures": {
+    "peopleAffected": 9400000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Ticketmaster UK"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49533",
+      "name": "Ticketmaster UK"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49532",
+      "name": "Inbenta Technologies"
+    }
+  ],
+  "references": [
+    "https://ico.org.uk/media2/migrated/2618609/ticketmaster-uk-limited-mpn.pdf",
+    "https://www.theregister.com/2020/11/13/ticketmaster_fined_1_25m_magecart_breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ticketmaster UK: payment-page chat bot skimmed card data",
+      "summary": "Ticketmaster UK publicly disclosed on 27 June 2018 that malicious code inserted into a chat bot supplied by Inbenta, which it ran on its payment page, had captured customers' names and card numbers, expiry dates and CVVs from February to 23 June 2018. The UK ICO, fining it £1.25 million in November 2020, said 9.4 million people across Europe (1.5 million in the UK) were notified as potentially affected; Barclays reported about 60,000 cards compromised and Monzo replaced about 6,000. Ticketmaster said it would appeal."
+    },
+    "fr": {
+      "title": "Ticketmaster UK : un chatbot de la page de paiement siphonnait les cartes",
+      "summary": "Ticketmaster UK a rendu public le 27 juin 2018 que du code malveillant inséré dans un chatbot fourni par Inbenta, placé sur sa page de paiement, avait capté noms, numéros de carte, dates d’expiration et cryptogrammes de février au 23 juin 2018. L’ICO britannique, qui lui a infligé 1,25 million de livres d’amende en novembre 2020, indique que 9,4 millions de personnes en Europe (1,5 million au Royaume-Uni) ont été prévenues ; Barclays a signalé environ 60 000 cartes compromises et Monzo en a remplacé environ 6 000. Ticketmaster a annoncé faire appel."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:52.057Z",
+  "createdAt": "2026-12-09T21:52:52.057Z",
+  "updatedAt": "2026-12-09T21:52:52.057Z"
+}

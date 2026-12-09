@@ -1,0 +1,62 @@
+{
+  "id": "INC-2008-00007",
+  "state": "published",
+  "source": {
+    "key": "id:2008-05-23-bny-mellon",
+    "hash": "480d9c79a3e6812a1cb17e911cf74761f3675fee6d70c40de595592736a53612"
+  },
+  "disclosedOn": "2008-05-23",
+  "occurredOn": "2008-02-27",
+  "confirmedOn": "2008-05-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 4500000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Bank of New York Mellon"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49458",
+      "name": "Bank of New York Mellon"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49459",
+      "name": "Archive America"
+    }
+  ],
+  "references": [
+    "https://www.insurancejournal.com/news/east/2008/05/23/90297.htm",
+    "https://www.computerworld.com/article/1392679/bank-loses-tapes-with-data-on-4-5m-clients.html",
+    "https://portal.ct.gov/DOB/Newsroom/2009/Department-of-Consumer-Protection-and-Department-of-Banking-Announce-Settlement-with-Bank-of-New-Yor"
+  ],
+  "texts": {
+    "en": {
+      "title": "BNY Mellon: box of unencrypted backup tapes lost in transit",
+      "summary": "Bank of New York Mellon confirmed in May 2008 that a box of unencrypted backup tapes from its Shareowner Services business, holding names, birth dates, Social Security numbers and other data on more than 4.5 million people, was lost on 27 February 2008 while being taken to an off-site storage firm. The bank said it saw no sign of misuse. Connecticut later estimated 640,994 of its residents were affected and settled with the bank in February 2009 for $150,000 and extended credit monitoring."
+    },
+    "fr": {
+      "title": "BNY Mellon : carton de bandes de sauvegarde perdu en transit",
+      "summary": "Bank of New York Mellon a confirmé en mai 2008 qu'un carton de bandes de sauvegarde non chiffrées de son activité Shareowner Services, contenant noms, dates de naissance, numéros de sécurité sociale et autres données de plus de 4,5 millions de personnes, avait été perdu le 27 février 2008 lors de son transport vers un prestataire d'archivage. La banque dit n'avoir constaté aucun usage frauduleux. Le Connecticut a ensuite estimé à 640 994 ses résidents concernés et conclu en février 2009 un accord prévoyant 150 000 dollars et une surveillance du crédit prolongée."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:44.776Z",
+  "createdAt": "2026-12-09T21:52:44.777Z",
+  "updatedAt": "2026-12-09T21:52:44.777Z"
+}

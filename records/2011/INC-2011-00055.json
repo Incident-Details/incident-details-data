@@ -1,0 +1,54 @@
+{
+  "id": "INC-2011-00055",
+  "state": "published",
+  "source": {
+    "key": "id:2011-10-07-nemours",
+    "hash": "689f2301776738aa9dd5c12707e93cedead38dbf4696960d3d572eace3cbf8b3"
+  },
+  "disclosedOn": "2011-10-07",
+  "confirmedOn": "2011-10-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 1600000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Nemours"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49493",
+      "name": "Nemours"
+    }
+  ],
+  "references": [
+    "https://www.securityweek.com/health-services-provider-nemours-loses-backup-tapes-16-million-affected"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nemours: backup tapes with data on 1.6 million people missing",
+      "summary": "Nemours, the children’s health system, said on 7 October 2011 that three unencrypted backup tapes, mostly from 1994 to 2004, had gone missing from a facility in Wilmington, Delaware, probably around 10 August during a renovation, and were reported missing on 8 September. They held names, addresses, birth dates, Social Security numbers, insurance and treatment information and direct-deposit bank details of about 1.6 million patients, guarantors, vendors and employees in four states. Nemours said there was no sign the tapes were stolen or the data used."
+    },
+    "fr": {
+      "title": "Nemours : disparition de bandes de sauvegarde avec les données de 1,6 million de personnes",
+      "summary": "Nemours, réseau de santé pédiatrique, a annoncé le 7 octobre 2011 que trois bandes de sauvegarde non chiffrées, datant surtout de 1994 à 2004, avaient disparu d’un site de Wilmington (Delaware), sans doute vers le 10 août pendant des travaux, et été signalées manquantes le 8 septembre. Elles contenaient noms, adresses, dates de naissance, numéros de sécurité sociale, données d’assurance et de soins et coordonnées bancaires d’environ 1,6 million de patients, garants, fournisseurs et employés dans quatre États. Nemours a dit n’avoir aucun indice de vol ni d’utilisation des données."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:47.915Z",
+  "createdAt": "2026-12-09T21:52:47.915Z",
+  "updatedAt": "2026-12-09T21:52:47.915Z"
+}

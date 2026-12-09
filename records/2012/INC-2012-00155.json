@@ -1,0 +1,56 @@
+{
+  "id": "INC-2012-00155",
+  "state": "published",
+  "source": {
+    "key": "id:2012-04-12-memorial-healthcare-system",
+    "hash": "58fbd2b71ff3cd2d17d36bb49d408c9e2b0bb333385204f5f8e23fbc484e6161"
+  },
+  "disclosedOn": "2012-04-12",
+  "confirmedOn": "2012-04-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
+    "motive": "financial",
+    "actorType": "insider"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 105646
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Memorial Healthcare System"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49498",
+      "name": "Memorial Healthcare System"
+    }
+  ],
+  "references": [
+    "https://www.govinfosecurity.com/55-million-hipaa-settlement-for-florida-provider-a-9732"
+  ],
+  "texts": {
+    "en": {
+      "title": "Memorial Healthcare System: insiders misused access to patient records",
+      "summary": "Memorial Healthcare System in Florida reported to the US Department of Health and Human Services on 12 April 2012 that two employees had wrongly accessed patient data, including Social Security numbers (about 9,500 people), and on 11 July 2012 that 12 users at affiliated physician offices had done so, potentially affecting 105,646 more. HHS’s Office for Civil Rights found that a former employee’s login was used daily from April 2011 to April 2012; some cases led to federal charges over tax-return fraud, and the hospital paid $5.5 million in a 2017 settlement without admitting liability."
+    },
+    "fr": {
+      "title": "Memorial Healthcare System : accès abusifs d’initiés aux dossiers de patients",
+      "summary": "Memorial Healthcare System (Floride) a déclaré au ministère américain de la Santé le 12 avril 2012 que deux employés avaient consulté à tort des données de patients, dont des numéros de sécurité sociale (environ 9 500 personnes), puis le 11 juillet 2012 que 12 utilisateurs de cabinets médicaux affiliés l’avaient fait, pour 105 646 personnes de plus potentiellement. L’Office for Civil Rights a établi que l’identifiant d’un ancien employé avait servi chaque jour d’avril 2011 à avril 2012 ; certains cas ont mené à des poursuites fédérales pour fraude fiscale, et l’hôpital a payé 5,5 millions de dollars en 2017 dans une transaction, sans reconnaître de responsabilité."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:48.433Z",
+  "createdAt": "2026-12-09T21:52:48.433Z",
+  "updatedAt": "2026-12-09T21:52:48.433Z"
+}

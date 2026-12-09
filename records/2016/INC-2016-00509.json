@@ -1,0 +1,47 @@
+{
+  "id": "INC-2016-00509",
+  "state": "published",
+  "source": {
+    "key": "id:2016-10-20-weebly",
+    "hash": "3560cce61e7bebe68888f6420615091df81469abc47f1c324efe2ea02a2f34bf"
+  },
+  "disclosedOn": "2016-10-20",
+  "confirmedOn": "2016-10-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Weebly"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49524",
+      "name": "Weebly"
+    }
+  ],
+  "references": [
+    "https://techcrunch.com/2016/10/20/weebly-hacked-43-million-credentials-stolen/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Weebly: 43 million account credentials stolen",
+      "summary": "Website builder Weebly emailed customers on 20 October 2016 that usernames, bcrypt-hashed passwords and IP addresses had been taken; the breach notification site LeakedSource, which had received the data, said it covered more than 43 million accounts and dated it to February 2016. Weebly said it did not believe customer websites had been accessed and that it does not store card data, and it reset passwords."
+    },
+    "fr": {
+      "title": "Weebly : 43 millions d’identifiants de comptes dérobés",
+      "summary": "Le créateur de sites Weebly a écrit à ses clients le 20 octobre 2016 que noms d’utilisateur, mots de passe hachés en bcrypt et adresses IP avaient été dérobés ; le site LeakedSource, qui avait reçu les données, a parlé de plus de 43 millions de comptes et daté le vol de février 2016. Weebly a dit ne pas penser que des sites de clients aient été consultés et ne pas conserver de données de carte, et a réinitialisé les mots de passe."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:51.211Z",
+  "createdAt": "2026-12-09T21:52:51.212Z",
+  "updatedAt": "2026-12-09T21:52:51.212Z"
+}

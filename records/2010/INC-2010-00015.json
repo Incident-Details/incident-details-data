@@ -1,0 +1,56 @@
+{
+  "id": "INC-2010-00015",
+  "state": "published",
+  "source": {
+    "key": "id:2010-04-12-d-a-davidson",
+    "hash": "86f953c5a02a006da2ad6525f146548c5b791e70e465242ebcb38b61f84af323"
+  },
+  "disclosedOn": "2010-04-12",
+  "occurredOn": "2007-12-25",
+  "confirmedOn": "2010-04-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "vector": "vulnerability-exploit",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 192000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "D.A. Davidson & Co."
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49469",
+      "name": "D.A. Davidson & Co."
+    }
+  ],
+  "references": [
+    "https://www.hunton.com/privacy-and-cybersecurity-law-blog/finra-fines-montana-brokerage-firm-375000-for-failure-to-protect-customer-information"
+  ],
+  "texts": {
+    "en": {
+      "title": "D.A. Davidson customer database breached by SQL injection",
+      "summary": "FINRA announced on 12 April 2010 a $375,000 fine against Montana brokerage D.A. Davidson & Co. over a late-2007 intrusion in which attackers used SQL injection to reach a customer database, exposing confidential information on about 192,000 individuals. The firm learned of the breach on 16 January 2008, when one of the intruders emailed it in an attempt to blackmail it; it notified law enforcement and offered two years of credit monitoring. The firm neither admitted nor denied FINRA's findings, and no identity theft linked to the incident had been seen."
+    },
+    "fr": {
+      "title": "D.A. Davidson : base clients piratée par injection SQL",
+      "summary": "La FINRA a annoncé le 12 avril 2010 une amende de 375 000 dollars contre le courtier du Montana D.A. Davidson & Co. pour une intrusion survenue fin 2007, au cours de laquelle des attaquants ont atteint par injection SQL une base de données clients, exposant des informations confidentielles sur environ 192 000 personnes. La société a découvert la brèche le 16 janvier 2008, lorsqu'un des intrus lui a écrit pour tenter de la faire chanter ; elle a prévenu les forces de l'ordre et offert deux ans de surveillance de crédit. Elle n'a ni reconnu ni contesté les constats de la FINRA, et aucun vol d'identité lié n'avait été relevé."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:45.873Z",
+  "createdAt": "2026-12-09T21:52:45.874Z",
+  "updatedAt": "2026-12-09T21:52:45.874Z"
+}

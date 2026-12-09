@@ -1,0 +1,53 @@
+{
+  "id": "INC-2008-00006",
+  "state": "published",
+  "source": {
+    "key": "id:2008-03-27-compass-bank",
+    "hash": "53c17c756a4d221c6007b3c9e13aeb51e441ede17d2d1def27e03ebe709b0856"
+  },
+  "disclosedOn": "2008-03-27",
+  "confirmedOn": "2008-03-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "vector": "insider",
+    "motive": "financial",
+    "actorType": "insider"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Compass Bank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-05150",
+      "name": "Compass Bank"
+    }
+  ],
+  "references": [
+    "https://www.infoworld.com/article/2327414/man-sentenced-for-theft-of-drive-with-1-million-bank-records.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Compass Bank programmer stole drive holding 1 million customer records",
+      "summary": "A former programmer at Compass Bank in Birmingham, Alabama, took a hard drive in May 2007 holding a database of names, account numbers and passwords that the bank said covered limited information on about 1 million customers. Court records show he and an accomplice made about 250 counterfeit debit cards and withdrew more than $32,000 from customer accounts between May and July 2007. He pleaded guilty and was sentenced in March 2008 to 42 months in prison; the bank said only the roughly 250 customers whose accounts were hit were notified, and the case became public through press coverage of the sentencing."
+    },
+    "fr": {
+      "title": "Compass Bank : un programmeur a volé un disque d'un million de clients",
+      "summary": "Un ancien programmeur de Compass Bank, à Birmingham (Alabama), a emporté en mai 2007 un disque dur contenant une base de noms, numéros de compte et mots de passe qui, selon la banque, portait des informations limitées sur environ un million de clients. D'après les pièces judiciaires, lui et un complice ont fabriqué environ 250 fausses cartes de débit et retiré plus de 32 000 dollars sur des comptes clients entre mai et juillet 2007. Il a plaidé coupable et a été condamné en mars 2008 à 42 mois de prison ; la banque a indiqué n'avoir averti que les quelque 250 clients dont les comptes avaient été débités, et l'affaire n'est devenue publique qu'avec la couverture de la condamnation."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:44.651Z",
+  "createdAt": "2026-12-09T21:52:44.652Z",
+  "updatedAt": "2026-12-09T21:52:44.652Z"
+}

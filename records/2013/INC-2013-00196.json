@@ -1,0 +1,52 @@
+{
+  "id": "INC-2013-00196",
+  "state": "published",
+  "source": {
+    "key": "id:2013-02-25-central-hudson-gas-electric",
+    "hash": "12fda1729045ea820a71fa1da21d0f2322b179fad29fcba2f4e023eef31f4aba"
+  },
+  "disclosedOn": "2013-02-25",
+  "confirmedOn": "2013-02-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "malware"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Central Hudson Gas & Electric"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49503",
+      "name": "Central Hudson Gas & Electric"
+    }
+  ],
+  "references": [
+    "https://www.sec.gov/Archives/edgar/data/0000018647/000106139313000018/form10k.htm",
+    "https://seclists.org/isn/2013/Apr/43"
+  ],
+  "texts": {
+    "en": {
+      "title": "Central Hudson Gas & Electric: malware may have exposed bank data",
+      "summary": "Central Hudson Gas & Electric reported a cyber incident in February 2013 that may have exposed confidential customer information, alerted customers and regulators and offered free credit monitoring. Its internal investigation, reported in April 2013, found malware designed to find and export data had entered its systems in 2012 and that banking information of nearly one third of its customers may have been involved, but it could not confirm that any data was taken."
+    },
+    "fr": {
+      "title": "Central Hudson Gas & Electric : un logiciel malveillant a pu exposer des données bancaires",
+      "summary": "Central Hudson Gas & Electric a signalé en février 2013 un incident cyber ayant pu exposer des informations confidentielles de clients, prévenu clients et régulateurs et offert une surveillance du crédit. Son enquête interne, rendue publique en avril 2013, a trouvé un logiciel malveillant conçu pour rechercher et exporter des données, présent dans ses systèmes depuis 2012, et conclu que les données bancaires de près d'un tiers de ses clients avaient pu être concernées, sans pouvoir confirmer qu'elles aient été prises."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:48.894Z",
+  "createdAt": "2026-12-09T21:52:48.894Z",
+  "updatedAt": "2026-12-09T21:52:48.894Z"
+}

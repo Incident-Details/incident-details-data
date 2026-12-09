@@ -1,0 +1,53 @@
+{
+  "id": "INC-2011-00051",
+  "state": "published",
+  "source": {
+    "key": "id:2011-06-24-accendo-insurance",
+    "hash": "e19b5c9ab26b266fb34e88b5ee9a155d796daf3c3f6c88c228e26e9115f50366"
+  },
+  "disclosedOn": "2011-06-24",
+  "confirmedOn": "2011-06-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 175000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Accendo Insurance Company"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49489",
+      "name": "Accendo Insurance Company"
+    }
+  ],
+  "references": [
+    "https://prnewswire.com/news-releases/accendo-insurance-company-addresses-patient-information-issue-124488298.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Accendo Insurance: Medicare Part D member data visible in mailing",
+      "summary": "RxAmerica and Accendo Insurance Company, both owned by CVS Caremark, said on 24 June 2011 that a formatting change in transition fill letters mailed to physicians let some lines show through the envelope window. Member names and some combination of member ID, drug name and date of birth were visible for about 175,000 Medicare Part D plan members. The company said it corrected the problem and offered one year of credit monitoring."
+    },
+    "fr": {
+      "title": "Accendo Insurance : données d'assurés Medicare visibles sur un envoi",
+      "summary": "RxAmerica et Accendo Insurance Company, toutes deux détenues par CVS Caremark, ont indiqué le 24 juin 2011 qu'un changement de mise en page des lettres envoyées aux médecins laissait apparaître certaines lignes à travers la fenêtre de l'enveloppe. Les noms des adhérents et, selon les cas, leur numéro d'adhérent, le nom d'un médicament et leur date de naissance étaient visibles pour environ 175 000 adhérents de régimes Medicare Part D. L'entreprise dit avoir corrigé le problème et a proposé un an de surveillance du crédit."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:47.581Z",
+  "createdAt": "2026-12-09T21:52:47.581Z",
+  "updatedAt": "2026-12-09T21:52:47.581Z"
+}

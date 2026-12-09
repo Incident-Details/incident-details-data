@@ -1,0 +1,67 @@
+{
+  "id": "INC-2006-00005",
+  "state": "published",
+  "source": {
+    "key": "id:2006-07-06-adp",
+    "hash": "02df8bc3c2c7489faffa67ec1af030ed52bf2c54871f096dbb8f072d2196c4ad"
+  },
+  "disclosedOn": "2006-07-06",
+  "confirmedOn": "2006-07-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "social-engineering"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "downstreamOrgs": 3
+  },
+  "victim": {
+    "name": "Automatic Data Processing"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49441",
+      "name": "Automatic Data Processing"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-03830",
+      "name": "Morgan Stanley"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-04038",
+      "name": "Fidelity Investments"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49442",
+      "name": "UBS"
+    }
+  ],
+  "references": [
+    "https://abcnews.com/Technology/story?id=2160425"
+  ],
+  "texts": {
+    "en": {
+      "title": "ADP: impostor obtained investor data from shareholder service",
+      "summary": "ADP confirmed in July 2006 that between November 2005 and February 2006 a person posing as an officer of a public company had obtained from it the names, mailing addresses and share holdings of investors held at brokerages; it called this an inadvertent disclosure. No Social Security or account numbers were included. Fidelity said 125,000 of its accounts were involved, Morgan Stanley 3,800 clients and UBS about 10,000."
+    },
+    "fr": {
+      "title": "ADP : un imposteur a obtenu des données d'investisseurs",
+      "summary": "ADP a confirmé en juillet 2006 qu'entre novembre 2005 et février 2006 une personne se faisant passer pour un dirigeant d'une société cotée avait obtenu de sa part les noms, adresses postales et positions en actions d'investisseurs détenus chez des courtiers ; l'entreprise parle de divulgation involontaire. Ni numéros de sécurité sociale ni numéros de compte n'étaient inclus. Fidelity a indiqué que 125 000 de ses comptes étaient concernés, Morgan Stanley 3 800 clients et UBS environ 10 000."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:43.392Z",
+  "createdAt": "2026-12-09T21:52:43.392Z",
+  "updatedAt": "2026-12-09T21:52:43.392Z"
+}

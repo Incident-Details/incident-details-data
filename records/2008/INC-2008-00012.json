@@ -1,0 +1,56 @@
+{
+  "id": "INC-2008-00012",
+  "state": "published",
+  "source": {
+    "key": "id:2008-11-24-starbucks",
+    "hash": "45bb7271c423ba9d45e48fcfcc547c77505a73abf0e9d14673f2fc8d7e494fcf"
+  },
+  "disclosedOn": "2008-11-24",
+  "occurredOn": "2008-10-29",
+  "confirmedOn": "2008-11-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "physical"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 97000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Starbucks"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-31816",
+      "name": "Starbucks"
+    }
+  ],
+  "references": [
+    "https://seclists.org/isn/2008/Nov/98",
+    "https://www.computerworld.com/article/1482561/starbucks-sued-after-laptop-data-breach.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Starbucks: stolen laptop held data on 97,000 employees",
+      "summary": "Starbucks e-mailed staff in late November 2008 that a laptop stolen on 29 October held the names, addresses and Social Security numbers of about 97,000 employees; it offered a year of credit monitoring and said it had seen no misuse. An employee filed a class action in federal court in Seattle in early 2009 over the four-week delay and the unencrypted data."
+    },
+    "fr": {
+      "title": "Starbucks : un portable volé contenait les données de 97 000 salariés",
+      "summary": "Starbucks a informé ses salariés fin novembre 2008 qu’un ordinateur portable volé le 29 octobre contenait les noms, adresses et numéros de sécurité sociale d’environ 97 000 employés ; l’entreprise a offert un an de surveillance du crédit et dit n’avoir constaté aucun usage frauduleux. Une salariée a lancé début 2009 une action collective devant le tribunal fédéral de Seattle, invoquant le délai de quatre semaines et l’absence de chiffrement."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:45.226Z",
+  "createdAt": "2026-12-09T21:52:45.227Z",
+  "updatedAt": "2026-12-09T21:52:45.227Z"
+}

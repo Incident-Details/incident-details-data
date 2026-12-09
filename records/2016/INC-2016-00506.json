@@ -1,0 +1,48 @@
+{
+  "id": "INC-2016-00506",
+  "state": "published",
+  "source": {
+    "key": "id:2016-03-24-verizon-enterprise-solutions",
+    "hash": "86f519e7865d71ec41a0c0dcd8fc9c19f756e9b5898cd388bf4819c887d9a833"
+  },
+  "disclosedOn": "2016-03-24",
+  "confirmedOn": "2016-03-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Verizon Enterprise Solutions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49521",
+      "name": "Verizon Enterprise Solutions"
+    }
+  ],
+  "references": [
+    "https://krebsonsecurity.com/2016/03/crooks-steal-sell-verizon-enterprise-customer-data/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Verizon Enterprise Solutions: client contact data stolen and sold",
+      "summary": "KrebsOnSecurity reported on 24 March 2016 that a database advertised as holding contact information of about 1.5 million Verizon Enterprise customers was for sale on a cybercrime forum. Verizon said it had discovered and fixed a security vulnerability on its enterprise client portal and that an attacker had obtained basic contact information on a number of enterprise customers, with no customer proprietary network information taken; it did not confirm the seller's count."
+    },
+    "fr": {
+      "title": "Verizon Enterprise Solutions : coordonnées de clients volées et vendues",
+      "summary": "KrebsOnSecurity a rapporté le 24 mars 2016 qu’une base présentée comme contenant les coordonnées d’environ 1,5 million de clients de Verizon Enterprise était en vente sur un forum criminel. Verizon a indiqué avoir découvert et corrigé une vulnérabilité de son portail clients entreprises et qu’un attaquant avait obtenu des coordonnées de base d’un certain nombre de ces clients, sans données de réseau protégées ; il n’a pas confirmé le chiffre du vendeur."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:50.952Z",
+  "createdAt": "2026-12-09T21:52:50.952Z",
+  "updatedAt": "2026-12-09T21:52:50.952Z"
+}

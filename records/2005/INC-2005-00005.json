@@ -1,0 +1,60 @@
+{
+  "id": "INC-2005-00005",
+  "state": "published",
+  "source": {
+    "key": "id:2005-06-06-citifinancial",
+    "hash": "ceaff98c7c3d9024ad1dffcb3142771ee612d71dfc8dd0a149c34390d1ff85cc"
+  },
+  "disclosedOn": "2005-06-06",
+  "occurredOn": "2005-05-02",
+  "confirmedOn": "2005-06-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 3900000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "CitiFinancial"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49433",
+      "name": "CitiFinancial"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-21009",
+      "name": "UPS"
+    }
+  ],
+  "references": [
+    "https://attrition.org/dataloss/2005/06/citigroup02.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "CitiFinancial: UPS lost tapes with 3.9 million customers' data",
+      "summary": "Citigroup said on 6 June 2005 that a box of unencrypted computer tapes from its consumer finance unit CitiFinancial, holding names, addresses, Social Security numbers, account numbers and payment histories of about 3.9 million customers, had been lost by UPS after being handed over on 2 May for delivery to the credit bureau Experian. The loss was noticed on 20 May; the company saw no sign of theft, informed the Secret Service and offered 90 days of credit monitoring."
+    },
+    "fr": {
+      "title": "CitiFinancial : UPS a perdu des bandes de 3,9 millions de clients",
+      "summary": "Citigroup a annoncé le 6 juin 2005 qu'un carton de bandes informatiques non chiffrées de sa filiale de crédit à la consommation CitiFinancial, contenant noms, adresses, numéros de sécurité sociale, numéros de compte et historiques de paiement d'environ 3,9 millions de clients, avait été perdu par UPS après sa remise le 2 mai pour livraison au bureau de crédit Experian. La perte a été constatée le 20 mai ; l'entreprise n'a vu aucun signe de vol, a prévenu le Secret Service et offert 90 jours de surveillance du crédit."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:42.382Z",
+  "createdAt": "2026-12-09T21:52:42.383Z",
+  "updatedAt": "2026-12-09T21:52:42.383Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "INC-2012-00160",
+  "state": "published",
+  "source": {
+    "key": "id:2012-09-10-bluetoad",
+    "hash": "354c66a2596049c765b3da99a4b031f266dca6984c11c8cb16e7f6a539e87174"
+  },
+  "disclosedOn": "2012-09-10",
+  "confirmedOn": "2012-09-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "recordsAffected": 1000000
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "BlueToad"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49502",
+      "name": "BlueToad"
+    }
+  ],
+  "references": [
+    "https://www.csoonline.com/article/2132213/leaked-apple-udids-were-stolen-from-digital-publishing-firm.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "BlueToad: stolen database was source of leaked Apple device IDs",
+      "summary": "Digital publisher BlueToad said on 10 September 2012 that a cyber attack about a week earlier had taken Apple device identifiers (UDIDs) from its systems, and that these were the source of a file of 1 million UDIDs, push notification tokens and device names posted online on 3 September by a group claiming to be part of Anonymous' Antisec campaign. The group had said the data came from an FBI laptop, which the FBI denied. BlueToad fixed the flaw and stopped storing UDIDs."
+    },
+    "fr": {
+      "title": "BlueToad : sa base volée était la source des identifiants Apple publiés",
+      "summary": "L'éditeur numérique BlueToad a indiqué le 10 septembre 2012 qu'une cyberattaque survenue environ une semaine plus tôt avait permis de dérober des identifiants d'appareils Apple (UDID) dans ses systèmes, à l'origine d'un fichier d'un million d'UDID, de jetons de notification et de noms d'appareils publié le 3 septembre par un groupe se réclamant de la campagne Antisec d'Anonymous. Le groupe affirmait que les données venaient d'un ordinateur du FBI, ce que le FBI a démenti. BlueToad a corrigé la faille et cessé de conserver les UDID."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:48.767Z",
+  "createdAt": "2026-12-09T21:52:48.768Z",
+  "updatedAt": "2026-12-09T21:52:48.768Z"
+}

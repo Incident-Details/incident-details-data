@@ -1,0 +1,54 @@
+{
+  "id": "INC-2009-00006",
+  "state": "published",
+  "source": {
+    "key": "id:2009-12-04-bluecross-blueshield-of-tennessee",
+    "hash": "e3ca93aac795cb2032c4207d9ca125299bd2c18ad3be7e639523d24658dbd66e"
+  },
+  "disclosedOn": "2009-12-04",
+  "occurredOn": "2009-10-02",
+  "confirmedOn": "2010-01-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "physical"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "BlueCross BlueShield of Tennessee"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-16984",
+      "name": "BlueCross BlueShield of Tennessee"
+    }
+  ],
+  "references": [
+    "https://www.chattanoogan.com/2009/12/4/164362/BlueCross-Contacting-Customers-Whose.aspx",
+    "https://www.timesfreepress.com/news/2010/jan/22/32-states-notified-of-potential-data-theft/",
+    "https://www.timesfreepress.com/news/2010/apr/13/bluecross-theft-alert-widens/"
+  ],
+  "texts": {
+    "en": {
+      "title": "BlueCross BlueShield of Tennessee: 57 hard drives stolen",
+      "summary": "BlueCross BlueShield of Tennessee said 57 hard drives holding audio and video recordings of customer calls were stolen in October 2009 from its former customer care centre at Eastgate Town Center in Chattanooga. By January 2010 it had alerted authorities in at least 32 states; in April 2010 it said it was contacting 447,549 more members, bringing those whose personal information was on the drives to nearly 1 million, and offered credit monitoring."
+    },
+    "fr": {
+      "title": "BlueCross BlueShield of Tennessee : 57 disques durs volés",
+      "summary": "BlueCross BlueShield of Tennessee a indiqué que 57 disques durs contenant des enregistrements audio et vidéo d'appels clients avaient été volés en octobre 2009 dans son ancien centre de service client d'Eastgate Town Center, à Chattanooga. En janvier 2010, l'assureur avait alerté les autorités d'au moins 32 États ; en avril 2010, il a annoncé contacter 447 549 membres de plus, portant à près d'un million ceux dont les données figuraient sur les disques, et a proposé une surveillance du crédit."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:45.675Z",
+  "createdAt": "2026-12-09T21:52:45.676Z",
+  "updatedAt": "2026-12-09T21:52:45.676Z"
+}

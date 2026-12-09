@@ -1,0 +1,55 @@
+{
+  "id": "INC-2017-00619",
+  "state": "published",
+  "source": {
+    "key": "id:2017-04-28-grozio-chirurgija",
+    "hash": "2ade6992760590eb9d192f6891cd4b818ab90f04b534496106f77a380753240f"
+  },
+  "disclosedOn": "2017-04-28",
+  "confirmedOn": "2017-04-28",
+  "claim": {
+    "claimedOn": "2017-04-28"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "LT"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Grožio chirurgija"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49526",
+      "name": "Grožio chirurgija"
+    }
+  ],
+  "references": [
+    "https://www.occrp.org/en/daily/6387-lithuania-cybercriminals-blackmail-plastic-surgery-clinic-with-stolen-photos"
+  ],
+  "texts": {
+    "en": {
+      "title": "Grožio chirurgija clinic's patient data and photos stolen for ransom",
+      "summary": "Criminals who stole data from the Lithuanian plastic surgery clinic Grožio chirurgija demanded 300 bitcoins to delete it and offered patients' records for sale at 50 to 2,000 euros each, OCCRP reported on 28 April 2017; they claimed to hold records on 25,000 patients, a figure from the attackers only. A clinic surgeon confirmed that addresses, names and surnames were stolen but said the pictures were fabricated, while some clients told the news site 15min the nude photos sent to them were genuine. Authorities were investigating."
+    },
+    "fr": {
+      "title": "Grožio chirurgija : données et photos de patients volées contre rançon",
+      "summary": "Des criminels ayant volé des données de la clinique lituanienne de chirurgie esthétique Grožio chirurgija ont exigé 300 bitcoins pour les effacer et proposé les dossiers de patients à la vente entre 50 et 2 000 euros chacun, a rapporté l'OCCRP le 28 avril 2017 ; ils disaient détenir les dossiers de 25 000 patients, chiffre avancé par les seuls attaquants. Un chirurgien de la clinique a confirmé le vol des adresses, noms et prénoms mais affirmé que les photos étaient fabriquées, tandis que certains clients ont dit au site 15min que les photos dénudées reçues étaient authentiques. Les autorités enquêtaient."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:51.342Z",
+  "createdAt": "2026-12-09T21:52:51.343Z",
+  "updatedAt": "2026-12-09T21:52:51.343Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2019-00695",
+  "state": "published",
+  "source": {
+    "key": "id:2019-10-09-amazon-japan",
+    "hash": "8b39f714206469807205579c4eedf3a8670538af12d736c242b2a4ffa3fcbc04"
+  },
+  "disclosedOn": "2019-10-09",
+  "occurredOn": "2019-09-26",
+  "confirmedOn": "2019-10-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Amazon Japan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49544",
+      "name": "Amazon Japan"
+    }
+  ],
+  "references": [
+    "https://internet.watch.impress.co.jp/docs/news/1211/664/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Amazon Japan: site fault showed customers others' account data",
+      "summary": "Amazon Japan said a defect on Amazon.co.jp from 3:45 to 13:15 on 26 September 2019 let some users see other customers' names, purchase histories, delivery addresses, contact details and last four card digits; it contacted those affected and apologised, without giving a number. Japan's Personal Information Protection Commission later said about 110,000 accounts may have had their data viewed by other users."
+    },
+    "fr": {
+      "title": "Amazon Japon : un défaut du site affichait les données d'autres clients",
+      "summary": "Amazon Japon a indiqué qu'un défaut d'Amazon.co.jp, le 26 septembre 2019 de 3 h 45 à 13 h 15, avait permis à certains utilisateurs de voir les noms, historiques d'achat, adresses de livraison, coordonnées et quatre derniers chiffres de carte d'autres clients ; l'entreprise a contacté les personnes concernées et s'est excusée sans donner de chiffre. La Commission japonaise de protection des données personnelles a ensuite indiqué qu'environ 110 000 comptes avaient pu être vus par d'autres utilisateurs."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:53.123Z",
+  "createdAt": "2026-12-09T21:52:53.123Z",
+  "updatedAt": "2026-12-09T21:52:53.123Z"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "INC-2015-00338",
+  "state": "published",
+  "source": {
+    "key": "id:2015-03-23-twitch",
+    "hash": "3f81ddda6b1820bc14caecee8de7fa864dd079e9baf3e4af2ae7daf4c121c9b7"
+  },
+  "disclosedOn": "2015-03-23",
+  "confirmedOn": "2015-03-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Twitch"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00802",
+      "name": "Twitch"
+    }
+  ],
+  "references": [
+    "https://blog.twitch.tv/en/2015/03/23/important-notice-about-your-twitch-account-aaa876745856"
+  ],
+  "texts": {
+    "en": {
+      "title": "Twitch: possible theft of account data, all passwords reset",
+      "summary": "Twitch said on 23 March 2015 that there may have been unauthorised access to some user account information. It expired all passwords and stream keys, disconnected accounts from Twitter and YouTube and told users to change reused passwords elsewhere; it did not say how the access occurred or how many accounts were affected."
+    },
+    "fr": {
+      "title": "Twitch : vol possible de données de comptes, mots de passe réinitialisés",
+      "summary": "Twitch a indiqué le 23 mars 2015 qu’un accès non autorisé à certaines informations de comptes utilisateurs avait pu avoir lieu. La plateforme a invalidé tous les mots de passe et clés de diffusion, déconnecté les comptes de Twitter et YouTube et invité à changer les mots de passe réutilisés ailleurs, sans préciser comment l’accès s’était produit ni combien de comptes étaient concernés."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:50.014Z",
+  "createdAt": "2026-12-09T21:52:50.014Z",
+  "updatedAt": "2026-12-09T21:52:50.014Z"
+}

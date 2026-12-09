@@ -1,0 +1,55 @@
+{
+  "id": "INC-2016-00508",
+  "state": "published",
+  "source": {
+    "key": "id:2016-04-21-nippon-television",
+    "hash": "011afbe19d12a38ced92a5a0ee51193d6f3762e43be6a6db8240d2cf9caceaa9"
+  },
+  "disclosedOn": "2016-04-21",
+  "occurredOn": "2016-04-20",
+  "confirmedOn": "2016-04-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 430000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Nippon Television Network"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49523",
+      "name": "Nippon Television Network"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2016/04/22/38400.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nippon Television: about 430,000 viewers’ data at risk after web hack",
+      "summary": "Nippon Television Network said on 21 April 2016 that its website had been accessed without authorisation around 13:00 on 20 April through a software vulnerability, an OS command injection, and that about 430,000 items of personal data (names, addresses, phone numbers, e-mail addresses) submitted through 15 programme forms for gifts, opinions and entries may have leaked."
+    },
+    "fr": {
+      "title": "Nippon Television : données d’environ 430 000 téléspectateurs menacées après un piratage",
+      "summary": "Nippon Television Network a annoncé le 21 avril 2016 que son site web avait subi un accès non autorisé vers 13 h le 20 avril via une vulnérabilité logicielle, une injection de commandes système, et qu’environ 430 000 données personnelles (noms, adresses, téléphones, e-mails) envoyées via 15 formulaires d’émissions (cadeaux, avis, inscriptions) avaient pu fuiter."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:51.145Z",
+  "createdAt": "2026-12-09T21:52:51.145Z",
+  "updatedAt": "2026-12-09T21:52:51.145Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2011-00040",
+  "state": "published",
+  "source": {
+    "key": "id:2011-02-05-nasdaq-omx",
+    "hash": "35aa5dcce967f81b84f030942208076af2313598c42cf7ede3ee7cd031464380"
+  },
+  "disclosedOn": "2011-02-05",
+  "confirmedOn": "2011-02-05",
+  "classification": {
+    "confidence": "confirmed",
+    "vector": "malware"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "victim": {
+    "name": "Nasdaq OMX"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49477",
+      "name": "Nasdaq OMX"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/directors-desk",
+      "name": "Directors Desk"
+    }
+  ],
+  "references": [
+    "https://spectrum.ieee.org/riskfactor/telecom/security/nasdaq-breach-allowed-hackers-to-spy-on-confidential-company-board-info"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nasdaq OMX: Directors Desk service compromised by malware",
+      "summary": "Nasdaq OMX disclosed in February 2011 that suspicious files found during a security scan in October 2010 had compromised Directors Desk, its web service for company boards to share confidential documents; it said its trading platforms were not affected and that, as far as it could tell, no Directors Desk information was taken. Reuters reported in October 2011 that the intruders had installed malware letting them watch activity on the service; the FBI and NSA investigated."
+    },
+    "fr": {
+      "title": "Nasdaq OMX : le service Directors Desk compromis par un logiciel malveillant",
+      "summary": "Nasdaq OMX a révélé en février 2011 que des fichiers suspects découverts lors d’un contrôle de sécurité en octobre 2010 avaient compromis Directors Desk, son service web permettant aux conseils d’administration de partager des documents confidentiels ; elle a affirmé que ses plateformes de négociation n’étaient pas touchées et qu’à sa connaissance aucune information de Directors Desk n’avait été prise. Reuters a rapporté en octobre 2011 que les intrus avaient installé un logiciel espion sur le service ; le FBI et la NSA ont enquêté."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:46.451Z",
+  "createdAt": "2026-12-09T21:52:46.451Z",
+  "updatedAt": "2026-12-09T21:52:46.451Z"
+}

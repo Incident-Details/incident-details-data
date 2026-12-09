@@ -1,0 +1,74 @@
+{
+  "id": "INC-2019-00693",
+  "state": "published",
+  "source": {
+    "key": "id:2019-06-03-quest-diagnostics",
+    "hash": "fec721f4094d49a16f76404e37209e697c938b38ff8549f4557ccbf8db752dde"
+  },
+  "eventKey": "chain:reg-or-doj-8cb4b92ba2650047",
+  "disclosedOn": "2019-06-03",
+  "occurredOn": "2018-08-01",
+  "confirmedOn": "2019-06-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 11900000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Quest Diagnostics"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49542",
+      "name": "Quest Diagnostics"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03834",
+      "name": "American Medical Collection Agency"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-16572",
+      "name": "Optum360"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2019-00096",
+      "source": "https://newsroom.questdiagnostics.com/AMCADataSecurityIncident",
+      "createdAt": "2026-12-09T21:52:52.970Z"
+    }
+  ],
+  "references": [
+    "https://newsroom.questdiagnostics.com/AMCADataSecurityIncident"
+  ],
+  "texts": {
+    "en": {
+      "title": "Quest Diagnostics: 11.9 million patients’ data exposed at collector AMCA",
+      "summary": "Quest Diagnostics said on 3 June 2019 that its billing collections vendor American Medical Collection Agency (AMCA), used by its contractor Optum360, had told it on 14 May of unauthorised activity on AMCA’s web payment page, and on 31 May that about 11.9 million Quest patients were on the affected system. The data was believed to include personal information, financial data, Social Security numbers and medical information, but not laboratory results."
+    },
+    "fr": {
+      "title": "Quest Diagnostics : données de 11,9 millions de patients exposées chez le recouvreur AMCA",
+      "summary": "Quest Diagnostics a annoncé le 3 juin 2019 que son prestataire de recouvrement American Medical Collection Agency (AMCA), utilisé par son sous-traitant Optum360, l’avait averti le 14 mai d’une activité non autorisée sur sa page de paiement en ligne, puis le 31 mai qu’environ 11,9 millions de patients de Quest figuraient dans le système touché. Les données comprendraient informations personnelles, données financières, numéros de sécurité sociale et informations médicales, mais pas de résultats d’analyses."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:52.966Z",
+  "createdAt": "2026-12-09T21:52:52.967Z",
+  "updatedAt": "2026-12-09T21:52:52.967Z"
+}

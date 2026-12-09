@@ -1,0 +1,52 @@
+{
+  "id": "INC-2022-05005",
+  "state": "published",
+  "source": {
+    "key": "id:2022-05-06-ikea-canada",
+    "hash": "8c144d3d856918da3b146440e4a9421f5eee748600cda2b427b5f3da87d29909"
+  },
+  "disclosedOn": "2022-05-06",
+  "confirmedOn": "2022-05-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "figures": {
+    "peopleAffected": 95000
+  },
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "IKEA Canada"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49563",
+      "name": "IKEA Canada"
+    }
+  ],
+  "references": [
+    "https://www.ctvnews.ca/toronto/article/ikea-canada-confirms-data-breach-involving-personal-information-of-approximately-95000-customers/"
+  ],
+  "texts": {
+    "en": {
+      "title": "IKEA Canada confirms breach of about 95,000 customers' data",
+      "summary": "IKEA Canada confirmed in May 2022 a data breach involving the personal information of approximately 95,000 customers, CTV News reported on 6 May 2022. The page read gives no further detail on how the data was exposed or which fields were involved."
+    },
+    "fr": {
+      "title": "IKEA Canada confirme une fuite touchant environ 95 000 clients",
+      "summary": "IKEA Canada a confirmé en mai 2022 une violation de données portant sur les informations personnelles d'environ 95 000 clients, a rapporté CTV News le 6 mai 2022. La page consultée ne précise ni la manière dont les données ont été exposées ni les champs concernés."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:54.542Z",
+  "createdAt": "2026-12-09T21:52:54.542Z",
+  "updatedAt": "2026-12-09T21:52:54.542Z"
+}

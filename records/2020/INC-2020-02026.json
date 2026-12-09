@@ -1,0 +1,47 @@
+{
+  "id": "INC-2020-02026",
+  "state": "published",
+  "source": {
+    "key": "id:2020-08-19-social-data",
+    "hash": "a8d628cb05910d14ca5b95364f96be921b61f8473c04f76f84718fa158d4dd7f"
+  },
+  "disclosedOn": "2020-08-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Social Data"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49552",
+      "name": "Social Data"
+    }
+  ],
+  "references": [
+    "https://comparitech.com/blog/information-security/social-data-leak"
+  ],
+  "texts": {
+    "en": {
+      "title": "Social Data: open database of 235 million social profiles",
+      "summary": "Comparitech reported in August 2020 that its researcher found, on 1 August, three unprotected copies of a database of scraped Instagram, TikTok and YouTube profiles (about 235 million in all, including about 42 million TikTok and about 4 million YouTube profiles), traced to the Hong Kong influencer-data seller Social Data. Records held names, profile details and follower statistics, and about one in five a phone number or email. Social Data's CTO acknowledged the exposure and took the servers down about three hours after notice, while the company argued the data was public."
+    },
+    "fr": {
+      "title": "Social Data : base ouverte de 235 millions de profils sociaux",
+      "summary": "Comparitech a rapporté en août 2020 que son chercheur avait trouvé, le 1er août, trois copies non protégées d’une base de profils Instagram, TikTok et YouTube aspirés (environ 235 millions au total, dont environ 42 millions TikTok et 4 millions YouTube), rattachée au vendeur hongkongais de données d’influenceurs Social Data. Les fiches contenaient noms, détails de profil et statistiques d’abonnés, et environ une sur cinq un téléphone ou un e-mail. Le directeur technique de Social Data a reconnu l’exposition et coupé les serveurs environ trois heures après l’alerte, l’entreprise soutenant que les données étaient publiques."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:53.832Z",
+  "createdAt": "2026-12-09T21:52:53.833Z",
+  "updatedAt": "2026-12-09T21:52:53.833Z"
+}

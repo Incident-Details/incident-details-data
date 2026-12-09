@@ -1,0 +1,51 @@
+{
+  "id": "INC-2020-02030",
+  "state": "published",
+  "source": {
+    "key": "id:2020-12-22-now-pensions",
+    "hash": "f76fa6d5549544fc46f8159b6edb56b10778777fa5988b8be9850f39a237190d"
+  },
+  "disclosedOn": "2020-12-22",
+  "occurredOn": "2020-12-11",
+  "confirmedOn": "2020-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "NOW: Pensions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49556",
+      "name": "NOW: Pensions"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2020/12/22/data_breach_now_pensions"
+  ],
+  "texts": {
+    "en": {
+      "title": "NOW: Pensions: service partner posted members’ data on a public forum",
+      "summary": "NOW: Pensions told members in December 2020 that one of its service partners had posted some members’ personal data, including names, e-mail addresses, dates of birth and National Insurance numbers, on a public software forum between 11 and 14 December 2020, where a small number of unknown parties copied it. It said fewer than 2% of its members were affected, informed the ICO and The Pensions Regulator and offered a year of identity monitoring."
+    },
+    "fr": {
+      "title": "NOW: Pensions : un prestataire a publié des données d’adhérents sur un forum public",
+      "summary": "NOW: Pensions a informé ses adhérents en décembre 2020 qu’un de ses prestataires avait publié des données personnelles, dont noms, e-mails, dates de naissance et numéros d’assurance nationale, sur un forum logiciel public entre le 11 et le 14 décembre 2020, où quelques inconnus les ont copiées. Moins de 2 % de ses adhérents seraient concernés ; l’ICO et le Pensions Regulator ont été informés et un an de surveillance d’identité a été proposé."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:54.086Z",
+  "createdAt": "2026-12-09T21:52:54.086Z",
+  "updatedAt": "2026-12-09T21:52:54.086Z"
+}

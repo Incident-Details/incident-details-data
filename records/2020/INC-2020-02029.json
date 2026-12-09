@@ -1,0 +1,54 @@
+{
+  "id": "INC-2020-02029",
+  "state": "published",
+  "source": {
+    "key": "id:2020-12-07-paypay",
+    "hash": "80aaee0279773b4c399450aacb490bf56eaa32e5fcdc523e2f02181aeb8c7a2e"
+  },
+  "disclosedOn": "2020-12-07",
+  "confirmedOn": "2020-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 2101
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "PayPay"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49555",
+      "name": "PayPay"
+    }
+  ],
+  "references": [
+    "https://paypay.ne.jp/notice-merchant/20210507/01/"
+  ],
+  "texts": {
+    "en": {
+      "title": "PayPay: merchant data server left open by a permission error",
+      "summary": "PayPay said in December 2020 that up to 20,076,016 records about its merchants might have been affected after one access from Brazil was found on a server whose access permissions were misconfigured. In May 2021 it corrected the figure to 2,101 records, confirmed the single access from Brazil and said a detailed review found no access by unauthorised outside parties; it tightened its change-management process."
+    },
+    "fr": {
+      "title": "PayPay : serveur de données marchands laissé ouvert par une erreur de droits",
+      "summary": "PayPay a annoncé en décembre 2020 que jusqu’à 20 076 016 enregistrements relatifs à ses commerçants avaient pu être touchés après la découverte d’un accès depuis le Brésil sur un serveur aux droits d’accès mal configurés. En mai 2021, l’entreprise a ramené ce chiffre à 2 101 enregistrements, confirmé l’accès unique depuis le Brésil et indiqué qu’un examen détaillé n’avait trouvé aucun accès de tiers non autorisés ; elle a renforcé sa gestion des changements."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:54.024Z",
+  "createdAt": "2026-12-09T21:52:54.024Z",
+  "updatedAt": "2026-12-09T21:52:54.024Z"
+}

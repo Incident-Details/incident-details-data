@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-13943",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-16-accesso-technology-group",
+    "hash": "5a93f38bba3a5f0e3be43595d552cb88a2313182b025629bff7e094debed6c85"
+  },
+  "eventKey": "chain:id-2026-11-16-accesso-technology-group",
+  "disclosedOn": "2026-11-16",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP",
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "downstreamOrgs": 2
+  },
+  "victim": {
+    "name": "accesso Technology Group"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-48951",
+      "name": "accesso Technology Group"
+    }
+  ],
+  "references": [
+    "https://www.legoland.jp/operation/news/news-release/news20261118/",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210047",
+    "https://scan.netsecurity.ne.jp/article/2026/11/30/56927.html",
+    "https://www.ajbell.co.uk/news/articles/accesso-technology-reports-it-security-incident-trading-line"
+  ],
+  "texts": {
+    "en": {
+      "title": "accesso: ticketing platform flaw exposes theme-park customers' data",
+      "summary": "accesso Technology Group, a UK provider of ticketing and pass-sales software for attractions, told its clients in mid-November 2026 that a third party had exploited a vulnerability in its platform; LEGOLAND Korea, notified on 14 November, went public on 16 November, and LEGOLAND Japan, notified on 15 November, said on 18 November that about 150,000 of its annual-pass buyers may be affected (name, date of birth, address, email, phone, pass barcode; no card or bank data). According to those notices, accesso removed the vulnerable connection point, applied a patch and called in outside specialists, yet on 3 December it told LEGOLAND Korea that customer data had been reached again through the ticketing system on 22 November. accesso had separately announced in August 2026 a contained intrusion into a limited part of its systems."
+    },
+    "fr": {
+      "title": "accesso : une faille de billetterie expose des clients de parcs",
+      "summary": "accesso Technology Group, éditeur britannique de logiciels de billetterie et de vente de passes pour les sites de loisirs, a informé ses clients mi-novembre 2026 qu’un tiers avait exploité une vulnérabilité de sa plateforme ; LEGOLAND Korea, prévenu le 14 novembre, l’a rendu public le 16, et LEGOLAND Japan, prévenu le 15, a indiqué le 18 novembre qu’environ 150 000 acheteurs de son pass annuel pourraient être concernés (nom, date de naissance, adresse, e-mail, téléphone, code-barres du pass ; ni carte ni coordonnées bancaires). Selon ces avis, accesso a supprimé le point de connexion vulnérable, appliqué un correctif et fait appel à des spécialistes externes, mais le 3 décembre il a signalé à LEGOLAND Korea un nouvel accès aux données clients par la billetterie, survenu le 22 novembre. accesso avait par ailleurs annoncé en août 2026 une intrusion maîtrisée dans une partie limitée de ses systèmes."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:56.396Z",
+  "createdAt": "2026-12-09T21:52:56.396Z",
+  "updatedAt": "2026-12-09T21:53:13.880Z"
+}

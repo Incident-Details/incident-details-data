@@ -1,0 +1,56 @@
+{
+  "id": "INC-2007-00008",
+  "state": "published",
+  "source": {
+    "key": "id:2007-09-28-gap",
+    "hash": "b4d7863148da67797630fe144853443381d7daf32cc8ff86f239b2d479d58479"
+  },
+  "disclosedOn": "2007-09-28",
+  "occurredOn": "2007-09-17",
+  "confirmedOn": "2007-09-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "physical"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 800000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Gap"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49451",
+      "name": "Gap"
+    }
+  ],
+  "references": [
+    "https://www.gapinc.com/en-us/articles/2007/09/laptop-computer-stolen-from-vendor-that-manages-jo",
+    "https://www.law.berkeley.edu/archive/files/SLTPPC/Ruiz_Amended_Complaint.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Gap: laptop stolen from a vendor held data on 800,000 job applicants",
+      "summary": "Gap Inc. announced on 28 September 2007 that a laptop stolen from the offices of a vendor managing its job applicant data held unencrypted personal information, including Social Security numbers, of about 800,000 people who applied for store jobs between July 2006 and June 2007. Gap did not name the vendor; a class-action complaint filed in 2009 alleges it was Vangent and that two laptops were stolen from its Chicago facility on 17 September 2007. Gap said the lack of encryption breached its agreement with the vendor, offered credit monitoring and said it had no sign the data had been accessed or misused."
+    },
+    "fr": {
+      "title": "Gap : un portable volé chez un prestataire contenait les données de 800 000 candidats",
+      "summary": "Gap Inc. a annoncé le 28 septembre 2007 qu'un ordinateur portable volé dans les locaux d'un prestataire gérant ses données de candidatures contenait, sans chiffrement, les données personnelles, dont les numéros de sécurité sociale, d'environ 800 000 personnes ayant postulé à des emplois en magasin entre juillet 2006 et juin 2007. Gap n'a pas nommé le prestataire ; une plainte collective déposée en 2009 affirme qu'il s'agissait de Vangent et que deux portables ont été volés dans ses locaux de Chicago le 17 septembre 2007. Gap a jugé l'absence de chiffrement contraire à son contrat, offert une surveillance de crédit et dit n'avoir aucun signe d'accès ou d'usage des données."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:44.086Z",
+  "createdAt": "2026-12-09T21:52:44.086Z",
+  "updatedAt": "2026-12-09T21:52:44.086Z"
+}

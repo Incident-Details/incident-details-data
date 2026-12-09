@@ -1,0 +1,53 @@
+{
+  "id": "INC-2013-00195",
+  "state": "published",
+  "source": {
+    "key": "id:2013-02-01-twitter",
+    "hash": "a7ffb09787c689ce4d930d132b3e816c5248894bc439bd30971647bef2f3a882"
+  },
+  "disclosedOn": "2013-02-01",
+  "confirmedOn": "2013-02-01",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 250000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Twitter"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00711",
+      "name": "Twitter"
+    }
+  ],
+  "references": [
+    "https://www.pcworld.com/article/456699/twitter-hacked-250000-users-must-reset-their-passwords.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Twitter: attack exposed data of 250,000 users",
+      "summary": "Twitter said on 1 February 2013 that it had detected unusual access patterns and shut down a live attack, but that attackers may have obtained usernames, email addresses, session tokens and salted, encrypted passwords of about 250,000 users. It reset those passwords, revoked the sessions, emailed the users and said it was working with federal law enforcement."
+    },
+    "fr": {
+      "title": "Twitter : une attaque expose les données de 250 000 utilisateurs",
+      "summary": "Twitter a indiqué le 1er février 2013 avoir repéré des accès inhabituels et stoppé une attaque en cours, mais que les attaquants avaient pu obtenir noms d’utilisateur, adresses e-mail, jetons de session et mots de passe salés et chiffrés d’environ 250 000 utilisateurs. Le réseau a réinitialisé ces mots de passe, révoqué les sessions, prévenu les utilisateurs par e-mail et dit travailler avec les autorités fédérales."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:48.830Z",
+  "createdAt": "2026-12-09T21:52:48.830Z",
+  "updatedAt": "2026-12-09T21:53:30.220Z"
+}

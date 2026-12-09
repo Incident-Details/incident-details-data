@@ -1,0 +1,52 @@
+{
+  "id": "INC-2011-00054",
+  "state": "published",
+  "source": {
+    "key": "id:2011-09-30-betfair",
+    "hash": "dc860b24849c43b2974cc6207eafdc2294146cd8edd7e59de9f06c1de40f14f3"
+  },
+  "disclosedOn": "2011-09-30",
+  "confirmedOn": "2011-09-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "motive": "financial"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "GB",
+    "MT"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Betfair"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49492",
+      "name": "Betfair"
+    }
+  ],
+  "references": [
+    "https://www.rte.ie/news/business/2011/0930/306797-betfair-business"
+  ],
+  "texts": {
+    "en": {
+      "title": "Betfair: 2010 theft of customer data revealed 18 months later",
+      "summary": "Betfair admitted on 30 September 2011, after a press report, that attackers it believed to be criminals based in Cambodia had breached its systems in March 2010, affecting nine servers in the UK and two in Malta, and taken data including more than 3.1 million account names with encrypted security questions, 2.9 million usernames and nearly 90,000 usernames with bank account details. The attack came to light when a Malta server crashed; Betfair said it told police but not customers because the data was unusable for fraud and had been recovered."
+    },
+    "fr": {
+      "title": "Betfair : vol de données clients de 2010 révélé 18 mois plus tard",
+      "summary": "Betfair a reconnu le 30 septembre 2011, après un article de presse, que des attaquants qu'il pensait être des criminels basés au Cambodge avaient pénétré ses systèmes en mars 2010, touchant neuf serveurs au Royaume-Uni et deux à Malte, et pris plus de 3,1 millions de noms de compte avec questions de sécurité chiffrées, 2,9 millions d'identifiants et près de 90 000 identifiants avec coordonnées bancaires. L'attaque a été découverte lors d'une panne de serveur à Malte ; Betfair dit avoir prévenu la police mais pas les clients, jugeant les données inutilisables pour la fraude et récupérées."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:47.843Z",
+  "createdAt": "2026-12-09T21:52:47.844Z",
+  "updatedAt": "2026-12-09T21:52:47.844Z"
+}

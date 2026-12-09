@@ -5,6 +5,7 @@
     "key": "id:2026-11-16-legoland-korea",
     "hash": "76daa16c647da5f5316c75a232c7f66c3ec832dc8ab21f71b6c90f22ebdecb79"
   },
+  "eventKey": "chain:id-2026-11-16-accesso-technology-group",
   "disclosedOn": "2026-11-16",
   "confirmedOn": "2026-11-16",
   "classification": {
@@ -37,7 +38,15 @@
     {
       "role": "third-party",
       "ref": "ORG-48951",
-      "name": "accesso Technology Group"
+      "name": "accesso Technology Group",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13943",
+      "createdAt": "2026-12-09T21:53:13.510Z"
     }
   ],
   "references": [

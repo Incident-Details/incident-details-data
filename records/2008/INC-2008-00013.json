@@ -1,0 +1,58 @@
+{
+  "id": "INC-2008-00013",
+  "state": "published",
+  "source": {
+    "key": "id:2008-12-03-checkfree",
+    "hash": "b8be075726569fa6f941e66d73134aa44a22e6d5ea4d8527d06aa339cf93ee6a"
+  },
+  "disclosedOn": "2008-12-03",
+  "occurredOn": "2008-12-02",
+  "confirmedOn": "2008-12-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "CheckFree"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49464",
+      "name": "CheckFree"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49465",
+      "name": "Network Solutions"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.com/article/1569087/checkfree-warns-5-million-customers-after-hack.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "CheckFree: domains hijacked to push password-stealing malware",
+      "summary": "On 2 December 2008, from 12:35 to 10:10, criminals who had logged into CheckFree's account at its domain registrar changed its DNS settings and sent visitors to a Ukrainian server that tried to install password-stealing malware. CheckFree, owned by Fiserv, and some client banks notified more than 5 million users; Fiserv estimated about 160,000 people were exposed to the attack site and believed very few were actually affected."
+    },
+    "fr": {
+      "title": "CheckFree : domaines détournés pour diffuser un voleur de mots de passe",
+      "summary": "Le 2 décembre 2008, de 0 h 35 à 10 h 10, des criminels connectés au compte de CheckFree chez son bureau d'enregistrement ont modifié ses DNS et redirigé les visiteurs vers un serveur ukrainien tentant d'installer un logiciel volant les mots de passe. CheckFree, filiale de Fiserv, et certaines banques clientes ont prévenu plus de 5 millions d'utilisateurs ; Fiserv estimait qu'environ 160 000 personnes avaient été exposées au site malveillant et que très peu avaient réellement été touchées."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:45.354Z",
+  "createdAt": "2026-12-09T21:52:45.354Z",
+  "updatedAt": "2026-12-09T21:52:45.354Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2005-00004",
+  "state": "published",
+  "source": {
+    "key": "id:2005-04-19-ameritrade",
+    "hash": "abb0025ae89ecbada44697a3c4cc0eeefe3f8373b55a27c595989fd17f7aad1f"
+  },
+  "disclosedOn": "2005-04-19",
+  "confirmedOn": "2005-04-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 200000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Ameritrade"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49432",
+      "name": "Ameritrade"
+    }
+  ],
+  "references": [
+    "https://www.nbcnews.com/news/amp/wbna7561268"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ameritrade: backup tape with client data lost in shipping",
+      "summary": "Ameritrade told 200,000 current and former customers in April 2005 that a backup tape holding their information had gone missing; four tapes were in a box damaged while being shipped between two facilities, and three were recovered. The data, covering 2000 to 2003, could include account numbers, names and possibly Social Security numbers; it was compressed but not encrypted. The company found the loss in February and said it saw no sign of foul play or misuse."
+    },
+    "fr": {
+      "title": "Ameritrade : bande de sauvegarde perdue lors d'un transport",
+      "summary": "Ameritrade a informé en avril 2005 200 000 clients actuels et anciens qu'une bande de sauvegarde contenant leurs données avait disparu ; quatre bandes se trouvaient dans un carton endommagé pendant un transport entre deux sites, et trois ont été retrouvées. Les données, couvrant 2000 à 2003, pouvaient inclure numéros de compte, noms et parfois numéros de sécurité sociale ; elles étaient compressées mais non chiffrées. L'entreprise a constaté la perte en février et dit n'avoir vu aucun signe de malveillance ni d'usage frauduleux."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:42.251Z",
+  "createdAt": "2026-12-09T21:52:42.252Z",
+  "updatedAt": "2026-12-09T21:52:42.252Z"
+}

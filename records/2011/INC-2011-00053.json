@@ -1,0 +1,51 @@
+{
+  "id": "INC-2011-00053",
+  "state": "published",
+  "source": {
+    "key": "id:2011-07-07-washington-post",
+    "hash": "1197b53bce3025a239b336bddc54f854507cbe2224f263912bb671d7c6f8c197"
+  },
+  "disclosedOn": "2011-07-07",
+  "confirmedOn": "2011-07-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "The Washington Post"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-14393",
+      "name": "The Washington Post"
+    }
+  ],
+  "references": [
+    "https://phys.org/news/2011-07-washington-website-jobs-section-hacked.html",
+    "http://www.poynter.org/reporting-editing/2011/washington-post-jobs-website-hacked/"
+  ],
+  "texts": {
+    "en": {
+      "title": "The Washington Post: jobs site hack took 1.3 million user IDs",
+      "summary": "The Washington Post told users on 7 July 2011 that an intruder had accessed its Jobs website the week before and obtained the user IDs and email addresses used on it, nearly 1.3 million according to press reports. The Post said passwords, résumés and other personal information were not affected, that it had shut the attack down and was working with law enforcement, and warned of spam."
+    },
+    "fr": {
+      "title": "The Washington Post : piratage du site d’emploi, 1,3 million d’identifiants",
+      "summary": "Le Washington Post a informé ses utilisateurs le 7 juillet 2011 qu’un intrus avait accédé la semaine précédente à son site d’offres d’emploi et obtenu les identifiants et adresses e-mail qui y étaient utilisés, près de 1,3 million selon la presse. Le journal a précisé que mots de passe, CV et autres données personnelles n’étaient pas touchés, qu’il avait stoppé l’attaque et saisi les autorités, et a mis en garde contre le spam."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:47.777Z",
+  "createdAt": "2026-12-09T21:52:47.778Z",
+  "updatedAt": "2026-12-09T21:52:47.778Z"
+}

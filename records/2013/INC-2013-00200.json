@@ -1,0 +1,53 @@
+{
+  "id": "INC-2013-00200",
+  "state": "published",
+  "source": {
+    "key": "id:2013-06-21-facebook",
+    "hash": "794671fe5a32fd07872238a45ab2720e1d67b5f1399f91318389059dca7dee7f"
+  },
+  "disclosedOn": "2013-06-21",
+  "confirmedOn": "2013-06-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 6000000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Facebook"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00424",
+      "name": "Facebook"
+    }
+  ],
+  "references": [
+    "https://techcrunch.com/2013/06/21/facebook-security-bug-exposed-personal-account-information-emails-and-phone-numbers-six-million-accounts-affected"
+  ],
+  "texts": {
+    "en": {
+      "title": "Facebook bug exposed contact details of 6 million users",
+      "summary": "Facebook said on 21 June 2013 that a bug in its Download Your Information tool, live since 2012, had caused contact data used for friend recommendations to be included in other users' downloads, sharing email addresses or phone numbers of about 6 million accounts. It said each exposed item was in almost all cases included in only one or two downloads, that the bug had not been exploited maliciously and was fixed within 24 hours of being reported, and that it was notifying affected users."
+    },
+    "fr": {
+      "title": "Facebook : un bug a exposé les coordonnées de 6 millions d'utilisateurs",
+      "summary": "Facebook a indiqué le 21 juin 2013 qu'un bug de son outil de téléchargement des données, actif depuis 2012, avait fait figurer dans les archives d'autres utilisateurs des coordonnées servant aux suggestions d'amis, partageant les adresses e-mail ou numéros de téléphone d'environ 6 millions de comptes. Selon Facebook, chaque donnée exposée n'apparaissait presque toujours que dans un ou deux téléchargements, le bug n'avait pas été exploité de façon malveillante et avait été corrigé moins de 24 heures après son signalement ; les utilisateurs concernés étaient prévenus."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:49.211Z",
+  "createdAt": "2026-12-09T21:52:49.212Z",
+  "updatedAt": "2026-12-09T21:52:49.212Z"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "INC-2011-00043",
+  "state": "published",
+  "source": {
+    "key": "id:2011-03-31-eisenhower-medical-center",
+    "hash": "7681421594a153f5da734ca85ef8d8c8e31861f6e81cdb5a4640b7c51fb95eaa"
+  },
+  "disclosedOn": "2011-03-31",
+  "occurredOn": "2011-03-11",
+  "confirmedOn": "2011-03-31",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "physical"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 514330
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Eisenhower Medical Center"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49481",
+      "name": "Eisenhower Medical Center"
+    }
+  ],
+  "references": [
+    "https://californiahealthline.org/morning-breakout/hospital-computer-stolen-from-eisenhower-facility"
+  ],
+  "texts": {
+    "en": {
+      "title": "Eisenhower Medical Center: stolen computer held 514,330 patients' data",
+      "summary": "Eisenhower Medical Center in Rancho Mirage, California, announced that a computer stolen from the hospital on 11 March 2011 held information on 514,330 patients: names, dates of birth and partial Social Security numbers. The hospital said the computer did not contain information on medical conditions or treatment."
+    },
+    "fr": {
+      "title": "Eisenhower Medical Center : un ordinateur volé contenait 514 330 patients",
+      "summary": "L'Eisenhower Medical Center de Rancho Mirage (Californie) a annoncé qu'un ordinateur volé à l'hôpital le 11 mars 2011 contenait des informations sur 514 330 patients : noms, dates de naissance et numéros de sécurité sociale partiels. L'hôpital a précisé que l'ordinateur ne contenait aucune information sur les pathologies ou les traitements."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:46.775Z",
+  "createdAt": "2026-12-09T21:52:46.775Z",
+  "updatedAt": "2026-12-09T21:52:46.775Z"
+}

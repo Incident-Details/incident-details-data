@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-13954",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-03-tops-telecommunications",
+    "hash": "71863d3048421a28a728e8858943443b8143837c4e02863ad957edb8b7a5bdde"
+  },
+  "disclosedOn": "2026-12-03",
+  "confirmedOn": "2026-12-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "zero-day",
+    "causes": [
+      "ICE-202"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "TOPS Telecommunications"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49603",
+      "name": "TOPS Telecommunications"
+    }
+  ],
+  "references": [
+    "https://infonews.ca/news/8000436/kelowna-based-telecom-restoring-phone-service-after-ai-attack/",
+    "https://www.telecomstechnews.com/news/ai-driven-cyberattacks-telecom-network-security/"
+  ],
+  "texts": {
+    "en": {
+      "title": "TOPS Telecommunications: intrusion cuts business phone service in B.C.",
+      "summary": "TOPS Telecommunications, a Kelowna-based provider of internet-based phone services, said an intrusion over the last weekend of November 2026 disrupted phone systems for many business customers in British Columbia's Thompson-Okanagan region. Vice-president Brad Fair said its monitoring caught the attack while under way, that it exploited a previously undisclosed vulnerability in a third-party vendor's phone system software, and that the company took affected systems offline; he described it as AI-driven, with thousands of intrusion attempts within seconds. Core services were restored in stages by 3 December, the company found no evidence that sensitive internal data was stolen, and the vendor was preparing a permanent fix."
+    },
+    "fr": {
+      "title": "TOPS Telecommunications : une intrusion coupe la téléphonie d’entreprises",
+      "summary": "TOPS Telecommunications, fournisseur de téléphonie par internet basé à Kelowna, a indiqué qu’une intrusion survenue le dernier week-end de novembre 2026 avait perturbé les systèmes téléphoniques de nombreuses entreprises clientes de la région Thompson-Okanagan, en Colombie-Britannique. Son vice-président Brad Fair a déclaré que la surveillance avait détecté l’attaque en cours, qu’elle exploitait une vulnérabilité jusque-là inconnue d’un logiciel de téléphonie d’un fournisseur tiers et que l’entreprise avait mis hors ligne les systèmes touchés ; il la décrit comme pilotée par l’IA, avec des milliers de tentatives d’intrusion en quelques secondes. Les services essentiels ont été rétablis par étapes au 3 décembre, aucune preuve de vol de données internes sensibles n’a été trouvée et le fournisseur préparait un correctif définitif."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:57.651Z",
+  "createdAt": "2026-12-09T21:52:57.651Z",
+  "updatedAt": "2026-12-09T21:52:57.651Z"
+}

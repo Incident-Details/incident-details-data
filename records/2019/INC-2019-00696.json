@@ -1,0 +1,51 @@
+{
+  "id": "INC-2019-00696",
+  "state": "published",
+  "source": {
+    "key": "id:2019-10-25-adobe",
+    "hash": "0e98a1ee0022ad769b1acb4b2149eaeda6a635e27d42d148dc5f7c788a89aa8c"
+  },
+  "disclosedOn": "2019-10-25",
+  "confirmedOn": "2019-10-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "information"
+  ],
+  "figures": {
+    "recordsAffected": 7500000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Adobe"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03065",
+      "name": "Adobe"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2019/10/25/adobe_user_data_exposed"
+  ],
+  "texts": {
+    "en": {
+      "title": "Adobe: Creative Cloud user database left open online",
+      "summary": "On 25 October 2019 The Register reported that researcher Bob Diachenko had found an unprotected database holding records on about 7.5 million Adobe Creative Cloud customers and reported it to Adobe, which took it offline. The records held email addresses, account creation dates, products used, subscription and payment status, member IDs, country and whether the user was an Adobe employee; no passwords or card details. Adobe said it was reviewing its development processes; the researcher thought the database had been open for about a week."
+    },
+    "fr": {
+      "title": "Adobe : base d'utilisateurs Creative Cloud laissée ouverte",
+      "summary": "Le 25 octobre 2019, The Register a rapporté que le chercheur Bob Diachenko avait trouvé une base de données non protégée contenant des fiches d'environ 7,5 millions de clients d'Adobe Creative Cloud et l'avait signalée à Adobe, qui l'a mise hors ligne. Elle contenait adresses e-mail, dates de création de compte, produits utilisés, statut d'abonnement et de paiement, identifiants de membre, pays et indication d'employé Adobe ; ni mots de passe ni données de carte. Adobe dit revoir ses processus de développement ; le chercheur estime que la base est restée ouverte environ une semaine."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:53.247Z",
+  "createdAt": "2026-12-09T21:52:53.247Z",
+  "updatedAt": "2026-12-09T21:52:53.247Z"
+}

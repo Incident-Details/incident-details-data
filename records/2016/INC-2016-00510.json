@@ -1,0 +1,54 @@
+{
+  "id": "INC-2016-00510",
+  "state": "published",
+  "source": {
+    "key": "id:2016-10-28-australian-red-cross-blood-service",
+    "hash": "e4fb96c15328ed38012e22a3a76ee270f720513931bd55263fb7bf320a2f4f62"
+  },
+  "disclosedOn": "2016-10-28",
+  "confirmedOn": "2016-10-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "figures": {
+    "peopleAffected": 550000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Australian Red Cross Blood Service"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49525",
+      "name": "Australian Red Cross Blood Service"
+    }
+  ],
+  "references": [
+    "https://www.lifeblood.com.au/news-and-stories/media-centre/media-releases/blood-service-apologises-donor-data-leak"
+  ],
+  "texts": {
+    "en": {
+      "title": "Australian Red Cross Blood Service: donor file left in insecure place",
+      "summary": "The Australian Red Cross Blood Service apologised on 28 October 2016 after learning on 26 October that a back-up of an online enquiry database had been placed in an insecure environment by the third party that develops and maintains its website, and accessed by an unauthorised person. It held registration details of 550,000 donors who applied between 2010 and 2016: names, addresses, dates of birth and some answers to the donor questionnaire. The service said its secure medical databases were not connected."
+    },
+    "fr": {
+      "title": "Croix-Rouge australienne (don du sang) : fichier de donneurs mal protégé",
+      "summary": "Le service du sang de la Croix-Rouge australienne s'est excusé le 28 octobre 2016 après avoir appris le 26 octobre qu'une sauvegarde d'une base de demandes en ligne avait été placée dans un environnement non sécurisé par le prestataire qui développe et maintient son site, puis consultée par une personne non autorisée. Elle contenait l'inscription de 550 000 donneurs ayant postulé entre 2010 et 2016 : noms, adresses, dates de naissance et certaines réponses au questionnaire. Le service précise que ses bases médicales sécurisées n'y sont pas reliées."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:51.277Z",
+  "createdAt": "2026-12-09T21:52:51.277Z",
+  "updatedAt": "2026-12-09T21:52:51.277Z"
+}

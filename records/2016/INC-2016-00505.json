@@ -1,0 +1,52 @@
+{
+  "id": "INC-2016-00505",
+  "state": "published",
+  "source": {
+    "key": "id:2016-03-03-cox-communications",
+    "hash": "ee4a1ba1312d0a57d8f46a3343f518477918512a86980d105af69321dfc50b20"
+  },
+  "disclosedOn": "2016-03-03",
+  "claim": {
+    "claimedOn": "2016-03-03"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Cox Communications"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49520",
+      "name": "Cox Communications"
+    }
+  ],
+  "references": [
+    "https://www.vice.com/en/article/cox-investigates-as-employee-data-appears-for-sale-on-the-dark-web/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cox Communications employee data offered for sale on dark web market",
+      "summary": "Motherboard reported on 3 March 2016 that a seller on a dark web marketplace was offering what it described as personal details of 40,000 Cox Communications employees, including names, email addresses, phone numbers, office addresses, manager names and login dates. The 40,000 figure is the seller's claim; Motherboard obtained a 100-entry sample whose names appeared to match real staff, and saw no evidence of customer data. Cox said it was aware of the matter, had engaged a third-party forensic team and was working with law enforcement."
+    },
+    "fr": {
+      "title": "Cox Communications : données d'employés en vente sur le dark web",
+      "summary": "Motherboard a rapporté le 3 mars 2016 qu'un vendeur proposait sur une place de marché du dark web ce qu'il présentait comme les données personnelles de 40 000 employés de Cox Communications : noms, adresses e-mail, téléphones, adresses de bureaux, noms des managers et dates de connexion. Le chiffre de 40 000 est celui du vendeur ; Motherboard a obtenu un échantillon de 100 entrées dont les noms semblaient correspondre à de vrais salariés, sans trace de données clients. Cox a dit être au courant, avoir mandaté une équipe d'investigation externe et travailler avec les forces de l'ordre."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:50.886Z",
+  "createdAt": "2026-12-09T21:52:50.887Z",
+  "updatedAt": "2026-12-09T21:52:50.887Z"
+}

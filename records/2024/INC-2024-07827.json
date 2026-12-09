@@ -1,0 +1,53 @@
+{
+  "id": "INC-2024-07827",
+  "state": "published",
+  "source": {
+    "key": "id:2024-07-03-roll20",
+    "hash": "6f8fe7090e0087b98d94fcb20f7da67f09496f8c09bc9fb1aa165fd9cb8d2ce0"
+  },
+  "disclosedOn": "2024-07-03",
+  "occurredOn": "2024-06-29",
+  "confirmedOn": "2024-07-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Roll20"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00498",
+      "name": "Roll20"
+    }
+  ],
+  "references": [
+    "https://techcrunch.com/2024/07/03/roll20-an-online-tabletop-role-playing-game-platform-discloses-data-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "Roll20: intruder used admin account to view user data for an hour",
+      "summary": "Roll20, the online tabletop role-playing platform, told users on 3 July 2024 that on 29 June an unauthorised party had accessed an account on its administrative website for about an hour, during which all user accounts could be viewed and one was modified. Full names, e-mail addresses, last known IP addresses and, for users with stored payment methods, the last four card digits may have been seen; passwords and full card numbers were not. Roll20 did not say how many users were affected."
+    },
+    "fr": {
+      "title": "Roll20 : un intrus a consulté les données des utilisateurs via un compte administrateur",
+      "summary": "Roll20, plateforme de jeu de rôle sur table en ligne, a informé ses utilisateurs le 3 juillet 2024 qu’un tiers non autorisé avait accédé le 29 juin, pendant environ une heure, à un compte de son site d’administration, ce qui permettait de voir tous les comptes ; l’un d’eux a été modifié. Noms complets, e-mails, dernière adresse IP et, pour les moyens de paiement enregistrés, les quatre derniers chiffres de carte ont pu être vus ; ni mots de passe ni numéros complets. Roll20 n’a pas indiqué le nombre d’utilisateurs touchés."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:55.373Z",
+  "createdAt": "2026-12-09T21:52:55.373Z",
+  "updatedAt": "2026-12-09T21:52:55.373Z"
+}

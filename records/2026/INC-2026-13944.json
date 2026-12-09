@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-13944",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-20-forest-and-bird",
+    "hash": "2ed275ed925326536641d5297192d260f948cf700af2df4f091346ff1bf870f9"
+  },
+  "disclosedOn": "2026-11-20",
+  "confirmedOn": "2026-11-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "NZ"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Forest & Bird"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49586",
+      "name": "Forest & Bird"
+    }
+  ],
+  "references": [
+    "https://www.rnz.co.nz/news/crime-and-justice/2709843/forest-and-bird-supporters-details-stolen-by-hackers",
+    "https://www.rnz.co.nz/news/crime-and-justice/2717785/forest-and-bird-nzdf-cyber-attacks-likely-unrelated-expert-says"
+  ],
+  "texts": {
+    "en": {
+      "title": "Forest & Bird: hackers take supporters' details from its website",
+      "summary": "New Zealand conservation charity Forest & Bird told supporters on 20 November 2026 that it had been alerted to a hack two days earlier, and that a forensic search of its website had found hidden malicious files reading data. Chief executive Sam Rowland said names, phone numbers and email addresses were taken, and for a small subset possibly payment card details, dates of birth and addresses; the access was blocked and the files removed. Police, the National Cyber Security Centre and the Privacy Commissioner were notified; the number of supporters affected was not yet known."
+    },
+    "fr": {
+      "title": "Forest & Bird : des pirates dérobent les données de sympathisants",
+      "summary": "L’association néo-zélandaise de protection de la nature Forest & Bird a informé ses sympathisants le 20 novembre 2026 qu’elle avait été alertée d’un piratage deux jours plus tôt et qu’une recherche forensique sur son site web avait trouvé des fichiers malveillants cachés qui lisaient des données. Son directeur général Sam Rowland a indiqué que des noms, téléphones et adresses e-mail avaient été pris et, pour un petit nombre de personnes, peut-être des données de carte de paiement, dates de naissance et adresses ; l’accès a été bloqué et les fichiers supprimés. La police, le National Cyber Security Centre et le Commissaire à la vie privée ont été prévenus ; le nombre de sympathisants touchés n’était pas encore connu."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:56.459Z",
+  "createdAt": "2026-12-09T21:52:56.459Z",
+  "updatedAt": "2026-12-09T21:52:56.459Z"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "INC-2015-00341",
+  "state": "published",
+  "source": {
+    "key": "id:2015-06-15-lastpass",
+    "hash": "250ae4f6269ec15cb4ff2ff38a9b48e3cc0312c30b0206106434774437d31e8a"
+  },
+  "disclosedOn": "2015-06-15",
+  "confirmedOn": "2015-06-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "LastPass"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00883",
+      "name": "LastPass"
+    }
+  ],
+  "references": [
+    "https://blog.lastpass.com/posts/2015/06/lastpass-security-notice"
+  ],
+  "texts": {
+    "en": {
+      "title": "LastPass: e-mails, password reminders and hashes taken (2015)",
+      "summary": "LastPass said on 15 June 2015 that it had found and blocked suspicious activity on its network the previous Friday, and that account e-mail addresses, password reminders, per-user server salts and authentication hashes had been compromised. It found no evidence that encrypted vault data was taken or that accounts were accessed, asked users to update their master password when prompted and to change it wherever it was reused."
+    },
+    "fr": {
+      "title": "LastPass : e-mails, indices de mot de passe et empreintes dérobés (2015)",
+      "summary": "LastPass a annoncé le 15 juin 2015 avoir détecté et bloqué le vendredi précédent une activité suspecte sur son réseau, et que les adresses e-mail des comptes, les indices de mot de passe, les sels par utilisateur et les empreintes d’authentification avaient été compromis. L’entreprise n’a trouvé aucune trace de vol des coffres chiffrés ni d’accès aux comptes ; elle a demandé de mettre à jour le mot de passe maître à l’invite et de le changer partout où il était réutilisé."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:50.211Z",
+  "createdAt": "2026-12-09T21:52:50.211Z",
+  "updatedAt": "2026-12-09T21:52:50.211Z"
+}

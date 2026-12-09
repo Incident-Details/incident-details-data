@@ -1,0 +1,92 @@
+{
+  "id": "INC-2026-13946",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-24-planet-ic",
+    "hash": "3a0797ea4765e97dca566d1d4e8e43b2a554d77a5f5a35180bb05e7bfc7beec6"
+  },
+  "disclosedOn": "2026-11-24",
+  "occurredOn": "2026-11-21",
+  "confirmedOn": "2026-11-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional",
+    "downstreamOrgs": 8
+  },
+  "victim": {
+    "name": "Planet IC"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49588",
+      "name": "Planet IC"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49589",
+      "name": "WEMACOM"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49590",
+      "name": "Schwerin"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49591",
+      "name": "Waren"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49592",
+      "name": "Greifswald"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49593",
+      "name": "Amt Rostocker Heide"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49594",
+      "name": "Amt Crivitz"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49595",
+      "name": "Amt Züssow"
+    }
+  ],
+  "references": [
+    "https://www.planet-ic.de/",
+    "https://wirtschaft-mv.de/cyberangriff-auf-planet-ic-beeintraechtigt-kommunen-und-wemag/",
+    "https://www.it-daily.net/shortnews/hackerangriff-planet-ic",
+    "https://borncity.com/blog/2026/12/04/sicherheits-news-zum-4-12-2026/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Planet IC: intrusion at Schwerin data centre takes client sites offline",
+      "summary": "Planet IC, an IT and hosting provider in Schwerin, said on 24 November 2026 that intruders had reached servers in its data centre on the evening of 21 November; it took affected client websites and systems offline, called in forensic experts and the state criminal police, and informed the BSI and the Mecklenburg-Vorpommern data protection commissioner. The websites of Schwerin, Waren, Greifswald and several Ämter were not reliably reachable, and the energy group WEMAG lost its customer portals; the Rostock prosecutor's office opened an inquiry. By 6 December Planet IC said forensics had found unauthorised access to systems of individual customers but no proof that personal data left, while the data protection commissioner inspected its premises."
+    },
+    "fr": {
+      "title": "Planet IC : intrusion dans un datacenter de Schwerin, sites clients coupés",
+      "summary": "Planet IC, prestataire informatique et hébergeur de Schwerin, a indiqué le 24 novembre 2026 que des intrus avaient atteint des serveurs de son centre de données le soir du 21 novembre ; il a mis hors ligne les sites et systèmes clients touchés, fait appel à des experts en forensique et à la police criminelle du Land, et informé le BSI et le commissaire à la protection des données du Mecklembourg-Poméranie-Occidentale. Les sites de Schwerin, Waren, Greifswald et de plusieurs Ämter n’étaient plus accessibles de façon fiable, et le groupe énergétique WEMAG a perdu ses portails clients ; le parquet de Rostock a ouvert une enquête. Au 6 décembre, Planet IC disait que l’analyse avait établi des accès non autorisés à des systèmes de certains clients, sans preuve de sortie de données personnelles, tandis que le commissaire à la protection des données inspectait ses locaux."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:56.994Z",
+  "createdAt": "2026-12-09T21:52:56.994Z",
+  "updatedAt": "2026-12-09T21:52:56.994Z"
+}

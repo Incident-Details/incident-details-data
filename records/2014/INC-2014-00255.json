@@ -1,0 +1,56 @@
+{
+  "id": "INC-2014-00255",
+  "state": "published",
+  "source": {
+    "key": "id:2014-10-24-terracom",
+    "hash": "a3bf9007790cc19e3fb97defcfea92cf0b7851ab43515c0f4bf24b287a25fff3"
+  },
+  "eventKey": "terracom-yourtel-lifeline-2013",
+  "eventFigures": {
+    "peopleAffected": 305000
+  },
+  "disclosedOn": "2014-10-24",
+  "confirmedOn": "2014-10-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "TerraCom"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49512",
+      "name": "TerraCom"
+    }
+  ],
+  "references": [
+    "https://transition.fcc.gov/bureaus/eb/News_Releases/DOC-330136A1.html",
+    "https://www.wptv.com/decodedc/fcc-announces-10-million-fine-for-two-telecoms-following-scripps-investigation"
+  ],
+  "texts": {
+    "en": {
+      "title": "TerraCom: Lifeline applicants' files left open online",
+      "summary": "The FCC proposed on 24 October 2014 to fine TerraCom and YourTel America $10 million together after finding that, from September 2012 to April 2013, the two carriers stored Lifeline applicants' Social Security numbers, names, addresses, driver's licences and other documents on internet servers anyone could reach, affecting up to about 305,000 low-income consumers. A Scripps News reporter had found the files in 2013; the carriers said 343 customers' records had been viewed and notified only them."
+    },
+    "fr": {
+      "title": "TerraCom : dossiers de demandeurs Lifeline laissés en ligne",
+      "summary": "La FCC a proposé le 24 octobre 2014 une amende de 10 millions de dollars à TerraCom et YourTel America après avoir établi que, de septembre 2012 à avril 2013, les deux opérateurs conservaient numéros de sécurité sociale, noms, adresses, permis de conduire et autres pièces de demandeurs Lifeline sur des serveurs accessibles à tous, touchant jusqu’à environ 305 000 consommateurs modestes. Un journaliste de Scripps News avait découvert les fichiers en 2013 ; les opérateurs ont indiqué que 343 dossiers avaient été consultés et n’ont prévenu que ces clients."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:49.882Z",
+  "createdAt": "2026-12-09T21:52:49.883Z",
+  "updatedAt": "2026-12-09T21:52:49.883Z"
+}

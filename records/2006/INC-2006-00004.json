@@ -1,0 +1,54 @@
+{
+  "id": "INC-2006-00004",
+  "state": "published",
+  "source": {
+    "key": "id:2006-06-13-kddi",
+    "hash": "1f68101530697b06e3f924b283d7095c4f43040f0305dbc1b99f370d5eb8d3b3"
+  },
+  "disclosedOn": "2006-06-13",
+  "confirmedOn": "2006-06-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 3996789
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "KDDI"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49440",
+      "name": "KDDI"
+    }
+  ],
+  "references": [
+    "https://www.itmedia.co.jp/news/article/0606/13/1060613065/"
+  ],
+  "texts": {
+    "en": {
+      "title": "KDDI: data of about 4 million DION internet subscribers leaked",
+      "summary": "KDDI said on 13 June 2006 that personal data of 3,996,789 subscribers to its DION internet service, everyone registered by 18 December 2003, had leaked: names, addresses and phone numbers, plus e-mail addresses, genders or birth dates for some. The leak came to light when a person contacted KDDI on 30 May and brought a CD-ROM of about 400,000 records, later the full set; police arrested two men that day on suspicion of attempted extortion. KDDI believed the data came from its subscriber system through someone with internal access; no account numbers, credit data or passwords were involved."
+    },
+    "fr": {
+      "title": "KDDI : fuite des données d’environ 4 millions d’abonnés DION",
+      "summary": "KDDI a annoncé le 13 juin 2006 la fuite des données personnelles de 3 996 789 abonnés à son service internet DION, soit tous les inscrits au 18 décembre 2003 : noms, adresses et téléphones, ainsi que l’e-mail, le sexe ou la date de naissance pour une partie. L’affaire a éclaté quand une personne a contacté KDDI le 30 mai puis apporté un CD-ROM d’environ 400 000 fiches, et ensuite le fichier complet ; la police a arrêté deux hommes ce jour-là pour tentative d’extorsion. KDDI estimait que les données provenaient de son système d’abonnés via une personne ayant un accès interne ; ni numéros de compte, ni données de crédit, ni mots de passe n’étaient concernés."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:43.135Z",
+  "createdAt": "2026-12-09T21:52:43.135Z",
+  "updatedAt": "2026-12-09T21:52:43.135Z"
+}

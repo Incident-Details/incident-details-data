@@ -1,0 +1,62 @@
+{
+  "id": "INC-2018-00568",
+  "state": "published",
+  "source": {
+    "key": "id:2018-06-27-inbenta-technologies",
+    "hash": "8ce0aa83e0d8c7c753854414999467f6900f712144ed3726022262ae61ce82bf"
+  },
+  "eventKey": "inbenta-chatbot-2018",
+  "eventFigures": {
+    "peopleAffected": 9400000
+  },
+  "disclosedOn": "2018-06-27",
+  "confirmedOn": "2020-11-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "motive": "financial"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Inbenta Technologies"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49532",
+      "name": "Inbenta Technologies"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49533",
+      "name": "Ticketmaster UK"
+    }
+  ],
+  "references": [
+    "https://ico.org.uk/media2/migrated/2618609/ticketmaster-uk-limited-mpn.pdf",
+    "https://www.theregister.com/2020/11/13/ticketmaster_fined_1_25m_magecart_breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Inbenta: chat-bot script altered to skim Ticketmaster payments",
+      "summary": "The UK ICO found that an attacker targeted Inbenta's servers and inserted malicious code into the JavaScript of the chat bot Inbenta hosted for Ticketmaster, which then collected names and card details typed on Ticketmaster's payment page from February to 23 June 2018. Ticketmaster disclosed the breach on 27 June 2018; the ICO said 9.4 million people in Europe were notified as potentially affected. Inbenta said it would have advised against using the script on a payment page."
+    },
+    "fr": {
+      "title": "Inbenta : le script de son chatbot modifié pour siphonner Ticketmaster",
+      "summary": "L’ICO britannique a établi qu’un attaquant avait visé les serveurs d’Inbenta et inséré du code malveillant dans le JavaScript du chatbot qu’Inbenta hébergeait pour Ticketmaster ; ce code a collecté les noms et données de carte saisis sur la page de paiement de Ticketmaster de février au 23 juin 2018. Ticketmaster a révélé la fuite le 27 juin 2018 ; selon l’ICO, 9,4 millions de personnes en Europe ont été prévenues. Inbenta a dit qu’elle aurait déconseillé d’utiliser ce script sur une page de paiement."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:51.934Z",
+  "createdAt": "2026-12-09T21:52:51.935Z",
+  "updatedAt": "2026-12-09T21:52:51.935Z"
+}

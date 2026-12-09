@@ -1,0 +1,54 @@
+{
+  "id": "INC-2010-00018",
+  "state": "published",
+  "source": {
+    "key": "id:2010-06-09-att",
+    "hash": "34a7d9b6ed568ae5f79ae2e75456a31f20ee47958b325327ba90d2be8027fb54"
+  },
+  "disclosedOn": "2010-06-09",
+  "confirmedOn": "2010-06-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "recordsAffected": 114000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "AT&T"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00792",
+      "name": "AT&T"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.com/article/1540091/at-t-confirms-reported-breach-affecting-ipad-3g-users.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "AT&T: iPad 3G subscribers' emails harvested from website",
+      "summary": "AT&T confirmed on 9 June 2010 that a feature of its website had returned the email addresses tied to iPad 3G SIM card identifiers (ICC-IDs), letting outsiders collect them by guessing ranges of IDs; reports put the number of customers affected at up to 114,000. AT&T said it learned of the issue on 7 June, turned the feature off the next day, apologised and found no sign other customer data was shared."
+    },
+    "fr": {
+      "title": "AT&T : e-mails d'abonnés iPad 3G collectés sur son site",
+      "summary": "AT&T a confirmé le 9 juin 2010 qu'une fonction de son site renvoyait l'adresse e-mail associée à l'identifiant de carte SIM (ICC-ID) des iPad 3G, ce qui a permis à des tiers de les collecter en devinant des plages d'identifiants ; la presse évoque jusqu'à 114 000 clients touchés. AT&T dit avoir été alerté le 7 juin, avoir désactivé la fonction le lendemain, s'est excusé et n'a constaté aucun partage d'autres données clients."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:46.129Z",
+  "createdAt": "2026-12-09T21:52:46.130Z",
+  "updatedAt": "2026-12-09T21:52:46.130Z"
+}

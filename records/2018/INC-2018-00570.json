@@ -1,0 +1,84 @@
+{
+  "id": "INC-2018-00570",
+  "state": "published",
+  "source": {
+    "key": "id:2018-06-27-typeform",
+    "hash": "469c27a45721b193e3edd30036a4c62e5f1b2e28e6008938403c94cf5809c30c"
+  },
+  "disclosedOn": "2018-06-27",
+  "confirmedOn": "2018-06-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "ES",
+    "GB",
+    "AU",
+    "CA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Typeform"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49534",
+      "name": "Typeform"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-03450",
+      "name": "Revolut"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49535",
+      "name": "Monzo"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49536",
+      "name": "Fortnum & Mason"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49537",
+      "name": "Liberal Democrats"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49538",
+      "name": "Travelodge"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49539",
+      "name": "Tasmanian Electoral Commission"
+    }
+  ],
+  "references": [
+    "https://oipc.ab.ca/library/p2018-nd-105/",
+    "https://www.trendmicro.com/vinfo/fr/security/news/online-privacy/check-your-accounts-typeform-announces-breach-affected-organizations-pile-up"
+  ],
+  "texts": {
+    "en": {
+      "title": "Typeform: attacker downloaded a backup of form responses",
+      "summary": "Barcelona-based survey service Typeform said that on 27 June 2018 it found an unknown party had accessed its backup systems and downloaded a partial backup of form responses collected by its clients up to 3 May 2018, and cut the access within about 30 minutes. It said payment details and account passwords were not affected. Client organisations including Monzo, Revolut, Travelodge and the Tasmanian Electoral Commission notified their own users, and an Alberta privacy regulator recorded a notification."
+    },
+    "fr": {
+      "title": "Typeform : un attaquant télécharge une sauvegarde de réponses",
+      "summary": "Le service de formulaires barcelonais Typeform a indiqué avoir constaté le 27 juin 2018 qu’un tiers inconnu avait accédé à ses systèmes de sauvegarde et téléchargé une sauvegarde partielle des réponses collectées par ses clients jusqu’au 3 mai 2018, et avoir coupé l’accès en une trentaine de minutes. Selon lui, ni les données de paiement ni les mots de passe des comptes n’étaient touchés. Des clients comme Monzo, Revolut, Travelodge ou la commission électorale de Tasmanie ont prévenu leurs propres usagers, et un régulateur de l’Alberta a enregistré une notification."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:52.465Z",
+  "createdAt": "2026-12-09T21:52:52.466Z",
+  "updatedAt": "2026-12-09T21:52:52.466Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2016-00502",
+  "state": "published",
+  "source": {
+    "key": "id:2016-02-03-taobao",
+    "hash": "60583468cb20bdb175d456e2a4296108803d5a73068c6222869d0090411549e5"
+  },
+  "disclosedOn": "2016-02-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
+    "motive": "financial"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "CN"
+  ],
+  "harm": {
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Taobao"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00037",
+      "name": "Taobao"
+    }
+  ],
+  "references": [
+    "https://fortune.com/2016/02/05/hackers-alibaba-accounts/",
+    "https://www.trendmicro.com/vinfo/es/security/news/cyber-attacks/hack-attempt-on-taobao-accessed-20m-accounts"
+  ],
+  "texts": {
+    "en": {
+      "title": "Taobao: credential-stuffing attack on 20 million accounts",
+      "summary": "Chinese state media and a Ministry of Public Security notice reported in February 2016 that attackers had used 99 million usernames and passwords stolen from other sites to try logins on Taobao from mid-October 2015, through a rented cloud service; 20.59 million of them matched Taobao accounts. Compromised accounts were used for fake orders to boost seller rankings and sold for fraud. Alibaba said it detected the attack in November, reported it to police, blocked most attempts and that its systems were not breached."
+    },
+    "fr": {
+      "title": "Taobao : attaque par bourrage d’identifiants sur 20 millions de comptes",
+      "summary": "Des médias d’État chinois et une note du ministère de la Sécurité publique ont rapporté en février 2016 que des attaquants avaient testé sur Taobao, à partir de mi-octobre 2015 et via un service cloud loué, 99 millions d’identifiants volés sur d’autres sites ; 20,59 millions correspondaient à des comptes Taobao. Des comptes compromis ont servi à de fausses commandes pour gonfler le classement de vendeurs et ont été revendus pour des fraudes. Alibaba dit avoir détecté l’attaque en novembre, alerté la police, bloqué la plupart des tentatives, et que ses systèmes n’ont pas été piratés."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:50.635Z",
+  "createdAt": "2026-12-09T21:52:50.636Z",
+  "updatedAt": "2026-12-09T21:52:50.636Z"
+}

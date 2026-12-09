@@ -1,0 +1,47 @@
+{
+  "id": "INC-2015-00340",
+  "state": "published",
+  "source": {
+    "key": "id:2015-03-28-slack",
+    "hash": "56d94537c6099ce138858992f2fe9ad7c2db2ed54c22c754d8352eec55a107fb"
+  },
+  "disclosedOn": "2015-03-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Slack Technologies"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-05428",
+      "name": "Slack Technologies"
+    }
+  ],
+  "references": [
+    "https://slack.com/blog/new-information-2015-incident",
+    "https://www.bitdefender.com/en-us/blog/hotforsecurity/slack-got-hacked-change-your-password-now"
+  ],
+  "texts": {
+    "en": {
+      "title": "Slack: user profile database accessed in 2015 intrusion",
+      "summary": "Slack told users in late March 2015 that intruders had accessed, for about four days in February, a database holding usernames, email addresses, salted password hashes and some profile details; it said no payment data was exposed and added two-factor authentication. In July 2019 Slack said the attackers had also planted code that captured passwords in plain text as users typed them, and reset the passwords of about 1% of accounts."
+    },
+    "fr": {
+      "title": "Slack : la base des profils utilisateurs consultée en 2015",
+      "summary": "Slack a indiqué fin mars 2015 que des intrus avaient eu accès, pendant environ quatre jours en février, à une base contenant noms d’utilisateur, adresses e-mail, empreintes salées des mots de passe et certains éléments de profil ; aucune donnée de paiement n’était exposée et l’authentification à deux facteurs a été ajoutée. En juillet 2019, Slack a précisé que les attaquants avaient aussi inséré du code capturant les mots de passe en clair lors de leur saisie, et a réinitialisé ceux d’environ 1 % des comptes."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:50.145Z",
+  "createdAt": "2026-12-09T21:52:50.145Z",
+  "updatedAt": "2026-12-09T21:52:50.145Z"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "INC-2015-00342",
+  "state": "published",
+  "source": {
+    "key": "id:2015-07-17-pni-digital-media",
+    "hash": "1b398c87cdbc1d100a404f8e0d015f18cfaf33e408ffddc1affdece4c6a480e6"
+  },
+  "eventKey": "chain:id-2015-07-17-pni-digital-media",
+  "disclosedOn": "2015-07-17",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CA",
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "PNI Digital Media"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49514",
+      "name": "PNI Digital Media"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-04384",
+      "name": "Costco"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-04386",
+      "name": "Rite Aid"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49515",
+      "name": "Walmart Canada"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49516",
+      "name": "CVS"
+    }
+  ],
+  "references": [
+    "https://krebsonsecurity.com/2015/07/cvs-probes-card-breach-at-online-photo-unit/"
+  ],
+  "texts": {
+    "en": {
+      "title": "PNI Digital Media: retailers' photo sites hit by card breach",
+      "summary": "In July 2015 Walmart Canada and then CVS took their online photo sites offline, saying customer card data collected by the third party running them may have been compromised; the Globe and Mail named that vendor as PNI Digital Media, acquired by Staples a year earlier. Rite Aid said names, addresses, contact details, photo-account passwords and card data may be affected, and Costco suspended its photo site. No count of affected customers was given."
+    },
+    "fr": {
+      "title": "PNI Digital Media : les sites photo de distributeurs touchés",
+      "summary": "En juillet 2015, Walmart Canada puis CVS ont fermé leurs sites photo en ligne, indiquant que les données de carte collectées par le prestataire qui les exploitait avaient pu être compromises ; le Globe and Mail a identifié ce prestataire comme PNI Digital Media, racheté par Staples un an plus tôt. Rite Aid a cité noms, adresses, coordonnées, mots de passe de compte photo et données de carte, et Costco a suspendu son site photo. Aucun nombre de clients touchés n’a été donné."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:50.511Z",
+  "createdAt": "2026-12-09T21:52:50.512Z",
+  "updatedAt": "2026-12-09T21:52:50.512Z"
+}

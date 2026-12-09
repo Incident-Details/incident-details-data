@@ -1,0 +1,60 @@
+{
+  "id": "INC-2011-00044",
+  "state": "published",
+  "source": {
+    "key": "id:2011-05-02-sony-online-entertainment",
+    "hash": "52b802e12b49bfc5cde4aca7655982b19789652e8ec7bb15d15fa9b795e1e086"
+  },
+  "disclosedOn": "2011-05-02",
+  "occurredOn": "2011-04-16",
+  "confirmedOn": "2011-05-02",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US",
+    "AT",
+    "DE",
+    "NL",
+    "ES",
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 24600000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Sony Online Entertainment"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49482",
+      "name": "Sony Online Entertainment"
+    }
+  ],
+  "references": [
+    "https://www.engadget.com/2011/05/02/sony-hit-with-second-attack-loses-12-700-credit-card-nu/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sony Online Entertainment: 24.6 million accounts stolen",
+      "summary": "Sony Online Entertainment said on 2–3 May 2011 that data from about 24.6 million SOE accounts (names, addresses, email, birth dates, phone numbers, logins and hashed passwords) may have been stolen on 16–17 April, in the same attack that hit the PlayStation Network. About 12,700 non-US card numbers with expiry dates and about 10,700 direct-debit records from Austria, Germany, the Netherlands and Spain, from an outdated 2007 database, were also taken. SOE shut down its game servers."
+    },
+    "fr": {
+      "title": "Sony Online Entertainment : 24,6 millions de comptes dérobés",
+      "summary": "Sony Online Entertainment a annoncé les 2 et 3 mai 2011 que les données d’environ 24,6 millions de comptes SOE (noms, adresses, e-mail, dates de naissance, téléphones, identifiants et mots de passe hachés) avaient pu être volées les 16 et 17 avril, lors de l’attaque qui a aussi frappé le PlayStation Network. Environ 12 700 numéros de cartes hors États-Unis avec leur date d’expiration et environ 10 700 prélèvements bancaires d’Autriche, d’Allemagne, des Pays-Bas et d’Espagne, issus d’une base obsolète de 2007, ont aussi été pris. SOE a coupé ses serveurs de jeu."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:46.841Z",
+  "createdAt": "2026-12-09T21:52:46.842Z",
+  "updatedAt": "2026-12-09T21:52:46.842Z"
+}

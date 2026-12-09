@@ -1,0 +1,59 @@
+{
+  "id": "INC-2010-00019",
+  "state": "published",
+  "source": {
+    "key": "id:2010-06-29-lincoln-medical-and-mental-health-center",
+    "hash": "3580506c243c2a1827d36d9b31b06bdb2127fb11977eb99c52714164dad6e4a4"
+  },
+  "disclosedOn": "2010-06-29",
+  "confirmedOn": "2010-06-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 130495
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Lincoln Medical and Mental Health Center"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49473",
+      "name": "Lincoln Medical and Mental Health Center"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49474",
+      "name": "Siemens Medical Solutions USA"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2010/06/30/patient_data_exposed/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lincoln Medical Center: CDs with 130,495 patients’ data lost in transit",
+      "summary": "Lincoln Medical and Mental Health Center in New York posted a notice to the US Department of Health and Human Services at the end of June 2010 after unencrypted CDs sent by FedEx from its contractor Siemens Medical Solutions USA never arrived. They held data on 130,495 patients: names, addresses, Social Security and medical record numbers, dates of birth, diagnoses and procedures. The hospital said it had no knowledge that anyone had accessed the information."
+    },
+    "fr": {
+      "title": "Lincoln Medical Center : CD contenant les données de 130 495 patients perdus",
+      "summary": "Le Lincoln Medical and Mental Health Center de New York a déclaré fin juin 2010 au ministère américain de la Santé (HHS) la perte de CD non chiffrés envoyés par FedEx par son prestataire Siemens Medical Solutions USA, jamais arrivés. Ils contenaient les données de 130 495 patients : noms, adresses, numéros de sécurité sociale et de dossier médical, dates de naissance, diagnostics et actes. L’hôpital a dit n’avoir connaissance d’aucun accès à ces informations."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:46.257Z",
+  "createdAt": "2026-12-09T21:52:46.258Z",
+  "updatedAt": "2026-12-09T21:52:46.258Z"
+}

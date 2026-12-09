@@ -1,0 +1,53 @@
+{
+  "id": "INC-2020-02020",
+  "state": "published",
+  "source": {
+    "key": "id:2020-02-19-tetrad",
+    "hash": "c0f5a3e41bb691459e5c646182d5b525cb308f4411c842c41ad8268c1e29aa91"
+  },
+  "disclosedOn": "2020-02-19",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 120000000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Tetrad"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49547",
+      "name": "Tetrad"
+    }
+  ],
+  "references": [
+    "https://www.upguard.com/breaches/tetrad-breach-120-million-households"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tetrad: market-analysis bucket exposed 120 million people",
+      "summary": "UpGuard reported on 19 February 2020 that an Amazon S3 bucket of the market-analysis firm Tetrad, found open on 3 February, held 747 GB including Experian Mosaic files with the names, genders, addresses and segment codes of over 120 million individuals, plus retail clients' customer and loyalty data (Chipotle, Kate Spade, BevMo and others). Tetrad removed public access on 10 February after UpGuard's emails and calls; whether anyone else accessed the data is unknown."
+    },
+    "fr": {
+      "title": "Tetrad : un bucket d’analyse marketing exposait 120 millions de personnes",
+      "summary": "UpGuard a rapporté le 19 février 2020 qu’un bucket Amazon S3 du cabinet d’analyse marketing Tetrad, trouvé ouvert le 3 février, contenait 747 Go, dont des fichiers Experian Mosaic avec noms, sexe, adresses et codes de segmentation de plus de 120 millions de personnes, ainsi que des données clients et de fidélité de distributeurs (Chipotle, Kate Spade, BevMo et d’autres). Tetrad a fermé l’accès public le 10 février après les e-mails et appels d’UpGuard ; on ignore si d’autres ont consulté les données."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:53.376Z",
+  "createdAt": "2026-12-09T21:52:53.376Z",
+  "updatedAt": "2026-12-09T21:52:53.376Z"
+}

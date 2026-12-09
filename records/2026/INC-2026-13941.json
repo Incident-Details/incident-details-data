@@ -1,0 +1,76 @@
+{
+  "id": "INC-2026-13941",
+  "state": "published",
+  "source": {
+    "key": "id:2026-09-17-nzoz-srodmiescie",
+    "hash": "67b9cbf5661b097ff0ca052d8871eedb0b1a8ec8d63b17d874d33c1b000b855f"
+  },
+  "eventKey": "chain:id-2026-09-17-nzoz-srodmiescie",
+  "disclosedOn": "2026-09-17",
+  "occurredOn": "2026-08-19",
+  "confirmedOn": "2026-09-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "downstreamOrgs": 5
+  },
+  "victim": {
+    "name": "NZOZ Śródmieście"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49580",
+      "name": "NZOZ Śródmieście"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49581",
+      "name": "Puckie Centrum Medyczne"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49582",
+      "name": "MK – Medycyna i Kosmetologia"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49583",
+      "name": "NZOZ Obłuże-Oksywie"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49584",
+      "name": "Jutro Medical Clinic"
+    }
+  ],
+  "references": [
+    "https://przychodnia.gdynia.pl/strefa-pacjenta/bezpieczenstwo-danych-pacjentow",
+    "https://pogotowie.gdynia.pl/zawiadomienie-o-naruszeniu-ochrony-danych-osobowych/",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-medicaldata-zagrozenie-moze-dotyczyc-tysiecy-osob"
+  ],
+  "texts": {
+    "en": {
+      "title": "NZOZ Śródmieście: patient data taken from its MedicalData system",
+      "summary": "NZOZ Śródmieście, a Gdynia clinic operator that runs the MedicalData medical records system also used by other providers, said from 17 September 2026 that an unauthorised party had queried its database between 19 August and 2 September and that part of the results left the system; it detected the activity on 3 September, notified the data protection authority (UODO) on 4 September, filed a police complaint on 9 October and works with the cybercrime bureau CBZC. It says it cannot reliably establish which data or how many people are concerned, has not confirmed a copy of the full database, and has not identified the culprit. Names, PESEL numbers, contact details and health information may be involved; CyberDefence24 names the Gdynia ambulance service and four other providers among MedicalData's users."
+    },
+    "fr": {
+      "title": "NZOZ Śródmieście : données de patients extraites de MedicalData",
+      "summary": "NZOZ Śródmieście, gestionnaire de cliniques à Gdynia qui exploite le système de dossiers médicaux MedicalData utilisé aussi par d’autres établissements, a indiqué à partir du 17 septembre 2026 qu’un tiers non autorisé avait interrogé sa base de données entre le 19 août et le 2 septembre et qu’une partie des résultats était sortie du système ; l’activité a été détectée le 3 septembre, l’autorité de protection des données (UODO) notifiée le 4 septembre, une plainte déposée le 9 octobre, et l’entreprise coopère avec le bureau de lutte contre la cybercriminalité CBZC. Elle dit ne pas pouvoir établir avec certitude quelles données ni combien de personnes sont concernées, n’a pas confirmé la copie de toute la base et n’a pas identifié l’auteur. Noms, numéros PESEL, coordonnées et données de santé pourraient être en cause ; CyberDefence24 cite le service d’ambulances de Gdynia et quatre autres établissements parmi les utilisateurs de MedicalData."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:56.200Z",
+  "createdAt": "2026-12-09T21:52:56.200Z",
+  "updatedAt": "2026-12-09T21:52:56.200Z"
+}

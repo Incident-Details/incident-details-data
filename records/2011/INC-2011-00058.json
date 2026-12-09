@@ -1,0 +1,52 @@
+{
+  "id": "INC-2011-00058",
+  "state": "published",
+  "source": {
+    "key": "id:2011-11-25-restaurant-depot",
+    "hash": "1d94572cd46b70e3d8b4c046f8f5fd54b68a95f7314608d2374e4e4f85b33760"
+  },
+  "disclosedOn": "2011-11-25",
+  "occurredOn": "2011-09-21",
+  "confirmedOn": "2011-11-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "motive": "financial"
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Restaurant Depot"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-28275",
+      "name": "Restaurant Depot"
+    }
+  ],
+  "references": [
+    "https://www.bankinfosecurity.com/wholesaler-breach-affects-200000-a-4336"
+  ],
+  "texts": {
+    "en": {
+      "title": "Restaurant Depot: payment cards stolen from its store network (2011)",
+      "summary": "Restaurant Depot, the cash-and-carry wholesaler, mailed breach notices on 25 November 2011 to more than 200,000 customers whose cards were used at its US outlets between 21 September and 18 November 2011: card data including names, numbers, expiry dates and verification codes had been taken from its network. It learned of fraud on 9 November and hired Trustwave; its chief executive said the fraudsters were believed to be in Russia."
+    },
+    "fr": {
+      "title": "Restaurant Depot : cartes bancaires volées sur le réseau de ses magasins (2011)",
+      "summary": "Le grossiste libre-service Restaurant Depot a envoyé le 25 novembre 2011 des avis de violation à plus de 200 000 clients ayant payé par carte dans ses magasins américains entre le 21 septembre et le 18 novembre 2011 : les données de carte (nom, numéro, date d’expiration, code de vérification) avaient été dérobées sur son réseau. Alerté de fraudes le 9 novembre, il a fait appel à Trustwave ; son PDG a indiqué que les fraudeurs seraient basés en Russie."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:48.228Z",
+  "createdAt": "2026-12-09T21:52:48.228Z",
+  "updatedAt": "2026-12-09T21:52:48.228Z"
+}

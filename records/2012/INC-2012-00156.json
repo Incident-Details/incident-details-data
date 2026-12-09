@@ -1,0 +1,55 @@
+{
+  "id": "INC-2012-00156",
+  "state": "published",
+  "source": {
+    "key": "id:2012-05-24-south-shore-hospital",
+    "hash": "6749fb3e3399597a4aa56d746b3af8aca52a87280bfb5134143580fbf721a062"
+  },
+  "disclosedOn": "2012-05-24",
+  "confirmedOn": "2012-05-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 800000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "South Shore Hospital"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-08850",
+      "name": "South Shore Hospital"
+    }
+  ],
+  "references": [
+    "https://www.hunton.com/privacy-and-cybersecurity-law-blog/2012/06/07/massachusetts-hospital-settles-data-breach-lawsuit/",
+    "https://privacylaw.proskauer.com/2012/06/articles/data-breaches/massachusetts-hospital-agrees-to-pay-775000-for-security-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "South Shore Hospital: backup tapes on 800,000 people lost",
+      "summary": "In February 2010 South Shore Hospital (Massachusetts) shipped boxes of 473 unencrypted backup tapes to a contractor in Texas for erasure; in June 2010 it found boxes missing, and they were never recovered. The tapes held names, Social Security numbers, financial account numbers and medical diagnoses of about 800,000 people; no misuse was found. On 24 May 2012 the Massachusetts Attorney General announced a consent judgment: a $250,000 penalty, $225,000 to an education fund and $275,000 credited for security work."
+    },
+    "fr": {
+      "title": "South Shore Hospital : bandes de sauvegarde de 800 000 personnes perdues",
+      "summary": "En février 2010, le South Shore Hospital (Massachusetts) a expédié des cartons de 473 bandes de sauvegarde non chiffrées à un prestataire texan chargé de les effacer ; en juin 2010, il a constaté que des cartons manquaient, et ils n’ont jamais été retrouvés. Les bandes contenaient noms, numéros de sécurité sociale, numéros de comptes et diagnostics médicaux d’environ 800 000 personnes ; aucun usage frauduleux n’a été constaté. Le 24 mai 2012, la procureure générale du Massachusetts a annoncé un accord : 250 000 $ d’amende, 225 000 $ pour un fonds d’éducation et 275 000 $ imputés aux mesures de sécurité."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:48.502Z",
+  "createdAt": "2026-12-09T21:52:48.502Z",
+  "updatedAt": "2026-12-09T21:52:48.502Z"
+}

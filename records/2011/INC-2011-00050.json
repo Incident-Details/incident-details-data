@@ -1,0 +1,53 @@
+{
+  "id": "INC-2011-00050",
+  "state": "published",
+  "source": {
+    "key": "id:2011-06-17-sega-europe",
+    "hash": "33f75fd0a9ef82993e0c3cc7623349f52600ec4415a879a781ababcd808c882c"
+  },
+  "disclosedOn": "2011-06-17",
+  "confirmedOn": "2011-06-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Sega Europe"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49488",
+      "name": "Sega Europe"
+    }
+  ],
+  "references": [
+    "https://isc.sans.edu/diary/11065",
+    "https://www.nbcnews.com/id/wbna43455950",
+    "https://seclists.org/dataloss/2011/q2/210"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sega Europe: Sega Pass member database breached",
+      "summary": "Sega told Sega Pass members in June 2011 that intruders had gained entry to the Sega Pass database, which Sega Europe runs; the service had been taken offline on 16 June. Sega said about 1.3 million members' names, email addresses, dates of birth and encrypted passwords were taken, that no passwords were stored in plain text and that no payment data was held. Sega reset passwords and did not say how the attackers got in."
+    },
+    "fr": {
+      "title": "Sega Europe : la base des membres Sega Pass piratée",
+      "summary": "Sega a informé en juin 2011 les membres de Sega Pass qu’une intrusion avait touché la base de données de Sega Pass, exploitée par Sega Europe ; le service avait été mis hors ligne le 16 juin. Selon Sega, les noms, adresses e-mail, dates de naissance et mots de passe chiffrés d’environ 1,3 million de membres ont été dérobés, aucun mot de passe n’était stocké en clair et aucune donnée de paiement n’était conservée. Sega a réinitialisé les mots de passe sans préciser comment les attaquants étaient entrés."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:47.448Z",
+  "createdAt": "2026-12-09T21:52:47.449Z",
+  "updatedAt": "2026-12-09T21:52:47.449Z"
+}

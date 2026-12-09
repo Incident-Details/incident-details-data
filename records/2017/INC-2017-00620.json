@@ -1,0 +1,52 @@
+{
+  "id": "INC-2017-00620",
+  "state": "published",
+  "source": {
+    "key": "id:2017-09-25-deloitte",
+    "hash": "c0abb532888391c00f73949fc8e73af62e404b4a6c6fbc140c87fac05415155a"
+  },
+  "disclosedOn": "2017-09-25",
+  "confirmedOn": "2017-09-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "US",
+    "GB"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Deloitte"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-01124",
+      "name": "Deloitte"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/2017/09/25/deloitte_email_breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Deloitte email system breached through admin account",
+      "summary": "Deloitte confirmed on 25 September 2017, after a report in The Guardian, that attackers had reached its email platform, hosted on Microsoft Azure, through an administrative account that lacked two-factor authentication; the breach was found in March 2017 and may date back to late 2016. Deloitte said only very few clients were impacted, that it had contacted each of them and government authorities, and that client businesses were not disrupted; The Guardian reported that six clients had been told their information was impacted. The Guardian also said the attackers may have had access to usernames, passwords, IP addresses, architectural diagrams and health information."
+    },
+    "fr": {
+      "title": "Deloitte : messagerie piratée via un compte administrateur",
+      "summary": "Deloitte a confirmé le 25 septembre 2017, après un article du Guardian, que des attaquants avaient atteint sa plateforme de messagerie, hébergée sur Microsoft Azure, par un compte administrateur dépourvu d'authentification à deux facteurs ; l'intrusion a été découverte en mars 2017 et pourrait remonter à fin 2016. Deloitte a affirmé que très peu de clients étaient concernés, qu'il les avait tous contactés ainsi que les autorités, et que leurs activités n'avaient pas été perturbées ; selon le Guardian, six clients avaient été informés que leurs données étaient touchées. Le journal a aussi indiqué que les attaquants auraient pu accéder à des identifiants, mots de passe, adresses IP, schémas d'architecture et informations de santé."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:51.418Z",
+  "createdAt": "2026-12-09T21:52:51.418Z",
+  "updatedAt": "2026-12-09T21:52:51.418Z"
+}

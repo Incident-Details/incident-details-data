@@ -1,0 +1,56 @@
+{
+  "id": "INC-2007-00005",
+  "state": "published",
+  "source": {
+    "key": "id:2007-07-03-certegy-check-services",
+    "hash": "2655103acae9cd8ae4fa4cff8f5a6bdabf26cef26bcf7dd1babacb158d21bc9c"
+  },
+  "disclosedOn": "2007-07-03",
+  "confirmedOn": "2007-07-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "insider",
+    "motive": "financial",
+    "actorType": "insider"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "recordsAffected": 8500000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Certegy Check Services"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49448",
+      "name": "Certegy Check Services"
+    }
+  ],
+  "references": [
+    "https://www.csoonline.com/article/521098/build-ci-sdlc-admin-to-plead-guilty-in-theft-of-8-5m-records-from-database.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Certegy database administrator sold 8.5 million consumer records",
+      "summary": "Fidelity National Information Services said in July 2007 that its subsidiary Certegy Check Services had found that a former database administrator had taken consumer records, after a retail customer noticed a link between check transactions and unsolicited marketing. FIS first estimated 2.3 million records, then told the SEC about 8.5 million had been stolen, about 5.7 million with checking account data and 1.5 million with card data. The administrator, who took the data between 2002 and 2007 and sold it to a broker, agreed in November 2007 to plead guilty to fraud; FIS said the data appeared to have been used only for direct marketing."
+    },
+    "fr": {
+      "title": "Certegy : un administrateur a revendu 8,5 millions de fiches",
+      "summary": "Fidelity National Information Services a indiqué en juillet 2007 que sa filiale Certegy Check Services avait découvert qu'un ancien administrateur de bases de données avait emporté des fiches de consommateurs, après qu'un client commerçant eut relevé un lien entre des transactions par chèque et du marketing non sollicité. FIS a d'abord estimé 2,3 millions de fiches, puis déclaré à la SEC qu'environ 8,5 millions avaient été volées, dont environ 5,7 millions avec des données de compte chèque et 1,5 million avec des données de carte. L'administrateur, qui avait pris les données entre 2002 et 2007 et les avait vendues à un courtier, a accepté en novembre 2007 de plaider coupable de fraude ; FIS a dit que les données semblaient n'avoir servi qu'au marketing direct."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:43.830Z",
+  "createdAt": "2026-12-09T21:52:43.830Z",
+  "updatedAt": "2026-12-09T21:52:43.830Z"
+}

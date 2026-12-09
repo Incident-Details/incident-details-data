@@ -1,0 +1,59 @@
+{
+  "id": "INC-2024-07829",
+  "state": "published",
+  "source": {
+    "key": "id:2024-09-17-persol-career",
+    "hash": "8e188d2c93d43d660b89931baecf3fb12bb42f0768d43ef3a5a7132e46667e8b"
+  },
+  "disclosedOn": "2024-09-17",
+  "confirmedOn": "2024-09-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 549195
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Persol Career"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49573",
+      "name": "Persol Career"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/doda",
+      "name": "doda"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2024/10/01/51689.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Persol Career: doda agency system exposed 549,195 recruiters’ details",
+      "summary": "Persol Career said on 17 September 2024 that a flaw in the system used by sales agencies of its doda job-advertising service let the agencies and their subcontractors, 1,164 companies, view business-card-level details of 549,195 recruiters at client companies that they had no need to see. It came to light when a client’s recruiter was approached by an agency it had never dealt with, which said it had taken the details from the system."
+    },
+    "fr": {
+      "title": "Persol Career : le système des agences doda exposait les coordonnées de 549 195 recruteurs",
+      "summary": "Persol Career a annoncé le 17 septembre 2024 qu’un défaut du système utilisé par les agences commerciales de son service d’annonces d’emploi doda permettait à ces agences et à leurs sous-traitants, 1 164 sociétés, de voir les coordonnées de type carte de visite de 549 195 recruteurs d’entreprises clientes, sans nécessité. L’affaire est apparue quand le recruteur d’un client a été démarché par une agence inconnue, qui a dit avoir tiré ses coordonnées du système."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:55.511Z",
+  "createdAt": "2026-12-09T21:52:55.511Z",
+  "updatedAt": "2026-12-09T21:52:55.511Z"
+}

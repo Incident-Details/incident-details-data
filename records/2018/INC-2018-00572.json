@@ -1,0 +1,48 @@
+{
+  "id": "INC-2018-00572",
+  "state": "published",
+  "source": {
+    "key": "id:2018-12-06-bethesda-softworks",
+    "hash": "fae8cc97a3a3869ae4e23a72b8c3ad65c02f0da72bd4d4d6c4d9c382bd2125bb"
+  },
+  "disclosedOn": "2018-12-06",
+  "confirmedOn": "2018-12-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Bethesda Softworks"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49485",
+      "name": "Bethesda Softworks"
+    }
+  ],
+  "references": [
+    "https://www.engadget.com/2018/12/06/bethesda-leaks-fallout-76-player-data/",
+    "https://www.pcgamer.com/au/bethesdas-website-briefly-revealed-customer-support-tickets-and-personal-information"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bethesda: support site showed Fallout 76 buyers others' tickets",
+      "summary": "In December 2018 Fallout 76 buyers who filed support tickets to get a replacement Power Armor Edition bag reported they could see other customers' tickets, which showed details from receipts such as names, email and home addresses and partial card information. The fault was quickly fixed, and Bethesda confirmed that up to 65 customers may have had personal data exposed."
+    },
+    "fr": {
+      "title": "Bethesda : le site d'assistance montrait les tickets d'autres acheteurs",
+      "summary": "En décembre 2018, des acheteurs de Fallout 76 ayant ouvert un ticket pour obtenir le sac de remplacement de l'édition Power Armor ont signalé pouvoir consulter les tickets d'autres clients, où figuraient des éléments de reçus comme noms, adresses e-mail et postales et données partielles de carte. Le défaut a été vite corrigé, et Bethesda a confirmé que jusqu'à 65 clients avaient pu voir leurs données exposées."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:52.595Z",
+  "createdAt": "2026-12-09T21:52:52.595Z",
+  "updatedAt": "2026-12-09T21:52:52.595Z"
+}

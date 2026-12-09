@@ -1,0 +1,50 @@
+{
+  "id": "INC-2013-00197",
+  "state": "published",
+  "source": {
+    "key": "id:2013-03-02-evernote",
+    "hash": "bd4018c320bc994bf003ecc453d5946728b4f822275a1e01a295befebd2922db"
+  },
+  "disclosedOn": "2013-03-02",
+  "confirmedOn": "2013-03-02",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Evernote"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49505",
+      "name": "Evernote"
+    }
+  ],
+  "references": [
+    "https://krebsonsecurity.com/2013/03/evernote-forces-password-reset-for-50m-users/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Evernote resets 50 million passwords after network intrusion",
+      "summary": "Evernote said on 2 March 2013 that it had detected suspicious activity on its network and that intruders had obtained usernames, email addresses and hashed, salted passwords. As a precaution it required all of its 50 million users to reset their passwords. It said it had no evidence that stored content was accessed, changed or lost, nor that payment information of paying customers was accessed."
+    },
+    "fr": {
+      "title": "Evernote réinitialise 50 millions de mots de passe après une intrusion",
+      "summary": "Evernote a indiqué le 2 mars 2013 avoir détecté une activité suspecte sur son réseau et que des intrus avaient obtenu noms d'utilisateur, adresses e-mail et mots de passe hachés et salés. Par précaution, l'entreprise a imposé à ses 50 millions d'utilisateurs de changer leur mot de passe. Elle a dit n'avoir aucune preuve d'accès, de modification ou de perte des contenus stockés, ni d'accès aux données de paiement des clients payants."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:49.019Z",
+  "createdAt": "2026-12-09T21:52:49.019Z",
+  "updatedAt": "2026-12-09T21:52:49.019Z"
+}

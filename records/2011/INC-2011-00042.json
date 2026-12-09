@@ -1,0 +1,57 @@
+{
+  "id": "INC-2011-00042",
+  "state": "published",
+  "source": {
+    "key": "id:2011-03-14-health-net",
+    "hash": "3351db639bb1c0d7745dab0a2b7bea807400417d5c7346b34f2caeeab0ee734f"
+  },
+  "disclosedOn": "2011-03-14",
+  "confirmedOn": "2011-03-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "physical"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Health Net"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-04040",
+      "name": "Health Net"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49480",
+      "name": "IBM"
+    }
+  ],
+  "references": [
+    "https://atg.wa.gov/all-consuming-blog/nearly-40000-washington-residents-affected-health-net-data-breach",
+    "https://www.eweek.com/news/health-net-delays-notification-of-data-breach-involving-2-million-people/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Health Net: nine server drives missing from IBM-run data centre",
+      "summary": "Health Net disclosed in March 2011 that server drives being decommissioned in a move from its Rancho Cordova, California data centre to a facility in Boulder, Colorado could not be located; IBM, which manages its IT infrastructure, had told it on 21 January. The drives held names, addresses, health information and, for some people, Social Security numbers and financial information of nearly 2 million current and former members, employees and providers, including about 39,877 Washington residents according to that state's Attorney General. Health Net offered two years of credit monitoring and identity theft insurance."
+    },
+    "fr": {
+      "title": "Health Net : neuf disques de serveurs introuvables chez IBM",
+      "summary": "Health Net a révélé en mars 2011 que des disques de serveurs en cours de mise hors service, lors d'un déménagement de son centre de données de Rancho Cordova (Californie) vers Boulder (Colorado), étaient introuvables ; IBM, qui gère son informatique, l'en avait informé le 21 janvier. Les disques contenaient noms, adresses, informations de santé et, pour certains, numéros de sécurité sociale et données financières de près de 2 millions d'assurés, salariés et prestataires, actuels et anciens, dont environ 39 877 habitants de l'État de Washington selon son procureur général. Health Net a offert deux ans de surveillance de crédit et une assurance contre l'usurpation d'identité."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:46.708Z",
+  "createdAt": "2026-12-09T21:52:46.709Z",
+  "updatedAt": "2026-12-09T21:52:46.709Z"
+}

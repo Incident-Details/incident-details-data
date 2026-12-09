@@ -1,0 +1,54 @@
+{
+  "id": "INC-2020-02022",
+  "state": "published",
+  "source": {
+    "key": "id:2020-03-05-virgin-media",
+    "hash": "44b9a35975ca443cc97debbc914e556fb277e6daa9e9f3c61f4666169a333df7"
+  },
+  "disclosedOn": "2020-03-05",
+  "confirmedOn": "2020-03-05",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "figures": {
+    "peopleAffected": 900000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Virgin Media"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49549",
+      "name": "Virgin Media"
+    }
+  ],
+  "references": [
+    "https://news.virginmediao2.co.uk/vm-archive/virgin-medias-data-incident/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Virgin Media: misconfigured marketing database exposed 900,000",
+      "summary": "Virgin Media said on 5 March 2020 that one of its marketing databases had been incorrectly configured, allowing unauthorised access that occurred at least once; about 900,000 people's names, home and email addresses and phone numbers were involved, with no passwords or financial details. It shut access, contacted those affected and kept the ICO informed."
+    },
+    "fr": {
+      "title": "Virgin Media : une base marketing mal configurée exposait 900 000 personnes",
+      "summary": "Virgin Media a indiqué le 5 mars 2020 qu’une de ses bases marketing était mal configurée, permettant un accès non autorisé survenu au moins une fois ; noms, adresses postales et e-mail et téléphones d’environ 900 000 personnes étaient concernés, sans mots de passe ni données financières. L’opérateur a coupé l’accès, contacté les personnes touchées et tenu l’ICO informée."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:53.516Z",
+  "createdAt": "2026-12-09T21:52:53.516Z",
+  "updatedAt": "2026-12-09T21:52:53.516Z"
+}

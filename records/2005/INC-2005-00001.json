@@ -1,0 +1,56 @@
+{
+  "id": "INC-2005-00001",
+  "state": "published",
+  "source": {
+    "key": "id:2005-02-14-choicepoint",
+    "hash": "7826aa93d6a1e92c220b9fdcf68d75fdb5dcbdb6c23f65d616801fb9f2084304"
+  },
+  "disclosedOn": "2005-02-14",
+  "confirmedOn": "2005-02-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "social-engineering",
+    "motive": "financial"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 163000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "ChoicePoint"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49429",
+      "name": "ChoicePoint"
+    }
+  ],
+  "references": [
+    "https://www.ftc.gov/news-events/press-releases/2006/01/choicepoint-settles-data-security-breach-charges-pay-10-million",
+    "https://www.nbcnews.com/news/amp/wbna7561268"
+  ],
+  "texts": {
+    "en": {
+      "title": "ChoicePoint: identity thieves posed as clients to buy consumer data",
+      "summary": "Data broker ChoicePoint disclosed in February 2005 that criminals posing as legitimate business customers had obtained consumers' personal data. The FTC said in January 2006 that records of more than 163,000 consumers were compromised, that ChoicePoint approved applicants with obvious red flags such as commercial mail drops, and that at least 800 cases of identity theft followed; ChoicePoint paid a $10 million civil penalty and $5 million in consumer redress."
+    },
+    "fr": {
+      "title": "ChoicePoint : des usurpateurs se sont fait passer pour des clients",
+      "summary": "Le courtier de données ChoicePoint a révélé en février 2005 que des criminels se faisant passer pour des entreprises clientes avaient obtenu des données personnelles de consommateurs. La FTC a indiqué en janvier 2006 que les fiches de plus de 163 000 consommateurs avaient été compromises, que ChoicePoint avait accepté des demandeurs présentant des signaux d'alerte évidents comme des boîtes postales commerciales, et qu'au moins 800 usurpations d'identité avaient suivi ; ChoicePoint a payé 10 millions de dollars d'amende civile et 5 millions de réparation."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:41.980Z",
+  "createdAt": "2026-12-09T21:52:41.981Z",
+  "updatedAt": "2026-12-09T21:52:41.981Z"
+}

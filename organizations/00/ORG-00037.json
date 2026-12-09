@@ -3,6 +3,13 @@
   "kind": "organization",
   "slug": "taobao",
   "name": "Taobao",
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-49517",
+      "createdAt": "2026-12-09T21:52:50.698Z"
+    }
+  ],
   "registry": [
     {
       "registry": "gleif",

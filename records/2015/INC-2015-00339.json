@@ -1,0 +1,47 @@
+{
+  "id": "INC-2015-00339",
+  "state": "published",
+  "source": {
+    "key": "id:2015-03-28-british-airways",
+    "hash": "d84f9984abebeacf841dba21d5016b9f61de71c9f711b9d7b1c0535b178004c2"
+  },
+  "disclosedOn": "2015-03-28",
+  "confirmedOn": "2015-03-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "victim": {
+    "name": "British Airways"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00471",
+      "name": "British Airways"
+    }
+  ],
+  "references": [
+    "https://phys.org/news/2015-03-british-airways-frequent-flier-accounts.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "British Airways: frequent flyer accounts raided with reused logins",
+      "summary": "British Airways said in March 2015 that a third party had used information obtained elsewhere online, through an automated process, to get into Executive Club frequent flyer accounts, and that miles were taken from some. It locked the affected accounts and said it was not aware of access to personal information, travel histories or card details; it gave no count, which press reports put at tens of thousands."
+    },
+    "fr": {
+      "title": "British Airways : comptes de fidélité vidés avec des identifiants réutilisés",
+      "summary": "British Airways a indiqué en mars 2015 qu'un tiers avait utilisé, par un procédé automatisé, des informations obtenues ailleurs sur internet pour entrer dans des comptes Executive Club, et que des miles avaient été retirés de certains. La compagnie a bloqué les comptes concernés et dit n'avoir connaissance d'aucun accès aux données personnelles, historiques de voyage ou cartes ; elle n'a donné aucun chiffre, la presse parlant de dizaines de milliers."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:50.079Z",
+  "createdAt": "2026-12-09T21:52:50.079Z",
+  "updatedAt": "2026-12-09T21:52:50.079Z"
+}

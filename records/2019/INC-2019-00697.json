@@ -1,0 +1,50 @@
+{
+  "id": "INC-2019-00697",
+  "state": "published",
+  "source": {
+    "key": "id:2019-12-07-airtel",
+    "hash": "6ed0b557af595ff4b4aceb2729bc717f4951d196c17de1c84fe089802c95a20f"
+  },
+  "disclosedOn": "2019-12-07",
+  "confirmedOn": "2019-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Bharti Airtel"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49546",
+      "name": "Bharti Airtel"
+    }
+  ],
+  "references": [
+    "https://www.theweek.in/news/sci-tech/2019/12/07/airtel-data-breach-exposes-personal-details-of-300-million-users.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Airtel: app API flaw exposed subscriber details",
+      "summary": "In December 2019 security researcher Ehraz Ahmed reported a flaw in an application programming interface of Airtel's mobile app that returned a subscriber's name, email, date of birth, address and device IMEI from a mobile number alone. Airtel said the problem lay in one of its testing APIs and was fixed once reported. Press reports put the subscribers at risk at more than 300 million; no source says the data was actually taken."
+    },
+    "fr": {
+      "title": "Airtel : faille d'API exposant des données d'abonnés",
+      "summary": "En décembre 2019, le chercheur Ehraz Ahmed a signalé une faille dans une interface de programmation de l'application mobile d'Airtel qui renvoyait, à partir du seul numéro de mobile, le nom, l'e-mail, la date de naissance, l'adresse et l'IMEI de l'abonné. Airtel a indiqué que le problème venait d'une de ses API de test et qu'il avait été corrigé dès son signalement. La presse évalue à plus de 300 millions les abonnés exposés ; aucune source ne dit que les données aient été effectivement prises."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:53.312Z",
+  "createdAt": "2026-12-09T21:52:53.312Z",
+  "updatedAt": "2026-12-09T21:52:53.312Z"
+}

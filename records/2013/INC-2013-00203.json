@@ -1,0 +1,53 @@
+{
+  "id": "INC-2013-00203",
+  "state": "published",
+  "source": {
+    "key": "id:2013-07-15-citigroup",
+    "hash": "e91b164ef34fc71935d9af13c950695ff9dccd73e42981bcd93f9e02c61589ed"
+  },
+  "disclosedOn": "2013-07-15",
+  "confirmedOn": "2013-07-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 150000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Citigroup"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49434",
+      "name": "Citigroup"
+    }
+  ],
+  "references": [
+    "https://www.americanbanker.com/news/through-software-glitch-citi-exposes-data-on-150-000-customers"
+  ],
+  "texts": {
+    "en": {
+      "title": "Citigroup: unredacted bankruptcy filings exposed customer data",
+      "summary": "Citigroup acknowledged in July 2013 that it had failed to properly redact court filings it placed on the federal PACER system in the bankruptcy cases of nearly 150,000 consumers who filed between 2007 and 2011, leaving Social Security numbers, birth dates and other sensitive data visible. The bank blamed limitations in its redaction software."
+    },
+    "fr": {
+      "title": "Citigroup : des dossiers de faillite non expurgés exposaient des clients",
+      "summary": "Citigroup a reconnu en juillet 2013 ne pas avoir correctement expurgé des pièces déposées sur le système judiciaire fédéral PACER dans les faillites de près de 150 000 consommateurs ayant déposé le bilan entre 2007 et 2011, laissant visibles numéros de sécurité sociale, dates de naissance et autres données sensibles. La banque a mis en cause les limites de son logiciel d'expurgation."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:49.422Z",
+  "createdAt": "2026-12-09T21:52:49.422Z",
+  "updatedAt": "2026-12-09T21:52:49.422Z"
+}

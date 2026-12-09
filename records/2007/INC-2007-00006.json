@@ -1,0 +1,60 @@
+{
+  "id": "INC-2007-00006",
+  "state": "published",
+  "source": {
+    "key": "id:2007-08-23-monster-worldwide",
+    "hash": "9dba5ff9e0250ad0e11656d35f6451ae9ab9ccbc9fedd82e9a5ac69950534552"
+  },
+  "disclosedOn": "2007-08-23",
+  "confirmedOn": "2007-08-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
+    "motive": "financial"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "recordsAffected": 1600000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Monster Worldwide"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49449",
+      "name": "Monster Worldwide"
+    },
+    {
+      "role": "malware",
+      "ref": "malware/infostealer-monstres",
+      "name": "Infostealer.Monstres"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.com/article/1685819/monster-hit-with-theft-of-client-data.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Monster.com: job seekers’ contact data harvested with stolen recruiter logins",
+      "summary": "In August 2007 Symantec found a remote server holding more than 1.6 million records taken from Monster.com’s résumé database by the Infostealer.Monstres Trojan, which used login credentials likely stolen from recruiters and HR staff with access to Monster’s employer area; about 1.3 million were attributed to Monster users. Names, e-mail and home addresses, phone numbers and résumé IDs were taken and used for phishing. Monster, which found the activity on 17 August, acknowledged the theft and shut down the rogue server."
+    },
+    "fr": {
+      "title": "Monster.com : coordonnées de candidats aspirées avec des identifiants de recruteurs volés",
+      "summary": "En août 2007, Symantec a découvert un serveur distant contenant plus de 1,6 million d’enregistrements tirés de la base de CV de Monster.com par le cheval de Troie Infostealer.Monstres, qui utilisait des identifiants probablement volés à des recruteurs et RH ayant accès à l’espace employeurs ; environ 1,3 million concernaient des utilisateurs de Monster. Noms, adresses e-mail et postales, téléphones et identifiants de CV ont été dérobés puis exploités pour de l’hameçonnage. Monster, qui a repéré l’activité le 17 août, a reconnu le vol et fait fermer le serveur."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:43.958Z",
+  "createdAt": "2026-12-09T21:52:43.959Z",
+  "updatedAt": "2026-12-09T21:52:43.959Z"
+}

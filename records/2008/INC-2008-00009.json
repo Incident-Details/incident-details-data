@@ -1,0 +1,57 @@
+{
+  "id": "INC-2008-00009",
+  "state": "published",
+  "source": {
+    "key": "id:2008-08-04-countrywide-home-loans",
+    "hash": "07eca8059c216ae1a8ca9220a94f2fb2ec4472e8d58fdabc761d245a295f1533"
+  },
+  "disclosedOn": "2008-08-04",
+  "confirmedOn": "2008-08-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "insider",
+    "motive": "financial",
+    "actorType": "insider"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 2500000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Countrywide Home Loans"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49460",
+      "name": "Countrywide Home Loans"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.com/article/1319477/fbi-flash-drive-used-to-steal-countrywide-data.html",
+    "https://www.housingwire.com/articles/former-countrywide-employee-serve-time-data-theft/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Countrywide Home Loans analyst sold customer data copied to USB drives",
+      "summary": "A senior financial analyst in Countrywide Home Loans' subprime mortgage unit was arrested in early August 2008, accused of copying customers' personal and account data from his work computer onto his own flash drives over two years and selling it to third parties. He later pleaded guilty to unlawfully disclosing Social Security numbers; reporting on his September 2011 sentencing says he admitted saving data on 2.5 million people, of whom at least 50,000 had data disclosed. Countrywide, by then part of Bank of America, spent $1.2 million notifying those affected and $15.75 million on credit monitoring, and was awarded $1.2 million in restitution."
+    },
+    "fr": {
+      "title": "Countrywide Home Loans : un analyste a revendu des données clients",
+      "summary": "Un analyste financier senior de la division de prêts subprime de Countrywide Home Loans a été arrêté début août 2008, accusé d'avoir copié pendant deux ans des données personnelles et bancaires de clients depuis son poste de travail sur ses propres clés USB et de les avoir vendues à des tiers. Il a ensuite plaidé coupable de divulgation illégale de numéros de sécurité sociale ; selon les comptes rendus de sa condamnation en septembre 2011, il a reconnu avoir copié les données de 2,5 millions de personnes, dont au moins 50 000 ont vu leurs données divulguées. Countrywide, entre-temps rachetée par Bank of America, a dépensé 1,2 million de dollars en notifications et 15,75 millions en surveillance de crédit, et a obtenu 1,2 million de dollars de restitution."
+    }
+  },
+  "publishedAt": "2026-12-09T21:52:44.908Z",
+  "createdAt": "2026-12-09T21:52:44.909Z",
+  "updatedAt": "2026-12-09T21:52:44.909Z"
+}
