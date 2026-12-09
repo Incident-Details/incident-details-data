@@ -1,0 +1,58 @@
+{
+  "id": "INC-2004-00002",
+  "state": "published",
+  "source": {
+    "key": "id:2004-03-09-japanet-takata",
+    "hash": "ac234d9e29e8fa8dd2564b6ee43e29d6ad2f324fcacfd29711a424cb244817ec"
+  },
+  "disclosedOn": "2004-03-09",
+  "confirmedOn": "2004-03-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "insider",
+    "actorType": "insider"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 513940
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Japanet Takata"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49604",
+      "name": "Japanet Takata"
+    }
+  ],
+  "references": [
+    "https://internet.watch.impress.co.jp/cda/news/2004/03/09/2371.html",
+    "https://internet.watch.impress.co.jp/cda/news/2004/10/07/4906.html",
+    "https://scan.netsecurity.ne.jp/article/2004/10/08/13914.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Japanet Takata: customer list leaked by former employees",
+      "summary": "Japanet Takata, the Japanese TV and radio shopping retailer, confirmed on 9 March 2004 that customer data had leaked after the Mainichi Shimbun asked it about a list of 149 people; it suspended its TV and radio sales broadcasts while it investigated. In October 2004 it said police in Sasebo had referred two former employees to prosecutors over customer data on some 400,000 people that they had copied for a direct-mail run around 1998 and had a printing contractor put onto other media, and that its own inquiry put the leak at 513,940 records. The data comprised names, gender, addresses, phone numbers and dates of birth, with occupation or employer for some; card details and purchase histories were not included."
+    },
+    "fr": {
+      "title": "Japanet Takata : fichier clients divulgué par d’anciens employés",
+      "summary": "Japanet Takata, le distributeur japonais de télé-achat et de vente par radio, a confirmé le 9 mars 2004 une fuite de données clients après que le Mainichi Shimbun l’eut interrogé sur une liste de 149 personnes ; il a suspendu ses émissions de vente à la télévision et à la radio pendant l’enquête. En octobre 2004, il a indiqué que la police de Sasebo avait transmis au parquet le dossier de deux anciens employés, au sujet de données d’environ 400 000 clients copiées vers 1998 pour un publipostage et qu’ils avaient fait reporter sur d’autres supports par un imprimeur sous-traitant, et que sa propre enquête chiffrait la fuite à 513 940 enregistrements. Les données comprenaient noms, sexe, adresses, téléphones et dates de naissance, avec la profession ou l’employeur pour certains ; ni données de carte ni historiques d’achat n’en faisaient partie."
+    }
+  },
+  "publishedAt": "2026-12-09T22:24:20.864Z",
+  "createdAt": "2026-12-09T22:24:20.869Z",
+  "updatedAt": "2026-12-09T22:24:20.869Z"
+}

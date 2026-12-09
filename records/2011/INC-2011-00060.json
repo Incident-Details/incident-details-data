@@ -1,0 +1,54 @@
+{
+  "id": "INC-2011-00060",
+  "state": "published",
+  "source": {
+    "key": "id:2011-05-27-spartanburg-regional-healthcare-system",
+    "hash": "24fa35135ac66880c95e0a3183efd59af431bd5fa6197c78b1d73ffbf911dac3"
+  },
+  "disclosedOn": "2011-05-27",
+  "confirmedOn": "2011-05-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "physical"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 400000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Spartanburg Regional Healthcare System"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49609",
+      "name": "Spartanburg Regional Healthcare System"
+    }
+  ],
+  "references": [
+    "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Spartanburg Regional: stolen computers held 400,000 patients' data",
+      "summary": "Spartanburg Regional Healthcare System in South Carolina reported to the US health department's Office for Civil Rights, in a filing dated 27 May 2011, that three unencrypted desktop computers and one unencrypted laptop awaiting repair were stolen from an IT employee's vehicle when he stopped at home, against policy, while moving them from an offsite location to the main hospital. The register gives 400,000 individuals affected, while its description speaks of 402,647 patients, whose names, addresses, dates of birth and Social Security numbers were exposed. The system notified patients and the media, offered a year of credit monitoring, encrypted all its computer hard drives and sanctioned the employee."
+    },
+    "fr": {
+      "title": "Spartanburg Regional : des ordinateurs volés contenaient les données de 400 000 patients",
+      "summary": "Le Spartanburg Regional Healthcare System, en Caroline du Sud, a déclaré au Bureau des droits civils du ministère américain de la Santé, dans une déclaration datée du 27 mai 2011, que trois ordinateurs de bureau et un portable non chiffrés, en attente de réparation, avaient été volés dans le véhicule d’un employé informatique qui s’était arrêté chez lui, contrairement aux règles, en les transportant d’un site extérieur vers l’hôpital principal. Le registre indique 400 000 personnes touchées, sa description parlant de 402 647 patients, dont les noms, adresses, dates de naissance et numéros de sécurité sociale ont été exposés. L’établissement a prévenu les patients et les médias, offert un an de surveillance de crédit, chiffré tous les disques durs de ses ordinateurs et sanctionné l’employé."
+    }
+  },
+  "publishedAt": "2026-12-09T22:24:21.900Z",
+  "createdAt": "2026-12-09T22:24:21.901Z",
+  "updatedAt": "2026-12-09T22:24:21.901Z"
+}

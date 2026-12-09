@@ -2,21 +2,26 @@
   "id": "INC-2022-03316",
   "state": "published",
   "source": {
-    "key": "rl:quantum:medlabpathology:2022-06-14",
-    "hash": "fadc5b1b032707c16719553b0cb85b7e62bb1fa5c0ed776ef2a46ce46f24a946"
+    "key": "id:2022-06-14-medlab-pathology",
+    "hash": "314bbb8561922e2fef432ece58c0de193344124a9d57c7bcbcb5eee036919802"
   },
   "disclosedOn": "2022-06-14",
+  "confirmedOn": "2022-10-27",
   "claim": {
-    "claimedOn": "2022-06-14"
+    "claimedOn": "2022-06-14",
+    "victimResponse": "confirmed",
+    "responseOn": "2022-10-27",
+    "responseSource": "https://ia.acs.org.au/article/2022/223-000-australians-in-medlab-pathology-breach.html",
+    "checkedOn": "2026-12-09"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "healthcare"
   ],
   "countries": [
     "AU"
@@ -26,6 +31,13 @@
     "leak-site",
     "quantum"
   ],
+  "figures": {
+    "peopleAffected": 223000
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "special"
+  },
   "victim": {
     "name": "Medlab Pathology"
   },
@@ -45,23 +57,22 @@
       "basis": "self-claimed"
     }
   ],
-  "crosswalk": {
-    "ransomlook": "quantum|Medlab Pathology"
-  },
   "references": [
+    "https://ia.acs.org.au/article/2022/223-000-australians-in-medlab-pathology-breach.html",
+    "https://fyi.org.nz/request/32554/response/134530/attach/html/6/Australian%20Clinical%20Labs%20ordered%20to%20pay%20penalties%20in%20relation%20to%20Medlab%20Pathology%20data%20breach%20in%20first%20for%20Privacy%20Act.pdf.html",
     "https://www.ransomlook.io/group/quantum"
   ],
   "texts": {
     "en": {
-      "title": "Medlab Pathology ransomware attack (Quantum, 2022)",
-      "summary": "Medlab Pathology was named on the Quantum data-leak (extortion) site on 14 June 2022. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Medlab Pathology: data on 223,000 people stolen and published (2022)",
+      "summary": "Medlab Pathology, a business of Australian Clinical Labs (ACL), was hit by an intrusion in February 2022; the Quantum group listed it on its leak site in June, and Australia's Cyber Security Centre told ACL that month that the data was on the dark web. ACL disclosed on 27 October 2022 that about 223,000 people were affected, including 17,539 health records, 28,286 credit card numbers and 128,608 Medicare numbers. On 8 October 2025 the Federal Court ordered ACL to pay A$5.8 million in the first civil penalty under the Privacy Act, in a case brought by the privacy regulator."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Medlab Pathology (Quantum, 2022)",
-      "summary": "Medlab Pathology a été désigné sur le site de fuite (extorsion) du groupe Quantum le 14 juin 2022. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Medlab Pathology : données de 223 000 personnes volées et publiées (2022)",
+      "summary": "Medlab Pathology, activité d’Australian Clinical Labs (ACL), a subi une intrusion en février 2022 ; le groupe Quantum l’a inscrite sur son site de fuite en juin, et le centre australien de cybersécurité a signalé à ACL ce mois-là que les données étaient sur le dark web. ACL a indiqué le 27 octobre 2022 qu’environ 223 000 personnes étaient touchées, dont 17 539 dossiers de santé, 28 286 numéros de carte bancaire et 128 608 numéros Medicare. Le 8 octobre 2025, la Cour fédérale a condamné ACL à 5,8 millions de dollars australiens, première sanction civile prononcée au titre du Privacy Act, à l’initiative du régulateur de la vie privée."
     }
   },
   "publishedAt": "2022-06-14T12:00:00.000Z",
   "createdAt": "2026-12-01T22:16:34.313Z",
-  "updatedAt": "2026-12-01T22:58:31.262Z"
+  "updatedAt": "2026-12-09T22:24:23.165Z"
 }

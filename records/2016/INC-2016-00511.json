@@ -1,0 +1,53 @@
+{
+  "id": "INC-2016-00511",
+  "state": "published",
+  "source": {
+    "key": "id:2016-02-17-beaufort-delta-health-and-social-services-authority",
+    "hash": "f17f72cb279c994099e3ddc2fd06aee8fcf80c620832edccd8734f18eef578a3"
+  },
+  "disclosedOn": "2016-02-17",
+  "confirmedOn": "2016-02-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "insider",
+    "actorType": "insider"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Beaufort Delta Health and Social Services Authority"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49611",
+      "name": "Beaufort Delta Health and Social Services Authority"
+    }
+  ],
+  "references": [
+    "https://www.canhealth.com/?p=4312",
+    "https://ntlegislativeassembly.ca/node/4185"
+  ],
+  "texts": {
+    "en": {
+      "title": "Inuvik hospital staff looked up patients' electronic records",
+      "summary": "Beaufort Delta Health and Social Services, which runs the hospital in Inuvik, Northwest Territories, said in February 2016 that an internal audit, prompted by a patient's complaint in October, had found possible inappropriate viewing of electronic health records by a small number of hospital employees; it hired two outside investigators, said the risk was contained and notified the territory's Information and Privacy Commissioner. In the Legislative Assembly in February 2018, a member described the commissioner's report as finding a culture of snooping on patient information at the hospital, with almost all staff having near full access to the system, and the health minister set out the new privacy policies, training and access limits that followed. No source read gives the number of patients or employees involved."
+    },
+    "fr": {
+      "title": "Hôpital d’Inuvik : des employés ont consulté des dossiers de patients",
+      "summary": "Beaufort Delta Health and Social Services, qui gère l’hôpital d’Inuvik dans les Territoires du Nord-Ouest, a indiqué en février 2016 qu’un audit interne, lancé après la plainte d’un patient en octobre, avait relevé une possible consultation abusive de dossiers de santé électroniques par un petit nombre d’employés de l’hôpital ; il a engagé deux enquêteurs externes, dit que le risque était maîtrisé et prévenu la commissaire à l’information et à la protection de la vie privée du territoire. À l’Assemblée législative, en février 2018, une députée a résumé le rapport de la commissaire comme constatant une culture de consultation indiscrète des données des patients à l’hôpital, presque tout le personnel ayant un accès quasi complet au système, et le ministre de la Santé a présenté les nouvelles règles de confidentialité, formations et limites d’accès qui ont suivi. Aucune source consultée ne donne le nombre de patients ou d’employés concernés."
+    }
+  },
+  "publishedAt": "2026-12-09T22:24:22.586Z",
+  "createdAt": "2026-12-09T22:24:22.587Z",
+  "updatedAt": "2026-12-09T22:24:22.587Z"
+}

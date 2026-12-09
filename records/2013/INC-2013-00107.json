@@ -2,13 +2,16 @@
   "id": "INC-2013-00107",
   "state": "published",
   "source": {
-    "key": "cb:reg:ca-ag:193d630d9c5ae476",
-    "hash": "9bfda6716ecf5bd337e7296a1008c43a1e3ae783acd5a1ba777a5d615ed18d7a"
+    "key": "id:2013-08-23-advocate-medical-group",
+    "hash": "c9df5c15f8ed728d2082bcd5b5bd1a5a84416d5be37b549b84e2680c27336887"
   },
   "disclosedOn": "2013-08-23",
   "occurredOn": "2013-07-15",
+  "confirmedOn": "2013-08-23",
   "classification": {
-    "confidence": "confirmed"
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "physical"
   },
   "sectors": [
     "healthcare"
@@ -17,7 +20,11 @@
     "US"
   ],
   "figures": {
-    "peopleAffected": 2029
+    "peopleAffected": 4029530
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
   },
   "victim": {
     "name": "Advocate Medical Group"
@@ -30,20 +37,21 @@
     }
   ],
   "references": [
-    "https://oag.ca.gov/privacy/databreach/list",
-    "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+    "https://www.nbcchicago.com/news/local/advocated-medical-park-ridge-theft/1961592/",
+    "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+    "https://oag.ca.gov/privacy/databreach/list"
   ],
   "texts": {
     "en": {
-      "title": "Advocate Medical Group: breach affecting 2,029 people, filed with 2 US regulators",
-      "summary": "Advocate Health and Hospitals Corporation d/b/a Advocate Medical Group notified the California Attorney General and the US Department of Health and Human Services' Office for Civil Rights of a breach affecting 2,029 people, which the filings date to 15 July 2013. The first filing on record is dated 23 August 2013. The registers give the cause as a hacking or IT incident. This record is built from the regulators' registers alone and says nothing they do not."
+      "title": "Advocate Medical Group: four stolen computers held data on 4 million patients",
+      "summary": "Four desktop computers were stolen on 15 July 2013 from an Advocate Medical Group office in Park Ridge, Illinois. They held names, addresses, dates of birth, Social Security numbers and some clinical information of 4,029,530 patients, as reported to the US health regulator (HHS); full medical records were not on them. Advocate began writing to patients on 23 August 2013 and offered credit monitoring. Advocate also reported two smaller incidents that year to HHS, which treated the three together in a $5.55 million settlement."
     },
     "fr": {
-      "title": "Advocate Medical Group : violation touchant 2 029 personnes, déclarée à 2 autorités américaines",
-      "summary": "Advocate Health and Hospitals Corporation d/b/a Advocate Medical Group a déclaré au procureur général de Californie et au Bureau des droits civils du ministère américain de la Santé une violation touchant 2 029 personnes, que les déclarations datent du 15 juillet 2013. La première déclaration recensée est datée du 23 août 2013. Les registres donnent pour cause un piratage ou un incident informatique. Cette fiche repose sur les seuls registres des autorités et ne dit rien de plus qu’eux."
+      "title": "Advocate Medical Group : quatre ordinateurs volés contenaient les données de 4 millions de patients",
+      "summary": "Quatre ordinateurs de bureau ont été volés le 15 juillet 2013 dans un cabinet d’Advocate Medical Group à Park Ridge (Illinois). Ils contenaient les noms, adresses, dates de naissance, numéros de sécurité sociale et certaines informations cliniques de 4 029 530 patients, selon la déclaration faite au régulateur américain de la santé (HHS) ; les dossiers médicaux complets n’y figuraient pas. Advocate a commencé à écrire aux patients le 23 août 2013 et a proposé une surveillance de crédit. Advocate a aussi déclaré deux incidents plus petits cette année-là ; le HHS a traité les trois ensemble dans un accord de 5,55 millions de dollars."
     }
   },
   "publishedAt": "2026-11-28T16:55:04.359Z",
   "createdAt": "2026-11-28T16:55:04.360Z",
-  "updatedAt": "2026-11-28T20:21:18.089Z"
+  "updatedAt": "2026-12-09T22:24:22.438Z"
 }

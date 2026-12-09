@@ -1,0 +1,54 @@
+{
+  "id": "INC-2011-00059",
+  "state": "published",
+  "source": {
+    "key": "id:2011-01-03-ankle-foot-center-of-tampa-bay",
+    "hash": "d9ac5b2a15ac944b9dd9ff06f4d38b0315dc60e12d7746cd83e23b3f3c080eb8"
+  },
+  "disclosedOn": "2011-01-03",
+  "confirmedOn": "2011-01-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 136000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Ankle + Foot Center of Tampa Bay"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49608",
+      "name": "Ankle + Foot Center of Tampa Bay"
+    }
+  ],
+  "references": [
+    "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ankle + Foot Center of Tampa Bay: patient server hacked",
+      "summary": "Ankle + Foot Center of Tampa Bay, a Florida practice, reported to the US health department's Office for Civil Rights, in a filing dated 3 January 2011, that its network server holding patients' electronic health information had been hacked, exposing demographic and clinical data including diagnoses and treatment details. The register's count field gives 156,000 individuals while its description speaks of 136,000 patients; this record uses the lower figure. The practice brought in the local FBI office for its investigation, hired a vendor to recover from a data crash and restore office operations, moved to a more secure cloud server and notified patients, the media and the regulator."
+    },
+    "fr": {
+      "title": "Ankle + Foot Center of Tampa Bay : serveur de patients piraté",
+      "summary": "Ankle + Foot Center of Tampa Bay, un cabinet de Floride, a déclaré au Bureau des droits civils du ministère américain de la Santé, dans une déclaration datée du 3 janvier 2011, que son serveur réseau contenant les données de santé électroniques des patients avait été piraté, exposant des données démographiques et cliniques, dont des diagnostics et des détails de traitement. Le champ de décompte du registre indique 156 000 personnes, mais sa description parle de 136 000 patients ; cette fiche retient le chiffre le plus bas. Le cabinet a fait appel au bureau local du FBI pour son enquête, engagé un prestataire pour se remettre d’une panne de données et rétablir le fonctionnement du cabinet, migré vers un serveur cloud mieux sécurisé et prévenu les patients, les médias et l’autorité."
+    }
+  },
+  "publishedAt": "2026-12-09T22:24:21.733Z",
+  "createdAt": "2026-12-09T22:24:21.737Z",
+  "updatedAt": "2026-12-09T22:24:21.737Z"
+}

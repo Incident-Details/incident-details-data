@@ -1,0 +1,52 @@
+{
+  "id": "INC-2019-00698",
+  "state": "published",
+  "source": {
+    "key": "id:2019-04-16-justdial",
+    "hash": "5b94dd0817d202bbe66c0fa8a135ed9e8f4484c7eb5ddc10a339eba5a12575a9"
+  },
+  "disclosedOn": "2019-04-16",
+  "confirmedOn": "2019-04-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Justdial"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49612",
+      "name": "Justdial"
+    }
+  ],
+  "references": [
+    "https://inc42.com/buzz/justdial-data-breach/",
+    "https://securityaffairs.com/wordpress/84033/breaking-news/justdial-data-leak.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Justdial: user profiles exposed through unprotected API",
+      "summary": "In April 2019 security researcher Rajshekhar Rajaharia reported that an unauthenticated Justdial API endpoint, left on the server from older app versions and reachable since about 2015, returned user profile data such as name, email, mobile number, address, gender, date of birth, photo, occupation and employer; The Hacker News and Security Affairs reported the exposure as affecting over 100 million users. On 18 April Justdial acknowledged a vulnerability in older app versions that exposed some basic user details from a mobile number, with no financial data, and said it had been fixed, while denying any breach of 100 million users. The researcher disputed that the problem was fully fixed; no source established how many records were actually accessed."
+    },
+    "fr": {
+      "title": "Justdial : profils d’utilisateurs exposés par une API non protégée",
+      "summary": "En avril 2019, le chercheur en sécurité Rajshekhar Rajaharia a signalé qu’un point d’accès d’API de Justdial sans authentification, resté sur le serveur depuis d’anciennes versions de l’application et accessible depuis 2015 environ, renvoyait des données de profil comme le nom, l’e-mail, le numéro de mobile, l’adresse, le sexe, la date de naissance, la photo, la profession et l’employeur ; The Hacker News et Security Affairs ont rapporté une exposition touchant plus de 100 millions d’utilisateurs. Le 18 avril, Justdial a reconnu une vulnérabilité dans d’anciennes versions de l’application exposant quelques données de base à partir d’un numéro de mobile, sans données financières, et dit l’avoir corrigée, tout en niant toute fuite touchant 100 millions d’utilisateurs. Le chercheur a contesté que le problème soit entièrement corrigé ; aucune source n’a établi combien d’enregistrements ont réellement été consultés."
+    }
+  },
+  "publishedAt": "2026-12-09T22:24:22.747Z",
+  "createdAt": "2026-12-09T22:24:22.748Z",
+  "updatedAt": "2026-12-09T22:24:22.748Z"
+}

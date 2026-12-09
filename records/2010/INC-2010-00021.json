@@ -1,0 +1,56 @@
+{
+  "id": "INC-2010-00021",
+  "state": "published",
+  "source": {
+    "key": "id:2010-02-13-avmed",
+    "hash": "92e6cb7ab32af81a2c2ce1c4b1bcdb3e71c9cfa0d42efd407f131ba2e39c816e"
+  },
+  "disclosedOn": "2010-02-13",
+  "confirmedOn": "2010-02-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "physical"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 1220000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "AvMed"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49607",
+      "name": "AvMed"
+    }
+  ],
+  "references": [
+    "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+    "https://www.internetnews.com/security/avmed-breach-exposes-200000-customers-info",
+    "https://www.news-medical.net/news/20100624/Stolen-computers-could-jeopardize-personal-records-of-12-million-health-plan-members.aspx"
+  ],
+  "texts": {
+    "en": {
+      "title": "AvMed: two laptops with 1.2 million members' data stolen",
+      "summary": "AvMed, a Florida health plan, found on 11 December 2009 that two laptops had been taken from a meeting room at its Gainesville corporate office; it reported the theft to police and in February 2010 began writing to more than 200,000 current and former members whose names, addresses, Social Security numbers and health information were on them. On 3 June 2010 AvMed said further investigation had found about 860,000 more people affected, and its filing with the US health department's Office for Civil Rights gives 1,220,000 individuals, with demographic and clinical data on laptops of questionable encryption. Reports at the time gave the initial count variously as about 200,000, 208,000 and 360,000."
+    },
+    "fr": {
+      "title": "AvMed : vol de deux ordinateurs portables avec les données de 1,2 million d’adhérents",
+      "summary": "AvMed, une assurance santé de Floride, a constaté le 11 décembre 2009 que deux ordinateurs portables avaient été dérobés dans une salle de réunion de son siège de Gainesville ; elle a signalé le vol à la police et, en février 2010, a commencé à écrire à plus de 200 000 adhérents, actuels et anciens, dont les noms, adresses, numéros de sécurité sociale et données de santé s’y trouvaient. Le 3 juin 2010, AvMed a indiqué qu’une enquête approfondie avait révélé environ 860 000 personnes de plus, et sa déclaration au Bureau des droits civils du ministère américain de la Santé fait état de 1 220 000 personnes, avec des données démographiques et cliniques sur des portables au chiffrement incertain. Les articles de l’époque donnaient le premier décompte tantôt à environ 200 000, tantôt à 208 000 ou 360 000."
+    }
+  },
+  "publishedAt": "2026-12-09T22:24:21.567Z",
+  "createdAt": "2026-12-09T22:24:21.568Z",
+  "updatedAt": "2026-12-09T22:24:21.568Z"
+}

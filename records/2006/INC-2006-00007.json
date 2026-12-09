@@ -1,0 +1,61 @@
+{
+  "id": "INC-2006-00007",
+  "state": "published",
+  "source": {
+    "key": "id:2006-09-07-chase-card-services",
+    "hash": "0713281520ad2d938212a7b9f5680034edbb72c52e23d4bca4320a944d6b14f6"
+  },
+  "disclosedOn": "2006-09-07",
+  "confirmedOn": "2006-09-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "insider",
+    "actorType": "insider"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 2600000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Chase Card Services"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49605",
+      "name": "Chase Card Services"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49606",
+      "name": "Circuit City"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.com/article/2547684/chase-discards-tapes-with-data-on-2-6m-circuit-city-customers.html",
+    "https://www.foxnews.com/story/chase-tosses-personal-information-on-2-6-million-credit-card-holders"
+  ],
+  "texts": {
+    "en": {
+      "title": "Chase Card Services: tapes with Circuit City cardholder data thrown out",
+      "summary": "Chase Card Services, the JPMorgan Chase card unit that issues Circuit City's credit cards, said on 7 September 2006 that staff had mistakenly treated five computer tapes as rubbish in July; the tapes, in a locked box, were compacted and buried in a landfill. They held personal information on about 2.6 million current and former Circuit City cardholders, including Social Security numbers for some. Chase called it human error found in a scheduled security audit, told law enforcement, said it had seen no sign the data was accessed or misused, and offered a year of credit monitoring to those whose Social Security numbers were on the tapes."
+    },
+    "fr": {
+      "title": "Chase Card Services : des bandes de données Circuit City jetées",
+      "summary": "Chase Card Services, la branche cartes de JPMorgan Chase qui émet les cartes de crédit Circuit City, a annoncé le 7 septembre 2006 que du personnel avait pris par erreur cinq bandes informatiques pour des déchets en juillet ; les bandes, dans une boîte verrouillée, ont été compactées et enfouies dans une décharge. Elles contenaient des données personnelles d’environ 2,6 millions de titulaires, actuels et anciens, de cartes Circuit City, dont des numéros de sécurité sociale pour une partie d’entre eux. Chase parle d’une erreur humaine relevée lors d’un audit de sécurité programmé, a prévenu les forces de l’ordre, dit n’avoir vu aucun signe d’accès ou d’usage frauduleux et a offert un an de surveillance de crédit aux personnes dont le numéro figurait sur les bandes."
+    }
+  },
+  "publishedAt": "2026-12-09T22:24:21.270Z",
+  "createdAt": "2026-12-09T22:24:21.271Z",
+  "updatedAt": "2026-12-09T22:24:21.271Z"
+}
