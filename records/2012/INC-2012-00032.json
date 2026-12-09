@@ -5,13 +5,18 @@
     "key": "cb:reg:ca-ag:b95f1cdf8f3cf929",
     "hash": "2e1c94c419c168164e951c6ec9be32256dd1e573c97be0f9d1d7108ad41c6f3d"
   },
-  "disclosedOn": "2012-02-08",
+  "disclosedOn": "2011-11-10",
+  "occurredOn": "2011-11-06",
   "classification": {
     "confidence": "confirmed"
   },
   "sectors": [
     "unknown"
   ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
   "victim": {
     "name": "Valve"
   },
@@ -23,19 +28,20 @@
     }
   ],
   "references": [
-    "https://oag.ca.gov/privacy/databreach/list"
+    "https://oag.ca.gov/privacy/databreach/list",
+    "https://store.steampowered.com/news/6761/"
   ],
   "texts": {
     "en": {
       "title": "Valve: breach, filed with a US state regulator",
-      "summary": "Valve Corporation notified the California Attorney General of a breach. The first filing on record is dated 8 February 2012. The registers give no count of the people affected. This record is built from the regulators' registers alone and says nothing they do not."
+      "summary": "Valve Corporation notified the California Attorney General of a breach. The first filing on record is dated 8 February 2012. The registers give no count of the people affected. This record is built from the regulators' registers alone and says nothing they do not. In a message to all Steam users on 10 November 2011, Valve's chief executive said intruders who defaced the Steam forums on 6 November had also reached a database holding user names, hashed and salted passwords, game purchases, email and billing addresses and encrypted credit card information; Valve said it had no evidence the card numbers or personal information were taken."
     },
     "fr": {
       "title": "Valve : violation, déclarée à une autorité d’un État américain",
-      "summary": "Valve Corporation a déclaré au procureur général de Californie une violation. La première déclaration recensée est datée du 8 février 2012. Les registres ne donnent pas le nombre de personnes touchées. Cette fiche repose sur les seuls registres des autorités et ne dit rien de plus qu’eux."
+      "summary": "Valve Corporation a déclaré au procureur général de Californie une violation. La première déclaration recensée est datée du 8 février 2012. Les registres ne donnent pas le nombre de personnes touchées. Cette fiche repose sur les seuls registres des autorités et ne dit rien de plus qu’eux. Dans un message à tous les utilisateurs de Steam le 10 novembre 2011, le dirigeant de Valve a indiqué que les intrus qui avaient défiguré les forums Steam le 6 novembre avaient aussi atteint une base de données contenant noms d’utilisateur, mots de passe hachés et salés, achats de jeux, adresses électroniques et de facturation et données de carte bancaire chiffrées ; Valve disait n’avoir aucune preuve que les numéros de carte ou les données personnelles aient été emportés."
     }
   },
   "publishedAt": "2026-11-28T16:55:00.110Z",
   "createdAt": "2026-11-28T16:55:00.110Z",
-  "updatedAt": "2026-11-30T21:01:14.836Z"
+  "updatedAt": "2026-12-09T23:00:00.000Z"
 }

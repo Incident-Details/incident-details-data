@@ -5,13 +5,16 @@
     "key": "rl:alphv:reddit:2023-06-18",
     "hash": "5e74053bb7fb7771b60f163aa3ab20d9726b0578dc1f3f3a2582323c32cbe367"
   },
-  "disclosedOn": "2023-06-18",
+  "disclosedOn": "2023-02-09",
+  "occurredOn": "2023-02-05",
+  "confirmedOn": "2023-02-09",
   "claim": {
     "claimedOn": "2023-06-18"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
+    "vector": "phishing",
     "motive": "financial",
     "actorType": "criminal"
   },
@@ -23,6 +26,9 @@
     "leak-site",
     "alphv"
   ],
+  "harm": {
+    "data": "exposed"
+  },
   "victim": {
     "name": "Reddit"
   },
@@ -46,19 +52,20 @@
     "ransomlook": "alphv|The Reddit Files"
   },
   "references": [
-    "https://www.ransomlook.io/group/alphv"
+    "https://www.ransomlook.io/group/alphv",
+    "https://www.theregister.com/2023/06/20/reddit_confirms_blackcat_extortion_attempt/"
   ],
   "texts": {
     "en": {
       "title": "Reddit ransomware attack (ALPHV, 2023)",
-      "summary": "Reddit was named on the ALPHV data-leak (extortion) site on 18 June 2023. The record rests on the group's listing, as RansomLook recorded it."
+      "summary": "Reddit was named on the ALPHV data-leak (extortion) site on 18 June 2023. The record rests on the group's listing, as RansomLook recorded it. Reddit had disclosed on 9 February 2023 that a phishing campaign against its staff gave an intruder access to some internal code, limited contact details of employees and company contacts, and limited advertiser information; in June 2023 it confirmed that ALPHV's claim concerned that February intrusion. The 80 GB and the ransom demand are the group's own figures."
     },
     "fr": {
       "title": "Attaque par rançongiciel contre Reddit (ALPHV, 2023)",
-      "summary": "Reddit a été désigné sur le site de fuite (extorsion) du groupe ALPHV le 18 juin 2023. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "summary": "Reddit a été désigné sur le site de fuite (extorsion) du groupe ALPHV le 18 juin 2023. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée. Reddit avait indiqué le 9 février 2023 qu’une campagne d’hameçonnage visant ses salariés avait donné à un intrus l’accès à une partie de son code interne, à des coordonnées limitées de salariés et de contacts, et à des informations limitées sur des annonceurs ; en juin 2023, elle a confirmé que la revendication d’ALPHV portait sur cette intrusion de février. Les 80 Go et la rançon demandée sont les chiffres du groupe."
     }
   },
   "publishedAt": "2023-06-18T12:00:00.000Z",
   "createdAt": "2026-12-01T22:19:25.239Z",
-  "updatedAt": "2026-12-01T22:19:25.239Z"
+  "updatedAt": "2026-12-09T23:00:00.000Z"
 }
