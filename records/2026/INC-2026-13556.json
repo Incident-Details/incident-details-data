@@ -20,11 +20,12 @@
     "JP"
   ],
   "figures": {
+    "recordsAffected": 1700000,
     "peopleAffected": 91364
   },
   "harm": {
     "data": "exposed",
-    "sensitivity": "basic",
+    "sensitivity": "credentials",
     "disrupted": true
   },
   "victim": {
@@ -38,19 +39,21 @@
     }
   ],
   "references": [
-    "https://www.security-next.com/193709"
+    "https://www.security-next.com/193709",
+    "https://www.techno-edge.net/article/2026/12/07/5917.html",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210054"
   ],
   "texts": {
     "en": {
-      "title": "Tokyu Recreation: 109 Cinemas site breach halts online ticket sales",
-      "summary": "Tokyu Recreation, which runs the 109 Cinemas chain in Japan, said a third party accessed the film information pages of its website early on 1 December 2026 and compromised related systems. It suspended all web services that evening, sold tickets only at cinema counters and machines on 3 December and stopped new sales for 4 to 6 December screenings. It said the data of up to 91,364 people who entered some of its web campaigns between August 2014 and February 2024 (names, addresses, phone numbers, occupations, ages, email addresses and loyalty numbers) may have leaked."
+      "title": "Tokyu Recreation: 109 Cinemas breach, about 1.7m member records",
+      "summary": "Tokyu Recreation, which runs the 109 Cinemas chain in Japan, said a third party accessed its website early on 1 December 2026; on 2 December it said the data of up to 91,364 people who entered web campaigns between 2014 and 2024 may have leaked. In its second report on 5 December it said about 1.7 million Cinema Point Card member records (member number, login ID, name, date of birth, gender, address, phone, email and password) had very likely leaked as well, without card or payment data, and that it had reported to the Personal Information Protection Commission and the police. It closed all its cinemas on 8 and 9 December and suspended ticket sales for later screenings while it checks its systems."
     },
     "fr": {
-      "title": "Tokyu Recreation : intrusion sur le site de 109 Cinemas, billetterie en ligne arrêtée",
-      "summary": "Tokyu Recreation, qui exploite la chaîne 109 Cinemas au Japon, a indiqué qu’un tiers avait accédé aux pages d’information sur les films de son site tôt le 1er décembre 2026 et compromis des systèmes liés. Elle a suspendu tous ses services web le soir même, vendu les billets uniquement aux guichets et bornes le 3 décembre et arrêté les nouvelles ventes pour les séances du 4 au 6 décembre. Elle indique que les données de jusqu’à 91 364 personnes ayant participé à certaines campagnes web entre août 2014 et février 2024 (nom, adresse, téléphone, profession, âge, e-mail et numéro de fidélité) ont pu fuiter."
+      "title": "Tokyu Recreation : 109 Cinemas piraté, environ 1,7 million de fiches de membres",
+      "summary": "Tokyu Recreation, qui exploite la chaîne 109 Cinemas au Japon, a indiqué qu’un tiers avait accédé à son site tôt le 1er décembre 2026 ; le 2 décembre, elle annonçait que les données de jusqu’à 91 364 participants à des campagnes web entre 2014 et 2024 avaient pu fuiter. Dans son deuxième communiqué, le 5 décembre, elle a ajouté qu’environ 1,7 million de fiches de membres de la Cinema Point Card (numéro de membre, identifiant, nom, date de naissance, sexe, adresse, téléphone, e-mail et mot de passe) avaient très probablement fuité aussi, sans données de carte ni de paiement, et qu’elle avait saisi la Commission de protection des informations personnelles et la police. Elle a fermé tous ses cinémas les 8 et 9 décembre et suspendu la vente des billets des séances suivantes le temps de vérifier ses systèmes."
     }
   },
   "publishedAt": "2026-12-05T17:57:39.958Z",
   "createdAt": "2026-12-05T17:57:39.958Z",
-  "updatedAt": "2026-12-05T17:57:39.958Z"
+  "updatedAt": "2026-12-09T07:00:00.000Z"
 }
