@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-13923",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-rockhouse-salzburg",
+    "hash": "31d270181a53334b67c70a03c19ea8e1988a7cc00ab8d089f66e9d4ea0656631"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "AT"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Rockhouse Salzburg"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49410",
+      "name": "Rockhouse Salzburg"
+    }
+  ],
+  "references": [
+    "https://www.derstandard.at/story/3000000353091/hackerangriff-auf-salzburger-rockhouse-kundendaten-gestohlen?ref=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rockhouse Salzburg: customer data copied from its old system",
+      "summary": "The Rockhouse, a concert venue in Salzburg, announced that checks carried out while modernising its IT had uncovered several unauthorised accesses since May 2024 in which unknown persons copied personal data, including customers' email addresses, from its previous system, Der Standard reported on 8 December 2026. The venue says its current website and connected ticketing system are not affected; it has not given a number of people."
+    },
+    "fr": {
+      "title": "Rockhouse Salzburg : des données clients copiées dans l’ancien système",
+      "summary": "Le Rockhouse, salle de concert de Salzbourg, a annoncé que des contrôles menés lors de la modernisation de son informatique avaient révélé plusieurs accès non autorisés depuis mai 2024, au cours desquels des inconnus ont copié des données personnelles, dont des adresses e-mail de clients, dans son ancien système, a rapporté Der Standard le 8 décembre 2026. La salle précise que son site actuel et le système de billetterie qui y est relié ne sont pas touchés ; elle n’a pas indiqué de nombre de personnes."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:09.401Z",
+  "createdAt": "2026-12-09T19:44:09.401Z",
+  "updatedAt": "2026-12-09T19:44:09.401Z"
+}

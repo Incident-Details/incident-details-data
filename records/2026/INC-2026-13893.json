@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-13893",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-16-legoland-korea",
+    "hash": "76daa16c647da5f5316c75a232c7f66c3ec832dc8ab21f71b6c90f22ebdecb79"
+  },
+  "disclosedOn": "2026-11-16",
+  "confirmedOn": "2026-11-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "LEGOLAND Korea"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49360",
+      "name": "LEGOLAND Korea"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48951",
+      "name": "accesso Technology Group"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210047"
+  ],
+  "texts": {
+    "en": {
+      "title": "LEGOLAND Korea: visitor data exposed twice via accesso's platform",
+      "summary": "LEGOLAND Korea said on 16 November 2026 that accesso, which runs its visitor booking system, had told it on 14 November of a breach; annual-pass holders' names, encrypted birth dates, addresses, emails, phone numbers and pass barcode numbers had been viewed by outsiders. On 7 December the park posted a further notice: accesso told it on 3 December that an unauthorised party had again reached customer data through the ticketing system on 22 November, this time names, country, region and city, ticket barcode numbers and partly masked emails and phone numbers; it reported this to the authorities and emailed affected customers on 6 December. The park says no card or bank data was exposed and is checking whether the barcodes were misused; it has not given the number of people affected."
+    },
+    "fr": {
+      "title": "LEGOLAND Korea : données de visiteurs exposées deux fois via accesso",
+      "summary": "LEGOLAND Korea a annoncé le 16 novembre 2026 qu’accesso, qui gère son système de réservation, l’avait informé le 14 novembre d’une intrusion : noms, dates de naissance chiffrées, adresses, e-mails, téléphones et codes-barres des abonnés annuels avaient été consultés par des tiers. Le 7 décembre, le parc a publié un nouvel avis : accesso lui a signalé le 3 décembre qu’un tiers non autorisé avait de nouveau accédé à des données clients par le système de billetterie le 22 novembre, cette fois noms, pays, région et ville, codes-barres des billets ainsi qu’e-mails et téléphones partiellement masqués ; il a prévenu les autorités et écrit aux clients concernés le 6 décembre. Le parc indique qu’aucune donnée de carte ou bancaire n’a été exposée et vérifie si les codes-barres ont été utilisés frauduleusement ; il n’a pas donné le nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:05.740Z",
+  "createdAt": "2026-12-09T19:44:05.741Z",
+  "updatedAt": "2026-12-09T19:44:05.741Z"
+}

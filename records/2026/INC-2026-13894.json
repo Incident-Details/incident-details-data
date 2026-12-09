@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13894",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-20-monadnock-community-hospital",
+    "hash": "2b3545060b398b731a2d4d24963015df321ac90ace9b5c43941ced694af08cba"
+  },
+  "disclosedOn": "2026-11-20",
+  "confirmedOn": "2026-11-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Monadnock Community Hospital"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-17101",
+      "name": "Monadnock Community Hospital"
+    }
+  ],
+  "references": [
+    "https://nhpr.org/nh-news/2026-11-23/cyber-incident-monadnock-community-hospital-peterborough-newhampshire"
+  ],
+  "texts": {
+    "en": {
+      "title": "Monadnock Community Hospital: cyber incident halts lab and radiology",
+      "summary": "Monadnock Community Hospital in Peterborough, New Hampshire, said a cyber incident behind an IT outage that began on 8 November 2026 had cut phone and fax lines at its Jaffrey and Antrim clinics, cancelled outpatient radiology and laboratory visits and some major elective surgeries, and put the hospital on ambulance diversion, while the emergency department stayed open, New Hampshire Public Radio reported on 23 November. The hospital has not said whether data was affected."
+    },
+    "fr": {
+      "title": "Monadnock Community Hospital : un incident cyber suspend analyses et radiologie",
+      "summary": "Le Monadnock Community Hospital de Peterborough (New Hampshire) a indiqué qu’un incident cyber, à l’origine d’une panne informatique commencée le 8 novembre 2026, a coupé les lignes téléphoniques et de fax de ses cliniques de Jaffrey et d’Antrim, fait annuler les rendez-vous externes de radiologie et de laboratoire et certaines grosses opérations programmées, et entraîné le détournement des ambulances, les urgences restant ouvertes, selon la radio publique du New Hampshire le 23 novembre. L’hôpital n’a pas dit si des données avaient été touchées."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:05.810Z",
+  "createdAt": "2026-12-09T19:44:05.811Z",
+  "updatedAt": "2026-12-09T19:44:05.811Z"
+}

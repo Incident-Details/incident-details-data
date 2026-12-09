@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13900",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-03-mhlw-tomoiku-project-site",
+    "hash": "097fa025f779feb4e963c15b8163ad08c196ec25f929c1e58ae327166a0a4a97"
+  },
+  "disclosedOn": "2026-12-03",
+  "confirmedOn": "2026-12-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 6508
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Ministry of Health, Labour and Welfare"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49376",
+      "name": "Ministry of Health, Labour and Welfare"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49377",
+      "name": "Hakuhodo"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49378",
+      "name": "Cocoon Eight"
+    }
+  ],
+  "references": [
+    "https://www.mhlw.go.jp/stf/newpage_77767.html",
+    "https://www.security-next.com/193759"
+  ],
+  "texts": {
+    "en": {
+      "title": "Japan's labour ministry: Tomoiku project site breached, 6,508 people",
+      "summary": "Japan's Ministry of Health, Labour and Welfare said on 3 December 2026 that a third party had gained access to the website of its Tomoiku project, which promotes shared parenting, and that personal data of 6,508 people may have leaked, as reported by the contractor Hakuhodo and the subcontractor Cocoon Eight that runs the site. Users of the posting features and event applicants (email addresses and phone numbers) and some company contacts (names and contact details) are concerned. The attacking IP address was blocked and malicious programs removed; the ministry has seen no misuse and will contact the people affected."
+    },
+    "fr": {
+      "title": "Ministère japonais du Travail : site du projet Tomoiku piraté",
+      "summary": "Le ministère japonais de la Santé, du Travail et des Affaires sociales a annoncé le 3 décembre 2026 qu’un tiers avait accédé au site de son projet Tomoiku, consacré au partage des tâches parentales, et que les données personnelles de 6 508 personnes pourraient avoir fuité, selon le prestataire Hakuhodo et son sous-traitant Cocoon Eight, qui gère le site. Sont concernés les utilisateurs des fonctions de publication et les inscrits aux événements (adresses e-mail et téléphones) ainsi que certains contacts d’entreprises (noms et coordonnées). L’adresse IP d’origine a été bloquée et des programmes malveillants supprimés ; le ministère n’a constaté aucun usage frauduleux et contactera les personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:06.950Z",
+  "createdAt": "2026-12-09T19:44:06.950Z",
+  "updatedAt": "2026-12-09T19:44:06.950Z"
+}

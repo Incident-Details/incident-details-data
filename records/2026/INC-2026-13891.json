@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-13891",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-12-softwareok",
+    "hash": "44a8ca26c7bc8bf27edc4600be1cd0cf1938c8274c73b92753e04ddbe58e2abf"
+  },
+  "disclosedOn": "2026-11-12",
+  "classification": {
+    "confidence": "reported",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "SoftwareOK"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49354",
+      "name": "SoftwareOK"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/desktopok",
+      "name": "DesktopOK"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/q-dir",
+      "name": "Q-Dir"
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-Windows-utilities-compromised-to-push-Python-rat/"
+  ],
+  "texts": {
+    "en": {
+      "title": "SoftwareOK: Q-Dir and DesktopOK installers trojanised on its site",
+      "summary": "Trojanised installers of Q-Dir and DesktopOK, free Windows tools by developer Nenad Hrg, were served from the official SoftwareOK website for a time and dropped a Python remote-access trojan alongside the real program, as security researchers first reported on 12 November 2026 and AhnLab confirmed. SoftwareOK told the researcher who raised the alarm that a trojanised installer had been downloadable from its site before being replaced, though it also described an update as a false positive; Q-Dir 12.83 to 12.85 and DesktopOK 12.82 and 12.85 are named as affected. Microsoft, which says it began investigating on 9 November, described a second, native backdoor; how the files were swapped and how many users were infected are unknown."
+    },
+    "fr": {
+      "title": "SoftwareOK : installeurs de Q-Dir et DesktopOK piégés sur son site",
+      "summary": "Des installeurs piégés de Q-Dir et DesktopOK, outils gratuits pour Windows du développeur Nenad Hrg, ont été distribués un temps depuis le site officiel de SoftwareOK et installaient un cheval de Troie d’accès à distance en Python en plus du vrai programme, comme des chercheurs l’ont signalé dès le 12 novembre 2026 et comme AhnLab l’a confirmé. SoftwareOK a indiqué au chercheur à l’origine de l’alerte qu’un installeur piégé avait été téléchargeable sur son site avant d’être remplacé, tout en qualifiant une mise à jour de faux positif ; Q-Dir 12.83 à 12.85 et DesktopOK 12.82 et 12.85 sont cités. Microsoft, qui dit avoir commencé à enquêter le 9 novembre, a décrit une seconde porte dérobée native ; on ignore comment les fichiers ont été remplacés et combien d’utilisateurs ont été infectés."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:05.295Z",
+  "createdAt": "2026-12-09T19:44:05.295Z",
+  "updatedAt": "2026-12-09T19:44:05.295Z"
+}

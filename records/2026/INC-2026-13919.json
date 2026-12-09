@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-13919",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-mula",
+    "hash": "93f27abe182bf6834965bba8bd23843c63cf89db98d1fb7201cfa32516d0e9b9"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "MULA"
+  },
+  "actorNames": [
+    "Alduin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49402",
+      "name": "MULA"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01585",
+      "name": "Alduin",
+      "basis": "self-claimed",
+      "source": "https://frenchbreaches.com/alertes/mula-cyberattaque-fuite-donnees-portage-salarial-mxdfa7jc07dxh68mld4w"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/mula-cyberattaque-fuite-donnees-portage-salarial-mxdfa7jc07dxh68mld4w"
+  ],
+  "texts": {
+    "en": {
+      "title": "MULA: portage-salarial simulator users' data posted on a forum",
+      "summary": "On 7 December 2026 an actor calling himself Alduin posted on a cybercriminal forum a file presented as coming from MULA, an income simulator for freelancers sold to salary-portage firms and run on simulation-portage-salarial.fr. FrenchBreaches describes about 8,300 rows with names, email addresses, mobile numbers, département, user IDs, record dates and client-company references, some from 2022, and no passwords or bank details. The claim is rated credible but unconfirmed; MULA's publisher had not responded."
+    },
+    "fr": {
+      "title": "MULA : les données d’utilisateurs d’un simulateur de portage publiées",
+      "summary": "Le 7 décembre 2026, un acteur se faisant appeler Alduin a publié sur un forum cybercriminel un fichier présenté comme issu de MULA, simulateur de revenus pour indépendants proposé aux sociétés de portage salarial et exploité sur simulation-portage-salarial.fr. FrenchBreaches décrit environ 8 300 lignes avec noms, adresses e-mail, numéros de mobile, département, identifiants, dates de création et références d’entreprises clientes, certaines de 2022, sans mots de passe ni coordonnées bancaires. La revendication est jugée crédible mais non confirmée ; l’éditeur de MULA n’avait pas réagi."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:08.867Z",
+  "createdAt": "2026-12-09T19:44:08.867Z",
+  "updatedAt": "2026-12-09T19:44:08.867Z"
+}

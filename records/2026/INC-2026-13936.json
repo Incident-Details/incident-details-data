@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13936",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-08-korea-securities-depository",
+    "hash": "4d643bfa0668299ca433b98e0bd1691759d30142639608a81ba9ef62afb3604e"
+  },
+  "disclosedOn": "2026-12-08",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Korea Securities Depository"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49421",
+      "name": "Korea Securities Depository"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=147860"
+  ],
+  "texts": {
+    "en": {
+      "title": "Korea Securities Depository: registrar site hacked, addresses taken",
+      "summary": "The Korea Securities Depository said on 8 December 2026 that its securities registrar website, used by issuers and shareholders to look up dividend payments and heirs' financial holdings, had been hacked. It detected the intrusion at 11:17 that day, blocked three suspect IP addresses and cut all outside access at 12:07; early findings show that some individual shareholders' home addresses left the system. It reported to the financial authorities and the Personal Information Protection Commission and will notify the shareholders concerned; the number affected is not yet known."
+    },
+    "fr": {
+      "title": "Korea Securities Depository : site du teneur de registre piraté",
+      "summary": "Le dépositaire central sud-coréen, Korea Securities Depository, a annoncé le 8 décembre 2026 le piratage de son site de tenue de registre, où émetteurs et actionnaires consultent les dividendes et les avoirs financiers des successions. Il a détecté l’intrusion à 11 h 17 ce jour-là, bloqué trois adresses IP suspectes et coupé tout accès extérieur à 12 h 07 ; les premières constatations montrent que des adresses personnelles d’actionnaires sont sorties du système. Il a prévenu les autorités financières et la Commission de protection des informations personnelles et informera les actionnaires concernés ; leur nombre n’est pas encore connu."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:10.405Z",
+  "createdAt": "2026-12-09T19:44:10.406Z",
+  "updatedAt": "2026-12-09T19:44:10.406Z"
+}

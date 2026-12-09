@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-13939",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-08-urzad-transportu-kolejowego",
+    "hash": "4d2d691a29c3d3ac6c7088b55dcdb2e7c836d9cb3779cd91c94c9a772aec7ba3"
+  },
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Urząd Transportu Kolejowego"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49424",
+      "name": "Urząd Transportu Kolejowego"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/wyciekly-dane-maszynistow-zhakowano-utk"
+  ],
+  "texts": {
+    "en": {
+      "title": "Polish Office of Rail Transport: train drivers' data stolen",
+      "summary": "Poland's Office of Rail Transport (UTK) said on 8 December 2026 that an attack detected on 26 November gave intruders access to its Kolejowe e-Bezpieczeństwo system and mail: they took the names, PESEL numbers and licence numbers of about 4,500 train drivers who applied for a licence in 2016, the system's users' names, employers and email addresses, a list of all UTK email users and some sent correspondence with personal data and scanned documents. UTK cut the access, says it fixed the exploited flaw, reset all staff passwords, suspended the application and notified the data protection authority and national cybersecurity bodies."
+    },
+    "fr": {
+      "title": "Office polonais du transport ferroviaire : données de conducteurs de train volées",
+      "summary": "L’Office polonais du transport ferroviaire (UTK) a indiqué le 8 décembre 2026 qu’une attaque détectée le 26 novembre avait donné accès à son système Kolejowe e-Bezpieczeństwo et à sa messagerie : les intrus ont pris les noms, numéros PESEL et numéros de licence d’environ 4 500 conducteurs de train ayant demandé une licence en 2016, les noms, employeurs et adresses e-mail des utilisateurs du système, la liste de tous les utilisateurs de la messagerie de l’UTK et une partie du courrier envoyé avec des données personnelles et des documents scannés. L’UTK a coupé l’accès, dit avoir corrigé la faille exploitée, réinitialisé tous les mots de passe du personnel, suspendu l’application et prévenu l’autorité de protection des données et les instances nationales de cybersécurité."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:10.628Z",
+  "createdAt": "2026-12-09T19:44:10.629Z",
+  "updatedAt": "2026-12-09T19:44:10.629Z"
+}

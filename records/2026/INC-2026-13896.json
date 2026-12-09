@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-13896",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-27-okinawa-general-bureau",
+    "hash": "467ae8d68909ce52c5b0e6cc1397f69d092ee2335b7601aaaea1d0f02f83fd7c"
+  },
+  "disclosedOn": "2026-11-27",
+  "confirmedOn": "2026-11-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 68091
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Okinawa General Bureau"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49362",
+      "name": "Okinawa General Bureau"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/09/56998.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Okinawa General Bureau: Microsoft 365 mailboxes accessed",
+      "summary": "The Okinawa General Bureau of Japan's Cabinet Office said on 27 November 2026 that someone had misused login credentials to enter mailboxes in its Microsoft 365 service. Mail sent and received by 15 accounts between June 2024 and July 2026 may have been exposed, including 68,091 emails containing personal data: 7,900 names, 9,567 email addresses, 1,343 phone numbers, 1,432 affiliations or titles and 107 postal addresses. The bureau is investigating with an outside specialist and will notify the people concerned; it has not said how the credentials were obtained."
+    },
+    "fr": {
+      "title": "Bureau général d’Okinawa : boîtes mail Microsoft 365 consultées",
+      "summary": "Le Bureau général d’Okinawa, rattaché au Cabinet Office japonais, a annoncé le 27 novembre 2026 qu’un tiers avait utilisé frauduleusement des identifiants pour accéder à des boîtes aux lettres de son service Microsoft 365. Les messages envoyés et reçus par 15 comptes entre juin 2024 et juillet 2026 pourraient avoir été exposés, dont 68 091 e-mails contenant des données personnelles : 7 900 noms, 9 567 adresses e-mail, 1 343 numéros de téléphone, 1 432 affiliations ou fonctions et 107 adresses postales. Le bureau enquête avec un spécialiste externe et préviendra les personnes concernées ; il n’a pas dit comment les identifiants ont été obtenus."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:05.946Z",
+  "createdAt": "2026-12-09T19:44:05.947Z",
+  "updatedAt": "2026-12-09T19:44:05.947Z"
+}

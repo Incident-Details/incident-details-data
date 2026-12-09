@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-13898",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-30-goodoc",
+    "hash": "9f0b50b7d2c811b17955b54a290dcb94858949426ee926b0654365037efdd69a"
+  },
+  "disclosedOn": "2026-11-30",
+  "occurredOn": "2026-11-27",
+  "confirmedOn": "2026-11-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 93332
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Goodoc"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49372",
+      "name": "Goodoc"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=147822"
+  ],
+  "texts": {
+    "en": {
+      "title": "Goodoc: hospital booking data of 93,332 people taken",
+      "summary": "Goodoc, a South Korean platform for booking hospital appointments, said on 30 November 2026 that an outsider had entered its reservation management system on 27 November through a flaw in API authentication, and reported the leak to the Personal Information Protection Commission. It put the number of people affected at 93,332; names, dates of birth, addresses, gender, hospital booking records and legal-guardian details are involved. On 7 December a seller on a dark-web forum offered \"Goodoc data\" said to hold 5.8 million rows; researchers quoted by Boannews found part of the sample genuine but could not check the size or the origin, and the link to the November breach is not established."
+    },
+    "fr": {
+      "title": "Goodoc : données de réservation de 93 332 patients dérobées",
+      "summary": "Goodoc, plateforme sud-coréenne de prise de rendez-vous à l’hôpital, a annoncé le 30 novembre 2026 qu’un tiers s’était introduit le 27 novembre dans son système de gestion des réservations grâce à une faille d’authentification de son API, et a signalé la fuite à la Commission de protection des informations personnelles. Elle chiffre à 93 332 le nombre de personnes concernées : noms, dates de naissance, adresses, sexe, historiques de réservation et informations sur le représentant légal. Le 7 décembre, un vendeur a proposé sur un forum du dark web des « données Goodoc » de 5,8 millions de lignes, selon lui ; des chercheurs cités par Boannews jugent une partie de l’échantillon authentique sans pouvoir en vérifier le volume ni l’origine, et le lien avec la fuite de novembre n’est pas établi."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:06.564Z",
+  "createdAt": "2026-12-09T19:44:06.564Z",
+  "updatedAt": "2026-12-09T19:44:06.564Z"
+}

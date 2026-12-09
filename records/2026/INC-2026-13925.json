@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-13925",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-siewert-kau",
+    "hash": "5f293e2d52bc61543fa32ea5d8a16668d9ce93ee0e18cd25047cbfef91fa2830"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Siewert & Kau"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49412",
+      "name": "Siewert & Kau"
+    }
+  ],
+  "references": [
+    "https://siewert-kau.de/informationen-zum-cyberangriff-auf-siewert-kau/",
+    "https://borncity.com/blog/2026/12/08/siewert-kau-nach-insolvenz-auch-noch-cyberangriff-7-12-2026/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Siewert & Kau: IT distributor takes all systems offline after cyberattack",
+      "summary": "Siewert & Kau, an IT distributor based in Bergheim, Germany, said in a statement dated 7 December 2026 that it had detected a cyberattack on the preceding Saturday and had disconnected all its IT systems from the network as a precaution. It has brought in external forensic investigators and is in contact with North Rhine-Westphalia's investigating authorities; whether data was taken is still unclear, it has no concrete indication so far that personal data was affected, and its data protection officer is reporting the incident to the supervisory authority."
+    },
+    "fr": {
+      "title": "Siewert & Kau : le distributeur informatique coupe ses systèmes après une cyberattaque",
+      "summary": "Siewert & Kau, distributeur informatique établi à Bergheim, en Allemagne, a indiqué dans un communiqué daté du 7 décembre 2026 avoir détecté une cyberattaque le samedi précédent et avoir déconnecté par précaution tous ses systèmes informatiques du réseau. Il a fait appel à des experts en criminalistique et est en contact avec les autorités d’enquête de Rhénanie-du-Nord-Westphalie ; on ignore encore si des données ont été dérobées, l’entreprise n’a pour l’instant aucun indice concret d’atteinte aux données personnelles, et son délégué à la protection des données signale l’incident à l’autorité de contrôle."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:09.561Z",
+  "createdAt": "2026-12-09T19:44:09.562Z",
+  "updatedAt": "2026-12-09T19:44:09.562Z"
+}

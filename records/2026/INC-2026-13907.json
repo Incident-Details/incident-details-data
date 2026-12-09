@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-13907",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-06-bangkok-dusit-medical-services",
+    "hash": "7a429430ee73bbeebd41d4e0883b3616e0aa58964ee30f2c7d123422a4d406c2"
+  },
+  "disclosedOn": "2026-12-06",
+  "confirmedOn": "2026-12-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "TH"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Bangkok Dusit Medical Services"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49386",
+      "name": "Bangkok Dusit Medical Services"
+    }
+  ],
+  "references": [
+    "https://www.nationthailand.com/news/general/40074344"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bangkok Dusit Medical Services: affiliated hospitals hit, contact data offered",
+      "summary": "Bangkok Dusit Medical Services (BDMS), Thailand's largest private hospital group, confirmed on 6 December 2026 that some of its affiliated hospitals had been hit by cyberattacks in recent weeks, after posts on several online platforms offered for sale what sellers said was personal data of people who had used its hospitals. Its preliminary findings point to access to full names, phone numbers, email and postal addresses, but not to health information, card numbers or other financial data; it reported the incidents to the Personal Data Protection Committee office and the cybercrime police. It has not said which hospitals or how many people are affected."
+    },
+    "fr": {
+      "title": "Bangkok Dusit Medical Services : des hôpitaux attaqués, des coordonnées en vente",
+      "summary": "Bangkok Dusit Medical Services (BDMS), premier groupe hospitalier privé de Thaïlande, a confirmé le 6 décembre 2026 que certains de ses hôpitaux affiliés avaient subi des cyberattaques ces dernières semaines, après que des annonces sur plusieurs plateformes eurent proposé à la vente ce que leurs auteurs présentaient comme des données personnelles de patients du groupe. Ses premières constatations font état d’un accès aux noms, téléphones, adresses e-mail et postales, mais pas aux informations de santé, aux numéros de carte ni à d’autres données financières ; il a signalé les incidents au bureau de la Commission de protection des données personnelles et à la police de la cybercriminalité. Il n’a précisé ni les hôpitaux ni le nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:07.681Z",
+  "createdAt": "2026-12-09T19:44:07.681Z",
+  "updatedAt": "2026-12-09T19:44:07.681Z"
+}

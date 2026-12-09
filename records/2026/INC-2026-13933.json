@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-13933",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-08-elloha",
+    "hash": "81f8223a58ce3a68726661b945d8a0ff2399d0bcdfeb244bf3862cbb7fb1e194"
+  },
+  "disclosedOn": "2026-12-08",
+  "occurredOn": "2026-12-03",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "elloha"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-48756",
+      "name": "elloha"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/elloha-cyberattaque-fuite-donnees-voyageurs-reservations-decembre-2026-mxeykg6swgdw5zfiull"
+  ],
+  "texts": {
+    "en": {
+      "title": "elloha: booking confirmations enumerated, travellers' details viewed",
+      "summary": "elloha, a French booking platform for hotels, campsites and guest houses, told the establishments using it that on 3 December 2026, between 18:00 and 21:00, attackers ran an automated enumeration of booking numbers on its booking engine's confirmation pages and could view reservations without logging in, showing travellers' names, phone numbers, stay dates and amounts; it says no bank details or passwords were exposed and its servers were not entered. It fixed the flaw on 5 December, notified the CNIL, added to its criminal complaint and says it informed affected travellers; it has not given a total. elloha says this is separate from the October 2026 incident and warns of fraudsters posing as hotels to request payments."
+    },
+    "fr": {
+      "title": "elloha : des réservations consultées par énumération, données voyageurs exposées",
+      "summary": "elloha, plateforme française de réservation pour hôtels, campings et chambres d’hôtes, a indiqué aux établissements qui l’utilisent que le 3 décembre 2026, entre 18 h et 21 h, des attaquants ont énuméré automatiquement des numéros de réservation sur les pages de confirmation de son moteur de réservation et ont pu consulter des réservations sans se connecter, avec les noms et téléphones des voyageurs, les dates de séjour et les montants ; aucune coordonnée bancaire ni aucun mot de passe n’aurait été exposé et ses serveurs n’ont pas été pénétrés. Elle a corrigé la faille le 5 décembre, notifié la CNIL, complété sa plainte et dit avoir informé les voyageurs concernés, sans donner de total. elloha précise que l’incident est distinct de celui d’octobre 2026 et met en garde contre de faux hôtels réclamant des paiements."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:10.171Z",
+  "createdAt": "2026-12-09T19:44:10.172Z",
+  "updatedAt": "2026-12-09T19:44:10.172Z"
+}

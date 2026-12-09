@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13931",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-valneva",
+    "hash": "84cb1e707fd1122bc23177a4c70ad8bf20a83452893d9c82e7e978237a59b18b"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "claimedOn": "2026-12-07"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Valneva"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49417",
+      "name": "Valneva"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed",
+      "source": "https://frenchbreaches.com/alertes/valneva-cyberattaque-fuite-donnees-fabricant-vaccins-mxdmmbxioih9eapejy"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/valneva-cyberattaque-fuite-donnees-fabricant-vaccins-mxdmmbxioih9eapejy"
+  ],
+  "texts": {
+    "en": {
+      "title": "Valneva: vaccine maker listed by the 2027 Dataleaks group",
+      "summary": "On 7 December 2026 the 2027 Dataleaks group listed Valneva, the vaccine maker headquartered in Lyon, on its leak site, claiming internal documents, supplier bank details, invoices and financial documents, supplier registers, quality-control agreements, payment approvals and stability-test reports. FrenchBreaches rates the claim credible but unconfirmed; the claim does not mention patient or trial-participant data, and Valneva had made no statement by 7 December."
+    },
+    "fr": {
+      "title": "Valneva : le fabricant de vaccins revendiqué par 2027 Dataleaks",
+      "summary": "Le 7 décembre 2026, le groupe 2027 Dataleaks a inscrit Valneva, fabricant de vaccins dont le siège est à Lyon, sur son site de fuites en revendiquant des documents internes, des coordonnées bancaires de fournisseurs, des factures et documents financiers, des registres fournisseurs, des accords qualité, des validations de paiement et des rapports d’essais de stabilité. FrenchBreaches juge la revendication crédible mais non confirmée ; elle ne mentionne pas de données de patients ni de participants à des essais, et Valneva ne s’était pas exprimé au 7 décembre."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:10.027Z",
+  "createdAt": "2026-12-09T19:44:10.027Z",
+  "updatedAt": "2026-12-09T19:44:10.027Z"
+}

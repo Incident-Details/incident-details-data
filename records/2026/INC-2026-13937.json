@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-13937",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-08-ministerio-da-justica-portugal",
+    "hash": "303a71d015b46182d32d1923bfb33b424c4dfbd8e773db1591aafd2d5e849488"
+  },
+  "disclosedOn": "2026-12-08",
+  "occurredOn": "2026-12-07",
+  "confirmedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "PT"
+  ],
+  "harm": {
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Ministério da Justiça"
+  },
+  "actorNames": [
+    "Gothic Panda Enterprises"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49422",
+      "name": "Ministério da Justiça"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01614",
+      "name": "Gothic Panda Enterprises",
+      "basis": "self-claimed",
+      "source": "https://24noticias.sapo.pt/atualidade/artigos/portal-do-ministerio-da-justica-continua-em-baixo-apos-ataque-informatico-ministerio-garante-que-nao-ha-outros-sistemas-afetados"
+    }
+  ],
+  "references": [
+    "https://24noticias.sapo.pt/atualidade/artigos/portal-do-ministerio-da-justica-continua-em-baixo-apos-ataque-informatico-ministerio-garante-que-nao-ha-outros-sistemas-afetados",
+    "https://www.dn.pt/sociedade/ciberataque-plataforma-digital-da-justia-e-sites-institucionais-novamente-acessveis"
+  ],
+  "texts": {
+    "en": {
+      "title": "Portuguese Ministry of Justice: website defaced and taken offline",
+      "summary": "On the night of 7 December 2026 the home page of the Plataforma Digital da Justiça, a website of Portugal's Ministry of Justice, was replaced with a 'site seized' message signed Gothic Panda Enterprises and political caricatures, and the site was then put into maintenance. Early on 8 December the ministry confirmed a cybersecurity incident it described as a defacement of one of its websites, said Citius and the IRN and INPI portals were not affected, and said its justice IT institute was fixing the vulnerability it believes was exploited; the Polícia Judiciária and the National Cybersecurity Centre are investigating. On 9 December the ministry said the platform and the other affected institutional sites were reachable again."
+    },
+    "fr": {
+      "title": "Ministère de la Justice portugais : site défiguré puis mis hors ligne",
+      "summary": "Dans la nuit du 7 décembre 2026, la page d'accueil de la Plataforma Digital da Justiça, site du ministère de la Justice du Portugal, a été remplacée par un message « site saisi » signé Gothic Panda Enterprises accompagné de caricatures politiques, puis le site a été mis en maintenance. Tôt le 8 décembre, le ministère a confirmé un incident de cybersécurité qu'il qualifie de défiguration de l'un de ses sites, a indiqué que Citius et les portails de l'IRN et de l'INPI n'étaient pas touchés et que son institut informatique de la justice corrigeait la vulnérabilité probablement exploitée ; la Polícia Judiciária et le Centre national de cybersécurité enquêtent. Le 9 décembre, le ministère a annoncé que la plateforme et les autres sites institutionnels touchés étaient de nouveau accessibles."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:10.479Z",
+  "createdAt": "2026-12-09T19:44:10.479Z",
+  "updatedAt": "2026-12-09T19:44:10.479Z"
+}

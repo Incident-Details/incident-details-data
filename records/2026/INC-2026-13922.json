@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-13922",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-prefeitura-de-sao-leopoldo",
+    "hash": "cdbd79647f1c2b4c701b575c3bc7af0b8dec54454498000ee50717bc7b8fa6a1"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-12-07",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "credential-abuse",
+    "responseStatus": "resolved"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Prefeitura de São Leopoldo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49409",
+      "name": "Prefeitura de São Leopoldo"
+    }
+  ],
+  "references": [
+    "https://guiadeti.com.br/noticias/ataque-cibernetico-sistemas-prefeitura-sao-leopoldo-indisponiveis/",
+    "https://www.startcomunicacaosl.com.br/post/prefeitura-de-s%C3%A3o-leopoldo-restabelece-servi%C3%A7os-municipais-ap%C3%B3s-ataque-cibern%C3%A9tico"
+  ],
+  "texts": {
+    "en": {
+      "title": "São Leopoldo city hall: systems down after credential theft",
+      "summary": "The city hall of São Leopoldo, in Rio Grande do Sul, Brazil, said a cyberattack had made a large part of its digital systems unavailable from the afternoon of 7 December 2026, after outsiders obtained server credentials and reached its human-resources and public-resource management systems. Online services such as tax payment slips and certificates were disrupted days before the last property-tax instalment was due; the city filed a police report, said it had no confirmation of any leak of citizens' data, and on 8 December announced that all functions had been restored."
+    },
+    "fr": {
+      "title": "Mairie de São Leopoldo : systèmes à l'arrêt après un vol d'identifiants",
+      "summary": "La mairie de São Leopoldo, dans le Rio Grande do Sul au Brésil, a indiqué qu'une cyberattaque avait rendu indisponible une grande partie de ses systèmes numériques à partir de l'après-midi du 7 décembre 2026, après que des tiers ont obtenu des identifiants de serveurs et atteint ses systèmes de ressources humaines et de gestion des ressources publiques. Les services en ligne comme l'émission des avis de paiement d'impôts et des certificats ont été perturbés à quelques jours de la dernière échéance de la taxe foncière ; la mairie a porté plainte, a dit n'avoir aucune confirmation de fuite de données des citoyens et a annoncé le 8 décembre que toutes les fonctions étaient rétablies."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:09.322Z",
+  "createdAt": "2026-12-09T19:44:09.322Z",
+  "updatedAt": "2026-12-09T19:44:09.322Z"
+}

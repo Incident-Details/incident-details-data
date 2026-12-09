@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-13913",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-fenway-health",
+    "hash": "dad15db9abd906b91f4d063df2cb40473358e0c2b7c1db09d4a9b5de9636450b"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-09-03",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Fenway Health"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49392",
+      "name": "Fenway Health"
+    }
+  ],
+  "references": [
+    "https://www.hipaajournal.com/five-healthcare-providers-data-breaches/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fenway Health: network intrusion may have exposed patient files",
+      "summary": "Fenway Health, a Boston community health center, reported unauthorised access to its network between 3 and 9 September 2026, identified around 9 September, during which files holding patients' names, clinical, demographic and financial information may have been viewed or taken. It filed an interim count of at least 501 people with the federal health regulator (HHS OCR), according to the HIPAA Journal; notification letters will follow the data review."
+    },
+    "fr": {
+      "title": "Fenway Health : une intrusion a pu exposer des dossiers de patients",
+      "summary": "Fenway Health, centre de santé communautaire de Boston, a signalé un accès non autorisé à son réseau entre le 3 et le 9 septembre 2026, détecté vers le 9 septembre, au cours duquel des fichiers contenant noms, informations cliniques, démographiques et financières de patients ont pu être consultés ou dérobés. Il a déclaré un chiffre provisoire d’au moins 501 personnes au régulateur fédéral de la santé (HHS OCR), selon le HIPAA Journal ; les courriers aux personnes concernées suivront l’examen des données."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:08.103Z",
+  "createdAt": "2026-12-09T19:44:08.103Z",
+  "updatedAt": "2026-12-09T19:44:08.103Z"
+}

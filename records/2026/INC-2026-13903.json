@@ -1,0 +1,48 @@
+{
+  "id": "INC-2026-13903",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-04-nova-post",
+    "hash": "9264692fb0efb72ebb04b7ee97d5f739dd6c98b0cbed410fd848c4b2db10cab9"
+  },
+  "disclosedOn": "2026-12-04",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "victim": {
+    "name": "Nova Post"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49381",
+      "name": "Nova Post"
+    }
+  ],
+  "references": [
+    "https://novapost.com/pl-pl/news/cybersecurity-incident/",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-najwieksza-ukrainska-firme-kurierska-dziala-w-polsce"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nova Post: intrusion into part of the courier's internal IT system",
+      "summary": "Nova Post, the international courier arm of Ukraine's largest delivery group, said on 4 December 2026 that its security team had detected unauthorised access to part of its internal IT system on 30 November. Systems under review hold customer names, phone numbers, email and delivery addresses, shipment details, customs data and order and payment status; it says checks so far found no leak of card data or passwords, that services stayed available in every country, and that it took one web resource offline, is changing exposed credentials and notified the data protection authorities."
+    },
+    "fr": {
+      "title": "Nova Post : intrusion dans une partie du système interne du transporteur",
+      "summary": "Nova Post, filiale internationale du premier groupe de livraison ukrainien, a annoncé le 4 décembre 2026 que son équipe de sécurité avait détecté le 30 novembre un accès non autorisé à une partie de son système informatique interne. Les systèmes examinés contiennent noms, téléphones, adresses e-mail et de livraison des clients, détails d’envoi, données douanières et statuts de commande et de paiement ; selon l’entreprise, aucune fuite de données de carte ni de mots de passe n’a été constatée à ce stade, les services sont restés disponibles dans tous les pays, une ressource web a été mise hors ligne, les identifiants exposés sont changés et les autorités de protection des données ont été prévenues."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:07.159Z",
+  "createdAt": "2026-12-09T19:44:07.160Z",
+  "updatedAt": "2026-12-09T19:44:07.160Z"
+}

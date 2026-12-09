@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-13935",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-08-governo-do-estado-do-acre",
+    "hash": "832c4f1c588e9e54c2b2925164697acef926daba55f88cad7ec587533dea0f62"
+  },
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "harm": {
+    "data": "none",
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Governo do Estado do Acre"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49420",
+      "name": "Governo do Estado do Acre"
+    }
+  ],
+  "references": [
+    "https://ac24horas.com/2026/12/08/governo-afirma-que-servicos-afetados-por-ataque-na-oca-estao-praticamente-normalizados/",
+    "https://ecosdanoticia.net/2026/12/apos-denuncia-de-produtores-sefaz-aponta-ataque-hacker-nos-sistemas-da-oca-e-orienta-atendimento-no-bairro-bosque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Acre state government: cyberattack disrupts services at the Oca centres",
+      "summary": "The finance department of the Brazilian state of Acre said on 8 December 2026 that a cyberattack had hit the systems of several state agencies working in the Oca public-service centres, after farmers complained they had been unable to issue tax invoices there for days; it said its own systems were not compromised. The state administration department said its incident response team had contained the attack, restricted access between technology environments and gradually restored services, which were practically back to normal, and that its analyses found no sign that data had been breached, lost or compromised."
+    },
+    "fr": {
+      "title": "Gouvernement de l'État d'Acre : une cyberattaque perturbe les centres Oca",
+      "summary": "Le département des finances de l'État brésilien d'Acre a indiqué le 8 décembre 2026 qu'une cyberattaque avait touché les systèmes de plusieurs organismes de l'État installés dans les centres de services publics Oca, après que des agriculteurs se sont plaints de ne plus pouvoir y émettre de factures depuis plusieurs jours ; il précise que ses propres systèmes n'ont pas été compromis. Le département de l'administration de l'État a déclaré que son équipe de réponse aux incidents avait contenu l'attaque, restreint les accès entre environnements informatiques et rétabli progressivement les services, presque revenus à la normale, et que ses analyses n'avaient relevé aucun signe de violation, de perte ou de compromission de données."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:10.321Z",
+  "createdAt": "2026-12-09T19:44:10.321Z",
+  "updatedAt": "2026-12-09T19:44:10.321Z"
+}

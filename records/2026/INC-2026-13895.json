@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-13895",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-26-cj-olive-young",
+    "hash": "b65fa0cbcf4d0a1af4452df317cc6f1567cc6d73bf14b8325c5e3b0bc32342d1"
+  },
+  "disclosedOn": "2026-11-26",
+  "confirmedOn": "2026-11-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 790
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "CJ Olive Young"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49361",
+      "name": "CJ Olive Young"
+    }
+  ],
+  "references": [
+    "https://www.koreatimes.co.kr/business/companies/20261126/olive-young-reports-data-breach-affecting-790-people",
+    "https://www.boannews.com/news/articleView.html?idxno=147872"
+  ],
+  "texts": {
+    "en": {
+      "title": "CJ Olive Young: internal system accessed, data of 790 people leaked",
+      "summary": "CJ Olive Young, the South Korean health and beauty retailer, said on 26 November 2026 that an outside party had gained unauthorised access to an internal business system, confirmed on 23 November, exposing data of 790 people: 639 employees, 106 staff of partner companies and 45 customers. Membership numbers of all 790 were involved, and for some also names, IP addresses, member IDs, phone numbers, dates of birth and email addresses; the company said payment data and passwords were not. It isolated the system, disabled the attacker's account and notified the authorities; a later Boannews explainer described the cause as a system permission error rather than a hack."
+    },
+    "fr": {
+      "title": "CJ Olive Young : système interne consulté, données de 790 personnes",
+      "summary": "CJ Olive Young, enseigne sud-coréenne de produits de santé et de beauté, a annoncé le 26 novembre 2026 qu’un tiers avait accédé sans autorisation à un système de gestion interne, accès constaté le 23 novembre, exposant les données de 790 personnes : 639 salariés, 106 employés de partenaires et 45 clients. Les numéros de membre des 790 sont concernés et, pour certains, aussi noms, adresses IP, identifiants, téléphones, dates de naissance et e-mails ; l’entreprise affirme que les données de paiement et les mots de passe ne le sont pas. Elle a isolé le système, désactivé le compte de l’attaquant et prévenu les autorités ; un article explicatif ultérieur de Boannews attribue la cause à une erreur de droits d’accès plutôt qu’à un piratage."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:05.878Z",
+  "createdAt": "2026-12-09T19:44:05.878Z",
+  "updatedAt": "2026-12-09T19:44:05.878Z"
+}

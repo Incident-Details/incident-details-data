@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-13926",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-thomson-reuters",
+    "hash": "13d269feb3d75a5e52ad575950b31a9d93f7b87cc6fe6bdfdd834f5d37ae8d69"
+  },
+  "disclosedOn": "2026-12-07",
+  "claim": {
+    "victimResponse": "denied",
+    "responseOn": "2026-12-07",
+    "responseSource": "https://ca.finance.yahoo.com/news/canadian-cyber-agency-warned-thomson-210948914.html",
+    "checkedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "disputed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "stateAttributions": [
+    {
+      "by": "CA",
+      "basis": "government-attribution",
+      "source": "https://ca.finance.yahoo.com/news/canadian-cyber-agency-warned-thomson-210948914.html",
+      "country": "CN",
+      "certainty": "suspected"
+    }
+  ],
+  "victim": {
+    "name": "Thomson Reuters"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49413",
+      "name": "Thomson Reuters"
+    }
+  ],
+  "references": [
+    "https://ca.finance.yahoo.com/news/canadian-cyber-agency-warned-thomson-210948914.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Thomson Reuters: Canada warned of Chinese intrusion, company denies",
+      "summary": "Reuters reported on 7 December 2026 that the Canadian Centre for Cyber Security had warned Thomson Reuters in July that, according to an unnamed trusted partner, Chinese state-linked hackers had carried out reconnaissance, exploitation and exfiltration against the company since 2024 and that its Active Directory may have been fully compromised. Thomson Reuters said it investigated the alert and found no evidence that its systems or customers were affected, a conclusion it said outside experts validated; the Canadian agency declined to comment and China's embassy called the allegations groundless. Reuters said it could not independently verify either side."
+    },
+    "fr": {
+      "title": "Thomson Reuters : le Canada signale une intrusion chinoise, l'entreprise dément",
+      "summary": "Reuters a rapporté le 7 décembre 2026 que le Centre canadien pour la cybersécurité avait averti Thomson Reuters en juillet que, selon un partenaire de confiance non nommé, des pirates liés à l'État chinois avaient mené depuis 2024 des opérations de reconnaissance, d'exploitation et d'exfiltration contre l'entreprise, et que son Active Directory pouvait être entièrement compromis. Thomson Reuters a déclaré avoir enquêté sur l'alerte sans trouver d'indice que ses systèmes ou ses clients aient été touchés, conclusion validée selon elle par des experts externes ; l'agence canadienne n'a pas commenté et l'ambassade de Chine a jugé les accusations sans fondement. Reuters indique n'avoir pu vérifier ni l'une ni l'autre version."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:09.644Z",
+  "createdAt": "2026-12-09T19:44:09.644Z",
+  "updatedAt": "2026-12-09T19:44:09.644Z"
+}

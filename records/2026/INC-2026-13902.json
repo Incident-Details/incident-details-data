@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13902",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-04-busan-design-promotion-agency",
+    "hash": "c20737f2d2802a8881e381e5a460a98b50035ad99f8c101a0845b5e977119365"
+  },
+  "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-10-03",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Busan Design Promotion Agency"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49380",
+      "name": "Busan Design Promotion Agency"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210045"
+  ],
+  "texts": {
+    "en": {
+      "title": "Busan Design Promotion Agency: Asia Design Platform hacked, data taken",
+      "summary": "The Busan Design Promotion Agency said in a notice of 4 December 2026 that an outside attacker had broken into its Asia Design Platform, reached the database and servers and downloaded some attached files; it found the leak on 3 December, suspended the whole service, and notified the authorities and the Busan city government. The intrusion is being investigated over the period from 3 October to 4 December. Members' IDs, names, dates of birth, gender, phone numbers, emails, addresses and affiliations, password and authentication data, and personal details in documents members uploaded, possibly including resident registration numbers and financial information, may be involved; the agency has not given a count."
+    },
+    "fr": {
+      "title": "Busan Design Promotion Agency : la plateforme Asia Design piratée",
+      "summary": "La Busan Design Promotion Agency a indiqué dans un avis du 4 décembre 2026 qu’un attaquant extérieur s’était introduit dans son Asia Design Platform, avait atteint la base de données et les serveurs et téléchargé une partie des pièces jointes ; elle a découvert la fuite le 3 décembre, suspendu tout le service et prévenu les autorités et la ville de Busan. L’intrusion est examinée sur la période du 3 octobre au 4 décembre. Identifiants, noms, dates de naissance, sexe, téléphones, e-mails, adresses et affiliations des membres, données de mot de passe et d’authentification, ainsi que les informations personnelles des documents déposés, dont peut-être des numéros d’enregistrement de résident et des données financières, pourraient être concernés ; l’agence n’a pas donné de chiffre."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:07.086Z",
+  "createdAt": "2026-12-09T19:44:07.086Z",
+  "updatedAt": "2026-12-09T19:44:07.086Z"
+}

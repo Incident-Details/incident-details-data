@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-13917",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-mhlw-clinical-research-systems",
+    "hash": "b43153bc5d4c518747ffee7d1a1b0f0c218a7c7da87198f2d7788d3d2f31f395"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 5700
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Ministry of Health, Labour and Welfare"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49376",
+      "name": "Ministry of Health, Labour and Welfare"
+    }
+  ],
+  "references": [
+    "https://www.mhlw.go.jp/stf/newpage_77887.html",
+    "https://www.security-next.com/193894"
+  ],
+  "texts": {
+    "en": {
+      "title": "Japan's health ministry: clinical research review system breached",
+      "summary": "Japan's Ministry of Health, Labour and Welfare said on 7 December 2026 that the contractor maintaining its system for certified clinical research review boards reported on 4 December repeated unauthorised access from one IP address, through which about 5,700 PDF files may have leaked; about 2,500 of them were not public and hold personal data such as board members' career and qualification records and corporate registration certificates. The same kind of access hit its clinical research submission system, with no leak confirmed there. The ministry shut five systems from 4 December, three of them because a similar program flaw is suspected, and is still investigating the cause."
+    },
+    "fr": {
+      "title": "Ministère japonais de la Santé : système d’examen de la recherche clinique piraté",
+      "summary": "Le ministère japonais de la Santé, du Travail et des Affaires sociales a annoncé le 7 décembre 2026 que le prestataire chargé de la maintenance de son système des comités certifiés d’examen de la recherche clinique lui avait signalé le 4 décembre des accès non autorisés répétés depuis une adresse IP, par lesquels environ 5 700 fichiers PDF pourraient avoir fuité ; environ 2 500 n’étaient pas publics et contiennent des données personnelles, comme les parcours et qualifications des membres des comités et des extraits d’immatriculation de sociétés. Le système de soumission des recherches cliniques a subi le même type d’accès, sans fuite confirmée. Le ministère a arrêté cinq systèmes à partir du 4 décembre, dont trois où une faille logicielle similaire est soupçonnée, et cherche encore la cause."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:08.580Z",
+  "createdAt": "2026-12-09T19:44:08.581Z",
+  "updatedAt": "2026-12-09T19:44:08.581Z"
+}

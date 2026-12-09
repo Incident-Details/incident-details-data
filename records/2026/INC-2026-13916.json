@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-13916",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-latitude-sh",
+    "hash": "925ed1269b4cb06031bd92733b4491f603c3d558579a09d5f8b6e69c92b13374"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Latitude.sh"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49397",
+      "name": "Latitude.sh"
+    }
+  ],
+  "references": [
+    "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports",
+    "https://thecybersecguru.com/news/latitude-sh-breach-megaport-trading-halt/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Latitude.sh: five customer servers compromised, back-office data reached",
+      "summary": "Latitude.sh, the bare-metal and cloud provider owned by Megaport that hosts many Solana and Ethereum validators, took its API and dashboard offline on 7 December 2026, suspended virtual-machine access and told customers to change root passwords, review SSH keys and rotate secrets. In an ASX filing on 9 December Megaport said 20 physical servers had been accessed, five of them compromised, that a back-office database with limited customer information appears to have been accessed, and that it does not expect a material impact. Several customers said crypto was drained from wallets on affected hosts, one researcher claiming losses near $1 million; Megaport has not confirmed any theft of funds."
+    },
+    "fr": {
+      "title": "Latitude.sh : cinq serveurs clients compromis, données internes consultées",
+      "summary": "Latitude.sh, fournisseur de serveurs dédiés et de cloud détenu par Megaport et hébergeant de nombreux validateurs Solana et Ethereum, a coupé son API et son tableau de bord le 7 décembre 2026, suspendu l'accès aux machines virtuelles et demandé à ses clients de changer leurs mots de passe root, de vérifier leurs clés SSH et de renouveler leurs secrets. Dans un avis à l'ASX le 9 décembre, Megaport a indiqué que 20 serveurs physiques avaient été consultés, dont cinq compromis, qu'une base de données interne contenant des informations clients limitées semblait avoir été consultée, et qu'il n'attendait pas d'impact significatif. Plusieurs clients disent que des cryptomonnaies ont été siphonnées de portefeuilles sur les machines touchées, un chercheur évoquant près d'un million de dollars de pertes ; Megaport n'a confirmé aucun vol de fonds."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:08.436Z",
+  "createdAt": "2026-12-09T19:44:08.436Z",
+  "updatedAt": "2026-12-09T19:44:08.436Z"
+}

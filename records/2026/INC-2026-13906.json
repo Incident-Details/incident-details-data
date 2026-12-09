@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-13906",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-05-oxatis",
+    "hash": "bbdcf7b3aef4b8b13c6990ed342c98de898e115908e33c72770eaf935d4194bc"
+  },
+  "disclosedOn": "2026-12-05",
+  "occurredOn": "2026-11-30",
+  "confirmedOn": "2026-12-05",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Oxatis"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49384",
+      "name": "Oxatis"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-48301",
+      "name": "Naolib"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-48907",
+      "name": "Racines"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-48914",
+      "name": "Espace Produits Bio"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/oxatis-cyberattaque-fuite-donnees-boutiques-en-ligne-mxdln1djp5g0hr6jkdr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Oxatis: e-commerce host confirms copy of its shops' customer data",
+      "summary": "Oxatis, a French e-commerce platform owned by the LUNDI MATIN group, told its merchant customers on 5 December 2026 that an unauthorised third party had copied part of its database, in an incident that the affected shops date to 30 November. According to the shops' notices relayed by FrenchBreaches, the data includes customers' names, email and postal addresses, phone numbers, order histories, encrypted passwords and IP addresses, and access keys and API tokens for connected services; Oxatis said it had found no fraudulent logins to merchant back offices. The online shops of Racines, Espace Produits Bio and Naolib had already notified their customers; Oxatis has not said how many shops or people are affected."
+    },
+    "fr": {
+      "title": "Oxatis : l’hébergeur e-commerce confirme la copie de données clients",
+      "summary": "Oxatis, plateforme française de commerce en ligne détenue par le groupe LUNDI MATIN, a informé ses clients marchands le 5 décembre 2026 qu’un tiers non autorisé avait copié une partie de sa base de données, lors d’un incident que les boutiques touchées datent du 30 novembre. Selon les notifications des boutiques relayées par FrenchBreaches, les données comprennent noms, adresses e-mail et postales, téléphones, historiques de commandes, mots de passe chiffrés et adresses IP des clients, ainsi que des clés d’accès et jetons d’API de services connectés ; Oxatis dit n’avoir constaté aucune connexion frauduleuse aux interfaces d’administration des marchands. Les boutiques Racines, Espace Produits Bio et Naolib avaient déjà prévenu leurs clients ; Oxatis n’a pas indiqué combien de boutiques ou de personnes sont concernées."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:07.552Z",
+  "createdAt": "2026-12-09T19:44:07.552Z",
+  "updatedAt": "2026-12-09T19:44:07.552Z"
+}

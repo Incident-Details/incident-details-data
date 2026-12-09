@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13890",
+  "state": "published",
+  "source": {
+    "key": "id:2026-10-28-ministry-of-culture-and-national-heritage",
+    "hash": "2ef64036e83bb3a818ca5aced7a9553454fce2087ac242876afe0b6dcac0be09"
+  },
+  "disclosedOn": "2026-10-28",
+  "occurredOn": "2026-10-06",
+  "confirmedOn": "2026-10-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Ministry of Culture and National Heritage"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49353",
+      "name": "Ministry of Culture and National Heritage"
+    }
+  ],
+  "references": [
+    "https://www.gov.pl/web/kultura/komunikat-dotyczacy-opoznienia-ogloszenia-naboru-do-programow-ministra-2027n",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-sparalizowal-nabor-do-programow-ministra-kultury-od-tygodni-nie-mozna-skladac-wnioskow"
+  ],
+  "texts": {
+    "en": {
+      "title": "Polish Ministry of Culture: grant system down for two months after a breach",
+      "summary": "Poland's Ministry of Culture and National Heritage said on 28 October 2026 that a data security breach on 6 October had cost it access to its Programme Support System (SOP), the platform for grant applications, and that it was postponing the 2027 calls for the minister's programmes until the system was restored; data entered up to 5 October was recovered from backup. CyberDefence24 reported on 8 December that applications still could not be filed, that attackers had reportedly used a software flaw, and that applicants' identity, contact and bank details may have been disclosed."
+    },
+    "fr": {
+      "title": "Ministère polonais de la Culture : le système de subventions arrêté deux mois",
+      "summary": "Le ministère polonais de la Culture et du Patrimoine national a indiqué le 28 octobre 2026 qu’un incident de sécurité des données survenu le 6 octobre l’avait privé de l’accès à son système de gestion des programmes (SOP), la plateforme de dépôt des demandes de subventions, et qu’il reportait les appels 2027 des programmes du ministre jusqu’à sa remise en service ; les données saisies jusqu’au 5 octobre ont été restaurées depuis une sauvegarde. CyberDefence24 a rapporté le 8 décembre que les dépôts restaient impossibles, que les attaquants auraient exploité une faille logicielle et que des données d’identité, de contact et bancaires des demandeurs ont pu être divulguées."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:05.135Z",
+  "createdAt": "2026-12-09T19:44:05.136Z",
+  "updatedAt": "2026-12-09T19:44:05.136Z"
+}

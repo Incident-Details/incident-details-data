@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-13914",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-haengbok-ict",
+    "hash": "3c393356ba51ecfe958c04f5c39633a1c6e427c91a60488772203a359c44b3df"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "downstreamOrgs": 2
+  },
+  "victim": {
+    "name": "Haengbok ICT"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49393",
+      "name": "Haengbok ICT"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49394",
+      "name": "Sejong Local Food"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49395",
+      "name": "Gimpo Local Food"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210043",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210044"
+  ],
+  "texts": {
+    "en": {
+      "title": "Haengbok ICT: local-food system servers breached",
+      "summary": "Haengbok ICT, a foundation that builds and runs a smart local-food sales system, apologised on 7 December 2026 for a possible leak after its security monitoring provider flagged unauthorised access to its database server on the evening of 4 December; it reported the incident to KISA that night and later found database dump files holding personal data on the server. Sejong Local Food, which uses the system, said members' names, phone numbers, addresses and dates of birth, producers' contact and bank settlement details and administrators' data were in the files; data of Gimpo Local Food, whose service ended in 2022, was also stored there. No count has been given, and it is not yet known whether the data left the system."
+    },
+    "fr": {
+      "title": "Haengbok ICT : serveurs d’un système de vente locale piratés",
+      "summary": "Haengbok ICT, fondation qui développe et exploite un système de vente de produits locaux, s’est excusée le 7 décembre 2026 d’une possible fuite après que son prestataire de surveillance a détecté, le soir du 4 décembre, un accès non autorisé à son serveur de base de données ; elle a signalé l’incident à la KISA dans la nuit, puis trouvé sur le serveur des fichiers d’extraction contenant des données personnelles. Sejong Local Food, qui utilise ce système, indique que noms, téléphones, adresses et dates de naissance des membres, coordonnées et comptes bancaires de règlement des producteurs, ainsi que des données d’administrateurs figuraient dans ces fichiers ; des données de Gimpo Local Food, dont le service a cessé en 2022, y étaient aussi conservées. Aucun chiffre n’a été donné et l’on ignore encore si les données sont sorties du système."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:08.294Z",
+  "createdAt": "2026-12-09T19:44:08.295Z",
+  "updatedAt": "2026-12-09T19:44:08.295Z"
+}

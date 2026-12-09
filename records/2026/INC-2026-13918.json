@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13918",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-monta",
+    "hash": "dae0cd0877a6d218b2f3c56c1b5f9ac69ac4a82abc139719825f0985654bc5c6"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-11-30",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Monta"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49399",
+      "name": "Monta"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49400",
+      "name": "Action"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49401",
+      "name": "iBOOD"
+    }
+  ],
+  "references": [
+    "https://gomonta.com/en-gb/security-incident/",
+    "https://www.security.nl/posting/964835/Action+waarschuwt+klanten+voor+datalek+na+incident+bij+verzendpartner?channel=rss",
+    "https://borncity.com/blog/2026/12/08/cyberangriffe-auf-on1/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Monta: fulfilment firm's API abused to take webshop customers' details",
+      "summary": "Monta, a Dutch e-commerce fulfilment company, says an unauthorised party used an automated attack on one of its APIs on 30 November 2026 to reach the contact details it processes for online shops: names, addresses, email addresses and in some cases phone numbers, mostly from orders of the previous 90 days; no passwords, order contents or payment data were involved. Monta says it closed the breach the same day, informed the affected shops and made a preliminary notification to the Dutch Data Protection Authority. Retailer Action and deals site iBOOD warned their customers around 7 December; Monta has not said how many people are affected."
+    },
+    "fr": {
+      "title": "Monta : l’API d’un logisticien détournée pour prendre des données de clients",
+      "summary": "Monta, prestataire néerlandais de logistique e-commerce, indique qu’un tiers non autorisé a mené le 30 novembre 2026 une attaque automatisée contre l’une de ses API pour accéder aux coordonnées qu’il traite pour des boutiques en ligne : noms, adresses, adresses e-mail et parfois téléphones, surtout pour des commandes des 90 derniers jours ; ni mots de passe, ni contenu des commandes, ni données de paiement ne sont concernés. Monta dit avoir fermé la brèche le jour même, prévenu les boutiques touchées et fait une notification préliminaire à l’autorité néerlandaise de protection des données. L’enseigne Action et le site de bons plans iBOOD ont averti leurs clients vers le 7 décembre ; Monta n’a pas donné de nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:08.776Z",
+  "createdAt": "2026-12-09T19:44:08.776Z",
+  "updatedAt": "2026-12-09T19:44:08.776Z"
+}

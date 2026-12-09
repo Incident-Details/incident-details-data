@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-13920",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-nhn-techorus",
+    "hash": "a6ce41048edc5faacaee8d74b17f7d96c98fbda2fd55e39f1e34df9363454880"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-12-06",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "disrupted": true,
+    "downstreamOrgs": 3
+  },
+  "victim": {
+    "name": "NHN Techorus"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49403",
+      "name": "NHN Techorus"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49404",
+      "name": "Cygames"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49405",
+      "name": "Hokkaido Nippon-Ham Fighters"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49406",
+      "name": "Sakumedia"
+    }
+  ],
+  "references": [
+    "https://nhn-techorus.com/support/detail/QsLiJWT9",
+    "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056"
+  ],
+  "texts": {
+    "en": {
+      "title": "NHN Techorus: data-centre management server breached",
+      "summary": "NHN Techorus, the Japanese hosting and managed-services arm of NHN, said on 7 December 2026 that a third party had gained access to a management server in its data centre on 6 December; it blocked the entry point and paused some monitoring and communication services, and suspended its MMDS email delivery service. Its second report on 8 December said intruders had also reached some customer environments by another route and that containment was continuing; it has not confirmed any data leak. Customers including Cygames, whose games went into maintenance, the Hokkaido Nippon-Ham Fighters and Sakumedia reported effects on their services."
+    },
+    "fr": {
+      "title": "NHN Techorus : un serveur de gestion de centre de données piraté",
+      "summary": "NHN Techorus, filiale japonaise d’hébergement et d’infogérance de NHN, a annoncé le 7 décembre 2026 qu’un tiers avait accédé le 6 décembre à un serveur de gestion de son centre de données ; elle a bloqué le point d’entrée, interrompu certains services de surveillance et de communication et suspendu son service d’envoi d’e-mails MMDS. Son deuxième rapport, le 8 décembre, indique que les intrus ont aussi atteint certains environnements clients par une autre voie et que le confinement se poursuit ; aucune fuite de données n’est confirmée. Des clients comme Cygames, dont les jeux sont passés en maintenance, les Hokkaido Nippon-Ham Fighters et Sakumedia ont signalé des effets sur leurs services."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:09.121Z",
+  "createdAt": "2026-12-09T19:44:09.121Z",
+  "updatedAt": "2026-12-09T19:44:09.121Z"
+}

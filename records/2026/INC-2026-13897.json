@@ -1,0 +1,87 @@
+{
+  "id": "INC-2026-13897",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-28-onlinecity",
+    "hash": "1f52c9f09dd3fd3667a8f7c211fff1a9f28a8cf568392e8ffc79699c671ac396"
+  },
+  "disclosedOn": "2026-11-28",
+  "occurredOn": "2026-10-22",
+  "confirmedOn": "2026-11-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DK"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "OnlineCity"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49364",
+      "name": "OnlineCity"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49365",
+      "name": "TDC Erhverv"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49366",
+      "name": "YouSee"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49367",
+      "name": "Telmore"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49368",
+      "name": "Relatel"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49369",
+      "name": "Region Hovedstaden"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49370",
+      "name": "Region Sjælland"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49371",
+      "name": "Region Midtjylland"
+    }
+  ],
+  "references": [
+    "https://via.ritzau.dk/pressemeddelelse/15317854/tdc-brands-orienterer-kunder-efter-sikkerhedsbrud-hos-onlinecity",
+    "https://www.computerworld.dk/art/297993/regioner-melder-om-laek-af-borgeres-numre-og-smser?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS"
+  ],
+  "texts": {
+    "en": {
+      "title": "OnlineCity: SMS provider's logs copied, phone numbers and messages leaked",
+      "summary": "OnlineCity.io, a Danish bulk-SMS provider, suffered a breach in which an unauthorised party copied data from its system logs between 22 October and 22 November 2026: sender names, recipients' phone numbers and the first characters of automated messages. TDC Brands said on 28 November that customers of TDC Erhverv, YouSee, Telmore and Relatel were affected and reported it to Danish authorities. On 4 December the Capital, Zealand and Central Denmark regions said hospital reminder texts were included; the Capital and Zealand regions put the number of citizens whose phone numbers are in the data at 129,000, and eight messages contained health information."
+    },
+    "fr": {
+      "title": "OnlineCity : les journaux d’un prestataire SMS copiés, numéros et messages en fuite",
+      "summary": "OnlineCity.io, prestataire danois d’envoi de SMS en masse, a subi une intrusion au cours de laquelle un tiers non autorisé a copié des données de ses journaux système entre le 22 octobre et le 22 novembre 2026 : noms d’expéditeurs, numéros des destinataires et premiers caractères de messages automatiques. TDC Brands a indiqué le 28 novembre que des clients de TDC Erhverv, YouSee, Telmore et Relatel étaient touchés et a signalé l’incident aux autorités danoises. Le 4 décembre, les régions Capitale, Seeland et Jutland central ont annoncé que des SMS de rappel de rendez-vous hospitaliers en faisaient partie ; les régions Capitale et Seeland estiment à 129 000 le nombre de citoyens dont le numéro figure dans les données, et huit messages contenaient des informations de santé."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:06.494Z",
+  "createdAt": "2026-12-09T19:44:06.495Z",
+  "updatedAt": "2026-12-09T19:44:06.495Z"
+}

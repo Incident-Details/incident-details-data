@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-13934",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-08-go-asia",
+    "hash": "a3279ab014ae5830eb8fcba10e9ab168bfe6739adbae62deac021e3ffdfcc1b8"
+  },
+  "disclosedOn": "2026-12-08",
+  "occurredOn": "2026-11-30",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Go Asia"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49419",
+      "name": "Go Asia"
+    }
+  ],
+  "references": [
+    "https://borncity.com/blog/2026/12/08/cyberangriff-auf-online-shop-von-goasia-orientmaster-gmbh-frisch-shop-mit-malware-infiziert/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Go Asia: online shop hacked through a flaw, order data reached",
+      "summary": "OrientMaster GmbH, which runs the Go Asia online shop, said in a notice on its site that attackers exploited a vulnerability in the webshop on 30 November 2026 and reached order data; it learned of the hack on 4 December, took the shop offline, closed the flaw, removed malicious files and renewed all credentials and keys. The company said it had not yet established whether customer data was actually affected, informed all customers as a precaution and warned them against unexpected emails, calls or texts about orders, according to the Borncity blog."
+    },
+    "fr": {
+      "title": "Go Asia : la boutique en ligne piratée via une faille, commandes exposées",
+      "summary": "OrientMaster GmbH, qui exploite la boutique en ligne Go Asia, a indiqué dans un avis sur son site que des attaquants ont exploité une faille de la boutique le 30 novembre 2026 et ont atteint des données de commandes ; elle a appris le piratage le 4 décembre, mis la boutique hors ligne, corrigé la faille, supprimé des fichiers malveillants et renouvelé tous les identifiants et clés. L’entreprise dit ne pas savoir encore si des données de clients ont réellement été touchées, a prévenu tous ses clients par précaution et les met en garde contre des e-mails, appels ou SMS inattendus sur des commandes, selon le blog Borncity."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:10.243Z",
+  "createdAt": "2026-12-09T19:44:10.243Z",
+  "updatedAt": "2026-12-09T19:44:10.243Z"
+}

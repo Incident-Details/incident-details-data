@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13899",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-02-kyoto-bank",
+    "hash": "806e44855b172f58ecc528933bbaf36353e82fa9c8068d3cf44c795070893ea2"
+  },
+  "disclosedOn": "2026-12-02",
+  "confirmedOn": "2026-12-02",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 10638
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Kyoto Bank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49373",
+      "name": "Kyoto Bank"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49374",
+      "name": "NTT DATA"
+    }
+  ],
+  "references": [
+    "https://www.nttdata.com/global/ja/news/release/2026/120200",
+    "https://vnexpress.net/nha-may-te-liet-doanh-nghiep-hoan-ipo-vi-tan-cong-mang-5153512.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kyoto Bank: loan applicants' data leaked via NTT DATA platform",
+      "summary": "NTT DATA said on 2 December 2026 that its Loan Digital Platform, the online personal-loan application site it runs for Kyoto Bank, had been accessed without authorisation; suspicious access was detected on 30 November, outside access was cut that day and the service suspended. Names, addresses, phone numbers and application details of 10,638 Kyoto Bank applicants leaked, as did images of identity documents (driving licences, My Number cards, health insurance certificates) of 26 people. Other financial institutions using the platform paused it with no leak confirmed; the cause is under investigation and no misuse had been seen."
+    },
+    "fr": {
+      "title": "Kyoto Bank : données de demandeurs de prêt fuitées via NTT DATA",
+      "summary": "NTT DATA a annoncé le 2 décembre 2026 que sa Loan Digital Platform, le site de demande de prêt personnel en ligne qu’elle exploite pour Kyoto Bank, avait fait l’objet d’un accès non autorisé ; un accès suspect a été détecté le 30 novembre, l’accès extérieur coupé le jour même et le service suspendu. Les noms, adresses, téléphones et détails de demande de 10 638 demandeurs de Kyoto Bank ont fuité, ainsi que des images de pièces d’identité (permis de conduire, carte My Number, attestation d’assurance maladie) de 26 personnes. D’autres établissements utilisant la plateforme l’ont suspendue sans fuite confirmée ; la cause est à l’étude et aucun usage frauduleux n’a été constaté."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:06.694Z",
+  "createdAt": "2026-12-09T19:44:06.694Z",
+  "updatedAt": "2026-12-09T19:44:06.694Z"
+}

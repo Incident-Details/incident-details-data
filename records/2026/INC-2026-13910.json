@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13910",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-beth-israel-lahey-health",
+    "hash": "0c2134a36ef9e02c237e1c64dca45cfa4e6ddd3b5c5fc02767e1f07fa83bada4"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-08-03",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "phishing"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Beth Israel Lahey Health"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49389",
+      "name": "Beth Israel Lahey Health"
+    }
+  ],
+  "references": [
+    "https://www.hipaajournal.com/five-healthcare-providers-data-breaches/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Beth Israel Lahey Health: phishing gives access to an employee mailbox",
+      "summary": "Beth Israel Lahey Health, the Massachusetts health system, reported that a phishing email let an unauthorised party into an employee's account on 3 and 4 August 2026; the account mostly held governance files that may include patient names, demographics, contact details, dates of birth, medical record and account numbers, treatment types and dates and likely care costs. It filed an interim count of at least 500 people with the federal health regulator (HHS OCR), according to the HIPAA Journal. It also reported a separate insider case in which patient information was shared outside the organisation between 29 May and 3 August 2026."
+    },
+    "fr": {
+      "title": "Beth Israel Lahey Health : un hameçonnage ouvre la messagerie d’un salarié",
+      "summary": "Beth Israel Lahey Health, réseau de santé du Massachusetts, a signalé qu’un courriel d’hameçonnage a permis à un tiers non autorisé d’accéder au compte d’un salarié les 3 et 4 août 2026 ; le compte contenait surtout des documents de gouvernance pouvant inclure noms, données démographiques, coordonnées, dates de naissance, numéros de dossier médical et de compte patient, types et dates de soins et coûts probables. Il a déclaré un chiffre provisoire d’au moins 500 personnes au régulateur fédéral de la santé (HHS OCR), selon le HIPAA Journal. Il a aussi signalé un cas distinct d’initié, des informations de patients ayant été transmises à l’extérieur entre le 29 mai et le 3 août 2026."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:07.898Z",
+  "createdAt": "2026-12-09T19:44:07.899Z",
+  "updatedAt": "2026-12-09T19:44:07.899Z"
+}

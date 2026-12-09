@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-13904",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-05-123-magnet",
+    "hash": "cb7af0857899e3f664b9ce6acfee4acacd05e0d84690ce125cb4ebbed2467f0e"
+  },
+  "disclosedOn": "2026-12-05",
+  "claim": {
+    "claimedOn": "2026-12-05"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "123-Magnet"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49382",
+      "name": "123-Magnet"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://frenchbreaches.com/alertes/123-magnet-piratage-fuite-donnees-clients-mxapbwfsj19bbiu4j19"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/123-magnet-piratage-fuite-donnees-clients-mxapbwfsj19bbiu4j19"
+  ],
+  "texts": {
+    "en": {
+      "title": "123-Magnet: customer database claimed by a hacker",
+      "summary": "On 5 December 2026 an actor calling himself Chimera claimed on a cybercriminal forum the customer data of 123-Magnet, a French maker and online seller of custom magnets, describing an archive of about 7.85 million rows with names, contact and postal details, dates of birth, account identifiers, possibly hashed passwords, invoices and order and shipping history, some of it from August 2026; these figures are the seller's. FrenchBreaches lists the leak as confirmed by the company. It belongs to a series of leaks from French online shops after Arobases, a web agency, acknowledged a breach of a backup server between 29 October and 1 November 2026; a link between that breach and this file is not established."
+    },
+    "fr": {
+      "title": "123-Magnet : la base clients revendiquée par un pirate",
+      "summary": "Le 5 décembre 2026, un acteur se faisant appeler Chimera a revendiqué sur un forum cybercriminel les données clients de 123-Magnet, fabricant et vendeur en ligne français d’aimants personnalisés, en décrivant une archive d’environ 7,85 millions de lignes avec noms, coordonnées et adresses postales, dates de naissance, identifiants de compte, mots de passe peut-être hachés, factures et historiques de commandes et d’expéditions, dont certaines d’août 2026 ; ces chiffres sont ceux du vendeur. FrenchBreaches indique que la fuite a été confirmée par l’entreprise. Elle s’inscrit dans une série de fuites de boutiques en ligne françaises après qu’Arobases, agence web, a reconnu une intrusion sur un serveur de sauvegarde entre le 29 octobre et le 1er novembre 2026 ; le lien entre cette intrusion et ce fichier n’est pas établi."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:07.238Z",
+  "createdAt": "2026-12-09T19:44:07.238Z",
+  "updatedAt": "2026-12-09T19:44:07.238Z"
+}

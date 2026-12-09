@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-13908",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-06-extendthemes",
+    "hash": "c5a2c73b0a7fed09bfc923dd58e41fa8dd23c1290c12706511a1ceae82d1fc9e"
+  },
+  "disclosedOn": "2026-12-06",
+  "classification": {
+    "confidence": "reported",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "ExtendThemes"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49387",
+      "name": "ExtendThemes"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/colibri-page-builder",
+      "name": "Colibri Page Builder"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/kubio-ai-page-builder",
+      "name": "Kubio AI Page Builder"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/mesmerize-companion",
+      "name": "Mesmerize Companion"
+    }
+  ],
+  "references": [
+    "https://securityonline.info/extendthemes-supply-chain-compromise-kubio/"
+  ],
+  "texts": {
+    "en": {
+      "title": "ExtendThemes: plugin notice feeds hijacked to plant admin accounts on WordPress sites",
+      "summary": "Wordfence reported on 6 December 2026 that attackers had taken over two remote notification feeds that ExtendThemes uses to show promotional notices in its WordPress plugins, led by Kubio AI Page Builder, and used them to run script in site administrators' browsers. Sites were given visible and hidden rogue administrator accounts, a fake cache plugin and a cloaking plugin, and custom login URLs were sent to the attacker; the plugin code on WordPress.org was not modified. WordPress.org closed the eight affected plugins the same day; how the feeds were taken over and how many sites were hit is not known."
+    },
+    "fr": {
+      "title": "ExtendThemes : des flux de notifications détournés pour créer des comptes admin",
+      "summary": "Wordfence a signalé le 6 décembre 2026 que des attaquants avaient pris le contrôle de deux flux de notifications distants qu’ExtendThemes utilise pour afficher des messages promotionnels dans ses extensions WordPress, dont Kubio AI Page Builder, et s’en étaient servis pour exécuter du script dans le navigateur des administrateurs. Des comptes administrateurs visibles et cachés, une fausse extension de cache et une extension de dissimulation ont été installés, et les adresses de connexion personnalisées envoyées à l’attaquant ; le code des extensions sur WordPress.org n’a pas été modifié. WordPress.org a fermé le jour même les huit extensions touchées ; on ignore comment les flux ont été pris et combien de sites sont touchés."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:07.755Z",
+  "createdAt": "2026-12-09T19:44:07.756Z",
+  "updatedAt": "2026-12-09T19:44:07.756Z"
+}

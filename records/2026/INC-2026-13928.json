@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-13928",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-universite-de-sherbrooke",
+    "hash": "fce4c7df547b5bd002befbb8adb4cd678d99ad9637c1e5f3f71da2f352b382f8"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Université de Sherbrooke"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49415",
+      "name": "Université de Sherbrooke"
+    }
+  ],
+  "references": [
+    "https://ici.radio-canada.ca/article/info/2305451/udes-cyberattaque-informatique-services-prevention",
+    "https://www.latribune.ca/actualites/actualites-locales/sherbrooke/2026/12/07/luniversite-de-sherbrooke-visee-par-une-cyberattaque-276VUTACMND7BFVEOBGS4SLQDQ/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Université de Sherbrooke: cyberattack on one server disrupts IT services",
+      "summary": "The Université de Sherbrooke in Quebec confirmed a cyberattack in an email to its community and a written statement from its vice-rector Jean Proulx, reported by Radio-Canada and La Tribune on 7 December 2026. The university says the incident was detected on 27 November, that a single server was targeted, and that several IT services were suspended or restricted to internal access as a precaution; some people were asked to change their passwords. It says checks with outside experts have found no sign that confidential data was compromised; on 7 December the room-booking system, the Genote grading system, some student and employee records and other administrative applications were still being restored."
+    },
+    "fr": {
+      "title": "Université de Sherbrooke : une cyberattaque contre un serveur perturbe les services informatiques",
+      "summary": "L’Université de Sherbrooke a confirmé une cyberattaque dans un courriel à sa communauté et une déclaration écrite de son vice-recteur Jean Proulx, rapportés par Radio-Canada et La Tribune le 7 décembre 2026. L’université indique que l’incident a été détecté le 27 novembre, qu’un seul serveur a été visé et que plusieurs services informatiques ont été suspendus ou limités à l’accès interne par précaution ; certaines personnes ont dû changer leur mot de passe. Selon elle, les vérifications menées avec des experts externes n’ont révélé aucun indice de compromission de données confidentielles ; le 7 décembre, la réservation de locaux, le système de notes Genote, certains dossiers étudiants et du personnel et d’autres applications administratives étaient encore en cours de rétablissement."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:09.807Z",
+  "createdAt": "2026-12-09T19:44:09.808Z",
+  "updatedAt": "2026-12-09T19:44:09.808Z"
+}

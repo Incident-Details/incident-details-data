@@ -1,0 +1,49 @@
+{
+  "id": "INC-2026-13921",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-on1",
+    "hash": "2affd77ef5ce0400a518edf4040db3d32de573d6ebff6d0cc710ec0169a06a39"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-12-06",
+  "classification": {
+    "confidence": "reported",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "ON1"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49408",
+      "name": "ON1"
+    }
+  ],
+  "references": [
+    "https://borncity.com/blog/2026/12/08/cyberangriffe-auf-on1/"
+  ],
+  "texts": {
+    "en": {
+      "title": "ON1: cyber incident takes photo-software licence servers offline",
+      "summary": "ON1, a Portland-based maker of photo-editing software, emailed customers about a cyber incident on 6 December 2026 that took its licence servers offline, so that some users could not start their software or had valid licences rejected, according to customer emails forwarded to the Borncity blog. ON1 said licences remained valid and no data was lost; a later notice said only the licence servers were hit and personal data appears not to have been taken."
+    },
+    "fr": {
+      "title": "ON1 : un incident cyber met hors ligne les serveurs de licences",
+      "summary": "ON1, éditeur de logiciels de retouche photo basé à Portland, a écrit à ses clients au sujet d’un incident cyber survenu le 6 décembre 2026 qui a mis hors ligne ses serveurs de licences, si bien que certains utilisateurs ne pouvaient plus lancer leur logiciel ou voyaient des licences valides refusées, selon des courriels de clients transmis au blog Borncity. ON1 a assuré que les licences restaient valides et qu’aucune donnée n’avait été perdue ; un avis ultérieur précise que seuls les serveurs de licences ont été touchés et que les données personnelles ne semblent pas avoir été dérobées."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:09.254Z",
+  "createdAt": "2026-12-09T19:44:09.254Z",
+  "updatedAt": "2026-12-09T19:44:09.254Z"
+}

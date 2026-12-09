@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13901",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-04-bitcoin-well",
+    "hash": "c890adcb610338e0781a5d80eeb039e6b3971cd786c5aaf5c0e081c0eee3deb9"
+  },
+  "disclosedOn": "2026-12-04",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Bitcoin Well"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49379",
+      "name": "Bitcoin Well"
+    }
+  ],
+  "references": [
+    "https://investingnews.com/bitcoin-well-announces-cyber-security-incident/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bitcoin Well: attacker takes 1.56 BTC and reaches customer data",
+      "summary": "Bitcoin Well, the Edmonton-based bitcoin ATM and online portal operator listed on the TSX Venture Exchange, said on 4 December 2026 that it had identified a cyber attack on 3 December in which an attacker reached some of its cloud network infrastructure and databases. The company says customer names, addresses, phone numbers and ID types and numbers were exposed, but not transaction histories or bitcoin addresses, and that about 1.56 BTC (some C$100,000 at that day's price) was taken from its own inventory, with no customer funds lost. It paused its online portal and ATM network during the security review and notified affected customers."
+    },
+    "fr": {
+      "title": "Bitcoin Well : un attaquant dérobe 1,56 BTC et accède aux données clients",
+      "summary": "Bitcoin Well, exploitant de guichets bitcoin et d’un portail en ligne basé à Edmonton et coté à la Bourse de croissance TSX, a annoncé le 4 décembre 2026 avoir identifié le 3 décembre une cyberattaque au cours de laquelle un attaquant a accédé à une partie de son infrastructure réseau infonuagique et de ses bases de données. L’entreprise indique que les noms, adresses, téléphones ainsi que le type et le numéro de pièce d’identité des clients ont été exposés, mais pas l’historique des transactions ni les adresses bitcoin, et qu’environ 1,56 BTC (quelque 100 000 dollars canadiens au cours du jour) a été prélevé sur ses propres stocks, sans perte pour les clients. Elle a suspendu son portail en ligne et son réseau de guichets pendant l’examen de sécurité et prévenu les clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:07.018Z",
+  "createdAt": "2026-12-09T19:44:07.018Z",
+  "updatedAt": "2026-12-09T19:44:07.018Z"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-13938",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-08-pointcarre",
+    "hash": "2fff551c5c46dfa71fc243fc9984be20bdc850329a22c37e5e329916f6097df1"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "figures": {
+    "recordsAffected": 62899
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "PointCarré"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49423",
+      "name": "PointCarré"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/pointcarre-cyberattaque-fuite-donnees-clients-mxernf5ik0gr16z745d"
+  ],
+  "texts": {
+    "en": {
+      "title": "PointCarré: online-shop browsing and order data found in a leaked archive",
+      "summary": "FrenchBreaches reported on 8 December 2026 that 62,899 records tied to the online shop of PointCarré, a Belgian clothing brand, are in an archive released alongside the ZEB leak claimed by the n0n group on 7 December, out of 236,846 records in the archive. The data, from 10 July to 8 August 2026, covers search history, products viewed and added to cart, browsing paths, session identifiers, sales statistics and order-journey details; no names, email addresses, passwords or card numbers were found. PointCarré has not confirmed the incident; FrenchBreaches says technical clues point to a shared provider, without any formal link."
+    },
+    "fr": {
+      "title": "PointCarré : des données de navigation et de commande dans une archive publiée",
+      "summary": "FrenchBreaches a signalé le 8 décembre 2026 que 62 899 enregistrements liés à la boutique en ligne de PointCarré, marque belge de prêt-à-porter, figurent dans une archive diffusée avec la fuite de ZEB revendiquée par le groupe n0n le 7 décembre, sur 236 846 enregistrements au total. Les données, du 10 juillet au 8 août 2026, portent sur l’historique de recherche, les produits consultés et ajoutés au panier, les parcours de navigation, les identifiants de session, des statistiques de ventes et le parcours de commande ; aucun nom, adresse e-mail, mot de passe ni numéro de carte n’a été trouvé. PointCarré n’a pas confirmé l’incident ; selon FrenchBreaches, des indices techniques désignent un prestataire commun, sans lien formel."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:10.551Z",
+  "createdAt": "2026-12-09T19:44:10.551Z",
+  "updatedAt": "2026-12-09T19:44:10.551Z"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "INC-2026-13892",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-14-metam",
+    "hash": "029a6585ea2cea3ff666dc1b391673d61d2c992e74023ea450f4481cad323e5f"
+  },
+  "disclosedOn": "2026-11-14",
+  "occurredOn": "2026-11-04",
+  "confirmedOn": "2026-11-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true,
+    "downstreamOrgs": 10
+  },
+  "victim": {
+    "name": "MetaM"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49355",
+      "name": "MetaM"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49356",
+      "name": "Coinone"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49357",
+      "name": "Bunjang"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49358",
+      "name": "MGC Global"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49359",
+      "name": "Samsung Fire & Marine Insurance"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210041",
+    "https://biz.heraldcorp.com/article/10943762"
+  ],
+  "texts": {
+    "en": {
+      "title": "MetaM: call-centre outsourcer hacked, clients' customer data taken",
+      "summary": "MetaM, a South Korean company that runs outsourced customer-service centres, posted a notice on 14 November 2026 after an outage of its consultation system on 12 November revealed an intrusion; it reported to KISA and to the Personal Information Protection Commission. More than ten client firms then filed their own breach notices, among them Coinone, Bunjang, MGC Global (Mega MGC Coffee) and Samsung Fire & Marine, which counted 18 customer phone numbers. In a further notice on 7 December, MetaM said the first intrusion dates from about 4 November and that customers' phone numbers and call times, agents' names and logins, and its own staff's names, work emails, login IDs and passwords were taken; it has given no total."
+    },
+    "fr": {
+      "title": "MetaM : un sous-traitant de centres d’appels piraté",
+      "summary": "MetaM, entreprise sud-coréenne qui gère des centres de service client pour d’autres sociétés, a publié un avis le 14 novembre 2026 après qu’une panne de son système de consultation, le 12 novembre, a révélé une intrusion ; elle a prévenu la KISA et la Commission de protection des informations personnelles. Plus de dix clients ont ensuite déclaré leur propre fuite, dont Coinone, Bunjang, MGC Global (Mega MGC Coffee) et Samsung Fire & Marine, qui a compté 18 numéros de clients. Dans un nouvel avis du 7 décembre, MetaM indique que la première intrusion remonte à environ le 4 novembre et que téléphones et heures d’appel des clients, noms et identifiants des conseillers, ainsi que noms, e-mails professionnels, identifiants et mots de passe de ses salariés ont été dérobés ; elle n’a pas donné de total."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:05.606Z",
+  "createdAt": "2026-12-09T19:44:05.607Z",
+  "updatedAt": "2026-12-09T19:44:05.607Z"
+}

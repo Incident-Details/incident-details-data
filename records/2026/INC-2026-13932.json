@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-13932",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-08-borsen",
+    "hash": "8b5d76a52d8255ca866007e97e2d31ff771fcaea2bf00ca9da9b0a87c0fe2429"
+  },
+  "disclosedOn": "2026-12-08",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "resolved"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DK"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Børsen"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49418",
+      "name": "Børsen"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.dk/art/298030/cyberangreb-boersens-hjemmeside-lagt-ned-i-to-timer?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS"
+  ],
+  "texts": {
+    "en": {
+      "title": "Børsen: DDoS attack takes the newspaper's website down for two hours",
+      "summary": "The Danish business daily Børsen said a distributed denial-of-service attack overloaded its website on the morning of 8 December 2026, from 08:10 to 09:55. The attack came on the day the paper held a defence and security conference in Frederiksberg; Børsen said it did not know whether the two were connected. No group was named."
+    },
+    "fr": {
+      "title": "Børsen : une attaque DDoS coupe le site du quotidien pendant deux heures",
+      "summary": "Le quotidien économique danois Børsen a indiqué qu’une attaque par déni de service distribué avait saturé son site le matin du 8 décembre 2026, de 8 h 10 à 9 h 55. L’attaque a eu lieu le jour où le journal organisait une conférence sur la défense et la sécurité à Frederiksberg ; Børsen dit ignorer si les deux sont liés. Aucun groupe n’a été nommé."
+    }
+  },
+  "publishedAt": "2026-12-09T19:44:10.098Z",
+  "createdAt": "2026-12-09T19:44:10.098Z",
+  "updatedAt": "2026-12-09T19:44:10.098Z"
+}
