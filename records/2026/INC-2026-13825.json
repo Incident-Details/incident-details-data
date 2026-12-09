@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-13825",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:stridestoronto",
+    "hash": "22099baec95db7347eee4418d0a1352b935a9f21f1b2f1f6ebf765a60abbb08a"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "stridestoronto.ca"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49291",
+      "name": "stridestoronto.ca"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|stridestoronto.ca"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "stridestoronto.ca ransomware attack (Brain Cipher, 2026)",
+      "summary": "stridestoronto.ca was named on the Brain Cipher data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre stridestoronto.ca (Brain Cipher, 2026)",
+      "summary": "stridestoronto.ca a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:18.632Z",
+  "updatedAt": "2026-12-09T05:45:49.590Z"
+}

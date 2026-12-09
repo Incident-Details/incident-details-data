@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13836",
+  "state": "published",
+  "source": {
+    "key": "rl:vortex:freudenbergmedical",
+    "hash": "e91882323de7684a823559c92cbc725455cd718425f37df8ddf7572a2366393d"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vortex"
+  ],
+  "victim": {
+    "name": "Freudenberg Medical"
+  },
+  "actorNames": [
+    "Vortex"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-12190",
+      "name": "Freudenberg Medical"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01467",
+      "name": "Vortex",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vortex|Freudenberg Medical"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vortex"
+  ],
+  "texts": {
+    "en": {
+      "title": "Freudenberg Medical ransomware attack (Vortex, 2026)",
+      "summary": "Freudenberg Medical was named on the Vortex data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Freudenberg Medical (Vortex, 2026)",
+      "summary": "Freudenberg Medical a été désigné sur le site de fuite (extorsion) du groupe Vortex le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:19.612Z",
+  "updatedAt": "2026-12-09T05:45:19.612Z"
+}

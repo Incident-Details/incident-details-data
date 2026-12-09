@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13840",
+  "state": "published",
+  "source": {
+    "key": "rl:play:sckcontractors",
+    "hash": "3c775a5834f1d81b1836c5c97832f0da8c5cd7fa937333e92ef3c60d88814b2b"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "Sck Contractors"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49305",
+      "name": "Sck Contractors"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|Sck Contractors"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sck Contractors ransomware attack (Play, 2026)",
+      "summary": "Sck Contractors was named on the Play data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Sck Contractors (Play, 2026)",
+      "summary": "Sck Contractors a été désigné sur le site de fuite (extorsion) du groupe Play le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:19.973Z",
+  "updatedAt": "2026-12-09T05:45:19.973Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13842",
+  "state": "published",
+  "source": {
+    "key": "rl:azur-group:enjo",
+    "hash": "95489c6b0adad2182c1b74cd62d6ff740de49a9a3449b8a8bec3557ab821f5d3"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "azurgroup"
+  ],
+  "victim": {
+    "name": "enjo.ai"
+  },
+  "actorNames": [
+    "Azur Group"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49307",
+      "name": "enjo.ai"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01613",
+      "name": "Azur Group",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "azur group| Enjo.ai"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/azur%20group"
+  ],
+  "texts": {
+    "en": {
+      "title": "enjo.ai ransomware attack (Azur Group, 2026)",
+      "summary": "enjo.ai was named on the Azur Group data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre enjo.ai (Azur Group, 2026)",
+      "summary": "enjo.ai a été désigné sur le site de fuite (extorsion) du groupe Azur Group le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:20.160Z",
+  "updatedAt": "2026-12-09T05:45:20.160Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13852",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:kotak",
+    "hash": "97119438d7bc611f7e38dcb39c98f01c818db44d506bea7fb260e961053cea21"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Kotak"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49316",
+      "name": "Kotak"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Kotak"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kotak ransomware attack (Bavacai, 2026)",
+      "summary": "Kotak was named on the Bavacai data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Kotak (Bavacai, 2026)",
+      "summary": "Kotak a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:21.249Z",
+  "updatedAt": "2026-12-09T05:45:21.249Z"
+}

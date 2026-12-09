@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13853",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:moreth",
+    "hash": "5280e3cd453789c4bd9b160a9e2fe0fe5f1e3f5932ec656cb2893c1a83b4c7f6"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Moreth"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49317",
+      "name": "Moreth"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Moreth"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Moreth ransomware attack (Bavacai, 2026)",
+      "summary": "Moreth was named on the Bavacai data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Moreth (Bavacai, 2026)",
+      "summary": "Moreth a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:21.332Z",
+  "updatedAt": "2026-12-09T05:45:21.332Z"
+}

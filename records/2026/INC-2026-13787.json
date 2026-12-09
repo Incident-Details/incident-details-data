@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-13787",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-oxnard-union-high-school-district",
+    "hash": "90c186903db4dcd2bb233c3735fe4c2b1d058b18d66fad70c7a10ff078a50f52"
+  },
+  "disclosedOn": "2026-12-04",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Oxnard Union High School District"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49247",
+      "name": "Oxnard Union High School District"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/oxnard-union-school-district-cyber-incident/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Oxnard Union High School District takes systems offline after attack",
+      "summary": "California's Oxnard Union High School District took parts of its network offline after a cyber incident noticed on 4 December 2026, leaving teachers without email and classroom tools and taking attendance on paper while schools stayed open, DysruptionHub reported on 8 December. Superintendent Virginia Kelsen said the party claiming responsibility had contacted some students and staff, with messages appearing to threaten to release data, and that the activity seemed to involve the student records system. The district said outside investigators were checking whether personal information was accessed and that it would offer a year of free credit monitoring to people who may be affected."
+    },
+    "fr": {
+      "title": "Oxnard Union High School District coupe ses systèmes après une attaque",
+      "summary": "Le district scolaire californien Oxnard Union High School District a mis hors ligne une partie de son réseau après un incident cyber constaté le 4 décembre 2026, privant les enseignants de messagerie et d’outils pédagogiques et les obligeant à faire l’appel sur papier, les établissements restant ouverts, a rapporté DysruptionHub le 8 décembre. La surintendante Virginia Kelsen a indiqué que l’auteur revendiqué avait contacté des élèves et des membres du personnel, avec des messages semblant menacer de publier des données, et que l’activité paraissait toucher le système des dossiers scolaires. Le district précise que des enquêteurs externes vérifient si des données personnelles ont été consultées et qu’il proposera un an de surveillance de crédit gratuite aux personnes potentiellement concernées."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:43.012Z",
+  "createdAt": "2026-12-09T05:44:43.012Z",
+  "updatedAt": "2026-12-09T05:44:43.012Z"
+}

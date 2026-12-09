@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13799",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-meatbox-global",
+    "hash": "845220144f5e7fbab7dc5df8cf5c35f840b42ec45f2d3abf5a50947d760eab8f"
+  },
+  "disclosedOn": "2026-12-08",
+  "occurredOn": "2026-12-04",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "MeatBox Global"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49259",
+      "name": "MeatBox Global"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210087"
+  ],
+  "texts": {
+    "en": {
+      "title": "MeatBox Global: customer data leaked after unauthorised access",
+      "summary": "MeatBox Global, the KOSDAQ-listed operator of the MeatBox B2B meat-trading platform, posted a data breach notice on its website on 8 December 2026 saying an outside party had accessed its systems without authorisation from 8:45 a.m. on 4 December, Daily Secu reported. Customers' names, member IDs, phone numbers, emails and addresses leaked, varying by customer; the company has not said how many customers are affected or how the attacker got in. It blocked the intruding IP address, ran an emergency security check and reported to KISA and the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "MeatBox Global : fuite de données de clients après un accès illicite",
+      "summary": "MeatBox Global, société cotée au KOSDAQ qui exploite la plateforme B2B de commerce de viande MeatBox, a publié le 8 décembre 2026 sur son site un avis de fuite de données indiquant qu’un tiers avait accédé sans autorisation à ses systèmes à partir du 4 décembre à 8 h 45, selon Daily Secu. Les noms, identifiants de membre, numéros de téléphone, e-mails et adresses de clients ont fuité, selon les cas ; l’entreprise n’a pas dit combien de clients sont touchés ni comment l’attaquant est entré. Elle a bloqué l’adresse IP de l’intrusion, mené une inspection de sécurité d’urgence et prévenu la KISA et la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:44.163Z",
+  "createdAt": "2026-12-09T05:44:44.164Z",
+  "updatedAt": "2026-12-09T05:44:44.164Z"
+}

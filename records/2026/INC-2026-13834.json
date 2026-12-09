@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-13834",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:kidsability",
+    "hash": "acd50d015e2d694f721a29c121fa71f79de8c98c2abe2bdb6cdfb5ffcad7252d"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "kidsability.ca"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49300",
+      "name": "kidsability.ca"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|kidsability.ca"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "kidsability.ca ransomware attack (Brain Cipher, 2026)",
+      "summary": "kidsability.ca was named on the Brain Cipher data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre kidsability.ca (Brain Cipher, 2026)",
+      "summary": "kidsability.ca a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:19.432Z",
+  "updatedAt": "2026-12-09T05:45:49.593Z"
+}

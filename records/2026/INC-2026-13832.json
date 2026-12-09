@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-13832",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:wcb",
+    "hash": "3c19e4c2a82ef0a6244e42c3778ee381a951f38551535c273213a68e9816bd6d"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "wcb.ns.ca"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49298",
+      "name": "wcb.ns.ca"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|wcb.ns.ca"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "wcb.ns.ca ransomware attack (Brain Cipher, 2026)",
+      "summary": "wcb.ns.ca was named on the Brain Cipher data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre wcb.ns.ca (Brain Cipher, 2026)",
+      "summary": "wcb.ns.ca a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:19.250Z",
+  "updatedAt": "2026-12-09T05:45:49.593Z"
+}

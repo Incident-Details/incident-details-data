@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13792",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-korea-development-bank",
+    "hash": "eaa422975dbe32a0b825ba8762ec9d500b230b51e9ccc59b6f1fd47067013016"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-12-03",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Korea Development Bank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49251",
+      "name": "Korea Development Bank"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=147818"
+  ],
+  "texts": {
+    "en": {
+      "title": "Korea Development Bank: pension website hacked, customer data leaked",
+      "summary": "Korea Development Bank said in a notice on its website on 7 December 2026 that its retirement pension and banking website was hacked around 1 p.m. on 3 December and customer data leaked, Boan News reported: up to 13 items including names, ages, resident registration numbers, customer numbers, phone numbers, addresses, emails, account and pension contract numbers and workplace details. The bank detected the abnormal access on 4 December, blocked the IP addresses and access route and notified affected customers individually; the Financial Supervisory Service began an on-site inspection on 5 December. The bank has not disclosed the number affected; according to Boan News, figures reported to regulators put it at about 200 customers."
+    },
+    "fr": {
+      "title": "Korea Development Bank : site de retraite piraté, données de clients",
+      "summary": "La Korea Development Bank a indiqué dans un avis publié sur son site le 7 décembre 2026 que son site de retraite et de banque avait été piraté vers 13 h le 3 décembre et que des données de clients avaient fuité, selon Boan News : jusqu’à 13 éléments, dont nom, âge, numéro d’enregistrement de résident, numéro client, téléphone, adresse, e-mail, numéros de compte et de contrat de retraite et coordonnées professionnelles. La banque a détecté l’accès anormal le 4 décembre, bloqué les adresses IP et la voie d’accès et prévenu individuellement les clients touchés ; le Financial Supervisory Service a ouvert une inspection sur place le 5 décembre. La banque n’a pas donné le nombre de personnes touchées ; selon Boan News, les chiffres transmis aux régulateurs font état d’environ 200 clients."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:43.466Z",
+  "createdAt": "2026-12-09T05:44:43.467Z",
+  "updatedAt": "2026-12-09T05:44:43.467Z"
+}

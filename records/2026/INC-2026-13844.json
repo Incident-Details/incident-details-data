@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13844",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:radiologieetimageriemedicaledelacapitale",
+    "hash": "af65c13594f73c30e654fc7e44b45d249ba59c853a1d17f6f70072e802881dec"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "Radiologie et Imagerie médicale de la Capitale"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49309",
+      "name": "Radiologie et Imagerie médicale de la Capitale"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|Radiologie et Imagerie médicale de la Capitale"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "Radiologie et Imagerie médicale de la Capitale ransomware attack (Inc Ransom, 2026)",
+      "summary": "Radiologie et Imagerie médicale de la Capitale was named on the Inc Ransom data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Radiologie et Imagerie médicale de la Capitale (Inc Ransom, 2026)",
+      "summary": "Radiologie et Imagerie médicale de la Capitale a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:20.507Z",
+  "updatedAt": "2026-12-09T05:45:20.507Z"
+}

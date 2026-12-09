@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13826",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:creekmurwealth",
+    "hash": "75ed2477af3b433a4f56956ea92fffe93e5b788b13dd5f481ac31b32bb091b13"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "creekmurwealth.com"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49292",
+      "name": "creekmurwealth.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|creekmurwealth.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "creekmurwealth.com ransomware attack (Brain Cipher, 2026)",
+      "summary": "creekmurwealth.com was named on the Brain Cipher data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre creekmurwealth.com (Brain Cipher, 2026)",
+      "summary": "creekmurwealth.com a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:18.719Z",
+  "updatedAt": "2026-12-09T05:45:18.719Z"
+}

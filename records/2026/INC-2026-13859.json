@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13859",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:twalfamilyitlab",
+    "hash": "817d882612f7a5025eaa8eeee49b8bb7829d6776ded90fa6a842d81d13e64f30"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Twal Family IT Lab"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49323",
+      "name": "Twal Family IT Lab"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Twal Family IT Lab"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Twal Family IT Lab ransomware attack (Bavacai, 2026)",
+      "summary": "Twal Family IT Lab was named on the Bavacai data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Twal Family IT Lab (Bavacai, 2026)",
+      "summary": "Twal Family IT Lab a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:21.861Z",
+  "updatedAt": "2026-12-09T05:45:21.861Z"
+}

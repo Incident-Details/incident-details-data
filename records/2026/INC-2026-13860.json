@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13860",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:bijaindustrie",
+    "hash": "85d67e479686b050b8f01348e7d309fec3b3fe7073ee2ff0951fb8a5fd97bb2a"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Bija Industrie"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49324",
+      "name": "Bija Industrie"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Bija Industrie"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bija Industrie ransomware attack (Bavacai, 2026)",
+      "summary": "Bija Industrie was named on the Bavacai data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Bija Industrie (Bavacai, 2026)",
+      "summary": "Bija Industrie a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:21.947Z",
+  "updatedAt": "2026-12-09T05:45:21.947Z"
+}

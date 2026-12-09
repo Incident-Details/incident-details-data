@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13810",
+  "state": "published",
+  "source": {
+    "key": "rl:morpheus:savantcareoakviewlawgroupgrmtechgroup",
+    "hash": "f3da1dba6df93dee80e75e585fe80ad25ead38dafd188aadf25518737c54a4c5"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "morpheus"
+  ],
+  "victim": {
+    "name": "SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP"
+  },
+  "actorNames": [
+    "Morpheus"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49277",
+      "name": "SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01384",
+      "name": "Morpheus",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "morpheus|SAVANT CARE / OAK VIEW LAW GROUP /  GRMTECH GROUP"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/morpheus"
+  ],
+  "texts": {
+    "en": {
+      "title": "SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP ransomware attack (Morpheus, 2026)",
+      "summary": "SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP was named on the Morpheus data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP (Morpheus, 2026)",
+      "summary": "SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP a été désigné sur le site de fuite (extorsion) du groupe Morpheus le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:17.321Z",
+  "updatedAt": "2026-12-09T05:45:17.321Z"
+}

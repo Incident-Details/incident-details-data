@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-13789",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-06-haevichi-hotels-resort",
+    "hash": "69e49a0abfefc13d44b72ebf8f0e9e69a682e845dd950bdec0e8c77ff6e44ed0"
+  },
+  "disclosedOn": "2026-12-06",
+  "occurredOn": "2026-12-01",
+  "confirmedOn": "2026-12-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "accommodation-food",
+    "arts-entertainment"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Haevichi Hotel & Resort"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49249",
+      "name": "Haevichi Hotel & Resort"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210002"
+  ],
+  "texts": {
+    "en": {
+      "title": "Haevichi: members' data viewed at four hotels and golf clubs",
+      "summary": "Haevichi Hotel & Resort posted notices on its website that an outsider exploited a vulnerability in a business system on 1 December 2026 and was able to view members' names, gender, dates of birth, addresses and membership numbers, Daily Secu reported on 6 December. Members of Haevichi Hotel & Resort, Rolling Hills Hotel, Haevichi Country Club Seoul and Haevichi Country Club Jeju are concerned; the company says it has found no evidence the data was taken out, has not given a count, isolated the server, changed account credentials, reported to the authorities and notified members."
+    },
+    "fr": {
+      "title": "Haevichi : données de membres de quatre hôtels et golfs consultées",
+      "summary": "Haevichi Hotel & Resort a publié sur son site des avis indiquant qu’un tiers avait exploité une faille d’un système de gestion le 1er décembre 2026 et pu consulter les noms, sexe, dates de naissance, adresses et numéros de membre, a rapporté Daily Secu le 6 décembre. Sont concernés les membres du Haevichi Hotel & Resort, du Rolling Hills Hotel et des Haevichi Country Clubs de Séoul et de Jeju ; l’entreprise dit n’avoir trouvé aucune preuve de sortie des données, ne donne pas de nombre, a isolé le serveur, changé les identifiants, prévenu les autorités et informé les membres."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:43.181Z",
+  "createdAt": "2026-12-09T05:44:43.182Z",
+  "updatedAt": "2026-12-09T05:44:43.182Z"
+}

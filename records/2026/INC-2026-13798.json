@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-13798",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-hyundai-card",
+    "hash": "8125512eaed754f38f1c64b9739bafc5a1970c56979004e6b978b91cb6cc9f57"
+  },
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 800000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Hyundai Card"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49258",
+      "name": "Hyundai Card"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=147861"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hyundai Card: data of about 800,000 merchants leaked",
+      "summary": "Hyundai Card confirmed a leak of data on about 800,000 merchant owners and reported it to the Financial Supervisory Service and the Personal Information Protection Commission, Boan News reported on 8 December 2026. Attackers went through a public page for looking up each merchant's points accrual rate, which needed no login; the data includes merchant names, addresses, phone numbers and accrual rates, and owners' names, mobile and home numbers, home addresses, emails and encrypted bank account numbers, while the company says resident registration numbers and card payment data were not included. Hyundai Card blocked the attacking and bypass IP addresses, stepped up monitoring and notified merchants by email and text message."
+    },
+    "fr": {
+      "title": "Hyundai Card : données d’environ 800 000 commerçants divulguées",
+      "summary": "Hyundai Card a confirmé une fuite de données concernant environ 800 000 commerçants affiliés et l’a signalée au Financial Supervisory Service et à la Commission de protection des informations personnelles, a rapporté Boan News le 8 décembre 2026. Les attaquants sont passés par une page publique de consultation du taux de cumul de points par commerçant, accessible sans connexion ; les données comprennent le nom, l’adresse, le téléphone et le taux de cumul des commerces, ainsi que le nom, les numéros de portable et de domicile, l’adresse personnelle, l’e-mail et le numéro de compte bancaire chiffré des exploitants, l’entreprise précisant que les numéros d’enregistrement de résident et les données de paiement par carte n’en font pas partie. Hyundai Card a bloqué l’adresse IP de l’attaque et une adresse de contournement, renforcé la surveillance et prévenu les commerçants par e-mail et SMS."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:44.076Z",
+  "createdAt": "2026-12-09T05:44:44.078Z",
+  "updatedAt": "2026-12-09T05:44:44.078Z"
+}

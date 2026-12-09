@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13817",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:1stmile",
+    "hash": "0d04ea8e4057c936a0373045980c00f2f68a8db8591cb322c113158c737a55e7"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "1stmile.com"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49284",
+      "name": "1stmile.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|1stmile.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "1stmile.com ransomware attack (Brain Cipher, 2026)",
+      "summary": "1stmile.com was named on the Brain Cipher data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre 1stmile.com (Brain Cipher, 2026)",
+      "summary": "1stmile.com a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:17.940Z",
+  "updatedAt": "2026-12-09T05:45:17.940Z"
+}

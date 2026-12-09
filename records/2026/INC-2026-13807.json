@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13807",
+  "state": "published",
+  "source": {
+    "key": "rl:payload:hackerplanungsburofuraufzugsundfordertechnik",
+    "hash": "121eabbcf90585acf643b63456a18245d52842797a641f13c1082ae7fc348161"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "payload"
+  ],
+  "victim": {
+    "name": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG"
+  },
+  "actorNames": [
+    "Payload"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49274",
+      "name": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01398",
+      "name": "Payload",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "payload|Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/payload"
+  ],
+  "texts": {
+    "en": {
+      "title": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG ransomware attack (Payload, 2026)",
+      "summary": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG was named on the Payload data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG (Payload, 2026)",
+      "summary": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG a été désigné sur le site de fuite (extorsion) du groupe Payload le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:17.038Z",
+  "updatedAt": "2026-12-09T05:45:17.038Z"
+}

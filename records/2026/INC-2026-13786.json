@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13786",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-moneybox-remit",
+    "hash": "d562ac25a98f951911d7dbee5bb6c944335e905a3a2da76d54e504504d9f7d49"
+  },
+  "disclosedOn": "2026-12-04",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "MoneyBox Remit"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49246",
+      "name": "MoneyBox Remit"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210086"
+  ],
+  "texts": {
+    "en": {
+      "title": "MoneyBox Remit: hack moves operating funds, customer data leaked",
+      "summary": "Small overseas remittance firm MoneyBox Remit says a hacking attack it became aware of on 2 December 2026 led to unauthorised transfers from its own operating funds, not customer deposits, Daily Secu reported on 9 December; the amount has not been disclosed. A statement on 4 December said there was no sign of a customer data leak, but an apology notice on 6 December said customers' names and the banks they use had leaked, which the company had confirmed on 3 December; the number of customers affected is not given. It reported to the Financial Supervisory Service, KISA and the Personal Information Protection Commission; Daily Secu notes a similar recent attack on E9Pay but no established link."
+    },
+    "fr": {
+      "title": "MoneyBox Remit : fonds détournés et données de clients divulguées",
+      "summary": "La petite société de transferts d’argent à l’étranger MoneyBox Remit indique qu’un piratage, dont elle a eu connaissance le 2 décembre 2026, a permis des virements non autorisés depuis ses propres fonds d’exploitation, et non depuis les dépôts des clients, selon Daily Secu le 9 décembre ; le montant n’a pas été communiqué. Une déclaration du 4 décembre affirmait qu’aucune fuite de données de clients n’était constatée, mais un avis d’excuses du 6 décembre a indiqué que les noms des clients et les banques qu’ils utilisent avaient fuité, ce que l’entreprise avait confirmé le 3 décembre ; le nombre de clients touchés n’est pas donné. Elle a prévenu le Financial Supervisory Service, la KISA et la Commission de protection des informations personnelles ; Daily Secu relève une attaque récente semblable contre E9Pay, sans lien établi."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:42.923Z",
+  "createdAt": "2026-12-09T05:44:42.924Z",
+  "updatedAt": "2026-12-09T05:44:42.924Z"
+}

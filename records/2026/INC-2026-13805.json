@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-13805",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-le-five",
+    "hash": "fe129514b1e8f135b342ecfbe78a7df50e2ab332cf092cae7accfbcfd58e9e79"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Le Five"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49272",
+      "name": "Le Five"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/le-five-et-4padel-un-hacker-met-en-vente-une-base-de-192-000-adresses-email-de-joueurs/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/le-five-et-4padel-un-hacker-met-en-vente-une-base-de-192-000-adresses-email-de-joueurs/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Le Five: hacker offers players' database for sale, 4PADEL included",
+      "summary": "A hacker using the name Chimera put up for sale on a cybercriminal forum on 9 December 2026 a database it attributes to Le Five, the French network of five-a-side football centres, claiming 799,711 records with 192,299 email addresses and 177,772 phone numbers. Cyberattaque.org, which analysed a sample, found records of both Le Five and its padel brand 4PADEL, with names, email and postal addresses, phone numbers, dates of birth, booking histories and payment and refund amounts, but no card or bank details or passwords. Neither Le Five, 4PADEL nor their PLAYERS group had confirmed the incident as of 9 December."
+    },
+    "fr": {
+      "title": "Le Five : un pirate met en vente la base des joueurs, 4PADEL compris",
+      "summary": "Un pirate se présentant sous le nom de Chimera a mis en vente le 9 décembre 2026 sur un forum cybercriminel une base de données qu'il attribue à Le Five, réseau français de centres de foot à cinq, revendiquant 799 711 enregistrements dont 192 299 adresses e-mail et 177 772 numéros de téléphone. Cyberattaque.org, qui a analysé un échantillon, y a trouvé des fiches de Le Five et de sa marque de padel 4PADEL, avec noms, adresses e-mail et postales, numéros de téléphone, dates de naissance, historiques de réservation et montants de paiement et de remboursement, mais ni données de carte ou bancaires ni mots de passe. Ni Le Five, ni 4PADEL, ni leur groupe PLAYERS n'avaient confirmé l'incident au 9 décembre."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:45.350Z",
+  "createdAt": "2026-12-09T05:44:45.351Z",
+  "updatedAt": "2026-12-09T05:44:45.351Z"
+}

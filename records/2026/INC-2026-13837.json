@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13837",
+  "state": "published",
+  "source": {
+    "key": "rl:vortex:arcomurray",
+    "hash": "2b5726ba3fc1285b5285fe4521f29741ded1ad4b01281748166ab08e4842670d"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vortex"
+  ],
+  "victim": {
+    "name": "Arcomurray"
+  },
+  "actorNames": [
+    "Vortex"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49302",
+      "name": "Arcomurray"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01467",
+      "name": "Vortex",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vortex|Arcomurray"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vortex"
+  ],
+  "texts": {
+    "en": {
+      "title": "Arcomurray ransomware attack (Vortex, 2026)",
+      "summary": "Arcomurray was named on the Vortex data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Arcomurray (Vortex, 2026)",
+      "summary": "Arcomurray a été désigné sur le site de fuite (extorsion) du groupe Vortex le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:19.700Z",
+  "updatedAt": "2026-12-09T05:45:19.700Z"
+}

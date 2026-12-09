@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13813",
+  "state": "published",
+  "source": {
+    "key": "rl:aurora:hjlangdon",
+    "hash": "c8214d7ed0c9f291f491833fe87c2b1bb0f8a9988461520edbd9bd02dd691579"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "aurora"
+  ],
+  "victim": {
+    "name": "H.J. Langdon & Co Pty Ltd"
+  },
+  "actorNames": [
+    "Aurora"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49280",
+      "name": "H.J. Langdon & Co Pty Ltd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00254",
+      "name": "Aurora",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "aurora|H.J. Langdon & Co Pty Ltd"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/aurora"
+  ],
+  "texts": {
+    "en": {
+      "title": "H.J. Langdon & Co Pty Ltd ransomware attack (Aurora, 2026)",
+      "summary": "H.J. Langdon & Co Pty Ltd was named on the Aurora data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre H.J. Langdon & Co Pty Ltd (Aurora, 2026)",
+      "summary": "H.J. Langdon & Co Pty Ltd a été désigné sur le site de fuite (extorsion) du groupe Aurora le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:17.585Z",
+  "updatedAt": "2026-12-09T05:45:17.585Z"
+}

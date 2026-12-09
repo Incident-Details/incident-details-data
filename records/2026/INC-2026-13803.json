@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-13803",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-yamaichi-estate",
+    "hash": "a0b19b3705bed3e3c7484152bb948992c67f90a17dec2d40db0a49bfe21788f3"
+  },
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 21490
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Yamaichi Estate"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49265",
+      "name": "Yamaichi Estate"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261208593257.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Yamaichi Estate: web shell on old blog put 21,490 records at risk",
+      "summary": "Yamaichi Estate, a Tokyo Standard-listed property developer, said on 8 December 2026 that its rental-server host detected a malicious program on its server on 30 November and restricted access, and that unauthorised files had been planted on an old blog there in July and August 2023, giving access to personal data on the same server. It counts 21,490 production records, possibly with duplicates, from condominium member sign-ups, brochure requests, inquiries and job applications, holding names, dates of birth, sex, addresses, phone numbers, emails and optional fields such as income; it says no card, bank or ID documents were involved. Logs are too short to show whether data was taken; the website returned on 2 December and the regulator was notified on 4 December."
+    },
+    "fr": {
+      "title": "Yamaichi Estate : un fichier malveillant expose 21 490 enregistrements",
+      "summary": "Yamaichi Estate, promoteur immobilier coté au segment Standard de la Bourse de Tokyo, a annoncé le 8 décembre 2026 que son hébergeur avait détecté le 30 novembre un programme malveillant sur son serveur et restreint l’accès, et que des fichiers non autorisés avaient été déposés sur un ancien blog hébergé sur ce serveur en juillet et août 2023, donnant accès aux données personnelles qui s’y trouvaient. Il dénombre 21 490 enregistrements de production, avec de possibles doublons, issus d’inscriptions à des programmes de logements, de demandes de documentation, de demandes de contact et de candidatures, comprenant noms, dates de naissance, sexe, adresses, téléphones, e-mails et champs facultatifs comme le revenu ; aucune donnée de carte, bancaire ou pièce d’identité n’est concernée selon lui. Les journaux ne permettent pas de savoir si des données ont été prises ; le site a rouvert le 2 décembre et le régulateur a été prévenu le 4 décembre."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:44.757Z",
+  "createdAt": "2026-12-09T05:44:44.758Z",
+  "updatedAt": "2026-12-09T05:44:44.758Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13797",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-familywall",
+    "hash": "5d36cd9ea72ce539d73051d333591234aacccd5936d4bb68557546f92a7c0f62"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "FamilyWall"
+  },
+  "actorNames": [
+    "Kotik"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49256",
+      "name": "FamilyWall"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01584",
+      "name": "Kotik",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/familywall-143-millions-de-parents-et-leurs-enfants-revendiques/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/familywall-143-millions-de-parents-et-leurs-enfants-revendiques/",
+    "https://frenchbreaches.com/alertes/familywall-cyberattaque-fuite-donnees-14-millions-utilisateurs-mxf42zoppqhr61ujsk"
+  ],
+  "texts": {
+    "en": {
+      "title": "FamilyWall: Kotik group claims data on 14.3 million app users",
+      "summary": "The Kotik group claimed on its website on 8 December 2026 to have taken data from FamilyWall, a French family-organisation app owned by the US group In Tandem, which it puts at 14,322,955 user records in about 8.2 GB. According to Cyberattaque.org and FrenchBreaches, the published samples hold names, email and postal addresses, phone numbers, dates of birth, sex, account and family-group identifiers and links to photos, and include minors' profiles; no bank data or passwords were seen. FamilyWall had not confirmed the claim, and the full data set has not been verified."
+    },
+    "fr": {
+      "title": "FamilyWall : le groupe Kotik revendique les données de 14,3 millions d'utilisateurs",
+      "summary": "Le groupe Kotik a affirmé sur son site le 8 décembre 2026 avoir dérobé des données de FamilyWall, application française d'organisation familiale détenue par le groupe américain In Tandem, qu'il chiffre à 14 322 955 fiches d'utilisateurs pour environ 8,2 Go. Selon Cyberattaque.org et FrenchBreaches, les échantillons publiés contiennent des noms, adresses e-mail et postales, numéros de téléphone, dates de naissance, sexe, identifiants de compte et de groupe familial et des liens vers des photos, et comprennent des profils de mineurs ; aucune donnée bancaire ni mot de passe n'y a été relevé. FamilyWall n'avait pas confirmé la revendication et l'ensemble des données n'a pas été vérifié."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:43.919Z",
+  "createdAt": "2026-12-09T05:44:43.919Z",
+  "updatedAt": "2026-12-09T05:44:43.919Z"
+}

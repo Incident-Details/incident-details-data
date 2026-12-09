@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-13788",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-project-gutenberg",
+    "hash": "af0a509a2885f3e0a1d652aa55a63517e477ffa8c6767eb38c5e62f2d482b498"
+  },
+  "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-11-15",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Project Gutenberg"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49248",
+      "name": "Project Gutenberg"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/project-gutenberg-restores-ebook-access-cyberattack/",
+    "https://www.theregister.com/a/5314326"
+  ],
+  "texts": {
+    "en": {
+      "title": "Project Gutenberg offline for weeks after intruder defaces book pages",
+      "summary": "An intruder used the login of Project Gutenberg's late chief executive on 15 November 2026 to add links to adult sites on popular book pages, and the volunteer e-book library took its website offline, its executive director Eric Hellman told The Register on 4 December; he confirmed internal systems were compromised but reported no data theft, deletion or encryption. The site was ready to return within days but waited for a security review by the University of North Carolina, which hosts it. According to DysruptionHub, access to the catalogue of nearly 80,000 e-books was restored on 4 December, while catalogue management, uploads and copyright clearance tools were to take longer."
+    },
+    "fr": {
+      "title": "Project Gutenberg hors ligne des semaines après le vandalisme de pages",
+      "summary": "Un intrus a utilisé le 15 novembre 2026 les identifiants de l’ancien directeur général décédé de Project Gutenberg pour ajouter des liens vers des sites pour adultes sur des pages de livres populaires, et la bibliothèque bénévole de livres numériques a coupé son site, a déclaré son directeur exécutif Eric Hellman à The Register le 4 décembre ; il a confirmé la compromission de systèmes internes, sans vol, suppression ni chiffrement de données. Le site était prêt à revenir en quelques jours mais attendait l’examen de sécurité de l’université de Caroline du Nord, qui l’héberge. Selon DysruptionHub, l’accès au catalogue de près de 80 000 livres numériques a été rétabli le 4 décembre, les outils de gestion du catalogue, de dépôt et de vérification des droits devant prendre plus de temps."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:43.095Z",
+  "createdAt": "2026-12-09T05:44:43.096Z",
+  "updatedAt": "2026-12-09T05:44:43.096Z"
+}

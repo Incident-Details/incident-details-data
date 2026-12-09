@@ -1,0 +1,77 @@
+{
+  "id": "INC-2026-13804",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-atlas-kitchen",
+    "hash": "fbe7ac8568ec5681251247a4bc5e13c3e678382d6a1696a0d1ce0f0d530130f9"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-11-27",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Atlas Kitchen"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49266",
+      "name": "Atlas Kitchen"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49267",
+      "name": "Jett Barbecue"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49268",
+      "name": "Mr Bucket Chocolaterie"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49269",
+      "name": "South & East"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49270",
+      "name": "No Time Hot Pot"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49271",
+      "name": "Bueno Bueno"
+    }
+  ],
+  "references": [
+    "https://sg.news.yahoo.com/diner-data-exposed-cyber-attack-011000382.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Atlas Kitchen: restaurant platform breach exposes diners' order data",
+      "summary": "Atlas Kitchen, a Singapore ordering and operating platform used by hundreds of food businesses, told affected customers by email on 9 December 2026 that an unauthorised party accessed and possibly copied customer data during an intrusion on 27 and 28 November, which it learned of on 2 December, The Straits Times reported. Names, email addresses, order details, payment-method labels such as card brand and notes like dietary requirements were involved; Atlas says addresses, card numbers, bank details and passwords were not. Restaurants including Jett Barbecue, Mr Bucket Chocolaterie, South & East, No Time Hot Pot and Bueno Bueno were among those affected, the number of diners is not given, Atlas is working with the PDPC, and it has had reports of scammers using genuine order details to demand deposits."
+    },
+    "fr": {
+      "title": "Atlas Kitchen : fuite des données de commande de clients de restaurants",
+      "summary": "Atlas Kitchen, plateforme singapourienne de commande et de gestion utilisée par des centaines de restaurants, a informé par e-mail le 9 décembre 2026 les clients concernés qu’un tiers non autorisé avait consulté, et peut-être copié, des données clients lors d’une intrusion les 27 et 28 novembre, découverte le 2 décembre, selon The Straits Times. Sont en cause les noms, adresses e-mail, détails des commandes, types de moyen de paiement (marque de la carte) et notes comme les régimes alimentaires ; Atlas affirme que les adresses, numéros de carte, coordonnées bancaires et mots de passe ne sont pas touchés. Parmi les restaurants concernés figurent Jett Barbecue, Mr Bucket Chocolaterie, South & East, No Time Hot Pot et Bueno Bueno ; le nombre de clients n’est pas précisé, Atlas collabore avec la PDPC et signale des escrocs qui réclament des acomptes en citant de vraies commandes."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:45.258Z",
+  "createdAt": "2026-12-09T05:44:45.258Z",
+  "updatedAt": "2026-12-09T05:44:45.258Z"
+}

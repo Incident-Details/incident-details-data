@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-13796",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-australia-post",
+    "hash": "77fa9be3a7f4df6e2129d0c9831f59c7a2f8ce3b09fe30e2dd595edeeaa8af62"
+  },
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "figures": {
+    "peopleAffected": 5000000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Australia Post"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49255",
+      "name": "Australia Post"
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+    "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+    "https://www.itnews.com.au/news/australia-post-says-data-accessed-in-cyber-incident-630976"
+  ],
+  "texts": {
+    "en": {
+      "title": "Australia Post: data of 5m customers and 335,000 staff accessed",
+      "summary": "Australia Post said on 8 December 2026 that attackers had accessed data on about 5 million customers (names, postal and email addresses) and about 335,000 current and former employees, whose contact details, dates of birth and employment information, in some cases salary and superannuation fund name, were involved; it detected the incident on Friday 4 December. The postal service said the incident is contained, that no banking or card details or identity documents were taken and that its operations were not affected; it notified the Office of the Australian Information Commissioner, according to BleepingComputer. It has not said which systems were breached, how the attackers got in or who they are."
+    },
+    "fr": {
+      "title": "Australia Post : données de 5 millions de clients et 335 000 salariés consultées",
+      "summary": "Australia Post a annoncé le 8 décembre 2026 que des attaquants avaient accédé aux données d’environ 5 millions de clients (noms, adresses postales et e-mail) et d’environ 335 000 salariés actuels et anciens, dont les coordonnées, dates de naissance et informations d’emploi, parfois le salaire et le nom de la caisse de retraite (superannuation), sont concernées ; l’incident a été détecté le vendredi 4 décembre. La poste australienne affirme que l’incident est maîtrisé, qu’aucune donnée bancaire ou de carte ni aucun document d’identité n’a été pris et que ses activités n’ont pas été touchées ; elle a prévenu l’Office of the Australian Information Commissioner, selon BleepingComputer. Elle n’a précisé ni les systèmes visés, ni le mode d’intrusion, ni l’identité des attaquants."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:43.826Z",
+  "createdAt": "2026-12-09T05:44:43.827Z",
+  "updatedAt": "2026-12-09T05:44:43.827Z"
+}

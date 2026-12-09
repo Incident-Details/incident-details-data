@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-13794",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-parnas-hotel",
+    "hash": "fd35eee4ccb1fa4c02450fa08b40a71631e1c861af4f745b4ad5e80474aa35d6"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Parnas Hotel"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49253",
+      "name": "Parnas Hotel"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210059"
+  ],
+  "texts": {
+    "en": {
+      "title": "Parnas Hotel: dining bookings viewed via forgotten admin account",
+      "summary": "Parnas Hotel posted a notice on 7 December 2026 that an outsider had accessed its food-and-beverage reservation system and viewed some guests' records, which it found and blocked on 4 December, Daily Secu reported. Names, phone numbers, emails, gender, restaurant and bar bookings and in-room dining records were involved; the company later said the way in was an administrator account an external developer created while building the system, left off the handover list and then taken over. It has not given the number of guests affected; this is its second incident after a September intrusion into its Parnas Rewards membership system, which it says is not directly linked."
+    },
+    "fr": {
+      "title": "Parnas Hotel : réservations consultées via un compte admin oublié",
+      "summary": "Parnas Hotel a publié le 7 décembre 2026 un avis indiquant qu’un tiers avait accédé à son système de réservation de restauration et consulté les données de certains clients, intrusion découverte et bloquée le 4 décembre, selon Daily Secu. Sont concernés les noms, téléphones, e-mails, sexe, réservations de restaurants et bars et historiques de room service ; l’entreprise a ensuite expliqué que l’accès s’était fait par un compte administrateur créé par un développeur externe lors de la construction du système, absent de la liste de passation, puis détourné. Elle n’a pas indiqué le nombre de clients touchés ; c’est son deuxième incident après une intrusion en septembre dans son programme de fidélité Parnas Rewards, sans lien direct établi selon elle."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:43.639Z",
+  "createdAt": "2026-12-09T05:44:43.639Z",
+  "updatedAt": "2026-12-09T05:44:43.639Z"
+}

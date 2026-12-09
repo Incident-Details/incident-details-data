@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-13785",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-03-airs-medical",
+    "hash": "20b568c6f1d2d903daae3d872d168517d10f606fbfafc745e78f2aef1e0f42ad"
+  },
+  "disclosedOn": "2026-12-03",
+  "occurredOn": "2026-11-27",
+  "confirmedOn": "2026-12-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 12997
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "AIRS Medical"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49245",
+      "name": "AIRS Medical"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210084"
+  ],
+  "texts": {
+    "en": {
+      "title": "AIRS Medical: Salesforce data on 12,997 people stolen",
+      "summary": "Medical AI company AIRS Medical said in a notice on 3 December 2026 that an attacker who created an account on one of its services on the night of 27 November used a remote-support path to reach its cloud environment and its Salesforce instance, downloading files until 29 November, Daily Secu reported. Data on 12,997 people in Korea and abroad was involved, 589 of them in Korea, including contact and job details of customers and applicants (with résumés and desired salaries) and examination data on 27 patients shared by healthcare institutions in support requests; the company says no resident registration numbers were exposed. It found the intrusion on 30 November, reported to KISA on 1 December and the Personal Information Protection Commission on 2 December, and replaced all Salesforce credentials."
+    },
+    "fr": {
+      "title": "AIRS Medical : données de 12 997 personnes volées dans Salesforce",
+      "summary": "L’entreprise d’IA médicale AIRS Medical a indiqué dans un avis du 3 décembre 2026 qu’un attaquant, après avoir créé un compte sur l’un de ses services dans la nuit du 27 novembre, était passé par un accès d’assistance à distance pour atteindre son environnement cloud et son instance Salesforce, d’où il a téléchargé des fichiers jusqu’au 29 novembre, selon Daily Secu. Les données de 12 997 personnes en Corée et à l’étranger sont concernées, dont 589 en Corée : coordonnées et fonctions de clients et de candidats (avec CV et prétentions salariales) et données d’examen de 27 patients transmises par des établissements de santé lors de demandes d’assistance ; l’entreprise affirme qu’aucun numéro d’enregistrement de résident n’a été exposé. Elle a découvert l’intrusion le 30 novembre, l’a signalée à la KISA le 1er décembre et à la Commission de protection des informations personnelles le 2 décembre, et a remplacé tous les identifiants Salesforce."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:42.827Z",
+  "createdAt": "2026-12-09T05:44:42.828Z",
+  "updatedAt": "2026-12-09T05:44:42.828Z"
+}

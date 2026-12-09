@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13823",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:alvandigroup",
+    "hash": "49ee1f6fcfa3b3115fd8e2c569f7adcbe9f9a346129d2fdb342484a6ff05029f"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "alvandigroup.com"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49289",
+      "name": "alvandigroup.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|alvandigroup.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "alvandigroup.com ransomware attack (Brain Cipher, 2026)",
+      "summary": "alvandigroup.com was named on the Brain Cipher data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre alvandigroup.com (Brain Cipher, 2026)",
+      "summary": "alvandigroup.com a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:18.462Z",
+  "updatedAt": "2026-12-09T05:45:18.462Z"
+}

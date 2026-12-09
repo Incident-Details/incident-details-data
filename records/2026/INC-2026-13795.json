@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-13795",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-us-department-of-state",
+    "hash": "7937c197b4e5156b59a45863dc4ca68d46ed3d17e80bb115f9e50c377e6ce13b"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "US Department of State"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49254",
+      "name": "US Department of State"
+    }
+  ],
+  "references": [
+    "https://justthenews.com/government/security/state-department-payment-tool-experiences-hack-forcing-it-shut-down-report"
+  ],
+  "texts": {
+    "en": {
+      "title": "US State Department shuts down payment system after breach",
+      "summary": "The US State Department took its centralised financial hub, the Secure HTTP Internet File Transfer System used by embassies worldwide to pay housing, transport and payroll costs of diplomats and of CIA, FBI and Defense Department staff abroad, offline after a breach, NBC News reported on 7 December 2026, as relayed by Just the News. Sources said the intrusion happened about two weeks earlier and the system was still down while the department patched vulnerabilities. A department official said the breach was found quickly and that the vulnerability had been patched; no data or money loss and no attacker have been disclosed."
+    },
+    "fr": {
+      "title": "Département d’État américain : système de paiement coupé après une intrusion",
+      "summary": "Le département d’État américain a mis hors ligne son pôle financier centralisé, le Secure HTTP Internet File Transfer System, utilisé par les ambassades du monde entier pour régler logement, transports et salaires des diplomates et d’agents de la CIA, du FBI et du département de la Défense à l’étranger, à la suite d’une intrusion, a rapporté NBC News le 7 décembre 2026, selon Just the News. D’après les sources, l’intrusion remontait à environ deux semaines et le système restait coupé le temps de corriger des vulnérabilités. Un responsable du département a indiqué que l’intrusion avait été repérée rapidement et la vulnérabilité corrigée ; aucune perte de données ou d’argent ni aucun attaquant n’ont été rendus publics."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:43.733Z",
+  "createdAt": "2026-12-09T05:44:43.734Z",
+  "updatedAt": "2026-12-09T05:44:43.734Z"
+}

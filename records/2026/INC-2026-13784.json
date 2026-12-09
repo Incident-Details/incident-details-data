@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-13784",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-01-paysoft",
+    "hash": "403b168c082a7903b569959ef3f272709bcfe05c4827acb2e8a8aa8920778aee"
+  },
+  "disclosedOn": "2026-12-01",
+  "occurredOn": "2026-11-28",
+  "confirmedOn": "2026-12-01",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 6694
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Paysoft"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-32775",
+      "name": "Paysoft"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210058"
+  ],
+  "texts": {
+    "en": {
+      "title": "Paysoft: payment consent forms of 6,694 donors accessed",
+      "summary": "Paysoft, a Korean provider of recurring-payment and donor management tools such as Donationbox for charities and associations, said in a notice on its website on 1 December 2026 that an attacker abused weaknesses in its account recovery and password reset steps between 28 and 29 November and retrieved poorly protected images of recurring-payment consent forms, Daily Secu reported. The images concern 6,694 payers and may show names, dates of birth, contact details, card numbers and expiry dates; the company says CVC codes and PINs were not included. It reported to KISA and the Personal Information Protection Commission on 1 December and notified client organisations and payers; whether this overlaps with the Hyosung FMS breach, whose donation payment service is linked to Paysoft, has not been established."
+    },
+    "fr": {
+      "title": "Paysoft : formulaires de prélèvement de 6 694 donateurs consultés",
+      "summary": "Paysoft, fournisseur coréen d’outils de paiement récurrent et de gestion des donateurs comme Donationbox pour les associations et fondations, a indiqué dans un avis publié sur son site le 1er décembre 2026 qu’un attaquant avait exploité des faiblesses de ses procédures de récupération de compte et de réinitialisation de mot de passe entre le 28 et le 29 novembre pour récupérer des images mal protégées de formulaires d’autorisation de prélèvement, selon Daily Secu. Ces images concernent 6 694 payeurs et peuvent contenir nom, date de naissance, coordonnées, numéro et date d’expiration de carte ; l’entreprise précise que les codes CVC et les codes PIN n’y figurent pas. Elle a prévenu la KISA et la Commission de protection des informations personnelles le 1er décembre, puis les organisations clientes et les payeurs ; un éventuel recoupement avec la fuite chez Hyosung FMS, dont le service de paiement des dons est relié à Paysoft, n’est pas établi."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:42.724Z",
+  "createdAt": "2026-12-09T05:44:42.724Z",
+  "updatedAt": "2026-12-09T05:44:42.724Z"
+}

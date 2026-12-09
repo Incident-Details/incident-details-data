@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-13783",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-17-chatplus",
+    "hash": "4218599032fafeecc8a3f5c23c24a5f5351de85c937b82d6ec844f2dfa18d565"
+  },
+  "disclosedOn": "2026-11-17",
+  "occurredOn": "2026-11-12",
+  "confirmedOn": "2026-11-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "Chatplus"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49092",
+      "name": "Chatplus"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261207592809.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Chatplus: chat service servers breached, databases accessed",
+      "summary": "Chatplus, the Tokyo Growth-listed provider of the ChatPlus, AI AgentPlus and FAQPlus customer-chat services, first disclosed on 17 November 2026 that some web servers behind them had been accessed by a third party. In a second report dated 8 December, it said a forensic investigation found the intruder used a specific operation to bypass its upload file-type filter, planted a malicious program between 12 and 17 November, took the connection details of linked databases and cloud storage and used them to access some of both. Whether data left the company, and which client companies and data are affected, is still being investigated; it has reported to the Personal Information Protection Commission and consulted the police, and says the service is safe to use after it rebuilt the system and changed keys."
+    },
+    "fr": {
+      "title": "Chatplus : serveurs de chat piratés, bases de données consultées",
+      "summary": "Chatplus, éditeur coté à la Bourse de Tokyo (Growth) des services de chat client ChatPlus, AI AgentPlus et FAQPlus, a annoncé le 17 novembre 2026 qu’un tiers avait accédé à certains de leurs serveurs web. Dans un deuxième rapport daté du 8 décembre, il indique qu’une enquête forensique a établi que l’intrus a contourné, par une manipulation précise, le filtre de types de fichiers à l’envoi, a installé un programme malveillant entre le 12 et le 17 novembre, puis a récupéré les informations de connexion aux bases de données et au stockage cloud associés pour accéder à une partie de ceux-ci. Une éventuelle sortie de données, ainsi que les entreprises clientes et les données touchées, font encore l’objet d’une enquête ; l’entreprise a prévenu la Commission de protection des informations personnelles et consulté la police, et estime le service sûr après reconstruction du système et changement des clés."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:42.604Z",
+  "createdAt": "2026-12-09T05:44:42.605Z",
+  "updatedAt": "2026-12-09T05:44:42.605Z"
+}

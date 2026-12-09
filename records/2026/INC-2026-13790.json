@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-13790",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-biopath",
+    "hash": "822cd3315a8f058cd474d6a3aef3a64ab9ff936d55218994fbb3578a3d674fc1"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "BIOPATH"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49250",
+      "name": "BIOPATH"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/biopath-les-numeros-de-securite-sociale-de-patients-exposes-apres-une-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "BIOPATH: patients' social security numbers exposed via IT provider",
+      "summary": "BIOPATH, a network of medical laboratories in Hauts-de-France, began emailing patients on 7 December 2026 about unauthorised access to some of their personal data following an incident at an unnamed IT service provider, Cyberattaque.org reported after obtaining the notice. The laboratory says names, dates of birth, postal and email addresses, phone numbers and social security numbers may be involved, but no health data or test results. BIOPATH has given neither the date of the intrusion nor the number of patients, and says it has informed the competent authorities."
+    },
+    "fr": {
+      "title": "BIOPATH : numéros de sécurité sociale de patients exposés chez un prestataire",
+      "summary": "BIOPATH, réseau de laboratoires d'analyses médicales des Hauts-de-France, a commencé le 7 décembre 2026 à prévenir ses patients par e-mail d'un accès non autorisé à certaines de leurs données personnelles à la suite d'un incident chez un prestataire informatique non nommé, a rapporté Cyberattaque.org, qui s'est procuré le message. Le laboratoire indique que les noms, dates de naissance, adresses postales et électroniques, numéros de téléphone et numéros de sécurité sociale peuvent être concernés, mais ni données de santé ni résultats d'analyses. BIOPATH n'a donné ni la date de l'intrusion ni le nombre de patients, et dit avoir prévenu les autorités compétentes."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:43.266Z",
+  "createdAt": "2026-12-09T05:44:43.266Z",
+  "updatedAt": "2026-12-09T05:44:43.266Z"
+}

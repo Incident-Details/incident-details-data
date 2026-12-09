@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-13802",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-staples-canada",
+    "hash": "9ddfb14fc729ca612c220ea6a95b094115f9b78ee18e6a48c3ae51dbb0ad2924"
+  },
+  "disclosedOn": "2026-12-08",
+  "occurredOn": "2026-11-25",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Staples Canada"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49264",
+      "name": "Staples Canada"
+    }
+  ],
+  "references": [
+    "https://ca.finance.yahoo.com/news/staples-warns-customers-second-breach-190447069.html",
+    "https://www.ctvnews.ca/business/article/staples-warns-customers-after-second-breach-exposes-contact-info/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Staples Canada: second breach in a month exposes staples.ca shoppers",
+      "summary": "Staples Canada emailed some shoppers that an unauthorised third party reached customer information from staples.ca on 25 November 2026, The Canadian Press reported on 8 December; it is the retailer's second breach disclosed within a month, after its Staples Print site was accessed between 1 and 5 November. Names, email, phone, shipping and billing addresses, order summaries, the first digits of payment card numbers and card expiry dates were exposed; the company says passwords and card security codes were not, and that it fixed the problem within two hours of detecting it. It did not say how many customers were affected."
+    },
+    "fr": {
+      "title": "Staples Canada : deuxième fuite en un mois sur staples.ca",
+      "summary": "Staples Canada a écrit à une partie de ses clients qu’un tiers non autorisé avait accédé le 25 novembre 2026 à des informations clients depuis staples.ca, a rapporté La Presse canadienne le 8 décembre ; c’est la deuxième fuite annoncée par le détaillant en un mois, après l’accès à son site Staples Print entre le 1er et le 5 novembre. Les noms, e-mails, téléphones, adresses de livraison et de facturation, récapitulatifs de commande, premiers chiffres des numéros de carte de paiement et dates d’expiration ont été exposés ; l’entreprise affirme que les mots de passe et cryptogrammes ne l’ont pas été et qu’elle a corrigé le problème dans les deux heures suivant sa détection. Elle n’a pas indiqué le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:44.669Z",
+  "createdAt": "2026-12-09T05:44:44.670Z",
+  "updatedAt": "2026-12-09T05:44:44.670Z"
+}

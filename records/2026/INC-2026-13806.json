@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13806",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-printemps",
+    "hash": "d5ed1d137d6fa760e960bef632ea932e1d5f96750792c51395a571a0e0845b6f"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Printemps"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49273",
+      "name": "Printemps"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/cyberattaque-du-printemps-pres-de-24-000-fiches-clients-liees-au-service-mariage-en-fuite/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/cyberattaque-du-printemps-pres-de-24-000-fiches-clients-liees-au-service-mariage-en-fuite/",
+    "https://frenchbreaches.com/alertes/printemps-cyberattaque-fuite-donnees-clients-listes-mariage-mxferto4t13vyy7c7t"
+  ],
+  "texts": {
+    "en": {
+      "title": "Printemps: wedding-list customer data claimed by a hacker",
+      "summary": "A hacker using the name Chimera claimed on a cybercriminal forum on 9 December 2026 to hold a database of the French department store Printemps's wedding services, which it says contains 23,989 customer records, 23,757 email addresses and 27,316 fitting appointments. Cyberattaque.org and FrenchBreaches, which examined the samples, report names, wedding dates, appointments, gift-list contents and contribution amounts, personal messages, postal and email addresses and some phone numbers, but no passwords or bank details. Printemps had not confirmed the incident as of 9 December, and the full data set has not been verified."
+    },
+    "fr": {
+      "title": "Printemps : des données de clients des listes de mariage revendiquées",
+      "summary": "Un pirate se présentant sous le nom de Chimera a affirmé le 9 décembre 2026 sur un forum cybercriminel détenir une base de données des services mariage du grand magasin français Printemps, qui contiendrait selon lui 23 989 fiches clients, 23 757 adresses e-mail et 27 316 rendez-vous d'essayage. Cyberattaque.org et FrenchBreaches, qui ont examiné les échantillons, y relèvent des noms, des dates de mariage, des rendez-vous, le contenu de listes de cadeaux et des montants de participation, des messages personnels, des adresses postales et électroniques et quelques numéros de téléphone, mais ni mots de passe ni coordonnées bancaires. Le Printemps n'avait pas confirmé l'incident au 9 décembre et l'ensemble des données n'a pas été vérifié."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:45.443Z",
+  "createdAt": "2026-12-09T05:44:45.443Z",
+  "updatedAt": "2026-12-09T05:44:45.443Z"
+}

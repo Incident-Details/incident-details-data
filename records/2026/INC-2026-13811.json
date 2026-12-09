@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13811",
+  "state": "published",
+  "source": {
+    "key": "rl:wallstreet:benigarcorporacion",
+    "hash": "da37c22a692566d8af4b9998dd6ce9e1a06a264246cc3c7be7a63c881b00f17e"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wallstreet"
+  ],
+  "victim": {
+    "name": "Benigar Corporación"
+  },
+  "actorNames": [
+    "WallStreet"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49278",
+      "name": "Benigar Corporación"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00269",
+      "name": "WallStreet",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wallstreet|Benigar Corporación"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wallstreet"
+  ],
+  "texts": {
+    "en": {
+      "title": "Benigar Corporación ransomware attack (WallStreet, 2026)",
+      "summary": "Benigar Corporación was named on the WallStreet data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Benigar Corporación (WallStreet, 2026)",
+      "summary": "Benigar Corporación a été désigné sur le site de fuite (extorsion) du groupe WallStreet le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:17.412Z",
+  "updatedAt": "2026-12-09T05:45:17.412Z"
+}

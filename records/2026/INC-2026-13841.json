@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13841",
+  "state": "published",
+  "source": {
+    "key": "rl:play:blsenterprises",
+    "hash": "5e6d4d313c94044d399a7c807c5e72dc10f7306f78edefa8e487aa0d32ff181e"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "BLS Enterprises"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49306",
+      "name": "BLS Enterprises"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|BLS Enterprises"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "BLS Enterprises ransomware attack (Play, 2026)",
+      "summary": "BLS Enterprises was named on the Play data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre BLS Enterprises (Play, 2026)",
+      "summary": "BLS Enterprises a été désigné sur le site de fuite (extorsion) du groupe Play le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:20.067Z",
+  "updatedAt": "2026-12-09T05:45:20.067Z"
+}

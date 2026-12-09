@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13822",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:dubinlawoffice",
+    "hash": "56721187efb07e6703b8102319c65dc7c6229165dd20d0f833072d4c2061c6bb"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "dubinlawoffice.com"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49288",
+      "name": "dubinlawoffice.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|dubinlawoffice.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "dubinlawoffice.com ransomware attack (Brain Cipher, 2026)",
+      "summary": "dubinlawoffice.com was named on the Brain Cipher data-leak (extortion) site on 8 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre dubinlawoffice.com (Brain Cipher, 2026)",
+      "summary": "dubinlawoffice.com a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 8 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-08T12:00:00.000Z",
+  "createdAt": "2026-12-09T05:45:18.371Z",
+  "updatedAt": "2026-12-09T05:45:18.371Z"
+}

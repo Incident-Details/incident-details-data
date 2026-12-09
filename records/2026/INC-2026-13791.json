@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13791",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-fortra",
+    "hash": "3121b7f627f090be52fd543dd563761113e965ceae7cc85170cf3c9d2084aee3"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Fortra"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-09982",
+      "name": "Fortra"
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+    "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+    "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fortra revokes all Cobalt Strike licences after AI-driven intrusion",
+      "summary": "Fortra said in an update on 7 December 2026 that, after what it calls an \"AI-driven cybersecurity event\", it took the Cobalt Strike download server offline on 30 November, disabled external-facing services of Cobalt Strike, Brand Protection, Suspicious Email Analysis and Cloud Email Protection, and revoked every Cobalt Strike licence key, reissuing keys for a new version 4.13.1. The company, investigating with an outside incident response firm, says it has no evidence that customer information or the download packages were affected, according to BleepingComputer and Help Net Security. Fortra has not said how the attackers got in, what role AI played, or who was behind it; the download server was back online on 8 December."
+    },
+    "fr": {
+      "title": "Fortra révoque toutes les licences Cobalt Strike après une intrusion",
+      "summary": "Fortra a indiqué dans une mise à jour du 7 décembre 2026 qu’après ce qu’il qualifie d’« incident de cybersécurité piloté par l’IA », il a mis hors ligne le serveur de téléchargement de Cobalt Strike le 30 novembre, désactivé les services exposés de Cobalt Strike, Brand Protection, Suspicious Email Analysis et Cloud Email Protection, et révoqué toutes les clés de licence Cobalt Strike, en en délivrant de nouvelles pour une version 4.13.1. L’éditeur, qui enquête avec un cabinet extérieur de réponse aux incidents, dit n’avoir aucune preuve que des informations clients ou les paquets de téléchargement aient été touchés, selon BleepingComputer et Help Net Security. Fortra n’a précisé ni le mode d’intrusion, ni le rôle de l’IA, ni l’auteur ; le serveur de téléchargement était de nouveau en ligne le 8 décembre."
+    }
+  },
+  "publishedAt": "2026-12-09T05:44:43.379Z",
+  "createdAt": "2026-12-09T05:44:43.380Z",
+  "updatedAt": "2026-12-09T05:44:43.380Z"
+}
