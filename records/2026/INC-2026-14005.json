@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14005",
+  "state": "published",
+  "source": {
+    "key": "rl:aurora:authosspa",
+    "hash": "752f920436fbfb158cd41b726e08513d0002b6c23979d1c20bc96615175d6a79"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "aurora"
+  ],
+  "victim": {
+    "name": "Authos S.p.A"
+  },
+  "actorNames": [
+    "Aurora"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49665",
+      "name": "Authos S.p.A"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00254",
+      "name": "Aurora",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "aurora|Authos S.p.A."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/aurora"
+  ],
+  "texts": {
+    "en": {
+      "title": "Authos S.p.A ransomware attack (Aurora, 2026)",
+      "summary": "Authos S.p.A was named on the Aurora data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Authos S.p.A (Aurora, 2026)",
+      "summary": "Authos S.p.A a été désigné sur le site de fuite (extorsion) du groupe Aurora le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:53.388Z",
+  "updatedAt": "2026-12-10T06:01:53.388Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14056",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:zentria",
+    "hash": "c3e1a671ab160914ad8aabe095cc4bb228b94bb3559d21f46c51a3f7ecd753aa"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Zentria"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49710",
+      "name": "Zentria"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Zentria"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Zentria ransomware attack (Qilin, 2026)",
+      "summary": "Zentria was named on the Qilin data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Zentria (Qilin, 2026)",
+      "summary": "Zentria a été désigné sur le site de fuite (extorsion) du groupe Qilin le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:58.804Z",
+  "updatedAt": "2026-12-10T06:01:58.804Z"
+}

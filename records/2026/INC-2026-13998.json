@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13998",
+  "state": "published",
+  "source": {
+    "key": "rl:booba-team:natchitochesparishsheriffsoffice",
+    "hash": "f307d9381559d3d176013ffa05ed07fd1e5bbb3faa7ee0d810bf6656e6b9b445"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "boobateam"
+  ],
+  "victim": {
+    "name": "Natchitoches Parish Sheriff's Office"
+  },
+  "actorNames": [
+    "Booba Team"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49658",
+      "name": "Natchitoches Parish Sheriff's Office"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01433",
+      "name": "Booba Team",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "booba team|Natchitoches Parish Sheriff's Office"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/booba%20team"
+  ],
+  "texts": {
+    "en": {
+      "title": "Natchitoches Parish Sheriff's Office ransomware attack (Booba Team, 2026)",
+      "summary": "Natchitoches Parish Sheriff's Office was named on the Booba Team data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Natchitoches Parish Sheriff's Office (Booba Team, 2026)",
+      "summary": "Natchitoches Parish Sheriff's Office a été désigné sur le site de fuite (extorsion) du groupe Booba Team le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:52.699Z",
+  "updatedAt": "2026-12-10T06:01:52.699Z"
+}

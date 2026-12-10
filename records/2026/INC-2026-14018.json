@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14018",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:fatface",
+    "hash": "bec225e268588f9bd0a03991898f6c351b8d30c29e70d5b9cdf07faf62ef68f1"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Fat Face"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49678",
+      "name": "Fat Face"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Fat Face"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fat Face ransomware attack (n0n, 2026)",
+      "summary": "Fat Face was named on the n0n data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Fat Face (n0n, 2026)",
+      "summary": "Fat Face a été désigné sur le site de fuite (extorsion) du groupe n0n le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:54.888Z",
+  "updatedAt": "2026-12-10T06:01:54.888Z"
+}

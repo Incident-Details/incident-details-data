@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13995",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:thaiinternational",
+    "hash": "03c3ea0e22643161c644b0cfbef6ee0600095f795e3caf5a0ef4eb1a9e14a4d5"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Thai Corp International"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49655",
+      "name": "Thai Corp International"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Thai Corp International"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Thai Corp International ransomware attack (Qilin, 2026)",
+      "summary": "Thai Corp International was named on the Qilin data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Thai Corp International (Qilin, 2026)",
+      "summary": "Thai Corp International a été désigné sur le site de fuite (extorsion) du groupe Qilin le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:52.406Z",
+  "updatedAt": "2026-12-10T06:01:52.406Z"
+}

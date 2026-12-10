@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14010",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:regatta",
+    "hash": "1bc5f8c98607d3ff566e7f6e798dc80ab35461136b4d5b7f999e5a002fc3b2ee"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Regatta"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49670",
+      "name": "Regatta"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Regatta"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Regatta ransomware attack (n0n, 2026)",
+      "summary": "Regatta was named on the n0n data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Regatta (n0n, 2026)",
+      "summary": "Regatta a été désigné sur le site de fuite (extorsion) du groupe n0n le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:54.041Z",
+  "updatedAt": "2026-12-10T06:01:54.041Z"
+}

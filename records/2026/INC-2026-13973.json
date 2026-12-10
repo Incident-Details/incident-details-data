@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-13973",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-hargreaves-lansdown",
+    "hash": "aa75f1180c3c5c68d2d978a5d86b0bd5d096a41c261474d3e56f7f166000995c"
+  },
+  "disclosedOn": "2026-12-09",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Hargreaves Lansdown"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49633",
+      "name": "Hargreaves Lansdown"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uVXFiOGVsSGFJTE40dEYtQXJvcWVZQ3h3b1ZSLXNudGpUZ3F5UktYRUJfSTh4LXlyZXBhd0RwVTlZVkUzdmc4dnYxY2ItVENmSWlZWGRaV1dMWEo2SkNSQ3hkdE5oX1ZmQ0RNTUllQklVYkptTTdj?oc=5",
+    "https://www.lbc.co.uk/article/hargreaves-lansdown-customer-data-cyber-attack-5HjdpDn_2/",
+    "https://www.scottishfinancialnews.com/articles/hargreaves-lansdown-confirms-some-clients-data-compromised-in-cyber-attack"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hargreaves Lansdown: client personal data taken in cyberattack",
+      "summary": "The UK investment platform Hargreaves Lansdown told clients on 9 December 2026 that an unauthorised third party had obtained personal data of some of them: names, dates of birth, National Insurance numbers, contact details and account information such as holding balances. The firm said it had found no evidence that bank details, copies of identity documents or passwords, including Secure Numbers, were taken, that client money and investments were safe, and that the incident, investigated with outside security firms, was contained and resolved; it notified the relevant authorities, and the Financial Conduct Authority said it was engaging with the firm. Hargreaves Lansdown did not say how many clients were affected, when the intrusion began or how the attackers got in."
+    },
+    "fr": {
+      "title": "Hargreaves Lansdown : données personnelles de clients dérobées",
+      "summary": "La plateforme d’investissement britannique Hargreaves Lansdown a informé ses clients le 9 décembre 2026 qu’un tiers non autorisé avait obtenu des données personnelles de certains d’entre eux : nom, date de naissance, numéro de National Insurance, coordonnées et informations de compte comme le solde des avoirs. La société affirme n’avoir trouvé aucun indice d’un vol de coordonnées bancaires, de copies de pièces d’identité ou de mots de passe, Secure Numbers compris, que l’argent et les placements des clients sont en sécurité et que l’incident, examiné avec des prestataires de sécurité externes, est circonscrit et réglé ; elle a prévenu les autorités compétentes, et la Financial Conduct Authority dit être en contact avec elle. Hargreaves Lansdown n’a précisé ni le nombre de clients touchés, ni le début de l’intrusion, ni la manière dont les attaquants sont entrés."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:15.917Z",
+  "createdAt": "2026-12-10T06:01:15.917Z",
+  "updatedAt": "2026-12-10T06:01:15.917Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-13974",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-imodirect",
+    "hash": "72fb3f697e6013e39edbe34e377e112d24f4d7347e5e8e373f43a9cd68132c8c"
+  },
+  "disclosedOn": "2026-12-09",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Imodirect"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49634",
+      "name": "Imodirect"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/imodirect-cyberattaque-fuite-donnees-identite-rib-mxgbszfuxxgpigoexur",
+    "https://bonjourlafuite.eu.org/#imo-direct-2026-12-09"
+  ],
+  "texts": {
+    "en": {
+      "title": "Imodirect: identity documents and bank details downloaded",
+      "summary": "French online letting and property-management agency Imodirect told the people concerned, in a notice signed by its president and reported by the FrenchBreaches and Bonjour la fuite trackers on 9 December 2026, that a security incident had led to unauthorised downloads of personal documents, including identity documents and bank details (RIB). The company says it secured the access concerned, disabled the compromised download links, strengthened the protection of documents and reported the breach to the CNIL. It has not said when the incident happened, how many people are affected or who was behind it."
+    },
+    "fr": {
+      "title": "Imodirect : pièces d’identité et RIB téléchargés",
+      "summary": "L’agence française de location et de gestion immobilière en ligne Imodirect a informé les personnes concernées, dans une notification signée de son président relayée par les sites FrenchBreaches et Bonjour la fuite le 9 décembre 2026, qu’un incident de sécurité avait permis le téléchargement non autorisé de documents personnels, notamment des pièces d’identité et des coordonnées bancaires (RIB). L’entreprise dit avoir sécurisé les accès concernés, désactivé les liens de téléchargement compromis, renforcé la protection des documents et déclaré la violation à la CNIL. Elle n’a précisé ni la date de l’incident, ni le nombre de personnes touchées, ni l’auteur."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:16.008Z",
+  "createdAt": "2026-12-10T06:01:16.008Z",
+  "updatedAt": "2026-12-10T06:01:16.008Z"
+}

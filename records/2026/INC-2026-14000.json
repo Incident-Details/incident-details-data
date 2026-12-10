@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14000",
+  "state": "published",
+  "source": {
+    "key": "rl:booba-team:republiccountyunifiedschooldistrict109",
+    "hash": "b7e7735691cea765ca36d0ed3ed498c8429a539cf8f10fee5977899d2cd1acc4"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "education"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "boobateam"
+  ],
+  "victim": {
+    "name": "Republic County Unified School District 109"
+  },
+  "actorNames": [
+    "Booba Team"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49660",
+      "name": "Republic County Unified School District 109"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01433",
+      "name": "Booba Team",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "booba team|Republic County Unified School District 109"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/booba%20team"
+  ],
+  "texts": {
+    "en": {
+      "title": "Republic County Unified School District 109 ransomware attack (Booba Team, 2026)",
+      "summary": "Republic County Unified School District 109 was named on the Booba Team data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Republic County Unified School District 109 (Booba Team, 2026)",
+      "summary": "Republic County Unified School District 109 a été désigné sur le site de fuite (extorsion) du groupe Booba Team le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:52.893Z",
+  "updatedAt": "2026-12-10T06:01:52.893Z"
+}

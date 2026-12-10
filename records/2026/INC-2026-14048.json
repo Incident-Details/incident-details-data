@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14048",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:segurosatlas",
+    "hash": "e5a17ab29c5952792c95f1e0c5c56cd2e2f81534a8f77752d89e6bacdcb9f2ca"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Seguros Atlas"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49704",
+      "name": "Seguros Atlas"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Seguros Atlas"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Seguros Atlas ransomware attack (Qilin, 2026)",
+      "summary": "Seguros Atlas was named on the Qilin data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Seguros Atlas (Qilin, 2026)",
+      "summary": "Seguros Atlas a été désigné sur le site de fuite (extorsion) du groupe Qilin le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:57.984Z",
+  "updatedAt": "2026-12-10T06:01:57.984Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13992",
+  "state": "published",
+  "source": {
+    "key": "rl:pear:taylorlifecenter",
+    "hash": "c6b4b24e19c519321441383f3d6aa88b741075d246b08a367e4a44cd177a9bb5"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "pear"
+  ],
+  "victim": {
+    "name": "Taylor Life Center"
+  },
+  "actorNames": [
+    "PEAR"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49652",
+      "name": "Taylor Life Center"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00252",
+      "name": "PEAR",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "pear|Taylor Life Center"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/pear"
+  ],
+  "texts": {
+    "en": {
+      "title": "Taylor Life Center ransomware attack (PEAR, 2026)",
+      "summary": "Taylor Life Center was named on the PEAR data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Taylor Life Center (PEAR, 2026)",
+      "summary": "Taylor Life Center a été désigné sur le site de fuite (extorsion) du groupe PEAR le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:52.104Z",
+  "updatedAt": "2026-12-10T06:01:52.104Z"
+}

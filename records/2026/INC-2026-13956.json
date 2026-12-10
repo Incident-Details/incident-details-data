@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-13956",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-16-riken",
+    "hash": "5e5be0c766031458c01d16f88917dcb5fea0f3a6d8533593bcacc741a4ee1c6f"
+  },
+  "disclosedOn": "2026-11-16",
+  "occurredOn": "2026-11-10",
+  "confirmedOn": "2026-11-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 4222
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "riken"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-34833",
+      "name": "riken"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/10/57012.html",
+    "https://www.mext.go.jp/content/20261203-mxt_jyohoka01-000053694_012.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "RIKEN: intrusion into the Fugaku supercomputer's operations network",
+      "summary": "RIKEN reported on 16 and 20 November 2026 that intruders had reached the internal operations network of the Fugaku supercomputer between 10 and 13 November, using a public web dashboard of the machine's status as a foothold, and had tampered with several internal servers; in a report to the science ministry's HPCI committee on 3 December its Center for Computational Science said the entry came from a combination of individual configuration settings, not a software vulnerability. Data of 4,222 Fugaku users (names, emails, user IDs, addresses, affiliations, phone numbers, the type of ID document used) and names and emails of up to 375 users of another system were affected, and 430 SSH keys were collected from users' home folders, some of which a third party then tried on other systems. RIKEN stopped Fugaku on 14 November, reported to the data protection commission and the police, has found no sign that research results left, and will decide on a restart after rebuilding servers."
+    },
+    "fr": {
+      "title": "RIKEN : intrusion dans le réseau d'exploitation du supercalculateur Fugaku",
+      "summary": "Le RIKEN a indiqué les 16 et 20 novembre 2026 que des intrus avaient atteint le réseau interne d'exploitation du supercalculateur Fugaku entre le 10 et le 13 novembre, en prenant pied sur un tableau de bord public de l'état de la machine, et manipulé plusieurs serveurs internes ; dans un rapport au comité HPCI du ministère des Sciences le 3 décembre, son Centre de calcul scientifique a précisé que l'entrée tenait à une combinaison de réglages individuels, et non à une vulnérabilité logicielle. Les données de 4 222 utilisateurs de Fugaku (nom, e-mail, identifiant, adresse, affiliation, téléphone, type de pièce d'identité utilisée) et les noms et e-mails de jusqu'à 375 utilisateurs d'un autre système sont concernés, et 430 clés SSH ont été collectées dans les dossiers des utilisateurs, dont certaines ont ensuite été essayées par un tiers sur d'autres systèmes. Le RIKEN a arrêté Fugaku le 14 novembre, a prévenu la commission de protection des données et la police, n'a trouvé aucun signe de fuite de résultats de recherche et décidera d'un redémarrage après reconstruction des serveurs."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:14.016Z",
+  "createdAt": "2026-12-10T06:01:14.017Z",
+  "updatedAt": "2026-12-10T06:01:14.017Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14049",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:kanesfurniture",
+    "hash": "573ad705fb2d125a655a5a791e7674c020014331956af047da63400da499bf72"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "Kane's Furniture"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-22644",
+      "name": "Kane's Furniture"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|Kane's Furniture"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kane's Furniture ransomware attack (Emperador, 2026)",
+      "summary": "Kane's Furniture was named on the Emperador data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Kane's Furniture (Emperador, 2026)",
+      "summary": "Kane's Furniture a été désigné sur le site de fuite (extorsion) du groupe Emperador le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:58.080Z",
+  "updatedAt": "2026-12-10T06:01:58.080Z"
+}

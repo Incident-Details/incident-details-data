@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14001",
+  "state": "published",
+  "source": {
+    "key": "rl:booba-team:primarschulewilen",
+    "hash": "111a2a08afc6b7707d7757c4a5139914808ce1f9beebaca12550ac6112878b60"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "boobateam"
+  ],
+  "victim": {
+    "name": "Primarschule Wilen"
+  },
+  "actorNames": [
+    "Booba Team"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49661",
+      "name": "Primarschule Wilen"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01433",
+      "name": "Booba Team",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "booba team|Primarschule Wilen"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/booba%20team"
+  ],
+  "texts": {
+    "en": {
+      "title": "Primarschule Wilen ransomware attack (Booba Team, 2026)",
+      "summary": "Primarschule Wilen was named on the Booba Team data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Primarschule Wilen (Booba Team, 2026)",
+      "summary": "Primarschule Wilen a été désigné sur le site de fuite (extorsion) du groupe Booba Team le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:52.988Z",
+  "updatedAt": "2026-12-10T06:01:52.988Z"
+}

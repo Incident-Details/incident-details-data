@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14052",
+  "state": "published",
+  "source": {
+    "key": "rl:pear:praxisemr",
+    "hash": "5d1ab7d59e669467d4275cabd4ebdac035522e55f3e976f2fae681bb3861e984"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "pear"
+  ],
+  "victim": {
+    "name": "Praxis EMR"
+  },
+  "actorNames": [
+    "PEAR"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-30529",
+      "name": "Praxis EMR"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00252",
+      "name": "PEAR",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "pear|Praxis EMR"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/pear"
+  ],
+  "texts": {
+    "en": {
+      "title": "Praxis EMR ransomware attack (PEAR, 2026)",
+      "summary": "Praxis EMR was named on the PEAR data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Praxis EMR (PEAR, 2026)",
+      "summary": "Praxis EMR a été désigné sur le site de fuite (extorsion) du groupe PEAR le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:58.401Z",
+  "updatedAt": "2026-12-10T06:01:58.401Z"
+}

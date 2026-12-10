@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14050",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:milesdavison",
+    "hash": "dfb26c078390eb80d1b018b4d07c9d7970623e1e7e25d1d3c0b31ae744b29b07"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "milesdavison.com"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49705",
+      "name": "milesdavison.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|milesdavison.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "milesdavison.com ransomware attack (Brain Cipher, 2026)",
+      "summary": "milesdavison.com was named on the Brain Cipher data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre milesdavison.com (Brain Cipher, 2026)",
+      "summary": "milesdavison.com a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:58.180Z",
+  "updatedAt": "2026-12-10T06:01:58.180Z"
+}

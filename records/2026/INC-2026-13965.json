@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-13965",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-international-bank-of-commerce",
+    "hash": "3284fc0024bd5f3032fe71f72c8d9602bda9a2b563b65eebfdec15997302b03c"
+  },
+  "disclosedOn": "2026-12-08",
+  "occurredOn": "2026-11-25",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "vector": "social-engineering",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "International Bank of Commerce"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49623",
+      "name": "International Bank of Commerce"
+    }
+  ],
+  "references": [
+    "https://therecord.media/texas-bank-cyberattack-ransomware",
+    "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm"
+  ],
+  "texts": {
+    "en": {
+      "title": "International Bank of Commerce: customer data stolen, then extortion",
+      "summary": "International Bancshares Corporation, the Texas holding company of International Bank of Commerce, reported in an SEC Form 8-K filed on 8 December 2026 that an outside party had accessed and taken sensitive customer information from certain bank records kept in an offsite cloud account, on 25 and 26 November 2026. The company learned of it on 26 November when the attacker contacted it, claimed to hold the data and demanded payment not to disclose it; it said the attacker had used social engineering, posing as company staff in exchanges with an employee. The data includes names, account numbers, addresses, Social Security numbers and government ID numbers; the bank said no customer funds or core systems were affected, notified federal law enforcement and did not give the number of people affected."
+    },
+    "fr": {
+      "title": "International Bank of Commerce : données clients volées, puis extorsion",
+      "summary": "International Bancshares Corporation, la holding texane d’International Bank of Commerce, a indiqué dans un formulaire 8-K déposé auprès de la SEC le 8 décembre 2026 qu’un tiers avait accédé à des informations sensibles de clients, conservées dans certains dossiers bancaires d’un compte cloud externe, et les avait emportées les 25 et 26 novembre 2026. La société l’a appris le 26 novembre, quand l’attaquant l’a contactée, a affirmé détenir les données et a exigé un paiement pour ne pas les divulguer ; selon elle, l’attaquant a usé d’ingénierie sociale en se faisant passer pour du personnel de l’entreprise auprès d’un employé. Les données comprennent nom, numéro de compte, adresse, numéro de sécurité sociale et numéro de pièce d’identité ; la banque affirme qu’aucun fonds de client ni système central n’a été touché, a prévenu les autorités fédérales et n’a pas indiqué le nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:15.011Z",
+  "createdAt": "2026-12-10T06:01:15.011Z",
+  "updatedAt": "2026-12-10T06:01:15.011Z"
+}

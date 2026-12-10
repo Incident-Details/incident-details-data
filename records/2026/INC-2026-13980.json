@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13980",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:laralawfirm",
+    "hash": "90bd70542d931b2fd7c01a15d8d8ec5d95b2aa9e351b92effd6e277a5cc24286"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "laralawfirm.com"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49640",
+      "name": "laralawfirm.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|laralawfirm.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "laralawfirm.com ransomware attack (Inc Ransom, 2026)",
+      "summary": "laralawfirm.com was named on the Inc Ransom data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre laralawfirm.com (Inc Ransom, 2026)",
+      "summary": "laralawfirm.com a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:50.889Z",
+  "updatedAt": "2026-12-10T06:01:50.889Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14060",
+  "state": "published",
+  "source": {
+    "key": "rl:genesis:trilliumpc",
+    "hash": "d03e04e8d7cd85a713ff8fa473d54dd698a03613b79882f83d2fba678c184bb8"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "genesis"
+  ],
+  "victim": {
+    "name": "Trillium PC"
+  },
+  "actorNames": [
+    "GENESIS"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49714",
+      "name": "Trillium PC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00255",
+      "name": "GENESIS",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "genesis|Trillium PC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/genesis"
+  ],
+  "texts": {
+    "en": {
+      "title": "Trillium PC ransomware attack (GENESIS, 2026)",
+      "summary": "Trillium PC was named on the GENESIS data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Trillium PC (GENESIS, 2026)",
+      "summary": "Trillium PC a été désigné sur le site de fuite (extorsion) du groupe GENESIS le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:59.198Z",
+  "updatedAt": "2026-12-10T06:01:59.198Z"
+}

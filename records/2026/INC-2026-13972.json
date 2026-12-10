@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-13972",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-far-east-university",
+    "hash": "2642fe136060ecb23a48f5c0d5e4c3116f8cc64abfd1bc4d5df555d082003699"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-11-22",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Far East University"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49632",
+      "name": "Far East University"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210117"
+  ],
+  "texts": {
+    "en": {
+      "title": "Far East University: student system hacked, personal data may have leaked",
+      "summary": "Far East University in South Korea said in a notice on its website on the evening of 9 December 2026 that an outsider had exploited a vulnerability in its student competency system on 22 November, uploaded an unauthorised file and created a list of users, which it found on 8 December during a self-inspection, Daily Secu reported. The list may include login IDs (student or staff numbers), encrypted passwords, names, departments, emails and mobile numbers; the university says resident registration and account numbers were not involved and it has not established whether the data was downloaded. It cut outside access to the system, suspended its external service and reported to the Ministry of Education's cyber safety centre."
+    },
+    "fr": {
+      "title": "Université Far East : système étudiant piraté, fuite possible",
+      "summary": "L’université sud-coréenne Far East a indiqué dans un avis publié sur son site le soir du 9 décembre 2026 qu’un tiers avait exploité le 22 novembre une vulnérabilité de son système de développement des compétences des étudiants, déposé un fichier non autorisé et créé une liste d’utilisateurs, ce qu’elle a découvert le 8 décembre lors d’une auto-inspection, selon Daily Secu. Cette liste peut contenir identifiants de connexion (numéros d’étudiant ou de personnel), mots de passe chiffrés, noms, départements, e-mails et numéros de mobile ; selon l’université, ni numéros d’enregistrement de résident ni numéros de compte ne sont concernés, et elle n’a pas établi si les données ont été téléchargées. Elle a coupé l’accès extérieur au système, suspendu son service externe et prévenu le centre de cybersécurité du ministère de l’Éducation."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:15.824Z",
+  "createdAt": "2026-12-10T06:01:15.825Z",
+  "updatedAt": "2026-12-10T06:01:15.825Z"
+}

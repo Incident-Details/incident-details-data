@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-13958",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-26-monogatari-corporation",
+    "hash": "aba41942e4326bad88df41439f823b8d6d8b3365f6a1dc3b97f6f0b76be3a00c"
+  },
+  "disclosedOn": "2026-11-26",
+  "occurredOn": "2026-11-11",
+  "confirmedOn": "2026-11-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 79799
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Monogatari Corporation"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49616",
+      "name": "Monogatari Corporation"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/10/57005.html",
+    "https://www.monogatari.co.jp/news/261126_news/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Monogatari Corporation: form system breach leaks customer and staff data",
+      "summary": "Monogatari Corporation, the Japanese restaurant group, said on 26 November 2026 that on 11 November it confirmed unauthorised access by a third party to a company system run by a contractor, and a leak of personal data entered through several web forms, after repeated outside attacks. The leak covers 76,507 inquiries from its brand websites (names, phones, emails, store and visit details, inquiry content, in some cases member numbers and receipt images), 302 filming requests from social media creators and 2,990 entries to an internal contest by group employees and new hires (names, emails, employee numbers, workplace). The company cut the connections, says it has seen no further access or misuse, and is reporting to the Personal Information Protection Commission and the police."
+    },
+    "fr": {
+      "title": "Monogatari Corporation : fuite de données clients et salariés via ses formulaires",
+      "summary": "Monogatari Corporation, groupe japonais de restauration, a annoncé le 26 novembre 2026 avoir constaté le 11 novembre un accès non autorisé d'un tiers à un système de l'entreprise exploité par un prestataire, et la fuite de données personnelles saisies dans plusieurs formulaires web, après des attaques extérieures répétées. La fuite concerne 76 507 demandes envoyées depuis les sites de ses enseignes (nom, téléphone, e-mail, restaurant et date de visite, contenu de la demande, parfois numéro de membre et image de ticket), 302 demandes de tournage de créateurs de réseaux sociaux et 2 990 participations à un concours interne de salariés du groupe et de recrues (nom, e-mail, matricule, affectation). L'entreprise a coupé les connexions, dit n'avoir constaté ni nouvel accès ni utilisation abusive, et procède au signalement à la commission de protection des données et à la police."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:14.221Z",
+  "createdAt": "2026-12-10T06:01:14.221Z",
+  "updatedAt": "2026-12-10T06:01:14.221Z"
+}

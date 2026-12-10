@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13991",
+  "state": "published",
+  "source": {
+    "key": "rl:pear:davidallenassociates",
+    "hash": "4e3468a99723505ea7156077560aafcbb2949c9fba20ddd3d511702158eaff6b"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "pear"
+  ],
+  "victim": {
+    "name": "David Allen & Associates"
+  },
+  "actorNames": [
+    "PEAR"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49651",
+      "name": "David Allen & Associates"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00252",
+      "name": "PEAR",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "pear|David Allen & Associates"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/pear"
+  ],
+  "texts": {
+    "en": {
+      "title": "David Allen & Associates ransomware attack (PEAR, 2026)",
+      "summary": "David Allen & Associates was named on the PEAR data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre David Allen & Associates (PEAR, 2026)",
+      "summary": "David Allen & Associates a été désigné sur le site de fuite (extorsion) du groupe PEAR le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:52.002Z",
+  "updatedAt": "2026-12-10T06:01:52.002Z"
+}

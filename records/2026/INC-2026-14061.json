@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14061",
+  "state": "published",
+  "source": {
+    "key": "rl:genesis:biosecurity",
+    "hash": "ed6588a96706cbbe7aa21b8467fdbd7ed0b55a199b055e99083129bf2491663b"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "genesis"
+  ],
+  "victim": {
+    "name": "Bio Security"
+  },
+  "actorNames": [
+    "GENESIS"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49715",
+      "name": "Bio Security"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00255",
+      "name": "GENESIS",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "genesis|Bio Security"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/genesis"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bio Security ransomware attack (GENESIS, 2026)",
+      "summary": "Bio Security was named on the GENESIS data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Bio Security (GENESIS, 2026)",
+      "summary": "Bio Security a été désigné sur le site de fuite (extorsion) du groupe GENESIS le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:59.304Z",
+  "updatedAt": "2026-12-10T06:01:59.304Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-13978",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-soop",
+    "hash": "7785d1225babec80a7972de3bd4994b62255ba2c379324f02c2210c6bb1d4d1e"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-12-06",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "SOOP"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49638",
+      "name": "SOOP"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=147887"
+  ],
+  "texts": {
+    "en": {
+      "title": "SOOP: SQL injection in its store exposes member data and tokens",
+      "summary": "South Korean streaming platform SOOP said in a notice reported by Boan News on 9 December 2026 that an unauthorised attacker used an SQL injection flaw in the partner-management function of its SOOP Store commerce service on 6 December to reach its database and take some members' data. According to the company's review of web logs, the data included user IDs, points and activity records, store member and order details, global account transfer records, and access and refresh tokens used by partner apps, linked external services and global account transfers. SOOP says it fixed the flaw, blocked the attacker's IP, revoked the leaked tokens, replaced its partner authentication secret and reported the incident to KISA in the early hours of 7 December; it has not said how many members are affected."
+    },
+    "fr": {
+      "title": "SOOP : une injection SQL dans sa boutique expose données et jetons",
+      "summary": "La plateforme sud-coréenne de diffusion en direct SOOP a indiqué dans un avis, rapporté par Boan News le 9 décembre 2026, qu’un attaquant non autorisé avait exploité le 6 décembre une faille d’injection SQL dans la fonction de gestion des partenaires de son service marchand SOOP Store pour atteindre sa base de données et en extraire des données de certains membres. D’après l’analyse des journaux web par l’entreprise, il s’agit des identifiants, des points et historiques d’activité, des informations de membres et de commandes de la boutique, des historiques de transfert de comptes internationaux, ainsi que des jetons d’accès et de rafraîchissement utilisés par les applications partenaires, les services externes liés et les transferts de comptes. SOOP dit avoir corrigé la faille, bloqué l’adresse IP de l’attaquant, révoqué les jetons divulgués, remplacé son secret d’authentification des partenaires et signalé l’incident à la KISA dans la nuit du 7 décembre ; elle n’a pas précisé le nombre de membres touchés."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:16.373Z",
+  "createdAt": "2026-12-10T06:01:16.374Z",
+  "updatedAt": "2026-12-10T06:01:16.374Z"
+}

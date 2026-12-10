@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13983",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:zonin",
+    "hash": "64395bf21f8826ae1daa0b0658a5e1c0d0da50726b9c7b2f9e9f1d820cfb841a"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Zonin"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49643",
+      "name": "Zonin"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Zonin"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Zonin ransomware attack (Qilin, 2026)",
+      "summary": "Zonin was named on the Qilin data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Zonin (Qilin, 2026)",
+      "summary": "Zonin a été désigné sur le site de fuite (extorsion) du groupe Qilin le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:51.205Z",
+  "updatedAt": "2026-12-10T06:01:51.205Z"
+}

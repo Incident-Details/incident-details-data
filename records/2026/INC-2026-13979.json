@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-13979",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-james-cook-university",
+    "hash": "a6d37dede3ce00702d1fdff2a420ac8493fbb1bd694aa2ee4a84061ce919b2c3"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "SG",
+    "AU"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "James Cook University"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49639",
+      "name": "James Cook University"
+    }
+  ],
+  "references": [
+    "https://www.straitstimes.com/singapore/personal-data-exposed-in-cyberattack-on-james-cook-universitys-singapore-australia-systems",
+    "https://www.redhot.sg/personal-data-exposed-in-cyberattack-on-james-cook-university-s-singapore-australia-systems-748828.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "James Cook University: Singapore students' data accessed in cyberattack",
+      "summary": "James Cook University said in a statement on 10 December 2026, reported by The Straits Times, that on 24 November it detected unauthorised activity across several of its systems in Australia and Singapore, and that personal data of current and former students of its Singapore campus was accessed, possibly including names, contact details, home addresses and passport, NRIC or FIN numbers. The university said the activity involved extensive automated database queries with patterns consistent with an AI agent; it has found no evidence the data was downloaded but cannot be certain it remains in its control. It isolated the affected systems, called in CyberCX, says the incident is contained and has notified the people concerned, the Personal Data Protection Commission, the Cyber Security Agency of Singapore and the Singapore Workforce Development Authority; it has not said how many people are affected."
+    },
+    "fr": {
+      "title": "James Cook University : données d'étudiants de Singapour consultées",
+      "summary": "La James Cook University a indiqué dans un communiqué du 10 décembre 2026, relayé par The Straits Times, avoir détecté le 24 novembre une activité non autorisée sur plusieurs de ses systèmes en Australie et à Singapour, et que des données personnelles d'étudiants actuels et anciens de son campus de Singapour avaient été consultées, pouvant inclure noms, coordonnées, adresses et numéros de passeport, de NRIC ou de FIN. L'université précise que l'activité consistait en de nombreuses requêtes automatisées sur ses bases, selon des schémas compatibles avec un agent d'IA ; elle n'a pas trouvé de preuve de téléchargement mais ne peut garantir que les données restent sous son contrôle. Elle a isolé les systèmes touchés, fait appel à CyberCX, juge l'incident maîtrisé et a prévenu les personnes concernées, la Personal Data Protection Commission, la Cyber Security Agency de Singapour et la Singapore Workforce Development Authority ; elle n'a pas donné le nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:16.466Z",
+  "createdAt": "2026-12-10T06:01:16.466Z",
+  "updatedAt": "2026-12-10T06:01:16.466Z"
+}

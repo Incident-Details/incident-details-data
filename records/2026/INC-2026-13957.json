@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-13957",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-17-airbyte",
+    "hash": "f323bd0f9bd9234f49d21e4ac9a285b41603b0e21fca66115c885c64322f8033"
+  },
+  "disclosedOn": "2026-11-17",
+  "occurredOn": "2026-11-16",
+  "confirmedOn": "2026-11-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Airbyte"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49615",
+      "name": "Airbyte"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/airbyte-cloud-cyberattack-recovery/?utm_source=rss",
+    "https://airbyte.com/blog/what-happened-in-november"
+  ],
+  "texts": {
+    "en": {
+      "title": "Airbyte: intruder reads customer credentials, tampers with images",
+      "summary": "The data-integration company Airbyte took its Airbyte Cloud service fully offline on 17 November 2026 after an attacker, who had begun probing on 16 November, reached its CI secrets and credentials; its CEO Michel Tricot's account of 1 December says the intruder got in through its MCP server, which lacked adequate security controls, and its connector builder, which could reach the internal network. Airbyte said the attacker reached its GitHub CI/CD, parts of its cloud environment, some customer connector credentials and sync metadata: about 20% of Cloud customers had credentials read or could not be ruled out, with no evidence that synced data was taken. On 25 November the attacker published tampered platform images and nine connector images on Docker Hub that could send credentials to an outside server for a few hours; Cloud was offline about two days, and Airbyte said an outside forensic firm, IronGate, supports its conclusion that the incident was contained."
+    },
+    "fr": {
+      "title": "Airbyte : un intrus lit des identifiants clients et altère des images",
+      "summary": "L’éditeur d’intégration de données Airbyte a mis entièrement hors ligne son service Airbyte Cloud le 17 novembre 2026 après qu’un attaquant, qui avait commencé ses sondages le 16 novembre, eut atteint ses secrets et identifiants d’intégration continue ; selon le récit publié le 1er décembre par son PDG Michel Tricot, l’intrus est entré par son serveur MCP, dépourvu de contrôles de sécurité suffisants, et par son générateur de connecteurs, qui pouvait atteindre le réseau interne. Airbyte indique que l’attaquant a atteint sa chaîne CI/CD GitHub, une partie de son environnement cloud, des identifiants de connecteurs de clients et des métadonnées de synchronisation : pour environ 20 % des clients Cloud, des identifiants ont été lus ou ne peuvent être écartés, sans indice d’un vol des données synchronisées. Le 25 novembre, l’attaquant a publié sur Docker Hub des images altérées de la plateforme et de neuf connecteurs, capables pendant quelques heures d’envoyer des identifiants vers un serveur extérieur ; Cloud est resté hors ligne environ deux jours, et Airbyte affirme qu’un cabinet d’investigation externe, IronGate, confirme que l’incident est maîtrisé."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:14.114Z",
+  "createdAt": "2026-12-10T06:01:14.114Z",
+  "updatedAt": "2026-12-10T06:01:14.114Z"
+}

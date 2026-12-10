@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-13966",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-jumpoline",
+    "hash": "4ef9916a3f4878857eb1750b7e0e0f0cf07f45d42b97e390364a3e3a324a2944"
+  },
+  "disclosedOn": "2026-12-08",
+  "occurredOn": "2026-12-04",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Jumpoline"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49625",
+      "name": "Jumpoline"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210126"
+  ],
+  "texts": {
+    "en": {
+      "title": "Jumpoline: database encrypted in cyberattack, member data at risk",
+      "summary": "Jumpoline, a South Korean platform for buying, selling and leasing shops and commercial premises, said on its website on 8 December 2026 that while investigating a server failure on 4 December it found that an outsider had broken in and encrypted its database, Daily Secu reported. It blocked the route, restored the service from a backup and is checking whether data was taken; members' names, IDs, encrypted passwords, phone numbers and emails, and licensed agents' office and business registration details, may have leaked. Daily Secu describes the attack as likely ransomware; the company has not named a group, a malware or any ransom demand, nor given a count."
+    },
+    "fr": {
+      "title": "Jumpoline : base de données chiffrée par une cyberattaque",
+      "summary": "Jumpoline, plateforme sud-coréenne de vente et de location de commerces et de locaux commerciaux, a indiqué sur son site le 8 décembre 2026 qu’en enquêtant le 4 décembre sur une panne de serveur, elle avait découvert qu’un tiers s’était introduit dans ses systèmes et avait chiffré sa base de données, selon Daily Secu. Elle a bloqué la voie d’accès, rétabli le service à partir d’une sauvegarde et vérifie si des données ont été emportées ; les noms, identifiants, mots de passe chiffrés, numéros de téléphone et e-mails des membres, ainsi que les coordonnées et numéros d’immatriculation des agents immobiliers, pourraient avoir fuité. Daily Secu y voit probablement un rançongiciel ; l’entreprise n’a cité ni groupe, ni logiciel malveillant, ni demande de rançon, ni nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:15.187Z",
+  "createdAt": "2026-12-10T06:01:15.188Z",
+  "updatedAt": "2026-12-10T06:01:15.188Z"
+}

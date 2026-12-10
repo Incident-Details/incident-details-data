@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13989",
+  "state": "published",
+  "source": {
+    "key": "rl:booba-team:ecclesiasticalprovinceofmiami",
+    "hash": "2c1da8f31f1cfeedc36966bdc1d1ac3ed8c80cd5fa6eb332de5d906e5461b6b8"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "boobateam"
+  ],
+  "victim": {
+    "name": "Ecclesiastical Province of Miami"
+  },
+  "actorNames": [
+    "Booba Team"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49649",
+      "name": "Ecclesiastical Province of Miami"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01433",
+      "name": "Booba Team",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "booba team|Ecclesiastical Province of Miami"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/booba%20team"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ecclesiastical Province of Miami ransomware attack (Booba Team, 2026)",
+      "summary": "Ecclesiastical Province of Miami was named on the Booba Team data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Ecclesiastical Province of Miami (Booba Team, 2026)",
+      "summary": "Ecclesiastical Province of Miami a été désigné sur le site de fuite (extorsion) du groupe Booba Team le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:51.805Z",
+  "updatedAt": "2026-12-10T06:01:51.805Z"
+}

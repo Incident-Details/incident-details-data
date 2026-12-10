@@ -3,13 +3,34 @@
   "kind": "organization",
   "slug": "apm-terminals",
   "name": "APM Terminals",
+  "description": "Dutch company, part of the Maersk business conglomerat",
+  "externalIds": {
+    "wikidata": "Q4653345"
+  },
   "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-03546",
+      "source": "https://www.wikidata.org/wiki/Q4653345",
+      "createdAt": "2026-12-10T06:05:09.589Z"
+    },
     {
       "type": "subsidiary-of",
       "to": "ORG-48184",
       "createdAt": "2026-12-02T18:45:44.482Z"
     }
   ],
+  "registry": [
+    {
+      "registry": "wikidata",
+      "identifier": "Q4653345",
+      "legalName": "APM Terminals",
+      "country": "NL",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2026-12-10T06:05:07.495Z"
+    }
+  ],
   "createdAt": "2026-12-01T22:17:35.546Z",
-  "updatedAt": "2026-12-01T22:17:35.546Z"
+  "updatedAt": "2026-12-10T06:05:07.492Z"
 }

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14006",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:dronetagsro",
+    "hash": "2a66617f40468404155d0e56d8ffcbbc7c62208367c361cb5664b7373a9c51d0"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Dronetag s.r.o"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49666",
+      "name": "Dronetag s.r.o"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Dronetag s.r.o."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dronetag s.r.o ransomware attack (Rhysida, 2026)",
+      "summary": "Dronetag s.r.o was named on the Rhysida data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Dronetag s.r.o (Rhysida, 2026)",
+      "summary": "Dronetag s.r.o a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:53.494Z",
+  "updatedAt": "2026-12-10T06:01:53.494Z"
+}

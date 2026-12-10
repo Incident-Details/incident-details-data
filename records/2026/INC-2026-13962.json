@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13962",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-06-granicus",
+    "hash": "e7a4c327a11c028c5e87cf4c50927208c275b6e38c2cbf9ed4abf8d7854ea884"
+  },
+  "disclosedOn": "2026-12-06",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "downstreamOrgs": 33
+  },
+  "victim": {
+    "name": "Granicus"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49620",
+      "name": "Granicus"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/granicus-meeting-records-cyber-outage/?utm_source=rss",
+    "https://status.granicus.com/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Granicus: suspicious activity takes Legistar and InSite offline",
+      "summary": "Granicus, which supplies government meeting software, reported an outage of its Legistar agenda and legislation-tracking service and its InSite public meeting-records portal on 6 December 2026; a company spokesperson later told Axios it had suspended service after detecting suspicious activity, contained the affected systems behind Legistar and would ask some users to change their passwords. Both services were back online on 8 December, with further interruptions that night and into 9 December. DysruptionHub documented disruptions at 33 local governments and public agencies, including Corpus Christi (Texas), Salinas (California), which postponed two meetings, and Lee's Summit (Missouri); Granicus had not said whether any data was compromised."
+    },
+    "fr": {
+      "title": "Granicus : une activité suspecte met Legistar et InSite hors ligne",
+      "summary": "Granicus, fournisseur de logiciels de gestion des séances publiques, a signalé le 6 décembre 2026 une panne de Legistar, son service de préparation des ordres du jour et de suivi des délibérations, et d’InSite, son portail public d’archives des séances ; un porte-parole a ensuite déclaré à Axios que la société avait suspendu le service après avoir détecté une activité suspecte, isolé les systèmes concernés et qu’elle demanderait à certains utilisateurs de changer leur mot de passe. Les deux services étaient rétablis le 8 décembre, avec de nouvelles interruptions le soir même et le 9 décembre. DysruptionHub a recensé des perturbations dans 33 collectivités et organismes publics, dont Corpus Christi (Texas), Salinas (Californie), qui a reporté deux séances, et Lee’s Summit (Missouri) ; Granicus n’avait pas dit si des données avaient été compromises."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:14.632Z",
+  "createdAt": "2026-12-10T06:01:14.633Z",
+  "updatedAt": "2026-12-10T06:01:14.633Z"
+}

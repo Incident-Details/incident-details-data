@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14002",
+  "state": "published",
+  "source": {
+    "key": "rl:insomnia:steelememorialmedicalcenter",
+    "hash": "7770e4fe2dcd6eb3a53e9198c0ede4247918d4a8a72d73329eaa5a2304acf228"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "insomnia"
+  ],
+  "victim": {
+    "name": "Steele Memorial Medical Center"
+  },
+  "actorNames": [
+    "Insomnia"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49662",
+      "name": "Steele Memorial Medical Center"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01396",
+      "name": "Insomnia",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "insomnia|Steele Memorial Medical Center"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/insomnia"
+  ],
+  "texts": {
+    "en": {
+      "title": "Steele Memorial Medical Center ransomware attack (Insomnia, 2026)",
+      "summary": "Steele Memorial Medical Center was named on the Insomnia data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Steele Memorial Medical Center (Insomnia, 2026)",
+      "summary": "Steele Memorial Medical Center a été désigné sur le site de fuite (extorsion) du groupe Insomnia le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:53.085Z",
+  "updatedAt": "2026-12-10T06:01:53.085Z"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14059",
+  "state": "published",
+  "source": {
+    "key": "rl:lockbit5:formularios",
+    "hash": "98513c7f3f918352f7383cd6e11cd4514a71a2c4c95a50ab0a1b830804dbf44c"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "DO"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "lockbit5"
+  ],
+  "victim": {
+    "name": "formularios.intec.edu.do"
+  },
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49713",
+      "name": "formularios.intec.edu.do"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "lockbit5|formularios.intec.edu.do"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/lockbit5"
+  ],
+  "texts": {
+    "en": {
+      "title": "formularios.intec.edu.do ransomware attack (LockBit, 2026)",
+      "summary": "formularios.intec.edu.do was named on the LockBit data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre formularios.intec.edu.do (LockBit, 2026)",
+      "summary": "formularios.intec.edu.do a été désigné sur le site de fuite (extorsion) du groupe LockBit le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:59.101Z",
+  "updatedAt": "2026-12-10T06:02:28.358Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14034",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:reiss",
+    "hash": "e54d21b295480b5af4a2a3894b177ce44c02ff9c30d126cfd3b854ad62e45cf4"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "reiss"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-33626",
+      "name": "reiss"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Reiss"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Reiss ransomware attack (n0n, 2026)",
+      "summary": "Reiss was named on the n0n data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Reiss (n0n, 2026)",
+      "summary": "Reiss a été désigné sur le site de fuite (extorsion) du groupe n0n le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:56.595Z",
+  "updatedAt": "2026-12-10T06:01:56.595Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-13967",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-nikkan-sports-shimbun",
+    "hash": "728e8622bb18c9477c98e49a4a5452402b184b4f6c89b1e25441b1d6668cd7fa"
+  },
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "disrupted": true,
+    "downstreamOrgs": 3
+  },
+  "victim": {
+    "name": "Nikkan Sports Shimbun"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49626",
+      "name": "Nikkan Sports Shimbun"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/10/57010.html",
+    "https://news.yahoo.co.jp/articles/9d304465cb0a80a331db1bebb41e09df580a7f57",
+    "https://jiji.com/jc/article?g=soc&k=2026120900597",
+    "https://rocket-boys.co.jp/security-measures-lab/nikkansports-suspected-ransomware-newsaper-production-disruption-202612/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nikkan Sports: suspected ransomware halts newspaper production systems",
+      "summary": "Nikkan Sports Holdings announced on 8 December 2026 that the newspaper production systems of its Tokyo newspaper company had failed that morning, first the TV and radio listings system and then the page layout system, and that it suspected ransomware planted by a third party who had gained unauthorised access; it set up an emergency task force, consulted the police and cut the systems off from outside networks. Because it produces pages and broadcast listings for other newspapers, their editions were affected too: the Asahi Shimbun and Ryukyu Shimpo said their 9 December listings ran in an emergency layout, and the Kahoku Shimpo was reported affected. The company has given no recovery date and has not said whether personal data was taken."
+    },
+    "fr": {
+      "title": "Nikkan Sports : un rançongiciel présumé paralyse la fabrication du journal",
+      "summary": "Nikkan Sports Holdings a annoncé le 8 décembre 2026 que les systèmes de fabrication du journal de sa société de presse de Tokyo étaient tombés en panne le matin même, d'abord celui des programmes télé et radio puis celui de mise en page, et qu'elle soupçonnait un rançongiciel déposé par un tiers entré sans autorisation ; elle a créé une cellule de crise, consulté la police et coupé ces systèmes des réseaux extérieurs. Comme elle fabrique des pages et des grilles de programmes pour d'autres quotidiens, leurs éditions ont aussi été touchées : l'Asahi Shimbun et le Ryukyu Shimpo ont indiqué que leurs programmes du 9 décembre paraissaient dans une mise en page de secours, et le Kahoku Shimpo a été cité comme touché. L'entreprise n'a donné aucune date de rétablissement et n'a pas dit si des données personnelles avaient été prises."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:15.279Z",
+  "createdAt": "2026-12-10T06:01:15.280Z",
+  "updatedAt": "2026-12-10T06:01:15.280Z"
+}

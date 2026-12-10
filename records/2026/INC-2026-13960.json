@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-13960",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-03-gruppo-ospedaliero-moncucco",
+    "hash": "2659860b809dd6130de6098b508fe9468382760f18f1eeecc26d759dab757fea"
+  },
+  "disclosedOn": "2026-12-03",
+  "confirmedOn": "2026-12-03",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "victim": {
+    "name": "Gruppo Ospedaliero Moncucco"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49618",
+      "name": "Gruppo Ospedaliero Moncucco"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/suisse-cliniques-moncucco-santa-chiara-cyberattaque-ransomware-mxgg0821ima1z3yqaa8",
+    "https://www.rsi.ch/s/4291390",
+    "https://www.tio.ch/ticino/cronaca/1966803/attacco-informatico-alle-cliniche-moncucco-e-santa-chiara"
+  ],
+  "texts": {
+    "en": {
+      "title": "Gruppo Ospedaliero Moncucco: ransomware attack on two Ticino clinics",
+      "summary": "The Gruppo Ospedaliero Moncucco, which runs the Clinica Moncucco in Lugano and the Clinica Santa Chiara in Locarno, said on the evening of 3 December 2026 that both clinics had suffered a ransomware attack in the preceding days, which it attributed to an international hacker group it did not name. The group says it contained the attack with the police, cybersecurity specialists and the supervisory authorities, and that the clinics kept operating normally. It does not yet know whether data was stolen, has asked current and former patients to be wary of suspicious messages, and says it will contact people individually if a personal-data breach is established."
+    },
+    "fr": {
+      "title": "Gruppo Ospedaliero Moncucco : rançongiciel contre deux cliniques tessinoises",
+      "summary": "Le Gruppo Ospedaliero Moncucco, qui exploite la Clinica Moncucco à Lugano et la Clinica Santa Chiara à Locarno, a annoncé le 3 décembre 2026 au soir que les deux cliniques avaient subi une attaque par rançongiciel les jours précédents, attribuée à un groupe de pirates international qu’il ne nomme pas. Le groupe dit avoir contenu l’attaque avec la police, des spécialistes en cybersécurité et les autorités de surveillance, et que les cliniques ont continué à fonctionner normalement. Il ne sait pas encore si des données ont été volées, appelle les patients actuels et anciens à se méfier des messages suspects et contactera individuellement les personnes concernées si une violation de données personnelles est établie."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:14.426Z",
+  "createdAt": "2026-12-10T06:01:14.426Z",
+  "updatedAt": "2026-12-10T06:01:14.426Z"
+}

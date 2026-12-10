@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14062",
+  "state": "published",
+  "source": {
+    "key": "rl:orova:ptroyalsutanagung",
+    "hash": "39380775c7fa035de731a873dfee0490f88e0e35ca5f2f7c506d9d8528a49d31"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "orova"
+  ],
+  "victim": {
+    "name": "PT. Royal Sutan Agung"
+  },
+  "actorNames": [
+    "Orova"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49716",
+      "name": "PT. Royal Sutan Agung"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01434",
+      "name": "Orova",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "orova|PT. Royal Sutan Agung"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/orova"
+  ],
+  "texts": {
+    "en": {
+      "title": "PT. Royal Sutan Agung ransomware attack (Orova, 2026)",
+      "summary": "PT. Royal Sutan Agung was named on the Orova data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre PT. Royal Sutan Agung (Orova, 2026)",
+      "summary": "PT. Royal Sutan Agung a été désigné sur le site de fuite (extorsion) du groupe Orova le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:59.413Z",
+  "updatedAt": "2026-12-10T06:01:59.413Z"
+}

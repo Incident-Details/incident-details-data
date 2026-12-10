@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14007",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:855mikewins",
+    "hash": "4b267e921c56206d73d5fb1e0c872a236ed9660588b7f5539617da694199c30a"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "855mikewins.com"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49667",
+      "name": "855mikewins.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|855mikewins.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "855mikewins.com ransomware attack (Brain Cipher, 2026)",
+      "summary": "855mikewins.com was named on the Brain Cipher data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre 855mikewins.com (Brain Cipher, 2026)",
+      "summary": "855mikewins.com a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:53.737Z",
+  "updatedAt": "2026-12-10T06:01:53.737Z"
+}

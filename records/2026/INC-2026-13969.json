@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-13969",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-waianae-coast-comprehensive-health-center",
+    "hash": "5b6e795d4cbce289eddb0fa5a4aa072c63ae30a8555c8575243ebc7be3fad9b4"
+  },
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Waianae Coast Comprehensive Health Center"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49629",
+      "name": "Waianae Coast Comprehensive Health Center"
+    }
+  ],
+  "references": [
+    "https://databreaches.net/2026/12/09/cyber-incident-blocks-new-prescriptions-at-waianae-coast-comprehensive-health-center-in-hawaii/",
+    "https://dysruptionhub.com/waianae-health-center-cyber-incident/?utm_source=rss",
+    "https://www.hawaiinewsnow.com/2026/12/09/cyberattack-disrupts-services-waianae-coast-comprehensive-health-center/",
+    "https://dysruptionhub.com/waianae-health-center-cyber-incident/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Waianae Coast health center: cyberattack halts new prescriptions",
+      "summary": "Waianae Coast Comprehensive Health Center, on Oahu in Hawaii, said on 8 December 2026 that a cyberattack was affecting its computer systems. The center stayed open but warned of limited services, delays in reaching staff and longer waits, said it could not issue new prescriptions and asked patients to bring cash because electronic payments might be limited, Hawaii News Now reported. The center did not say whether any data was taken, whether ransomware was involved or when systems would be restored."
+    },
+    "fr": {
+      "title": "Centre de santé de Waianae Coast : une cyberattaque bloque les ordonnances",
+      "summary": "Le Waianae Coast Comprehensive Health Center, sur l’île d’Oahu à Hawaï, a annoncé le 8 décembre 2026 qu’une cyberattaque touchait ses systèmes informatiques. Le centre est resté ouvert mais a prévenu de services limités, de difficultés à joindre le personnel et d’attentes plus longues ; il ne pouvait plus délivrer de nouvelles ordonnances et a demandé aux patients de venir avec des espèces, les paiements électroniques pouvant être limités, selon Hawaii News Now. Le centre n’a précisé ni si des données avaient été dérobées, ni si un rançongiciel était en cause, ni quand ses systèmes seraient rétablis."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:15.547Z",
+  "createdAt": "2026-12-10T06:01:15.548Z",
+  "updatedAt": "2026-12-10T06:01:15.548Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14011",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:allsaintsretail",
+    "hash": "b1deeffc8fee2abd09bcbc803ab40636a66213c42d7a26e5e4e8df4bd51e002b"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "AllSaints Retail Limited"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49671",
+      "name": "AllSaints Retail Limited"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|AllSaints Retail Limited"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "AllSaints Retail Limited ransomware attack (n0n, 2026)",
+      "summary": "AllSaints Retail Limited was named on the n0n data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre AllSaints Retail Limited (n0n, 2026)",
+      "summary": "AllSaints Retail Limited a été désigné sur le site de fuite (extorsion) du groupe n0n le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:54.140Z",
+  "updatedAt": "2026-12-10T06:01:54.140Z"
+}

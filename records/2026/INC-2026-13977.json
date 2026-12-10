@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-13977",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-seoul-integrated-health-promotion-support-unit",
+    "hash": "baf2912007c628e9857fc143575a84d3445100952a06bc6bde5e28a7eb84b78d"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-12-02",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 2832
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Seoul Integrated Health Promotion Support Unit"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49637",
+      "name": "Seoul Integrated Health Promotion Support Unit"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210124"
+  ],
+  "texts": {
+    "en": {
+      "title": "Seoul health promotion support unit hacked, 2,832 members' data stolen",
+      "summary": "The Seoul Integrated Health Promotion Support Unit, which backs the city's health promotion programmes and is run by Konkuk University's Glocal industry-academic cooperation foundation on the city's behalf, said in a notice on 9 December 2026 that its website had been hacked twice, Daily Secu reported. An attacker logged in with an administrator account on 2 December and downloaded the member list, then broke into the web server on 6 December and took the member database and backups; the unit found traces of an attempt to crack the password hashes on 7 December. The data of all 2,832 members, including former ones, leaked: names, IDs, hashed passwords, dates of birth, emails, mobile numbers, membership grade and status; the unit reset all passwords and reported to the Personal Information Protection Commission and KISA."
+    },
+    "fr": {
+      "title": "Piratage d’un organisme de santé publique de Séoul : 2 832 membres touchés",
+      "summary": "Le Seoul Integrated Health Promotion Support Unit, qui appuie les programmes de promotion de la santé de la ville et est géré pour le compte de celle-ci par la fondation de coopération université-industrie Glocal de l’université Konkuk, a indiqué dans un avis du 9 décembre 2026 que son site avait été piraté à deux reprises, selon Daily Secu. Un attaquant s’est connecté avec un compte administrateur le 2 décembre et a téléchargé la liste des membres, puis s’est introduit le 6 décembre dans le serveur web et a emporté la base des membres et ses sauvegardes ; l’organisme a relevé le 7 décembre des traces d’une tentative de casser les empreintes de mots de passe. Les données des 2 832 membres, anciens membres compris, ont fuité : nom, identifiant, mot de passe haché, date de naissance, e-mail, numéro de mobile, niveau et statut d’adhésion ; l’organisme a réinitialisé tous les mots de passe et prévenu la Commission de protection des informations personnelles et la KISA."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:16.282Z",
+  "createdAt": "2026-12-10T06:01:16.282Z",
+  "updatedAt": "2026-12-10T06:01:16.282Z"
+}

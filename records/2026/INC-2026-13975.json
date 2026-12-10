@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-13975",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-lynk",
+    "hash": "1d9e1f3a27d9b84e1dc595eace704e0c67a3302e7091993d696a831edf65fc90"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-12-05",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "LYNK"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49635",
+      "name": "LYNK"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210096"
+  ],
+  "texts": {
+    "en": {
+      "title": "POS provider LYNK hacked, merchant and shopper data leaked",
+      "summary": "LYNK, a South Korean provider of point-of-sale, payment and customer-management services for shops, said in a breach notice and apology obtained by Daily Secu on 9 December 2026 that an attacker exploited a system vulnerability on 5 and 6 December to reach internal systems. Merchants' names, phone numbers, store and representative names, business registration numbers and addresses leaked, together with part of each store's operating PIN, as did store customers' names, mobile numbers and part of their points, visit and payment histories. The company says resident registration, full card and account numbers were not involved and no payment or points data was altered; it patched the flaw, asked merchants to change their PINs and reported to the Personal Information Protection Commission and KISA, without giving a count."
+    },
+    "fr": {
+      "title": "Le fournisseur de caisses LYNK piraté, données de commerçants et clients",
+      "summary": "LYNK, fournisseur sud-coréen de solutions de caisse, de paiement et de gestion de clientèle pour les commerces, a indiqué dans un avis d’incident et d’excuses obtenu par Daily Secu le 9 décembre 2026 qu’un attaquant avait exploité une vulnérabilité les 5 et 6 décembre pour atteindre ses systèmes internes. Les noms, numéros de téléphone, noms de magasin et de représentant, numéros d’immatriculation et adresses des commerçants ont fuité, ainsi qu’une partie du code d’exploitation de chaque magasin, de même que les noms, numéros de mobile et une partie des historiques de points, de visites et de paiements des clients des magasins. Selon l’entreprise, ni numéros d’enregistrement de résident, ni numéros complets de carte ou de compte ne sont concernés, et aucune donnée de paiement ou de points n’a été modifiée ; elle a corrigé la faille, demandé aux commerçants de changer leur code et prévenu la Commission de protection des informations personnelles et la KISA, sans donner de nombre."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:16.099Z",
+  "createdAt": "2026-12-10T06:01:16.100Z",
+  "updatedAt": "2026-12-10T06:01:16.100Z"
+}

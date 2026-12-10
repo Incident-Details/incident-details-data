@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-13976",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-schlundtech",
+    "hash": "01f3151fbd94f8b0eb43428a0e97c40df33010357e75626f73a35099a9a41d7e"
+  },
+  "disclosedOn": "2026-12-09",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Schlundtech"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49636",
+      "name": "Schlundtech"
+    }
+  ],
+  "references": [
+    "https://borncity.com/blog/2026/12/09/schlaegt-autodns-vorfall-bei-internetx-auf-schlundtech-durch/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Schlundtech: unauthorised access to systems, DNS changes",
+      "summary": "German domain and DNS provider Schlundtech told customers in an email reported by Borns IT-Blog on 9 December 2026 that it had detected unauthorised access to its systems affecting DNS changes and parts of its infrastructure. It said it was replacing all domain auth codes, invalidating the existing ones, recommended that customers enable two-factor authentication and gave no technical details so as not to hinder its investigation. The blog's author suspects a link with the AutoDNS incident InterNetX disclosed on 7 December, as both companies belong to the same group, but neither company has confirmed one; no number of customers, cause or attacker has been given."
+    },
+    "fr": {
+      "title": "Schlundtech : accès non autorisé à ses systèmes, modifications DNS",
+      "summary": "Le fournisseur allemand de noms de domaine et de DNS Schlundtech a informé ses clients, dans un e-mail rapporté par Borns IT-Blog le 9 décembre 2026, avoir détecté un accès non autorisé à ses systèmes touchant des modifications DNS et une partie de son infrastructure. Il dit remplacer tous les codes d’autorisation des domaines, rendant les anciens caducs, recommande à ses clients d’activer l’authentification à deux facteurs et ne donne pas de détails techniques pour ne pas nuire à son enquête. L’auteur du blog soupçonne un lien avec l’incident AutoDNS déclaré par InterNetX le 7 décembre, les deux sociétés appartenant au même groupe, mais aucune des deux ne l’a confirmé ; ni nombre de clients, ni cause, ni attaquant n’ont été communiqués."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:16.190Z",
+  "createdAt": "2026-12-10T06:01:16.191Z",
+  "updatedAt": "2026-12-10T06:01:16.191Z"
+}

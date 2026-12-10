@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14051",
+  "state": "published",
+  "source": {
+    "key": "rl:pear:accutitleagency",
+    "hash": "e691fe2e382d1df03c1b08a8995583728fc49c3b164dccbd938c4318d34004d5"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "pear"
+  ],
+  "victim": {
+    "name": "Accu Title Agency"
+  },
+  "actorNames": [
+    "PEAR"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49706",
+      "name": "Accu Title Agency"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00252",
+      "name": "PEAR",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "pear|Accu Title Agency"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/pear"
+  ],
+  "texts": {
+    "en": {
+      "title": "Accu Title Agency ransomware attack (PEAR, 2026)",
+      "summary": "Accu Title Agency was named on the PEAR data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Accu Title Agency (PEAR, 2026)",
+      "summary": "Accu Title Agency a été désigné sur le site de fuite (extorsion) du groupe PEAR le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:58.305Z",
+  "updatedAt": "2026-12-10T06:01:58.305Z"
+}

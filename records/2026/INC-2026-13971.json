@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-13971",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-democratic-party-for-the-people",
+    "hash": "6b70df94cf7c9a594154382420010c8f934fc4df6ff145b76079a1e97a7cd166"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-12-03",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 879
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Democratic Party for the People"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49631",
+      "name": "Democratic Party for the People"
+    }
+  ],
+  "references": [
+    "https://therecord.media/japan-cyberattack-political-party",
+    "https://nextlabs.jp/insights/security-log-2026-12/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Democratic Party for the People: membership form flaw leaks members' data",
+      "summary": "Japan's opposition Democratic Party for the People disclosed on 9 December 2026 that attackers had exploited a flaw in one of its online registration forms, shortly after it moved its membership portal to a new system, and taken the personal details of 879 members and supporters, with 45 more possibly concerned, according to The Record and the party's notice as listed by Nextlabs. The access began on 3 December and lasted three days; it came to light on 4 December when a regional branch reported bogus volunteer-recruitment notices on a party website. Names, dates of birth, gender, addresses, phone numbers, emails and membership details were involved, but no card, national ID or password data; the party fixed the flaw, disabled the form and reported the breach to the data protection authority."
+    },
+    "fr": {
+      "title": "Parti démocrate pour le peuple : une faille de formulaire expose ses adhérents",
+      "summary": "Le Parti démocrate pour le peuple, formation d'opposition japonaise, a révélé le 9 décembre 2026 que des attaquants avaient exploité une faille dans l'un de ses formulaires d'inscription en ligne, peu après la migration de son portail d'adhésion vers un nouveau système, et dérobé les données personnelles de 879 adhérents et sympathisants, 45 autres étant possiblement concernés, selon The Record et l'avis du parti relevé par Nextlabs. L'accès a commencé le 3 décembre et duré trois jours ; il a été découvert le 4 décembre quand une section régionale a signalé de fausses annonces de recrutement de bénévoles sur un site du parti. Noms, dates de naissance, sexe, adresses, téléphones, e-mails et données d'adhésion sont concernés, mais aucune donnée de carte, d'identité nationale ni mot de passe ; le parti a corrigé la faille, désactivé le formulaire et signalé la fuite à l'autorité de protection des données."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:15.732Z",
+  "createdAt": "2026-12-10T06:01:15.733Z",
+  "updatedAt": "2026-12-10T06:01:15.733Z"
+}

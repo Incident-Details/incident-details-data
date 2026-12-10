@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14063",
+  "state": "published",
+  "source": {
+    "key": "rl:whitearmor:clickbus",
+    "hash": "a83dc1240966cf3ac864583a3331faad8033c8481870c386250dbfe2693a5794"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "whitearmor"
+  ],
+  "victim": {
+    "name": "Clickbus"
+  },
+  "actorNames": [
+    "WhiteArmor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49717",
+      "name": "Clickbus"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00280",
+      "name": "WhiteArmor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "whitearmor|Clickbus"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/whitearmor"
+  ],
+  "texts": {
+    "en": {
+      "title": "Clickbus ransomware attack (WhiteArmor, 2026)",
+      "summary": "Clickbus was named on the WhiteArmor data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Clickbus (WhiteArmor, 2026)",
+      "summary": "Clickbus a été désigné sur le site de fuite (extorsion) du groupe WhiteArmor le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:59.518Z",
+  "updatedAt": "2026-12-10T06:01:59.518Z"
+}

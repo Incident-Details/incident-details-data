@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14068",
+  "state": "published",
+  "source": {
+    "key": "rl:hyflock:managementengineeringcontractingkinshasa",
+    "hash": "0aefdaf35b7bcc221db412528c9ed19248a4b96eff0679bfa83419e5a3c3715f"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "construction"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "hyflock"
+  ],
+  "victim": {
+    "name": "Management, Engineering & Contracting Kinshasa"
+  },
+  "actorNames": [
+    "Hyflock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49722",
+      "name": "Management, Engineering & Contracting Kinshasa"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01459",
+      "name": "Hyflock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "hyflock|Management, Engineering & Contracting Kinshasa"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/hyflock"
+  ],
+  "texts": {
+    "en": {
+      "title": "Management, Engineering & Contracting Kinshasa ransomware attack (Hyflock, 2026)",
+      "summary": "Management, Engineering & Contracting Kinshasa was named on the Hyflock data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Management, Engineering & Contracting Kinshasa (Hyflock, 2026)",
+      "summary": "Management, Engineering & Contracting Kinshasa a été désigné sur le site de fuite (extorsion) du groupe Hyflock le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:02:00.015Z",
+  "updatedAt": "2026-12-10T06:02:00.015Z"
+}

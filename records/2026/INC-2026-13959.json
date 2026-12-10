@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-13959",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-27-minkabu-the-infonoid",
+    "hash": "1435562767b9bb3f9dfc1e792815d07fe43d78444d0a5d3b0ec0527e572f4431"
+  },
+  "disclosedOn": "2026-11-27",
+  "occurredOn": "2026-11-25",
+  "confirmedOn": "2026-11-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 152924
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Minkabu The Infonoid"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49617",
+      "name": "Minkabu The Infonoid"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/10/57008.html",
+    "https://www.gamebusiness.jp/article/2026/12/06/29022.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Minkabu The Infonoid: MINKABU members' data taken via software flaw",
+      "summary": "Minkabu The Infonoid, which runs the MINKABU investment media and the Asset Planner money-management app, said on 27 November 2026 that a third party had accessed both services without authorisation, after it noticed misuse of MINKABU on 25 November; it suspended the app's affected function and logged out all members on 26 November. In a second report on 4 December, as covered by GameBusiness.jp, it said data of 152,924 members, including former ones, had been taken from its database, mostly email addresses, plus birth dates for 3,054 and asset values for 3,912, along with 48,867 account-linking IDs for 33,853 members, through a vulnerability in software built by an outside developer exploited on 25 and 26 November. The company says it holds no bank account numbers or login passwords, filed a preliminary report with the Personal Information Protection Commission and has not set a restart date."
+    },
+    "fr": {
+      "title": "Minkabu The Infonoid : données de membres de MINKABU volées via une faille",
+      "summary": "Minkabu The Infonoid, qui exploite le média d'investissement MINKABU et l'application de gestion de patrimoine Asset Planner, a annoncé le 27 novembre 2026 qu'un tiers avait accédé sans autorisation aux deux services, après avoir constaté le 25 novembre une utilisation frauduleuse de MINKABU ; elle a suspendu la fonction concernée de l'application et déconnecté tous les membres le 26 novembre. Dans un deuxième rapport du 4 décembre, relayé par GameBusiness.jp, elle indique que les données de 152 924 membres, anciens compris, ont été extraites de sa base, surtout des adresses e-mail, ainsi que la date de naissance de 3 054 d'entre eux et la valeur des actifs de 3 912, avec 48 867 identifiants de liaison de comptes pour 33 853 membres, par une vulnérabilité d'un logiciel développé par un prestataire extérieur exploitée les 25 et 26 novembre. L'entreprise dit ne détenir ni numéros de compte bancaire ni mots de passe, a déposé un rapport préliminaire auprès de la commission de protection des données et n'a pas fixé de date de reprise."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:14.319Z",
+  "createdAt": "2026-12-10T06:01:14.319Z",
+  "updatedAt": "2026-12-10T06:01:14.319Z"
+}

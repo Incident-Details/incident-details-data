@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14066",
+  "state": "published",
+  "source": {
+    "key": "rl:hyflock:kompanero",
+    "hash": "ac458b737614e39ddcb25d7f6c2e327f0703b52db6f8742828fb8c3ba1abf6d3"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "hyflock"
+  ],
+  "victim": {
+    "name": "Kompanero"
+  },
+  "actorNames": [
+    "Hyflock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49720",
+      "name": "Kompanero"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01459",
+      "name": "Hyflock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "hyflock|Kompanero Data Breach"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/hyflock"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kompanero ransomware attack (Hyflock, 2026)",
+      "summary": "Kompanero was named on the Hyflock data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Kompanero (Hyflock, 2026)",
+      "summary": "Kompanero a été désigné sur le site de fuite (extorsion) du groupe Hyflock le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:59.815Z",
+  "updatedAt": "2026-12-10T06:01:59.815Z"
+}

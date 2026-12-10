@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14054",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:emterragroup",
+    "hash": "fcc9391f03a9ab99d50bbc133bbed35d99ac6d4d1cc5a72770b7808adf6e452c"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Emterra Group"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49708",
+      "name": "Emterra Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Emterra Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Emterra Group ransomware attack (TheGentlemen, 2026)",
+      "summary": "Emterra Group was named on the TheGentlemen data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Emterra Group (TheGentlemen, 2026)",
+      "summary": "Emterra Group a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:58.595Z",
+  "updatedAt": "2026-12-10T06:01:58.595Z"
+}

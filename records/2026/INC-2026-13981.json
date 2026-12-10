@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13981",
+  "state": "published",
+  "source": {
+    "key": "rl:aurora:murrayconstruction",
+    "hash": "966948ec38321b2db510d62812c32e66dcbd47b9bc4c01fae6376466c85b6fc3"
+  },
+  "disclosedOn": "2026-12-09",
+  "claim": {
+    "claimedOn": "2026-12-09"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "construction"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "aurora"
+  ],
+  "victim": {
+    "name": "Murray Construction"
+  },
+  "actorNames": [
+    "Aurora"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49641",
+      "name": "Murray Construction"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00254",
+      "name": "Aurora",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "aurora|Murray Construction"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/aurora"
+  ],
+  "texts": {
+    "en": {
+      "title": "Murray Construction ransomware attack (Aurora, 2026)",
+      "summary": "Murray Construction was named on the Aurora data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Murray Construction (Aurora, 2026)",
+      "summary": "Murray Construction a été désigné sur le site de fuite (extorsion) du groupe Aurora le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-09T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:50.996Z",
+  "updatedAt": "2026-12-10T06:01:50.996Z"
+}

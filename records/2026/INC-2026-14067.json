@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14067",
+  "state": "published",
+  "source": {
+    "key": "rl:hyflock:mexicanministryofenergy",
+    "hash": "b6292b701cc7da3056c82af9d28d28aade3137f1e9056956681a7049f055a62a"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "hyflock"
+  ],
+  "victim": {
+    "name": "Mexican Ministry of Energy"
+  },
+  "actorNames": [
+    "Hyflock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49721",
+      "name": "Mexican Ministry of Energy"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01459",
+      "name": "Hyflock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "hyflock|Mexican Ministry of Energy"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/hyflock"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mexican Ministry of Energy ransomware attack (Hyflock, 2026)",
+      "summary": "Mexican Ministry of Energy was named on the Hyflock data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mexican Ministry of Energy (Hyflock, 2026)",
+      "summary": "Mexican Ministry of Energy a été désigné sur le site de fuite (extorsion) du groupe Hyflock le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:59.919Z",
+  "updatedAt": "2026-12-10T06:01:59.919Z"
+}

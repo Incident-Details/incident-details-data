@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-13964",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-epal",
+    "hash": "b0acacba36a32fdf8f33ad93a2e6db12a3d4613a91c61d745e36a436aea81543"
+  },
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "claim": {
+    "claimedOn": "2026-12-08"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "PT"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "EPAL"
+  },
+  "actorNames": [
+    "Islanders New Generation Cartel"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-09591",
+      "name": "EPAL"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01618",
+      "name": "Islanders New Generation Cartel",
+      "basis": "self-claimed",
+      "source": "https://tek.sapo.pt/noticias/internet/artigos/portal-da-justica-e-epal-alvo-de-ciberataques-no-arranque-da-semana/"
+    }
+  ],
+  "references": [
+    "https://tek.sapo.pt/noticias/internet/artigos/portal-da-justica-e-epal-alvo-de-ciberataques-no-arranque-da-semana/",
+    "https://www.escudodigital.com/ciberseguridad/portugal-ciberataques-ministerio-justicia-epal-agua.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "EPAL: cyberattack hits Lisbon water utility's IT systems",
+      "summary": "EPAL, the Águas de Portugal group company that supplies water to Lisbon and other municipalities, said on the night of 8 December 2026 that a cyberattack had affected part of its information systems, and that the supply and quality of water were not affected. It took its website offline while it restores its systems step by step with the National Cybersecurity Centre, keeping its MyAqua app, online counter and phone line available. A group calling itself Islanders New Generation Cartel claimed on social media to have compromised EPAL's whole infrastructure, including telemetry servers, and threatened to leak data within seven days; EPAL has not confirmed this claim or named any attacker."
+    },
+    "fr": {
+      "title": "EPAL : une cyberattaque touche les systèmes du distributeur d’eau de Lisbonne",
+      "summary": "EPAL, société du groupe Águas de Portugal qui distribue l’eau à Lisbonne et dans d’autres communes, a indiqué dans la nuit du 8 décembre 2026 qu’une cyberattaque avait touché une partie de ses systèmes d’information, sans affecter l’approvisionnement ni la qualité de l’eau. Elle a mis son site web hors ligne pendant qu’elle rétablit progressivement ses systèmes avec le Centre national de cybersécurité, en maintenant son application MyAqua, son guichet en ligne et sa ligne téléphonique. Un groupe se présentant comme Islanders New Generation Cartel a affirmé sur les réseaux sociaux avoir compromis toute l’infrastructure d’EPAL, y compris des serveurs de télémétrie, et menacé de publier des données sous sept jours ; EPAL n’a ni confirmé cette revendication ni désigné d’attaquant."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:14.833Z",
+  "createdAt": "2026-12-10T06:01:14.833Z",
+  "updatedAt": "2026-12-10T06:01:14.833Z"
+}

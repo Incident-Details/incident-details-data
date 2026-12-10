@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14069",
+  "state": "published",
+  "source": {
+    "key": "rl:m3rx:smalticeram",
+    "hash": "36e0ffb6cb250e14b6933d939aae3e5ca7e4760b9cd3e1217b1e50f9e556340a"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "IT"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "m3rx"
+  ],
+  "victim": {
+    "name": "smalticeram.it"
+  },
+  "actorNames": [
+    "M3RX"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49723",
+      "name": "smalticeram.it"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01417",
+      "name": "M3RX",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "m3rx|smalticeram.it"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/m3rx"
+  ],
+  "texts": {
+    "en": {
+      "title": "smalticeram.it ransomware attack (M3RX, 2026)",
+      "summary": "smalticeram.it was named on the M3RX data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre smalticeram.it (M3RX, 2026)",
+      "summary": "smalticeram.it a été désigné sur le site de fuite (extorsion) du groupe M3RX le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:02:00.110Z",
+  "updatedAt": "2026-12-10T06:02:28.365Z"
+}

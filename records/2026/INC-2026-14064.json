@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14064",
+  "state": "published",
+  "source": {
+    "key": "rl:scarlettgroup:mypowellfirm",
+    "hash": "6bcb7c88bd835c09efa25557857870aebf0c36595bb5742c8ca66d311af04573"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "scarlettgroup"
+  ],
+  "victim": {
+    "name": "mypowellfirm.com"
+  },
+  "actorNames": [
+    "Scarlettgroup"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49718",
+      "name": "mypowellfirm.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01326",
+      "name": "Scarlettgroup",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "scarlettgroup|mypowellfirm.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/scarlettgroup"
+  ],
+  "texts": {
+    "en": {
+      "title": "mypowellfirm.com ransomware attack (Scarlettgroup, 2026)",
+      "summary": "mypowellfirm.com was named on the Scarlettgroup data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre mypowellfirm.com (Scarlettgroup, 2026)",
+      "summary": "mypowellfirm.com a été désigné sur le site de fuite (extorsion) du groupe Scarlettgroup le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-10T06:01:59.617Z",
+  "updatedAt": "2026-12-10T06:01:59.617Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-13968",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-universidade-estadual-de-goias",
+    "hash": "b668692bf1d50d512dea7ab77f4e373bcb6fb4f6796c59dcd1abd35d6fbcad4b"
+  },
+  "disclosedOn": "2026-12-08",
+  "occurredOn": "2026-11-12",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "figures": {
+    "peopleAffected": 19252
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Universidade Estadual de Goiás"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49628",
+      "name": "Universidade Estadual de Goiás"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ09XSThBUU85UFhDMXZiWW9PVlRKaHlJdjlrbzNWRmFQV0RsOFBWaHBRZHNjM3E2QV9KTEo3V2pmX2Q3RzZDbWNVd1FZbV9NS0I5OXJKOG9KWXFMOWpXTkp4MHpHc09mNlhHZS0wTTd1dnJZaHo1VlBlcWhrRVl1S2o5OG5leHZlS1VxZFJhRHlscUJ3NDV0WHI2QzJoUnhlMjU4cV9WTWNQYlVkX3EwV2lsVlBoQzB5ZEsw0gHKAUFVX3lxTFAycmhfUTY0Tlo0VnJDVkY3dWlxTzI5VnZuS2hQejgxZEkzeDZKa0xyU3dFMXgwdTBxTU1ERHlnX2h6a2g3bWM2WE0yZ0hsWE1ucXVjQkY1c1I4QTVFcFdQOHAydmZyX3ZaUzd1TXFaX05vRktsWGRDUExzbHpteDdRZm0yaHk3OEVydnl5T3I0WVVMWjdfcS12ZFhnaHVvbTRySmtsc2YyclB6YUJZczhoNWpyS1JPRlR0TnRrNV9md3NIWGI2ekkyR1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEVUYkoxVkJaaDFGUTJMemhrU3VWSWtWOEtnSVc0ampkc1RlNXpLZGJaMUZycVRLWkJEc2k0UjRMSlZ1cnpRQmRHU21ESDJTcFlIclBISWNPVy1Eck5FVG1fNXdORDBLWXdUUGdJYnZSS0lGR1Y2Sms3YkNxRFc4OEVfdGdEZWhrYmQwaDZHcjQyeTlnd1ctNjItNDNLcWVCc1lfUFlybDRUYmVGdFJxNmlQYmhZVHFuVTZ1U1hEenRrRTg?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQmlMRDV5OFk5dktGcHE4SUtWRnoydVBnYWQ1MkRhUzB5TlZHX2RrUmhMR2tDX1NoYWhqUHluUE90TjhfYVdnOHBSOEgyZFJtRFF5WXJFX1BILWlnNEhRb3dLOUF2VS1mZUd1YzM4ZXFrQm5JZ3I4aWVhNENmMG9WeEE2akwtSEhXcDdyOFpxY05ObTgtNngydTcyTm1taE1nc3lreDJhbFRjUlF1SGZqdmVkTzR4MEpnUVlwLWFBVjRldGZvZDdwcW9R0gHYAUFVX3lxTE5mNmI0bl9VaEplYTI1ZXRBbmhfUVdrZUNfYldTNUZmZ2wzQUpVcS1aanZ4WExfMklXQU12VG5pNktvcndvOGJWQlR0MDhSaTlEeHNpSGdwY2VQRGVYUjMweExoUWFMYm5mck9xa0xCVTNiRnh3Q0Z2dWxmVDUxX1B6d1pwRHJlVV9BejZvMnNnSFZIVnU1TmwwakptY182YmpvYmwzT21INU1qNXl5XzlneGVON1NjVTY0ZUxnb3VjSWpFV3V2SXRtcWJzYl9ESGZWRkRoQ2hHaw?oc=5",
+    "https://www.jornalopcao.com.br/goias/ataque-hacker-expoe-dados-19-mil-pessoas-ueg-903665/",
+    "https://portal6.com.br/2026/12/09/ataque-hacker-a-ueg-expoe-dados-pessoais-e-academicos-de-mais-de-19-mil-usuarios/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Goiás State University: Moodle intrusion exposes data of 19,252 people",
+      "summary": "Goiás State University (UEG) said in a public notice in December 2026 that an intruder had exploited security flaws on 12 and 13 November to gain administrative access to the database of its old Moodle support platform, still used by some lecturers; its technical team spotted it on 17 November. The data of 19,252 people were exposed: names, CPF numbers, email addresses, grades, enrolment histories and encrypted passwords. UEG said it had no confirmation that the data were extracted or passed to third parties, isolated the server, found no sign of compromise on its other systems, reported the incident to the national data-protection authority (ANPD) and notified those affected by email."
+    },
+    "fr": {
+      "title": "Université d’État de Goiás : intrusion dans Moodle, 19 252 personnes exposées",
+      "summary": "L’Université d’État de Goiás (UEG) a indiqué dans un avis public en décembre 2026 qu’un intrus avait exploité des failles de sécurité les 12 et 13 novembre pour obtenir un accès administrateur à la base de données de son ancienne plateforme Moodle d’appui, encore utilisée par certains enseignants ; son équipe technique l’a repéré le 17 novembre. Les données de 19 252 personnes ont été exposées : nom, numéro CPF, adresse électronique, notes, historique d’inscription et mots de passe chiffrés. L’UEG affirme n’avoir aucune confirmation que les données aient été extraites ou transmises à des tiers ; elle a isolé le serveur, n’a trouvé aucun signe de compromission de ses autres systèmes, a déclaré l’incident à l’autorité de protection des données (ANPD) et prévenu les personnes concernées par courriel."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:15.454Z",
+  "createdAt": "2026-12-10T06:01:15.454Z",
+  "updatedAt": "2026-12-10T06:01:15.454Z"
+}

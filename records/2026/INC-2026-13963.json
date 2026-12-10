@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-13963",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-ag-insurance",
+    "hash": "8909b1b8df9c28ce889f0b726fa490e874c1a4bfc4c636d7b5e62795000dd173"
+  },
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "AG Insurance"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49621",
+      "name": "AG Insurance"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/ag-insurance-cyberattaque-fuite-donnees-clients-belgique-mxgfxc72tc2xes2xbf",
+    "https://www.rtbf.be/article/incident-informatique-chez-ag-insurance-des-copies-de-donnees-de-clients-pourraient-avoir-fait-l-objet-d-une-fuite-11826962"
+  ],
+  "texts": {
+    "en": {
+      "title": "AG Insurance: intrusion into cloud systems, customer data may have leaked",
+      "summary": "Belgian insurer AG Insurance said on 8 December 2026 that it had identified a cybersecurity incident affecting some support systems of its cloud-hosted IT environment, which it says it detected quickly and contained. According to the company, its investigation indicates that copies of customer data may have leaked: mainly names, postal and email addresses, and for a limited number of people bank account or national register numbers; contracts, contract details and medical data are not concerned, no data was blocked or deleted and services run normally. AG has not given the number of customers concerned, the date of the intrusion or who was behind it, and has warned customers about phishing."
+    },
+    "fr": {
+      "title": "AG Insurance : intrusion dans des systèmes cloud, des données clients ont pu fuiter",
+      "summary": "L’assureur belge AG Insurance a annoncé le 8 décembre 2026 avoir identifié un incident de cybersécurité touchant certains systèmes de support de son environnement informatique hébergé dans le cloud, qu’il dit avoir détecté rapidement et contenu. Selon l’entreprise, l’enquête indique que des copies de données de clients ont pu fuiter : surtout des noms, adresses postales et e-mail, et pour un nombre limité de personnes des numéros de compte bancaire ou de registre national ; les contrats, leurs détails et les données médicales ne sont pas concernés, aucune donnée n’a été bloquée ni supprimée et les services fonctionnent normalement. AG n’a donné ni le nombre de clients concernés, ni la date de l’intrusion, ni son auteur, et met ses clients en garde contre l’hameçonnage."
+    }
+  },
+  "publishedAt": "2026-12-10T06:01:14.733Z",
+  "createdAt": "2026-12-10T06:01:14.733Z",
+  "updatedAt": "2026-12-10T06:01:14.733Z"
+}
