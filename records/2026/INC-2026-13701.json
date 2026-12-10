@@ -8,8 +8,9 @@
   },
   "disclosedOn": "2026-12-07",
   "occurredOn": "2026-12-05",
+  "confirmedOn": "2026-12-07",
   "classification": {
-    "confidence": "reported",
+    "confidence": "confirmed",
     "impact": "data-theft"
   },
   "sectors": [
@@ -20,7 +21,8 @@
   ],
   "harm": {
     "data": "stolen",
-    "sensitivity": "credentials"
+    "sensitivity": "credentials",
+    "disrupted": true
   },
   "victim": {
     "name": "HashiCorp"
@@ -33,19 +35,23 @@
     }
   ],
   "references": [
-    "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+    "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844/1",
+    "https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W",
+    "https://dysruptionhub.com/hashicorp-hcp-terraform-cloud-intrusion-outage/?utm_source=rss",
+    "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
   ],
   "texts": {
     "en": {
       "title": "HashiCorp: hijacked GitHub bot accounts steal release-signing keys",
-      "summary": "The security firm Aikido reported on 7 December 2026 that on 5 December two HashiCorp bot accounts pushed branches with credential-stealing GitHub Actions workflows and tests to 12 HashiCorp repositories, including Vault, Packer and the Terraform AWS, Google and Azure providers, according to BleepingComputer. Aikido says secrets were taken from at least six repositories, among them production and staging release keys, signing-service credentials, an Artifactory token, a Terraform Registry token, GitHub tokens and a Vercel token, which could be used to sign and distribute malicious releases; it found no malicious code in published releases or default branches. HashiCorp and its owner IBM had not commented when the report was published."
+      "summary": "Aikido reported on 7 December 2026, per BleepingComputer, that on 5 December two HashiCorp bot accounts pushed credential-stealing GitHub Actions workflows to 12 HashiCorp repositories, including Vault, Packer and Terraform providers, and that secrets were taken from at least six, among them release keys, signing-service credentials and Artifactory, Terraform Registry, GitHub and Vercel tokens. In its bulletin HCSEC-2026-64 HashiCorp said it found potentially malicious activity in its CI systems on 5 December, restricted new releases and rotated credentials; by 9 December it had found no evidence that its Signore1 signing key was taken or that any published release was compromised. On 9 December it reported unauthorised access within its HCP Terraform cloud service and suspended it (HCP Waypoint was also affected); it has not said how that access was gained, whether it is linked to the CI activity, or whether customer data was affected."
     },
     "fr": {
       "title": "HashiCorp : des comptes robots GitHub détournés volent des clés de signature",
-      "summary": "La société de sécurité Aikido a signalé le 7 décembre 2026 que, le 5 décembre, deux comptes robots de HashiCorp avaient poussé dans 12 dépôts de l’éditeur, dont Vault, Packer et les fournisseurs Terraform pour AWS, Google et Azure, des branches contenant des workflows GitHub Actions et des tests conçus pour voler des secrets, selon BleepingComputer. D’après Aikido, des secrets ont été dérobés dans au moins six dépôts, dont des clés de publication de production et de préproduction, des identifiants du service de signature, des jetons Artifactory, Terraform Registry, GitHub et Vercel, de quoi signer et diffuser des versions malveillantes ; elle n’a trouvé aucun code malveillant dans les versions publiées ni dans les branches principales. HashiCorp et sa maison mère IBM n’avaient pas réagi à la publication."
+      "summary": "Selon Aikido, cité par BleepingComputer le 7 décembre 2026, deux comptes robots de HashiCorp ont poussé le 5 décembre dans 12 dépôts de l’éditeur, dont Vault, Packer et des fournisseurs Terraform, des workflows GitHub Actions voleurs de secrets, et des secrets ont été dérobés dans au moins six d’entre eux : clés de publication, identifiants du service de signature, jetons Artifactory, Terraform Registry, GitHub et Vercel. Dans son bulletin HCSEC-2026-64, HashiCorp dit avoir relevé le 5 décembre une activité potentiellement malveillante dans ses systèmes d’intégration continue, restreint les nouvelles versions et renouvelé ses identifiants ; au 9 décembre, il n’avait trouvé aucun indice d’un vol de sa clé de signature Signore1 ni d’une version publiée compromise. Le 9 décembre, il a signalé un accès non autorisé à son service cloud HCP Terraform et l’a suspendu (HCP Waypoint aussi touché), sans dire comment cet accès a été obtenu, s’il est lié à l’incident précédent ni si des données de clients sont touchées."
     }
   },
   "publishedAt": "2026-12-08T05:54:56.761Z",
   "createdAt": "2026-12-08T05:54:56.762Z",
-  "updatedAt": "2026-12-08T05:54:56.762Z"
+  "updatedAt": "2026-12-10T08:00:00.000Z"
 }

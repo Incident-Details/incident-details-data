@@ -11,7 +11,11 @@
   "confirmedOn": "2026-12-07",
   "classification": {
     "confidence": "confirmed",
-    "impact": "data-theft"
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
   },
   "sectors": [
     "finance"
@@ -19,9 +23,12 @@
   "countries": [
     "KR"
   ],
+  "figures": {
+    "peopleAffected": 216
+  },
   "harm": {
     "data": "stolen",
-    "sensitivity": "financial"
+    "sensitivity": "special"
   },
   "victim": {
     "name": "Korea Development Bank"
@@ -34,19 +41,21 @@
     }
   ],
   "references": [
-    "https://www.boannews.com/news/articleView.html?idxno=147818"
+    "https://www.boannews.com/news/articleView.html?idxno=147818",
+    "https://www.etnews.com/20261210000043",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5bFNyOWdVSHZfNnlURXg3R3hobXRrSVR0MFNYakpuSE9JejlyZENiamlVaHVLZVo5ZTYyM284OVVyZVBrdlVYbDZpZ1paQ1poTmpfaGhsbmx0LXhsV09lbEpB?oc=5"
   ],
   "texts": {
     "en": {
       "title": "Korea Development Bank: pension website hacked, customer data leaked",
-      "summary": "Korea Development Bank said in a notice on its website on 7 December 2026 that its retirement pension and banking website was hacked around 1 p.m. on 3 December and customer data leaked, Boan News reported: up to 13 items including names, ages, resident registration numbers, customer numbers, phone numbers, addresses, emails, account and pension contract numbers and workplace details. The bank detected the abnormal access on 4 December, blocked the IP addresses and access route and notified affected customers individually; the Financial Supervisory Service began an on-site inspection on 5 December. The bank has not disclosed the number affected; according to Boan News, figures reported to regulators put it at about 200 customers."
+      "summary": "Korea Development Bank said in a notice on its website on 7 December 2026 that its retirement pension and banking website was hacked around 1 p.m. on 3 December and customer data leaked, Boan News reported: up to 13 items including names, ages, resident registration numbers, customer numbers, phone numbers, addresses, emails, account and pension contract numbers and workplace details. The bank detected the abnormal access on 4 December, blocked the IP addresses and access route and notified affected customers individually; the Financial Supervisory Service began an on-site inspection on 5 December. Figures the bank gave lawmaker Park Dae-chul, reported by Electronic Times on 10 December, put the leak at 216 customers: attackers bypassed login authentication on one page of the pension and banking system in two waves on 3 and 4 December, from IP addresses in 17 countries and territories, which the authorities say does not show where they were; the joint regulatory inspection ended on 9 December."
     },
     "fr": {
       "title": "Korea Development Bank : site de retraite piraté, données de clients",
-      "summary": "La Korea Development Bank a indiqué dans un avis publié sur son site le 7 décembre 2026 que son site de retraite et de banque avait été piraté vers 13 h le 3 décembre et que des données de clients avaient fuité, selon Boan News : jusqu’à 13 éléments, dont nom, âge, numéro d’enregistrement de résident, numéro client, téléphone, adresse, e-mail, numéros de compte et de contrat de retraite et coordonnées professionnelles. La banque a détecté l’accès anormal le 4 décembre, bloqué les adresses IP et la voie d’accès et prévenu individuellement les clients touchés ; le Financial Supervisory Service a ouvert une inspection sur place le 5 décembre. La banque n’a pas donné le nombre de personnes touchées ; selon Boan News, les chiffres transmis aux régulateurs font état d’environ 200 clients."
+      "summary": "La Korea Development Bank a indiqué dans un avis publié sur son site le 7 décembre 2026 que son site de retraite et de banque avait été piraté vers 13 h le 3 décembre et que des données de clients avaient fuité, selon Boan News : jusqu’à 13 éléments, dont nom, âge, numéro d’enregistrement de résident, numéro client, téléphone, adresse, e-mail, numéros de compte et de contrat de retraite et coordonnées professionnelles. La banque a détecté l’accès anormal le 4 décembre, bloqué les adresses IP et la voie d’accès et prévenu individuellement les clients touchés ; le Financial Supervisory Service a ouvert une inspection sur place le 5 décembre. Selon les chiffres fournis par la banque au député Park Dae-chul, rapportés par Electronic Times le 10 décembre, 216 clients sont touchés : les attaquants ont contourné l’authentification d’une page du système en deux vagues les 3 et 4 décembre, depuis des IP de 17 pays et territoires, ce qui selon les autorités ne dit pas où ils se trouvaient ; l’inspection des régulateurs s’est achevée le 9 décembre."
     }
   },
   "publishedAt": "2026-12-09T05:44:43.466Z",
   "createdAt": "2026-12-09T05:44:43.467Z",
-  "updatedAt": "2026-12-09T05:44:43.467Z"
+  "updatedAt": "2026-12-10T05:49:14.000Z"
 }

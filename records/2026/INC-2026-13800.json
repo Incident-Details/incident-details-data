@@ -29,7 +29,7 @@
   },
   "harm": {
     "data": "stolen",
-    "sensitivity": "financial"
+    "sensitivity": "special"
   },
   "victim": {
     "name": "NHN PAYCO"
@@ -56,19 +56,20 @@
   ],
   "references": [
     "https://www.boannews.com/news/articleView.html?idxno=147856",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210077"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210077",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210128"
   ],
   "texts": {
     "en": {
       "title": "NHN PAYCO: data of 5.7 million members leaked via NHN Cloud hack",
-      "summary": "NHN PAYCO, which runs the Payco simple-payment service, announced on 8 December 2026 that personal data of about 5.7 million individual members and about 360,000 merchant members was taken from its servers on 5 December, after an attacker who first hit the cloud infrastructure it uses on 29 November gained administrator rights through a vulnerability and planted malware, Boan News and Daily Secu reported. The leaked fields vary by member: encrypted names, addresses, phone and bank account numbers (and, for some, resident registration numbers and ID card images), plus unencrypted connecting information, dates of birth, gender and nationality; the company says login and payment passwords, card numbers and encryption keys were not taken. An NHN official linked the leak to the NHN Cloud data-centre hack disclosed the day before; the company reported to the Financial Supervisory Service and the Personal Information Protection Commission, and overlap between the two member groups is still being checked."
+      "summary": "NHN PAYCO, which runs the Payco simple-payment service, announced on 8 December 2026 that personal data of about 5.7 million individual members and about 360,000 merchant members was taken from its servers on 5 December, after an attacker who first hit the cloud infrastructure it uses on 29 November gained administrator rights through a vulnerability and planted malware, Boan News and Daily Secu reported. The leaked fields vary by member: encrypted names, addresses, phone and bank account numbers (and, for about 2,000 people per Daily Secu on 10 December, resident registration numbers and ID card images), plus unencrypted connecting information, dates of birth, gender and nationality; the company says login and payment passwords, card numbers and encryption keys were not taken. An NHN official linked the leak to the NHN Cloud data-centre hack disclosed the day before; the company reported to the Financial Supervisory Service and the Personal Information Protection Commission, and overlap between the two member groups is still being checked."
     },
     "fr": {
       "title": "NHN PAYCO : données de 5,7 millions de membres volées via NHN Cloud",
-      "summary": "NHN PAYCO, qui exploite le service de paiement simplifié Payco, a annoncé le 8 décembre 2026 que les données personnelles d’environ 5,7 millions de membres particuliers et de 360 000 membres commerçants avaient été extraites de ses serveurs le 5 décembre, après qu’un attaquant, entré le 29 novembre dans l’infrastructure cloud qu’elle utilise, eut obtenu des droits d’administrateur par une vulnérabilité et installé un logiciel malveillant, selon Boan News et Daily Secu. Les champs varient selon les membres : noms, adresses, numéros de téléphone et de compte bancaire chiffrés (et, pour certains, numéros d’enregistrement de résident et images de pièces d’identité), ainsi que CI, date de naissance, genre et nationalité en clair ; selon l’entreprise, mots de passe de connexion et de paiement, numéros de carte et clés de chiffrement n’ont pas été pris. Un responsable de NHN a relié la fuite au piratage du centre de données de NHN Cloud révélé la veille ; l’entreprise a prévenu le Financial Supervisory Service et la Commission de protection des informations personnelles, et le recoupement des deux groupes reste à vérifier."
+      "summary": "NHN PAYCO, qui exploite le service de paiement simplifié Payco, a annoncé le 8 décembre 2026 que les données personnelles d’environ 5,7 millions de membres particuliers et de 360 000 membres commerçants avaient été extraites de ses serveurs le 5 décembre, après qu’un attaquant, entré le 29 novembre dans l’infrastructure cloud qu’elle utilise, eut obtenu des droits d’administrateur par une vulnérabilité et installé un logiciel malveillant, selon Boan News et Daily Secu. Les champs varient selon les membres : noms, adresses, numéros de téléphone et de compte bancaire chiffrés (et, pour environ 2 000 personnes selon Daily Secu, numéros d’enregistrement de résident et images de pièces d’identité), ainsi que CI, date de naissance, genre et nationalité en clair ; selon l’entreprise, mots de passe de connexion et de paiement, numéros de carte et clés de chiffrement n’ont pas été pris. Un responsable de NHN a relié la fuite au piratage du centre de données de NHN Cloud révélé la veille ; l’entreprise a prévenu le Financial Supervisory Service et la Commission de protection des informations personnelles, et le recoupement des deux groupes reste à vérifier."
     }
   },
   "publishedAt": "2026-12-09T05:44:44.321Z",
   "createdAt": "2026-12-09T05:44:44.322Z",
-  "updatedAt": "2026-12-09T05:44:44.322Z"
+  "updatedAt": "2026-12-10T05:49:14.000Z"
 }

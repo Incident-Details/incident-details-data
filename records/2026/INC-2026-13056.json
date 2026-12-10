@@ -6,12 +6,16 @@
     "hash": "1f8713fbb15f328acede9b1668e11833b125286967f8e6c829388068bf0ab31f"
   },
   "disclosedOn": "2026-12-02",
+  "confirmedOn": "2026-12-09",
   "claim": {
     "claimedOn": "2026-12-02",
-    "checkedOn": "2026-12-03"
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-09",
+    "responseSource": "https://sbtnews.sbt.com.br/noticia/policia/hackers-acessam-dados-do-hospital-albert-einstein-em-ataque-cibernetico",
+    "checkedOn": "2026-12-10"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
@@ -25,7 +29,8 @@
     "whitearmor"
   ],
   "harm": {
-    "data": "published"
+    "data": "published",
+    "sensitivity": "special"
   },
   "victim": {
     "name": "Hospital Albert Einstein"
@@ -51,19 +56,23 @@
   },
   "references": [
     "https://www.ransomlook.io/group/whitearmor",
-    "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo"
+    "https://www.baguete.com.br/noticias/albert-einstein-atacado-de-novo",
+    "https://sbtnews.sbt.com.br/noticia/policia/hackers-acessam-dados-do-hospital-albert-einstein-em-ataque-cibernetico",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM3YySUpOcXZBQi05ay1aandIaW5KNTV6TU9HekQ1VHNUQ3RaOG42Ynl2cmNXdFFOTXYwaVZ4a1gtUWxDdUx1RWdEQ1kyTDh6VDVOaWw1YlJUOUJKY01DenFka2lSeDVzcnJXY0FpRUFtOFpocXFSODJZNC1QYVNoVW16Z3dzMWNxakZLOThNeTlfcEFpb3FGVkd1N3BEVFQ0b3ZYaFhNRV9jNW5aeTJtVjYwQnd3NTFkWDN2dXY1TFdyR1d3SjJkekRnRjRIeVJrVDdDeDVMNjhhZGh2ZmhZ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTnRIYmFZZjViUWtNRHNVVWpqN3VvSW0tSXBaNjdRck8wSWc4NzNGdzc3NFU4cWEyYTlnTGFDdmFvWlJlcThrM2o4TW5NWE1aR0ZNZGJRZFU2UGlxcUNjZUNkdzd0NWd0THNLMUlrZFFCNUV2M1VlX1dieGtvcW5OTm5TOS1NY0FEUzdSaUYxSjlNZDFleFdqR05vbWxvNzUtM0FucHJLOTIyV3B4enRJYXY1Z3c?oc=5",
+    "https://tmc.com.br/brasil/ataque-hacker-hospital-albert-einstein-milhoes/"
   ],
   "texts": {
     "en": {
-      "title": "Hospital Albert Einstein ransomware attack (WhiteArmor, 2026)",
-      "summary": "Hospital Albert Einstein was named on the WhiteArmor data-leak (extortion) site on 2 December 2026. The record rests on the group's listing, as RansomLook recorded it. TecMundo found 2,086 records in sample files that appear to come from the hospital; WhiteArmor claims 164 GB, a figure the hospital, which is investigating, has not confirmed. The group denies any part in the separate October 2026 breach the hospital confirmed."
+      "title": "Hospital Albert Einstein confirms second data theft, claimed by WhiteArmor",
+      "summary": "Hospital Albert Einstein was named on the WhiteArmor data-leak (extortion) site on 2 December 2026, as RansomLook recorded it; the group claimed 164 GB of data and demanded about US2 million in bitcoin, and TecMundo found 2,086 records in sample files that appeared to come from the hospital. On 9 December the hospital, which said it learned of an extortion message from a criminal group on 2 December, confirmed that part of its database had been accessed and information taken: records from recruitment processes and course enrolments, some self-declared religion, ethnicity and gender details, registration data and personal documents, and health data in care documents, medical orders and prescriptions. It said it found no evidence that its electronic medical-record or test-result systems were reached, that care was not affected, and that it reported the incident to the ANPD and the Federal Police and is notifying those affected; it gave no count. This is separate from the breach the hospital confirmed in October 2026, in which WhiteArmor denies any part."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Hospital Albert Einstein (WhiteArmor, 2026)",
-      "summary": "Hospital Albert Einstein a été désigné sur le site de fuite (extorsion) du groupe WhiteArmor le 2 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée. TecMundo a trouvé 2 086 enregistrements dans des fichiers d’échantillon qui semblent provenir de l’hôpital ; WhiteArmor revendique 164 Go, chiffre que l’hôpital, qui enquête, n’a pas confirmé. Le groupe nie toute implication dans la fuite distincte d’octobre 2026 confirmée par l’hôpital."
+      "title": "L’hôpital Albert Einstein confirme un second vol de données, revendiqué par WhiteArmor",
+      "summary": "L’hôpital Albert Einstein a été désigné le 2 décembre 2026 sur le site de fuite du groupe WhiteArmor, tel que RansomLook l’a relevé ; le groupe revendiquait 164 Go de données et exigeait environ 12 millions de dollars en bitcoins, et TecMundo a trouvé 2 086 enregistrements semblant provenir de l’hôpital dans des échantillons. Le 9 décembre, l’hôpital, qui dit avoir reçu le 2 décembre un message d’extorsion d’un groupe criminel, a confirmé qu’une partie de sa base de données avait été consultée et des informations emportées : dossiers de recrutement et d’inscription à des formations, certaines données déclarées de religion, d’origine et de genre, données d’identification, documents personnels et données de santé de documents de soins, prescriptions et ordonnances. Il n’a trouvé aucun indice d’accès à ses dossiers médicaux électroniques ni à ses résultats d’examens, dit que les soins n’ont pas été touchés, a prévenu l’ANPD et la Police fédérale et avertit les personnes concernées, sans en donner le nombre. Cet incident est distinct de la fuite d’octobre 2026, à laquelle WhiteArmor nie avoir pris part."
     }
   },
   "publishedAt": "2026-12-02T12:00:00.000Z",
   "createdAt": "2026-12-05T13:59:52.046Z",
-  "updatedAt": "2026-12-05T13:59:52.046Z"
+  "updatedAt": "2026-12-10T08:00:00.000Z"
 }

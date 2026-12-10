@@ -6,11 +6,17 @@
     "hash": "41707facd3976a3d4e0002bc25621f887e614f6c4485a261ba7e2f48972616e4"
   },
   "disclosedOn": "2026-11-28",
+  "occurredOn": "2026-11-28",
+  "confirmedOn": "2026-12-04",
   "claim": {
-    "claimedOn": "2026-11-28"
+    "claimedOn": "2026-11-28",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-04",
+    "responseSource": "https://bonjourlafuite.eu.org/img/comingaia.png",
+    "checkedOn": "2026-12-10"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "data-theft"
   },
   "sectors": [
@@ -21,7 +27,7 @@
   ],
   "harm": {
     "data": "stolen",
-    "sensitivity": "financial"
+    "sensitivity": "basic"
   },
   "victim": {
     "name": "CominGaïa"
@@ -35,19 +41,20 @@
   ],
   "references": [
     "https://fuitesinfos.fr/article/2026-11-28-comingaia",
-    "https://frenchbreaches.com/alertes/comingaia-cyberattaque-fuite-donnees-personnelles-mx0xpanhnbyuv3qc5c"
+    "https://frenchbreaches.com/alertes/comingaia-cyberattaque-fuite-donnees-personnelles-mx0xpanhnbyuv3qc5c",
+    "https://bonjourlafuite.eu.org/img/comingaia.png"
   ],
   "texts": {
     "en": {
-      "title": "CominGaïa: gardening platform's ID documents and invoices claimed",
-      "summary": "On the evening of 28 November 2026 an actor pointed to the website of CominGaïa, a Bouches-du-Rhône platform matching private customers with gardeners, on a cybercriminal channel. According to FrenchBreaches, which says it obtained samples, the data would include 2,117 identity-verification files (identity documents, Kbis extracts, RIBs and IBANs), 35,737 invoices and Stripe billing data on 16,523 people, and a defacement page reading \"This site has just been seized\" circulated. The actor published no volume or sample himself, nothing is verified, and CominGaïa had not commented as of 29 November."
+      "title": "CominGaïa confirms unauthorised access to customer invoices",
+      "summary": "On the evening of 28 November 2026 an actor pointed to the website of CominGaïa, a Bouches-du-Rhône platform matching private customers with gardeners, on a cybercriminal channel; FrenchBreaches, citing exclusive information, said the data would include 2,117 identity-verification files with ID documents and IBANs, 35,737 invoices and Stripe billing data on 16,523 people. In a notice to customers, published by Bonjour la fuite and reported as a confirmation by FrenchBreaches by 4 December, CominGaïa said its platform database was accessed without authorisation during the night of 28 to 29 November, that invoices issued in customers' names, with name, postal address and the details and amounts of services, may have been viewed or extracted, and that no bank details were exposed because card payments go through Stripe. It says it closed the flaw, reset all passwords, notified the CNIL and filed a complaint. The claim about identity documents and IBANs is not supported by the company's notice, so the record keeps the company's narrower account."
     },
     "fr": {
-      "title": "CominGaïa : des pièces d’identité et des factures de la plateforme de jardinage revendiquées",
-      "summary": "Le 28 novembre 2026 au soir, un acteur a désigné le site de CominGaïa, plateforme des Bouches-du-Rhône qui met en relation des particuliers avec des jardiniers, sur un canal cybercriminel. Selon FrenchBreaches, qui dit avoir obtenu des échantillons, les données comprendraient 2 117 dossiers de vérification d’identité (pièces d’identité, extraits Kbis, RIB et IBAN), 35 737 factures et des données de facturation Stripe concernant 16 523 personnes, et une page de défacement « This site has just been seized » a circulé. L’acteur n’a lui-même publié ni volume ni échantillon, rien n’est vérifié, et CominGaïa ne s’était pas exprimée au 29 novembre."
+      "title": "CominGaïa confirme un accès non autorisé aux factures de ses clients",
+      "summary": "Le 28 novembre 2026 au soir, un acteur a désigné sur un canal cybercriminel le site de CominGaïa, plateforme des Bouches-du-Rhône qui met en relation des particuliers avec des jardiniers ; FrenchBreaches, citant des informations exclusives, indiquait que les données comprendraient 2 117 dossiers de vérification d’identité avec pièces d’identité et IBAN, 35 737 factures et des données de facturation Stripe concernant 16 523 personnes. Dans un message à ses clients, publié par Bonjour la fuite et présenté comme une confirmation par FrenchBreaches au plus tard le 4 décembre, CominGaïa indique que la base de données de sa plateforme a fait l’objet d’un accès non autorisé dans la nuit du 28 au 29 novembre, que les factures émises au nom des clients, avec nom, adresse postale, détail et montant des prestations, ont pu être consultées ou extraites, et qu’aucune donnée bancaire n’a été exposée, les paiements par carte passant par Stripe. Elle dit avoir corrigé la faille, réinitialisé tous les mots de passe, notifié la CNIL et déposé plainte. L’affirmation relative aux pièces d’identité et aux IBAN n’est pas reprise par l’entreprise ; la fiche retient sa version, plus restreinte."
     }
   },
   "publishedAt": "2026-12-05T14:15:03.008Z",
   "createdAt": "2026-12-05T14:15:03.009Z",
-  "updatedAt": "2026-12-05T14:15:03.009Z"
+  "updatedAt": "2026-12-10T05:50:07.000Z"
 }

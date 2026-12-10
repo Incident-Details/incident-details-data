@@ -13,6 +13,10 @@
   "sectors": [
     "healthcare"
   ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
   "victim": {
     "name": "Hoag Memorial Hospital Presbyterian"
   },
@@ -24,19 +28,20 @@
     }
   ],
   "references": [
-    "https://oag.ca.gov/privacy/databreach/list"
+    "https://oag.ca.gov/privacy/databreach/list",
+    "https://www.hipaajournal.com/uic-college-medicine-hoag-hospital-data-breaches/"
   ],
   "texts": {
     "en": {
-      "title": "Hoag Memorial Hospital Presbyterian: breach, filed with a US state regulator",
-      "summary": "Hoag Memorial Hospital Presbyterian notified the California Attorney General of a breach, which the filings date to 8 October 2026. The first filing on record is dated 4 November 2026. The registers give no count of the people affected. This record is built from the regulators' registers alone and says nothing they do not."
+      "title": "Hoag Hospital: intruder may have copied patient health files",
+      "summary": "Hoag Memorial Hospital Presbyterian notified the California Attorney General of a breach, which the filings date to 8 October 2026; the first filing on record is dated 4 November 2026. According to its notice, reported by the HIPAA Journal on 9 December, Hoag identified suspicious activity on 8 October and found on 25 October that an unauthorised third party who had accessed its network may have viewed or copied files containing names, dates of birth, clinical, diagnosis and treatment information, health insurance and Medicare or Medicaid details and medical record numbers, plus Social Security or driver's licence numbers for a limited group. Letters went out from 4 November to 7 December; Hoag has not published the number of people affected and says it has found no misuse of the data."
     },
     "fr": {
-      "title": "Hoag Memorial Hospital Presbyterian : violation, déclarée à une autorité d’un État américain",
-      "summary": "Hoag Memorial Hospital Presbyterian a déclaré au procureur général de Californie une violation, que les déclarations datent du 8 octobre 2026. La première déclaration recensée est datée du 4 novembre 2026. Les registres ne donnent pas le nombre de personnes touchées. Cette fiche repose sur les seuls registres des autorités et ne dit rien de plus qu’eux."
+      "title": "Hôpital Hoag : un intrus a pu copier des dossiers de santé de patients",
+      "summary": "Hoag Memorial Hospital Presbyterian a déclaré au procureur général de Californie une violation, que les déclarations datent du 8 octobre 2026 ; la première déclaration recensée est datée du 4 novembre 2026. Selon son avis, rapporté par le HIPAA Journal le 9 décembre, Hoag a repéré une activité suspecte le 8 octobre et établi le 25 octobre qu’un tiers non autorisé ayant accédé à son réseau avait pu consulter ou copier des fichiers contenant nom, date de naissance, informations cliniques, de diagnostic et de traitement, données d’assurance maladie, Medicare ou Medicaid et numéro de dossier médical, ainsi que le numéro de sécurité sociale ou de permis de conduire d’un groupe restreint. Les lettres ont été envoyées du 4 novembre au 7 décembre ; Hoag n’a pas publié le nombre de personnes touchées et dit n’avoir constaté aucune utilisation abusive des données."
     }
   },
   "publishedAt": "2026-11-28T17:02:57.623Z",
   "createdAt": "2026-11-28T17:02:57.623Z",
-  "updatedAt": "2026-11-28T18:15:53.102Z"
+  "updatedAt": "2026-12-10T08:00:00.000Z"
 }

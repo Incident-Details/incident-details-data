@@ -13,6 +13,13 @@
   "sectors": [
     "education"
   ],
+  "figures": {
+    "peopleAffected": 53624
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
   "victim": {
     "name": "Baker University"
   },
@@ -24,19 +31,20 @@
     }
   ],
   "references": [
-    "https://oag.ca.gov/privacy/databreach/list"
+    "https://oag.ca.gov/privacy/databreach/list",
+    "https://www.scworld.com/brief/more-than-53k-impacted-by-baker-university-hack"
   ],
   "texts": {
     "en": {
-      "title": "Baker University: breach, filed with a US state regulator",
-      "summary": "Baker University notified the California Attorney General of a breach, which the filings date to 2 December 2024. The first filing on record is dated 19 December 2025. The registers give no count of the people affected. This record is built from the regulators' registers alone and says nothing they do not."
+      "title": "Baker University: 2024 network intrusion exposes data of 53,624 people",
+      "summary": "Baker University notified the California Attorney General of a breach, which the filings date to 2 December 2024; the first filing on record is dated 19 December 2025. According to the university's notice, as reported by SC Media, attackers were in its network between 2 and 19 December 2024 and took data of 53,624 people, including names, dates of birth, Social Security, student ID, tax ID and passport numbers, financial account details, and medical and health insurance information. The university did not describe how the intrusion happened or who was behind it, and said it had no indication the data had been misused."
     },
     "fr": {
-      "title": "Baker University : violation, déclarée à une autorité d’un État américain",
-      "summary": "Baker University a déclaré au procureur général de Californie une violation, que les déclarations datent du 2 décembre 2024. La première déclaration recensée est datée du 19 décembre 2025. Les registres ne donnent pas le nombre de personnes touchées. Cette fiche repose sur les seuls registres des autorités et ne dit rien de plus qu’eux."
+      "title": "Baker University : une intrusion de 2024 touche les données de 53 624 personnes",
+      "summary": "Baker University a déclaré au procureur général de Californie une violation, que les déclarations datent du 2 décembre 2024 ; la première déclaration recensée est datée du 19 décembre 2025. Selon l’avis de l’université, rapporté par SC Media, des attaquants se sont trouvés dans son réseau entre le 2 et le 19 décembre 2024 et ont emporté des données de 53 624 personnes, dont nom, date de naissance, numéros de sécurité sociale, d’étudiant, d’identification fiscale et de passeport, coordonnées de comptes financiers et informations médicales et d’assurance maladie. L’université n’a précisé ni comment l’intrusion s’est produite ni qui en est l’auteur, et dit n’avoir aucun indice d’une utilisation abusive des données."
     }
   },
   "publishedAt": "2026-11-28T17:01:58.858Z",
   "createdAt": "2026-11-28T17:01:58.858Z",
-  "updatedAt": "2026-11-28T18:14:16.656Z"
+  "updatedAt": "2026-12-10T08:00:00.000Z"
 }

@@ -6,23 +6,35 @@
     "hash": "676def205c16f791a2428bc21d175dfcc0996933529c5e675b59cb71e386dc68"
   },
   "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-10-15",
+  "confirmedOn": "2026-12-07",
   "claim": {
-    "claimedOn": "2026-12-04"
+    "claimedOn": "2026-12-04",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-07",
+    "responseSource": "https://frenchbreaches.com/alertes/bazaarvoice-cyberattaque-fuite-donnees-hema-jbc-manor-mxgg2uep63v8xlzhat9",
+    "checkedOn": "2026-12-10"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
+    "vector": "credential-abuse",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "information"
   ],
   "tags": [
     "ransomware",
     "leak-site",
     "n0n"
   ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "downstreamOrgs": 7
+  },
   "victim": {
     "name": "Bazaarvoice, Inc"
   },
@@ -46,19 +58,21 @@
     "ransomlook": "n0n|Bazaarvoice, Inc."
   },
   "references": [
-    "https://www.ransomlook.io/group/n0n"
+    "https://www.ransomlook.io/group/n0n",
+    "https://frenchbreaches.com/alertes/bazaarvoice-cyberattaque-fuite-donnees-hema-jbc-manor-mxgg2uep63v8xlzhat9",
+    "https://www.cyberdaily.au/security/14513-bazaarvoice-hack-review-platform-used-by-hundreds-of-australian-retailers-discloses-global-data-breach"
   ],
   "texts": {
     "en": {
-      "title": "Bazaarvoice, Inc ransomware attack (n0n, 2026)",
-      "summary": "Bazaarvoice, Inc was named on the n0n data-leak (extortion) site on 4 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Bazaarvoice: breach of review platform exposes retailers' customers",
+      "summary": "Bazaarvoice, the US provider of product ratings and reviews for online retailers, was named on the n0n data-leak (extortion) site on 4 December 2026, after clients including dm, Noel Leeming, HEMA and Hornbach had told customers from 28 November that attackers accessed data on its platform between 15 and 22 October 2026: names, email addresses, order numbers, dates and amounts and partial IP addresses, without passwords or payment data. In an update dated 7 December, as reported by FrenchBreaches, Bazaarvoice confirmed that an unauthorised person used a third party's credentials to reach an environment it hosts on AWS between 15 and 22 October, that it discovered the activity on 24 November and disabled the access, and that it attributes the intrusion to the actor known as n0n; it says no passwords, ID numbers or payment data were compromised and its services were not interrupted. FrenchBreaches lists JBC (about 26,000 customers, per RetailDetail), Manor and Betty Bossi among the other affected clients; no overall count has been given."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Bazaarvoice, Inc (n0n, 2026)",
-      "summary": "Bazaarvoice, Inc a été désigné sur le site de fuite (extorsion) du groupe n0n le 4 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Bazaarvoice : la fuite de sa plateforme d’avis expose des clients de détaillants",
+      "summary": "Bazaarvoice, fournisseur américain de notes et d’avis produits pour les sites marchands, a été désigné sur le site de fuite (extorsion) du groupe n0n le 4 décembre 2026, après que des clients dont dm, Noel Leeming, HEMA et Hornbach eurent informé leurs propres clients, à partir du 28 novembre, que des attaquants avaient accédé à des données de sa plateforme entre le 15 et le 22 octobre 2026 : noms, adresses e-mail, numéros, dates et montants de commande et adresses IP partielles, sans mots de passe ni données de paiement. Dans une mise à jour datée du 7 décembre, rapportée par FrenchBreaches, Bazaarvoice a confirmé qu’une personne non autorisée avait utilisé les identifiants d’un tiers pour accéder à un environnement qu’il héberge chez AWS entre le 15 et le 22 octobre, qu’il a découvert l’activité le 24 novembre et coupé l’accès, et qu’il attribue l’intrusion à l’acteur connu sous le nom de n0n ; il affirme qu’aucun mot de passe, numéro d’identité ni donnée de paiement n’a été compromis et que ses services n’ont pas été interrompus. FrenchBreaches cite JBC (environ 26 000 clients, selon RetailDetail), Manor et Betty Bossi parmi les autres clients touchés ; aucun total n’a été communiqué."
     }
   },
   "publishedAt": "2026-12-04T12:00:00.000Z",
   "createdAt": "2026-12-05T13:59:59.430Z",
-  "updatedAt": "2026-12-05T13:59:59.430Z"
+  "updatedAt": "2026-12-10T05:55:00.000Z"
 }

@@ -19,7 +19,8 @@
     "information"
   ],
   "countries": [
-    "US"
+    "US",
+    "HK"
   ],
   "harm": {
     "data": "exposed",
@@ -59,19 +60,20 @@
     "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
     "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
     "https://www.security.nl/posting/964640/Nederlandse+universiteiten+getroffen+door+datalek+bij+plagiaatsoftware+Turnitin?channel=rss",
-    "https://www.hogeschoolrotterdam.nl/hogeschool/nieuws/datalek-bij-turnitin/"
+    "https://www.hogeschoolrotterdam.nl/hogeschool/nieuws/datalek-bij-turnitin/",
+    "https://unwire.hk/2026/12/09/turnitin-data-breach-hong-kong-universities/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=turnitin-data-breach-hong-kong-universities"
   ],
   "texts": {
     "en": {
       "title": "Turnitin: weeks of unauthorised access expose user names and email addresses",
-      "summary": "Turnitin, the maker of plagiarism-detection software for schools and universities, told customers in a letter from its chief executive dated 23 November 2026 that it had identified unauthorised activity on certain customer-facing systems, had called in outside specialists and had notified law enforcement and regulators. In a second letter on 30 November, as reported by BleepingComputer, it said the access to some systems lasted from 1 October to 23 November and concerned its Similarity, SimCheck, iThenticate and Feedback Studio products; the data potentially exposed is limited to names and email addresses of a subset of users, with no indication that submitted papers were accessed. The company said it had fixed the vulnerabilities used and would send each affected institution a formal notice by 14 December. It has not said how many people are concerned. Eleven Dutch universities and colleges warned students and staff in early December, Security.NL reported; Hogeschool Rotterdam said preliminary information, not confirmed by Turnitin, also points to API keys, titles of submitted work and similarity scores."
+      "summary": "Turnitin, the maker of plagiarism-detection software for schools and universities, told customers in a letter from its chief executive dated 23 November 2026 that it had identified unauthorised activity on certain customer-facing systems, had called in outside specialists and had notified law enforcement and regulators. In a second letter on 30 November, as reported by BleepingComputer, it said the access to some systems lasted from 1 October to 23 November and concerned its Similarity, SimCheck, iThenticate and Feedback Studio products; the data potentially exposed is limited to names and email addresses of a subset of users, with no indication that submitted papers were accessed. The company said it had fixed the vulnerabilities used and would send each affected institution a formal notice by 14 December. It has not given a total. Eleven Dutch institutions warned users in early December (Security.NL); Hogeschool Rotterdam cited unconfirmed signs of exposed API keys, work titles and similarity scores. Hong Kong's privacy commissioner, cited by Unwire, counted over 16,000 affected users at four institutions on 9 December, 12,602 at City University."
     },
     "fr": {
       "title": "Turnitin : des semaines d’accès non autorisé exposent des noms et adresses e-mail d’utilisateurs",
-      "summary": "Turnitin, l’éditeur de logiciels antiplagiat pour l’enseignement, a indiqué à ses clients, dans une lettre de son directeur général datée du 23 novembre 2026, avoir repéré une activité non autorisée sur certains systèmes ouverts aux clients, fait appel à des spécialistes externes et prévenu les forces de l’ordre et les régulateurs. Dans une seconde lettre, le 30 novembre, rapportée par BleepingComputer, l’entreprise précise que l’accès à certains systèmes a duré du 1er octobre au 23 novembre et concerne ses produits Similarity, SimCheck, iThenticate et Feedback Studio ; les données potentiellement exposées se limitent aux noms et adresses e-mail d’une partie des utilisateurs, sans indice d’accès aux travaux déposés. Elle dit avoir corrigé les vulnérabilités utilisées et enverra à chaque établissement touché un avis formel d’ici le 14 décembre. Elle n’a pas dit combien de personnes sont concernées. Onze universités et hautes écoles néerlandaises ont averti étudiants et personnel début décembre, selon Security.NL ; d’après la Hogeschool Rotterdam, des informations préliminaires non confirmées par Turnitin évoquent des clés d’API, des titres de travaux et des scores de similarité."
+      "summary": "Turnitin, éditeur de logiciels antiplagiat, a indiqué à ses clients, par une lettre de son directeur général du 23 novembre 2026, avoir repéré une activité non autorisée sur certains systèmes ouverts aux clients, fait appel à des spécialistes externes et prévenu les forces de l’ordre et les régulateurs. Dans une seconde lettre du 30 novembre, rapportée par BleepingComputer, l’entreprise précise que l’accès à certains systèmes a duré du 1er octobre au 23 novembre et concerne ses produits Similarity, SimCheck, iThenticate et Feedback Studio ; les données potentiellement exposées se limitent aux noms et adresses e-mail d’une partie des utilisateurs, sans indice d’accès aux travaux déposés. Elle dit avoir corrigé les vulnérabilités utilisées et enverra à chaque établissement touché un avis formel d’ici le 14 décembre. Elle n’a pas donné de total. Onze établissements néerlandais ont prévenu leurs usagers (Security.NL) ; la Hogeschool Rotterdam évoque, sans confirmation, clés d’API, titres et scores de similarité. À Hong Kong, selon le commissaire à la vie privée (Unwire), plus de 16 000 usagers de quatre établissements étaient touchés le 9 décembre, dont 12 602 à la City University."
     }
   },
   "publishedAt": "2026-12-05T03:04:24.084Z",
   "createdAt": "2026-12-05T03:04:24.084Z",
-  "updatedAt": "2026-12-07T07:00:00.000Z"
+  "updatedAt": "2026-12-10T05:55:00.000Z"
 }

@@ -7,10 +7,14 @@
   },
   "disclosedOn": "2026-11-18",
   "claim": {
-    "claimedOn": "2026-11-18"
+    "claimedOn": "2026-11-18",
+    "victimResponse": "denied",
+    "responseOn": "2026-12-10",
+    "responseSource": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
+    "checkedOn": "2026-12-10"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "disputed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
@@ -49,19 +53,20 @@
     "ransomlook": "the gentlemen|NVIDIA"
   },
   "references": [
-    "https://www.ransomlook.io/group/the%20gentlemen"
+    "https://www.ransomlook.io/group/the%20gentlemen",
+    "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739"
   ],
   "texts": {
     "en": {
       "title": "NVIDIA ransomware attack (TheGentlemen, 2026)",
-      "summary": "NVIDIA was named on the TheGentlemen data-leak (extortion) site on 18 November 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "summary": "NVIDIA was named on the TheGentlemen data-leak (extortion) site on 18 November 2026, as RansomLook recorded it. On 8 December the group said it had posted all the data, which it described as engineering documents, other intellectual property and tens of thousands of emails stolen in November, The Register reported. NVIDIA told The Register that most of the leaked material is technical data from the environment of a third-party supplier, which it did not name, that it has no sign the attackers hold customer or employee data, and it has not confirmed a breach of its own systems."
     },
     "fr": {
       "title": "Attaque par rançongiciel contre NVIDIA (TheGentlemen, 2026)",
-      "summary": "NVIDIA a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 18 novembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "summary": "NVIDIA a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 18 novembre 2026, tel que RansomLook l’a relevé. Le 8 décembre, le groupe a dit avoir publié l’ensemble des données, qu’il décrit comme des documents d’ingénierie, d’autres éléments de propriété intellectuelle et des dizaines de milliers de courriels volés en novembre, selon The Register. NVIDIA a déclaré à The Register que l’essentiel des éléments divulgués sont des données techniques provenant de l’environnement d’un fournisseur tiers, qu’il n’a pas nommé, qu’il n’a aucun signe que les attaquants détiennent des données de clients ou d’employés, et n’a pas confirmé de compromission de ses propres systèmes."
     }
   },
   "publishedAt": "2026-11-18T12:00:00.000Z",
   "createdAt": "2026-12-01T13:38:53.817Z",
-  "updatedAt": "2026-12-01T22:58:31.263Z"
+  "updatedAt": "2026-12-10T08:00:00.000Z"
 }
