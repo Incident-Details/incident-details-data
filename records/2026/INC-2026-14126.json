@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14126",
+  "state": "published",
+  "source": {
+    "key": "rl:ven0m:sportagon",
+    "hash": "1b4faacc0abab8654db67c3a8f4a23e97d25840618706fd2a7c6d8aed07eec7a"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ven0m"
+  ],
+  "victim": {
+    "name": "Sportagon Gmbh"
+  },
+  "actorNames": [
+    "Ven0m"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49785",
+      "name": "Sportagon Gmbh"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01619",
+      "name": "Ven0m",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ven0m|Sportagon Gmbh"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ven0m"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sportagon Gmbh ransomware attack (Ven0m, 2026)",
+      "summary": "Sportagon Gmbh was named on the Ven0m data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Sportagon Gmbh (Ven0m, 2026)",
+      "summary": "Sportagon Gmbh a été désigné sur le site de fuite (extorsion) du groupe Ven0m le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:20.019Z",
+  "updatedAt": "2026-12-11T05:53:20.019Z"
+}

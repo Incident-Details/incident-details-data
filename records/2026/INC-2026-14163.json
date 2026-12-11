@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14163",
+  "state": "published",
+  "source": {
+    "key": "rl:the-cabal:fnatic",
+    "hash": "cfd32e64fd8b040d3170efe814f6f5f6d610b8a9a2036118257adffc7c0af44f"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thecabal"
+  ],
+  "victim": {
+    "name": "Fnatic"
+  },
+  "actorNames": [
+    "The Cabal"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49820",
+      "name": "Fnatic"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01586",
+      "name": "The Cabal",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the cabal|Fnatic"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20cabal"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fnatic ransomware attack (The Cabal, 2026)",
+      "summary": "Fnatic was named on the The Cabal data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Fnatic (The Cabal, 2026)",
+      "summary": "Fnatic a été désigné sur le site de fuite (extorsion) du groupe The Cabal le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:23.037Z",
+  "updatedAt": "2026-12-11T05:53:23.037Z"
+}

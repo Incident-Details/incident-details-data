@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14150",
+  "state": "published",
+  "source": {
+    "key": "rl:bravox:lbbtreuhand",
+    "hash": "fba4e000dfe4bbc6c0ca5735aa58a64cd97c3913f7b45ef2f37c798885eb0122"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bravox"
+  ],
+  "victim": {
+    "name": "LBB Treuhand"
+  },
+  "actorNames": [
+    "BravoX"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49808",
+      "name": "LBB Treuhand"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01394",
+      "name": "BravoX",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bravox|LBB Treuhand 🇩🇪"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bravox"
+  ],
+  "texts": {
+    "en": {
+      "title": "LBB Treuhand ransomware attack (BravoX, 2026)",
+      "summary": "LBB Treuhand was named on the BravoX data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre LBB Treuhand (BravoX, 2026)",
+      "summary": "LBB Treuhand a été désigné sur le site de fuite (extorsion) du groupe BravoX le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:21.990Z",
+  "updatedAt": "2026-12-11T05:53:21.990Z"
+}

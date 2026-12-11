@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14139",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:batigroup",
+    "hash": "1354801602470a9c549d08226000fc2e526b2554aa60c00d8bc65a6dee6efed5"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Bati Group"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49798",
+      "name": "Bati Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Bati Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bati Group ransomware attack (Qilin, 2026)",
+      "summary": "Bati Group was named on the Qilin data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Bati Group (Qilin, 2026)",
+      "summary": "Bati Group a été désigné sur le site de fuite (extorsion) du groupe Qilin le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:21.099Z",
+  "updatedAt": "2026-12-11T05:53:21.099Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-14071",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-27-trade-vision",
+    "hash": "71d741f69ce07e5f2791bf067ce3f7cc2b6ee2cce21e28ac0c4dcf36d863c49a"
+  },
+  "eventKey": "comtrade-2026-11",
+  "disclosedOn": "2026-11-27",
+  "occurredOn": "2026-11-26",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "downstreamOrgs": 1
+  },
+  "victim": {
+    "name": "Trade Vision"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49725",
+      "name": "Trade Vision"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/comtrade",
+      "name": "COMTRADE"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261209593628.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Trade Vision: COMTRADE trading system breached, broker's data leaked",
+      "summary": "Nissan Securities Group disclosed to the Tokyo Stock Exchange that a system operated by its outside contractor Trade Vision had been accessed without authorisation, leaking order information of 93 commodity-derivatives clients of its subsidiary Nissan Securities, first announced on 27 November 2026. In a second report on 9 December the broker said an intruder had exploited a flaw in the login process of the home-trading component of the COMTRADE system on 26 November, possibly obtaining the login credentials of up to two app users, and that Trade Vision has fixed the flaw. Trade Vision's own statement has not been reviewed here; whether other brokers using its systems are affected and who was behind the access have not been disclosed."
+    },
+    "fr": {
+      "title": "Trade Vision : intrusion dans le système COMTRADE, fuite chez un courtier",
+      "summary": "Nissan Securities Group a déclaré à la Bourse de Tokyo qu'un système exploité par son prestataire externe Trade Vision avait fait l'objet d'un accès non autorisé, entraînant la fuite d'informations d'ordres de 93 clients en dérivés sur matières premières de sa filiale Nissan Securities, annoncée pour la première fois le 27 novembre 2026. Dans un deuxième point le 9 décembre, le courtier a précisé qu'un intrus avait exploité le 26 novembre une faille du processus de connexion du module de courtage à domicile du système COMTRADE, obtenant peut-être les identifiants de deux utilisateurs au plus de l'application, et que Trade Vision avait corrigé la faille. La déclaration propre de Trade Vision n'a pas été consultée ici ; ni l'atteinte éventuelle d'autres courtiers utilisant ses systèmes ni l'auteur de l'accès n'ont été communiqués."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:43.911Z",
+  "createdAt": "2026-12-11T05:52:43.912Z",
+  "updatedAt": "2026-12-11T05:52:43.912Z"
+}

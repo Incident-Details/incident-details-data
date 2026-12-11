@@ -1,0 +1,76 @@
+{
+  "id": "INC-2026-14078",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-cgi-technologies-and-solutions",
+    "hash": "7750b420b89563f89c3dcdad1c431c42f6c81b07630896882b7282b262e06a7c"
+  },
+  "disclosedOn": "2026-12-09",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "downstreamOrgs": 4
+  },
+  "victim": {
+    "name": "CGI Technologies and Solutions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49733",
+      "name": "CGI Technologies and Solutions"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/cgi-advantage",
+      "name": "CGI Advantage"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49734",
+      "name": "State of Arizona"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49735",
+      "name": "State of Illinois"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49736",
+      "name": "State of Iowa"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49737",
+      "name": "State of Colorado"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/cgi-advantage-cyber-incident-state-payroll/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "CGI takes hosted Advantage systems offline, delaying state payrolls",
+      "summary": "CGI Technologies and Solutions, the US arm of Montreal-based CGI, said in a statement quoted by the Illinois comptroller that it had detected suspicious activity on a server supporting its hosted Advantage software in its Phoenix data center, where an unauthorised actor was trying to reach Advantage databases; it took all hosted Advantage systems offline, said it had found no evidence that customer data was taken and believed it had found the point of entry, without describing it, DysruptionHub reported on 10 December 2026. Arizona reran its 26 November payroll to pay most of its roughly 39,000 employees, Illinois reported delayed payroll and vendor payments, Iowa warned of possible delays and Colorado's statewide accounting system went offline. CGI has not said how many customers are affected; no attacker has been named."
+    },
+    "fr": {
+      "title": "CGI coupe ses systèmes Advantage hébergés, retards de paie dans des États",
+      "summary": "CGI Technologies and Solutions, filiale américaine du groupe montréalais CGI, a indiqué dans une déclaration citée par la contrôleuse de l'Illinois avoir détecté une activité suspecte sur un serveur de son logiciel hébergé Advantage, dans son centre de données de Phoenix, où un acteur non autorisé tentait d'accéder aux bases de données Advantage ; elle a mis hors ligne tous ses systèmes Advantage hébergés, dit n'avoir trouvé aucune preuve de vol de données clients et pense avoir identifié le point d'entrée, sans le décrire, selon DysruptionHub le 10 décembre 2026. L'Arizona a relancé sa paie du 26 novembre pour payer la plupart de ses quelque 39 000 agents, l'Illinois a signalé des retards de paie et de paiements aux fournisseurs, l'Iowa a averti de retards possibles et le système comptable de l'État du Colorado a été mis hors ligne. CGI n'a pas dit combien de clients sont touchés ; aucun attaquant n'a été nommé."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:44.946Z",
+  "createdAt": "2026-12-11T05:52:44.947Z",
+  "updatedAt": "2026-12-11T05:52:44.947Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14100",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:measurabl",
+    "hash": "9c1c2fea1989f98f0c3c3f22e74013dc27ed5f0c752ff76c234b9a0acb4090d2"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Measurabl, Inc"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49760",
+      "name": "Measurabl, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Measurabl, Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Measurabl, Inc ransomware attack (Rhysida, 2026)",
+      "summary": "Measurabl, Inc was named on the Rhysida data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Measurabl, Inc (Rhysida, 2026)",
+      "summary": "Measurabl, Inc a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:17.733Z",
+  "updatedAt": "2026-12-11T05:53:17.733Z"
+}

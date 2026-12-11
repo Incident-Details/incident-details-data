@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14099",
+  "state": "published",
+  "source": {
+    "key": "rl:orova:stlouisinjuryattorneys",
+    "hash": "ccf51a0b76c89945a10be2510124875e532346576fb922735fb5d3b736cc2981"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "orova"
+  ],
+  "victim": {
+    "name": "St. Louis Injury Attorneys"
+  },
+  "actorNames": [
+    "Orova"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49759",
+      "name": "St. Louis Injury Attorneys"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01434",
+      "name": "Orova",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "orova|St. Louis Injury Attorneys"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/orova"
+  ],
+  "texts": {
+    "en": {
+      "title": "St. Louis Injury Attorneys ransomware attack (Orova, 2026)",
+      "summary": "St. Louis Injury Attorneys was named on the Orova data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre St. Louis Injury Attorneys (Orova, 2026)",
+      "summary": "St. Louis Injury Attorneys a été désigné sur le site de fuite (extorsion) du groupe Orova le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:17.650Z",
+  "updatedAt": "2026-12-11T05:53:17.650Z"
+}

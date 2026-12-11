@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14124",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:averyhealthcare",
+    "hash": "6d441fadcf3e0325a3fb0bfeca360e80f4f813616b9f4e59f7a0d72f48c96c22"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "Avery Healthcare"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49783",
+      "name": "Avery Healthcare"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|Avery Healthcare"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Avery Healthcare ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "Avery Healthcare was named on the 2027 Dataleaks data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Avery Healthcare (2027 Dataleaks, 2026)",
+      "summary": "Avery Healthcare a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:19.851Z",
+  "updatedAt": "2026-12-11T05:53:19.851Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14097",
+  "state": "published",
+  "source": {
+    "key": "rl:orova:grinonindustries",
+    "hash": "a98d9f16ce4286b4f08c4d7d0862a95bc75fbd069cbf82f84946f91c087d54ab"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "orova"
+  ],
+  "victim": {
+    "name": "GrinOn Industries"
+  },
+  "actorNames": [
+    "Orova"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49757",
+      "name": "GrinOn Industries"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01434",
+      "name": "Orova",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "orova|GrinOn Industries"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/orova"
+  ],
+  "texts": {
+    "en": {
+      "title": "GrinOn Industries ransomware attack (Orova, 2026)",
+      "summary": "GrinOn Industries was named on the Orova data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre GrinOn Industries (Orova, 2026)",
+      "summary": "GrinOn Industries a été désigné sur le site de fuite (extorsion) du groupe Orova le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:17.481Z",
+  "updatedAt": "2026-12-11T05:53:17.481Z"
+}

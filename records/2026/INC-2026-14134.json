@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14134",
+  "state": "published",
+  "source": {
+    "key": "rl:metaencryptor:resteelsupply",
+    "hash": "c5db56592aa22f1ae146211ceea8f3d55a95ceb5e6ccb7508f81fc77869ad34b"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "metaencryptor"
+  ],
+  "victim": {
+    "name": "Re-Steel Supply Company, Inc"
+  },
+  "actorNames": [
+    "Metaencryptor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49793",
+      "name": "Re-Steel Supply Company, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00210",
+      "name": "Metaencryptor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "metaencryptor|Re-Steel Supply Company, Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/metaencryptor"
+  ],
+  "texts": {
+    "en": {
+      "title": "Re-Steel Supply Company, Inc ransomware attack (Metaencryptor, 2026)",
+      "summary": "Re-Steel Supply Company, Inc was named on the Metaencryptor data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Re-Steel Supply Company, Inc (Metaencryptor, 2026)",
+      "summary": "Re-Steel Supply Company, Inc a été désigné sur le site de fuite (extorsion) du groupe Metaencryptor le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:20.685Z",
+  "updatedAt": "2026-12-11T05:53:20.685Z"
+}

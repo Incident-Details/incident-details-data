@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-14082",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-sonderborg-kommune",
+    "hash": "7c3e97c1750fae212be458a0201e6d872ed873a6238a2922094c7e6281150109"
+  },
+  "eventKey": "chain:id-2026-11-28-onlinecity",
+  "disclosedOn": "2026-12-09",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "DK"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Sønderborg Kommune"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49743",
+      "name": "Sønderborg Kommune"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49364",
+      "name": "OnlineCity"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13897",
+      "source": "https://www.computerworld.dk/art/298047/kommune-ramt-personlige-smser-kan-vaere-laekket?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS",
+      "createdAt": "2026-12-11T05:52:45.570Z"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.dk/art/298047/kommune-ramt-personlige-smser-kan-vaere-laekket?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sønderborg Kommune: residents' text messages leaked via OnlineCity",
+      "summary": "The Danish municipality of Sønderborg is among the organisations affected by the breach at OnlineCity.io, the bulk-SMS provider whose logs of messages sent between 22 October and 21 November 2026 were copied, Computerworld reported, following TV 2 Syd on 9 December. The municipality said that in its school and leisure services the data may include names, phone numbers and message content, for example about a child's absence or other personal circumstances. It said it was still working out which residents are affected and would contact them directly; no number has been given."
+    },
+    "fr": {
+      "title": "Sønderborg Kommune : SMS d'habitants divulgués via OnlineCity",
+      "summary": "La commune danoise de Sønderborg fait partie des organisations touchées par la compromission d'OnlineCity.io, le prestataire d'envoi de SMS en masse dont les journaux des messages envoyés entre le 22 octobre et le 21 novembre 2026 ont été copiés, a rapporté Computerworld, après TV 2 Syd le 9 décembre. La commune indique que, pour ses services scolaires et de loisirs, les données peuvent comprendre des noms, numéros de téléphone et contenus de messages, portant par exemple sur l'absence d'un enfant ou d'autres situations personnelles. Elle dit chercher encore quels habitants sont concernés et qu'elle les contactera directement ; aucun nombre n'a été donné."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:45.564Z",
+  "createdAt": "2026-12-11T05:52:45.565Z",
+  "updatedAt": "2026-12-11T05:52:45.565Z"
+}

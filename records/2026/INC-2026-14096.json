@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14096",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:schmidhandels",
+    "hash": "d405dfc1f5acb8b8c45d19b14891fc226c61baf3d87e51033aa6fde83b000372"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Schmid Handels"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49756",
+      "name": "Schmid Handels"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Schmid Handels"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Schmid Handels ransomware attack (TheGentlemen, 2026)",
+      "summary": "Schmid Handels was named on the TheGentlemen data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Schmid Handels (TheGentlemen, 2026)",
+      "summary": "Schmid Handels a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:17.394Z",
+  "updatedAt": "2026-12-11T05:53:17.394Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14157",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:mccreadylaw",
+    "hash": "b6daa6804f13c0a93cb51d83060ebc4bcb06da8c1547cb07be59b33d4fac7237"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "McCready Law"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49814",
+      "name": "McCready Law"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|McCready Law"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "McCready Law ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "McCready Law was named on the 2027 Dataleaks data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre McCready Law (2027 Dataleaks, 2026)",
+      "summary": "McCready Law a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:22.545Z",
+  "updatedAt": "2026-12-11T05:53:22.545Z"
+}

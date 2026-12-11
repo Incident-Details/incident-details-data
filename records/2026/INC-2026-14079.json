@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-14079",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-curves-japan",
+    "hash": "4dd0b96d05cc00212a845d91c732ec7abc17218e4077498818a43741e249c2a4"
+  },
+  "eventKey": "i-entry-2026-12",
+  "disclosedOn": "2026-12-09",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 328453
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Curves Japan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49739",
+      "name": "Curves Japan"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/i-entry",
+      "name": "i-entry"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49740",
+      "name": "Scala Communications"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Curves Japan: data of up to 328,453 enquirers exposed via i-entry",
+      "summary": "Curves Holdings told the Tokyo Stock Exchange on 9 December 2026 that i-entry, an external service supplied by Scala Communications that its subsidiary Curves Japan uses to manage enquiries prompted by its advertising, was accessed without authorisation, and that personal data of up to 328,453 people who had responded to those ads, not gym members, may have leaked. The data involved are names in katakana, landline and mobile numbers, postcodes and addresses derived from them, gender and email addresses; the company says no payment data was involved and no access to its own systems was found. It learned of the incident on 9 December, says the supplier cut off the entry point and is investigating, has set up a task force, is reporting to the Personal Information Protection Commission and has had no reports of misuse."
+    },
+    "fr": {
+      "title": "Curves Japan : données de 328 453 prospects exposées via i-entry",
+      "summary": "Curves Holdings a indiqué à la Bourse de Tokyo le 9 décembre 2026 que i-entry, un service externe fourni par Scala Communications et utilisé par sa filiale Curves Japan pour gérer les demandes suscitées par ses publicités, avait fait l'objet d'un accès non autorisé, et que les données personnelles de 328 453 personnes au plus ayant répondu à ces annonces, et non de ses adhérents, avaient pu fuiter. Sont concernés les noms en katakana, numéros de téléphone fixe et mobile, codes postaux et adresses qui en sont déduites, le sexe et les adresses e-mail ; l'entreprise précise qu'aucune donnée de paiement n'est en cause et qu'aucun accès à ses propres systèmes n'a été constaté. Informée le 9 décembre, elle dit que le prestataire a fermé le point d'entrée et enquête, a mis en place une cellule de crise, fait une déclaration à la Personal Information Protection Commission et n'a reçu aucun signalement d'utilisation abusive."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:45.173Z",
+  "createdAt": "2026-12-11T05:52:45.174Z",
+  "updatedAt": "2026-12-11T05:52:45.174Z"
+}

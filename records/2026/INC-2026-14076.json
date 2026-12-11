@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-14076",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-bleu",
+    "hash": "5906a584febb587a50bc26b8a179694df33b49810d2919d0d0bd395f73dd32fb"
+  },
+  "eventKey": "chain:id-2026-11-18-flatchr",
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Bleu"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49731",
+      "name": "Bleu"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48838",
+      "name": "Flatchr"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13416",
+      "source": "https://frenchbreaches.com/alertes/bleu-cyberattaque-flatchr-fuite-donnees-candidats-mxgbwocw2huo3jxwvb5",
+      "createdAt": "2026-12-11T05:52:44.495Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/bleu-cyberattaque-flatchr-fuite-donnees-candidats-mxgbwocw2huo3jxwvb5",
+    "https://bonjourlafuite.eu.org/#bleu-2026-12-08",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFdVSE1FTzZBTGgyMERtckpJNUczV0x1Y09vS3pDVlU0b0pDNTZGYjRJSVhEXy1lZU0yYlQzUnVzd2xMb1prMWxNOW9SbVR3MkhwV2NIdG9ZT3VtRFA2SlJtc3lQaUdJWFJ1NzlRSTQxWGhBZjc0eEhBNjBYakpLaXE2Zm1IaU9GckZnZU5kYkNfUnJmVG9VQ2lsZ0hZMnNoVTJ0UjR3UQ?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bleu: job applicants' data exposed at recruitment provider Flatchr",
+      "summary": "Bleu, the French cloud provider set up by Orange and Capgemini, told people who had applied for jobs with it that their data may have been exposed after its recruitment-software provider Flatchr reported that an unauthorised third party had accessed data held in Flatchr's systems; Bonjour la fuite listed the notice on 8 December 2026 and FrenchBreaches reported it on 9 December. Bleu says the data concerned are names, email addresses, phone numbers, work history, training and skills, links to online profiles, positions applied for, application status and cover-letter text typed into forms, but not postal addresses, CVs, attachments, passwords or bank data. It says its own cloud infrastructure is not involved, that Flatchr fixed the flaw the day it found it and that the CNIL has been notified; no number of candidates has been given."
+    },
+    "fr": {
+      "title": "Bleu : données de candidats exposées chez le prestataire Flatchr",
+      "summary": "Bleu, le fournisseur français de cloud créé par Orange et Capgemini, a informé les personnes ayant postulé chez lui que leurs données avaient pu être exposées après que son prestataire de logiciel de recrutement Flatchr a signalé qu'un tiers non autorisé avait accédé à des données stockées dans ses systèmes ; Bonjour la fuite a recensé la notification le 8 décembre 2026 et FrenchBreaches l'a rapportée le 9 décembre. Selon Bleu, les données concernées sont les noms, adresses e-mail, numéros de téléphone, expériences, formations et compétences, liens vers des profils en ligne, postes visés, état des candidatures et textes de lettres de motivation saisis dans les formulaires, mais ni adresses postales, ni CV, ni pièces jointes, ni mots de passe, ni données bancaires. Bleu précise que son infrastructure cloud n'est pas en cause, que Flatchr a corrigé la faille le jour de sa découverte et que la CNIL a été notifiée ; aucun nombre de candidats n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:44.489Z",
+  "createdAt": "2026-12-11T05:52:44.489Z",
+  "updatedAt": "2026-12-11T05:52:44.489Z"
+}

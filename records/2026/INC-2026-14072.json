@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-14072",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-29-r-bies",
+    "hash": "ef7d402cb9c7f34ed8b48a66cb42ff88878a095fc916ec836eed58d3662b2908"
+  },
+  "disclosedOn": "2026-11-29",
+  "occurredOn": "2026-11-26",
+  "confirmedOn": "2026-11-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 14097
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "R-bies"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49727",
+      "name": "R-bies"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/runnet",
+      "name": "RUNNET"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/10/57006.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "R-bies: RUNNET community breach exposes up to 14,097 members",
+      "summary": "R-bies, which runs the Japanese running portal RUNNET, announced on 29 November 2026 that outsiders accessed the site's community features (diaries and friends) between 9 pm on 26 November and 8:55 am on 27 November and that it found traces of members' personal data being taken from the related database, ScanNetSecurity reported. Up to 14,097 members, mainly users of those features, are affected; the data include email addresses, names, phone numbers, dates of birth, gender, prefecture and community content such as diaries, messages and race records. The company blocked the source, closed the affected page, logged out and invalidated passwords of accounts with confirmed unauthorised logins, suspended RUNNET and some features of other services before partly restoring them on 30 November and 2 December, and is reporting to the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "R-bies : fuite dans la communauté RUNNET, jusqu'à 14 097 membres",
+      "summary": "R-bies, qui exploite le portail japonais de course à pied RUNNET, a annoncé le 29 novembre 2026 que des tiers avaient accédé aux fonctions communautaires du site (journaux et amis) entre 21 h le 26 novembre et 8 h 55 le 27 novembre, et qu'elle avait relevé des traces d'extraction de données personnelles de membres depuis la base associée, selon ScanNetSecurity. Jusqu'à 14 097 membres, surtout utilisateurs de ces fonctions, sont concernés ; les données comprennent adresse e-mail, nom, téléphone, date de naissance, sexe, préfecture et contenus communautaires comme journaux, messages et résultats de courses. L'entreprise a bloqué la source, fermé la page en cause, déconnecté et invalidé les mots de passe des comptes où une connexion frauduleuse a été constatée, suspendu RUNNET et certaines fonctions d'autres services avant une reprise partielle les 30 novembre et 2 décembre, et fait une déclaration à la Personal Information Protection Commission."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:43.995Z",
+  "createdAt": "2026-12-11T05:52:43.996Z",
+  "updatedAt": "2026-12-11T05:52:43.996Z"
+}

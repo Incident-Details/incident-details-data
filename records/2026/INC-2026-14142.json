@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14142",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:farahfarah",
+    "hash": "8ea8871a78b6b7ed9b4cbc74019639591723df53d1f9fa651b87c298ec52db2c"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "Farah & Farah"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49800",
+      "name": "Farah & Farah"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|Farah & Farah"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Farah & Farah ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "Farah & Farah was named on the 2027 Dataleaks data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Farah & Farah (2027 Dataleaks, 2026)",
+      "summary": "Farah & Farah a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:21.344Z",
+  "updatedAt": "2026-12-11T05:53:21.344Z"
+}

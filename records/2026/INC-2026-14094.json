@@ -1,0 +1,79 @@
+{
+  "id": "INC-2026-14094",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-rakuten-securities",
+    "hash": "7ebfc4d282a95764aa9e5a8e25e090f451beee458a7fa07606e5159a3bab0bf6"
+  },
+  "eventKey": "chain:id-2026-11-13-plaid-japan",
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 1632000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Rakuten Securities"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-48918",
+      "name": "Rakuten Securities"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/karte",
+      "name": "KARTE"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48271",
+      "name": "PLAID (Japan)"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-12849",
+      "source": "https://mediadogs.jp/2026/12/10/rakuten-securities-karte-data-leak/",
+      "createdAt": "2026-12-11T05:52:46.670Z"
+    }
+  ],
+  "references": [
+    "https://mediadogs.jp/2026/12/10/rakuten-securities-karte-data-leak/",
+    "https://s.kabutan.jp/news/n202612110475/",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd1AxWGVwUHdIR2RHY180RHQxam5fenBwTjAzZEdULUd2MHJLc3VKQ1hjdmNkRjBPUHZjSFZZaGQyNjgzUmhKMEplX3R2MUxXVXRFTGFYMThFYWFlU3g4VDh2VkoxVmwzWE5LRHdLb1RFc2dFOTcxN1IxeFd3Z0NobzdjN09yNXJzZWlJLXRWdmpiczlJQUE?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rakuten Securities: up to 1.63 million customer records leaked via KARTE",
+      "summary": "Rakuten Securities said on 10 December 2026 that customer information it had shared with KARTE, the marketing platform run by PLAID, was taken in the intrusion PLAID reported to it on 13 November; PLAID told it the extent on 25 November. The broker said up to about 1.568 million records held age or age band, gender, birth year and month and the date contact details were last changed, and up to about 64,000 held hashed branch and customer codes, according to Kabutan and MediaDogs. It said names, contact details, login IDs, passwords and trading information were not included, that it has found no unauthorised account access or trades, and that it has revoked the credentials used to link to KARTE and is contacting the customers concerned. This is separate from the test-server breach the company disclosed in November."
+    },
+    "fr": {
+      "title": "Rakuten Securities : jusqu'à 1,63 million de fiches clients fuitées via KARTE",
+      "summary": "Rakuten Securities a annoncé le 10 décembre 2026 que des informations clients qu'elle partageait avec KARTE, la plateforme marketing de PLAID, ont été dérobées lors de l'intrusion que PLAID lui a signalée le 13 novembre ; PLAID lui en a communiqué l'ampleur le 25 novembre. Selon Kabutan et MediaDogs, le courtier indique que jusqu'à environ 1,568 million d'enregistrements contenaient l'âge ou la tranche d'âge, le sexe, l'année et le mois de naissance et la date de dernière modification des coordonnées, et jusqu'à environ 64 000 des codes d'agence et de client hachés. Il précise que ni noms, ni coordonnées, ni identifiants, ni mots de passe, ni données de transaction n'en font partie, qu'aucun accès frauduleux aux comptes ni opération illicite n'a été constaté, et qu'il a révoqué les identifiants servant à la liaison avec KARTE et prévient les clients concernés. Cet incident est distinct de la fuite depuis un serveur de test révélée en novembre."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:46.665Z",
+  "createdAt": "2026-12-11T05:52:46.665Z",
+  "updatedAt": "2026-12-11T05:52:46.665Z"
+}

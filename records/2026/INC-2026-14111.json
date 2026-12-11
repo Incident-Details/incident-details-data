@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14111",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:pacificcapital",
+    "hash": "0a0eb04432b7450556ea5880fc29ffdeefe01a362718ae421b739a13197d6545"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Pacific Capital"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49771",
+      "name": "Pacific Capital"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Pacific Capital"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pacific Capital ransomware attack (Qilin, 2026)",
+      "summary": "Pacific Capital was named on the Qilin data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Pacific Capital (Qilin, 2026)",
+      "summary": "Pacific Capital a été désigné sur le site de fuite (extorsion) du groupe Qilin le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:18.682Z",
+  "updatedAt": "2026-12-11T05:53:18.682Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14125",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:estiahealth",
+    "hash": "82d1d081a3ed47d75b7dead740f9df5ae6ce789093f2e4db8d73158ef73f3068"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "Estia Health Pty Ltd"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49784",
+      "name": "Estia Health Pty Ltd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|Estia Health Pty Ltd"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Estia Health Pty Ltd ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "Estia Health Pty Ltd was named on the 2027 Dataleaks data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Estia Health Pty Ltd (2027 Dataleaks, 2026)",
+      "summary": "Estia Health Pty Ltd a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:19.935Z",
+  "updatedAt": "2026-12-11T05:53:19.935Z"
+}

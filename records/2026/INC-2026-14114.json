@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14114",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:goldenstepsaba",
+    "hash": "3caaf6773ec7e6c634ebc91833f683a7a0143a53f7c7e6f382f3798b377cd566"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "Golden Steps ABA"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49774",
+      "name": "Golden Steps ABA"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|Golden Steps ABA"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Golden Steps ABA ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "Golden Steps ABA was named on the 2027 Dataleaks data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Golden Steps ABA (2027 Dataleaks, 2026)",
+      "summary": "Golden Steps ABA a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:18.941Z",
+  "updatedAt": "2026-12-11T05:53:18.941Z"
+}

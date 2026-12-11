@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14141",
+  "state": "published",
+  "source": {
+    "key": "rl:everest:kenyaairways",
+    "hash": "d3da7d4d3401207032d7f971a9ef5748c4d0e35fb79e1522a3b1497f1b8c2383"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "everest"
+  ],
+  "victim": {
+    "name": "Kenya Airways"
+  },
+  "actorNames": [
+    "Everest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-40599",
+      "name": "Kenya Airways"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00200",
+      "name": "Everest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "everest|Kenya Airways"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/everest"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kenya Airways ransomware attack (Everest, 2026)",
+      "summary": "Kenya Airways was named on the Everest data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Kenya Airways (Everest, 2026)",
+      "summary": "Kenya Airways a été désigné sur le site de fuite (extorsion) du groupe Everest le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:21.262Z",
+  "updatedAt": "2026-12-11T05:53:21.262Z"
+}

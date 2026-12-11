@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14112",
+  "state": "published",
+  "source": {
+    "key": "rl:aurora:globalaviationtrainingservicesats",
+    "hash": "a824c95cdf09109e6c2c6c486d089534e664f06bc4dcd0453235c3c7bc6ad5fd"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "aurora"
+  ],
+  "victim": {
+    "name": "Global Aviation Training Services (ATS) Limited"
+  },
+  "actorNames": [
+    "Aurora"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49772",
+      "name": "Global Aviation Training Services (ATS) Limited"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00254",
+      "name": "Aurora",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "aurora|Global Aviation Training Services (ATS) Limited"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/aurora"
+  ],
+  "texts": {
+    "en": {
+      "title": "Global Aviation Training Services (ATS) Limited ransomware attack (Aurora, 2026)",
+      "summary": "Global Aviation Training Services (ATS) Limited was named on the Aurora data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Global Aviation Training Services (ATS) Limited (Aurora, 2026)",
+      "summary": "Global Aviation Training Services (ATS) Limited a été désigné sur le site de fuite (extorsion) du groupe Aurora le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:18.766Z",
+  "updatedAt": "2026-12-11T05:53:18.766Z"
+}

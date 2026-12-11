@@ -1,0 +1,47 @@
+{
+  "id": "INC-2026-14084",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-tusgsal",
+    "hash": "b2f156a954c0686a16e902c9b83003f373395f07c7db437f08200d36b2cafe18"
+  },
+  "disclosedOn": "2026-12-09",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "victim": {
+    "name": "TUSGSAL"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49745",
+      "name": "TUSGSAL"
+    }
+  ],
+  "references": [
+    "https://www.escudodigital.com/ciberseguridad/el-sem-acota-a-la-matriz-de-direxis-el-ciberataque-en-las-ambulancias-catalanas-y-descarta-danos-en-el-servicio.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "TUSGSAL: cyberattack hits operator of Catalan ambulance lot",
+      "summary": "A cyberattack during the early-December holiday weekend hit the infrastructure of TUSGSAL, the transport company that owns the DIREXIS group, forcing contingency procedures in one of the ten zones of Catalonia's medical transport service, the lot run by DIREXIS Salud and Grup La Pau for Barcelonès Nord, Maresme and Vallès, Escudo Digital reported on 9 December 2026. The Generalitat and the medical emergency service SEM said the intrusion was confined to that operator, that SEM's central network, patient care and data security were not compromised, that urgent and scheduled transport continued using the company's own backups and alternative channels, and that they had no evidence so far of patient or staff data being taken; they denied earlier reports that another operator, Sanir, had been hit. The Catalan Cybersecurity Agency is overseeing the case; no attacker or ransom demand has been named."
+    },
+    "fr": {
+      "title": "TUSGSAL : cyberattaque contre l'exploitant d'un lot d'ambulances catalan",
+      "summary": "Une cyberattaque survenue lors du pont de début décembre a touché l'infrastructure de TUSGSAL, entreprise de transport maison mère du groupe DIREXIS, obligeant à déclencher des procédures de secours dans l'une des dix zones du transport sanitaire de Catalogne, le lot exploité par DIREXIS Salud et Grup La Pau pour le Barcelonès Nord, le Maresme et le Vallès, a rapporté Escudo Digital le 9 décembre 2026. La Generalitat et le service d'urgences médicales SEM indiquent que l'intrusion s'est limitée à cet opérateur, que le réseau central du SEM, la prise en charge des patients et la sécurité des données n'ont pas été compromis, que les transports urgents et programmés ont continué grâce aux sauvegardes et canaux de secours de l'entreprise, et qu'aucune fuite de données de patients ou de salariés n'est établie à ce stade ; elles ont démenti des informations visant un autre opérateur, Sanir. L'Agence de cybersécurité de Catalogne supervise le dossier ; aucun attaquant ni demande de rançon n'a été mentionné."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:45.719Z",
+  "createdAt": "2026-12-11T05:52:45.719Z",
+  "updatedAt": "2026-12-11T05:52:45.719Z"
+}

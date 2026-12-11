@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14095",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:bodum",
+    "hash": "181282f3496c8d308199bb37bfde070d3afa23b7ff93da32898f8a66820f941e"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "BODUM"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49755",
+      "name": "BODUM"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|BODUM"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "BODUM ransomware attack (TheGentlemen, 2026)",
+      "summary": "BODUM was named on the TheGentlemen data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre BODUM (TheGentlemen, 2026)",
+      "summary": "BODUM a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:17.310Z",
+  "updatedAt": "2026-12-11T05:53:17.310Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14158",
+  "state": "published",
+  "source": {
+    "key": "rl:inception:labcorpholdings",
+    "hash": "52195056b38fbd6d153c52ad075d765ffad09d00f8cdde94104eea602280ef3f"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "inception"
+  ],
+  "victim": {
+    "name": "Labcorp Holdings Inc"
+  },
+  "actorNames": [
+    "Inception"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49815",
+      "name": "Labcorp Holdings Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01471",
+      "name": "Inception",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inception|Labcorp Holdings Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inception"
+  ],
+  "texts": {
+    "en": {
+      "title": "Labcorp Holdings Inc ransomware attack (Inception, 2026)",
+      "summary": "Labcorp Holdings Inc was named on the Inception data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Labcorp Holdings Inc (Inception, 2026)",
+      "summary": "Labcorp Holdings Inc a été désigné sur le site de fuite (extorsion) du groupe Inception le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:22.627Z",
+  "updatedAt": "2026-12-11T05:53:22.627Z"
+}

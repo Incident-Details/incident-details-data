@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14075",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-universidad-nacional-de-cordoba",
+    "hash": "9b1176144dada3a2d2675b6a1481778cdc05ce9b30c734e8cdd5a6ea14c084ab"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "AR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Universidad Nacional de Córdoba"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49730",
+      "name": "Universidad Nacional de Córdoba"
+    }
+  ],
+  "references": [
+    "https://www.perfil.com/cordoba/estudiante-de-la-utn-es-investigado-por-un-hackeo-masivo-de-correos-electronicos-de-la-unc-aIvXn1Y2SXDp",
+    "https://www.c5n.com/sociedad/dictaron-prision-preventiva-el-hacker-la-unc-mas-del-90-sus-victimas-son-mujeres-n256561",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY08xaXdwTldjOERTOFJhNkNUdHlKTEFzblFIaURGQmlOM0UwY3RZWkc4TUZCUmZYM2FuTTMyWTFaTEdPYVFNeDRjT0VGNDNrb1lqSnpTN2Q1YlZiRnA2bXdYOUFhcnJtV0IzeG1ib2hJbEZsUEhEWUMzR3VqS0NCN3JsYzNhbXpOb3VTcmF1d0lBS3A4VE9TVFkwRGVPUGVhYXFnVjIyN3hkWjZiM2E0UE42V2dJX243el9aRzdJa0s2cnc?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRnNvTDlPOTFIOXNTd1hHaWhaR1B2cWhyTVY0MDJKOGkwdG94aExmU0Vpd0lWNVJCdUxiZmxHUkJLRmJiTTVWREI1ZFhsUXNJcFdGRlRxRlIxSU0yVDlqNjZheVlFYW9uT1htU0U5RjREYVV6cHJpT1JiVVlIQlgzZUNvOWVsdkVlcThZcU5McEpaTW5ZbnhzT2hrTHhybjg5VFNjcjZic3FYaGhpdnlxU19LQ2E?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oWnVYZUNwM200Y1BYd1BjMTB6UFBWZlZxUlBFalc3YXRMX3JyZkttY3A3MUw3U3NJS1FuSWNwNDFEZlM5OHJXU0Vjd2Jnd19JMUctbXg5RlNrRXd2bVRJdE8yMHhqS0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONlpFSDNJbjlrS3k5OHc0WHR1MnkwaTlmQzM2dEtzWS1EN1JnMy1ZS1ItVkp2UHdmdVpfMkFDV2NHd3ZCVzJoX0cyUG10enlvcXRsTVkzVnhuaHpMZVBTSW83Q3BWSEswVUcwUXZ0dDhHalEwRV9rem51dzcybmxib3dBTDlJcDNtXzEtRTdSZEpuenk4RHp1M1BwNy1XZFphb1laRmxEejhRTkZVX2U5S3VrdjZBTGVsdWVBcUhDQXlCSEI0OWlrOA?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Universidad Nacional de Córdoba: about 1,500 student email accounts broken into",
+      "summary": "Perfil Córdoba reported on 7 December 2026 that Córdoba's specialised cybercrime prosecutors are investigating intrusions into accounts on the institutional email domain of the Universidad Nacional de Córdoba (UNC), after a complaint filed by the university's authorities once a student noticed someone had entered her mailbox. According to the prosecutor's office, cited by C5N on 9 December, about 1,500 accounts were accessed and more than 12,700 others targeted without success, in over 100,000 attempts; more than 90% of the victims are women, and from the accounts the intruder could reach mail, personal files and cloud storage; Perfil reported that images were allegedly downloaded. A 22-year-old student of another university has been charged and held in pre-trial detention; he has not been convicted. The UNC says its central systems and databases were not breached, and it forced password changes on the affected accounts."
+    },
+    "fr": {
+      "title": "Universidad Nacional de Córdoba : environ 1 500 messageries d'étudiants forcées",
+      "summary": "Perfil Córdoba a rapporté le 7 décembre 2026 que le parquet spécialisé en cybercriminalité de Córdoba enquête sur des intrusions dans des comptes du domaine de messagerie institutionnelle de l'Universidad Nacional de Córdoba (UNC), à la suite d'une plainte des autorités de l'université après qu'une étudiante a remarqué qu'on était entré dans sa boîte. Selon le parquet, cité par C5N le 9 décembre, environ 1 500 comptes ont été consultés et plus de 12 700 autres visés sans succès, en plus de 100 000 tentatives ; plus de 90 % des victimes sont des femmes, et depuis ces comptes l'intrus pouvait atteindre courriels, fichiers personnels et stockage en ligne ; selon Perfil, des images auraient été téléchargées. Un étudiant de 22 ans d'une autre université a été mis en examen et placé en détention provisoire ; il n'a pas été condamné. L'UNC indique que ses systèmes centraux et ses bases de données n'ont pas été compromis et a imposé un changement de mot de passe aux comptes touchés."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:44.337Z",
+  "createdAt": "2026-12-11T05:52:44.338Z",
+  "updatedAt": "2026-12-11T05:52:44.338Z"
+}

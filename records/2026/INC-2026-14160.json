@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14160",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:trucordia",
+    "hash": "6021a5d5f260e9bffbb0557e08f2bfb41f563e1fde38583d988b5e91bfe95196"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "Trucordia"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49817",
+      "name": "Trucordia"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|Trucordia"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "Trucordia ransomware attack (Inc Ransom, 2026)",
+      "summary": "Trucordia was named on the Inc Ransom data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Trucordia (Inc Ransom, 2026)",
+      "summary": "Trucordia a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:22.790Z",
+  "updatedAt": "2026-12-11T05:53:22.790Z"
+}

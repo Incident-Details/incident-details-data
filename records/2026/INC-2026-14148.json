@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14148",
+  "state": "published",
+  "source": {
+    "key": "rl:pear:pentiukcouvreurkobiljakpc",
+    "hash": "fd450e39ef06aab205513f121b41d5b9ed6f9760eafe38fdf08a472f2e45fc10"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "pear"
+  ],
+  "victim": {
+    "name": "Pentiuk, Couvreur & Kobiljak P.C"
+  },
+  "actorNames": [
+    "PEAR"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49806",
+      "name": "Pentiuk, Couvreur & Kobiljak P.C"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00252",
+      "name": "PEAR",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "pear|Pentiuk, Couvreur & Kobiljak P.C."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/pear"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pentiuk, Couvreur & Kobiljak P.C ransomware attack (PEAR, 2026)",
+      "summary": "Pentiuk, Couvreur & Kobiljak P.C was named on the PEAR data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Pentiuk, Couvreur & Kobiljak P.C (PEAR, 2026)",
+      "summary": "Pentiuk, Couvreur & Kobiljak P.C a été désigné sur le site de fuite (extorsion) du groupe PEAR le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:21.835Z",
+  "updatedAt": "2026-12-11T05:53:21.835Z"
+}

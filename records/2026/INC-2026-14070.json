@@ -1,0 +1,72 @@
+{
+  "id": "INC-2026-14070",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-27-nissan-securities",
+    "hash": "7c9a221cfafae7816b95e374d3414c9acd1767e56b224d7a3b150744c6a4ef5e"
+  },
+  "eventKey": "comtrade-2026-11",
+  "disclosedOn": "2026-11-27",
+  "occurredOn": "2026-11-26",
+  "confirmedOn": "2026-11-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 172,
+    "peopleAffected": 93
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Nissan Securities"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49724",
+      "name": "Nissan Securities"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/comtrade",
+      "name": "COMTRADE"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49725",
+      "name": "Trade Vision"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261209593628.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nissan Securities: clients' orders leaked via contractor's trading system",
+      "summary": "Nissan Securities Group told the Tokyo Stock Exchange on 9 December 2026, in a second report on an incident its subsidiary Nissan Securities first disclosed on 27 November, that unauthorised access to a system run by an outside contractor had leaked some order information of commodity-derivatives clients, 172 records for 93 customers, from its face-to-face and online trading services. The second report adds that on 26 November an intruder exploiting a flaw in the login process of the home-trading part of the COMTRADE system may also have obtained the login IDs and passwords of up to two smartphone-app users. The contractor, Trade Vision, has fixed the flaw; the smartphone app remains suspended with no restart date, and affected clients are being contacted individually."
+    },
+    "fr": {
+      "title": "Nissan Securities : ordres de clients divulgués via le système d'un prestataire",
+      "summary": "Nissan Securities Group a indiqué à la Bourse de Tokyo le 9 décembre 2026, dans un deuxième point sur un incident que sa filiale Nissan Securities avait révélé le 27 novembre, qu'un accès non autorisé à un système exploité par un prestataire externe avait entraîné la fuite d'une partie des informations d'ordres de clients en dérivés sur matières premières, soit 172 enregistrements concernant 93 clients, issus de ses services de courtage en agence et en ligne. Ce deuxième point ajoute que le 26 novembre, un intrus exploitant une faille du processus de connexion du module de courtage à domicile du système COMTRADE a aussi pu obtenir les identifiants et mots de passe de deux utilisateurs au plus de l'application mobile. Le prestataire, Trade Vision, a corrigé la faille ; l'application reste suspendue sans date de reprise et les clients concernés sont contactés individuellement."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:43.720Z",
+  "createdAt": "2026-12-11T05:52:43.721Z",
+  "updatedAt": "2026-12-11T05:52:43.721Z"
+}

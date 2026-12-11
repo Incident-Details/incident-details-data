@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14140",
+  "state": "published",
+  "source": {
+    "key": "rl:eclipse:ningbobowayalloymaterial",
+    "hash": "a8066382663ef6d3dff3a22a5eab19f5e045c9a6342f007a7354d8d4cf65e705"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "eclipse"
+  ],
+  "victim": {
+    "name": "Ningbo Boway Alloy Material"
+  },
+  "actorNames": [
+    "Eclipse"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49799",
+      "name": "Ningbo Boway Alloy Material"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01444",
+      "name": "Eclipse",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "eclipse|Ningbo Boway Alloy Material"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/eclipse"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ningbo Boway Alloy Material ransomware attack (Eclipse, 2026)",
+      "summary": "Ningbo Boway Alloy Material was named on the Eclipse data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Ningbo Boway Alloy Material (Eclipse, 2026)",
+      "summary": "Ningbo Boway Alloy Material a été désigné sur le site de fuite (extorsion) du groupe Eclipse le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:21.180Z",
+  "updatedAt": "2026-12-11T05:53:21.180Z"
+}

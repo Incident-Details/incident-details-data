@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14091",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-maryland-department-of-labor",
+    "hash": "ecd688f9366d112abd664520a8faa0f89e10ebd8132254c7ea744d4354867e71"
+  },
+  "eventKey": "us-state-unemployment-systems-2026-12",
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "unemployment-insurance"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Maryland Department of Labor"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49752",
+      "name": "Maryland Department of Labor"
+    }
+  ],
+  "references": [
+    "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+    "https://breachnews.com/cyber-attacks/unemployment-systems-ai-cyberattacks-17-states/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Maryland takes its BEACON unemployment system offline after cyber incident",
+      "summary": "The Maryland Department of Labor said on its website that its BEACON unemployment insurance system was temporarily offline in response to a cybersecurity incident, to protect user data, and a spokesperson said the department is investigating. Governor Wes Moore wrote on 10 December 2026 that several states, Maryland among them, were managing outages. CBS News and the Associated Press reported, citing an unnamed government official, that suspected AI-assisted attacks had hit the unemployment systems of at least 17 states since 4 December, with spikes in claims filed in the names of dead people and unusual changes to claimants' email and bank details; the US Labor Department said a criminal investigation is open. Maryland has not said whether any data was taken or how many claimants are affected, and no attacker has been named."
+    },
+    "fr": {
+      "title": "Le Maryland met hors ligne son système d'assurance chômage BEACON",
+      "summary": "Le Maryland Department of Labor a indiqué sur son site que son système d'assurance chômage BEACON était temporairement hors ligne en réponse à un incident de cybersécurité, pour protéger les données des usagers, et une porte-parole a précisé que le département enquêtait. Le gouverneur Wes Moore a écrit le 10 décembre 2026 que plusieurs États, dont le Maryland, géraient des pannes. CBS News et l'Associated Press ont rapporté, citant un responsable gouvernemental anonyme, que des attaques soupçonnées d'être assistées par IA avaient visé les systèmes d'assurance chômage d'au moins 17 États depuis le 4 décembre, avec des pics de demandes au nom de personnes décédées et des modifications inhabituelles d'adresses e-mail et de coordonnées bancaires ; le département fédéral du Travail a indiqué qu'une enquête pénale était ouverte. Le Maryland n'a dit ni si des données avaient été dérobées ni combien de demandeurs étaient touchés, et aucun attaquant n'a été nommé."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:46.352Z",
+  "createdAt": "2026-12-11T05:52:46.353Z",
+  "updatedAt": "2026-12-11T05:52:46.353Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14102",
+  "state": "published",
+  "source": {
+    "key": "rl:wallstreet:worldclassindustries",
+    "hash": "f922c39412998aa065eb56458a0cc5d47b33538413eb8afb20719fcff364a695"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wallstreet"
+  ],
+  "victim": {
+    "name": "World Class Industries"
+  },
+  "actorNames": [
+    "WallStreet"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49762",
+      "name": "World Class Industries"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00269",
+      "name": "WallStreet",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wallstreet|World Class Industries"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wallstreet"
+  ],
+  "texts": {
+    "en": {
+      "title": "World Class Industries ransomware attack (WallStreet, 2026)",
+      "summary": "World Class Industries was named on the WallStreet data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre World Class Industries (WallStreet, 2026)",
+      "summary": "World Class Industries a été désigné sur le site de fuite (extorsion) du groupe WallStreet le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:17.912Z",
+  "updatedAt": "2026-12-11T05:53:17.912Z"
+}

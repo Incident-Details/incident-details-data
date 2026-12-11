@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14137",
+  "state": "published",
+  "source": {
+    "key": "rl:metaencryptor:gnsoft",
+    "hash": "b9df99810d87ef8abaf6f87ae0b5e8f8c5f09177a6600d91fe9eef4b46b98a2d"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "metaencryptor"
+  ],
+  "victim": {
+    "name": "Gnsoft Co., Ltd"
+  },
+  "actorNames": [
+    "Metaencryptor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49796",
+      "name": "Gnsoft Co., Ltd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00210",
+      "name": "Metaencryptor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "metaencryptor|Gnsoft Co., Ltd."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/metaencryptor"
+  ],
+  "texts": {
+    "en": {
+      "title": "Gnsoft Co., Ltd ransomware attack (Metaencryptor, 2026)",
+      "summary": "Gnsoft Co., Ltd was named on the Metaencryptor data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Gnsoft Co., Ltd (Metaencryptor, 2026)",
+      "summary": "Gnsoft Co., Ltd a été désigné sur le site de fuite (extorsion) du groupe Metaencryptor le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:20.935Z",
+  "updatedAt": "2026-12-11T05:53:20.935Z"
+}

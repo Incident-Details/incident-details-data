@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-14086",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-woongjin-preedlife",
+    "hash": "9324bcfc1e9d380318915190f1efe05d48929d38325eee369d629c179a3fc215"
+  },
+  "disclosedOn": "2026-12-09",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "Woongjin Preedlife"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49747",
+      "name": "Woongjin Preedlife"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=147890",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210113"
+  ],
+  "texts": {
+    "en": {
+      "title": "Woongjin Preedlife: intrusion detected, customer data may have leaked",
+      "summary": "Woongjin Preedlife, a South Korean funeral-services (sangjo) company of the Woongjin group, said in a notice on its website on 9 December 2026 that on 7 December it found signs of abnormal outside access to its information systems, as reported by Boannews and Daily Secu. It says it took security measures at once, restored its systems using its disaster-recovery setup, notified all customers that their personal data may have leaked and reported to the Personal Information Protection Commission and KISA; whether data was actually taken, how many people are affected, the attack method and the time of first entry have not been disclosed. Daily Secu notes that it follows a breach at another group company, Woongjin Thinkbig, with no link established."
+    },
+    "fr": {
+      "title": "Woongjin Preedlife : intrusion détectée, fuite possible de données clients",
+      "summary": "Woongjin Preedlife, entreprise sud-coréenne de services funéraires (sangjo) du groupe Woongjin, a indiqué dans un avis publié sur son site le 9 décembre 2026 avoir relevé le 7 décembre des signes d'accès extérieur anormal à ses systèmes d'information, selon Boannews et Daily Secu. Elle dit avoir pris aussitôt des mesures de sécurité, restauré ses systèmes grâce à son dispositif de reprise après sinistre, prévenu l'ensemble de ses clients d'une possible fuite de leurs données personnelles et alerté la Personal Information Protection Commission et la KISA ; ni la réalité d'une fuite, ni le nombre de personnes touchées, ni la méthode d'attaque, ni la date de la première intrusion n'ont été communiqués. Daily Secu relève que l'incident suit celui d'une autre société du groupe, Woongjin Thinkbig, sans lien établi."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:45.873Z",
+  "createdAt": "2026-12-11T05:52:45.873Z",
+  "updatedAt": "2026-12-11T05:52:45.873Z"
+}

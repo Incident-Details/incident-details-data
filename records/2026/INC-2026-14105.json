@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14105",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:sinophytomed",
+    "hash": "5ff7abd559cb355c98a358216a0b480bc00531cdb28f9ff4813b2ecb42c57652"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "SinoPhytoMed"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49765",
+      "name": "SinoPhytoMed"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|SinoPhytoMed"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "SinoPhytoMed ransomware attack (TheGentlemen, 2026)",
+      "summary": "SinoPhytoMed was named on the TheGentlemen data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre SinoPhytoMed (TheGentlemen, 2026)",
+      "summary": "SinoPhytoMed a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:18.168Z",
+  "updatedAt": "2026-12-11T05:53:18.168Z"
+}

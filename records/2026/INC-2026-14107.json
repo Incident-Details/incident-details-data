@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14107",
+  "state": "published",
+  "source": {
+    "key": "rl:orova:binhduonglottery",
+    "hash": "c54e470e4d4cfe3dbeb8a3a8d668cdd212ee7eb8236ad1b58b5c1f6f6ff26f3f"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "orova"
+  ],
+  "victim": {
+    "name": "Binh Duong Lottery"
+  },
+  "actorNames": [
+    "Orova"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49767",
+      "name": "Binh Duong Lottery"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01434",
+      "name": "Orova",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "orova|Binh Duong Lottery"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/orova"
+  ],
+  "texts": {
+    "en": {
+      "title": "Binh Duong Lottery ransomware attack (Orova, 2026)",
+      "summary": "Binh Duong Lottery was named on the Orova data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Binh Duong Lottery (Orova, 2026)",
+      "summary": "Binh Duong Lottery a été désigné sur le site de fuite (extorsion) du groupe Orova le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:18.339Z",
+  "updatedAt": "2026-12-11T05:53:18.339Z"
+}

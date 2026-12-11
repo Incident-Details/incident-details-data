@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-14092",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-mediamarkt-turkiye",
+    "hash": "38de388ae01d33b4af713de3a3ab71ab033bc8817ed8bd24eba9ec5f10842b25"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-10-15",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "TR"
+  ],
+  "figures": {
+    "peopleAffected": 86394
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "MediaMarkt Türkiye"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49753",
+      "name": "MediaMarkt Türkiye"
+    }
+  ],
+  "references": [
+    "https://www.webtekno.com/mediamarkt-turkiye-veri-ihlali-kvkk-aciklamasi-h230374.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "MediaMarkt Türkiye: 86,394 customers' order data exposed at supplier",
+      "summary": "Turkey's data protection authority KVKK published a breach notification filed by MediaMarkt Türkiye, reported by Webtekno on 10 December 2026: between 15 and 22 October 2026 attackers gained unauthorised access to the cloud environment of an unnamed sub-processor that handles product reviews for its online and in-store purchases, and the breach was detected on 29 November. The notice puts the number of people affected at 86,394 on current findings, customers and prospective customers with orders from September to 22 October 2026, and possibly the corporate email addresses of a small number of employees. The data include names, email addresses, order numbers, delivery province, order amount, currency and time, partial IP addresses and language and country settings; technical reviews are continuing."
+    },
+    "fr": {
+      "title": "MediaMarkt Türkiye : données de commande de 86 394 clients exposées chez un prestataire",
+      "summary": "L'autorité turque de protection des données, la KVKK, a publié une notification de violation déposée par MediaMarkt Türkiye, rapportée par Webtekno le 10 décembre 2026 : entre le 15 et le 22 octobre 2026, des attaquants ont accédé sans autorisation à l'environnement cloud d'un sous-traitant non nommé chargé des avis produits sur ses achats en ligne et en magasin, et la violation a été détectée le 29 novembre. La notification fait état de 86 394 personnes touchées selon les constatations actuelles, clients et clients potentiels ayant passé commande de septembre au 22 octobre 2026, et peut-être les adresses e-mail professionnelles d'un petit nombre de salariés. Les données comprennent noms, adresses e-mail, numéros de commande, province de livraison, montant, devise et heure de la commande, adresses IP partielles et préférences de langue et de pays ; les analyses techniques se poursuivent."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:46.434Z",
+  "createdAt": "2026-12-11T05:52:46.434Z",
+  "updatedAt": "2026-12-11T05:52:46.434Z"
+}

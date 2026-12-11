@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14083",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-texas-workforce-commission",
+    "hash": "c46e2a7466b138735070cfc1f90dec6650edbe58ff91686815b28468a2be17e9"
+  },
+  "eventKey": "us-state-unemployment-systems-2026-12",
+  "disclosedOn": "2026-12-09",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "unemployment-insurance"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Texas Workforce Commission"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49744",
+      "name": "Texas Workforce Commission"
+    }
+  ],
+  "references": [
+    "https://breachnews.com/cyber-attacks/unemployment-systems-ai-cyberattacks-17-states/",
+    "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Texas Workforce Commission confirms cyber incident behind portal outage",
+      "summary": "The Texas Workforce Commission said in a statement given to BleepingComputer on 9 December 2026 and reported by Breach News, that it was responding to a cyber incident with the Texas Cyber Command, the Governor's Office and the Department of Information Resources. Its online systems for unemployment benefits, unemployment tax and WorkInTexas had been offline since the previous week under an emergency maintenance notice; the agency said benefit payments to eligible claimants continue and directed claimants to its phone lines. Before the outage, users reported overnight takeovers of their accounts with changed email, bank and authentication settings; the agency has not said whether these are linked, whether data was taken or how many people are affected. Texas is among at least 17 states whose unemployment systems were hit, according to an official cited by the Associated Press."
+    },
+    "fr": {
+      "title": "La Texas Workforce Commission confirme un incident cyber",
+      "summary": "La Texas Workforce Commission a déclaré le 9 décembre 2026, dans une déclaration à BleepingComputer rapportée par Breach News, qu'elle répondait à un incident cyber avec le Texas Cyber Command, le cabinet du gouverneur et le Department of Information Resources. Ses services en ligne d'allocations chômage, de cotisations chômage et WorkInTexas étaient hors ligne depuis la semaine précédente sous un avis de maintenance d'urgence ; l'agence affirme que les versements aux demandeurs éligibles continuent et renvoie vers ses lignes téléphoniques. Avant la panne, des usagers avaient signalé la prise de contrôle nocturne de leurs comptes, avec modification de l'e-mail, des coordonnées bancaires et de l'authentification ; l'agence n'a dit ni si ces faits étaient liés, ni si des données avaient été dérobées, ni combien de personnes étaient touchées. Le Texas fait partie d'au moins 17 États dont les systèmes d'assurance chômage ont été visés, selon un responsable cité par l'Associated Press."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:45.644Z",
+  "createdAt": "2026-12-11T05:52:45.645Z",
+  "updatedAt": "2026-12-11T05:52:45.645Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-14090",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-lighthouse",
+    "hash": "52bfa52fc1c192c13ce9adb4c577b84b5790125d6191dc7f59fc3c2343825e5c"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "BE",
+    "NL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "downstreamOrgs": 750
+  },
+  "victim": {
+    "name": "Lighthouse"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49751",
+      "name": "Lighthouse"
+    }
+  ],
+  "references": [
+    "https://vrtnws.be/p.vLllbjRkN",
+    "https://www.vrt.be/vrtnws/p.vLllbjRkN"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lighthouse: hotel booking data stolen in hack of software supplier",
+      "summary": "Lighthouse, a Ghent company that supplies software to hotels, was hacked and reservation and personal data of hotel guests were stolen, co-founder Matthias Geeroms told De Tijd, as reported by VRT NWS on 10 December 2026; he said bank and card details were not taken and that about 750 to 1,000 hotels in Belgium and the Netherlands are affected. The company says the vulnerability has been closed, has advised hotels to inform their guests, and warned that software changes may temporarily slow check-in and check-out; Geeroms suspects professional attackers, but none has been identified. The Centre for Cybersecurity Belgium issued a Safeonweb warning that guests may receive convincing fake messages, by email or WhatsApp, asking them to confirm bookings."
+    },
+    "fr": {
+      "title": "Lighthouse : données de réservation d'hôtels volées chez un éditeur de logiciels",
+      "summary": "Lighthouse, entreprise gantoise qui fournit des logiciels aux hôtels, a été piratée et des données de réservation et personnelles de clients d'hôtels ont été volées, a déclaré son cofondateur Matthias Geeroms au quotidien De Tijd, selon VRT NWS le 10 décembre 2026 ; il précise que les données bancaires et de cartes n'ont pas été prises et qu'environ 750 à 1 000 hôtels de Belgique et des Pays-Bas sont touchés. L'entreprise indique que la faille a été corrigée, a conseillé aux hôtels d'informer leurs clients et prévient que des modifications du logiciel peuvent ralentir temporairement les arrivées et départs ; M. Geeroms soupçonne des attaquants professionnels, mais aucun n'a été identifié. Le Centre pour la cybersécurité Belgique a diffusé via Safeonweb une alerte : les clients peuvent recevoir, par e-mail ou WhatsApp, de faux messages crédibles leur demandant de confirmer leur réservation."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:46.265Z",
+  "createdAt": "2026-12-11T05:52:46.266Z",
+  "updatedAt": "2026-12-11T05:52:46.266Z"
+}

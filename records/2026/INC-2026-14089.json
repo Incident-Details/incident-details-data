@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14089",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-icahn-school-of-medicine-at-mount-sinai",
+    "hash": "ae685223d505043ffdf83af2ced33d758dc2d2c5a7e57231d3078897ac1810b2"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Icahn School of Medicine at Mount Sinai"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49750",
+      "name": "Icahn School of Medicine at Mount Sinai"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/redcap",
+      "name": "REDCap"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/icahn-school-of-medicine-redcap-outage-new-york/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Icahn School of Medicine takes REDCap research tool offline after intrusion",
+      "summary": "The Icahn School of Medicine at Mount Sinai in New York said in a privacy notice, reported by DysruptionHub on 10 December 2026, that it learned around 30 November that files may have been copied from one of its REDCap research data collection applications after unauthorised access. It said the files could include, depending on the person, names, Social Security numbers, demographic details, diagnosis or treatment information and health insurance details, and that its Epic health records and MyChart patient portal were not affected. The school took the application offline, brought in outside investigators, is notifying the people concerned and offering credit monitoring; it has not said how the intruder got in, how many people are affected or when the tool will return."
+    },
+    "fr": {
+      "title": "L'Icahn School of Medicine coupe son outil de recherche REDCap après une intrusion",
+      "summary": "L'Icahn School of Medicine at Mount Sinai, à New York, a indiqué dans un avis de confidentialité rapporté par DysruptionHub le 10 décembre 2026 avoir appris vers le 30 novembre que des fichiers avaient pu être copiés depuis l'une de ses applications REDCap de collecte de données de recherche, à la suite d'un accès non autorisé. Selon l'école, ces fichiers peuvent contenir, selon les personnes, noms, numéros de sécurité sociale, données démographiques, informations de diagnostic ou de traitement et données d'assurance santé ; son dossier médical Epic et le portail patients MyChart n'ont pas été touchés. L'école a mis l'application hors ligne, fait appel à des enquêteurs externes, prévient les personnes concernées et propose une surveillance de crédit ; elle n'a dit ni comment l'intrus est entré, ni combien de personnes sont touchées, ni quand l'outil reviendra."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:46.183Z",
+  "createdAt": "2026-12-11T05:52:46.183Z",
+  "updatedAt": "2026-12-11T05:52:46.183Z"
+}

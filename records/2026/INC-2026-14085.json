@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14085",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-universidad-nacional-de-colombia",
+    "hash": "dafe3dc591eb50398395fd14fea5831812c1e95a7c8a1038402981240deac57d"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "CO"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Universidad Nacional de Colombia"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49746",
+      "name": "Universidad Nacional de Colombia"
+    }
+  ],
+  "references": [
+    "https://www.noticiascaracol.com/colombia/universidad-nacional-sufre-ciberataque-de-gran-magnitud-en-sus-servicios-rg10",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYV9hMHVxaktUM0VKQmlIZ0lhZEpYYWxtRUpVOWF2UFN0SzZlYzNyTDdrT2o2azJWUWY1TS1oX1l6OFk5STZMRUJHaWRBbm13eW5SaXhxU0Y5NzVySVVtbzdnQVlud1lSMFk5YWZVR2U3cEVPUk1iMTg5TF9fSm1teXdVUWxtdlpKWjJBTzFWVnFWRUxuMXh2bFhlRVpiTnBXcGpYajdPTzBLOHgwQnlCaGdmRUpXdUtDSE9HSjNka0RWR0lBb1pF0gHHAUFVX3lxTFBhX2EwdXFqS1QzRUpCaUhnSWFkSlhhbG1FSlU5YXZQU3RLNmVjM3JMN2tPajZrMlZRZjVNLWhfWXo4WTlJNkxFQkdpZEFubXd5blJpeHFTRjk3NXJJVW1vN2dBWW53WVIwWTlhZlVHZTdwRU9STWIxODlMX19KbW15d1VRbG12WkpaMkFPMVZWcVZFTG4xeHZsWGVFWmJOcFdwalhqN09PMEs4eDBCeUJoZ2ZFSld1S0NIT0dKM2RrRFZHSUFvWkU?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE41cThNZjJ4SkNjbUdVeUVkMjk2OUVCVnU1Vlljczk3VGRnUmI5U19UYy1rY3dxcHYzSXBNWmd1WXI2aWZ1UzdVXzVoNUJZRlNPa0tSemxFTF90Mmoyb1dzNEoydlUyTjNmazJyVWZIbjg4bzIxWEpBZUZuVQ?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Universidad Nacional de Colombia: email cut off by attack on a provider",
+      "summary": "The Universidad Nacional de Colombia's national digital strategy office said on 9 December 2026 that a large-scale cyberattack, which began on the night of 8 December, had hit the external provider that runs the identity and authentication services used to log in to institutional email, affecting both its main and backup infrastructure, Noticias Caracol reported. Students, staff and faculty were left without access to their email; the university said overnight technical work had not restored the service and that it was meeting the provider to consider options such as direct access to Google services once security checks were done. The provider has not been named, and the university has not said whether any data was accessed or who was responsible."
+    },
+    "fr": {
+      "title": "Universidad Nacional de Colombia : messagerie coupée par l'attaque d'un prestataire",
+      "summary": "La direction nationale de la stratégie numérique de l'Universidad Nacional de Colombia a indiqué le 9 décembre 2026 qu'une cyberattaque de grande ampleur, commencée dans la nuit du 8 décembre, avait frappé le prestataire externe qui gère les services d'identité et d'authentification permettant d'accéder à la messagerie institutionnelle, touchant son infrastructure principale comme celle de secours, selon Noticias Caracol. Étudiants, personnels et enseignants se sont retrouvés sans accès à leur messagerie ; l'université a précisé que le travail technique mené pendant la nuit n'avait pas rétabli le service et qu'elle se réunissait avec le prestataire pour étudier des solutions, comme un accès direct aux services Google après vérification de la sécurité. Le prestataire n'a pas été nommé, et l'université n'a dit ni si des données avaient été consultées ni qui était responsable."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:45.795Z",
+  "createdAt": "2026-12-11T05:52:45.795Z",
+  "updatedAt": "2026-12-11T05:52:45.795Z"
+}

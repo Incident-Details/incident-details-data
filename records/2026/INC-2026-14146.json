@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14146",
+  "state": "published",
+  "source": {
+    "key": "rl:leaknet:797gbonanapkinafullbreakdownofdoterrahack",
+    "hash": "be50561920d0653db011d321933cc76487d642184ad5d393b0bffb34651775f2"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "leaknet"
+  ],
+  "victim": {
+    "name": "797 GB on a Napkin: A Full Breakdown of the doTERRA Hack"
+  },
+  "actorNames": [
+    "LeakNet"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49804",
+      "name": "797 GB on a Napkin: A Full Breakdown of the doTERRA Hack"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01363",
+      "name": "LeakNet",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "leaknet|797 GB on a Napkin: A Full Breakdown of the doTERRA Hack"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/leaknet"
+  ],
+  "texts": {
+    "en": {
+      "title": "797 GB on a Napkin: A Full Breakdown of the doTERRA Hack ransomware attack (LeakNet, 2026)",
+      "summary": "797 GB on a Napkin: A Full Breakdown of the doTERRA Hack was named on the LeakNet data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre 797 GB on a Napkin: A Full Breakdown of the doTERRA Hack (LeakNet, 2026)",
+      "summary": "797 GB on a Napkin: A Full Breakdown of the doTERRA Hack a été désigné sur le site de fuite (extorsion) du groupe LeakNet le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:21.680Z",
+  "updatedAt": "2026-12-11T05:53:21.680Z"
+}

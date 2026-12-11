@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14117",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:latrobecommunityhealthservice",
+    "hash": "846d7ee4258ed1f114e6c0ebe2596f16d394a198d1227e7c3228d6d417d0a958"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "Latrobe Community Health Service"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49776",
+      "name": "Latrobe Community Health Service"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|Latrobe Community Health Service"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Latrobe Community Health Service ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "Latrobe Community Health Service was named on the 2027 Dataleaks data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Latrobe Community Health Service (2027 Dataleaks, 2026)",
+      "summary": "Latrobe Community Health Service a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:19.195Z",
+  "updatedAt": "2026-12-11T05:53:19.195Z"
+}

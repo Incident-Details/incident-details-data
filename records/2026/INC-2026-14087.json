@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14087",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-czech-ministry-of-the-interior",
+    "hash": "904230eb7339d7aeac7e0cd6ace8bff986678a960f77da2bbb846a78a98e4b68"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "CZ"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Czech Ministry of the Interior"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49748",
+      "name": "Czech Ministry of the Interior"
+    }
+  ],
+  "references": [
+    "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-kvuli-odstavce-webu-vnitra-po-kyberutoku-si-v-patek-lide-nevyridi-prukazy-322689"
+  ],
+  "texts": {
+    "en": {
+      "title": "Czech Ministry of the Interior shuts systems after cyberattack",
+      "summary": "The Czech Ministry of the Interior said on the evening of 10 December 2026 that its websites were under an ongoing cyberattack and that it had preventively shut down information systems, mainly its administrative registers, Seznam Zprávy reported citing ČTK. On 11 December population-register matters, identity cards, travel documents and driving licences could not be processed, the Citizen Portal, the Public Administration Portal and eDoklady were unavailable according to the Digital and Information Agency, and the websites of the ministry, the police and the fire service were offline; the police and fire service said emergency lines were unaffected. A crisis team led by the minister is coordinating the restoration; the ministry has not said what kind of attack it was, whether any data was taken or who was behind it."
+    },
+    "fr": {
+      "title": "Le ministère tchèque de l'Intérieur coupe ses systèmes après une cyberattaque",
+      "summary": "Le ministère tchèque de l'Intérieur a indiqué le soir du 10 décembre 2026 que ses sites web subissaient une cyberattaque en cours et qu'il avait arrêté par précaution des systèmes d'information, principalement ses registres administratifs, a rapporté Seznam Zprávy en citant l'agence ČTK. Le 11 décembre, les démarches d'état civil, de cartes d'identité, de passeports et de permis de conduire ne pouvaient pas être traitées, le Portail du citoyen, le Portail de l'administration publique et eDoklady étaient indisponibles selon l'Agence numérique et de l'information, et les sites du ministère, de la police et des pompiers étaient hors ligne ; la police et les pompiers ont précisé que les numéros d'urgence fonctionnaient. Une cellule de crise dirigée par le ministre coordonne le rétablissement ; le ministère n'a précisé ni la nature de l'attaque, ni si des données ont été prises, ni qui en est l'auteur."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:45.946Z",
+  "createdAt": "2026-12-11T05:52:45.946Z",
+  "updatedAt": "2026-12-11T05:52:45.946Z"
+}

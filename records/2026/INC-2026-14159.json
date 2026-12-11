@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14159",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:nmcvbusiness",
+    "hash": "57049e192c9c900c43f382cc0b1a40789de2cfab634255a1abec5c753d0e0be3"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "NMCV Business"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49816",
+      "name": "NMCV Business"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|NMCV Business"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "NMCV Business ransomware attack (Inc Ransom, 2026)",
+      "summary": "NMCV Business was named on the Inc Ransom data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre NMCV Business (Inc Ransom, 2026)",
+      "summary": "NMCV Business a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:22.708Z",
+  "updatedAt": "2026-12-11T05:53:22.708Z"
+}

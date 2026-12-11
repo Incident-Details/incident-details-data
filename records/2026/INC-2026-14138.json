@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14138",
+  "state": "published",
+  "source": {
+    "key": "rl:aurora:patrickoconnorassociateslp",
+    "hash": "e9b06d9b9c23c3f4de3073215a2f9b93b92ea8d05adc5a74074d9cbdebee0d78"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "aurora"
+  ],
+  "victim": {
+    "name": "Patrick O'Connor & Associates, L.P"
+  },
+  "actorNames": [
+    "Aurora"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49797",
+      "name": "Patrick O'Connor & Associates, L.P"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00254",
+      "name": "Aurora",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "aurora|Patrick O'Connor & Associates, L.P."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/aurora"
+  ],
+  "texts": {
+    "en": {
+      "title": "Patrick O'Connor & Associates, L.P ransomware attack (Aurora, 2026)",
+      "summary": "Patrick O'Connor & Associates, L.P was named on the Aurora data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Patrick O'Connor & Associates, L.P (Aurora, 2026)",
+      "summary": "Patrick O'Connor & Associates, L.P a été désigné sur le site de fuite (extorsion) du groupe Aurora le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:21.017Z",
+  "updatedAt": "2026-12-11T05:53:21.017Z"
+}

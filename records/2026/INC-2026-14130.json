@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14130",
+  "state": "published",
+  "source": {
+    "key": "rl:ven0m:wuk",
+    "hash": "1352c08fb05a932c4d62b7215a26d85610eba16083a1e5dd81900a1affaf9530"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ven0m"
+  ],
+  "victim": {
+    "name": "wuk.ch"
+  },
+  "actorNames": [
+    "Ven0m"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49789",
+      "name": "wuk.ch"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01619",
+      "name": "Ven0m",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ven0m|wuk.ch"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ven0m"
+  ],
+  "texts": {
+    "en": {
+      "title": "wuk.ch ransomware attack (Ven0m, 2026)",
+      "summary": "wuk.ch was named on the Ven0m data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre wuk.ch (Ven0m, 2026)",
+      "summary": "wuk.ch a été désigné sur le site de fuite (extorsion) du groupe Ven0m le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:20.351Z",
+  "updatedAt": "2026-12-11T05:53:47.755Z"
+}

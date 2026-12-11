@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14127",
+  "state": "published",
+  "source": {
+    "key": "rl:ven0m:asivbsa",
+    "hash": "fa88617cfbaa6d269f000d87915089764e69892677344a0e3a356c1cbf835661"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ven0m"
+  ],
+  "victim": {
+    "name": "Asivbsa"
+  },
+  "actorNames": [
+    "Ven0m"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49786",
+      "name": "Asivbsa"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01619",
+      "name": "Ven0m",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ven0m|Asivbsa"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ven0m"
+  ],
+  "texts": {
+    "en": {
+      "title": "Asivbsa ransomware attack (Ven0m, 2026)",
+      "summary": "Asivbsa was named on the Ven0m data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Asivbsa (Ven0m, 2026)",
+      "summary": "Asivbsa a été désigné sur le site de fuite (extorsion) du groupe Ven0m le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:20.102Z",
+  "updatedAt": "2026-12-11T05:53:20.102Z"
+}

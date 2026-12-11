@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14108",
+  "state": "published",
+  "source": {
+    "key": "rl:vexy:sgconsultants",
+    "hash": "f04ccbd5532a714fa27debbb0807c06df8e5483ada9ff9b6eb854c75ba59bf27"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vexy"
+  ],
+  "victim": {
+    "name": "SG Consultants"
+  },
+  "actorNames": [
+    "Vexy"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49768",
+      "name": "SG Consultants"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01450",
+      "name": "Vexy",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vexy|SG Consultants"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vexy"
+  ],
+  "texts": {
+    "en": {
+      "title": "SG Consultants ransomware attack (Vexy, 2026)",
+      "summary": "SG Consultants was named on the Vexy data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre SG Consultants (Vexy, 2026)",
+      "summary": "SG Consultants a été désigné sur le site de fuite (extorsion) du groupe Vexy le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:18.424Z",
+  "updatedAt": "2026-12-11T05:53:18.424Z"
+}

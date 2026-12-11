@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14152",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:sellersdorsey",
+    "hash": "daafaefe6d9e29fd4e2aaa562f2d66a5fb629fa8b5c92b136fbb382f1809dcc0"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "Sellers Dorsey"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49810",
+      "name": "Sellers Dorsey"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|Sellers Dorsey"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sellers Dorsey ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "Sellers Dorsey was named on the 2027 Dataleaks data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Sellers Dorsey (2027 Dataleaks, 2026)",
+      "summary": "Sellers Dorsey a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:22.147Z",
+  "updatedAt": "2026-12-11T05:53:22.147Z"
+}

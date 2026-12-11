@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14145",
+  "state": "published",
+  "source": {
+    "key": "rl:azur-group:michaels",
+    "hash": "f08a9ada1d17e3ae6d4f1d64b72a0828462125b0612426af4c12bdaf7b97972b"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "azurgroup"
+  ],
+  "victim": {
+    "name": "michaels.com"
+  },
+  "actorNames": [
+    "Azur Group"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49803",
+      "name": "michaels.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01613",
+      "name": "Azur Group",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "azur group|Michaels.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/azur%20group"
+  ],
+  "texts": {
+    "en": {
+      "title": "michaels.com ransomware attack (Azur Group, 2026)",
+      "summary": "michaels.com was named on the Azur Group data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre michaels.com (Azur Group, 2026)",
+      "summary": "michaels.com a été désigné sur le site de fuite (extorsion) du groupe Azur Group le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:21.599Z",
+  "updatedAt": "2026-12-11T05:53:21.599Z"
+}

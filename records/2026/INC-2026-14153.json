@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14153",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:ziegler",
+    "hash": "1a14e997b20f0eef5453f3584d91593d119f5bc3a79de656855102db447c2ad2"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "ziegler"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-20468",
+      "name": "ziegler"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|Ziegler"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ziegler ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "Ziegler was named on the 2027 Dataleaks data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Ziegler (2027 Dataleaks, 2026)",
+      "summary": "Ziegler a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:22.227Z",
+  "updatedAt": "2026-12-11T05:53:22.227Z"
+}

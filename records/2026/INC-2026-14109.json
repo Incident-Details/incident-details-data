@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14109",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:intmed",
+    "hash": "e8f4513465020e1289e6d5fc2f62e733750d3f9eca93e183fd9ddd228cb3aa01"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Intmed"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49769",
+      "name": "Intmed"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Intmed"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Intmed ransomware attack (Rhysida, 2026)",
+      "summary": "Intmed was named on the Rhysida data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Intmed (Rhysida, 2026)",
+      "summary": "Intmed a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:18.512Z",
+  "updatedAt": "2026-12-11T05:53:18.512Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14098",
+  "state": "published",
+  "source": {
+    "key": "rl:orova:mayergraffwallace",
+    "hash": "f5a004ccdda3ff6e7981116db80d4885af314e5336f3c307c199fa8ddba13464"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "orova"
+  ],
+  "victim": {
+    "name": "Mayer, Graff & Wallace, LLP"
+  },
+  "actorNames": [
+    "Orova"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49758",
+      "name": "Mayer, Graff & Wallace, LLP"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01434",
+      "name": "Orova",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "orova|Mayer, Graff & Wallace, LLP"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/orova"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mayer, Graff & Wallace, LLP ransomware attack (Orova, 2026)",
+      "summary": "Mayer, Graff & Wallace, LLP was named on the Orova data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mayer, Graff & Wallace, LLP (Orova, 2026)",
+      "summary": "Mayer, Graff & Wallace, LLP a été désigné sur le site de fuite (extorsion) du groupe Orova le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-10T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:17.566Z",
+  "updatedAt": "2026-12-11T05:53:17.566Z"
+}

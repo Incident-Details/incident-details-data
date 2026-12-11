@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14154",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:apdermatology",
+    "hash": "0820b6fdb1932d33ce33de1c1ed8a9f57572d5567b1d8c0adf13adfa3d180915"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "AP Dermatology"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49811",
+      "name": "AP Dermatology"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|AP Dermatology"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "AP Dermatology ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "AP Dermatology was named on the 2027 Dataleaks data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre AP Dermatology (2027 Dataleaks, 2026)",
+      "summary": "AP Dermatology a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-11T05:53:22.306Z",
+  "updatedAt": "2026-12-11T05:53:22.306Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14081",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-scala-communications",
+    "hash": "2c9bfca10c3903580e02c0dd9fb0c645327b8518363d7cd06803004642b4bb65"
+  },
+  "eventKey": "i-entry-2026-12",
+  "disclosedOn": "2026-12-09",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "downstreamOrgs": 1
+  },
+  "victim": {
+    "name": "Scala Communications"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49740",
+      "name": "Scala Communications"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/i-entry",
+      "name": "i-entry"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Scala Communications: unauthorised access to its i-entry service",
+      "summary": "Curves Holdings disclosed on 9 December 2026 to the Tokyo Stock Exchange that i-entry, a service provided by Scala Communications to manage enquiries, had been accessed by a third party, and that the personal data of up to 328,453 people who had contacted its subsidiary Curves Japan through advertising may have leaked as a result. According to Curves, Scala Communications blocked the entry point after learning of the incident and is investigating its cause and scope. Scala Communications' own statement has not been reviewed here; whether other clients of i-entry are affected, how the access happened and who was behind it have not been disclosed."
+    },
+    "fr": {
+      "title": "Scala Communications : accès non autorisé à son service i-entry",
+      "summary": "Curves Holdings a déclaré le 9 décembre 2026 à la Bourse de Tokyo que i-entry, un service de gestion des demandes fourni par Scala Communications, avait fait l'objet d'un accès par un tiers et que les données personnelles de 328 453 personnes au plus ayant contacté sa filiale Curves Japan à la suite de publicités avaient pu fuiter. Selon Curves, Scala Communications a fermé le point d'entrée après avoir pris connaissance de l'incident et enquête sur sa cause et son ampleur. La déclaration propre de Scala Communications n'a pas été consultée ici ; ni l'atteinte éventuelle d'autres clients d'i-entry, ni le mode d'accès, ni l'auteur n'ont été communiqués."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:45.405Z",
+  "createdAt": "2026-12-11T05:52:45.406Z",
+  "updatedAt": "2026-12-11T05:52:45.406Z"
+}

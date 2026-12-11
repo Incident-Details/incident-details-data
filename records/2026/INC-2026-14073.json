@@ -1,0 +1,72 @@
+{
+  "id": "INC-2026-14073",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-03-lendahand",
+    "hash": "3243239688e721239bf373884213a18e755852a7f2a38f85eacbe29c441fcc35"
+  },
+  "eventKey": "chain:id-2026-12-03-intersolve",
+  "disclosedOn": "2026-12-03",
+  "confirmedOn": "2026-12-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Lendahand"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49728",
+      "name": "Lendahand"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48268",
+      "name": "Intersolve"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-12846",
+      "source": "https://www.cyberattaque.org/la-cyberattaque-dintersolve-paralyse-lendahand-et-expose-les-iban-de-ses-investisseurs/",
+      "createdAt": "2026-12-11T05:52:44.152Z"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/la-cyberattaque-dintersolve-paralyse-lendahand-et-expose-les-iban-de-ses-investisseurs/",
+    "https://bonjourlafuite.eu.org/#lendahand-2026-12-03",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdHI0Q3F6bG1MdVVIV3ZQZ0t2ZEtOSlNuOTF5N3JsR2wxY01KeXVueWh2Ui1CTU5iSDVnVktjYm12X24ycURMbXJ4bkY1OFg4M3dLcHpBcHEyYjJpWlJyY3BfVVZPMTZ2RUJOSHR3RW1JQUk3TkJwMDBCODVnZHNraVBQT3JCWmVfZG1DQm51R19MN3dHOVNFRUxlUmJEVWRpc2lLaG93X200ZGx4NW5KOVA2a3lYejg?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lendahand: investors' IBANs exposed and payments halted by Intersolve attack",
+      "summary": "Dutch crowdfunding platform Lendahand, which finances businesses in emerging markets, told investors in an email dated 6 December 2026, obtained by Cyberattaque.org, that some of them were affected by the data theft at Intersolve, the provider that runs its e-wallet transactions (deposits, investments, repayments and withdrawals); Bonjour la fuite lists the case from 3 December. Lendahand said names and bank account numbers (IBANs) of some investors, and the email addresses of three, were involved, that the total number was not yet known, and that it had found no sign of intrusion into its own systems. With Intersolve's platform offline it cannot process transactions or verify new accounts; on 9 December it said the disruption would likely last at least until 12-13 December and that loans and wallet balances were unchanged. It reported the incident to the Dutch financial markets authority (AFM) on 4 December under the DORA regulation."
+    },
+    "fr": {
+      "title": "Lendahand : IBAN d'investisseurs exposés et paiements bloqués par l'attaque d'Intersolve",
+      "summary": "La plateforme néerlandaise de financement participatif Lendahand, qui finance des entreprises dans les pays émergents, a informé ses investisseurs dans un e-mail daté du 6 décembre 2026, obtenu par Cyberattaque.org, que certains d'entre eux étaient touchés par le vol de données chez Intersolve, le prestataire qui gère ses transactions par portefeuille électronique (dépôts, investissements, remboursements et retraits) ; Bonjour la fuite recense le cas à la date du 3 décembre. Lendahand indique que des noms et numéros de compte bancaire (IBAN) d'investisseurs, ainsi que les adresses e-mail de trois d'entre eux, sont concernés, que le nombre total n'est pas encore connu et qu'elle n'a constaté aucune intrusion dans ses propres systèmes. La plateforme d'Intersolve étant hors ligne, elle ne peut ni traiter de transactions ni vérifier de nouveaux comptes ; le 9 décembre, elle a indiqué que la perturbation durerait probablement au moins jusqu'au week-end des 12 et 13 décembre et que prêts et soldes restaient inchangés. Elle a signalé l'incident à l'autorité néerlandaise des marchés financiers (AFM) le 4 décembre au titre du règlement DORA."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:44.146Z",
+  "createdAt": "2026-12-11T05:52:44.146Z",
+  "updatedAt": "2026-12-11T05:52:44.146Z"
+}

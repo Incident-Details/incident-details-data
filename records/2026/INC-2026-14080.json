@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14080",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-mag2",
+    "hash": "f37aece18fde023a3c3ff9bb3c4d7d91e416822a3e468e0c97537504bc1352e8"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-12-06",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Mag2"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49742",
+      "name": "Mag2"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261209593926.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mag2: intruder exploits flaw, takes server data and cloud credentials",
+      "summary": "Mag2, the Tokyo-listed operator of the mag2 email-newsletter platform, told the Tokyo Stock Exchange on 9 December 2026 that on 6 December a third party registered accounts fraudulently and exploited a vulnerability in its newsletter-publisher functions and ticket-sales service. The company says some server configuration data was taken and cloud credentials attached to that server were used from outside, although attempts to raise privileges or create servers were refused; the intruder also read 35 inquiries from other ticket-sales customers, which it says held no personal data. Mag2 says it has found no leak of card data, passwords or subscriber email addresses, cannot fully rule out viewing of part of its cloud storage because of how access is logged, blocked the entry route on 7 December and is fixing the flaw."
+    },
+    "fr": {
+      "title": "Mag2 : une faille exploitée, données de serveur et accès cloud dérobés",
+      "summary": "Mag2, société cotée à Tokyo qui exploite la plateforme de lettres d'information mag2, a indiqué à la Bourse de Tokyo le 9 décembre 2026 qu'un tiers avait, le 6 décembre, créé des comptes frauduleux et exploité une vulnérabilité de ses fonctions destinées aux éditeurs de lettres et de son service de billetterie. L'entreprise dit qu'une partie des informations de configuration d'un serveur a été récupérée et que des identifiants cloud associés à ce serveur ont été utilisés depuis l'extérieur, les tentatives d'élévation de droits ou de création de serveurs ayant toutefois été refusées ; l'intrus a aussi consulté 35 demandes d'autres clients de la billetterie, sans données personnelles selon elle. Mag2 dit n'avoir constaté aucune fuite de données de carte, de mots de passe ni d'adresses des abonnés, ne peut exclure totalement une consultation d'une partie de son stockage cloud faute de journaux complets, a coupé la voie d'accès le 7 décembre et corrige la faille."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:45.325Z",
+  "createdAt": "2026-12-11T05:52:45.325Z",
+  "updatedAt": "2026-12-11T05:52:45.325Z"
+}

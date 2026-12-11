@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14088",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-examsoft",
+    "hash": "d520de8060ca9a6b7136aa5e0139bbb5a8a72233be3c179f747a3638ffabb7dc"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "ExamSoft"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49749",
+      "name": "ExamSoft"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/examplify",
+      "name": "Examplify"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/examsoft-cyber-incident-exam-outage/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "ExamSoft systems taken offline as Turnitin probes unauthorised activity",
+      "summary": "Turnitin said in a status update reported by DysruptionHub on 10 December 2026 that it was investigating unauthorised activity at its subsidiary ExamSoft, a Texas-based exam software maker, with outside cybersecurity experts, and that it had taken systems offline after Microsoft disclosed a .NET Framework vulnerability that ExamSoft uses; it did not say whether the flaw was exploited or whether customer data was accessed. ExamSoft users lost the ability to download exams and upload answers; the New York State Board of Law Examiners said candidates would get revised pre-exam deadlines once the site returns, and universities including Boston University and Penn Carey Law warned students. No restoration date and no attacker have been given; Turnitin's November breach disclosure had excluded ExamSoft."
+    },
+    "fr": {
+      "title": "ExamSoft hors ligne, Turnitin enquête sur une activité non autorisée",
+      "summary": "Turnitin a indiqué dans une mise à jour de statut rapportée par DysruptionHub le 10 décembre 2026 enquêter, avec des experts externes, sur une activité non autorisée chez sa filiale ExamSoft, éditeur texan de logiciels d'examen, et avoir mis des systèmes hors ligne après la publication par Microsoft d'une vulnérabilité du .NET Framework utilisé par ExamSoft ; il n'a pas dit si la faille avait été exploitée ni si des données clients avaient été consultées. Les utilisateurs d'ExamSoft ne pouvaient plus télécharger les épreuves ni envoyer leurs réponses ; le New York State Board of Law Examiners a annoncé de nouveaux délais pour les candidats une fois le site rétabli, et des universités dont Boston University et Penn Carey Law ont prévenu leurs étudiants. Aucune date de rétablissement ni aucun attaquant n'ont été communiqués ; la déclaration de compromission de Turnitin en novembre excluait ExamSoft."
+    }
+  },
+  "publishedAt": "2026-12-11T05:52:46.029Z",
+  "createdAt": "2026-12-11T05:52:46.029Z",
+  "updatedAt": "2026-12-11T05:52:46.029Z"
+}
