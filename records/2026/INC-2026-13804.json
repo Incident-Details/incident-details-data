@@ -11,7 +11,8 @@
   "confirmedOn": "2026-12-09",
   "classification": {
     "confidence": "confirmed",
-    "impact": "exposure"
+    "impact": "data-theft",
+    "vector": "credential-abuse"
   },
   "sectors": [
     "information"
@@ -19,9 +20,13 @@
   "countries": [
     "SG"
   ],
+  "figures": {
+    "peopleAffected": 340000
+  },
   "harm": {
-    "data": "exposed",
-    "sensitivity": "basic"
+    "data": "stolen",
+    "sensitivity": "basic",
+    "downstreamOrgs": 74
   },
   "victim": {
     "name": "Atlas Kitchen"
@@ -59,19 +64,21 @@
     }
   ],
   "references": [
-    "https://sg.news.yahoo.com/diner-data-exposed-cyber-attack-011000382.html"
+    "https://sg.news.yahoo.com/diner-data-exposed-cyber-attack-011000382.html",
+    "https://www.straitstimes.com/singapore/atlas-kitchens-november-cyberattack-exposed-data-of-340000-diners",
+    "https://www.channelnewsasia.com/singapore/atlas-kitchen-cybersecurity-breach-data-6694886"
   ],
   "texts": {
     "en": {
-      "title": "Atlas Kitchen: restaurant platform breach exposes diners' order data",
-      "summary": "Atlas Kitchen, a Singapore ordering and operating platform used by hundreds of food businesses, told affected customers by email on 9 December 2026 that an unauthorised party accessed and possibly copied customer data during an intrusion on 27 and 28 November, which it learned of on 2 December, The Straits Times reported. Names, email addresses, order details, payment-method labels such as card brand and notes like dietary requirements were involved; Atlas says addresses, card numbers, bank details and passwords were not. Restaurants including Jett Barbecue, Mr Bucket Chocolaterie, South & East, No Time Hot Pot and Bueno Bueno were among those affected, the number of diners is not given, Atlas is working with the PDPC, and it has had reports of scammers using genuine order details to demand deposits."
+      "title": "Atlas Kitchen: order data of about 340,000 diners accessed",
+      "summary": "Atlas Kitchen, a Singapore ordering and operating platform used by hundreds of food businesses, told affected diners by email on 9 December 2026 that an unauthorised party accessed and possibly copied their data during an intrusion on 27 and 28 November. A spokesperson told The Straits Times and CNA on 10 December that the intruder had obtained Atlas access credentials and used an internal reporting function to retrieve order records of about 340,000 diners held in 74 merchant accounts, all in Singapore: names, emails, mobile numbers, order details and notes, and payment-method labels such as card brand, but not addresses, card numbers, bank details or passwords. Atlas found on 1 December that diner data had been accessed after businesses reported scam messages quoting genuine orders, which it says shows the data has been misused, though it knows of no publication or sale. It revoked all access tokens on 28 November, has been in contact with the PDPC since 2 December and has an independent firm investigating; affected businesses include Jett Barbecue, Khao, Epikebabs and No Time Hot Pot."
     },
     "fr": {
-      "title": "Atlas Kitchen : fuite des données de commande de clients de restaurants",
-      "summary": "Atlas Kitchen, plateforme singapourienne de commande et de gestion utilisée par des centaines de restaurants, a informé par e-mail le 9 décembre 2026 les clients concernés qu’un tiers non autorisé avait consulté, et peut-être copié, des données clients lors d’une intrusion les 27 et 28 novembre, découverte le 2 décembre, selon The Straits Times. Sont en cause les noms, adresses e-mail, détails des commandes, types de moyen de paiement (marque de la carte) et notes comme les régimes alimentaires ; Atlas affirme que les adresses, numéros de carte, coordonnées bancaires et mots de passe ne sont pas touchés. Parmi les restaurants concernés figurent Jett Barbecue, Mr Bucket Chocolaterie, South & East, No Time Hot Pot et Bueno Bueno ; le nombre de clients n’est pas précisé, Atlas collabore avec la PDPC et signale des escrocs qui réclament des acomptes en citant de vraies commandes."
+      "title": "Atlas Kitchen : données de commande d'environ 340 000 clients consultées",
+      "summary": "Atlas Kitchen, plateforme singapourienne de commande et de gestion utilisée par des centaines de restaurants, a informé par e-mail le 9 décembre 2026 les clients concernés qu'un tiers non autorisé avait consulté, et peut-être copié, leurs données lors d'une intrusion les 27 et 28 novembre. Un porte-parole a précisé à The Straits Times et à CNA le 10 décembre que l'intrus avait obtenu des identifiants d'accès d'Atlas et utilisé une fonction interne de rapports pour extraire les commandes d'environ 340 000 clients enregistrées dans 74 comptes de commerçants, tous à Singapour : noms, e-mails, numéros de mobile, détails et notes des commandes et type de moyen de paiement, mais ni adresses, ni numéros de carte, ni coordonnées bancaires, ni mots de passe. Atlas a constaté le 1er décembre l'accès aux données après des signalements de messages frauduleux citant de vraies commandes, preuve selon elle d'une utilisation abusive, sans publication ni vente connue. Elle a révoqué tous les jetons d'accès le 28 novembre, est en contact avec la PDPC depuis le 2 décembre et a mandaté un cabinet indépendant ; parmi les restaurants touchés figurent Jett Barbecue, Khao, Epikebabs et No Time Hot Pot."
     }
   },
   "publishedAt": "2026-12-09T05:44:45.258Z",
   "createdAt": "2026-12-09T05:44:45.258Z",
-  "updatedAt": "2026-12-09T05:44:45.258Z"
+  "updatedAt": "2026-12-11T07:00:00.000Z"
 }

@@ -6,11 +6,12 @@
     "hash": "748348651bba2aa9746493e9e7b2f8bb6edb70b32d4f514b5c4fd1ab58d184a7"
   },
   "disclosedOn": "2026-12-06",
+  "confirmedOn": "2026-12-10",
   "claim": {
     "claimedOn": "2026-12-06"
   },
   "classification": {
-    "confidence": "reported",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
@@ -52,19 +53,20 @@
     "https://www.ransomlook.io/group/emperador",
     "https://www.watson.ch/wirtschaft/schweiz/806686628-80-millionen-dollar-gefordert-nestle-untersucht-moeglichen-cyberangriff",
     "https://www.kathimerini.gr/world/564638389/pithani-kyvernoepithesi-sti-nestle-chaker-apeilisan-na-dimosiopoiisoyn-esoterika-dedomena-tis/",
-    "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+    "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+    "https://interestingengineering.com/culture/microsoft-iis-flaw-nestle-data-breach"
   ],
   "texts": {
     "en": {
-      "title": "Nestlé investigates a data theft claimed by the Emperador group",
-      "summary": "The Emperador extortion group listed Nestlé on its leak site on 6 December 2026 and, according to Cyberattaque.org as relayed by the Swiss agency AWP, says it holds several hundred thousand internal files, including employee records, customer personal data and IT material on the NestPay payment system, and demands 80 million US dollars. A Nestlé spokesperson told AFP the company is investigating a possible cybersecurity incident with outside experts and has seen no impact on its business so far; it neither confirmed nor denied the claim to AWP. The figures are the group's own and have not been verified. On 8 December a second group, The Cabal, posted an archive it says holds about 987,400 records from Nestlé's Microsoft Entra ID directory; BleepingComputer found that samples from both groups contain matching directory entries (names, email addresses, job titles), while Nestlé said on its website that it was investigating indications of a cybersecurity incident and that its operations continue as normal."
+      "title": "Nestlé confirms data access after Emperador extortion claim",
+      "summary": "The Emperador extortion group listed Nestlé on its leak site on 6 December 2026, saying it held several hundred thousand internal files and demanding 80 million US dollars; on 8 December a second group, The Cabal, posted an archive it says holds about 987,400 records from Nestlé's Entra ID directory, and BleepingComputer found matching directory entries in both groups' samples. These figures are the groups' own. Nestlé first said it was investigating with outside experts and that operations continued normally. In an update reported on 10 December by Interesting Engineering, it confirmed that unauthorised parties had accessed company data, including employee information and some consumer and partner data, said the incident was contained and that it was informing the authorities and, where appropriate, the people concerned. It has not said how many people are affected or how the intruders got in."
     },
     "fr": {
-      "title": "Nestlé enquête sur un vol de données revendiqué par le groupe Emperador",
-      "summary": "Le groupe d’extorsion Emperador a inscrit Nestlé sur son site de fuite le 6 décembre 2026 et, selon Cyberattaque.org cité par l’agence suisse AWP, affirme détenir plusieurs centaines de milliers de fichiers internes, dont des dossiers d’employés, des données personnelles de clients et des éléments informatiques liés au système de paiement NestPay, et réclame 80 millions de dollars. Un porte-parole de Nestlé a déclaré à l’AFP que l’entreprise enquête avec des experts externes sur un possible incident de cybersécurité et n’a constaté à ce stade aucun effet sur ses activités ; il n’a ni confirmé ni démenti la revendication auprès d’AWP. Les chiffres sont ceux du groupe et n’ont pas été vérifiés. Le 8 décembre, un second groupe, The Cabal, a publié une archive qu’il présente comme contenant environ 987 400 entrées de l’annuaire Microsoft Entra ID de Nestlé ; BleepingComputer a constaté que les échantillons des deux groupes contiennent des entrées identiques (noms, adresses e-mail, fonctions), tandis que Nestlé a indiqué sur son site enquêter sur des indices d’un incident de cybersécurité et que ses activités se poursuivent normalement."
+      "title": "Nestlé confirme un accès à ses données après la revendication d'Emperador",
+      "summary": "Le groupe d'extorsion Emperador a inscrit Nestlé sur son site de fuite le 6 décembre 2026, disant détenir plusieurs centaines de milliers de fichiers internes et réclamant 80 millions de dollars ; le 8 décembre, un second groupe, The Cabal, a publié une archive d'environ 987 400 entrées de l'annuaire Entra ID de Nestlé selon lui, et BleepingComputer a trouvé des entrées concordantes dans les échantillons des deux groupes. Ces chiffres sont ceux des groupes. Nestlé a d'abord dit enquêter avec des experts externes, ses activités se poursuivant normalement. Dans une mise à jour rapportée le 10 décembre par Interesting Engineering, l'entreprise a confirmé que des tiers non autorisés avaient accédé à des données, dont des informations sur ses salariés et certaines données de consommateurs et de partenaires, a dit l'incident maîtrisé et informer les autorités et, le cas échéant, les personnes concernées. Elle n'a précisé ni le nombre de personnes touchées ni le mode d'intrusion."
     }
   },
   "publishedAt": "2026-12-06T12:00:00.000Z",
   "createdAt": "2026-12-07T05:50:04.756Z",
-  "updatedAt": "2026-12-09T07:00:00.000Z"
+  "updatedAt": "2026-12-11T06:30:00.000Z"
 }

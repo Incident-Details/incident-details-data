@@ -6,17 +6,27 @@
     "hash": "5b5cda3820d565b1a2ae347eb658bc83047c4cc1fa0be74c30b29ba332079cfd"
   },
   "disclosedOn": "2026-12-03",
+  "occurredOn": "2026-11-18",
+  "confirmedOn": "2026-12-07",
   "claim": {
-    "claimedOn": "2026-12-03"
+    "claimedOn": "2026-12-03",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-07",
+    "responseSource": "https://www.ajc.com/news/2026/12/delta-passport-data-breach-lawsuit/",
+    "checkedOn": "2026-12-11"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
+    "vector": "social-engineering",
     "motive": "financial",
-    "actorType": "criminal"
+    "actorType": "criminal",
+    "causes": [
+      "ICE-302"
+    ]
   },
   "sectors": [
-    "unknown"
+    "transportation"
   ],
   "tags": [
     "ransomware",
@@ -46,19 +56,21 @@
     "ransomlook": "inception|Delta Air Lines, Inc."
   },
   "references": [
-    "https://www.ransomlook.io/group/inception"
+    "https://www.ransomlook.io/group/inception",
+    "https://www.atlantanewsfirst.com/2026/12/09/class-action-lawsuit-against-delta-claims-airline-failed-protect-personal-data-cyberattack/",
+    "https://www.ajc.com/news/2026/12/delta-passport-data-breach-lawsuit/"
   ],
   "texts": {
     "en": {
-      "title": "Delta Air Lines ransomware attack (Inception, 2026)",
-      "summary": "Delta Air Lines was named on the Inception data-leak (extortion) site on 3 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Delta Air Lines confirms limited customer data hit by voice phishing",
+      "summary": "The Inception extortion group listed Delta Air Lines on its leak site on 3 December 2026, saying it held about 144 GB of company data; two proposed class actions filed in federal court in Atlanta repeat its claim of about 433,000 customer records, including passport and payment card numbers, and of employee records, figures that are the group's own and unverified. Delta said on 7 December that it was cooperating with law enforcement after a limited cybersecurity incident and will notify those affected, and later told the Atlanta Journal-Constitution and Atlanta News First that a voice phishing incident on 18 November affected limited customer data of a limited group of customers and that its operational systems were not involved; it has not given a number and calls the lawsuits without merit."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Delta Air Lines (Inception, 2026)",
-      "summary": "Delta Air Lines a été désigné sur le site de fuite (extorsion) du groupe Inception le 3 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Delta Air Lines confirme un hameçonnage vocal touchant des données clients",
+      "summary": "Le groupe d'extorsion Inception a inscrit Delta Air Lines sur son site de fuite le 3 décembre 2026, disant détenir environ 144 Go de données ; deux actions de groupe déposées devant le tribunal fédéral d'Atlanta reprennent sa revendication d'environ 433 000 fiches clients, dont des numéros de passeport et de carte bancaire, et de données de salariés, chiffres du seul groupe et non vérifiés. Delta a déclaré le 7 décembre coopérer avec les forces de l'ordre après un incident de cybersécurité limité et prévenir les personnes concernées, puis a précisé à l'Atlanta Journal-Constitution et à Atlanta News First qu'un hameçonnage vocal survenu le 18 novembre avait touché des données limitées d'un groupe restreint de clients, sans atteinte à ses systèmes opérationnels ; elle n'a pas donné de nombre et juge les plaintes infondées."
     }
   },
   "publishedAt": "2026-12-03T12:00:00.000Z",
   "createdAt": "2026-12-05T13:59:52.650Z",
-  "updatedAt": "2026-12-05T13:59:52.650Z"
+  "updatedAt": "2026-12-11T06:30:00.000Z"
 }

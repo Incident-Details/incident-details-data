@@ -20,6 +20,7 @@
     "JP"
   ],
   "harm": {
+    "data": "exposed",
     "disrupted": true,
     "downstreamOrgs": 3
   },
@@ -50,19 +51,20 @@
   ],
   "references": [
     "https://nhn-techorus.com/support/detail/QsLiJWT9",
-    "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056"
+    "https://piyolog.hatenadiary.jp/entry/2026/12/09/004056",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210164"
   ],
   "texts": {
     "en": {
       "title": "NHN Techorus: data-centre management server breached",
-      "summary": "NHN Techorus, the Japanese hosting and managed-services arm of NHN, said on 7 December 2026 that a third party had gained access to a management server in its data centre on 6 December; it blocked the entry point and paused some monitoring and communication services, and suspended its MMDS email delivery service. Its second report on 8 December said intruders had also reached some customer environments by another route and that containment was continuing; it has not confirmed any data leak. Customers including Cygames, whose games went into maintenance, the Hokkaido Nippon-Ham Fighters and Sakumedia reported effects on their services."
+      "summary": "NHN Techorus, the Japanese hosting and managed-services arm of NHN, said on 7 December 2026 that a third party had gained access to a management server in its data centre on 6 December; it blocked the entry point and paused some monitoring and communication services, and suspended its MMDS email delivery service. Its second report on 8 December said intruders had also reached some customer environments by another route and that containment was continuing; it has not confirmed any data leak. Customers including Cygames, whose games went into maintenance, the Hokkaido Nippon-Ham Fighters and Sakumedia reported effects on their services. Cygames said on 10 December that some data relating to the use of its games had leaked through the incident, though not players' names, addresses, phone numbers or emails, and that it is moving five affected titles, including Uma Musume Pretty Derby and Granblue Fantasy, to AWS, Daily Secu reported."
     },
     "fr": {
       "title": "NHN Techorus : un serveur de gestion de centre de données piraté",
-      "summary": "NHN Techorus, filiale japonaise d’hébergement et d’infogérance de NHN, a annoncé le 7 décembre 2026 qu’un tiers avait accédé le 6 décembre à un serveur de gestion de son centre de données ; elle a bloqué le point d’entrée, interrompu certains services de surveillance et de communication et suspendu son service d’envoi d’e-mails MMDS. Son deuxième rapport, le 8 décembre, indique que les intrus ont aussi atteint certains environnements clients par une autre voie et que le confinement se poursuit ; aucune fuite de données n’est confirmée. Des clients comme Cygames, dont les jeux sont passés en maintenance, les Hokkaido Nippon-Ham Fighters et Sakumedia ont signalé des effets sur leurs services."
+      "summary": "NHN Techorus, filiale japonaise d’hébergement et d’infogérance de NHN, a annoncé le 7 décembre 2026 qu’un tiers avait accédé le 6 décembre à un serveur de gestion de son centre de données ; elle a bloqué le point d’entrée, interrompu certains services de surveillance et de communication et suspendu son service d’envoi d’e-mails MMDS. Son deuxième rapport, le 8 décembre, indique que les intrus ont aussi atteint certains environnements clients par une autre voie et que le confinement se poursuit ; aucune fuite de données n’est confirmée. Des clients comme Cygames, dont les jeux sont passés en maintenance, les Hokkaido Nippon-Ham Fighters et Sakumedia ont signalé des effets sur leurs services. Cygames a indiqué le 10 décembre que des données liées à l'utilisation de ses jeux avaient fuité à cette occasion, mais pas les noms, adresses, numéros de téléphone ni e-mails des joueurs, et qu'elle transférait cinq titres touchés, dont Uma Musume Pretty Derby et Granblue Fantasy, vers AWS, selon Daily Secu."
     }
   },
   "publishedAt": "2026-12-09T19:44:09.121Z",
   "createdAt": "2026-12-09T19:44:09.121Z",
-  "updatedAt": "2026-12-09T19:44:09.121Z"
+  "updatedAt": "2026-12-11T07:00:00.000Z"
 }
