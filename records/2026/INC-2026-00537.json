@@ -6,9 +6,14 @@
     "hash": "fe48c8fc231affaa09fff2a803b244187bd45885d86e5c52a41f0353a0630ade"
   },
   "disclosedOn": "2026-05-20",
+  "confirmedOn": "2026-05-20",
   "classification": {
-    "confidence": "reported",
-    "impact": "data-theft"
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "causes": [
+      "ICE-402",
+      "ICE-104"
+    ]
   },
   "sectors": [
     "information"
@@ -40,19 +45,22 @@
     "cyberbreaches": "github-touche-par-une-cyberattaque-pres-de-4-000-depots-prives-internes-en-fuite"
   },
   "references": [
-    "https://www.cyberattaque.org/github-touche-par-une-cyberattaque-pres-de-4-000-depots-prives-internes-en-fuite/"
+    "https://www.cyberattaque.org/github-touche-par-une-cyberattaque-pres-de-4-000-depots-prives-internes-en-fuite/",
+    "https://techcrunch.com/2026/05/20/github-says-hackers-stole-data-from-thousands-of-internal-repositories/",
+    "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "https://www.security.nl/posting/965469/GitHub+meldt+diefstal+van+klantgegevens+bij+grote+hack+in+mei?channel=rss"
   ],
   "texts": {
     "en": {
-      "title": "GitHub hit by a cyberattack, nearly 4,000 internal private repositories leaked",
-      "summary": "GitHub, the development platform used by millions of developers worldwide, confirmed having been the victim of a cyberattack that"
+      "title": "GitHub: about 4,300 internal repositories stolen via poisoned VS Code extension",
+      "summary": "GitHub said on 20 May 2026 that it had detected and contained the compromise of an employee's device through a poisoned VS Code extension, and that data from its internal repositories was taken; TechCrunch put the number at about 3,800 repositories. In an update reported on 11 December 2026 by BleepingComputer and Security.NL, GitHub raised the count to about 4,300 internal repositories, said the attackers used credentials found on the device, including Slack bot tokens, to reach its internal API and Slack workspace, and said some repositories held information supplied by business customers, mostly operational and administrative, in some cases names and business contact details; it has notified the affected customers."
     },
     "fr": {
-      "title": "GitHub touché par une cyberattaque, près de 4 000 dépôts internes privés en fuite",
-      "summary": "GitHub, la plateforme de développement utilisée par des millions de développeurs dans le monde, a confirmé avoir été victime d’une cyberattaque ayant"
+      "title": "GitHub : environ 4 300 dépôts internes volés via une extension VS Code piégée",
+      "summary": "GitHub a annoncé le 20 mai 2026 avoir détecté et contenu la compromission du poste d'un employé par une extension VS Code piégée, et que des données de ses dépôts internes avaient été dérobées ; TechCrunch évaluait leur nombre à environ 3 800. Dans une mise à jour rapportée le 11 décembre 2026 par BleepingComputer et Security.NL, GitHub porte ce nombre à environ 4 300 dépôts internes, indique que les attaquants ont utilisé des identifiants trouvés sur le poste, dont des jetons de bots Slack, pour atteindre son API interne et son espace Slack, et que certains dépôts contenaient des informations fournies par des clients professionnels, surtout opérationnelles et administratives, parfois des noms et coordonnées professionnelles ; les clients concernés ont été prévenus."
     }
   },
   "publishedAt": "2026-05-20T12:00:00.000Z",
   "createdAt": "2026-11-27T23:27:19.932Z",
-  "updatedAt": "2026-11-30T21:00:53.502Z"
+  "updatedAt": "2026-12-12T05:45:00.000Z"
 }

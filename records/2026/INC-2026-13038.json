@@ -6,23 +6,38 @@
     "hash": "6c601cc3a11bf940106253576bfb5f212f678224acdac43e4488ec1ac53cee92"
   },
   "disclosedOn": "2026-12-02",
+  "occurredOn": "2026-04-08",
+  "confirmedOn": "2026-12-07",
   "claim": {
     "claimedOn": "2026-12-02"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
-    "actorType": "criminal"
+    "actorType": "criminal",
+    "causes": [
+      "ICE-401"
+    ]
   },
   "sectors": [
-    "unknown"
+    "finance"
+  ],
+  "countries": [
+    "US"
   ],
   "tags": [
     "ransomware",
     "leak-site",
     "n0n"
   ],
+  "figures": {
+    "peopleAffected": 10986148
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
   "victim": {
     "name": "Avant, Inc"
   },
@@ -46,19 +61,23 @@
     "ransomlook": "n0n|Avant, Inc."
   },
   "references": [
-    "https://www.ransomlook.io/group/n0n"
+    "https://www.ransomlook.io/group/n0n",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE44eTl6UWVfdjlTT3c3NVk4dC1NOXBSWkRJaUM1WWRoTW85TkdHbUNqWUMyZlAtejgxZk1USDhkdmM4ak52TDIxdGotaWczWVFQT3VQMDZVaUEzN0cwYlhGdEhyS2xOaDRPMnJhMDEyNWFRV29mMFpB0gF8QVVfeXFMTTFqUDlrVEhkbWtJbnJYRHJ2azRZQUZiSFNBMTYwVkVYTzE2cmREOU1nT01DUUk0VGZzQ1Z3ckJmR3poVEdyajlPWVRrTkY2NXY0R1B4TVEyMFBJaHIwdTUwbWo2NGpBOTY2UDZxcjFSZFliZFJhbWc3YWF4bg?oc=5",
+    "https://cyberinsider.com/avant-data-breach-11-million-people-personal-financial-information/",
+    "https://www.americanbanker.com/news/webbank-partner-avant-hit-by-n0n-11m-people-affected",
+    "https://www.wcax.com/2026/12/08/vermonters-among-those-impacted-by-avant-security-breach/"
   ],
   "texts": {
     "en": {
-      "title": "Avant, Inc ransomware attack (n0n, 2026)",
-      "summary": "Avant, Inc was named on the n0n data-leak (extortion) site on 2 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Avant: data of nearly 11 million people taken via a vendor's login",
+      "summary": "Avant, the Chicago online lender, reported to the Oregon Department of Justice on 7 December 2026 that 10,986,148 people were affected by a breach in which an intruder used a third-party vendor's credentials to reach its stored data between 8 April and 26 October 2026; it detected the activity on 27 October and revoked the credentials, according to CyberInsider. The data varies by person and includes names with Social Security numbers, dates of birth, contact details, government ID details, bank account and routing numbers and, for some, Avant-branded card information; Avant is offering credit monitoring. The n0n extortion group had named Avant on its leak site on 2 December, as RansomLook recorded; American Banker reports n0n used the vendor login, while Avant has not confirmed the group's involvement."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Avant, Inc (n0n, 2026)",
-      "summary": "Avant, Inc a été désigné sur le site de fuite (extorsion) du groupe n0n le 2 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Avant : données de près de 11 millions de personnes prises via l'accès d'un prestataire",
+      "summary": "Avant, le prêteur en ligne de Chicago, a déclaré le 7 décembre 2026 au ministère de la Justice de l'Oregon que 10 986 148 personnes étaient touchées par une intrusion au cours de laquelle un tiers a utilisé les identifiants d'un prestataire pour accéder à ses données entre le 8 avril et le 26 octobre 2026 ; l'activité a été détectée le 27 octobre et les identifiants révoqués, selon CyberInsider. Les données varient selon les personnes et comprennent des noms avec numéros de sécurité sociale, dates de naissance, coordonnées, données de pièces d'identité, numéros de compte bancaire et, pour certains, des informations de cartes Avant ; Avant propose une surveillance du crédit. Le groupe d'extorsion n0n avait désigné Avant sur son site de fuite le 2 décembre, selon RansomLook ; American Banker indique que n0n a utilisé l'accès du prestataire, tandis qu'Avant n'a pas confirmé l'implication du groupe."
     }
   },
   "publishedAt": "2026-12-02T12:00:00.000Z",
   "createdAt": "2026-12-05T13:59:50.689Z",
-  "updatedAt": "2026-12-05T13:59:50.689Z"
+  "updatedAt": "2026-12-12T06:00:00.000Z"
 }

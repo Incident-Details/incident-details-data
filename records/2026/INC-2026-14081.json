@@ -7,9 +7,11 @@
     "hash": "2c9bfca10c3903580e02c0dd9fb0c645327b8518363d7cd06803004642b4bb65"
   },
   "eventKey": "i-entry-2026-12",
-  "disclosedOn": "2026-12-09",
+  "disclosedOn": "2026-12-08",
+  "occurredOn": "2026-12-04",
+  "confirmedOn": "2026-12-08",
   "classification": {
-    "confidence": "reported",
+    "confidence": "confirmed",
     "impact": "exposure"
   },
   "sectors": [
@@ -20,8 +22,8 @@
   ],
   "harm": {
     "data": "exposed",
-    "sensitivity": "basic",
-    "downstreamOrgs": 1
+    "sensitivity": "credentials",
+    "downstreamOrgs": 8
   },
   "victim": {
     "name": "Scala Communications"
@@ -39,19 +41,21 @@
     }
   ],
   "references": [
-    "https://www.release.tdnet.info/inbs/140120261209593765.pdf"
+    "https://www.release.tdnet.info/inbs/140120261209593765.pdf",
+    "https://scalagrp.jp/news/scom-1208",
+    "https://www.issoh.co.jp/tech/details/21103/"
   ],
   "texts": {
     "en": {
       "title": "Scala Communications: unauthorised access to its i-entry service",
-      "summary": "Curves Holdings disclosed on 9 December 2026 to the Tokyo Stock Exchange that i-entry, a service provided by Scala Communications to manage enquiries, had been accessed by a third party, and that the personal data of up to 328,453 people who had contacted its subsidiary Curves Japan through advertising may have leaked as a result. According to Curves, Scala Communications blocked the entry point after learning of the incident and is investigating its cause and scope. Scala Communications' own statement has not been reviewed here; whether other clients of i-entry are affected, how the access happened and who was behind it have not been disclosed."
+      "summary": "Scala, the parent of Scala Communications, announced on 8 December 2026 that i-entry, the survey and application-form service of its subsidiary, had been intruded on 4 December from about 03:28 to 18:11: a malicious program placed on the web server read form responses of eight client companies from a shared database server, along with i-entry administrator account details whose passwords were stored hashed. Depending on the client, the responses may include names, email addresses, phone numbers, postal addresses and member-site login passwords; Scala said it found the program around 17:10, cut the access at 18:02, shut down all i-entry environments by 19:47, was still counting the records involved and would file a preliminary report with the Ministry of Internal Affairs and Communications and the Personal Information Protection Commission. One client, Curves Holdings, told the Tokyo Stock Exchange on 9 December that the data of up to 328,453 people who contacted its subsidiary Curves Japan through advertising may have leaked. How the attacker first got in and who was behind it have not been disclosed."
     },
     "fr": {
       "title": "Scala Communications : accès non autorisé à son service i-entry",
-      "summary": "Curves Holdings a déclaré le 9 décembre 2026 à la Bourse de Tokyo que i-entry, un service de gestion des demandes fourni par Scala Communications, avait fait l'objet d'un accès par un tiers et que les données personnelles de 328 453 personnes au plus ayant contacté sa filiale Curves Japan à la suite de publicités avaient pu fuiter. Selon Curves, Scala Communications a fermé le point d'entrée après avoir pris connaissance de l'incident et enquête sur sa cause et son ampleur. La déclaration propre de Scala Communications n'a pas été consultée ici ; ni l'atteinte éventuelle d'autres clients d'i-entry, ni le mode d'accès, ni l'auteur n'ont été communiqués."
+      "summary": "Scala, maison mère de Scala Communications, a annoncé le 8 décembre 2026 que i-entry, le service de formulaires d'enquête et d'inscription de sa filiale, avait subi une intrusion le 4 décembre entre 3 h 28 et 18 h 11 environ : un programme malveillant installé sur le serveur web a lu, sur un serveur de base de données partagé, les réponses aux formulaires de huit entreprises clientes, ainsi que les comptes administrateurs d'i-entry, dont les mots de passe étaient stockés sous forme hachée. Selon le client, ces réponses peuvent comprendre nom, adresse e-mail, téléphone, adresse postale et mot de passe d'accès à un site membre ; Scala indique avoir repéré le programme vers 17 h 10, coupé l'accès à 18 h 02, arrêté tous les environnements i-entry vers 19 h 47, poursuivre le décompte des données concernées et adresser un rapport préliminaire au ministère des Affaires intérieures et des Communications ainsi qu'à la Commission de protection des informations personnelles. L'un des clients, Curves Holdings, a déclaré le 9 décembre à la Bourse de Tokyo que les données de 328 453 personnes au plus ayant contacté sa filiale Curves Japan à la suite de publicités avaient pu fuiter. Le mode d'intrusion initial et l'auteur n'ont pas été communiqués."
     }
   },
   "publishedAt": "2026-12-11T05:52:45.405Z",
   "createdAt": "2026-12-11T05:52:45.406Z",
-  "updatedAt": "2026-12-11T05:52:45.406Z"
+  "updatedAt": "2026-12-12T05:40:36.000Z"
 }

@@ -39,12 +39,13 @@
     }
   ],
   "references": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210007"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210007",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210195"
   ],
   "texts": {
     "en": {
       "title": "LinkHub: Amanda dating app hacked, selfies and chats leaked",
-      "summary": "LinkHub, which runs the South Korean dating app Amanda, said in a notice of 1 December 2026, extended on 3 December, that an external attacker exploited a flaw in an administrative function between 25 and 29 November and obtained member data, which it confirmed on 30 November, Daily Secu reported. The leaked data include phone numbers, email addresses, dates of birth, encrypted passwords, login tokens, device identifiers, occupation, education, religion and location-based activity, anonymous board posts, and, added on 3 December, profile photos, identity-verification selfies, saved contacts, chat messages and meeting records; data on former members and pending applicants were also exposed. The company patched the flaw, replaced login tokens and admin passwords, reported to KISA and the Personal Information Protection Commission and asked the police to investigate; it has not given a number of people affected.",
+      "summary": "LinkHub, which runs the South Korean dating app Amanda, said in a notice of 1 December 2026, extended on 3 December, that an external attacker exploited a flaw in an administrative function between 25 and 29 November and obtained member data, which it confirmed on 30 November, Daily Secu reported. The leaked data include phone numbers, email addresses, dates of birth, encrypted passwords, login tokens, device identifiers, occupation, education, religion and location-based activity, anonymous board posts, and, added on 3 December, profile photos, identity-verification selfies, saved contacts, chat messages and meeting records; data on former members and pending applicants were also exposed. The company patched the flaw, replaced login tokens and admin passwords, reported to KISA and the Personal Information Protection Commission and asked the police to investigate; it has not given a number of people affected. In an update on 11 December it said the phone numbers, and in some cases names, of people who never joined Amanda but were stored in members' uploaded address books had also leaked; it gave no count for them (Daily Secu).",
       "timeline": [
         {
           "date": "2026-11-25",
@@ -61,12 +62,16 @@
         {
           "date": "2026-12-03",
           "event": "Notice extended with further data categories."
+        },
+        {
+          "date": "2026-12-11",
+          "event": "Notice updated: non-members' contact data from address books also leaked."
         }
       ]
     },
     "fr": {
       "title": "LinkHub : l’appli de rencontre Amanda piratée, selfies et messages volés",
-      "summary": "LinkHub, qui exploite l’application de rencontre sud-coréenne Amanda, a indiqué dans un avis du 1er décembre 2026, complété le 3 décembre, qu’un attaquant externe avait exploité une faille d’une fonction d’administration entre le 25 et le 29 novembre et obtenu des données de membres, ce qu’elle a confirmé le 30 novembre, selon Daily Secu. Les données divulguées comprennent numéros de téléphone, adresses e-mail, dates de naissance, mots de passe chiffrés, jetons de connexion, identifiants d’appareil, profession, études, religion et activité géolocalisée, des messages de forums anonymes et, ajoutés le 3 décembre, photos de profil, selfies de vérification d’identité, contacts enregistrés, messages de discussion et historiques de rencontres ; des données d’anciens membres et de candidats en attente ont aussi été exposées. L’entreprise a corrigé la faille, renouvelé les jetons et les mots de passe d’administration, prévenu le KISA et la Commission de protection des informations personnelles et demandé une enquête de police ; elle n’a pas donné de nombre de personnes touchées.",
+      "summary": "LinkHub, qui exploite l’application de rencontre sud-coréenne Amanda, a indiqué dans un avis du 1er décembre 2026, complété le 3 décembre, qu’un attaquant externe avait exploité une faille d’une fonction d’administration entre le 25 et le 29 novembre et obtenu des données de membres, ce qu’elle a confirmé le 30 novembre, selon Daily Secu. Les données divulguées comprennent numéros de téléphone, adresses e-mail, dates de naissance, mots de passe chiffrés, jetons de connexion, identifiants d’appareil, profession, études, religion et activité géolocalisée, des messages de forums anonymes et, ajoutés le 3 décembre, photos de profil, selfies de vérification d’identité, contacts enregistrés, messages de discussion et historiques de rencontres ; des données d’anciens membres et de candidats en attente ont aussi été exposées. L’entreprise a corrigé la faille, renouvelé les jetons et les mots de passe d’administration, prévenu le KISA et la Commission de protection des informations personnelles et demandé une enquête de police ; elle n’a pas donné de nombre de personnes touchées. Dans une mise à jour du 11 décembre, elle indique que les numéros de téléphone, et parfois les noms, de personnes jamais inscrites sur Amanda mais présentes dans les carnets d’adresses téléversés par les membres ont aussi fuité ; aucun chiffre n’est donné pour elles (Daily Secu).",
       "timeline": [
         {
           "date": "2026-11-25",
@@ -83,11 +88,15 @@
         {
           "date": "2026-12-03",
           "event": "Avis complété par de nouvelles catégories de données."
+        },
+        {
+          "date": "2026-12-11",
+          "event": "Avis mis à jour : coordonnées de non-membres issues des carnets d’adresses également divulguées."
         }
       ]
     }
   },
   "publishedAt": "2026-12-06T05:50:07.131Z",
   "createdAt": "2026-12-06T05:50:07.132Z",
-  "updatedAt": "2026-12-06T05:50:07.132Z"
+  "updatedAt": "2026-12-12T05:41:38.000Z"
 }

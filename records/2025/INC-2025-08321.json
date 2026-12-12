@@ -6,11 +6,12 @@
     "hash": "7f769de4f83a0f579e64941ded2f35a587b3b6997a0dc328d691310f8654bb9d"
   },
   "disclosedOn": "2025-12-30",
+  "confirmedOn": "2026-12-12",
   "claim": {
     "claimedOn": "2025-12-30"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
@@ -26,6 +27,13 @@
     "leak-site",
     "kazu"
   ],
+  "figures": {
+    "peopleAffected": 100000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
   "victim": {
     "name": "ManageMyHealth - New Zealand"
   },
@@ -49,19 +57,20 @@
     "ransomlook": "kazu|ManageMyHealth - New Zealand"
   },
   "references": [
-    "https://www.ransomlook.io/group/kazu"
+    "https://www.ransomlook.io/group/kazu",
+    "https://www.rnz.co.nz/news/crime-and-justice/3179766/moroccan-national-arrested-in-relation-to-managemyhealth-cyber-attack"
   ],
   "texts": {
     "en": {
-      "title": "ManageMyHealth - New Zealand ransomware attack (Kazu, 2025)",
-      "summary": "ManageMyHealth - New Zealand was named on the Kazu data-leak (extortion) site on 30 December 2025. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "ManageMyHealth patient portal breach: suspect arrested in Morocco",
+      "summary": "The Kazu ransomware group listed ManageMyHealth, a New Zealand patient portal, on its leak site on 30 December 2025, claiming the theft of patients' data and, according to New Zealand Police, demanding about NZ$111,000. On 12 December 2026 New Zealand Police told RNZ that a Moroccan national had been arrested in Morocco in connection with the alleged theft of sensitive personal and health information from the portal in December 2025, which affected about 100,000 people; criminal proceedings are before the Moroccan courts, and international law enforcement seized infrastructure and digital evidence. Police said the group is linked to at least 42 victims worldwide over the past year."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre ManageMyHealth - New Zealand (Kazu, 2025)",
-      "summary": "ManageMyHealth - New Zealand a été désigné sur le site de fuite (extorsion) du groupe Kazu le 30 décembre 2025. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Fuite du portail patients ManageMyHealth : un suspect arrêté au Maroc",
+      "summary": "Le groupe de rançongiciel Kazu a inscrit ManageMyHealth, portail patients néo-zélandais, sur son site de fuite le 30 décembre 2025, revendiquant le vol de données de patients et réclamant, selon la police néo-zélandaise, environ 111 000 dollars néo-zélandais. Le 12 décembre 2026, la police néo-zélandaise a indiqué à RNZ qu'un ressortissant marocain avait été arrêté au Maroc en lien avec le vol présumé d'informations personnelles et de santé sensibles sur le portail en décembre 2025, qui a touché environ 100 000 personnes ; la procédure pénale est en cours devant la justice marocaine, et des services de police internationaux ont saisi infrastructures et preuves numériques. Selon la police, le groupe est lié à au moins 42 victimes dans le monde au cours de l'année écoulée."
     }
   },
   "publishedAt": "2025-12-30T12:00:00.000Z",
   "createdAt": "2026-12-01T13:31:29.133Z",
-  "updatedAt": "2026-12-01T22:58:31.263Z"
+  "updatedAt": "2026-12-12T05:40:01.000Z"
 }

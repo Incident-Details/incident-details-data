@@ -6,11 +6,12 @@
     "hash": "4390203d9243c5be081262a867452d44ae28aaf768f38487633c0ebf831ff9ec"
   },
   "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
   "claim": {
     "claimedOn": "2026-12-07"
   },
   "classification": {
-    "confidence": "reported",
+    "confidence": "confirmed",
     "impact": "data-theft"
   },
   "sectors": [
@@ -47,19 +48,21 @@
     }
   ],
   "references": [
-    "https://www.cyberattaque.org/universite-de-brest-plus-de-30-000-adresses-email-detudiants-en-fuite/"
+    "https://www.cyberattaque.org/universite-de-brest-plus-de-30-000-adresses-email-detudiants-en-fuite/",
+    "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/l-universite-de-brest-dans-le-finistere-victime-d-une-cyberattaque-les-donnees-de-plus-de-30-000-etudiants-et-personnels-divulguees_8318493.html",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUldZVGVNZk5rWGx6NEFtV2dxeVpIUjhXcVlJVFZyMzlzeFk0ZTZfemVJYno4UE95RWI5a29HVXZZR3RsUzJCYnVDa3RjQWhNWkxHVHNZSEVOZEhRbTNFaHczd2RhdjBaZGdNamtXc2ZvMnhYRFR3R2xMTWRzTkh2WHRPQWdlVk9kWDlReWRR?oc=5"
   ],
   "texts": {
     "en": {
       "title": "Université de Bretagne Occidentale: 30,645 student and staff records released",
-      "summary": "On 7 December 2026 an actor calling himself Chimera released free on a cybercriminal forum a file presented as coming from the Université de Bretagne Occidentale in Brest. Cyberattaque.org obtained it and counted 30,645 rows with internal identifiers, university account IDs, names and 30,642 unique email addresses, most on the student domain, with no passwords, phone numbers, grades or bank details; many account IDs point to earlier cohorts. The origin of the file is unknown and the university had not confirmed the incident on 7 December."
+      "summary": "On 7 December 2026 an actor calling himself Chimera released free on a cybercriminal forum a file presented as coming from the Université de Bretagne Occidentale in Brest. Cyberattaque.org obtained it and counted 30,645 rows with internal identifiers, university account IDs, names and 30,642 unique email addresses, most on the student domain, with no passwords, phone numbers, grades or bank details; many account IDs point to earlier cohorts. In a message to students and staff on 7 December, reported by franceinfo, the university acknowledged the leak of names, university login IDs and university email addresses, said no passwords, phone numbers, bank details or postal addresses were compromised, and said its IT department had informed ANSSI and notified the CNIL; franceinfo puts the number of people concerned at 30,647. How the data was obtained has not been disclosed."
     },
     "fr": {
       "title": "Université de Bretagne Occidentale : 30 645 fiches d’étudiants et de personnels diffusées",
-      "summary": "Le 7 décembre 2026, un acteur se faisant appeler Chimera a diffusé gratuitement sur un forum cybercriminel un fichier présenté comme issu de l’Université de Bretagne Occidentale, à Brest. Cyberattaque.org l’a obtenu et compté 30 645 lignes avec identifiants internes, identifiants de compte universitaire, noms et 30 642 adresses e-mail uniques, en majorité du domaine étudiant, sans mots de passe, téléphones, notes ni coordonnées bancaires ; de nombreux identifiants renvoient à des promotions antérieures. L’origine du fichier est inconnue et l’université n’avait pas confirmé l’incident le 7 décembre."
+      "summary": "Le 7 décembre 2026, un acteur se faisant appeler Chimera a diffusé gratuitement sur un forum cybercriminel un fichier présenté comme issu de l’Université de Bretagne Occidentale, à Brest. Cyberattaque.org l’a obtenu et compté 30 645 lignes avec identifiants internes, identifiants de compte universitaire, noms et 30 642 adresses e-mail uniques, en majorité du domaine étudiant, sans mots de passe, téléphones, notes ni coordonnées bancaires ; de nombreux identifiants renvoient à des promotions antérieures. Dans un message adressé le 7 décembre aux étudiants et aux personnels, rapporté par franceinfo, l’université a reconnu la fuite des noms, identifiants de connexion et adresses e-mail universitaires, précisé qu’aucun mot de passe, numéro de téléphone, renseignement bancaire ni adresse postale n’était compromis, et indiqué que sa direction informatique avait informé l’ANSSI et fait la déclaration auprès de la CNIL ; franceinfo évalue à 30 647 le nombre de personnes concernées. La manière dont les données ont été obtenues n’a pas été précisée."
     }
   },
   "publishedAt": "2026-12-09T19:44:09.731Z",
   "createdAt": "2026-12-09T19:44:09.731Z",
-  "updatedAt": "2026-12-09T19:44:09.731Z"
+  "updatedAt": "2026-12-12T05:39:37.000Z"
 }

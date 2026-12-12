@@ -7,11 +7,13 @@
     "hash": "850d777661967bc3880339a913427773f37e7819af5451747e86fa04e727189a"
   },
   "disclosedOn": "2026-11-30",
+  "occurredOn": "2026-11-20",
+  "confirmedOn": "2026-12-01",
   "claim": {
     "claimedOn": "2026-11-30"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "data-theft"
   },
   "sectors": [
@@ -46,19 +48,20 @@
   ],
   "references": [
     "https://fuitesinfos.fr/article/2026-11-30-comite-champagne",
-    "https://www.cyberattaque.org/comite-champagne-un-hacker-diffuse-les-donnees-de-milliers-de-vignerons-et-prestataires/"
+    "https://www.cyberattaque.org/comite-champagne-un-hacker-diffuse-les-donnees-de-milliers-de-vignerons-et-prestataires/",
+    "https://www.ici.fr/grand-est/marne-51/le-comite-champagne-victime-d-une-cyberattaque-des-milliers-d-emails-de-viticulteurs-diffuses-2703328"
   ],
   "texts": {
     "en": {
-      "title": "Comité Champagne: an attacker publishes a file of growers and contractors",
-      "summary": "An attacker using the name Chimera published on a criminal forum a file the attacker attributes to champagne.fr, the site of the Comité Champagne, the trade body of the Champagne growers and houses: names, email addresses, telephone numbers and towns of growers and vineyard contractors, without passwords. The sources note the data could come from public registers rather than the Comité; the Comité had not confirmed an incident."
+      "title": "Comité Champagne confirms an intrusion after an attacker publishes a file of growers",
+      "summary": "An attacker using the name Chimera published on a criminal forum on 30 November 2026 a file the attacker attributes to champagne.fr, the site of the Comité Champagne, the trade body of the Champagne growers and houses: names, email addresses, telephone numbers and towns of growers and vineyard contractors, without passwords. On 1 December the Comité's co-president Maxime Toubart confirmed to ICI Champagne-Ardenne a cyberattack on 20 November: according to the Comité, the intruder logged into its secure extranet with the login and password of a grower whose email account had been hacked beforehand, then used bots to reach data on several thousand wine businesses (company names, email addresses, towns and their Comité identification numbers) and, for contractors, already-public names and activities; no bank details were involved. The Comité said it closed the account, informed the CNIL and state services and started an audit of its systems."
     },
     "fr": {
-      "title": "Comité Champagne : un pirate publie un fichier de vignerons et de prestataires",
-      "summary": "Un pirate se présentant comme Chimera a publié sur un forum cybercriminel un fichier attribué par le pirate à champagne.fr, le site du Comité Champagne, l’interprofession des vignerons et maisons de Champagne : noms, adresses e-mail, téléphones et communes de vignerons et d’entreprises de travaux viticoles, sans mot de passe. Les sources relèvent que ces données pourraient provenir de registres publics plutôt que du Comité ; le Comité n’avait pas confirmé d’incident."
+      "title": "Le Comité Champagne confirme une intrusion après la publication d’un fichier de vignerons",
+      "summary": "Un pirate se présentant comme Chimera a publié le 30 novembre 2026 sur un forum cybercriminel un fichier attribué par le pirate à champagne.fr, le site du Comité Champagne, l’interprofession des vignerons et maisons de Champagne : noms, adresses e-mail, téléphones et communes de vignerons et d’entreprises de travaux viticoles, sans mot de passe. Le 1er décembre, le coprésident du Comité, Maxime Toubart, a confirmé à ICI Champagne-Ardenne une cyberattaque survenue le 20 novembre : selon le Comité, l’intrus s’est connecté à son extranet sécurisé avec l’identifiant et le mot de passe d’un exploitant dont la messagerie avait été piratée auparavant, puis a utilisé des robots pour accéder aux données de plusieurs milliers de structures viticoles (raison sociale, adresse e-mail, commune et numéro d’identification au Comité) ainsi qu’aux noms et activités, déjà publics, des prestataires ; aucune coordonnée bancaire n’est concernée. Le Comité indique avoir fermé le compte, informé la CNIL et les services de l’État et lancé un audit de ses systèmes."
     }
   },
   "publishedAt": "2026-11-30T22:34:40.902Z",
   "createdAt": "2026-11-30T22:34:40.903Z",
-  "updatedAt": "2026-11-30T22:34:40.903Z"
+  "updatedAt": "2026-12-12T05:42:03.000Z"
 }
