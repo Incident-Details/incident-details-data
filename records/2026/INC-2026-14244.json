@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14244",
+  "state": "published",
+  "source": {
+    "key": "rl:kotik:busykid",
+    "hash": "d95cd8139eeae29956f56871168a0cdc067f839e4f8014801dc333918f9a06c8"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "kotik"
+  ],
+  "victim": {
+    "name": "busykid.com"
+  },
+  "actorNames": [
+    "Kotik"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49898",
+      "name": "busykid.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01584",
+      "name": "Kotik",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "kotik|busykid.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/kotik"
+  ],
+  "texts": {
+    "en": {
+      "title": "busykid.com ransomware attack (Kotik, 2026)",
+      "summary": "busykid.com was named on the Kotik data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre busykid.com (Kotik, 2026)",
+      "summary": "busykid.com a été désigné sur le site de fuite (extorsion) du groupe Kotik le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:11.394Z",
+  "updatedAt": "2026-12-12T05:49:11.394Z"
+}

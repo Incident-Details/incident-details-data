@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-14174",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-changi-airport-group",
+    "hash": "22adaa7628623d2190b6b4d17039c1ba1e08e71c20d55d5c70f702109ff84329"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "figures": {
+    "peopleAffected": 1700000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Changi Airport Group"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49835",
+      "name": "Changi Airport Group"
+    }
+  ],
+  "references": [
+    "https://www.straitstimes.com/singapore/changi-airport-group-probing-cyberattack-passport-info-of-1-7m-passengers-exposed",
+    "https://www.straitstimes.com/singapore/changi-airport-group-data-breach-how-do-i-check-if-my-passport-details-are-exposed",
+    "https://www.businessinsurance.com/singapores-changi-airport-investigates-breach-of-1-7-million-passengers-data/",
+    "https://unwire.hk/2026/12/10/singapore-changi-airport-cloud-booking-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=singapore-changi-airport-cloud-booking-data-breach",
+    "https://www.cnnindonesia.com/teknologi/20261210184956-185-1437366/bandara-changi-kena-serangan-siber-data-17-juta-penumpang-dicuri",
+    "https://www.cnbcindonesia.com/tech/20261210190115-37-793067/bandara-changi-bobol-data-paspor-tiket-17-juta-penumpang-bocor",
+    "https://www.blognone.com/node/152375",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa3ZGX05mbHRkdFU1RlNmdHlFUzhENTNjU3I4TkxBZ0pVRFh1bmU4ZEFDS2tEdTZEUkFXMEdXdmhUZkliYzdXU0pycDNGRlk5YlNCQzFGYTVvX3U3b1hwOGtiYmhmcGZHREpDSEhubHhtVkJfd0k1cmNoeDhmWkJ1MnV5M3BRMmJKc05fV0JjeE8zUGZsOG8wdHVmQURlQzNtbFJBSk5XajJhSW5tX2F4Y2tnYXVwRm5LZVdqLXVaQkt6bkxaTDRWOGtOUGdxNWFXRzNlTw?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Changi Airport Group: passport data of 1.7 million passengers taken",
+      "summary": "Changi Airport Group, which runs Singapore's Changi Airport, said on 10 December 2026 that it had detected unauthorised access on 6 December to one of its cloud computing environments, which hosts support systems, and that initial checks confirmed personal data tied to flight bookings, including passport information of about 1.7 million passengers, was extracted, according to The Straits Times and Reuters. It said no credit card or banking details were compromised, no critical airport systems were affected, flights continue normally and the affected systems were isolated. The Personal Data Protection Commission is investigating, the Cyber Security Agency of Singapore has offered help, and the Civil Aviation Authority of Singapore told aviation stakeholders to step up vigilance."
+    },
+    "fr": {
+      "title": "Changi Airport Group : données de passeport de 1,7 million de passagers volées",
+      "summary": "Changi Airport Group, gestionnaire de l'aéroport de Changi à Singapour, a annoncé le 10 décembre 2026 avoir détecté le 6 décembre un accès non autorisé à l'un de ses environnements cloud, qui héberge des systèmes de soutien, et que les premières vérifications confirment l'extraction de données personnelles liées aux réservations de vols, dont les informations de passeport d'environ 1,7 million de passagers, selon The Straits Times et Reuters. Le groupe précise qu'aucune donnée de carte bancaire ou de compte n'a été touchée, qu'aucun système aéroportuaire critique n'a été affecté, que les vols se poursuivent normalement et que les systèmes concernés ont été isolés. La Commission de protection des données personnelles enquête, l'Agence de cybersécurité de Singapour a proposé son aide et l'Autorité de l'aviation civile a demandé aux acteurs du secteur de renforcer leur vigilance."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:41.062Z",
+  "createdAt": "2026-12-12T05:48:41.062Z",
+  "updatedAt": "2026-12-12T05:48:41.062Z"
+}

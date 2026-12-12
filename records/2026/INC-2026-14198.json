@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14198",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:schiettinger",
+    "hash": "0c8014a60e406f24f3eddc6d2b204a6d050937c30f65de1fe0f2376d3d55cc92"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "The Schiettinger"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49857",
+      "name": "The Schiettinger"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|The Schiettinger"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "The Schiettinger ransomware attack (Qilin, 2026)",
+      "summary": "The Schiettinger was named on the Qilin data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre The Schiettinger (Qilin, 2026)",
+      "summary": "The Schiettinger a été désigné sur le site de fuite (extorsion) du groupe Qilin le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:08.371Z",
+  "updatedAt": "2026-12-12T05:49:08.371Z"
+}

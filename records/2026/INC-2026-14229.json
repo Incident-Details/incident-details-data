@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14229",
+  "state": "published",
+  "source": {
+    "key": "rl:play:hubbardsupply",
+    "hash": "ff73614680ed15775ed5e231272efc053f33795fa20d85d11241b23eb65ff0fe"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "Hubbard Supply"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49886",
+      "name": "Hubbard Supply"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|Hubbard Supply"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hubbard Supply ransomware attack (Play, 2026)",
+      "summary": "Hubbard Supply was named on the Play data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Hubbard Supply (Play, 2026)",
+      "summary": "Hubbard Supply a été désigné sur le site de fuite (extorsion) du groupe Play le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:10.408Z",
+  "updatedAt": "2026-12-12T05:49:10.408Z"
+}

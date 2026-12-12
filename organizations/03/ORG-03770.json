@@ -4,6 +4,35 @@
   "slug": "bpce",
   "name": "BPCE",
   "country": "FR",
+  "description": "French bank",
+  "externalIds": {
+    "wikidata": "Q806941"
+  },
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-49902",
+      "source": "https://www.wikidata.org/wiki/Q806941",
+      "createdAt": "2026-12-12T05:50:12.682Z"
+    },
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-49903",
+      "source": "https://www.wikidata.org/wiki/Q806941",
+      "createdAt": "2026-12-12T05:50:12.747Z"
+    }
+  ],
+  "registry": [
+    {
+      "registry": "wikidata",
+      "identifier": "Q806941",
+      "legalName": "BPCE",
+      "country": "FR",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2026-12-12T05:50:10.523Z"
+    }
+  ],
   "createdAt": "2026-11-28T06:51:37.519Z",
-  "updatedAt": "2026-11-28T06:51:37.519Z"
+  "updatedAt": "2026-12-12T05:50:10.518Z"
 }

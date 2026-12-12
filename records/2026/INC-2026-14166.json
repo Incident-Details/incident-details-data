@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14166",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-12-educationplannerbc",
+    "hash": "83e224f4884fef7aed9fa8bb8dcd878e1a20d49d1e1230b1ab92e4187e04bb7e"
+  },
+  "disclosedOn": "2026-11-12",
+  "confirmedOn": "2026-11-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "EducationPlannerBC"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49824",
+      "name": "EducationPlannerBC"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdGhIejYyeExVRlF1WmlacWFLVnNIempJS2dqS21TV0J0clIzMm9VTzJ6MTZNcmRfd2dia2QxYVlYbXBwMzdQV05GeFpYSEE1U2Y5YnFlRU8xemN4NlJTZ2pIQ09tSUFNVFNna3pOMmhHaDFiTTJ5dXo1MU9FUTRqdmg2bjJRdnpHejliVGtqU0ZoejZfYzA2eWUxdElhZ1VxSEY0Ng?oc=5",
+    "https://notifications.educationplannerbc.ca/questions-and-answers.html",
+    "https://academica.ca/top-ten/educationplannerbc-says-application-portal-affected-by-data-breach/",
+    "https://www.upguard.com/news/educationplannerbc-data-breach-2026-11-12"
+  ],
+  "texts": {
+    "en": {
+      "title": "EducationPlannerBC: applicant data accessed, application portal offline",
+      "summary": "EducationPlannerBC, the central application service for British Columbia's post-secondary institutions, said it identified a cybersecurity incident on 3 November 2026 in which an unauthorised actor accessed a limited amount of applicant data, and it took its website and application services offline. Its notice says the data varies by person but mostly consists of names and contact details, with gender in some cases and possibly historical records, and that no social insurance numbers, banking or financial information were accessed; officials repeated this in December, as reported by CBC. The number of people affected has not been published; those concerned are being contacted by email."
+    },
+    "fr": {
+      "title": "EducationPlannerBC : données de candidats consultées, portail hors ligne",
+      "summary": "EducationPlannerBC, le service centralisé de candidature aux établissements postsecondaires de Colombie-Britannique, a indiqué avoir détecté le 3 novembre 2026 un incident de cybersécurité au cours duquel un acteur non autorisé a accédé à une quantité limitée de données de candidats ; il a mis hors ligne son site et ses services de candidature. Selon son avis, les données varient selon les personnes mais comprennent surtout des noms et coordonnées, parfois le genre, et éventuellement des données anciennes ; aucun numéro d'assurance sociale ni aucune information bancaire ou financière n'a été consulté, ce que des responsables ont répété en décembre selon CBC. Le nombre de personnes touchées n'a pas été publié ; les personnes concernées sont prévenues par courriel."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:40.355Z",
+  "createdAt": "2026-12-12T05:48:40.355Z",
+  "updatedAt": "2026-12-12T05:48:40.355Z"
+}

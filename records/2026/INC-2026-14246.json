@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14246",
+  "state": "published",
+  "source": {
+    "key": "rl:scarlettgroup:coloradodefenders",
+    "hash": "f9f894e9de43fa7f1bccb4fc769bf5a317e26f9bb78188cab8b7f57133afe5ce"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "scarlettgroup"
+  ],
+  "victim": {
+    "name": "coloradodefenders.us"
+  },
+  "actorNames": [
+    "Scarlettgroup"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49900",
+      "name": "coloradodefenders.us"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01326",
+      "name": "Scarlettgroup",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "scarlettgroup|coloradodefenders.us"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/scarlettgroup"
+  ],
+  "texts": {
+    "en": {
+      "title": "coloradodefenders.us ransomware attack (Scarlettgroup, 2026)",
+      "summary": "coloradodefenders.us was named on the Scarlettgroup data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre coloradodefenders.us (Scarlettgroup, 2026)",
+      "summary": "coloradodefenders.us a été désigné sur le site de fuite (extorsion) du groupe Scarlettgroup le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:11.527Z",
+  "updatedAt": "2026-12-12T05:49:28.849Z"
+}

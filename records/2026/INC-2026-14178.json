@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14178",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-laderach",
+    "hash": "38d8bff3cc9fe0b0a25daddb3cfc62e035ea41ac902a6b1e91cf24da63de2c7a"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "figures": {
+    "peopleAffected": 32000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Läderach"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-35843",
+      "name": "Läderach"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/wirtschaft/schweiz/774207681-chocolatier-laederach-ist-opfer-eines-hackerangriffs",
+    "https://www.netzwoche.ch/news/2026-12-11/chocolatier-laederach-meldet-abfluss-von-kundendaten"
+  ],
+  "texts": {
+    "en": {
+      "title": "Läderach: customer data stolen from two websites",
+      "summary": "Swiss chocolatier Läderach confirmed to the Keystone-SDA agency, as reported by Watson on 10 December 2026, that attackers it learned of on 2 December had accessed the systems of its House of Läderach and Läderach Professional websites, and that outside specialists found data had been viewed and partly taken. About 32,000 private customers and about 4,500 business customers are affected: names, email and postal addresses, phone numbers and order data, plus some transaction data for House of Läderach, but no card details. The company said its internal IT was not affected, shut down the affected systems, informed the police and the authorities, and called the incident far less serious than its 2022 ransomware attack."
+    },
+    "fr": {
+      "title": "Läderach : données clients dérobées sur deux sites web",
+      "summary": "Le chocolatier suisse Läderach a confirmé à l'agence Keystone-ATS, selon Watson le 10 décembre 2026, que des attaquants dont il a eu connaissance le 2 décembre avaient pénétré les systèmes de ses sites House of Läderach et Läderach Professional, et que des spécialistes externes ont constaté que des données avaient été consultées et en partie dérobées. Environ 32 000 clients particuliers et environ 4 500 clients professionnels sont concernés : noms, adresses e-mail et postales, numéros de téléphone et données de commande, ainsi que certaines données de transaction pour House of Läderach, mais aucune donnée de carte. L'entreprise affirme que son informatique interne n'a pas été touchée, a coupé les systèmes concernés, prévenu la police et les autorités, et juge l'incident bien moins grave que l'attaque par rançongiciel de 2022."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:41.374Z",
+  "createdAt": "2026-12-12T05:48:41.375Z",
+  "updatedAt": "2026-12-12T05:48:41.375Z"
+}

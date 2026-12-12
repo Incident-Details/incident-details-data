@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-14168",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-addveo",
+    "hash": "184628d40e250ac2114b753fa1d18067513897a9be40217583f498e06072ffd8"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-11-28",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Addveo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49826",
+      "name": "Addveo"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/addveo-cyberattaque-fuite-donnees-clients-rancon-mxgg8jakblo80mwx58r",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tOVN1N1NBbTBMc2NrQkM1ckRoSzlEZVZZUVQ2YWluWVIxZUxiNkpvMzNQZkQtSXBiZ0pwNmlBbUNla3B5RGlxT1AwQi1zNWtCdTR2SU5rTW5WbWZS?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Addveo: game-server host breached, then asked for money",
+      "summary": "Addveo, a Paris-based host of game servers (notably FiveM / GTA roleplay servers), told its customers, as relayed by FrenchBreaches on 9 December 2026, that its infrastructure was accessed without authorisation between 28 November and 1 December 2026 using an access left over from a former collaboration, not through a flaw in its platform, and that the intruder then demanded money, which it refused to pay. It says email addresses, usernames, names where given and passwords stored in protected (encrypted) form may have been copied; payment data, handled by Stripe, is not involved. Addveo disabled the access, renewed all access to its infrastructure including customer servers, notified the CNIL and is preparing a complaint; it has not said how many customers are concerned."
+    },
+    "fr": {
+      "title": "Addveo : l'hébergeur de serveurs de jeu piraté puis rançonné",
+      "summary": "Addveo, hébergeur parisien de serveurs de jeu (notamment de serveurs FiveM / GTA roleplay), a informé ses clients, selon FrenchBreaches le 9 décembre 2026, que son infrastructure a fait l'objet d'un accès non autorisé entre le 28 novembre et le 1er décembre 2026 au moyen d'un accès issu d'une ancienne collaboration, et non d'une faille de sa plateforme, et que l'intrus lui a ensuite réclamé de l'argent, ce qu'elle a refusé. Selon l'entreprise, les adresses e-mail, pseudonymes, noms lorsqu'ils étaient renseignés et mots de passe stockés sous forme protégée (chiffrée) ont pu être copiés ; les données de paiement, traitées par Stripe, ne sont pas concernées. Addveo a désactivé l'accès, renouvelé tous les accès à son infrastructure, y compris aux serveurs clients, notifié la CNIL et prépare une plainte ; elle n'a pas indiqué le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:40.487Z",
+  "createdAt": "2026-12-12T05:48:40.487Z",
+  "updatedAt": "2026-12-12T05:48:40.487Z"
+}

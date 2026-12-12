@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14196",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:polatyolyap",
+    "hash": "90d22f64cd4a5fe3652cfa3f8540d4794be43cb2e40c18805f869864782a928b"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Polat Yol Yap"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-37523",
+      "name": "Polat Yol Yap"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Polat Yol Yap"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Polat Yol Yap ransomware attack (TheGentlemen, 2026)",
+      "summary": "Polat Yol Yap was named on the TheGentlemen data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Polat Yol Yap (TheGentlemen, 2026)",
+      "summary": "Polat Yol Yap a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:08.240Z",
+  "updatedAt": "2026-12-12T05:49:08.240Z"
+}

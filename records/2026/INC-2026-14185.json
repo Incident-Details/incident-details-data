@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14185",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-australian-attorney-generals-department",
+    "hash": "240db7580dbdd3731938c399364e5048a3500a431c0c797ea09901c8938443d3"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Australian Attorney-General's Department"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49845",
+      "name": "Australian Attorney-General's Department"
+    }
+  ],
+  "references": [
+    "https://www.itnews.com.au/news/a-gs-dept-reveals-breach-of-practitioner-register-631056?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
+  ],
+  "texts": {
+    "en": {
+      "title": "Australian Attorney-General's Department: FDR register breached",
+      "summary": "Australia's Attorney-General's Department said that an unauthorised party had accessed personal information through a vulnerability, since identified and fixed, in its public register of family dispute resolution practitioners, iTnews reported on 11 December 2026. According to the department's investigation so far, full names (including pseudonyms), gender, email addresses, phone numbers, residential addresses and dates of birth may have been accessed; it said the register holds no financial records or client information. The department is notifying a small group of practitioners it has confirmed were affected, as well as everyone potentially affected; it has not given a number or named the attacker."
+    },
+    "fr": {
+      "title": "Ministère australien de la Justice : registre des médiateurs piraté",
+      "summary": "Le ministère australien de la Justice (Attorney-General's Department) a indiqué qu'un tiers non autorisé avait accédé à des données personnelles via une vulnérabilité, depuis identifiée et corrigée, de son registre public des praticiens de la médiation familiale, a rapporté iTnews le 11 décembre 2026. Selon l'enquête en cours, les noms complets (y compris les pseudonymes), le genre, les adresses e-mail, les numéros de téléphone, les adresses de domicile et les dates de naissance ont pu être consultés ; le ministère précise que le registre ne contient ni données financières ni informations sur les clients. Il prévient un petit groupe de praticiens dont l'atteinte est confirmée ainsi que toutes les personnes potentiellement concernées, sans avancer de chiffre ni nommer l'attaquant."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:41.879Z",
+  "createdAt": "2026-12-12T05:48:41.879Z",
+  "updatedAt": "2026-12-12T05:48:41.879Z"
+}

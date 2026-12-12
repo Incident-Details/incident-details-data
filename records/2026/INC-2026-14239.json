@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14239",
+  "state": "published",
+  "source": {
+    "key": "rl:shard:cityofmoraine",
+    "hash": "449af2f18092c0e35041df509c66178fc9a93b0755a64da2d009e59c4ef6da0f"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "shard"
+  ],
+  "victim": {
+    "name": "City of Moraine"
+  },
+  "actorNames": [
+    "Shard"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49895",
+      "name": "City of Moraine"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01620",
+      "name": "Shard",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "shard|City of Moraine"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/shard"
+  ],
+  "texts": {
+    "en": {
+      "title": "City of Moraine ransomware attack (Shard, 2026)",
+      "summary": "City of Moraine was named on the Shard data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre City of Moraine (Shard, 2026)",
+      "summary": "City of Moraine a été désigné sur le site de fuite (extorsion) du groupe Shard le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:11.064Z",
+  "updatedAt": "2026-12-12T05:49:11.064Z"
+}

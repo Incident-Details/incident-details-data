@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14189",
+  "state": "published",
+  "source": {
+    "key": "rl:kotik:villiers",
+    "hash": "1e881a28e264aeecdfe9536e13131f80413c32660483dac292b9e95c2aeb288a"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "kotik"
+  ],
+  "victim": {
+    "name": "villiers.ai"
+  },
+  "actorNames": [
+    "Kotik"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49850",
+      "name": "villiers.ai"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01584",
+      "name": "Kotik",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "kotik|villiers.ai"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/kotik"
+  ],
+  "texts": {
+    "en": {
+      "title": "villiers.ai ransomware attack (Kotik, 2026)",
+      "summary": "villiers.ai was named on the Kotik data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre villiers.ai (Kotik, 2026)",
+      "summary": "villiers.ai a été désigné sur le site de fuite (extorsion) du groupe Kotik le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:07.759Z",
+  "updatedAt": "2026-12-12T05:49:07.759Z"
+}

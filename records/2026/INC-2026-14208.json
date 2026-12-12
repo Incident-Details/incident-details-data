@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14208",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:starconcordlogistics",
+    "hash": "05d0164bb0c18c9497a7c25a360e2d91fbad764f0deeaa7b0bc67b4467aa1b07"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Star Concord Logistics"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49867",
+      "name": "Star Concord Logistics"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Star Concord Logistics"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Star Concord Logistics ransomware attack (TheGentlemen, 2026)",
+      "summary": "Star Concord Logistics was named on the TheGentlemen data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Star Concord Logistics (TheGentlemen, 2026)",
+      "summary": "Star Concord Logistics a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:09.040Z",
+  "updatedAt": "2026-12-12T05:49:09.040Z"
+}

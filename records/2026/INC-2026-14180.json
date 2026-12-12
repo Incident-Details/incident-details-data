@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-14180",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-rhatische-bahn",
+    "hash": "7814d20e3067dc0e305cb02346b58cdab3d0d25c34c4962fe367cc8e59f2ee26"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Rhätische Bahn"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49840",
+      "name": "Rhätische Bahn"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/schweiz/digital/977151312-cyberangriff-auf-rhaetische-bahn-personendaten-betroffen",
+    "https://www.netzwoche.ch/news/2026-12-11/cyberkriminelle-dringen-in-die-buchungsplattform-der-rhaetischen-bahn-ein"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rhätische Bahn: intruders reach booking platform's customer data",
+      "summary": "Swiss railway Rhätische Bahn (RhB) said on 10 December 2026 that unauthorised persons had gained access to its online booking platform, which also sells Glacier Express and Bernina Express trips, and that specialists believe personal data was accessed: names, gender, date of birth, email, phone, billing and delivery addresses and order contents, but not card data or passwords, according to Watson and Netzwoche. Netzwoche reports that the platform is run by an external partner it does not name. RhB took the platform offline, alerted about 22,000 customers with future bookings, filed a criminal complaint against persons unknown and notified the Federal Office for Cybersecurity and the data protection commissioner; it has seen no sign of misuse or publication."
+    },
+    "fr": {
+      "title": "Chemins de fer rhétiques : accès aux données de la plateforme de réservation",
+      "summary": "Les Chemins de fer rhétiques (Rhätische Bahn, RhB) ont annoncé le 10 décembre 2026 que des personnes non autorisées avaient accédé à leur plateforme de réservation en ligne, qui vend aussi les trajets du Glacier Express et du Bernina Express, et que des données personnelles ont probablement été consultées : nom, genre, date de naissance, e-mail, téléphone, adresses de facturation et de livraison et contenu des commandes, mais ni données de carte ni mots de passe, selon Watson et Netzwoche. D'après Netzwoche, la plateforme est exploitée par un partenaire externe non nommé. La compagnie a mis la plateforme hors ligne, prévenu environ 22 000 clients ayant une réservation à venir, porté plainte contre inconnu et informé l'Office fédéral de la cybersécurité et le Préposé fédéral à la protection des données ; aucun abus ni publication n'a été constaté à ce stade."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:41.562Z",
+  "createdAt": "2026-12-12T05:48:41.562Z",
+  "updatedAt": "2026-12-12T05:48:41.562Z"
+}

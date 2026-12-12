@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14167",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-wockhardt",
+    "hash": "94b5493e1d3598bccd88da1aa91c529a8e0a7e001edf0dd0c19999885303bff8"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "vector": "malware",
+    "motive": "financial"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Wockhardt"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49825",
+      "name": "Wockhardt"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxORlVxOGpjcTY0UzdoRFhlN2E0NE16REs4UEtmMzdteDczTU44bTRJem43THRudUZPZ1dOWjE2T3dvZlJZbDJHNkZlWmgxUFJucHBsenZ3V0NWMVd3RmdxaFpKMHJxdTJwQmNKX1FReVBJR0czZm9OSUNxUVV6V0t6LThIQXkzTkxJYi1FZDNqYVJfeFRHc2ZaZWVfWF81bWNkcVF6em56WE9xdFZCYzlCTlRlNWI3OHlSRmlqNXFXbVNnaWtG0gHKAUFVX3lxTE9jR2pqYjNXYjRjYXRJN3laSGVqUll1QTRLcFFPeGV0b1c2ZXdTQzltTkEtbllsT2VnZVVLM1llOU1OeVpLN1dxejNIcllndjhIUS1SYmFWUGlEZVV3Nk9nWjVpSWVYZFFXLTlnM25RTXpXWGxwSnA0dS1tX3hoalM3T1k0aW9ack5yRVBqcW9DR3gtLUNHN1hoMzZaUEdjRnFSbmN4ZzhkaExqUjRDdGlZUm1jd1ZacjRMdVRMME9iMFZMY2FGQzg3MUE?oc=5",
+    "https://medicaldialogues.in/news/industry/pharma/wockhardt-faces-ransomware-cyberattack-initiates-measures-to-restore-affected-systems-184959",
+    "https://www.multibagg.ai/market-pulse/articles/wockhardt-ransomware-cybersecurity-incident-cmxd9iq9i00042itbjp301n1g",
+    "https://www.upguard.com/news/wockhardt-data-breach-2026-12-08"
+  ],
+  "texts": {
+    "en": {
+      "title": "Wockhardt reports ransomware attack on its IT systems",
+      "summary": "Indian drugmaker Wockhardt told the stock exchanges on 7 December 2026 that it had identified a cybersecurity incident involving ransomware and activated its incident response, working with outside experts to contain it, investigate and restore the affected systems while limiting disruption to the business, according to Medical Dialogues and Multibagg. The company did not say which systems were hit, whether any data was taken, what the operational or financial impact was, or who was behind the attack."
+    },
+    "fr": {
+      "title": "Wockhardt signale une attaque par rançongiciel contre ses systèmes",
+      "summary": "Le laboratoire pharmaceutique indien Wockhardt a informé les bourses le 7 décembre 2026 avoir détecté un incident de cybersécurité impliquant un rançongiciel et déclenché sa réponse à incident, avec des experts externes, pour le contenir, enquêter et rétablir les systèmes touchés tout en limitant la perturbation de ses activités, selon Medical Dialogues et Multibagg. L'entreprise n'a précisé ni les systèmes atteints, ni si des données ont été dérobées, ni l'impact opérationnel ou financier, ni l'auteur de l'attaque."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:40.421Z",
+  "createdAt": "2026-12-12T05:48:40.422Z",
+  "updatedAt": "2026-12-12T05:48:40.422Z"
+}

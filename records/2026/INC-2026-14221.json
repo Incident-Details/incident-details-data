@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14221",
+  "state": "published",
+  "source": {
+    "key": "rl:anubis:kkglegal",
+    "hash": "8a0e0d0e5b16be5fd32c6c34aa7e6d028228836cd1da3161d0b890e5ef0e765e"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "anubis"
+  ],
+  "victim": {
+    "name": "KKG Legal"
+  },
+  "actorNames": [
+    "Anubis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49879",
+      "name": "KKG Legal"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00228",
+      "name": "Anubis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "anubis|KKG Legal"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/anubis"
+  ],
+  "texts": {
+    "en": {
+      "title": "KKG Legal ransomware attack (Anubis, 2026)",
+      "summary": "KKG Legal was named on the Anubis data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre KKG Legal (Anubis, 2026)",
+      "summary": "KKG Legal a été désigné sur le site de fuite (extorsion) du groupe Anubis le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:09.883Z",
+  "updatedAt": "2026-12-12T05:49:09.883Z"
+}

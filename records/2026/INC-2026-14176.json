@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14176",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-fit-easy",
+    "hash": "e5e954062cb20b830e6ed7a4d886d7ee43103c114b91208a62f9c2150d32e3a9"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 43183
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Fit Easy"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49836",
+      "name": "Fit Easy"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261210594835.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fit Easy: gym members' data possibly leaked from customer system",
+      "summary": "Fit Easy, the Gifu-based operator of the Fit-Easy gym chain, told the Tokyo Stock Exchange on 10 December 2026 that it detected unauthorised access to the customer-management system it uses for members at around 6 p.m. on 8 December and cut it off around 10 p.m. It said the intruder got round the system's access restrictions and that names, dates of birth, gender, addresses, phone numbers and email addresses of 43,183 members may have leaked, but not payment details, face photos, ID documents or login passwords. The company said it has corrected the access settings, reported the incident to the Personal Information Protection Commission and found no secondary harm."
+    },
+    "fr": {
+      "title": "Fit Easy : fuite possible des données des membres de ses salles",
+      "summary": "Fit Easy, exploitant de la chaîne de salles de sport Fit-Easy basé à Gifu, a indiqué à la Bourse de Tokyo le 10 décembre 2026 avoir détecté vers 18 h le 8 décembre un accès non autorisé au système de gestion des clients qu'il utilise pour ses membres, puis l'avoir bloqué vers 22 h. Selon l'entreprise, l'intrus a contourné les restrictions d'accès du système et les noms, dates de naissance, sexes, adresses, téléphones et adresses e-mail de 43 183 membres ont pu fuiter, mais ni données de paiement, ni photos du visage, ni pièces d'identité, ni mots de passe. Elle dit avoir corrigé les réglages d'accès, signalé l'incident à la Commission de protection des informations personnelles et n'avoir constaté aucun préjudice secondaire."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:41.191Z",
+  "createdAt": "2026-12-12T05:48:41.192Z",
+  "updatedAt": "2026-12-12T05:48:41.192Z"
+}

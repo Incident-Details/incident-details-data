@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14164",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-10-28-token-corporation",
+    "hash": "375fbf5a8746630091b4dde9407e21ca5fc34e6bc109ef12082cfede0264bbc3"
+  },
+  "disclosedOn": "2026-10-28",
+  "occurredOn": "2026-10-27",
+  "confirmedOn": "2026-10-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "construction",
+    "real-estate"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "integrity": "destroyed",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Token Corporation"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49821",
+      "name": "Token Corporation"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261210594348.pdf",
+    "https://smartscope.blog/blog/token-corporation-cyberattack-announced-systems-suspended-personal-information-2026/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Token Corporation: ransomware encrypts core systems and backups",
+      "summary": "Token Corporation, the Nagoya-based builder and manager of rental housing, posted a notice on 28 October 2026 saying a network failure on 27 October had turned out to be an external cyberattack and that some internal and customer-facing systems were offline. In a Tokyo Stock Exchange filing on 10 December it described the attack as ransomware: office PCs, account-management infrastructure, its virtualisation environment and core databases were encrypted, its accounting, sales, contract and billing systems were halted for a time, and part of its backup data was destroyed. The company said the damage forced it to postpone its first-half earnings release, that the inquiry into any data leak is still under way with outside specialists, and that it expects investigation and system-repair costs it cannot yet estimate."
+    },
+    "fr": {
+      "title": "Token Corporation : un rançongiciel chiffre ses systèmes et sauvegardes",
+      "summary": "Token Corporation, constructeur et gestionnaire de logements locatifs basé à Nagoya, a publié le 28 octobre 2026 un avis indiquant qu'une panne réseau survenue le 27 octobre était en fait une cyberattaque externe et que plusieurs systèmes internes et destinés aux clients étaient arrêtés. Dans une déclaration à la Bourse de Tokyo le 10 décembre, l'entreprise parle d'un rançongiciel : postes de travail, infrastructure de gestion des comptes, environnement de virtualisation et bases de données centrales ont été chiffrés, ses systèmes de comptabilité, de vente, de contrats et de facturation ont été un temps paralysés, et une partie de ses sauvegardes a été détruite. Elle indique devoir reporter la publication de ses résultats semestriels, que l'enquête sur une éventuelle fuite de données se poursuit avec des spécialistes externes, et qu'elle s'attend à des frais d'enquête et de remise en état qu'elle ne peut pas encore chiffrer."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:40.134Z",
+  "createdAt": "2026-12-12T05:48:40.135Z",
+  "updatedAt": "2026-12-12T05:48:40.135Z"
+}

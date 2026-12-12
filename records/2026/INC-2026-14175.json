@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14175",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-electro-depot",
+    "hash": "23b495ebd400e7830f87ef38cec5da52a4b572e130a82715cae39dcdb069620a"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-11-27",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Electro Dépôt"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-01129",
+      "name": "Electro Dépôt"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/electro-depot-cyberattaque-fuite-donnees-clients-cartes-bancaires-mxhgoffv2k7fbmbp8nc",
+    "https://www.cyberattaque.org/electro-depot-donnees-clients-informations-bancaires-et-cartes-cadeaux-derobees-apres-une-cyberattaque/",
+    "https://selectra.info/telecom/actualites/marche/electro-depot-cyberattaque-2026-cartes-cadeaux",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTXQtSC1YQkJfWmV6YzVtc2hLMWpNM3NlbzNKOFpDNllYZlVOUTZHa3ZLY1pNOHN0WjNra3VDb0lnWEp3TnBZV3VIQkpGY0tTYzZyNS05TjN1bXhha05lZXdfQWh6QWdWT2JsdXllZ2VFZnI3ZmFqUThXeHNUNS1RS09ncmJHQmNyclppRWhfeEFCVGRrRXc5LUoxemEzNnlpTFdJWXpNYVN2Z1hmZnR6NnFabWllV2pocllvdmNURk5ZSmduS0VrOUx1Mzc?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52NlVOTGFNeEFUeC1HbVNjY2hUUy1JdjFrQ0VERGtTMDNwM1pJN1ZUSWlJT3gyYklmNy1MamlUN0JzeVcxVUVlU0tQdlYyYUVwR0F1RmN4SzB4OXpiTkhhcExtdlJuUQ?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Electro Dépôt: online-shop customer and gift-card data stolen",
+      "summary": "The French discount electronics and appliance retailer Electro Dépôt told customers by email, as reported by FrenchBreaches, Cyberattaque.org and Selectra on 10 December 2026, that its e-commerce site was accessed without authorisation on 27 and 28 November 2026, over the Black Friday weekend, and that it detected the intrusion on 30 November. It says names, titles, dates of birth, email addresses, phone numbers, order details, billing and delivery addresses, payment methods, the last four digits and expiry dates of payment cards, and gift-card numbers and codes were taken; full card numbers, security codes and account passwords were not. It blocked the affected gift cards, notified the CNIL and filed a complaint; it has not said how many customers are affected."
+    },
+    "fr": {
+      "title": "Electro Dépôt : données clients et de cartes cadeaux volées sur le site marchand",
+      "summary": "L'enseigne française d'électroménager et d'électronique à prix réduits Electro Dépôt a informé ses clients par e-mail, selon FrenchBreaches, Cyberattaque.org et Selectra le 10 décembre 2026, que son site de vente en ligne a fait l'objet d'un accès non autorisé les 27 et 28 novembre 2026, pendant le week-end du Black Friday, et qu'elle a détecté l'intrusion le 30 novembre. Selon elle, les noms, civilités, dates de naissance, adresses e-mail, numéros de téléphone, détails des commandes, adresses de facturation et de livraison, moyens de paiement utilisés, quatre derniers chiffres et dates d'expiration des cartes bancaires, ainsi que les numéros et codes de cartes cadeaux ont été dérobés ; ni les numéros complets de carte, ni les cryptogrammes, ni les mots de passe ne sont concernés. Elle a bloqué les cartes cadeaux touchées, notifié la CNIL et porté plainte ; elle n'a pas indiqué le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:41.128Z",
+  "createdAt": "2026-12-12T05:48:41.129Z",
+  "updatedAt": "2026-12-12T05:48:41.129Z"
+}

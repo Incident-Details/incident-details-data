@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-14170",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-la-bonne-app",
+    "hash": "0fbd07387d70b37c849d37c975a10c3a08f673362d5bf5ec369c51a94f2bf735"
+  },
+  "disclosedOn": "2026-12-09",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "La Bonne App"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49829",
+      "name": "La Bonne App"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/la-bonne-app-cyberattaque-fuite-donnees-au-bureau-hippopotamus-leon-mxgcorztjooj5euvq6",
+    "https://www.cyberattaque.org/cyberattaque-la-bonne-app-piratee-les-donnees-des-clients-dau-bureau-hippopotamus-et-leon-exposees/",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNG54a0x5S09KTHQ3TnkxN2RGbnpjMWN4SE1Lb21YSkxhcEIxQTNQTkU0SHJJMzZLbGItejdSTkxTcG80M0kxMTlwQnE3QlRpckQ5dG5GMEljTlk1UUVrN3FreGZndlhQaUwwZGFNRUFtZEplQV83dGZDLWJSTnFWZk9mVkg3SjZXTnB0TWpCLWZXSDl2S0E0eGlUekJJWXc5UGhGbW16X3ZQNFNoQnVWX1JUYThIMUFiQlltWFJDeWtaTWFld0NJ?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeDY5bl9YOV9aaTZrNE03U3lNcWtkeVVfSk1VSEl1RmZIajNybF9fQjQ2NldRNVFQZ29iU2lNRFdkdG5uaUxSSnBUM21SS05jc2ItMmhWYlJXUmZ2Ulc4Mm14M1Z1RktlUTliMTVlVjFCSi1URlZZNHNBWHhPWHp0LU5HZDBaeXBmcmlqN2hNVGxlVE14OEtRam1iVE9HQXNMX1Znd25yVEY3UHNXQjUzWnpNN2hzQjJmODY2RnlB?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "La Bonne App: loyalty members' data accessed through a subcontractor",
+      "summary": "La Bonne App, the loyalty programme Bertrand Franchise runs for its Au Bureau, Hippopotamus, Léon, Le Paradis du Fruit and Volfoni restaurants, told members in a notice reported by FrenchBreaches and Cyberattaque.org on 9 December 2026 that an IT incident at one of its subcontractors, identified on 29 October 2026, allowed unauthorised access to some loyalty-account data. It says the data concerned are names, dates of birth, phone numbers, email addresses, points balances and benefits, favourite restaurants and, where given, postal addresses, and not bank details or passwords; whether data was extracted is not established. It notified the CNIL on 4 November and has named neither the subcontractor nor the number of members affected; the programme says it has more than 500,000 members."
+    },
+    "fr": {
+      "title": "La Bonne App : données des membres du programme de fidélité consultées via un sous-traitant",
+      "summary": "La Bonne App, le programme de fidélité de Bertrand Franchise pour ses restaurants Au Bureau, Hippopotamus, Léon, Le Paradis du Fruit et Volfoni, a indiqué à ses membres, dans une notification relayée par FrenchBreaches et Cyberattaque.org le 9 décembre 2026, qu'un incident informatique chez l'un de ses sous-traitants, identifié le 29 octobre 2026, a permis un accès non autorisé à certaines données des comptes de fidélité. Sont concernés selon elle les noms, dates de naissance, numéros de téléphone, adresses e-mail, soldes de points et avantages, restaurants préférés et, le cas échéant, adresses postales, mais ni coordonnées bancaires ni mots de passe ; une extraction des données n'est pas établie. Elle a notifié la CNIL le 4 novembre et n'a nommé ni le sous-traitant ni le nombre de membres touchés ; le programme revendique plus de 500 000 membres."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:40.677Z",
+  "createdAt": "2026-12-12T05:48:40.677Z",
+  "updatedAt": "2026-12-12T05:48:40.677Z"
+}

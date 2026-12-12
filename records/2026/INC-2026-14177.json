@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-14177",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-inter-edu-com",
+    "hash": "4f16111b79c6bf0b1cfa1da2619c7f13d3c7dc9944511c59be24390b2eba4d8e"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-11-18",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "information",
+    "education"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 119561
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Inter-Edu.com"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49837",
+      "name": "Inter-Edu.com"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261210594821.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Inter-Edu.com: parents' and children's data taken via upload flaw",
+      "summary": "Gakkyusha, the Tokyo-listed cram-school operator, told the Tokyo Stock Exchange on 10 December 2026 that its subsidiary Inter-Edu.com, which runs the Inter-Edu and Edunavi education sites and the Edusta app, detected suspicious access on 24 November and found that on 18 November an intruder had exploited a flaw in an upload function to plant and run a malicious program and carry member data out. The company said up to 117,103 records on Inter-Edu members, including information on their children, and up to 2,458 records from the Juku Search service closed in 2022 were taken; it holds no card data. Member services were suspended from 24 and 25 November, the subsidiary reported the breach to the Personal Information Protection Commission on 25 November, and no misuse had been found."
+    },
+    "fr": {
+      "title": "Inter-Edu.com : données de parents et d'enfants volées via une faille",
+      "summary": "Gakkyusha, opérateur de cours du soir coté à Tokyo, a indiqué à la Bourse de Tokyo le 10 décembre 2026 que sa filiale Inter-Edu.com, qui édite les sites éducatifs Inter-Edu et Edunavi et l'application Edusta, a détecté un accès suspect le 24 novembre et établi que le 18 novembre un intrus avait exploité une faille d'une fonction de téléversement pour installer et exécuter un programme malveillant et emporter des données de membres. Selon l'entreprise, jusqu'à 117 103 enregistrements de membres d'Inter-Edu, dont des informations sur leurs enfants, et jusqu'à 2 458 enregistrements du service Juku Search fermé en 2022 ont été dérobés ; elle ne détient aucune donnée de carte. Les services aux membres ont été suspendus dès les 24 et 25 novembre, la filiale a signalé la fuite à la Commission de protection des informations personnelles le 25 novembre et aucun usage frauduleux n'a été constaté."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:41.256Z",
+  "createdAt": "2026-12-12T05:48:41.256Z",
+  "updatedAt": "2026-12-12T05:48:41.256Z"
+}

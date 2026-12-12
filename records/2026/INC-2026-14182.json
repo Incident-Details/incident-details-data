@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-14182",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-stuart",
+    "hash": "eb8c2027710e27076a92708996a6bad862fb023fd5895746c2a10de105f381b0"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-06",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Stuart"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49842",
+      "name": "Stuart"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/stuart-cyberattaque-fuite-donnees-livreurs-iban-casier-judiciaire-mxiss7zi8dgct4pl5kn",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMVk3U1NEbmxZbVYwYjRZVDBHdDB0cnNtMzY4ZDNmUC1RaHZxeTJ1M3lqVFczNTczd2dIay1SRjRhYkFTWjByeHM1bG53SFo3ZnBPUzk5VllMSUt2ek9wdVVxeVVKWGd1ZHlIcVhTOFBFdkszTFhIUkFZWGVqZmdIU2pOTXlsLTNuNzR1Y0w0Rm5GOUQ4d0ZYNmh3azBIOXlxdDJxVTBxZjlmMzZxZ3c?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Stuart: couriers' ID, bank and criminal-record check data stolen",
+      "summary": "Last-mile delivery platform Stuart told current and former couriers and applicants on 10 December 2026, in a notice seen by FrenchBreaches, that on 6 and 7 December an unauthorised person accessed an internal software tool and then part of its cloud environment and copied data; it detected the intrusion on 7 December and cut the access the same day. Depending on the person, the data includes names and contact details, passport, driving licence or identity card numbers, right-to-work information, IBANs (those of the fleet partner for couriers paid through one) and background-check results, including criminal-record checks; passwords were stored hashed. Stuart has not given the number of people affected, says it received no ransom demand and knows of no publication or misuse, has revoked the credentials used and replaced most affected servers, and has notified data-protection authorities including the CNIL and is reporting the matter to the police."
+    },
+    "fr": {
+      "title": "Stuart : pièces d'identité, IBAN et contrôles de casier des livreurs dérobés",
+      "summary": "La plateforme de livraison du dernier kilomètre Stuart a informé le 10 décembre 2026 ses coursiers actuels et anciens ainsi que des candidats, dans une notification consultée par FrenchBreaches, que les 6 et 7 décembre une personne non autorisée a accédé à un outil logiciel interne puis à une partie de son environnement cloud et y a copié des données ; l'intrusion a été détectée le 7 décembre et l'accès coupé le jour même. Selon les personnes, les données comprennent noms et coordonnées, numéros de passeport, de permis de conduire ou de carte d'identité, informations sur le droit de travailler, IBAN (ceux du partenaire de flotte pour les coursiers payés par son intermédiaire) et résultats de vérification d'antécédents, dont le casier judiciaire ; les mots de passe étaient hachés. Stuart n'a pas communiqué le nombre de personnes concernées, dit n'avoir reçu aucune demande de rançon ni avoir connaissance d'une publication ou d'un usage frauduleux, a révoqué les identifiants utilisés et remplacé la plupart des serveurs touchés, et a notifié les autorités de protection des données, dont la CNIL, tout en signalant les faits à la police."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:41.688Z",
+  "createdAt": "2026-12-12T05:48:41.689Z",
+  "updatedAt": "2026-12-12T05:48:41.689Z"
+}

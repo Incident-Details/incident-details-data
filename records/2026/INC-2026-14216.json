@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14216",
+  "state": "published",
+  "source": {
+    "key": "rl:iah647:finishline",
+    "hash": "e5da9e8029eaa7938c811414209c3ea4f96a2c16ce8270fb928ca320c722c1e7"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "iah647"
+  ],
+  "victim": {
+    "name": "The Finish Line"
+  },
+  "actorNames": [
+    "Iah647"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-04008",
+      "name": "The Finish Line"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01445",
+      "name": "Iah647",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "iah647|finishline"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/iah647"
+  ],
+  "texts": {
+    "en": {
+      "title": "The Finish Line ransomware attack (Iah647, 2026)",
+      "summary": "The Finish Line was named on the Iah647 data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre The Finish Line (Iah647, 2026)",
+      "summary": "The Finish Line a été désigné sur le site de fuite (extorsion) du groupe Iah647 le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:09.561Z",
+  "updatedAt": "2026-12-12T05:49:09.561Z"
+}

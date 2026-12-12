@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14181",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-sein",
+    "hash": "7d388bafb1359d76434c3d396517ff060c63dcd36efcfe28f27c6ab2564f41bb"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-403"
+    ]
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "SEIN"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49841",
+      "name": "SEIN"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/965198/Datalek+epilepsiecentrum+SEIN+raakt+burgerservicenummers+van+pati%C3%ABnten?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "SEIN: patients' citizen service numbers taken from data platform",
+      "summary": "Dutch epilepsy and sleep medicine centre SEIN said that abnormal activity was detected on 2 December 2026 on a data platform it uses, and that attackers viewed and copied names, addresses, phone numbers, email addresses and citizen service numbers (BSN) of patients and residents, Security.NL reported on 10 December. SEIN said patient and client files were not affected, that other organisations using the same unnamed shared platform were also hit, and that an external investigation will establish the full scope. It reported the breach to the Dutch data protection authority; it has not said how many people are affected or who was behind it."
+    },
+    "fr": {
+      "title": "SEIN : numéros d'identification de patients copiés sur une plateforme",
+      "summary": "Le centre néerlandais d'épileptologie et de médecine du sommeil SEIN a indiqué qu'une activité anormale avait été détectée le 2 décembre 2026 sur une plateforme de données qu'il utilise, et que des attaquants avaient consulté et copié les noms, adresses, numéros de téléphone, adresses e-mail et numéros de service citoyen (BSN) de patients et de résidents, a rapporté Security.NL le 10 décembre. SEIN précise que les dossiers des patients et des clients ne sont pas touchés, que d'autres organisations utilisant la même plateforme partagée, non nommée, ont aussi été atteintes, et qu'une enquête externe établira l'ampleur exacte. Il a signalé la fuite à l'autorité néerlandaise de protection des données, sans préciser le nombre de personnes concernées ni l'auteur."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:41.625Z",
+  "createdAt": "2026-12-12T05:48:41.626Z",
+  "updatedAt": "2026-12-12T05:48:41.626Z"
+}

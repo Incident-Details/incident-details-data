@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14165",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-11-caixa-vida-e-previdencia",
+    "hash": "91b1f619961a2024b20ce04dd513f99f104ebeba07d9502dd24b16268b94a836"
+  },
+  "disclosedOn": "2026-11-11",
+  "occurredOn": "2026-11-06",
+  "confirmedOn": "2026-11-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "figures": {
+    "peopleAffected": 7600000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Caixa Vida e Previdência"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49822",
+      "name": "Caixa Vida e Previdência"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa3pfUEZPMmhWRDEtc2RHN1E0MDFSX3RwOVQxUmZ6YkI0cXBOSjFCajBudXh5bmdNMlFoeGRHOUoxVE5rc2ZpbXg3b3NOU1VKX1hfZ0phWk9Cb2VPSWVUdUpubDJxdkg4X0d5azFzOU0tSmFkVk03d2pFVmQ2ckJuRE1nZkVNVVlFeXluYXNVdjhqNmk5U3RCRTkwNnY3N0gxRUEweEFVWER3UEpaT0F3SGpn?oc=5",
+    "https://acritica.net/economia/caixa-confirma-vazamento-de-dados-de-76-milhoes-de-clientes-apos-ataque-cibernetico/",
+    "https://istoe.com.br/ataque-hacker-caixa-vida-previdencia-vazamento-dados"
+  ],
+  "texts": {
+    "en": {
+      "title": "Caixa Vida e Previdência: data of 7.6 million clients copied",
+      "summary": "Caixa Seguridade said in a filing with Brazil's securities regulator CVM on 11 November 2026 that its insurance and pension subsidiary Caixa Vida e Previdência suffered unauthorised access on 6 November, in which personal data of its 7.6 million active clients, as well as former clients in a number not disclosed, was copied. The data comprises full names and CPF taxpayer numbers, with addresses, phone numbers, email addresses and dates of birth in some records; the company said it found no sign that passwords, bank details, policy values or pension balances were reached. It blocked the access used, hired a forensic firm, notified the data protection authority ANPD and is contacting clients."
+    },
+    "fr": {
+      "title": "Caixa Vida e Previdência : données de 7,6 millions de clients copiées",
+      "summary": "Caixa Seguridade a indiqué le 11 novembre 2026, dans une communication au régulateur boursier brésilien CVM, que sa filiale d'assurance et de retraite Caixa Vida e Previdência a subi le 6 novembre un accès non autorisé au cours duquel les données personnelles de ses 7,6 millions de clients actifs, ainsi que d'anciens clients en nombre non communiqué, ont été copiées. Il s'agit des noms complets et des numéros fiscaux CPF, avec dans une partie des fiches l'adresse, le téléphone, le courriel et la date de naissance ; l'entreprise dit n'avoir trouvé aucun indice d'accès aux mots de passe, coordonnées bancaires, montants des contrats ou soldes de retraite. Elle a bloqué l'accès utilisé, mandaté une société d'investigation numérique, notifié l'autorité de protection des données ANPD et prévient ses clients."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:40.230Z",
+  "createdAt": "2026-12-12T05:48:40.230Z",
+  "updatedAt": "2026-12-12T05:48:40.230Z"
+}

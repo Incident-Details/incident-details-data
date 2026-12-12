@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-14169",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-cerland-france",
+    "hash": "5d56ce16a1725683d31c28f9102de3ac9b44bfda358757e558744ff7215df483"
+  },
+  "disclosedOn": "2026-12-09",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail",
+    "manufacturing"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Cerland France"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49827",
+      "name": "Cerland France"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/soulet-cerland-france-cyberattaque-fuite-donnees-clients-mxgcb5kgg3htpz1dg0b",
+    "https://www.cyberattaque.org/soulet-les-donnees-clients-du-specialiste-des-jeux-pour-enfants-en-fuite-apres-une-cyberattaque/",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS1h3RklySWxscmNvbVI1aS1LRW1RQXM5a3JGa2RBVTdDNk1xd2l0RUpQWTQ1bmRPcGZ5Ymh6aU5xdjNXSWlreEFKeXo4UVVBWFB3V0dqcWdvckI0TzEyMVpfS2pTdUh0RE4zUGgtaWlMQTQwU2lHdjhFSVRZaXhqSjlUWGhLZWJYLXlkUzlVT2djVTFaQTdHOVpsUFd1M0tnN0U0MzJISkxsOXhFdnRqb1psVndyRXhEYlRyZFRJMlF0ME0?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Soulet: intrusion puts online-shop customer data at risk",
+      "summary": "Cerland France, which runs soulet.com for the Soulet brand of children's swings, slides and outdoor play equipment, told customers in a notice reported by FrenchBreaches and Cyberattaque.org on 9 December 2026 that it discovered an intrusion on 30 November 2026 and that investigators found a risk of unauthorised access to its customer database. The data concerned are names, postal and email addresses, phone numbers, order information and password hashes; the company says no extraction has been demonstrated so far and has not given a number of customers. It removed malicious components, secured the site, reset customer passwords, notified the CNIL and filed a police complaint."
+    },
+    "fr": {
+      "title": "Soulet : une intrusion expose les données des clients de la boutique en ligne",
+      "summary": "Cerland France, qui exploite soulet.com pour la marque Soulet de balançoires, toboggans et jeux de plein air pour enfants, a informé ses clients, dans une notification relayée par FrenchBreaches et Cyberattaque.org le 9 décembre 2026, avoir découvert une intrusion le 30 novembre 2026, les investigations ayant révélé un risque d'accès non autorisé à sa base de données clients. Sont concernés les noms, adresses postales et e-mail, numéros de téléphone, informations de commande et empreintes (hashs) des mots de passe ; l'entreprise indique qu'aucune extraction n'a été démontrée à ce stade et n'a pas donné de nombre de clients. Elle a neutralisé des composants malveillants, sécurisé le site, réinitialisé les mots de passe des clients, notifié la CNIL et porté plainte auprès de la police."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:40.553Z",
+  "createdAt": "2026-12-12T05:48:40.554Z",
+  "updatedAt": "2026-12-12T05:48:40.554Z"
+}

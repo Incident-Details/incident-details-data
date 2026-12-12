@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14183",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-us-cyber-command",
+    "hash": "da56dbfc104e1d77f2eded12a9eb1dfb7c840f34be3ab1d10a3955888b31047c"
+  },
+  "disclosedOn": "2026-12-10",
+  "classification": {
+    "confidence": "reported",
+    "actorType": "state"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "victim": {
+    "name": "United States Cyber Command"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49843",
+      "name": "United States Cyber Command"
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+    "https://securityaffairs.com/205256/intelligence/foreign-nation-state-actors-reportedly-breaches-two-us-cyber-command-networks.html",
+    "https://www.thenationalnews.com/future/technology/2026/12/10/us-cyber-command-hack-security/",
+    "https://eco.sapo.pt/2026/12/10/ciberdefesa-militar-dos-eua-alvo-de-ataque-informatico-estrangeiro/",
+    "https://www.kathimerini.gr/world/564645847/nbc-agnostoi-chakaran-dyo-diktya-tis-dioikisis-kyvernopolemoy-ton-ipa/",
+    "https://www.insider.gr/eidiseis/436382/xenoi-hakers-htypisan-diktya-tis-dioikisis-kybernohoroy-ton-ipa",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/amerykanskie-dowodztwo-zaatakowane-przez-hakerow",
+    "https://n1info.rs/svet/hakerski-napadi-na-pentagon-i-americku-sajber-komandu/",
+    "https://www.cnbcindonesia.com/tech/20261211112456-37-793228/amerika-memalukan-komando-siber-departemen-pertahanan-dibobol-hacker",
+    "https://www.cybersecurity360.it/nuove-minacce/us-cyber-command-sotto-attacco-quando-anche-chi-difende-il-cyberspazio-diventa-un-bersaglio/",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOVQwT2dfaGlaVVlDRURURV9oSVZXSVNVX1ZGbnFIUVpjdEtJTS0xODVDRmhvSjVrejFMVnhZekp3eXlQbkxwUGRrUWlqTGZVYUhZX2hNd2dYZWI0Nkw4YkNnbHI3ajVWWDUxT1l0Q0owLThEcThrU0lCUUtYSzMwWllzNlVnQ2lDQkUtMDhyTGlaaGRWN3RBazkwazlnRVZJeE5NTTU3X082aGRKSWhKenhBTkVSMlZjSzQ4anVEcXc?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "US Cyber Command: two internal networks reportedly breached",
+      "summary": "NBC News reported on 10 December 2026, citing two people familiar with the matter, that a foreign adversary had breached two networks that US Cyber Command uses for internal purposes; no public source has named the country responsible, and the scope of the intrusion and whether any data was taken are not known. Cyber Command did not respond to Reuters' request for comment, according to Security Affairs. The report follows other reported intrusions at US federal bodies, including the FBI's NCIC database and the Air Force's Cloud One platform."
+    },
+    "fr": {
+      "title": "US Cyber Command : deux réseaux internes auraient été piratés",
+      "summary": "NBC News a rapporté le 10 décembre 2026, citant deux personnes au fait du dossier, qu'un adversaire étranger a pénétré deux réseaux utilisés en interne par l'US Cyber Command ; aucune source publique n'a nommé le pays responsable, et l'ampleur de l'intrusion comme d'éventuels vols de données restent inconnus. Le Cyber Command n'a pas répondu à la demande de commentaire de Reuters, selon Security Affairs. Ce signalement s'ajoute à d'autres intrusions rapportées dans des organismes fédéraux américains, dont la base NCIC du FBI et la plateforme Cloud One de l'armée de l'air."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:41.752Z",
+  "createdAt": "2026-12-12T05:48:41.753Z",
+  "updatedAt": "2026-12-12T05:48:41.753Z"
+}

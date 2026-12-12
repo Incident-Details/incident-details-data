@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14235",
+  "state": "published",
+  "source": {
+    "key": "rl:shard:santaclarapueblo",
+    "hash": "bb300e78e237e976df5da3eaa3d08b0557e2ef91dca9e916ad1b895efa3a30d0"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "shard"
+  ],
+  "victim": {
+    "name": "Santa Clara Pueblo"
+  },
+  "actorNames": [
+    "Shard"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49891",
+      "name": "Santa Clara Pueblo"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01620",
+      "name": "Shard",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "shard|Santa Clara Pueblo"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/shard"
+  ],
+  "texts": {
+    "en": {
+      "title": "Santa Clara Pueblo ransomware attack (Shard, 2026)",
+      "summary": "Santa Clara Pueblo was named on the Shard data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Santa Clara Pueblo (Shard, 2026)",
+      "summary": "Santa Clara Pueblo a été désigné sur le site de fuite (extorsion) du groupe Shard le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:10.803Z",
+  "updatedAt": "2026-12-12T05:49:10.803Z"
+}

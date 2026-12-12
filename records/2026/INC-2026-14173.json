@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-14173",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-caixa-economica-federal",
+    "hash": "7ce98e06c7d8894065d07fa5e16183a1b03e50f9c0fb7b4738f7390b69db6a0d"
+  },
+  "disclosedOn": "2026-12-10",
+  "classification": {
+    "confidence": "reported",
+    "impact": "financial-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Caixa Econômica Federal"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49834",
+      "name": "Caixa Econômica Federal"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZnRLRGhqR1daWXRCaUVOZDU4UXhGWkMxeWFjNUdLQkpINkx0NDd3UmVNTldEajFqc2NPOGJROFBMdDllWU43RDEtWk9ydVUwRC1UY1VkSUdMLTc3VkJDbm5GUF9SdV82MlItUWFmamF3NVNuRm1ycm5hWUZ1VllwZTNfMEZ1WUhCdW5XRDZ2SzV3cE0?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc2E2MnlFSEgzZ1VpYUgyZGp5LVNvb183dXpfdWRrei13WlFmQTNXTnR2LUdZV2c1aDU2VXlqWEZWWkpFOHA0NXhQVXlLZHl0NEotbjF2QTR1S1NsXzROb1hiTFRURGcyUHJRLWY0MnN6VlRiRU9lRlRwZGhieTliQ0JDSEJYX0I1QURIMGdIU0syVXJYUFJOdkpTN1o1U0k5Q2diYUlhQ01jZTBLVnNUTjJEajFGaFpiTzJmOW8yYlVoZU44RlEtTNIBzgFBVV95cUxNaUJJNGtmSUo0TGZwOXZ4RU9BTl9WQldOeEktWHhCQm8xdlY2N1hSbEtJaVl3bXE0eEtPWHNoaEhJSmtFOGk2WnVEUU4xRmVaSUozU2ZKQm5QUjhXWXoyZjJlNmNFVXAtV3EwUGNQWE4xeURNZ1NjbDY5N1FUUEs3Z3Y3UTVIaWsyRFFBcFRqSjdpLWRxanZMS3pxdnJ0VnpYQlRZT0JUeHMtZFRWOHJFbHNyVFVwb0pGZzAzOVJtQTNqM3VSSGxiYVJ0aTBtQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU0xSYjlEalVUSVVUcE8xTVMwNUJMUllfczFhUmlWaEptOWhXM01scGNiMW5zTldkaHUzUWNPWmpoWnVoNlBuaTFEbWJzenh5Wm9VZTBSYlZ4X2RaeVNtdWNmNEpwZDN6LTNQVVAxMVloYnRrU0l3Skdqb0pEQnNTdWE0N2hJa09zTXFzSmN4UzNJWUo0aGVqSmQwZ1UzYkMtbUxBYUx5dFZCSmJmYzZqWVJsWjA3bWdKaVdsQU9n?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZXdVRmIxOFpveTRIUDc2T1dpSWlEVlY4Tm5HXy04cmZ0LXJXREZFV01veG42RlJCSWpyZV9TREpyTVMwSU1lWHR4a3dTdnhNcjlFZlQzb1lldGF0MHJCMVF2VXNZTTZXY3VwSDJiRUg4YUJBOFdEdkRlbWhaWFlHS0N3MWJLZDJjZ2FGMUNxTW5taGs?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaXoxaGlVdTF3aTdMS3BsV3E0TkRQelRuT0g5TUpiOWloS1JfMTNCcjdrNWRiWjRfYkxMMElNUzlmVjVvMXIyV21SdFQxZ0VTN3RraGdVS1lQUXRXX2RSaDNETnV5VnpUcEZMRS1nczR3T1JxVlNBM1JFa0hDZUluMDU5SXRkc005SnMzVEI4X1ZtdTRVbkFPaFFxV2puYTdEcl9mZmtWZGppWTVtc1RxajQtdVlqYkRlSnJUUS1weUdUR2QzY3c?oc=5",
+    "https://www.jornalopcao.com.br/ultimas-noticias/ataque-hacker-desvia-r-140-milhoes-de-conta-interna-da-caixa-por-meio-de-pix-904417/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Caixa Econômica Federal: Pix transfers drained an internal account, press says",
+      "summary": "Brazilian outlets, starting with Coluna Esplanada and followed by UOL and Estadão, reported on 10 and 11 December 2026 that intruders reached Caixa Econômica Federal's systems and moved about R$140 million out of an internal departmental account by Pix, of which about 90% was later recovered, according to sources quoted by the press; procurement and legal department systems were also reported hit on 9 December and some internal systems were shut down as a precaution. The Federal Police is investigating. Caixa did not confirm an attack: it said preventive security measures can make some internal systems temporarily unavailable, that it found no financial impact and no loss to customers' funds or investments, and that it works with the Federal Police on confidential investigations."
+    },
+    "fr": {
+      "title": "Caixa Econômica Federal : un compte interne vidé par virements Pix, selon la presse",
+      "summary": "Des médias brésiliens, à commencer par la Coluna Esplanada puis UOL et l'Estadão, ont rapporté les 10 et 11 décembre 2026 que des intrus ont atteint les systèmes de la Caixa Econômica Federal et transféré par Pix environ 140 millions de réais depuis un compte interne d'un département, dont environ 90 % auraient ensuite été récupérés, selon des sources citées par la presse ; les systèmes des services des marchés publics et juridique auraient aussi été touchés le 9 décembre et certains systèmes internes coupés par précaution. La Police fédérale enquête. La Caixa n'a pas confirmé d'attaque : elle indique que des mesures de sécurité préventives peuvent rendre temporairement indisponibles certains systèmes internes, qu'elle n'a constaté aucun impact financier ni perte sur les fonds et placements des clients, et qu'elle collabore avec la Police fédérale à des enquêtes confidentielles."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:40.994Z",
+  "createdAt": "2026-12-12T05:48:40.994Z",
+  "updatedAt": "2026-12-12T05:48:40.994Z"
+}

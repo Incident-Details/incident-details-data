@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14225",
+  "state": "published",
+  "source": {
+    "key": "rl:dark-project:hamilton",
+    "hash": "c1dbe7cefbd6c32d98b5dcec75cb2e01e534d746af3b4de2920b5ac2d6e7eacc"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "darkproject"
+  ],
+  "victim": {
+    "name": "Hamilton"
+  },
+  "actorNames": [
+    "Dark Project"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-27779",
+      "name": "Hamilton"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01435",
+      "name": "Dark Project",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "dark project|Hamilton"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/dark%20project"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hamilton ransomware attack (Dark Project, 2026)",
+      "summary": "Hamilton was named on the Dark Project data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Hamilton (Dark Project, 2026)",
+      "summary": "Hamilton a été désigné sur le site de fuite (extorsion) du groupe Dark Project le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:10.142Z",
+  "updatedAt": "2026-12-12T05:49:10.142Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14224",
+  "state": "published",
+  "source": {
+    "key": "rl:dark-project:bgcgroup",
+    "hash": "85852f247c541d00c54aa3af4f486d48fb31e32fcbbd53a1a1b3cac0384353b1"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "darkproject"
+  ],
+  "victim": {
+    "name": "BGC Group, Inc"
+  },
+  "actorNames": [
+    "Dark Project"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49882",
+      "name": "BGC Group, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01435",
+      "name": "Dark Project",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "dark project|BGC Group, Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/dark%20project"
+  ],
+  "texts": {
+    "en": {
+      "title": "BGC Group, Inc ransomware attack (Dark Project, 2026)",
+      "summary": "BGC Group, Inc was named on the Dark Project data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre BGC Group, Inc (Dark Project, 2026)",
+      "summary": "BGC Group, Inc a été désigné sur le site de fuite (extorsion) du groupe Dark Project le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:10.079Z",
+  "updatedAt": "2026-12-12T05:49:10.079Z"
+}

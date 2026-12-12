@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14236",
+  "state": "published",
+  "source": {
+    "key": "rl:shard:americangloballogistics",
+    "hash": "2aac52c9f542ec220507db0f3e274da2ac4e93514f09e0d8bd14b6ebadf231f8"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "shard"
+  ],
+  "victim": {
+    "name": "American Global Logistics"
+  },
+  "actorNames": [
+    "Shard"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49892",
+      "name": "American Global Logistics"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01620",
+      "name": "Shard",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "shard|American Global Logistics"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/shard"
+  ],
+  "texts": {
+    "en": {
+      "title": "American Global Logistics ransomware attack (Shard, 2026)",
+      "summary": "American Global Logistics was named on the Shard data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre American Global Logistics (Shard, 2026)",
+      "summary": "American Global Logistics a été désigné sur le site de fuite (extorsion) du groupe Shard le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:10.869Z",
+  "updatedAt": "2026-12-12T05:49:10.869Z"
+}

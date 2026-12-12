@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-14171",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-aoba-bbt",
+    "hash": "4dae73d1af08996a665732247c5530e07a95f5c14aee6ad02ea095bd4ba730dc"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Aoba-BBT"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49831",
+      "name": "Aoba-BBT"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261211595524.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Aoba-BBT: cloud servers breached, system credentials taken",
+      "summary": "Aoba-BBT, the Tokyo-listed online business-education provider, told the Tokyo Stock Exchange on 11 December 2026 that an intruder accessed the cloud server environment it uses to deliver its services in the early hours of 10 December; its monitoring flagged the access around 7 a.m., and it shut servers down, disabled the misused accounts and has seen no attacker activity since 9.14 a.m. It said credentials used to manage its systems were carried off and have been revoked or changed, that account data such as names and email addresses of some users of its AirCampus learning system may have been viewed, and that records show part of its backup data was retrieved; no leak of learners' personal data has been confirmed and no ransomware was found. AirCampus, AirSearch, new logins to BBT Online English and its course shop were suspended, and it has consulted the police and the data-protection authority."
+    },
+    "fr": {
+      "title": "Aoba-BBT : serveurs cloud piratés, identifiants système dérobés",
+      "summary": "Aoba-BBT, prestataire de formation en ligne au management coté à Tokyo, a indiqué à la Bourse de Tokyo le 11 décembre 2026 qu'un intrus avait accédé, aux premières heures du 10 décembre, à l'environnement de serveurs cloud qui lui sert à fournir ses services ; sa surveillance a repéré l'accès vers 7 h, l'entreprise a arrêté des serveurs, désactivé les comptes détournés et ne constate plus d'activité de l'attaquant depuis 9 h 14. Elle précise que des identifiants d'administration de ses systèmes ont été emportés puis révoqués ou changés, que des données de comptes de certains utilisateurs de sa plateforme AirCampus, comme noms et adresses e-mail, ont pu être consultées et qu'une partie de ses sauvegardes a été récupérée selon les journaux ; aucune fuite de données d'apprenants n'est confirmée et aucun rançongiciel n'a été détecté. AirCampus, AirSearch, les nouvelles connexions à BBT Online English et sa boutique de cours sont suspendus, et elle a consulté la police et l'autorité de protection des données."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:40.802Z",
+  "createdAt": "2026-12-12T05:48:40.803Z",
+  "updatedAt": "2026-12-12T05:48:40.803Z"
+}

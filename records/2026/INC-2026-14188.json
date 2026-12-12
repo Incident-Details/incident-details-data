@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14188",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-vestiaire-collective",
+    "hash": "6aee472bf27389fc9d50229ab9097c80feeccba14497c57b6f73688fedb9a628"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Vestiaire Collective"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49849",
+      "name": "Vestiaire Collective"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/vestiaire-collective-cyberattaque-fuite-donnees-clients-mxj3nbllk09z99in1m",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IajhaMzBGXzFYS015bE1hWjFYWFU2NFYxcm14blQ4UWtwOWNKNUxpblpwOE8zdGdNM2l3WlJQWXVxaVQzcHNuakRiNjBhbnFCMG04eFE5NEx2Q1daeEZWcS1SUDZBZDl4RkNYc1VwQQ?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Vestiaire Collective: customer names and emails reached in test system",
+      "summary": "Second-hand luxury fashion platform Vestiaire Collective told affected users in a notice seen by FrenchBreaches on 11 December 2026 that on 18 November its security team detected unauthorised access to an isolated test environment holding part of its customers' contact details. The data concerned is names, email addresses and Vestiaire Collective usernames; the company says passwords, bank and payment details, postal addresses, phone numbers and order histories were not affected. It says it blocked the access, isolated the environment and fixed the flaw; it has not said how many accounts are affected or whether data was copied."
+    },
+    "fr": {
+      "title": "Vestiaire Collective : noms et e-mails de clients atteints dans un environnement de test",
+      "summary": "La plateforme de mode de luxe de seconde main Vestiaire Collective a informé les utilisateurs concernés, dans une notification consultée par FrenchBreaches le 11 décembre 2026, que son équipe de sécurité avait détecté le 18 novembre un accès non autorisé à un environnement de test isolé contenant une partie des coordonnées de ses clients. Les données concernées sont les noms, adresses e-mail et noms d'utilisateur Vestiaire Collective ; l'entreprise précise que mots de passe, données bancaires et de paiement, adresses postales, numéros de téléphone et historiques de commandes ne sont pas touchés. Elle indique avoir bloqué l'accès, isolé l'environnement et corrigé la faille ; elle n'a pas dit combien de comptes sont concernés ni si des données ont été copiées."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:42.124Z",
+  "createdAt": "2026-12-12T05:48:42.125Z",
+  "updatedAt": "2026-12-12T05:48:42.125Z"
+}

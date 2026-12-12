@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14202",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:libertybremerhaven",
+    "hash": "c621294a2d8a5f3d5bf021bbcf80a56d1ea62c7ca771bd88aff13f63115bb98a"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "The Liberty Bremerhaven"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49861",
+      "name": "The Liberty Bremerhaven"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|The Liberty Bremerhaven"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "The Liberty Bremerhaven ransomware attack (TheGentlemen, 2026)",
+      "summary": "The Liberty Bremerhaven was named on the TheGentlemen data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre The Liberty Bremerhaven (TheGentlemen, 2026)",
+      "summary": "The Liberty Bremerhaven a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:08.639Z",
+  "updatedAt": "2026-12-12T05:49:08.639Z"
+}

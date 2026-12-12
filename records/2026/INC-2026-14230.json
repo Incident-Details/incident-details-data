@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14230",
+  "state": "published",
+  "source": {
+    "key": "rl:bravox:monowindcasino",
+    "hash": "f3816a917aaacfaf6c157e962a739e80f32126b953df9da042b58862a6e8a905"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bravox"
+  ],
+  "victim": {
+    "name": "Mono Wind Casino"
+  },
+  "actorNames": [
+    "BravoX"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49887",
+      "name": "Mono Wind Casino"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01394",
+      "name": "BravoX",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bravox|Mono Wind Casino 🇺🇸"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bravox"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mono Wind Casino ransomware attack (BravoX, 2026)",
+      "summary": "Mono Wind Casino was named on the BravoX data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mono Wind Casino (BravoX, 2026)",
+      "summary": "Mono Wind Casino a été désigné sur le site de fuite (extorsion) du groupe BravoX le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:10.477Z",
+  "updatedAt": "2026-12-12T05:49:10.477Z"
+}

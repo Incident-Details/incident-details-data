@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14228",
+  "state": "published",
+  "source": {
+    "key": "rl:dark-project:projectcouragechemicalabuseservicesagency",
+    "hash": "62c8d795cfd34c684eb0c7cb99f699ce513a469d3aafa0ad9c5913ea5c40d02c"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "darkproject"
+  ],
+  "victim": {
+    "name": "Project Courage & Chemical Abuse Services Agency"
+  },
+  "actorNames": [
+    "Dark Project"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49885",
+      "name": "Project Courage & Chemical Abuse Services Agency"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01435",
+      "name": "Dark Project",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "dark project|Project Courage & Chemical Abuse Services Agency"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/dark%20project"
+  ],
+  "texts": {
+    "en": {
+      "title": "Project Courage & Chemical Abuse Services Agency ransomware attack (Dark Project, 2026)",
+      "summary": "Project Courage & Chemical Abuse Services Agency was named on the Dark Project data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Project Courage & Chemical Abuse Services Agency (Dark Project, 2026)",
+      "summary": "Project Courage & Chemical Abuse Services Agency a été désigné sur le site de fuite (extorsion) du groupe Dark Project le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:10.341Z",
+  "updatedAt": "2026-12-12T05:49:10.341Z"
+}

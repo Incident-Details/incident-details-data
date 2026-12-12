@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14214",
+  "state": "published",
+  "source": {
+    "key": "rl:iah647:woodgrain",
+    "hash": "64d726fd238f19ffa981e5e04f907e9b755f53e356155689a73fa83b88e36d90"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "iah647"
+  ],
+  "victim": {
+    "name": "woodgrain"
+  },
+  "actorNames": [
+    "Iah647"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49873",
+      "name": "woodgrain"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01445",
+      "name": "Iah647",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "iah647|woodgrain"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/iah647"
+  ],
+  "texts": {
+    "en": {
+      "title": "woodgrain ransomware attack (Iah647, 2026)",
+      "summary": "woodgrain was named on the Iah647 data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre woodgrain (Iah647, 2026)",
+      "summary": "woodgrain a été désigné sur le site de fuite (extorsion) du groupe Iah647 le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:09.431Z",
+  "updatedAt": "2026-12-12T05:49:09.431Z"
+}

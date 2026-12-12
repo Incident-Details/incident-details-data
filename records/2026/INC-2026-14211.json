@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14211",
+  "state": "published",
+  "source": {
+    "key": "rl:whitearmor:spokeo",
+    "hash": "b412730332e53bcfc86fd3c8c81dbefb66f77d96b977a606ce1dc8a8260c35bc"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "whitearmor"
+  ],
+  "victim": {
+    "name": "Spokeo"
+  },
+  "actorNames": [
+    "WhiteArmor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49870",
+      "name": "Spokeo"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00280",
+      "name": "WhiteArmor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "whitearmor|Spokeo"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/whitearmor"
+  ],
+  "texts": {
+    "en": {
+      "title": "Spokeo ransomware attack (WhiteArmor, 2026)",
+      "summary": "Spokeo was named on the WhiteArmor data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Spokeo (WhiteArmor, 2026)",
+      "summary": "Spokeo a été désigné sur le site de fuite (extorsion) du groupe WhiteArmor le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:09.234Z",
+  "updatedAt": "2026-12-12T05:49:09.234Z"
+}

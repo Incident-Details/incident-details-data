@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14220",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:tracerfyfastappend",
+    "hash": "37a26d0eeb024bddf46c14298b8125fbe2a41433aaddaf6df2feaec3d14edb20"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "Tracerfy / FastAppend"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49878",
+      "name": "Tracerfy / FastAppend"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|Tracerfy / FastAppend"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tracerfy / FastAppend ransomware attack (Emperador, 2026)",
+      "summary": "Tracerfy / FastAppend was named on the Emperador data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Tracerfy / FastAppend (Emperador, 2026)",
+      "summary": "Tracerfy / FastAppend a été désigné sur le site de fuite (extorsion) du groupe Emperador le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:09.819Z",
+  "updatedAt": "2026-12-12T05:49:09.819Z"
+}

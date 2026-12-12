@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14218",
+  "state": "published",
+  "source": {
+    "key": "rl:interlock:ptpertalifeinsurance",
+    "hash": "5691ec3eaeb3d0a3a80aa38cbd21034cf64352b4b53e07b11b3b49793c6b61ec"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "interlock"
+  ],
+  "victim": {
+    "name": "PT Perta Life Insurance"
+  },
+  "actorNames": [
+    "Interlock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49876",
+      "name": "PT Perta Life Insurance"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01335",
+      "name": "Interlock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "interlock|PT Perta Life Insurance"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/interlock"
+  ],
+  "texts": {
+    "en": {
+      "title": "PT Perta Life Insurance ransomware attack (Interlock, 2026)",
+      "summary": "PT Perta Life Insurance was named on the Interlock data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre PT Perta Life Insurance (Interlock, 2026)",
+      "summary": "PT Perta Life Insurance a été désigné sur le site de fuite (extorsion) du groupe Interlock le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:09.689Z",
+  "updatedAt": "2026-12-12T05:49:09.689Z"
+}

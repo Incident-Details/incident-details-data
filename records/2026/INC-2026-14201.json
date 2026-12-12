@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14201",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:jobconnection",
+    "hash": "8bf7f77c9dcfc3c173bbf4a5dd76f650cf7c43ee156df3b840fe8b862deba02d"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Job Connection"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49860",
+      "name": "Job Connection"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Job Connection"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Job Connection ransomware attack (TheGentlemen, 2026)",
+      "summary": "Job Connection was named on the TheGentlemen data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Job Connection (TheGentlemen, 2026)",
+      "summary": "Job Connection a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:08.573Z",
+  "updatedAt": "2026-12-12T05:49:08.573Z"
+}

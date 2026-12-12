@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-14172",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-bunnings",
+    "hash": "c65bc4df837a5f5e34a59b4aa3f9044491e0450bfd469b75a242342d6d3f6bd4"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "AU",
+    "NZ"
+  ],
+  "figures": {
+    "peopleAffected": 70000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Bunnings"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49832",
+      "name": "Bunnings"
+    }
+  ],
+  "references": [
+    "https://www.itnews.com.au/news/bunnings-data-breach-impacts-70000-customers-and-suppliers-631034?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+    "https://www.rnz.co.nz/news/business/3158461/bunnings-hit-by-cyber-attack-70-000-customers-affected"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bunnings: data of about 70,000 customers and suppliers accessed",
+      "summary": "Hardware retailer Bunnings said on 10 December 2026 that a threat actor had exploited a system vulnerability in a database and accessed the names, email addresses and phone numbers of about 70,000 customers and suppliers in Australia and New Zealand, with accounts on its retail and trade websites, its Retail and PowerPass apps and limited supplier systems involved, iTnews and RNZ reported; its parent Wesfarmers confirmed in an ASX statement that a database was involved. Bunnings said it had fixed the vulnerability, opened an investigation, notified privacy and security authorities in both countries, including New Zealand's Privacy Commissioner, and was contacting the people concerned. It has not named the attacker or said when the intrusion began."
+    },
+    "fr": {
+      "title": "Bunnings : données d'environ 70 000 clients et fournisseurs consultées",
+      "summary": "L'enseigne de bricolage Bunnings a annoncé le 10 décembre 2026 qu'un acteur malveillant avait exploité une vulnérabilité d'une base de données et consulté les noms, adresses e-mail et numéros de téléphone d'environ 70 000 clients et fournisseurs en Australie et en Nouvelle-Zélande, touchant des comptes de ses sites grand public et professionnels, de ses applications Retail et PowerPass et certains systèmes fournisseurs, selon iTnews et RNZ ; sa maison mère Wesfarmers a confirmé dans un communiqué à l'ASX qu'une base de données était en cause. Bunnings indique avoir corrigé la vulnérabilité, ouvert une enquête, prévenu les autorités de protection des données et de cybersécurité des deux pays, dont le commissaire néo-zélandais à la vie privée, et contacter les personnes concernées. Elle n'a ni nommé l'attaquant ni précisé quand l'intrusion a commencé."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:40.868Z",
+  "createdAt": "2026-12-12T05:48:40.868Z",
+  "updatedAt": "2026-12-12T05:48:40.868Z"
+}

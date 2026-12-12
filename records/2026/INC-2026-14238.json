@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14238",
+  "state": "published",
+  "source": {
+    "key": "rl:shard:supplychainservicesinternational",
+    "hash": "17ba9d46ccc1e7364a65b81112d754efd52a0498ea191748bcba5ae594bb97ef"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "shard"
+  ],
+  "victim": {
+    "name": "Supply Chain Services International"
+  },
+  "actorNames": [
+    "Shard"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49894",
+      "name": "Supply Chain Services International"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01620",
+      "name": "Shard",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "shard|Supply Chain Services International"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/shard"
+  ],
+  "texts": {
+    "en": {
+      "title": "Supply Chain Services International ransomware attack (Shard, 2026)",
+      "summary": "Supply Chain Services International was named on the Shard data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Supply Chain Services International (Shard, 2026)",
+      "summary": "Supply Chain Services International a été désigné sur le site de fuite (extorsion) du groupe Shard le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:10.998Z",
+  "updatedAt": "2026-12-12T05:49:10.998Z"
+}

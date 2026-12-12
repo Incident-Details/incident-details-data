@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14247",
+  "state": "published",
+  "source": {
+    "key": "rl:scarlettgroup:redbridgedta",
+    "hash": "d424dff7e0415af2948bdfadbbb3f434b5b68767fa9298721b87aafed346b6df"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "scarlettgroup"
+  ],
+  "victim": {
+    "name": "redbridgedta.com"
+  },
+  "actorNames": [
+    "Scarlettgroup"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49901",
+      "name": "redbridgedta.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01326",
+      "name": "Scarlettgroup",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "scarlettgroup|redbridgedta.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/scarlettgroup"
+  ],
+  "texts": {
+    "en": {
+      "title": "redbridgedta.com ransomware attack (Scarlettgroup, 2026)",
+      "summary": "redbridgedta.com was named on the Scarlettgroup data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre redbridgedta.com (Scarlettgroup, 2026)",
+      "summary": "redbridgedta.com a été désigné sur le site de fuite (extorsion) du groupe Scarlettgroup le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:11.593Z",
+  "updatedAt": "2026-12-12T05:49:11.593Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14209",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:gmpenscorporateoffice",
+    "hash": "24d4d5090f717ec0068c6c196f9045810cb48e97229d6b2cddab5a48ebde93f1"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "GM Pens Corporate Office"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49868",
+      "name": "GM Pens Corporate Office"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|GM Pens Corporate Office"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "GM Pens Corporate Office ransomware attack (TheGentlemen, 2026)",
+      "summary": "GM Pens Corporate Office was named on the TheGentlemen data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre GM Pens Corporate Office (TheGentlemen, 2026)",
+      "summary": "GM Pens Corporate Office a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:09.104Z",
+  "updatedAt": "2026-12-12T05:49:09.104Z"
+}

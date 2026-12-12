@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14204",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:chyuantoonglogistics",
+    "hash": "43fae0b2b96ae9ad542a96554cd690c0f6aa042974804c18defb1a8e842b057b"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Chyuan Toong Logistics"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49863",
+      "name": "Chyuan Toong Logistics"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Chyuan Toong Logistics"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Chyuan Toong Logistics ransomware attack (TheGentlemen, 2026)",
+      "summary": "Chyuan Toong Logistics was named on the TheGentlemen data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Chyuan Toong Logistics (TheGentlemen, 2026)",
+      "summary": "Chyuan Toong Logistics a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-12T05:49:08.772Z",
+  "updatedAt": "2026-12-12T05:49:08.772Z"
+}

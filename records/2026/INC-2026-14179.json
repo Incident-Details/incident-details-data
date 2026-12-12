@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-14179",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-orange-belgium",
+    "hash": "b9a7f38e5c39f6a8ee9dd141fb358968771091c0af87e4f61bc6d6296bfc805d"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "figures": {
+    "peopleAffected": 29946
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Orange Belgium"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49839",
+      "name": "Orange Belgium"
+    }
+  ],
+  "references": [
+    "https://www.dhnet.be/dernieres-depeches/2026/12/10/les-donnees-didentification-de-30000-clients-de-hey-piratees-ZTBTWITGN5BJXHZBW7WNNPMBRQ/",
+    "https://frenchbreaches.com/alertes/hey-orange-belgique-cyberattaque-fuite-donnees-abonnes-mxic8n7876qstf8lhw5",
+    "https://www.cyberattaque.org/cyberattaque-chez-hey-orange-les-donnees-didentite-de-30-000-clients-derobees/",
+    "https://bonjourlafuite.eu.org/#hey-2026-12-10",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnVRdjlmNjlDSEhybzVhMU1HZ0R5MWQxSERpWnJtbVNlSGVsek9PUThIb1FGb2xXZ2M3Q290VVFkaFp4bmxybWFJTy03OGRBN3RsTXZVMm9peGpxSkplNjZPelJNSlA3U0lZRkh0Y1FZUUo5c0VQTmVhVGUzTElXblgteUZpOTR5Y1EtUVlDQjQ2NzRCNGUtM2xPVjJTOUZTdGczdkR1enhfMXVDdEE?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEtQYkpMNE1DWHhDNjNla0xmQ1BjLTFkWGR2ZXFtVlF1RGxQV2ZDTUZiU1hXbXdRV1NSM2JQOFJ0WkFHbGJ4WVdscXJJQ0k0eU52Zlp3dzVxaEdCdHF2R0FJVVQ5VThRMnhLRWFULVFaNWZtOXg0Qno5WnF6NHdYb3Q0LXFZSnRURGZKU3dpeHl3Z3ZJbzFTTHlXaTdCak1xU0lnR184blotVkU?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Orange Belgium: identity data of 29,946 hey! customers copied",
+      "summary": "Orange Belgium said on 10 December 2026, according to a Belga dispatch, that a cybersecurity incident on one of the IT platforms of hey!, its digital brand, let intruders view and copy the data of 29,946 customers who ordered between hey!'s 2021 launch and January 2023. The operator says the data are mainly names, dates of birth, national register numbers and identity card numbers, with contact details and customer numbers, and for a minority SIM card, bank account or VAT numbers; logins, passwords and PIN/PUK codes were not exposed. It says there is no sign of misuse so far, that Orange Cyberdefense is handling the response, that the authorities were informed and a complaint filed with the prosecutor, and that the customers concerned were told individually."
+    },
+    "fr": {
+      "title": "Orange Belgique : données d'identité de 29 946 clients hey! copiées",
+      "summary": "Orange Belgique a annoncé le 10 décembre 2026, selon une dépêche Belga, qu'un incident de cybersécurité sur l'une des plateformes informatiques de hey!, sa marque digitale, a permis de consulter et de copier les données de 29 946 clients ayant passé commande entre le lancement de hey! en 2021 et janvier 2023. Selon l'opérateur, il s'agit principalement de noms, dates de naissance, numéros de registre national et numéros de carte d'identité, ainsi que de coordonnées et numéros de client, et pour une minorité de numéros de carte SIM, de compte bancaire ou de TVA ; identifiants, mots de passe et codes PIN/PUK ne sont pas concernés. Il dit n'avoir constaté aucune utilisation malveillante à ce stade, avoir mobilisé Orange Cyberdefense, averti les autorités et déposé plainte auprès du parquet, et avoir informé individuellement les clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-12T05:48:41.442Z",
+  "createdAt": "2026-12-12T05:48:41.442Z",
+  "updatedAt": "2026-12-12T05:48:41.442Z"
+}
