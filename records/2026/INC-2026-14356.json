@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-14356",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-los-angeles-department-of-water-and-power",
+    "hash": "af8bd1e8b75e981e58b8cf3aec86ac02f87a052bb03a92b6153686fc3303b947"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-06",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Los Angeles Department of Water and Power"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50016",
+      "name": "Los Angeles Department of Water and Power"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/ladwp-california-cyber-incident-payment-portal/?utm_source=rss",
+    "https://maintenance.ladwp.com/"
+  ],
+  "texts": {
+    "en": {
+      "title": "LADWP takes customer portal offline after attempted malicious activity",
+      "summary": "The Los Angeles Department of Water and Power said its cybersecurity teams saw attempted malicious activity on its customer self-service portal on 6 December 2026 and removed the affected servers, leaving customers unable to view accounts or pay online; the portal was still offline on 11 December, DysruptionHub reported. LADWP said it had no evidence of unauthorised access to customer information and set up a temporary payment page and phone, in-person and mail options."
+    },
+    "fr": {
+      "title": "LADWP coupe son portail clients après une tentative d'activité malveillante",
+      "summary": "Le Los Angeles Department of Water and Power indique que ses équipes de cybersécurité ont observé le 6 décembre 2026 une tentative d'activité malveillante sur son portail clients et ont retiré les serveurs touchés, empêchant les clients de consulter leur compte ou de payer en ligne ; le portail était toujours coupé le 11 décembre, selon DysruptionHub. LADWP dit n'avoir aucune preuve d'accès non autorisé aux données des clients et a mis en place une page de paiement temporaire ainsi que des paiements par téléphone, au guichet et par courrier."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:05.964Z",
+  "createdAt": "2026-12-13T20:56:05.964Z",
+  "updatedAt": "2026-12-13T20:56:05.964Z"
+}

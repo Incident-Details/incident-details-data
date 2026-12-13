@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-14351",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-japanese-bankers-association",
+    "hash": "0120bfceaf722e6584b4a4d0acfb720524923583590f0e80abd1edf7ef9cdfbe"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 124000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Japanese Bankers Association"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50012",
+      "name": "Japanese Bankers Association"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194095"
+  ],
+  "texts": {
+    "en": {
+      "title": "Japanese Bankers Association: credit centre data of 124,000 may have leaked",
+      "summary": "The Japanese Bankers Association said a system of its personal credit information centre, used to take online requests to register lost or stolen ID documents and to view one's own loan records, was hit by a cyberattack detected on 9 December 2026, Security NEXT reported on 11 December. Data of about 124,000 people who applied online since 14 September may have leaked: names, addresses, dates of birth, phone numbers, email addresses and for some their employer, and for about 8,000 disclosure applicants a report containing their loan information."
+    },
+    "fr": {
+      "title": "Association des banquiers japonais : les données de 124 000 personnes ont pu fuiter",
+      "summary": "L'Association des banquiers japonais a indiqué qu'un système de son centre d'information sur le crédit des particuliers, qui reçoit en ligne les déclarations de pièces d'identité perdues ou volées et les demandes de consultation de son propre dossier de crédit, avait été visé par une cyberattaque détectée le 9 décembre 2026, a rapporté Security NEXT le 11 décembre. Les données d'environ 124 000 personnes ayant fait une demande en ligne depuis le 14 septembre ont pu fuiter : noms, adresses, dates de naissance, téléphones, e-mails et, pour certaines, l'employeur, ainsi que, pour environ 8 000 demandeurs de consultation, un relevé contenant leurs informations de crédit."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:05.345Z",
+  "createdAt": "2026-12-13T20:56:05.345Z",
+  "updatedAt": "2026-12-13T20:56:05.345Z"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-14384",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-pll-lot",
+    "hash": "132eb8a9ad5769d07885927ddd603ea6db03a8d0ac93a4d325b4817b06c3806f"
+  },
+  "disclosedOn": "2026-12-12",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "PLL LOT"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50048",
+      "name": "PLL LOT"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/atak-hakerski-na-systemy-reklamacyjne-pll-lot-sprawcy-pobrali-dane"
+  ],
+  "texts": {
+    "en": {
+      "title": "LOT Polish Airlines: complaints data taken via supplier",
+      "summary": "Polska Grupa Lotnicza said, as cited by PAP Biznes and reported on 12 December 2026, that the provider running LOT Polish Airlines' complaints systems had been attacked and that the intruders downloaded part of the carrier's data before access was blocked. Preliminary findings indicate the attackers used login credentials taken from the provider. Neither the supplier, the kind of data nor the number of passengers affected was disclosed."
+    },
+    "fr": {
+      "title": "LOT Polish Airlines : données de réclamations volées via un prestataire",
+      "summary": "Polska Grupa Lotnicza a indiqué, selon PAP Biznes cité le 12 décembre 2026, que le prestataire gérant les systèmes de réclamations de LOT Polish Airlines avait été attaqué et que les intrus avaient téléchargé une partie des données du transporteur avant que l’accès ne soit bloqué. Les premières constatations indiquent que les attaquants ont utilisé des identifiants dérobés au prestataire. Ni le prestataire, ni la nature des données, ni le nombre de passagers concernés n’ont été communiqués."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:08.853Z",
+  "createdAt": "2026-12-13T20:56:08.853Z",
+  "updatedAt": "2026-12-13T20:56:08.853Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-14390",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-uk-atomic-energy-authority",
+    "hash": "77aa67a30d7860de9aac6d374959b025ee969afba2a34bb57fa136cd86c4100d"
+  },
+  "disclosedOn": "2026-12-12",
+  "occurredOn": "2026-12-09",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "professional-services",
+    "public-administration"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "UK Atomic Energy Authority"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50054",
+      "name": "UK Atomic Energy Authority"
+    }
+  ],
+  "references": [
+    "https://uk.news.yahoo.com/uk-nuclear-agency-culham-suspended-092514799.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "UK Atomic Energy Authority suspends work after cyber incident",
+      "summary": "The UK Atomic Energy Authority detected a cyber incident on 9 December 2026, shut some of its Microsoft services as a precaution and paused some activities, warning staff that some work might not get done. The authority said all its operational sites and activity remained safe and secure, and by 12 December said the incident was contained and a phased return to normal operations had begun. The National Cyber Security Centre is investigating; no compromise of data has been confirmed and no perpetrator named."
+    },
+    "fr": {
+      "title": "L’autorité britannique de l’énergie atomique suspend des activités",
+      "summary": "L’Autorité britannique de l’énergie atomique (UKAEA) a détecté un incident informatique le 9 décembre 2026, a coupé par précaution certains de ses services Microsoft et suspendu une partie de ses activités, prévenant son personnel que certains travaux ne pourraient être menés. L’autorité a assuré que tous ses sites et activités opérationnels restaient sûrs, et indiquait le 12 décembre que l’incident était maîtrisé et qu’un retour progressif à la normale avait commencé. Le National Cyber Security Centre enquête ; aucune compromission de données n’est confirmée et aucun auteur n’a été désigné."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:09.395Z",
+  "createdAt": "2026-12-13T20:56:09.395Z",
+  "updatedAt": "2026-12-13T20:56:09.395Z"
+}

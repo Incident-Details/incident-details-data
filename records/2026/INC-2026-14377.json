@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14377",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-city-of-alamogordo",
+    "hash": "c117a2a2d8848502ab06d612cb761f26c4e1393d03e96f1b5ed4179923262f4e"
+  },
+  "disclosedOn": "2026-12-12",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "City of Alamogordo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50040",
+      "name": "City of Alamogordo"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/alamogordo-new-mexico-city-hall-cyber-incident/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Alamogordo takes City Hall computers offline after cyber threat",
+      "summary": "The City of Alamogordo, New Mexico, took City Hall computers offline and limited services to essential functions after staff detected a cyber threat, its city manager told Alamogordo Town News, as DysruptionHub reported on 12 December 2026. He said the city had received a demand that it will not pay; utility payments and permits could be delayed, while emergency dispatch and water systems kept working. Law enforcement is helping investigate; whether files were encrypted or copied was not said."
+    },
+    "fr": {
+      "title": "Alamogordo met hors ligne les ordinateurs de sa mairie après une cybermenace",
+      "summary": "La ville d'Alamogordo (Nouveau-Mexique) a mis hors ligne les ordinateurs de sa mairie et limité ses services à l'essentiel après que le personnel a détecté une cybermenace, a déclaré son directeur général à Alamogordo Town News, selon DysruptionHub le 12 décembre 2026. Il indique que la ville a reçu une demande qu'elle ne paiera pas ; les paiements des services publics et les permis pourraient être retardés, tandis que les secours et le réseau d'eau fonctionnent. Les forces de l'ordre participent à l'enquête ; on ignore si des fichiers ont été chiffrés ou copiés."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:08.299Z",
+  "createdAt": "2026-12-13T20:56:08.300Z",
+  "updatedAt": "2026-12-13T20:56:08.300Z"
+}

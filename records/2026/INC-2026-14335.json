@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-14335",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-zwiazek-pilki-recznej-w-polsce",
+    "hash": "9b7c7ef218172288b45b93cfdcaed60275d4527432bb0e18ebc79ff55a5a5476"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Związek Piłki Ręcznej w Polsce"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49994",
+      "name": "Związek Piłki Ręcznej w Polsce"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/przejeto-konto-zwiazku-pilki-recznej-w-polsce-mecz-byl-ustawiony"
+  ],
+  "texts": {
+    "en": {
+      "title": "Polish Handball Federation's X account hijacked",
+      "summary": "The X account of the Polish Handball Federation (ZPRP) was temporarily taken over by unknown attackers, who posted a vulgar message in Ukrainian claiming that Poland's 32-24 win over Ukraine in the women's match of 7 December 2026 had been rigged. ZPRP spokesperson Maciej Szarek confirmed the unauthorised takeover of the official account, CyberDefence24 reported on 10 December; access was quickly restored."
+    },
+    "fr": {
+      "title": "Fédération polonaise de handball : compte X piraté",
+      "summary": "Le compte X de la Fédération polonaise de handball (ZPRP) a été temporairement pris en main par des inconnus, qui y ont publié un message vulgaire en ukrainien affirmant que la victoire 32-24 de la Pologne sur l’Ukraine lors du match féminin du 7 décembre 2026 était truquée. Le porte-parole de la ZPRP, Maciej Szarek, a confirmé la prise de contrôle non autorisée du compte officiel, selon CyberDefence24 le 10 décembre ; l’accès a été rapidement rétabli."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:03.633Z",
+  "createdAt": "2026-12-13T20:56:03.633Z",
+  "updatedAt": "2026-12-13T20:56:03.633Z"
+}

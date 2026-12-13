@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-14379",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-douglas",
+    "hash": "6f799181c9c08865491556189b716b59b7c0afd546942db0a86a7c7db40e6476"
+  },
+  "disclosedOn": "2026-12-12",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Douglas"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50043",
+      "name": "Douglas"
+    }
+  ],
+  "references": [
+    "https://borncity.com/blog/2026/12/12/sicherheits-news-zum-12-12-2026-douglas-fritz-berger-etc/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Douglas: customer data taken from its customer data platform",
+      "summary": "Perfume and cosmetics retailer Douglas told customers, in a letter described by Borns IT-Blog on 12 December 2026, that its IT had detected unauthorised access to its customer data platform on 9 December and that customer data had been taken; names, contact details and other profile information may be affected, while payment data and passwords reportedly are not. The company reported the incident to the North Rhine-Westphalia criminal police office (LKA NRW) and the state data protection authority (LDI NRW), warned customers about phishing and is still investigating. No number of customers was given."
+    },
+    "fr": {
+      "title": "Douglas : données clients dérobées sur sa plateforme de données clients",
+      "summary": "Le parfumeur Douglas a informé ses clients, dans un courrier décrit par le Borns IT-Blog le 12 décembre 2026, que son informatique avait détecté le 9 décembre un accès non autorisé à sa plateforme de données clients et que des données avaient été dérobées ; noms, coordonnées et autres informations de profil peuvent être concernés, mais pas, selon le courrier, les données de paiement ni les mots de passe. L’entreprise a signalé l’incident à l’office de police criminelle de Rhénanie-du-Nord-Westphalie (LKA NRW) et à l’autorité régionale de protection des données (LDI NRW), a mis en garde ses clients contre l’hameçonnage et poursuit son enquête. Aucun nombre de clients n’a été donné."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:08.514Z",
+  "createdAt": "2026-12-13T20:56:08.514Z",
+  "updatedAt": "2026-12-13T20:56:08.514Z"
+}

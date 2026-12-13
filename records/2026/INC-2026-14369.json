@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14369",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-santa-casa-da-misericordia-de-lisboa",
+    "hash": "95cec75495bf2ae144e58cd0def99e427229924f205e36adc33de8acbba83955"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "PT"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Santa Casa da Misericórdia de Lisboa"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50027",
+      "name": "Santa Casa da Misericórdia de Lisboa"
+    }
+  ],
+  "references": [
+    "https://tek.sapo.pt/noticias/internet/artigos/ciberataque-deixa-portal-e-app-dos-jogos-santa-casa-em-baixo-apostas-validas-e-euromilhoes-de-hoje-assegurado/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Jogos Santa Casa portal and app down after cyberattack",
+      "summary": "Santa Casa da Misericórdia de Lisboa, which runs Portugal's state lottery and betting games, confirmed on 11 December 2026 that a cyberattack had affected the web portal and mobile app of Jogos Santa Casa, which were unavailable that day; according to SAPO Tek the attack took place on 10 December. The institution said it activated its incident response procedures, that bets placed through digital channels remained valid, and that the evening's EuroMillions draw would go ahead, while sales continued through its retail network. It did not say whether users' personal data was compromised."
+    },
+    "fr": {
+      "title": "Jogos Santa Casa : portail et application hors service après une cyberattaque",
+      "summary": "La Santa Casa da Misericórdia de Lisboa, qui gère les loteries et jeux d’État au Portugal, a confirmé le 11 décembre 2026 qu’une cyberattaque avait touché le portail web et l’application mobile des Jogos Santa Casa, indisponibles ce jour-là ; selon SAPO Tek, l’attaque a eu lieu le 10 décembre. L’institution dit avoir activé ses procédures de réponse aux incidents, que les paris passés en ligne restaient valables et que le tirage de l’EuroMillions du soir aurait lieu, les ventes se poursuivant dans son réseau de points de vente. Elle n’a pas précisé si des données personnelles d’utilisateurs avaient été compromises."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:07.264Z",
+  "createdAt": "2026-12-13T20:56:07.264Z",
+  "updatedAt": "2026-12-13T20:56:07.264Z"
+}

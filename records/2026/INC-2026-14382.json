@@ -1,0 +1,49 @@
+{
+  "id": "INC-2026-14382",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-klinikum-chemnitz",
+    "hash": "de21250dd2e8411d385b063eece0f6ac660ac6ce54b7389909d6fb1ef931ac42"
+  },
+  "disclosedOn": "2026-12-12",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Klinikum Chemnitz"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50046",
+      "name": "Klinikum Chemnitz"
+    }
+  ],
+  "references": [
+    "https://borncity.com/blog/2026/12/12/sicherheitsvorfaelle-klinikum-chemnitz-und-online-apotheke-apolux-de/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Klinikum Chemnitz: attacker gets in through a lab web server",
+      "summary": "Klinikum Chemnitz suffered a cyberattack on its IT during the week to 12 December 2026, according to a hospital spokeswoman quoted by Freie Presse and relayed by Borns IT-Blog: the attacker entered through a laboratory web server and tried to reach other systems, but IT stopped this within minutes, isolated the server and cut it off from the internet. Lab tests continue, but results can no longer be sent to partners outside the hospital, and the affected lab systems are due to restart the following week; normal clinical work continues. Whether patient data leaked has not been confirmed."
+    },
+    "fr": {
+      "title": "Klinikum Chemnitz : un attaquant entre par un serveur web du laboratoire",
+      "summary": "Le Klinikum Chemnitz a subi une cyberattaque contre son informatique au cours de la semaine précédant le 12 décembre 2026, selon une porte-parole de l’hôpital citée par la Freie Presse et reprise par le Borns IT-Blog : l’attaquant est entré par un serveur web du laboratoire et a tenté d’atteindre d’autres systèmes, mais l’informatique l’a stoppé en quelques minutes, a isolé le serveur et l’a coupé d’internet. Les analyses se poursuivent, mais les résultats ne peuvent plus être transmis aux partenaires extérieurs, et les systèmes du laboratoire doivent redémarrer la semaine suivante ; l’activité clinique continue normalement. Une fuite de données de patients n’est pas confirmée."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:08.725Z",
+  "createdAt": "2026-12-13T20:56:08.725Z",
+  "updatedAt": "2026-12-13T20:56:08.725Z"
+}

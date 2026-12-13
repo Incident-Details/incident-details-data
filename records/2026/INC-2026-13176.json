@@ -18,13 +18,16 @@
   "sectors": [
     "unknown"
   ],
+  "countries": [
+    "FR"
+  ],
   "tags": [
     "ransomware",
     "leak-site",
     "alduin"
   ],
   "victim": {
-    "name": "Reserver.fr - 34K"
+    "name": "Reserver.fr"
   },
   "actorNames": [
     "Alduin"
@@ -33,7 +36,7 @@
     {
       "role": "victim",
       "ref": "ORG-48609",
-      "name": "Reserver.fr - 34K"
+      "name": "Reserver.fr"
     },
     {
       "role": "actor",
@@ -50,15 +53,15 @@
   ],
   "texts": {
     "en": {
-      "title": "Reserver.fr - 34K ransomware attack (Alduin, 2026)",
-      "summary": "Reserver.fr - 34K was named on the Alduin data-leak (extortion) site on 4 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Reserver.fr ransomware attack (Alduin, 2026)",
+      "summary": "Reserver.fr was named on the Alduin data-leak (extortion) site on 4 December 2026. The record rests on the group's listing, as RansomLook recorded it."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Reserver.fr - 34K (Alduin, 2026)",
-      "summary": "Reserver.fr - 34K a été désigné sur le site de fuite (extorsion) du groupe Alduin le 4 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Attaque par rançongiciel contre Reserver.fr (Alduin, 2026)",
+      "summary": "Reserver.fr a été désigné sur le site de fuite (extorsion) du groupe Alduin le 4 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
     }
   },
   "publishedAt": "2026-12-04T12:00:00.000Z",
   "createdAt": "2026-12-05T14:00:01.314Z",
-  "updatedAt": "2026-12-05T14:00:01.314Z"
+  "updatedAt": "2026-12-13T20:56:40.912Z"
 }

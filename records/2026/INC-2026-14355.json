@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14355",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-la-malle-postale",
+    "hash": "26f61cccb93fe95c949708af94e4a01a8b81aa2fd0d376371104595e632cdd5f"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "La Malle Postale"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50015",
+      "name": "La Malle Postale"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/la-malle-postale-mxje7sygd8rmt7qm1w"
+  ],
+  "texts": {
+    "en": {
+      "title": "La Malle Postale: intrusion into its online shop",
+      "summary": "La Malle Postale, a luggage-transfer company for hikers based in Le Puy-en-Velay, told customers of its online shop, as FrenchBreaches reported on 11 December 2026, that its technical team had found an intrusion on 9 December through a vulnerability in one module of the shop. The notice lists names, contact and postal details, dates of birth where given, order histories, invoices, customer-service messages and protected passwords as possibly exposed; card data is handled by an outside payment provider. The shop was suspended, rebuilt on a new server and back online on 11 December; no exfiltration had been observed, the CNIL was reportedly informed, and FrenchBreaches could not independently authenticate the notice."
+    },
+    "fr": {
+      "title": "La Malle Postale : intrusion dans sa boutique en ligne",
+      "summary": "La Malle Postale, entreprise de transport de bagages pour randonneurs installée au Puy-en-Velay, a informé les clients de sa boutique en ligne, comme l'a rapporté FrenchBreaches le 11 décembre 2026, que ses équipes techniques avaient découvert le 9 décembre une intrusion passée par une vulnérabilité d'un module de la boutique. La notification cite comme possiblement exposés les noms, coordonnées et adresses, dates de naissance si renseignées, historiques de commande, factures, échanges avec le service client et mots de passe protégés ; les paiements par carte passent par un prestataire externe. La boutique a été suspendue, reconstruite sur un nouveau serveur et rouverte le 11 décembre ; aucune exfiltration n'a été constatée, la CNIL aurait été informée, et FrenchBreaches n'a pas pu authentifier la notification de façon indépendante."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:05.886Z",
+  "createdAt": "2026-12-13T20:56:05.887Z",
+  "updatedAt": "2026-12-13T20:56:05.887Z"
+}

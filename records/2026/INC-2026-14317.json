@@ -1,0 +1,49 @@
+{
+  "id": "INC-2026-14317",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-09-holiday-ktv",
+    "hash": "2ca6680eba3cb5ad4ef577121b193ae91a80c415a7e8d24b96a0926c52d190b5"
+  },
+  "disclosedOn": "2026-12-09",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "TW"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Holiday KTV"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49974",
+      "name": "Holiday KTV"
+    }
+  ],
+  "references": [
+    "https://mopsov.twse.com.tw/mops/web/ajax_t05st01"
+  ],
+  "texts": {
+    "en": {
+      "title": "Holiday KTV: internal systems breached by hackers",
+      "summary": "Taiwanese karaoke chain Holiday KTV (好樂迪, TWSE 9943) disclosed in a stock-exchange filing on 9 December 2026 that its IT staff detected, during routine maintenance, that hackers had broken into some internal information systems. The company cut the affected hosts off from internal and external networks, suspended some internal systems and called in security consultants; it said stores, reservations and checkout kept working and that it had found no leak of member data or core confidential files so far, while forensics continued."
+    },
+    "fr": {
+      "title": "Holiday KTV : intrusion dans des systèmes internes",
+      "summary": "La chaîne taïwanaise de karaoké Holiday KTV (好樂迪, TWSE 9943) a déclaré dans un avis boursier du 9 décembre 2026 que ses équipes informatiques avaient détecté, lors d’une maintenance de routine, l’intrusion de pirates dans une partie de ses systèmes internes. L’entreprise a isolé les serveurs touchés des réseaux interne et externe, suspendu certains systèmes internes et fait appel à des consultants en sécurité ; elle indique que les magasins, les réservations et les caisses fonctionnent normalement et qu’aucune fuite de données de membres ou de fichiers confidentiels n’a été constatée à ce stade, l’analyse se poursuivant."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:01.456Z",
+  "createdAt": "2026-12-13T20:56:01.456Z",
+  "updatedAt": "2026-12-13T20:56:01.456Z"
+}

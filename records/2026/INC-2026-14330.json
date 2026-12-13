@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-14330",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-puerto-rico-innovation-and-technology-service",
+    "hash": "ca72b9a9be46242a3fb0dc33e395b150d875ffe6fa366858ebf3b41a956909c3"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "PR"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Puerto Rico Innovation and Technology Service"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49990",
+      "name": "Puerto Rico Innovation and Technology Service"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/puerto-rico-government-servers-cyberattack-attempt/?utm_source=rss",
+    "https://periodicoelsolpr.com/prits-informa-que-el-gobierno-bloqueo-intentos-de-acceso-no-autorizado-a-sus-servidores/"
+  ],
+  "texts": {
+    "en": {
+      "title": "PRITS isolates Puerto Rico government servers after intrusion attempts",
+      "summary": "The Puerto Rico Innovation and Technology Service (PRITS) said on 10 December 2026 that security controls at several government agencies had detected and blocked unauthorised access attempts linked to a flaw in applications running on Microsoft IIS web servers, and that the servers concerned were isolated until each agency's fixes are validated. The isolation disrupted services, including the WIC nutrition programme until it returned and the municipal revenue collection centre, DysruptionHub reported. PRITS said its preliminary review found no evidence that residents' information was copied or disclosed."
+    },
+    "fr": {
+      "title": "PRITS isole des serveurs du gouvernement portoricain après des tentatives d'intrusion",
+      "summary": "Le Puerto Rico Innovation and Technology Service (PRITS) a indiqué le 10 décembre 2026 que les contrôles de sécurité de plusieurs agences gouvernementales avaient détecté et bloqué des tentatives d'accès non autorisé liées à une faille d'applications hébergées sur des serveurs web Microsoft IIS, et que les serveurs concernés resteraient isolés jusqu'à validation des correctifs de chaque agence. Cet isolement a perturbé des services, dont le programme d'aide alimentaire WIC jusqu'à son rétablissement et le centre de recouvrement des recettes municipales, selon DysruptionHub. PRITS affirme que son analyse préliminaire n'a trouvé aucune preuve de copie ou de divulgation de données des habitants."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:03.207Z",
+  "createdAt": "2026-12-13T20:56:03.207Z",
+  "updatedAt": "2026-12-13T20:56:03.207Z"
+}

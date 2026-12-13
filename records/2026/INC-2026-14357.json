@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-14357",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-ministry-of-development-and-technology",
+    "hash": "56295c821432ec3331ca3b05a990187d7d50bdc3a9079790e6fa88b0f61caf4f"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Ministry of Development and Technology"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50017",
+      "name": "Ministry of Development and Technology"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-biznesgovpl-gawkowski-prewencyjne-wylaczenie"
+  ],
+  "texts": {
+    "en": {
+      "title": "Poland's biznes.gov.pl portal taken offline after cyberattack",
+      "summary": "Poland's Deputy Prime Minister and Digital Affairs Minister Krzysztof Gawkowski confirmed on 11 December 2026 that the government business services portal biznes.gov.pl had been hit by a cyberattack and was taken offline as a precaution. According to CyberDefence24, a team from the Ministry of Development and Technology identified and stopped the attack, and the Central IT Centre (COI) was checking whether linked state services were affected. No data loss was reported and no restoration date was given."
+    },
+    "fr": {
+      "title": "Pologne : le portail biznes.gov.pl coupé après une cyberattaque",
+      "summary": "Le vice-Premier ministre et ministre polonais du Numérique, Krzysztof Gawkowski, a confirmé le 11 décembre 2026 que le portail public de services aux entreprises biznes.gov.pl avait subi une cyberattaque et avait été coupé par précaution. Selon CyberDefence24, une équipe du ministère du Développement et de la Technologie a repéré et stoppé l’attaque, et le Centre informatique central (COI) vérifiait si des services publics liés étaient touchés. Aucune perte de données n’a été signalée et aucune date de rétablissement n’a été donnée."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:06.041Z",
+  "createdAt": "2026-12-13T20:56:06.042Z",
+  "updatedAt": "2026-12-13T20:56:06.042Z"
+}

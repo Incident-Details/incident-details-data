@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14325",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-interfel",
+    "hash": "94c7a7622650e7a92c3170cc7cee02299129a5f06520d55e56fa37ccd03c0e5c"
+  },
+  "eventKey": "chain:id-2026-12-10-limpide",
+  "disclosedOn": "2026-12-10",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Interfel"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49983",
+      "name": "Interfel"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49977",
+      "name": "Limpide",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14326",
+      "createdAt": "2026-12-13T20:56:23.287Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/interfel-cyberattaque-fuite-donnees-professionnels-limpide-mxhykd3a3s8q7lvbnjd"
+  ],
+  "texts": {
+    "en": {
+      "title": "Interfel: members' account data exposed at web agency Limpide",
+      "summary": "FrenchBreaches reported on 10 December 2026 that data from the website of Interfel, the French interprofessional body for fresh fruit and vegetables, had been exposed through a flaw in a backup system used by its web agency Limpide. In the extracts it reviewed it counted 5,963 professional account records with identifiers and emails, 9,197 contribution records tied to company SIRET numbers, connection logs with IP addresses and two sets of the association's own bank details; names, postal addresses and mobile numbers also appear. FrenchBreaches says it found no sign that Interfel's own systems were breached, and neither Interfel nor Limpide had confirmed the incident."
+    },
+    "fr": {
+      "title": "Interfel : données de comptes professionnels exposées chez l'agence web Limpide",
+      "summary": "FrenchBreaches a rapporté le 10 décembre 2026 que des données du site d'Interfel, l'interprofession française des fruits et légumes frais, avaient été exposées par une faille dans un dispositif de sauvegarde de son agence web Limpide. Dans les extraits examinés, il a compté 5 963 comptes professionnels avec identifiants et e-mails, 9 197 enregistrements de cotisations liés à des numéros SIRET, des journaux de connexion avec adresses IP et deux coordonnées bancaires de l'association elle-même ; des noms, adresses postales et numéros de mobile y figurent aussi. FrenchBreaches n'a relevé aucun signe d'intrusion dans les systèmes d'Interfel, et ni Interfel ni Limpide n'avaient confirmé l'incident."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:02.497Z",
+  "createdAt": "2026-12-13T20:56:02.497Z",
+  "updatedAt": "2026-12-13T20:56:02.497Z"
+}

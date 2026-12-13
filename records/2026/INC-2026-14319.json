@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14319",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-adista",
+    "hash": "a81e9ace57fdf1028af30ceacfb622ee852bf8d32e663ea8a834d0017c8f3f56"
+  },
+  "eventKey": "chain:id-2026-12-10-limpide",
+  "disclosedOn": "2026-12-10",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Adista"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49976",
+      "name": "Adista"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49977",
+      "name": "Limpide",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14326",
+      "createdAt": "2026-12-13T20:56:23.221Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/adista-cyberattaque-fuite-donnees-prospects-limpide-mxhyo5aao45jjw95n7"
+  ],
+  "texts": {
+    "en": {
+      "title": "Adista: prospect form data exposed at web agency Limpide",
+      "summary": "FrenchBreaches reported on 10 December 2026 that data gathered through the website of Adista, a French provider of IT, cloud and telecom services to businesses, had been exposed through a flaw in a backup system used by its web agency Limpide. In the extracts it reviewed, FrenchBreaches counted 7,854 prospect records with 4,314 distinct email addresses, plus contact-form entries holding the subject of business requests; it says no names, postal addresses, phone numbers or bank details appear as separate fields. Neither Adista nor Limpide had confirmed the incident at publication."
+    },
+    "fr": {
+      "title": "Adista : données de prospects exposées chez l'agence web Limpide",
+      "summary": "FrenchBreaches a rapporté le 10 décembre 2026 que des données recueillies par le site d'Adista, fournisseur français de services informatiques, cloud et télécoms aux entreprises, avaient été exposées par une faille dans un dispositif de sauvegarde de son agence web Limpide. Dans les extraits examinés, FrenchBreaches a compté 7 854 fiches de prospects comportant 4 314 adresses e-mail distinctes, ainsi que des formulaires de contact contenant l'objet de demandes commerciales ; il précise qu'aucun nom, adresse postale, numéro de téléphone ou donnée bancaire n'y figure dans un champ distinct. Ni Adista ni Limpide n'avaient confirmé l'incident à la publication."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:01.745Z",
+  "createdAt": "2026-12-13T20:56:01.746Z",
+  "updatedAt": "2026-12-13T20:56:01.746Z"
+}

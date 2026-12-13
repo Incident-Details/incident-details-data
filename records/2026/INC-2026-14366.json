@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-14366",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-polska-akcja-humanitarna",
+    "hash": "afa55cbc32a38c5fd9719104c19fe64b0f977facf99cc085d229d975a9f486e4"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Polska Akcja Humanitarna"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50024",
+      "name": "Polska Akcja Humanitarna"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zhakowano-pajacyka-wyciekly-dane-darczyncow"
+  ],
+  "texts": {
+    "en": {
+      "title": "Polish Humanitarian Action: Pajacyk donors' data leaked",
+      "summary": "Polish Humanitarian Action (PAH) said its Pajacyk children's support programme website had been hacked, with PAH learning of the incident on 7 December 2026, CyberDefence24 reported on 11 December. Names, email addresses, phone numbers and the number of donations of donors who gave through pajacyk.pl between February 2021 and 8 December 2026 leaked; PAH says home addresses and financial data were not affected. The number of donors affected and the method of attack were not disclosed."
+    },
+    "fr": {
+      "title": "Polska Akcja Humanitarna : fuite des données des donateurs de Pajacyk",
+      "summary": "L’ONG Polska Akcja Humanitarna (PAH) a indiqué que le site de son programme d’aide à l’enfance Pajacyk avait été piraté, l’incident lui ayant été signalé le 7 décembre 2026, selon CyberDefence24 le 11 décembre. Les noms, e-mails, téléphones et nombre de dons des donateurs ayant donné via pajacyk.pl entre février 2021 et le 8 décembre 2026 ont fuité ; PAH affirme que les adresses et les données financières ne sont pas concernées. Le nombre de donateurs touchés et le mode d’attaque n’ont pas été communiqués."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:06.910Z",
+  "createdAt": "2026-12-13T20:56:06.911Z",
+  "updatedAt": "2026-12-13T20:56:06.911Z"
+}

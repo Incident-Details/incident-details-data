@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-14326",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-limpide",
+    "hash": "641d766f7c09a3b4825077c3f71f1bd4ae18d2c120cc668301fbde01241e4ccc"
+  },
+  "eventKey": "chain:id-2026-12-10-limpide",
+  "disclosedOn": "2026-12-10",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "downstreamOrgs": 3
+  },
+  "victim": {
+    "name": "Limpide"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49977",
+      "name": "Limpide"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49976",
+      "name": "Adista"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49983",
+      "name": "Interfel"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49984",
+      "name": "Soclova"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/adista-cyberattaque-fuite-donnees-prospects-limpide-mxhyo5aao45jjw95n7",
+    "https://frenchbreaches.com/alertes/interfel-cyberattaque-fuite-donnees-professionnels-limpide-mxhykd3a3s8q7lvbnjd",
+    "https://frenchbreaches.com/alertes/soclova-cyberattaque-fuite-donnees-logement-limpide-mxhyho880sm95krzkiq"
+  ],
+  "texts": {
+    "en": {
+      "title": "Limpide: client websites' form data exposed through a backup flaw",
+      "summary": "FrenchBreaches reported on 10 December 2026 that data collected through websites built by Limpide, a French web agency, had been exposed by a security flaw in a backup system the agency uses; the flaw reportedly dates from September 2026 and has since been fixed. FrenchBreaches says it reviewed extracts concerning three of the agency's clients, Adista, Interfel and Soclova, including contact-form submissions, prospect and account records. Neither Limpide nor its clients had confirmed the incident at publication, no criminal group has claimed it, and the nature and extent of the flaw are not established."
+    },
+    "fr": {
+      "title": "Limpide : données des formulaires de sites clients exposées par une faille de sauvegarde",
+      "summary": "FrenchBreaches a rapporté le 10 décembre 2026 que des données collectées par des sites réalisés par Limpide, agence web française, avaient été exposées par une faille de sécurité dans un dispositif de sauvegarde utilisé par l'agence ; la faille remonterait à septembre 2026 et aurait été corrigée depuis. FrenchBreaches dit avoir examiné des extraits concernant trois clients de l'agence, Adista, Interfel et Soclova, dont des formulaires de contact, des fiches de prospects et des comptes. Ni Limpide ni ses clients n'avaient confirmé l'incident à la publication, aucun groupe criminel ne l'a revendiqué, et la nature comme l'étendue de la faille ne sont pas établies."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:02.740Z",
+  "createdAt": "2026-12-13T20:56:02.741Z",
+  "updatedAt": "2026-12-13T20:56:02.741Z"
+}

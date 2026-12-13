@@ -1,8 +1,24 @@
 {
   "id": "ORG-48595",
   "kind": "organization",
-  "slug": "com-network-region-sud-488k",
-  "name": "COM Network (Région Sud) - 488K",
+  "slug": "com-network-region-sud",
+  "name": "COM Network (Région Sud)",
+  "aliases": [
+    "COM Network",
+    "Région Sud",
+    "- 488K"
+  ],
+  "sourceLabels": [
+    "COM Network (Région Sud) - 488K"
+  ],
+  "names": [
+    {
+      "name": "COM Network (Région Sud)",
+      "key": "comnetworkregionsud",
+      "source": "rename",
+      "primary": true
+    }
+  ],
   "createdAt": "2026-12-05T14:00:00.235Z",
-  "updatedAt": "2026-12-05T14:00:00.235Z"
+  "updatedAt": "2026-12-13T20:55:42.943Z"
 }

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14362",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-obi",
+    "hash": "e391e77d8c3af535f3f91778ae945d64f27436ef9cf53178baa9e9dbb58f0053"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "OBI"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50021",
+      "name": "OBI"
+    }
+  ],
+  "references": [
+    "https://www.mobiflip.de/obi-meldet-datenleck-bestelldaten-von-kunden-betroffen/"
+  ],
+  "texts": {
+    "en": {
+      "title": "OBI: customer order data accessed through a vulnerability",
+      "summary": "German DIY chain OBI told customers that there was unauthorised access to order data between the evening of 8 December and the morning of 9 December 2026, mobiFlip reported on 11 December. Email addresses, names, phone numbers, billing and delivery addresses, payment method, ordered items and shipping provider were accessible, plus the heyOBI ID and customer number for orders placed through an account; OBI says passwords and payment data were not affected. It stopped the access, closed the vulnerability and informed the authorities; it did not give a number of customers or say whether data was copied."
+    },
+    "fr": {
+      "title": "OBI : données de commandes clients consultées via une faille",
+      "summary": "L’enseigne allemande de bricolage OBI a informé ses clients d’un accès non autorisé à des données de commandes entre le soir du 8 décembre et le matin du 9 décembre 2026, selon mobiFlip le 11 décembre. Adresses e-mail, noms, téléphones, adresses de facturation et de livraison, moyen de paiement, articles commandés et transporteur étaient accessibles, ainsi que l’identifiant heyOBI et le numéro client pour les commandes passées via un compte ; OBI affirme que mots de passe et données de paiement ne sont pas concernés. Elle a coupé l’accès, corrigé la faille et informé les autorités ; elle n’a donné ni le nombre de clients ni précisé si des données avaient été copiées."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:06.466Z",
+  "createdAt": "2026-12-13T20:56:06.467Z",
+  "updatedAt": "2026-12-13T20:56:06.467Z"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14332",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-soclova",
+    "hash": "f0f317ad1c4167abcd9919932a65cbbdceee4f6ff95f4b4b03d22706382d2546"
+  },
+  "eventKey": "chain:id-2026-12-10-limpide",
+  "disclosedOn": "2026-12-10",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Soclova"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49984",
+      "name": "Soclova"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49977",
+      "name": "Limpide",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14326",
+      "createdAt": "2026-12-13T20:56:23.354Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/soclova-cyberattaque-fuite-donnees-logement-limpide-mxhyho880sm95krzkiq"
+  ],
+  "texts": {
+    "en": {
+      "title": "Soclova: housing requests exposed at web agency Limpide",
+      "summary": "FrenchBreaches reported on 10 December 2026 that data collected through the website of Soclova, a housing provider based in Angers, had been exposed through a flaw in a backup system used by its web agency Limpide. In the extracts it reviewed it counted 10,490 housing request records with 5,360 distinct phone numbers, 6,825 contact-form entries and 5,361 property alerts, holding names, emails, phone numbers, towns, budgets and project details, plus one client's IBAN; the sets may overlap. FrenchBreaches says it has no evidence that Soclova's own systems were breached, and neither Soclova nor Limpide had confirmed the incident."
+    },
+    "fr": {
+      "title": "Soclova : demandes de logement exposées chez l'agence web Limpide",
+      "summary": "FrenchBreaches a rapporté le 10 décembre 2026 que des données recueillies par le site de Soclova, bailleur installé à Angers, avaient été exposées par une faille dans un dispositif de sauvegarde de son agence web Limpide. Dans les extraits examinés, il a compté 10 490 demandes de logement comportant 5 360 numéros de téléphone distincts, 6 825 formulaires de contact et 5 361 alertes immobilières, avec noms, e-mails, téléphones, villes, budgets et détails des projets, ainsi que l'IBAN d'un client ; ces ensembles peuvent se recouper. FrenchBreaches n'a aucune preuve d'intrusion dans les systèmes de Soclova, et ni Soclova ni Limpide n'avaient confirmé l'incident."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:03.407Z",
+  "createdAt": "2026-12-13T20:56:03.407Z",
+  "updatedAt": "2026-12-13T20:56:03.407Z"
+}

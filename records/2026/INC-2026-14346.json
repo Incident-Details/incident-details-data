@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14346",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-deloitte-llp",
+    "hash": "052d5fae5fbe73befe5a349a7a38bba54b15a458b58813e259dcee374b0b8c2b"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-09-21",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Deloitte LLP"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50008",
+      "name": "Deloitte LLP"
+    }
+  ],
+  "references": [
+    "https://oag.ca.gov/system/files/Sample%20Consumer%20Notice%201_Redacted.pdf",
+    "https://frenchbreaches.com/blog/deloitte-cyberattaque-fuite-donnees-salarie"
+  ],
+  "texts": {
+    "en": {
+      "title": "Deloitte LLP: personnel payroll files accessed by intruder",
+      "summary": "Deloitte LLP said in a notice to affected people dated 11 December 2026, filed with the California Attorney General, that on 21 September 2026 it identified an unauthorised third party who had gained access that day to internal data relating to personnel payroll records. It blocked the access, investigated with outside experts, informed law enforcement and determined on 12 November that personal information was in the affected files: names, Social Security numbers, dates of birth, bank account and routing numbers, corporate card numbers and compensation information. Deloitte says it has no evidence the data was published or misused and offers 24 months of identity protection; it gave no number of people. FrenchBreaches notes that a ransomware group listed Deloitte on 9 October 2026, without any established link."
+    },
+    "fr": {
+      "title": "Deloitte LLP : des fichiers de paie du personnel consultés par un intrus",
+      "summary": "Deloitte LLP a indiqué dans une notification aux personnes concernées datée du 11 décembre 2026, déposée auprès du procureur général de Californie, avoir repéré le 21 septembre 2026 un tiers non autorisé qui avait accédé ce jour-là à des données internes relatives à la paie du personnel. Il a bloqué l'accès, enquêté avec des experts externes, prévenu les forces de l'ordre et établi le 12 novembre que les fichiers touchés contenaient des données personnelles : noms, numéros de sécurité sociale américains, dates de naissance, numéros de comptes bancaires et codes d'acheminement, numéros de cartes d'entreprise et informations de rémunération. Deloitte dit n'avoir aucune preuve de publication ou d'usage frauduleux et offre 24 mois de protection d'identité ; aucun nombre de personnes n'a été donné. FrenchBreaches relève qu'un groupe de rançongiciel a revendiqué Deloitte le 9 octobre 2026, sans lien établi."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:04.966Z",
+  "createdAt": "2026-12-13T20:56:04.966Z",
+  "updatedAt": "2026-12-13T20:56:04.966Z"
+}

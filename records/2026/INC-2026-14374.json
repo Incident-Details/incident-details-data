@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14374",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-ziggo",
+    "hash": "048777762f7860aa3b30e71499fe9a83bc119742f25e031665023b9af2d61165"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "destruction",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "none",
+    "integrity": "destroyed",
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Ziggo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50036",
+      "name": "Ziggo"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/965443/Ziggo+verving+wegens+cyberaanval+11_000+modems+van+zakelijke+klanten?channel=rss",
+    "https://borncity.com/blog/2026/12/12/sicherheits-news-zum-12-12-2026-douglas-fritz-berger-etc/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ziggo: attack bricked 11,000 business modems",
+      "summary": "VodafoneZiggo confirmed to De Telegraaf, as reported on 11 December 2026, that an outage earlier in the year that left business customers offline, some for over a week, was a deliberate attack: attackers exploited a vulnerability to make modems unusable remotely, and Ziggo had to replace 11,000 business customers' modems. At the time the company had said there was no sign of a cyberattack and blamed a technical fault; forensic work later showed otherwise. Schools, GP practices, municipal counters and shop card terminals were among those affected; Ziggo says no customer data was stolen and has not published details of the vulnerability."
+    },
+    "fr": {
+      "title": "Ziggo : une attaque a rendu inutilisables 11 000 modems professionnels",
+      "summary": "VodafoneZiggo a confirmé au Telegraaf, selon un article du 11 décembre 2026, qu’une panne survenue plus tôt dans l’année, qui avait privé de connexion des clients professionnels, parfois plus d’une semaine, était une attaque délibérée : les attaquants ont exploité une vulnérabilité pour rendre les modems inutilisables à distance, et Ziggo a dû remplacer 11 000 modems de clients professionnels. À l’époque, l’entreprise disait n’avoir aucun indice de cyberattaque et évoquait une panne technique ; l’enquête technique a ensuite montré le contraire. Des écoles, des cabinets médicaux, des guichets municipaux et des terminaux de paiement de commerces ont été touchés ; Ziggo affirme qu’aucune donnée client n’a été volée et n’a pas détaillé la vulnérabilité."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:08.008Z",
+  "createdAt": "2026-12-13T20:56:08.008Z",
+  "updatedAt": "2026-12-13T20:56:08.008Z"
+}

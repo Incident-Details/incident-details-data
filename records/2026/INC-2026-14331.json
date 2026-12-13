@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14331",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-quantified-esg",
+    "hash": "350784d9eb59497163612dd8052c5fc5453cb00cbc392ef5b639636463ff48fe"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-07",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Quantified ESG"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49991",
+      "name": "Quantified ESG"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210193"
+  ],
+  "texts": {
+    "en": {
+      "title": "Quantified ESG: ESG reporting platform hacked, member data leaked",
+      "summary": "Quantified ESG, a South Korean company running an online tool for writing corporate ESG reports, posted a breach notice on 10 December 2026 saying an attacker exploited an unpatched flaw in its service server from 7 December, stole configuration data and gained administrator rights, then viewed its member list on the morning of 8 December, DailySecu reported. Names, email addresses and member numbers leaked; the attacker also obtained the server access key, database passwords and integration keys, which the company replaced. It reported to KISA and the Personal Information Protection Commission; the number of members was not disclosed."
+    },
+    "fr": {
+      "title": "Quantified ESG : plateforme de rapports ESG piratée, données de membres divulguées",
+      "summary": "Quantified ESG, société sud-coréenne qui exploite un outil en ligne de rédaction de rapports ESG pour les entreprises, a publié le 10 décembre 2026 un avis indiquant qu'un attaquant avait exploité une faille non corrigée de son serveur à partir du 7 décembre, volé des données de configuration et obtenu des droits d'administrateur, puis consulté la liste des membres le matin du 8 décembre, a rapporté DailySecu. Noms, adresses e-mail et numéros de membre ont fuité ; l'attaquant a aussi obtenu la clé d'accès au serveur, les mots de passe de base de données et des clés d'intégration, que l'entreprise a remplacés. Elle a prévenu la KISA et la Commission de protection des informations personnelles ; le nombre de membres n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:03.274Z",
+  "createdAt": "2026-12-13T20:56:03.275Z",
+  "updatedAt": "2026-12-13T20:56:03.275Z"
+}

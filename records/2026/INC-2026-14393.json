@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-14393",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-13-ministry-of-food-and-drug-safety",
+    "hash": "4e6d0a01e86fe463c1961ab7ef474e70c19f9c387e5ccdbf5be9c7606d08cf57"
+  },
+  "disclosedOn": "2026-12-13",
+  "confirmedOn": "2026-12-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 118
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Ministry of Food and Drug Safety"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50056",
+      "name": "Ministry of Food and Drug Safety"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210210"
+  ],
+  "texts": {
+    "en": {
+      "title": "Korea's food and drug ministry exposed 118 records through open data API",
+      "summary": "South Korea's Ministry of Food and Drug Safety confirmed that 118 records containing personal information, such as names and affiliations, had been published in the reason field of medical product sanction data served through the Open API of its Food and Drug Data Portal, and had been copied onto private platforms where they became public, DailySecu reported on 13 December 2026. The ministry said it found the problem on 8 December, removed the field and had the copies on the private platform hidden; it has not said how long the data was exposed."
+    },
+    "fr": {
+      "title": "Le ministère coréen de la sécurité sanitaire a exposé 118 enregistrements via une API",
+      "summary": "Le ministère sud-coréen de la sécurité des aliments et des médicaments a confirmé que 118 enregistrements contenant des données personnelles, comme des noms et des affiliations, avaient été publiés dans le champ « motif » des données de sanctions sur les produits médicaux diffusées par l'API ouverte de son portail de données, puis copiés sur des plateformes privées où ils sont devenus publics, a rapporté DailySecu le 13 décembre 2026. Le ministère dit avoir découvert le problème le 8 décembre, supprimé le champ et fait masquer les copies sur la plateforme privée ; il n'a pas précisé la durée de l'exposition."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:09.673Z",
+  "createdAt": "2026-12-13T20:56:09.673Z",
+  "updatedAt": "2026-12-13T20:56:09.673Z"
+}

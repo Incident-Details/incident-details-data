@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-14360",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-multicare-health-system",
+    "hash": "f0af626b3ed27915aee0cee8a6829eac595a67b715de2cfb68be913aed7dad89"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "MultiCare Health System"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-06293",
+      "name": "MultiCare Health System"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/multicare-washington-mychart-virtual-visit-cybersecurity-incident/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "MultiCare: suspicious activity on servers cuts virtual visits",
+      "summary": "MultiCare Health System, a Tacoma, Washington, health system, took several Microsoft servers offline after staff detected suspicious activity, which made its MyChart patient portal intermittent and cut virtual visits and two record-access tools, DysruptionHub reported on 11 December 2026, citing The News Tribune. Hospitals, clinics and emergency departments kept seeing patients in person. MultiCare told the newspaper it had no indication that data from the affected servers had been taken or accessed."
+    },
+    "fr": {
+      "title": "MultiCare : une activité suspecte sur des serveurs coupe les téléconsultations",
+      "summary": "MultiCare Health System, groupe de santé de Tacoma (Washington), a mis plusieurs serveurs Microsoft hors ligne après que son personnel a détecté une activité suspecte, ce qui a rendu son portail patients MyChart intermittent et coupé les téléconsultations et deux outils d'accès aux dossiers, a rapporté DysruptionHub le 11 décembre 2026 en citant The News Tribune. Les hôpitaux, cliniques et urgences ont continué à recevoir les patients sur place. MultiCare a déclaré au journal n'avoir aucun indice que des données des serveurs touchés aient été prises ou consultées."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:06.321Z",
+  "createdAt": "2026-12-13T20:56:06.321Z",
+  "updatedAt": "2026-12-13T20:56:06.321Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-14363",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-organizacion-nacional-de-trasplantes",
+    "hash": "ca323d0c23a396dabf415dd58b13b7394a46b6841fa4d267e8d156e7ef4b5388"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Organización Nacional de Trasplantes"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50022",
+      "name": "Organización Nacional de Trasplantes"
+    }
+  ],
+  "references": [
+    "https://www.eldiario.es/tecnologia/ciberataque-ralentiza-sistemas-organizacion-nacional-trasplantes_1_13730651.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Spain's transplant agency ONT slowed by cyberattack",
+      "summary": "Spain's National Transplant Organisation (ONT) suffered a cyberattack on 11 December 2026 that slowed the information systems linking hospitals to donation and transplant activity; director Beatriz Domínguez-Gil said the ONT had experienced a security problem in its systems. The agency cut remote access to stop the attack spreading and kept transplants going under a contingency plan, with donor-recipient matching done by phone; it was still assessing the scope and did not rule out data theft. The National Cryptologic Centre (CCN) is investigating, and no group had claimed the attack, according to elDiario.es."
+    },
+    "fr": {
+      "title": "Espagne : l’agence des greffes ONT ralentie par une cyberattaque",
+      "summary": "L’Organisation nationale des transplantations (ONT) espagnole a subi le 11 décembre 2026 une cyberattaque qui a ralenti les systèmes reliant les hôpitaux à l’activité de don et de greffe ; sa directrice Beatriz Domínguez-Gil a indiqué que l’ONT avait connu un problème de sécurité dans ses systèmes. L’agence a coupé les accès distants pour éviter la propagation et maintenu les greffes grâce à un plan de continuité, l’appariement donneur-receveur se faisant par téléphone ; elle évaluait encore l’ampleur de l’incident et n’excluait pas un vol de données. Le Centre cryptologique national (CCN) enquête, et aucun groupe n’avait revendiqué l’attaque selon elDiario.es."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:06.540Z",
+  "createdAt": "2026-12-13T20:56:06.540Z",
+  "updatedAt": "2026-12-13T20:56:06.540Z"
+}

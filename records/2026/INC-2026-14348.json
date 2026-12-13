@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-14348",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-fenris-creations",
+    "hash": "515ddce074f1060923750fb61a8f0e479320cfad418731072fca33c6bab21fdf"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-05",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "IS"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Fenris Creations"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50009",
+      "name": "Fenris Creations"
+    }
+  ],
+  "references": [
+    "https://www.eveonline.com/news/view/important-eve-online-security-update-11-december-2026",
+    "https://frenchbreaches.com/blog/eve-online-cyberattaque-fuite-donnees-joueurs"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fenris Creations: EVE Online account data taken with internal credential",
+      "summary": "Fenris Creations, formerly CCP Games, said on 11 December 2026 that on 5 December a third party obtained an internal credential for its login service and used it to collect EVE Online account data, which in some cases links characters to the people who play them; it identified the incident and closed the gap on 9 December. Email addresses, usernames and character names were taken for most accounts, and full names and dates of birth for some, mostly those created before June 2019; passwords, payment information and in-game assets were not involved. The company is emailing affected players and has begun notifying the Icelandic Data Protection Authority; it gave no number of accounts."
+    },
+    "fr": {
+      "title": "Fenris Creations : données de comptes EVE Online volées via un identifiant interne",
+      "summary": "Fenris Creations, anciennement CCP Games, a indiqué le 11 décembre 2026 que le 5 décembre un tiers avait obtenu un identifiant interne de son service de connexion et s’en était servi pour collecter des données de comptes EVE Online, qui relient dans certains cas les personnages aux joueurs ; l’incident a été repéré et la brèche fermée le 9 décembre. Adresses e-mail, noms d’utilisateur et noms de personnages ont été pris pour la plupart des comptes, et noms complets et dates de naissance pour certains, surtout ceux créés avant juin 2019 ; mots de passe, données de paiement et biens en jeu ne sont pas concernés. L’entreprise prévient les joueurs par e-mail et a commencé à notifier l’autorité islandaise de protection des données ; elle n’a pas donné de nombre de comptes."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:05.114Z",
+  "createdAt": "2026-12-13T20:56:05.114Z",
+  "updatedAt": "2026-12-13T20:56:05.114Z"
+}

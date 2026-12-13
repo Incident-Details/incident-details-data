@@ -6,6 +6,7 @@
     "hash": "0b6c1cb256ad696d88e41ab14a8f705119d9b3d02932240507cb5daccbc7f93c"
   },
   "disclosedOn": "2026-10-17",
+  "occurredOn": "2026-03-24",
   "classification": {
     "confidence": "confirmed"
   },
@@ -18,6 +19,10 @@
   "figures": {
     "peopleAffected": 1822
   },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
   "victim": {
     "name": "Brightmoor Hospice"
   },
@@ -29,19 +34,20 @@
     }
   ],
   "references": [
-    "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf"
+    "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
+    "https://www.hipaajournal.com/mankato-clinic-alliance-coal-brightmoor-hospice-ford-audio-systems-data-breaches/"
   ],
   "texts": {
     "en": {
       "title": "Brightmoor Hospice: breach affecting 1,822 people, filed with a US regulator",
-      "summary": "Brightmoor Hospice, LLC notified the US Department of Health and Human Services' Office for Civil Rights of a breach affecting 1,822 people. The first filing on record is dated 17 October 2026. The registers give the cause as a hacking or IT incident. This record is built from the regulators' registers alone and says nothing they do not."
+      "summary": "Brightmoor Hospice, LLC notified the US Department of Health and Human Services' Office for Civil Rights of a breach affecting 1,822 people. The first filing on record is dated 17 October 2026. The registers give the cause as a hacking or IT incident. This record is built from the regulators' registers alone and says nothing they do not. Brightmoor Hospice's notice, as reported by The HIPAA Journal, says two employee email accounts were accessed on 24 and 25 March 2026; they held Social Security and driver's licence numbers, diagnoses, medical histories, treatment and insurance information."
     },
     "fr": {
       "title": "Brightmoor Hospice : violation touchant 1 822 personnes, déclarée à une autorité américaine",
-      "summary": "Brightmoor Hospice, LLC a déclaré au Bureau des droits civils du ministère américain de la Santé une violation touchant 1 822 personnes. La première déclaration recensée est datée du 17 octobre 2026. Les registres donnent pour cause un piratage ou un incident informatique. Cette fiche repose sur les seuls registres des autorités et ne dit rien de plus qu’eux."
+      "summary": "Brightmoor Hospice, LLC a déclaré au Bureau des droits civils du ministère américain de la Santé une violation touchant 1 822 personnes. La première déclaration recensée est datée du 17 octobre 2026. Les registres donnent pour cause un piratage ou un incident informatique. Cette fiche repose sur les seuls registres des autorités et ne dit rien de plus qu’eux. L’avis de Brightmoor Hospice, rapporté par The HIPAA Journal, indique que deux boîtes de messagerie de salariés ont été consultées les 24 et 25 mars 2026 ; elles contenaient numéros de sécurité sociale et de permis de conduire, diagnostics, antécédents médicaux, traitements et informations d’assurance."
     }
   },
   "publishedAt": "2026-11-28T20:29:53.932Z",
   "createdAt": "2026-11-28T20:29:53.932Z",
-  "updatedAt": "2026-11-28T20:29:53.932Z"
+  "updatedAt": "2026-12-13T20:00:00.000Z"
 }

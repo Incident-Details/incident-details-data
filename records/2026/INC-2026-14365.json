@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-14365",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-point-p",
+    "hash": "fe1b546ab844d71bed0a4f0754223839911518bc1c17ebcc79464bc2f15e9862"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Point.P"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50023",
+      "name": "Point.P"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/point-p-cyberattaque-fuite-donnees-clients-showroom-mxje41gltlcd80iy86l",
+    "https://www.cyberattaque.org/point-p-alerte-ses-clients-par-sms-apres-une-cyberattaque-sur-son-service-de-reservation/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Point.P: showroom booking app hit, customers warned by SMS",
+      "summary": "Point.P, the Saint-Gobain building-materials distributor, warned customers by text message, as Cyberattaque.org and FrenchBreaches reported on 11 December 2026, that a cyber incident, now resolved, had affected its \"Mes RDV Showroom\" appointment app and that some of their personal data may have been revealed. The message does not say which data; the booking service collects contact details and details of building projects. Online showroom booking was unavailable on Point.P's website; the cause, date and number of people affected are not known."
+    },
+    "fr": {
+      "title": "Point.P : l'application de rendez-vous en showroom touchée, clients prévenus par SMS",
+      "summary": "Point.P, distributeur de matériaux de construction du groupe Saint-Gobain, a prévenu ses clients par SMS, comme l'ont rapporté Cyberattaque.org et FrenchBreaches le 11 décembre 2026, qu'un incident cyber, désormais résolu, avait touché son application de rendez-vous « Mes RDV Showroom » et que certaines de leurs données personnelles avaient pu être révélées. Le message ne précise pas quelles données ; le service de réservation recueille des coordonnées et des détails sur les projets de travaux. La prise de rendez-vous en ligne était indisponible sur le site de Point.P ; l'origine, la date et le nombre de personnes touchées ne sont pas connus."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:06.763Z",
+  "createdAt": "2026-12-13T20:56:06.764Z",
+  "updatedAt": "2026-12-13T20:56:06.764Z"
+}

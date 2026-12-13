@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14386",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-prince-philip-dental-hospital",
+    "hash": "a3564ecc1a8746f3ccf2fa68da9fe2a76f4bf28926178626a772f52f981d6efd"
+  },
+  "disclosedOn": "2026-12-12",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "HK"
+  ],
+  "figures": {
+    "peopleAffected": 32157
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Prince Philip Dental Hospital"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50051",
+      "name": "Prince Philip Dental Hospital"
+    }
+  ],
+  "references": [
+    "https://unwire.hk/2026/12/12/prince-philip-dental-hospital-booking-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=prince-philip-dental-hospital-booking-data-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "Prince Philip Dental Hospital: booking system breach hits 32,157",
+      "summary": "Hong Kong's Prince Philip Dental Hospital detected unauthorised access to its online first-visit booking system, developed and maintained by an outsourced contractor, on the evening of 8 December 2026, cut the system off the internet and reported it to the Privacy Commissioner the same day. Preliminary figures cited from the PCPD put those affected at about 32,157 people: 21,813 patients (name, date of birth, first five characters of the ID number, phone and email) and 10,344 emergency contacts (name and phone); the hospital says clinical, medical and payment records were not involved. Online booking is suspended, dental services continue, and the hospital has informed the police, the Electronic Health Record office and the Digital Policy Office."
+    },
+    "fr": {
+      "title": "Hôpital dentaire Prince Philip : 32 157 personnes touchées",
+      "summary": "L’hôpital dentaire Prince Philip de Hong Kong a détecté le soir du 8 décembre 2026 un accès non autorisé à son système de prise de rendez-vous en ligne pour les premières visites, développé et maintenu par un prestataire, l’a coupé d’internet et l’a signalé le jour même au commissaire à la vie privée. Selon les chiffres préliminaires attribués au PCPD, environ 32 157 personnes sont concernées : 21 813 patients (nom, date de naissance, cinq premiers caractères du numéro d’identité, téléphone et e-mail) et 10 344 contacts d’urgence (nom et téléphone) ; l’hôpital affirme que les dossiers cliniques, médicaux et de paiement ne sont pas touchés. La prise de rendez-vous en ligne est suspendue, les soins continuent, et l’hôpital a prévenu la police, le bureau du dossier de santé électronique et le Digital Policy Office."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:09.066Z",
+  "createdAt": "2026-12-13T20:56:09.067Z",
+  "updatedAt": "2026-12-13T20:56:09.067Z"
+}

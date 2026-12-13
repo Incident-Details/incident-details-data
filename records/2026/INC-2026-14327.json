@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14327",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-national-australia-bank",
+    "hash": "7213548195fe4304b6dafa6d731f94e935421d28bb51bdb4a729decdbf6a95c9"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "harm": {
+    "data": "none",
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "National Australia Bank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49985",
+      "name": "National Australia Bank"
+    }
+  ],
+  "references": [
+    "https://www.indailysa.com.au/news/just-in/2026/12/10/cyberattack-nab"
+  ],
+  "texts": {
+    "en": {
+      "title": "National Australia Bank: DDoS attack takes online banking down",
+      "summary": "National Australia Bank said on 10 December 2026 that a distributed denial-of-service attack had made its internet banking, app banking and NAB Connect unavailable to customers, adding that it was not an attack to steal data and that it had no evidence customer accounts or data were compromised. Services were back the next morning, according to InDaily. The outage came during a run of cyber incidents in Australia that week, including those at Woolworths and Australia Post."
+    },
+    "fr": {
+      "title": "National Australia Bank : une attaque DDoS coupe la banque en ligne",
+      "summary": "National Australia Bank a indiqué le 10 décembre 2026 qu'une attaque par déni de service distribué avait rendu indisponibles pour ses clients la banque en ligne, l'application et NAB Connect, précisant qu'il ne s'agissait pas d'une attaque visant à voler des données et qu'elle n'avait aucun indice de compromission des comptes ou des données clients. Les services ont été rétablis le lendemain matin, selon InDaily. La panne est survenue au cours d'une série de cyberincidents en Australie cette semaine-là, dont ceux de Woolworths et d'Australia Post."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:02.807Z",
+  "createdAt": "2026-12-13T20:56:02.807Z",
+  "updatedAt": "2026-12-13T20:56:02.807Z"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "INC-2026-14308",
+  "state": "published",
+  "source": {
+    "key": "id:2026-10-30-accumedic-computer-systems",
+    "hash": "f5b8186934dc4d2deaf4caa090fce7745b480f0abf3aa2a32ca78c22b4aea369"
+  },
+  "eventKey": "chain:id-2026-10-30-accumedic-computer-systems",
+  "disclosedOn": "2026-10-30",
+  "occurredOn": "2026-04-08",
+  "confirmedOn": "2026-10-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 2664
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Accumedic Computer Systems"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49963",
+      "name": "Accumedic Computer Systems"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49964",
+      "name": "Karen Horney Clinic"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49965",
+      "name": "Hispanic Counseling Center"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49966",
+      "name": "Center for Discovery"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49967",
+      "name": "BCS Counseling Group"
+    }
+  ],
+  "references": [
+    "https://www.hipaajournal.com/accumedic-computer-systems-data-breach/",
+    "https://www.hipaajournal.com/ehr-vendor-data-breach-new-york-counselling-practices/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Accumedic: EHR vendor breach exposes New York mental health patients",
+      "summary": "Accumedic Computer Systems, a supplier of electronic medical record and practice management software, found suspicious activity on its network on 8 June 2026, which disrupted its services; its investigation, closed on 7 August, found that an intruder had first got in on 8 April and may have copied customer data between 4 and 8 June. Names, dates of birth, Social Security numbers, medical and health insurance information were involved, according to client notification letters reported by The HIPAA Journal from 6 November 2026. Accumedic reported 2,664 people to HHS OCR, but several clients filed or notified separately, including Hispanic Counseling Center (23,481 patients), Karen Horney Clinic, Center for Discovery and BCS Counseling Group, so the total is larger."
+    },
+    "fr": {
+      "title": "Accumedic : la fuite d'un éditeur de dossiers médicaux touche des patients new-yorkais",
+      "summary": "Accumedic Computer Systems, éditeur de logiciels de dossier médical et de gestion de cabinet, a repéré une activité suspecte sur son réseau le 8 juin 2026, ce qui a perturbé ses services ; son enquête, close le 7 août, a établi qu'un intrus s'était introduit dès le 8 avril et avait pu copier des données clients entre le 4 et le 8 juin. Noms, dates de naissance, numéros de sécurité sociale, informations médicales et d'assurance santé sont concernés, selon les lettres de notification de ses clients rapportées par The HIPAA Journal à partir du 6 novembre 2026. Accumedic a déclaré 2 664 personnes à HHS OCR, mais plusieurs clients ont déclaré ou notifié de leur côté, dont Hispanic Counseling Center (23 481 patients), Karen Horney Clinic, Center for Discovery et BCS Counseling Group : le total est donc plus élevé."
+    }
+  },
+  "publishedAt": "2026-12-13T20:55:51.177Z",
+  "createdAt": "2026-12-13T20:55:51.177Z",
+  "updatedAt": "2026-12-13T20:55:51.177Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14321",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-clickoutil",
+    "hash": "288cca3a3532b7b07e8614b4e4f059d2e04a484894651ae3daf07cf8ccd2efed"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Clickoutil"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49979",
+      "name": "Clickoutil"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/clickoutil-victime-d-une-cyberattaque-les-donnees-de-ses-clients-potentiellement-compromises-mxhgwx5u5oj43zzpxny",
+    "https://bonjourlafuite.eu.org/#click-outil-2026-12-10",
+    "https://bonjourlafuite.eu.org/img/click-outil.jpeg"
+  ],
+  "texts": {
+    "en": {
+      "title": "Clickoutil: customer data and a backup accessed on its website",
+      "summary": "Clickoutil, a French online seller of power tools and DIY equipment, told its customers in a notice listed by Bonjour la fuite and FrenchBreaches on 10 December 2026 that an unauthorised third party had been able to reach some customer data on its website: names, email addresses, dates of birth and order details, along with a backup holding the same information. The company says it has found no sign so far that the data was extracted or misused but cannot rule it out, and that card details are not kept on its servers. FrenchBreaches adds that the CNIL was notified and that passwords were reset as a precaution; no number of customers has been given."
+    },
+    "fr": {
+      "title": "Clickoutil : données clients et sauvegarde consultées sur son site",
+      "summary": "Clickoutil, site français de vente d'outillage électroportatif et de bricolage, a informé ses clients, dans une notification recensée le 10 décembre 2026 par Bonjour la fuite et FrenchBreaches, qu'un tiers non autorisé avait pu accéder à certaines données clients de son site : noms, adresses e-mail, dates de naissance et informations de commande, ainsi qu'à une sauvegarde contenant ces mêmes informations. L'entreprise indique n'avoir trouvé à ce stade aucun signe d'extraction ou d'usage frauduleux, sans pouvoir l'exclure, et précise que les données bancaires ne sont pas stockées sur ses serveurs. Selon FrenchBreaches, la CNIL a été notifiée et les mots de passe ont été réinitialisés par précaution ; aucun nombre de clients n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:01.976Z",
+  "createdAt": "2026-12-13T20:56:01.977Z",
+  "updatedAt": "2026-12-13T20:56:01.977Z"
+}

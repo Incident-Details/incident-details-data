@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14328",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-nigeria-immigration-service",
+    "hash": "8d26e92bc5b0e4e0947202e19d5c9cd00044e97154292ae14bb526b76ef61446"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "NG"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Nigeria Immigration Service"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49986",
+      "name": "Nigeria Immigration Service"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49987",
+      "name": "Newworks Solutions"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49988",
+      "name": "Interra Networks"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49989",
+      "name": "Iris Smart Technologies"
+    }
+  ],
+  "references": [
+    "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+    "https://nos.nl/l/2643343",
+    "https://www.heise.de/news/Passdaten-von-Politikern-und-Promis-London-prueft-moegliches-Datenleck-11557767.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nigeria Immigration Service: passport and border systems wide open",
+      "summary": "US security researcher Eaton Zveare disclosed on 10 December 2026, in a Black Hat Europe talk and blog post, that he had gained administrative access to Nigeria Immigration Service systems, including the international and domestic passport back offices, visa and e-visa platforms built by contractors and the Border Management Information System, exposing millions of passport applications and about 5 million advance passenger records; he published partly redacted passport images of public figures. He says he first reported the flaws in December 2025 and that they were fixed in stages during 2026. NOS reports that the Nigerian government confirmed a large-scale leak from its database; the UK government said it was investigating possible exposure of British nationals' data."
+    },
+    "fr": {
+      "title": "Nigeria Immigration Service : systèmes de passeports et de frontières ouverts",
+      "summary": "Le chercheur américain Eaton Zveare a révélé le 10 décembre 2026, lors d’une conférence à Black Hat Europe et sur son blog, avoir obtenu un accès administrateur aux systèmes du Nigeria Immigration Service, dont les applications de gestion des passeports internationaux et nationaux, des plateformes de visas et d’e-visas développées par des prestataires et le système de gestion des frontières, exposant des millions de demandes de passeport et environ 5 millions de dossiers passagers ; il a publié des images partiellement masquées de passeports de personnalités. Il dit avoir signalé les failles dès décembre 2025, corrigées par étapes en 2026. Selon la NOS, le gouvernement nigérian a confirmé une fuite à grande échelle de sa base de données ; le gouvernement britannique a ouvert une enquête sur l’exposition possible de données de ses ressortissants."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:03.070Z",
+  "createdAt": "2026-12-13T20:56:03.070Z",
+  "updatedAt": "2026-12-13T20:56:03.070Z"
+}

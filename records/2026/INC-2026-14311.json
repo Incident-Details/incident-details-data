@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14311",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-25-au10tix",
+    "hash": "ad5dd0d35cfefc3b7699f37ae88fa3fef6718e2bb0280b3a0a42d0b47413cdc8"
+  },
+  "eventKey": "chain:id-2026-11-25-au10tix",
+  "disclosedOn": "2026-11-25",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "AU10TIX"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49968",
+      "name": "AU10TIX"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49969",
+      "name": "Saxo"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/965570/Saxo+waarschuwt+voor+datalek+met+identiteitsbewijzen+van+klanten?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "AU10TIX: ID-check flaw let attackers take customers' ID copies",
+      "summary": "Identity-verification provider AU10TIX warned on 25 November 2026 of an incident in which attackers exploited a vulnerability in its security, using legitimate verification links issued to one of its customers, to obtain copies of identity documents, according to Security.NL. Online bank and broker Saxo, which uses AU10TIX to check identities when accounts are opened, warned its own customers on 12 December that ID copies, names, dates of birth, citizen service numbers, document numbers, photos and signatures were taken. The vulnerability has since been fixed, but no details have been given."
+    },
+    "fr": {
+      "title": "AU10TIX : une faille de vérification d’identité livre des pièces d’identité",
+      "summary": "Le prestataire de vérification d’identité AU10TIX a signalé le 25 novembre 2026 un incident au cours duquel des attaquants ont exploité une faille de sa sécurité, en utilisant des liens de vérification légitimes émis pour l’un de ses clients, pour obtenir des copies de pièces d’identité, selon Security.NL. La banque et courtier en ligne Saxo, qui recourt à AU10TIX pour vérifier l’identité à l’ouverture des comptes, a prévenu ses propres clients le 12 décembre que copies de pièces d’identité, noms, dates de naissance, numéros de citoyen (BSN), numéros de document, photos et signatures avaient été dérobés. La faille a depuis été corrigée, sans que des détails soient donnés."
+    }
+  },
+  "publishedAt": "2026-12-13T20:55:51.608Z",
+  "createdAt": "2026-12-13T20:55:51.609Z",
+  "updatedAt": "2026-12-13T20:55:51.609Z"
+}

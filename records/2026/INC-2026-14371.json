@@ -1,0 +1,78 @@
+{
+  "id": "INC-2026-14371",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-vimo",
+    "hash": "7205665397fe127b61d3c082687f9b2f6a1bae84ad1544bca337f81294efbdb9"
+  },
+  "disclosedOn": "2026-12-11",
+  "classification": {
+    "confidence": "reported",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national",
+    "downstreamOrgs": 9
+  },
+  "victim": {
+    "name": "Vimo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50029",
+      "name": "Vimo"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50030",
+      "name": "Get Covered Illinois"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50031",
+      "name": "Georgia Access"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50032",
+      "name": "Pennie"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50033",
+      "name": "Get Covered New Jersey"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50034",
+      "name": "BeWell NM"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/vimo-getinsured-cyber-incident-health-insurance-enrollment/?utm_source=rss",
+    "https://getcovered.illinois.gov/latest-news/release-1211202611.html",
+    "https://oci.georgia.gov/press-releases/2026-12-11/georgia-access-announces-enrollment-extension-and-system-maintenance"
+  ],
+  "texts": {
+    "en": {
+      "title": "Vimo outage takes nine states' health insurance exchanges offline",
+      "summary": "Vimo, the Mountain View, California, maker of the GetInsured marketplace software, took exchange systems offline on 10 December 2026 after warning of a potential issue affecting several states, halting health insurance enrollment in nine states including Illinois, Georgia, Pennsylvania, New Jersey and New Mexico, DysruptionHub reported. Georgia's insurance office said it learned of unusual activity in some state technology systems, and The Wall Street Journal reported possible unauthorised access; a Vimo spokesperson would not say whether it was a cyberattack. States extended enrollment deadlines, and Illinois said no customer personal information was affected."
+    },
+    "fr": {
+      "title": "Une panne de Vimo coupe les bourses d'assurance santé de neuf États",
+      "summary": "Vimo, éditeur à Mountain View (Californie) du logiciel de place de marché GetInsured, a mis hors ligne des systèmes le 10 décembre 2026 après avoir signalé un possible problème touchant plusieurs États, bloquant l'inscription à l'assurance santé dans neuf États dont l'Illinois, la Géorgie, la Pennsylvanie, le New Jersey et le Nouveau-Mexique, a rapporté DysruptionHub. Le régulateur géorgien des assurances dit avoir appris une activité inhabituelle dans certains systèmes, et le Wall Street Journal a fait état d'un possible accès non autorisé ; une porte-parole de Vimo n'a pas voulu dire s'il s'agissait d'une cyberattaque. Les États ont repoussé leurs dates limites, et l'Illinois affirme qu'aucune donnée personnelle de ses clients n'est touchée."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:07.770Z",
+  "createdAt": "2026-12-13T20:56:07.770Z",
+  "updatedAt": "2026-12-13T20:56:07.770Z"
+}

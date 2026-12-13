@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-14381",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-hm-hospitales",
+    "hash": "fb71349ada132c64b09682069144c4ad673c6efae6da3f107ff5f629fb80b13e"
+  },
+  "disclosedOn": "2026-12-12",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "HM Hospitales"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50045",
+      "name": "HM Hospitales"
+    }
+  ],
+  "references": [
+    "https://www.escudodigital.com/ciberseguridad/hm-hospitales-comunica-una-filtracion-de-datos-dos-anos-despues-de-una-sancion-de-200000-euros-de-la-aepd.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "HM Hospitales: patients' data, including clinical data, published online",
+      "summary": "Spanish private hospital group HM Hospitales began notifying patients of an incident it learned of on 4 December 2026 that led to the unauthorised publication online of patients' personal information, Escudo Digital reported on 12 December. The data includes names, national ID numbers, internal patient numbers, phone numbers, email and postal addresses, and information from medical records; the group has not said how many patients, which hospitals or which periods are concerned, nor how access was gained. It has informed the data protection agency (AEPD), INCIBE and the police, and set up a contact address for those affected."
+    },
+    "fr": {
+      "title": "HM Hospitales : données de patients, dont cliniques, publiées en ligne",
+      "summary": "Le groupe hospitalier privé espagnol HM Hospitales a commencé à informer ses patients d’un incident dont il a eu connaissance le 4 décembre 2026 et qui a conduit à la publication non autorisée sur internet d’informations personnelles de patients, selon Escudo Digital le 12 décembre. Les données comprennent noms, numéros de pièce d’identité (DNI), numéros internes de patient, téléphones, adresses e-mail et postales, ainsi que des informations issues de dossiers médicaux ; le groupe n’a précisé ni le nombre de patients, ni les hôpitaux ou périodes concernés, ni le mode d’accès. Il a informé l’autorité de protection des données (AEPD), l’INCIBE et la police, et ouvert une adresse de contact pour les personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:08.657Z",
+  "createdAt": "2026-12-13T20:56:08.658Z",
+  "updatedAt": "2026-12-13T20:56:08.658Z"
+}

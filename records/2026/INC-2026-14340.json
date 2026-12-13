@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14340",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-bgf-retail",
+    "hash": "399de8969a27e64c6feef3604f0d60d4ee3f71e2b48f7d653b539fb9c38e1fa4"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-02",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 497
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "BGF Retail"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50004",
+      "name": "BGF Retail"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210190"
+  ],
+  "texts": {
+    "en": {
+      "title": "BGF Retail: CU customer-centre system hacked, 497 records leaked",
+      "summary": "BGF Retail, which runs the CU convenience store chain, said on 11 December 2026 that an outside attacker had accessed its customer-centre system and taken data of people who had contacted the centre, with the leak estimated to date from 2 December, DailySecu reported. A forensic firm confirmed on 10 December that 497 records leaked (330 names, 44 phone numbers and 156 email addresses, with overlaps). The company shut the system down, said it is separate from CU membership data, and reported to the Personal Information Protection Commission and KISA."
+    },
+    "fr": {
+      "title": "BGF Retail : le système du service client de CU piraté, 497 enregistrements divulgués",
+      "summary": "BGF Retail, qui exploite la chaîne de supérettes CU, a annoncé le 11 décembre 2026 qu'un attaquant extérieur avait accédé au système de son service client et pris des données de personnes l'ayant contacté, la fuite étant estimée au 2 décembre, a rapporté DailySecu. Une société d'investigation a confirmé le 10 décembre la fuite de 497 enregistrements (330 noms, 44 numéros de téléphone et 156 adresses e-mail, avec des recoupements). L'entreprise a arrêté le système, précise qu'il est distinct des données des membres CU, et a prévenu la Commission de protection des informations personnelles et la KISA."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:04.385Z",
+  "createdAt": "2026-12-13T20:56:04.386Z",
+  "updatedAt": "2026-12-13T20:56:04.386Z"
+}

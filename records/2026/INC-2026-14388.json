@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-14388",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-saxo",
+    "hash": "600b3e2a134472d7c18876dfe41c893b29a7d28e9228115aea3fea602daf085b"
+  },
+  "eventKey": "chain:id-2026-11-25-au10tix",
+  "disclosedOn": "2026-12-12",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Saxo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49969",
+      "name": "Saxo"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49968",
+      "name": "AU10TIX",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14311",
+      "createdAt": "2026-12-13T20:56:22.956Z"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/965570/Saxo+waarschuwt+voor+datalek+met+identiteitsbewijzen+van+klanten?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Saxo: customers' ID documents stolen through AU10TIX",
+      "summary": "Online bank and broker Saxo warned customers on 12 December 2026 that attackers had obtained copies of identity documents, together with names, dates of birth, citizen service numbers (BSN), document numbers, photos and signatures, depending on the customer. The data was taken not from Saxo but through a vulnerability at AU10TIX, the supplier that checks identities for account openings, which attackers abused using verification links issued to another AU10TIX customer; AU10TIX had warned of the incident on 25 November. Saxo speaks of a limited number of customers and would not give a figure."
+    },
+    "fr": {
+      "title": "Saxo : pièces d’identité de clients volées via AU10TIX",
+      "summary": "La banque et courtier en ligne Saxo a averti ses clients le 12 décembre 2026 que des attaquants avaient obtenu des copies de pièces d’identité, ainsi que, selon les clients, noms, dates de naissance, numéros de citoyen (BSN), numéros de document, photos et signatures. Les données n’ont pas été prises chez Saxo mais via une faille chez AU10TIX, le prestataire qui vérifie les identités à l’ouverture des comptes, exploitée à l’aide de liens de vérification émis pour un autre client d’AU10TIX ; AU10TIX avait signalé l’incident le 25 novembre. Saxo évoque un nombre limité de clients sans donner de chiffre."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:09.258Z",
+  "createdAt": "2026-12-13T20:56:09.259Z",
+  "updatedAt": "2026-12-13T20:56:09.259Z"
+}

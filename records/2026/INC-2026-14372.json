@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14372",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-wizz-air",
+    "hash": "a994267179866506b178680b0236da2048cd397934bc6b5676c0e304b7ae751b"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "HU",
+    "SK",
+    "RO",
+    "PL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Wizz Air"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-47160",
+      "name": "Wizz Air"
+    }
+  ],
+  "references": [
+    "https://www.digi24.ro/stiri/actualitate/social/incident-de-securitate-la-wizz-air-datele-mai-multor-clienti-au-fost-accesate-4076603",
+    "https://sekurak.pl/wyciek-hasel-oraz-e-maili-z-wizz-air-co-robic/",
+    "https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html",
+    "https://cyprus-mail.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-and-wizz-air-2"
+  ],
+  "texts": {
+    "en": {
+      "title": "Wizz Air: customer emails and password hashes accessed",
+      "summary": "Wizz Air told customers on 11 December 2026 that an unauthorised third party had accessed the email addresses linked to several accounts on its website, together with values derived from the account passwords (hashes), but not the passwords themselves; the airline said it identified the access on 10 December and that payment card data was not affected. It said it secured the system, stopped the access, is informing the competent authorities and is contacting affected customers, whom it advises to change their password. Wizz Air did not say how many accounts were affected; Reuters-based reports describe the incident as separate from the APEXX payment-processor breach that hit Ryanair and Jet2."
+    },
+    "fr": {
+      "title": "Wizz Air : e-mails et empreintes de mots de passe de clients consultés",
+      "summary": "Wizz Air a informé ses clients le 11 décembre 2026 qu’un tiers non autorisé avait accédé aux adresses e-mail liées à plusieurs comptes de son site, ainsi qu’à des valeurs dérivées des mots de passe (empreintes), mais pas aux mots de passe eux-mêmes ; la compagnie dit avoir détecté l’accès le 10 décembre et précise que les données de carte de paiement ne sont pas touchées. Elle indique avoir sécurisé le système, coupé l’accès, informer les autorités compétentes et contacter les clients concernés, à qui elle conseille de changer de mot de passe. Wizz Air n’a pas donné le nombre de comptes touchés ; selon des articles fondés sur Reuters, l’incident est distinct de la fuite chez le prestataire de paiement APEXX qui a touché Ryanair et Jet2."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:07.842Z",
+  "createdAt": "2026-12-13T20:56:07.842Z",
+  "updatedAt": "2026-12-13T20:56:07.842Z"
+}

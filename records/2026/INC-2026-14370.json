@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14370",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-tv-asahi",
+    "hash": "394fe9468081291e38e1ff34928dade4977213be3c9d50b67a766b3d6546a9b6"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "TV Asahi"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50028",
+      "name": "TV Asahi"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194064"
+  ],
+  "texts": {
+    "en": {
+      "title": "TV Asahi: intruder in business systems, personal data may have leaked",
+      "summary": "Japanese broadcaster TV Asahi confirmed that an unauthorised third party accessed its business systems on 8 December 2026 and that some information, including personal information, may have leaked, Security NEXT reported on 11 December. The company cut outside connections and shut down related systems, reported to the Personal Information Protection Commission and is investigating with outside help; no effect on broadcasting had been found as of 10 December. The number of people concerned and the cause have not been given."
+    },
+    "fr": {
+      "title": "TV Asahi : intrusion dans ses systèmes de gestion, fuite possible de données personnelles",
+      "summary": "La chaîne japonaise TV Asahi a confirmé qu'un tiers non autorisé avait accédé à ses systèmes de gestion le 8 décembre 2026 et que des informations, dont des données personnelles, avaient pu fuiter, a rapporté Security NEXT le 11 décembre. L'entreprise a coupé les connexions extérieures et arrêté les systèmes concernés, a prévenu la Commission de protection des informations personnelles et enquête avec un appui externe ; aucun effet sur la diffusion n'était constaté au 10 décembre. Le nombre de personnes concernées et la cause n'ont pas été précisés."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:07.339Z",
+  "createdAt": "2026-12-13T20:56:07.340Z",
+  "updatedAt": "2026-12-13T20:56:07.340Z"
+}

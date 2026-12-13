@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-14350",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-healingpaper",
+    "hash": "3d59f3575f8f38663ef422b3e1b1aba257b435d1866ea87c2ca7d939c844b108"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 1720000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Healingpaper"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50011",
+      "name": "Healingpaper"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=147957"
+  ],
+  "texts": {
+    "en": {
+      "title": "Healingpaper: earlier leak hit 1.72 million Gangnam Unni users",
+      "summary": "Healingpaper, operator of the cosmetic procedure app Gangnam Unni, said on 11 December 2026 that its investigation of a September breach had found an earlier leak in July of the same kind, through abnormal outside access to a consultation-lookup API, affecting about 1.72 million people (1.25 million in Korea and 470,000 abroad), Boan News reported. Procedure histories, consultation notes and registered photos, payment details and basic profile data were exposed, but not passwords or card numbers. In September the company had confirmed a leak of 219,665 customers' data, which the Personal Information Protection Commission is investigating."
+    },
+    "fr": {
+      "title": "Healingpaper : une fuite antérieure a touché 1,72 million d'utilisateurs de Gangnam Unni",
+      "summary": "Healingpaper, éditeur de l'application de chirurgie esthétique Gangnam Unni, a annoncé le 11 décembre 2026 que l'enquête sur une fuite de septembre avait révélé une fuite antérieure de même nature en juillet, par un accès extérieur anormal à une API de consultation, touchant environ 1,72 million de personnes (1,25 million en Corée et 470 000 à l'étranger), a rapporté Boan News. Historiques d'actes, notes de consultation et photos enregistrées, données de paiement et données de profil ont été exposés, mais pas les mots de passe ni les numéros de carte. En septembre, l'entreprise avait confirmé la fuite des données de 219 665 clients, sur laquelle enquête la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:05.269Z",
+  "createdAt": "2026-12-13T20:56:05.269Z",
+  "updatedAt": "2026-12-13T20:56:05.269Z"
+}

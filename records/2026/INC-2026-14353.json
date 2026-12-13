@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-14353",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-karen-horney-clinic",
+    "hash": "4a08c0dd85c28632d9673d0f93c0fa99dd03159d701a3ae90153edf4d6f7d618"
+  },
+  "eventKey": "chain:id-2026-10-30-accumedic-computer-systems",
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-04-08",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Karen Horney Clinic"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49964",
+      "name": "Karen Horney Clinic"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49963",
+      "name": "Accumedic Computer Systems",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14308",
+      "createdAt": "2026-12-13T20:56:22.890Z"
+    }
+  ],
+  "references": [
+    "https://www.hipaajournal.com/accumedic-computer-systems-data-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Karen Horney Clinic patients hit by Accumedic EHR breach",
+      "summary": "Patients of the Karen Horney Clinic in New York were among those affected by the breach at its electronic health record vendor Accumedic Computer Systems, The HIPAA Journal reported on 11 December 2026; Accumedic sent the notification letters on the clinic's behalf. An intruder entered Accumedic's network on 8 April 2026 and may have copied data between 4 and 8 June, including names, dates of birth, Social Security numbers, medical and health insurance information. The clinic's patients are counted in the 2,664 people Accumedic reported to HHS OCR; the clinic's own number is not public."
+    },
+    "fr": {
+      "title": "Des patients de la Karen Horney Clinic touchés par la fuite d'Accumedic",
+      "summary": "Des patients de la Karen Horney Clinic, à New York, font partie des personnes touchées par l'intrusion chez son éditeur de dossiers médicaux électroniques Accumedic Computer Systems, a rapporté The HIPAA Journal le 11 décembre 2026 ; Accumedic a envoyé les lettres de notification au nom de la clinique. Un intrus est entré sur le réseau d'Accumedic le 8 avril 2026 et a pu copier des données entre le 4 et le 8 juin, dont noms, dates de naissance, numéros de sécurité sociale, informations médicales et d'assurance santé. Les patients de la clinique sont compris dans les 2 664 personnes déclarées par Accumedic à HHS OCR ; le nombre propre à la clinique n'est pas public."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:05.611Z",
+  "createdAt": "2026-12-13T20:56:05.611Z",
+  "updatedAt": "2026-12-13T20:56:05.611Z"
+}

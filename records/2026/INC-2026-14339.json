@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14339",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-bedag",
+    "hash": "58dbdf779ccf70126e63a6201cbd1a74a8819e3c7e5c523380e4054f12546aa6"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Bedag Informatik"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50002",
+      "name": "Bedag Informatik"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/schweiz/digital/870934986-bedag-it-firma-des-kantons-bern-wird-opfer-eines-cyberangriffs",
+    "https://www.netzwoche.ch/news/2026-12-11/cyberkriminelle-greifen-it-infrastruktur-der-bedag-an"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bedag: cyberattack takes Bern canton applications offline",
+      "summary": "Bedag Informatik, the IT provider owned by the Canton of Bern, announced on 11 December 2026 that it had been hit by a cyberattack, which Netzwoche describes as AI-assisted, against systems of the cantonal administration. As a precaution it disconnected several specialist applications, including those of the fishing and hunting administration, hydrometry at the water office and the GINA justice enforcement system; it said it had received no ransom demand, that its other clients were not affected, and that it had no confirmed evidence that personal data had been accessed, though it could not rule it out. Bedag reported the incident to the Federal Office for Cybersecurity and called in outside experts."
+    },
+    "fr": {
+      "title": "Bedag : une cyberattaque met hors ligne des applications du canton de Berne",
+      "summary": "Bedag Informatik, le prestataire informatique détenu par le canton de Berne, a annoncé le 11 décembre 2026 avoir subi une cyberattaque, décrite par Netzwoche comme assistée par l’IA, visant des systèmes de l’administration cantonale. Par précaution, il a déconnecté plusieurs applications métier, dont celles de l’administration de la pêche et de la chasse, de l’hydrométrie de l’office des eaux et le système d’exécution des peines GINA ; il dit n’avoir reçu aucune demande de rançon, que ses autres clients ne sont pas touchés et qu’il n’a aucune preuve établie d’accès à des données personnelles, sans pouvoir l’exclure. Bedag a signalé l’incident à l’Office fédéral de la cybersécurité et fait appel à des experts externes."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:04.240Z",
+  "createdAt": "2026-12-13T20:56:04.241Z",
+  "updatedAt": "2026-12-13T20:56:04.241Z"
+}

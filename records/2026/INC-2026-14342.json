@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-14342",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-center-for-discovery",
+    "hash": "3b6d87c64b24e5b26c0b0964e0c43d528dc01364b26010f7a2b74029864b0633"
+  },
+  "eventKey": "chain:id-2026-10-30-accumedic-computer-systems",
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-04-08",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Center for Discovery"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49966",
+      "name": "Center for Discovery"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49963",
+      "name": "Accumedic Computer Systems",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14308",
+      "createdAt": "2026-12-13T20:56:22.823Z"
+    }
+  ],
+  "references": [
+    "https://www.hipaajournal.com/accumedic-computer-systems-data-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Center for Discovery billing records exposed in Accumedic breach",
+      "summary": "The Center for Discovery in New York is among the clients of Accumedic Computer Systems affected by the breach at that electronic health record vendor, with billing records exposed, The HIPAA Journal reported on 11 December 2026. The center sent its own notification letters; how many of its patients are affected is not known. An intruder entered Accumedic's network on 8 April 2026 and may have copied data between 4 and 8 June."
+    },
+    "fr": {
+      "title": "Center for Discovery : des données de facturation exposées dans la fuite d'Accumedic",
+      "summary": "Le Center for Discovery, à New York, fait partie des clients d'Accumedic Computer Systems touchés par l'intrusion chez cet éditeur de dossiers médicaux électroniques, avec des données de facturation exposées, a rapporté The HIPAA Journal le 11 décembre 2026. Le centre a envoyé ses propres lettres de notification ; le nombre de patients concernés n'est pas connu. Un intrus est entré sur le réseau d'Accumedic le 8 avril 2026 et a pu copier des données entre le 4 et le 8 juin."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:04.597Z",
+  "createdAt": "2026-12-13T20:56:04.597Z",
+  "updatedAt": "2026-12-13T20:56:04.597Z"
+}

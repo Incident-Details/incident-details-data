@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14361",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-national-science-and-technology-council",
+    "hash": "8a1618df9a440d837be441d90c3c59bdfa060ba7b3e17376e2bea6e9a51f9433"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-11-28",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "TW"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "National Science and Technology Council"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50020",
+      "name": "National Science and Technology Council"
+    }
+  ],
+  "references": [
+    "https://blocktempo.com/taiwan-nstc-hacked-research-grant-system-teachers-see-others-proposals"
+  ],
+  "texts": {
+    "en": {
+      "title": "Taiwan's NSTC rebuilds research grant system after hack",
+      "summary": "Taiwan's National Science and Technology Council said it detected an outside attack on its public-facing applications, chiefly the research project management system, on 28 November 2026, during the application period for 2027 research grants; it isolated hosts, reported the incident within an hour as the law requires and is referring the case to prosecutors. Its early December notices spoke only of system maintenance; after media reports, the council confirmed the attack and said it was rebuilding its systems, that a network setting had briefly let some researchers see others' files, and that its databases and files showed no damage. It has not said whether data was read or who was behind the attack."
+    },
+    "fr": {
+      "title": "Taïwan : le NSTC reconstruit son système de subventions après un piratage",
+      "summary": "Le Conseil national de la science et de la technologie de Taïwan a indiqué avoir détecté le 28 novembre 2026 une attaque extérieure contre ses applications publiques, surtout le système de gestion des projets de recherche, en pleine période de candidature aux subventions 2027 ; il a isolé des serveurs, signalé l’incident dans l’heure comme l’exige la loi et va saisir le parquet. Ses avis de début décembre ne parlaient que de maintenance ; après des articles de presse, le conseil a confirmé l’attaque, dit reconstruire ses systèmes, expliqué qu’un réglage réseau avait brièvement permis à des chercheurs de voir les dossiers d’autres, et affirmé que ses bases et fichiers n’étaient pas endommagés. Il n’a pas dit si des données avaient été lues ni qui était derrière l’attaque."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:06.395Z",
+  "createdAt": "2026-12-13T20:56:06.395Z",
+  "updatedAt": "2026-12-13T20:56:06.395Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-14323",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-documentissime",
+    "hash": "5d68065f5b87f7613db06c06a1e7f38fa2df8df22726fc6c13a16e0299609248"
+  },
+  "disclosedOn": "2026-12-10",
+  "claim": {
+    "claimedOn": "2026-12-10"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Documentissime"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49981",
+      "name": "Documentissime"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://frenchbreaches.com/alertes/documentissime-piratage-fuite-donnees-2-millions-utilisateurs-mxhvw6mqs3kdnseupvl"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/documentissime-piratage-fuite-donnees-2-millions-utilisateurs-mxhvw6mqs3kdnseupvl"
+  ],
+  "texts": {
+    "en": {
+      "title": "Documentissime: hacker claims theft of user database",
+      "summary": "Someone using the name Chimera told FrenchBreaches on 10 December 2026 that they had stolen the user database of Documentissime, a French site offering letter templates and legal documents, and supplied extracts and an inventory claiming about 2.3 million user records. According to that material, the records hold names, email addresses, SHA-1 password hashes, phone and postal details, birth years, professional and family situation, vehicles and IP addresses, with accounts dating from 2013 to 2023. FrenchBreaches says it asked Documentissime to verify the data, had received no confirmation, and could not say whether the data is recent; it had not been published."
+    },
+    "fr": {
+      "title": "Documentissime : un pirate revendique le vol de la base d'utilisateurs",
+      "summary": "Une personne se présentant sous le nom de Chimera a affirmé le 10 décembre 2026 à FrenchBreaches avoir dérobé la base d'utilisateurs de Documentissime, site français de modèles de lettres et de documents juridiques, en fournissant des extraits et un inventaire faisant état d'environ 2,3 millions de comptes. Selon ces éléments, les fiches contiennent noms, adresses e-mail, empreintes SHA-1 de mots de passe, téléphones et adresses, années de naissance, situation professionnelle et familiale, véhicules et adresses IP, pour des comptes créés entre 2013 et 2023. FrenchBreaches indique avoir demandé à Documentissime de vérifier les données, sans confirmation reçue, et ne peut dire si elles sont récentes ; elles n'avaient pas été publiées."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:02.207Z",
+  "createdAt": "2026-12-13T20:56:02.208Z",
+  "updatedAt": "2026-12-13T20:56:02.208Z"
+}

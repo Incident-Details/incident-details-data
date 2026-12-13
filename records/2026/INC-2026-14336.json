@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-14336",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-amrest",
+    "hash": "ede78e8db7937de1d15f26e8efed64186b15b8bfe0a9266ad8f003e46e19df0b"
+  },
+  "eventKey": "chain:id-2026-12-10-stuart",
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "AmRest"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49995",
+      "name": "AmRest"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49996",
+      "name": "Stuart Polska"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14182",
+      "source": "https://sekurak.pl/wyciek-danych-z-kfc-pizza-hut/",
+      "createdAt": "2026-12-13T20:56:03.800Z"
+    }
+  ],
+  "references": [
+    "https://sekurak.pl/wyciek-danych-z-kfc-pizza-hut/"
+  ],
+  "texts": {
+    "en": {
+      "title": "AmRest: KFC and Pizza Hut delivery customers' data copied at Stuart",
+      "summary": "AmRest, which runs the KFC and Pizza Hut brands in Poland, told customers in a notice published by Sekurak on 11 December 2026 that its delivery partner Stuart Polska had reported a personal data breach: unauthorised access to Stuart's databases on 6 and 7 December copied customer data to an external server. The data concerns customers who ordered delivery between 5 December 2025 and 6 December 2026 and may include names, delivery addresses, email addresses and phone numbers. AmRest did not give a number of customers affected."
+    },
+    "fr": {
+      "title": "AmRest : données de clients livrés KFC et Pizza Hut copiées chez Stuart",
+      "summary": "AmRest, qui exploite les marques KFC et Pizza Hut en Pologne, a informé ses clients, dans un avis publié par Sekurak le 11 décembre 2026, que son partenaire de livraison Stuart Polska lui avait signalé une violation de données : un accès non autorisé aux bases de Stuart les 6 et 7 décembre a permis de copier des données clients vers un serveur externe. Sont concernés les clients ayant commandé en livraison entre le 5 décembre 2025 et le 6 décembre 2026, et les données peuvent comprendre nom, adresse de livraison, e-mail et téléphone. AmRest n’a pas donné le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:03.797Z",
+  "createdAt": "2026-12-13T20:56:03.797Z",
+  "updatedAt": "2026-12-13T20:56:03.797Z"
+}

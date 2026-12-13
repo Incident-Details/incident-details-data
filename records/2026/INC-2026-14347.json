@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-14347",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-engie",
+    "hash": "37fbf1957f714dee1721d73a8b910c86c10e2f122a995ff6a5a3d96ae20e46de"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Engie"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03155",
+      "name": "Engie"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/engie-vol-massif-donnees-clients-chatgpt-swapp/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Engie: customer records pulled from partners' sales tool",
+      "summary": "Engie confirmed to Cyberattaque.org, which reported it on 11 December 2026, that it had detected abnormal consultation of personal data in a tool used by its commercial partners in France, that it had deactivated the access concerned, notified the customers involved individually and made the required regulatory declarations; it says its internal systems were not compromised and no bank data was involved. According to the outlet's anonymous source, a self-employed seller working for a partner used ChatGPT to extract more than a million customer records from the Swapp sales platform in order to win customers over for rival suppliers; Engie confirmed neither the method nor the use of the data and says far fewer customers are concerned."
+    },
+    "fr": {
+      "title": "Engie : des fiches clients extraites de l'outil de ses partenaires commerciaux",
+      "summary": "Engie a confirmé à Cyberattaque.org, qui l'a rapporté le 11 décembre 2026, avoir détecté une consultation anormale de données personnelles dans un outil utilisé par ses partenaires commerciaux en France, avoir désactivé les accès concernés, prévenu individuellement les clients touchés et fait les déclarations réglementaires ; selon l'entreprise, ses systèmes internes n'ont pas été compromis et aucune donnée bancaire n'est concernée. D'après la source anonyme du média, un vendeur indépendant travaillant pour un partenaire aurait utilisé ChatGPT pour extraire plus d'un million de fiches clients de la plateforme de vente Swapp afin de faire basculer des clients vers des fournisseurs concurrents ; Engie n'a confirmé ni la méthode ni l'usage des données et parle d'un nombre de clients très inférieur."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:05.037Z",
+  "createdAt": "2026-12-13T20:56:05.037Z",
+  "updatedAt": "2026-12-13T20:56:05.037Z"
+}

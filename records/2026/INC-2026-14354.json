@@ -1,0 +1,74 @@
+{
+  "id": "INC-2026-14354",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-kia",
+    "hash": "5279bec209ab55f8d96b6c6569ea28543351700d7089e505c34fb34bd6d9a10d"
+  },
+  "eventKey": "chain:id-2026-12-06-nhn-cloud",
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-04",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 900000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Kia"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50013",
+      "name": "Kia"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49122",
+      "name": "NHN Cloud"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50014",
+      "name": "NHN Commerce"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13654",
+      "source": "https://www.boannews.com/news/articleView.html?idxno=147960",
+      "createdAt": "2026-12-13T20:56:05.808Z"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=147960"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kia shop: vehicle data of 900,000 members taken in NHN Cloud hack",
+      "summary": "About 900,000 members of Kia shop, Kia's official online store built on NHN Commerce's shopping platform hosted on NHN Cloud, had their data taken when attackers reached the store's servers between 4 and 5 December 2026 through the NHN Cloud hack, Boan News reported on 12 December. Names, IDs, member numbers and vehicle details such as VIN, plate number, model, contract number and delivery date were exposed, but not passwords, resident registration, phone, card or account numbers. NHN Commerce confirmed the leak on 9 December, informed Kia and the Personal Information Protection Commission, and customers were notified on 11 December."
+    },
+    "fr": {
+      "title": "Kia shop : les données de véhicules de 900 000 membres volées via le piratage de NHN Cloud",
+      "summary": "Environ 900 000 membres de Kia shop, la boutique en ligne officielle de Kia construite sur la plateforme de NHN Commerce hébergée par NHN Cloud, ont vu leurs données prises lorsque des attaquants ont atteint les serveurs de la boutique entre le 4 et le 5 décembre 2026 à la faveur du piratage de NHN Cloud, a rapporté Boan News le 12 décembre. Noms, identifiants, numéros de membre et données de véhicule (numéro de série, immatriculation, modèle, numéro de contrat, date de livraison) ont été exposés, mais pas les mots de passe ni les numéros d'identité, de téléphone, de carte ou de compte. NHN Commerce a confirmé la fuite le 9 décembre, prévenu Kia et la Commission de protection des informations personnelles, et les clients ont été informés le 11 décembre."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:05.803Z",
+  "createdAt": "2026-12-13T20:56:05.804Z",
+  "updatedAt": "2026-12-13T20:56:05.804Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-14334",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-voyagerx",
+    "hash": "6a034abc3e7c31f4a8d584472af338beb592d98a29d90f5bb23a9ff35a0f15ae"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "VoyagerX"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49993",
+      "name": "VoyagerX"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210211"
+  ],
+  "texts": {
+    "en": {
+      "title": "VoyagerX: Ownglyph font service database breached",
+      "summary": "VoyagerX, a South Korean AI company, disclosed on 10 December 2026 a personal data leak from Ownglyph, its handwriting-font creation service, and in a further notice on 12 December widened it to some people who made fonts through a 2023 Galaxy S23 launch event or a Wadiz crowdfunding campaign, DailySecu reported. Names, email addresses, phone numbers, dates of birth and cash-receipt details stored with the fonts may be exposed; the company believes the intruder was mainly after font files. It blocked outside access to the database, shut most site functions and reported to the Personal Information Protection Commission; the number of people was not given."
+    },
+    "fr": {
+      "title": "VoyagerX : la base de données du service de polices Ownglyph piratée",
+      "summary": "VoyagerX, entreprise sud-coréenne d'IA, a annoncé le 10 décembre 2026 une fuite de données personnelles d'Ownglyph, son service de création de polices manuscrites, puis l'a étendue le 12 décembre à des personnes ayant créé une police lors d'un événement de lancement du Galaxy S23 en 2023 ou d'une campagne de financement participatif Wadiz, a rapporté DailySecu. Noms, e-mails, téléphones, dates de naissance et informations de reçus fiscaux enregistrés avec les polices ont pu être exposés ; l'entreprise pense que l'intrus visait surtout les fichiers de polices. Elle a bloqué l'accès externe à la base, coupé la plupart des fonctions du site et prévenu la Commission de protection des informations personnelles ; le nombre de personnes n'a pas été donné."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:03.560Z",
+  "createdAt": "2026-12-13T20:56:03.560Z",
+  "updatedAt": "2026-12-13T20:56:03.560Z"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-14307",
+  "state": "published",
+  "source": {
+    "key": "id:2026-09-22-alliance-coal-health-plan",
+    "hash": "ac9592a8e2212402972b0ea6268dcc89010ba18927c4dcc60918d78ea335b985"
+  },
+  "eventKey": "chain:reg-ca-ag-c489c099b486f379",
+  "disclosedOn": "2026-09-22",
+  "confirmedOn": "2026-09-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 11310
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Alliance Coal Health Plan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49962",
+      "name": "Alliance Coal Health Plan"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-15756",
+      "name": "MedImpact Healthcare Systems"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-02273",
+      "source": "https://www.hipaajournal.com/mankato-clinic-alliance-coal-brightmoor-hospice-ford-audio-systems-data-breaches/",
+      "createdAt": "2026-12-13T20:55:50.802Z"
+    }
+  ],
+  "references": [
+    "https://www.hipaajournal.com/mankato-clinic-alliance-coal-brightmoor-hospice-ford-audio-systems-data-breaches/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Alliance Coal Health Plan: 11,310 members' data hit at MedImpact",
+      "summary": "Alliance Coal Health Plan reported to the US health regulator HHS OCR that 11,310 of its members were affected by the cyber incident at its pharmacy benefit manager, MedImpact Healthcare Systems, The HIPAA Journal reported on 10 December 2026. MedImpact identified the incident on 18 October 2025, completed its forensic review on 17 July 2026 and told its clients on 13 August 2026; the plan began mailing letters on 22 September 2026. Names, addresses, dates of birth, subscriber and insurance ID numbers and limited health information were involved, with Social Security numbers for a small subset."
+    },
+    "fr": {
+      "title": "Alliance Coal Health Plan : 11 310 adhérents touchés via MedImpact",
+      "summary": "Alliance Coal Health Plan a déclaré à l'autorité sanitaire américaine HHS OCR que 11 310 de ses adhérents étaient touchés par l'incident informatique survenu chez son gestionnaire de prestations pharmaceutiques, MedImpact Healthcare Systems, a rapporté The HIPAA Journal le 10 décembre 2026. MedImpact a identifié l'incident le 18 octobre 2025, achevé son enquête technique le 17 juillet 2026 et prévenu ses clients le 13 août 2026 ; le régime a commencé à envoyer des lettres le 22 septembre 2026. Noms, adresses, dates de naissance, numéros d'adhérent et d'assurance et quelques informations de santé sont concernés, ainsi que des numéros de sécurité sociale pour une petite partie des personnes."
+    }
+  },
+  "publishedAt": "2026-12-13T20:55:50.781Z",
+  "createdAt": "2026-12-13T20:55:50.782Z",
+  "updatedAt": "2026-12-13T20:55:50.782Z"
+}

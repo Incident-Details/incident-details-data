@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-14310",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-06-bcs-counseling-group",
+    "hash": "1984711b04ce0d74018958248eafa55194b9ab19f4959cb34613ef5bba67b863"
+  },
+  "eventKey": "chain:id-2026-10-30-accumedic-computer-systems",
+  "disclosedOn": "2026-11-06",
+  "confirmedOn": "2026-11-06",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "BCS Counseling Group"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49967",
+      "name": "BCS Counseling Group"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49963",
+      "name": "Accumedic Computer Systems",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14308",
+      "createdAt": "2026-12-13T20:56:22.757Z"
+    }
+  ],
+  "references": [
+    "https://www.hipaajournal.com/ehr-vendor-data-breach-new-york-counselling-practices/",
+    "https://www.hipaajournal.com/accumedic-computer-systems-data-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "BCS Counseling Group patients notified of EMR vendor breach",
+      "summary": "BCS Counseling Group, a Brooklyn counselling practice, notified patients of a security incident at one of its electronic medical record vendors, The HIPAA Journal reported on 6 November 2026; names, email addresses, phone numbers, dates of birth, Social Security numbers and health records were involved. Its filings with state attorneys general listed six Massachusetts and two Vermont residents; the total is not public. The HIPAA Journal said on 11 December that the group and its subsidiaries Brooklyn Women's & Family Counseling Services and Brooklyn Counseling Services were affected by the Accumedic Computer Systems breach."
+    },
+    "fr": {
+      "title": "BCS Counseling Group informe ses patients d'une fuite chez un éditeur",
+      "summary": "BCS Counseling Group, cabinet de conseil psychologique de Brooklyn, a informé ses patients d'un incident de sécurité chez l'un de ses éditeurs de dossiers médicaux électroniques, a rapporté The HIPAA Journal le 6 novembre 2026 ; noms, adresses e-mail, téléphones, dates de naissance, numéros de sécurité sociale et dossiers de santé sont concernés. Ses déclarations aux procureurs généraux des États mentionnent six résidents du Massachusetts et deux du Vermont ; le total n'est pas public. The HIPAA Journal a précisé le 11 décembre que le groupe et ses filiales Brooklyn Women's & Family Counseling Services et Brooklyn Counseling Services étaient touchés par l'intrusion chez Accumedic Computer Systems."
+    }
+  },
+  "publishedAt": "2026-12-13T20:55:51.463Z",
+  "createdAt": "2026-12-13T20:55:51.463Z",
+  "updatedAt": "2026-12-13T20:55:51.463Z"
+}

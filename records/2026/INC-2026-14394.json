@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14394",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-13-press-arbitration-commission",
+    "hash": "4e5e6cc0a3bb725fb8b35f36efe3000e605fb7b547bf8e685ca8af8b1288c5a6"
+  },
+  "disclosedOn": "2026-12-13",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Press Arbitration Commission"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50057",
+      "name": "Press Arbitration Commission"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210204"
+  ],
+  "texts": {
+    "en": {
+      "title": "Press Arbitration Commission: e-filing server breached via OS flaw",
+      "summary": "South Korea's Press Arbitration Commission said in a notice that an outside attacker exploited an operating-system flaw to access its electronic application server around 1:22 a.m. on 10 December 2026, ran malicious software and queried the database; it found the intrusion on 11 December, DailySecu reported on 13 December. Names, dates of birth, contacts and addresses of applicants, their agents and respondents may be exposed, and for 2026 cases copies of identity documents. The commission said it had not confirmed that data actually left its systems; it patched the flaw and reported to KISA."
+    },
+    "fr": {
+      "title": "Commission d'arbitrage de la presse : serveur de saisine en ligne piraté via une faille système",
+      "summary": "La Commission coréenne d'arbitrage de la presse a indiqué dans un avis qu'un attaquant extérieur avait exploité une faille du système d'exploitation pour accéder à son serveur de demandes en ligne vers 1 h 22 le 10 décembre 2026, exécuté un logiciel malveillant et interrogé la base de données ; elle a découvert l'intrusion le 11 décembre, a rapporté DailySecu le 13 décembre. Noms, dates de naissance, coordonnées et adresses des demandeurs, de leurs représentants et des parties visées ont pu être exposés, ainsi que, pour les dossiers de 2026, des copies de pièces d'identité. La commission dit ne pas avoir confirmé de sortie effective de données ; elle a corrigé la faille et prévenu la KISA."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:09.748Z",
+  "createdAt": "2026-12-13T20:56:09.748Z",
+  "updatedAt": "2026-12-13T20:56:09.748Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14349",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-global-financial-sales",
+    "hash": "1a5a76cee5432de0dc86cb51b6deeeab72ee2b6f1387925227c35c3d3c841599"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Global Financial Sales"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50010",
+      "name": "Global Financial Sales"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210192"
+  ],
+  "texts": {
+    "en": {
+      "title": "Global Financial Sales: insurance agency's sales system breached",
+      "summary": "Global Financial Sales, a large South Korean corporate insurance agency, said in a breach notice that an attacker used a partner company's account and an API flaw in its internal sales-support system to get in for about four and a half hours on 8 December 2026, which it found the next day, DailySecu reported on 11 December. Customers' names, dates of birth, contacts and policy details, and agents' and employees' resident registration numbers, addresses and bank account details, may have leaked; the scale was not confirmed. It reported to the Personal Information Protection Commission, the Financial Supervisory Service, the Financial Security Institute and KISA."
+    },
+    "fr": {
+      "title": "Global Financial Sales : le système commercial d'un courtier en assurance piraté",
+      "summary": "Global Financial Sales, grand courtier en assurance sud-coréen, a indiqué dans un avis de fuite qu'un attaquant avait utilisé le compte d'une société partenaire et une faille d'API de son système interne d'aide à la vente pour s'introduire pendant environ quatre heures et demie le 8 décembre 2026, ce qu'il a découvert le lendemain, a rapporté DailySecu le 11 décembre. Les noms, dates de naissance, coordonnées et contrats des clients, ainsi que les numéros d'identité, adresses et comptes bancaires des agents et salariés, ont pu fuiter ; l'ampleur n'est pas confirmée. Il a prévenu la Commission de protection des informations personnelles, le Financial Supervisory Service, le Financial Security Institute et la KISA."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:05.196Z",
+  "createdAt": "2026-12-13T20:56:05.197Z",
+  "updatedAt": "2026-12-13T20:56:05.197Z"
+}

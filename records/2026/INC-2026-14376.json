@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14376",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-apo-pharmacy",
+    "hash": "a34fd1e9b853f62b7ea31592f60990614dcbd2015b2c7cc7e915cc67b0d414c6"
+  },
+  "disclosedOn": "2026-12-12",
+  "occurredOn": "2026-11-07",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "DE",
+    "NL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "APO Pharmacy"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50039",
+      "name": "APO Pharmacy"
+    }
+  ],
+  "references": [
+    "https://borncity.com/blog/2026/12/12/sicherheitsvorfaelle-klinikum-chemnitz-und-online-apotheke-apolux-de/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Apolux.de: scanned prescriptions copied in cyberattack",
+      "summary": "APO Pharmacy B.V., the Dutch company behind the online pharmacy Apolux.de, told customers in a notice relayed by Borns IT-Blog on 12 December 2026 that attackers had copied stored data from its IT infrastructure to external systems in an attack detected on 7 November. The data consists of scanned paper prescriptions, with names, addresses, dates of birth, health insurance details, prescribing practice, prescribed medicines and other health information; the company says account logins and passwords, payment data, e-prescriptions and non-prescription purchases were not affected. It informed the authorities and filed complaints with Dutch and Saxon police, and has seen no misuse so far."
+    },
+    "fr": {
+      "title": "Apolux.de : ordonnances scannées copiées lors d’une cyberattaque",
+      "summary": "APO Pharmacy B.V., la société néerlandaise derrière la pharmacie en ligne Apolux.de, a informé ses clients, dans un avis repris par le Borns IT-Blog le 12 décembre 2026, que des attaquants avaient copié des données de son infrastructure vers des systèmes externes lors d’une attaque détectée le 7 novembre. Il s’agit d’ordonnances papier scannées, avec nom, adresse, date de naissance, assurance maladie, cabinet prescripteur, médicaments prescrits et autres informations de santé ; l’entreprise affirme que les identifiants et mots de passe, les données de paiement, les e-ordonnances et les achats sans ordonnance ne sont pas concernés. Elle a informé les autorités et porté plainte auprès des polices néerlandaise et saxonne, et n’a constaté aucun usage abusif à ce jour."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:08.227Z",
+  "createdAt": "2026-12-13T20:56:08.227Z",
+  "updatedAt": "2026-12-13T20:56:08.227Z"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-14344",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-cuisine-a-crocs",
+    "hash": "dad11fd9a18f3d719185610456b49be4c253e3e5088224e3dd2ff945f132f76a"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Cuisine-à-Crocs"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50006",
+      "name": "Cuisine-à-Crocs"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/cuisine-a-crocs-cyberattaque-fuite-donnees-clients-mxj5rnm3llebtrj9slr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cuisine-à-Crocs: customer accounts' data exposed",
+      "summary": "Cuisine-à-Crocs, a French online service selling home-made rations for dogs and cats, told its customers of a data breach, as FrenchBreaches reported on 11 December 2026. The data concerned are names, contact and delivery details, dates of birth where given, order histories and password hashes; the company says it does not store card data and warns that weak passwords could be recovered from their hashes. The origin and date of the intrusion and the number of customers affected were not given."
+    },
+    "fr": {
+      "title": "Cuisine-à-Crocs : données des comptes clients exposées",
+      "summary": "Cuisine-à-Crocs, service français en ligne de rations ménagères pour chiens et chats, a informé ses clients d'une fuite de données, comme l'a rapporté FrenchBreaches le 11 décembre 2026. Les données concernées sont les noms, coordonnées et adresses de livraison, dates de naissance si renseignées, historiques de commande et empreintes de mots de passe ; l'entreprise dit ne pas conserver de données de carte et avertit qu'un mot de passe faible pourrait être retrouvé à partir de son empreinte. L'origine et la date de l'intrusion ainsi que le nombre de clients touchés n'ont pas été communiqués."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:04.812Z",
+  "createdAt": "2026-12-13T20:56:04.813Z",
+  "updatedAt": "2026-12-13T20:56:04.813Z"
+}

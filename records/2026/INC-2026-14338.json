@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-14338",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-aqua-techniques",
+    "hash": "7b2c8464979b51932ae62f8318b593da0c98419de3f35db51935e3a27035ce0d"
+  },
+  "disclosedOn": "2026-12-11",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Aqua-Techniques"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50001",
+      "name": "Aqua-Techniques"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/aqua-techniques-fuite-donnees-clients-oxatis-mxibyvc07gto24r4e9a"
+  ],
+  "texts": {
+    "en": {
+      "title": "Aqua-Techniques: customer data exposed at an IT provider",
+      "summary": "FrenchBreaches reported on 11 December 2026 that Aqua-Techniques, a water filtration and treatment seller based in Moissac, had informed its customers of unauthorised access to personal data held by one of its IT service providers. The data named are customers' names, email addresses, phone numbers and order histories; bank details and passwords are said not to be affected. FrenchBreaches notes that the company's website runs on Oxatis, whose own breach was confirmed earlier in December, but says the link has not been confirmed by either company; the number of customers concerned is not known."
+    },
+    "fr": {
+      "title": "Aqua-Techniques : données clients exposées chez un prestataire informatique",
+      "summary": "FrenchBreaches a rapporté le 11 décembre 2026 qu'Aqua-Techniques, vendeur de solutions de filtration et de traitement de l'eau installé à Moissac, avait informé ses clients d'un accès non autorisé à des données personnelles détenues par l'un de ses prestataires informatiques. Les données citées sont les noms, adresses e-mail, numéros de téléphone et historiques de commande ; les coordonnées bancaires et les mots de passe ne seraient pas touchés. FrenchBreaches relève que le site de l'entreprise repose sur Oxatis, dont la fuite a été confirmée début décembre, mais précise que le lien n'a été confirmé par aucune des deux sociétés ; le nombre de clients concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:04.164Z",
+  "createdAt": "2026-12-13T20:56:04.164Z",
+  "updatedAt": "2026-12-13T20:56:04.164Z"
+}

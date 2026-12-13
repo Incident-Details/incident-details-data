@@ -1,0 +1,73 @@
+{
+  "id": "INC-2026-14352",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-jet2",
+    "hash": "0d0014227cc1d79c4d343167a57e1192aa80dade412f5891174985b7a200200d"
+  },
+  "eventKey": "chain:id-2026-12-11-apexx",
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "figures": {
+    "peopleAffected": 75000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Jet2"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49999",
+      "name": "Jet2"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49997",
+      "name": "APEXX",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14337",
+      "createdAt": "2026-12-13T20:56:23.087Z"
+    }
+  ],
+  "references": [
+    "https://cyprus-mail.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-and-wizz-air-2",
+    "https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html",
+    "https://www.cybersecurity360.it/nuove-minacce/data-breach-ryanair-jet2-e-wizz-air-i-rischi-per-i-passeggeri/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Jet2: 75,000 customers hit by APEXX payment processor breach",
+      "summary": "Jet2 reported on 11 December 2026 that about 75,000 of its customers were affected by the breach at third-party payment processor APEXX, the same incident Ryanair disclosed that day. Of those, 23 customers had their payment details accessed, according to the figures reported by the Financial Times and Reuters. Jet2 has not said how the payment details were obtained."
+    },
+    "fr": {
+      "title": "Jet2 : 75 000 clients touchés par la fuite chez APEXX",
+      "summary": "Jet2 a indiqué le 11 décembre 2026 qu’environ 75 000 de ses clients étaient touchés par la fuite chez le prestataire de paiement APEXX, le même incident que celui annoncé ce jour-là par Ryanair. Parmi eux, 23 clients ont vu leurs données de paiement consultées, selon les chiffres rapportés par le Financial Times et Reuters. Jet2 n’a pas expliqué comment ces données de paiement ont été obtenues."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:05.486Z",
+  "createdAt": "2026-12-13T20:56:05.486Z",
+  "updatedAt": "2026-12-13T20:56:05.486Z"
+}

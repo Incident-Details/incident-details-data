@@ -29,16 +29,27 @@
   "victim": {
     "name": "Portaleco"
   },
+  "actorNames": [
+    "Alduin"
+  ],
   "parties": [
     {
       "role": "victim",
       "ref": "ORG-48733",
       "name": "Portaleco"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01585",
+      "name": "Alduin",
+      "enriched": true,
+      "basis": "self-claimed"
     }
   ],
   "references": [
     "https://www.cyberattaque.org/portaleco-plus-de-100-000-fiches-avec-noms-et-adresses-en-fuite/",
-    "https://fuitesinfos.fr/article/2026-10-20-portaleco"
+    "https://fuitesinfos.fr/article/2026-10-20-portaleco",
+    "https://www.ransomlook.io/group/alduin"
   ],
   "texts": {
     "en": {
@@ -52,5 +63,5 @@
   },
   "publishedAt": "2026-12-05T14:14:51.794Z",
   "createdAt": "2026-12-05T14:14:51.794Z",
-  "updatedAt": "2026-12-05T14:14:51.794Z"
+  "updatedAt": "2026-12-13T20:55:46.518Z"
 }

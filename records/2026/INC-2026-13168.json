@@ -1,6 +1,7 @@
 {
   "id": "INC-2026-13168",
-  "state": "published",
+  "state": "withdrawn",
+  "mergedInto": "INC-2026-13393",
   "source": {
     "key": "rl:alduin:larez3k",
     "hash": "5fdb15d1c0d590ad7beaecf2924f285f6bb53f5786d937d45dc1a3ac33d611e8"
@@ -24,7 +25,7 @@
     "alduin"
   ],
   "victim": {
-    "name": "La Rez - 3K"
+    "name": "La Rez"
   },
   "actorNames": [
     "Alduin"
@@ -32,8 +33,8 @@
   "parties": [
     {
       "role": "victim",
-      "ref": "ORG-48601",
-      "name": "La Rez - 3K"
+      "ref": "ORG-48817",
+      "name": "La Rez"
     },
     {
       "role": "actor",
@@ -50,15 +51,15 @@
   ],
   "texts": {
     "en": {
-      "title": "La Rez - 3K ransomware attack (Alduin, 2026)",
+      "title": "La Rez ransomware attack (Alduin, 2026)",
       "summary": "La Rez - 3K was named on the Alduin data-leak (extortion) site on 4 December 2026. The record rests on the group's listing, as RansomLook recorded it."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre La Rez - 3K (Alduin, 2026)",
+      "title": "Attaque par rançongiciel contre La Rez (Alduin, 2026)",
       "summary": "La Rez - 3K a été désigné sur le site de fuite (extorsion) du groupe Alduin le 4 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
     }
   },
   "publishedAt": "2026-12-04T12:00:00.000Z",
   "createdAt": "2026-12-05T14:00:00.693Z",
-  "updatedAt": "2026-12-05T14:00:00.693Z"
+  "updatedAt": "2026-12-13T20:55:46.329Z"
 }

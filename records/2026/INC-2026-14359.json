@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-14359",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-moselis",
+    "hash": "4e84813497823698626e524e383c1da988b05aa8880b8268c5d0786a3338aa11"
+  },
+  "eventKey": "chain:id-2026-10-09-maileva",
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Moselis"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50019",
+      "name": "Moselis"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48298",
+      "name": "Maileva"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-12881",
+      "source": "https://www.moselis.fr/mieux-nous-connaitre/nos-actualites/2026/12/11/information-relative-a-un-incident-de-securite-chez-notre-prestataire-maileva/",
+      "createdAt": "2026-12-13T20:56:06.253Z"
+    }
+  ],
+  "references": [
+    "https://www.moselis.fr/mieux-nous-connaitre/nos-actualites/2026/12/11/information-relative-a-un-incident-de-securite-chez-notre-prestataire-maileva/",
+    "https://frenchbreaches.com/alertes/moselis-fuite-donnees-cyberattaque-maileva-mxjnkhlfy88lmm5s4qq"
+  ],
+  "texts": {
+    "en": {
+      "title": "Moselis: tenant mailing data exposed in the Maileva breach",
+      "summary": "Moselis, a social housing landlord in Moselle, said in a notice on its website dated 11 December 2026 that there had been unauthorised access to the database of its subcontractor Maileva, the mailing service it uses for its correspondence, and that identity data, postal addresses and information about mail sent were concerned. The landlord says it learned of the incident on 6 October and lists the measures Maileva took, including shutting its services, renewing access keys and expiring customer passwords. Moselis gives no number of people affected."
+    },
+    "fr": {
+      "title": "Moselis : données de courriers aux locataires exposées dans la fuite de Maileva",
+      "summary": "Moselis, bailleur social de Moselle, a indiqué dans un avis publié sur son site le 11 décembre 2026 qu'un accès non autorisé avait visé la base de données de son sous-traitant Maileva, service d'envoi de courriers qu'il utilise, et que des données d'identité, des adresses postales et des informations sur les envois étaient concernées. Le bailleur dit avoir eu connaissance de l'incident le 6 octobre et détaille les mesures prises par Maileva, dont l'arrêt de ses services, le renouvellement des clés d'accès et l'expiration des mots de passe clients. Moselis ne donne aucun nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:06.250Z",
+  "createdAt": "2026-12-13T20:56:06.250Z",
+  "updatedAt": "2026-12-13T20:56:06.250Z"
+}

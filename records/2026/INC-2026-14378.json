@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-14378",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-direction-generale-du-tresor",
+    "hash": "452832ce0ac5255e93cc1e7e98eebbd719bef26c5f8407f94e4277147beceb94"
+  },
+  "disclosedOn": "2026-12-12",
+  "occurredOn": "2026-12-09",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Direction générale du Trésor"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50041",
+      "name": "Direction générale du Trésor"
+    }
+  ],
+  "references": [
+    "https://presse.economie.gouv.fr/?p=189447",
+    "https://frenchbreaches.com/alertes/bercy-cyberattaque-direction-generale-tresor-faille-microsoft-mxkh24dwj78fqssvkb",
+    "https://bonjourlafuite.eu.org/#direction-generale-du-tresor-2026-12-12"
+  ],
+  "texts": {
+    "en": {
+      "title": "Direction générale du Trésor: intruder exploits Microsoft flaw",
+      "summary": "France's economy ministry said in a press release dated 11 December and published on 12 December 2026 that during the night of 9 to 10 December an attacker had exploited a recent critical vulnerability in a Microsoft application to get into the information system of the Direction générale du Trésor. Some services were taken offline as a precaution while the investigation runs, with ministerial and interministerial security services. The ministry named neither the product nor the flaw and said nothing about data being accessed or taken; FrenchBreaches notes that no link with the summer thefts of tax data at the DGFiP has been established."
+    },
+    "fr": {
+      "title": "Direction générale du Trésor : un intrus exploite une faille Microsoft",
+      "summary": "Le ministère de l'Économie a indiqué dans un communiqué daté du 11 décembre et publié le 12 décembre 2026 qu'un acteur malveillant avait exploité, dans la nuit du 9 au 10 décembre, une faille critique récente d'une application Microsoft pour s'introduire dans le système d'information de la direction générale du Trésor. Certains services ont été coupés par précaution le temps de l'enquête, menée avec les services de sécurité ministériels et interministériels. Le ministère n'a nommé ni le produit ni la faille et n'a rien dit d'un accès à des données ou d'un vol ; FrenchBreaches relève qu'aucun lien n'est établi avec les vols de données fiscales subis cet été par la DGFiP."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:08.374Z",
+  "createdAt": "2026-12-13T20:56:08.375Z",
+  "updatedAt": "2026-12-13T20:56:08.375Z"
+}

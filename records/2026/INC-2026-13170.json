@@ -1,6 +1,7 @@
 {
   "id": "INC-2026-13170",
-  "state": "published",
+  "state": "withdrawn",
+  "mergedInto": "INC-2026-13357",
   "source": {
     "key": "rl:alduin:hellodepann46k",
     "hash": "3f15f35bf474e58993c9b688ba3a97ca1f4cac6ac8ecc6119edd388bc190dd40"
@@ -24,7 +25,7 @@
     "alduin"
   ],
   "victim": {
-    "name": "HelloDepann - 4.6K"
+    "name": "HelloDepann"
   },
   "actorNames": [
     "Alduin"
@@ -32,8 +33,8 @@
   "parties": [
     {
       "role": "victim",
-      "ref": "ORG-48603",
-      "name": "HelloDepann - 4.6K"
+      "ref": "ORG-48782",
+      "name": "HelloDepann"
     },
     {
       "role": "actor",
@@ -50,15 +51,15 @@
   ],
   "texts": {
     "en": {
-      "title": "HelloDepann - 4.6K ransomware attack (Alduin, 2026)",
+      "title": "HelloDepann ransomware attack (Alduin, 2026)",
       "summary": "HelloDepann - 4.6K was named on the Alduin data-leak (extortion) site on 4 December 2026. The record rests on the group's listing, as RansomLook recorded it."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre HelloDepann - 4.6K (Alduin, 2026)",
+      "title": "Attaque par rançongiciel contre HelloDepann (Alduin, 2026)",
       "summary": "HelloDepann - 4.6K a été désigné sur le site de fuite (extorsion) du groupe Alduin le 4 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
     }
   },
   "publishedAt": "2026-12-04T12:00:00.000Z",
   "createdAt": "2026-12-05T14:00:00.846Z",
-  "updatedAt": "2026-12-05T14:00:00.846Z"
+  "updatedAt": "2026-12-13T20:55:46.272Z"
 }

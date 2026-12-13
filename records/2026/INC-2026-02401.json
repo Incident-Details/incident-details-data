@@ -16,6 +16,11 @@
   "figures": {
     "peopleAffected": 21986
   },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "disrupted": true
+  },
   "victim": {
     "name": "Mankato Clinic"
   },
@@ -27,19 +32,20 @@
     }
   ],
   "references": [
-    "https://www.in.gov/attorneygeneral/consumer-protection-division/id-theft-prevention/"
+    "https://www.in.gov/attorneygeneral/consumer-protection-division/id-theft-prevention/",
+    "https://www.hipaajournal.com/mankato-clinic-alliance-coal-brightmoor-hospice-ford-audio-systems-data-breaches/"
   ],
   "texts": {
     "en": {
       "title": "Mankato Clinic: breach affecting 21,986 people, filed with a US state regulator",
-      "summary": "Mankato Clinic notified the Indiana Attorney General of a breach affecting 21,986 people, which the filings date to 12 August 2026. The first filing on record is dated 16 October 2026. This record is built from the regulators' registers alone and says nothing they do not."
+      "summary": "Mankato Clinic notified the Indiana Attorney General of a breach affecting 21,986 people, which the filings date to 12 August 2026. The first filing on record is dated 16 October 2026. This record is built from the regulators' registers alone and says nothing they do not. According to the clinic's notice as reported by The HIPAA Journal, an intruder had access from 12 to 18 August 2026, copied files and disrupted systems without affecting care; the data includes names, dates of birth, insurance and Medicare or Medicaid details, billing information, diagnoses and prescriptions. The Chaos group listed the clinic and claimed 610 GB."
     },
     "fr": {
       "title": "Mankato Clinic : violation touchant 21 986 personnes, déclarée à une autorité d’un État américain",
-      "summary": "Mankato Clinic a déclaré au procureur général de l’Indiana une violation touchant 21 986 personnes, que les déclarations datent du 12 août 2026. La première déclaration recensée est datée du 16 octobre 2026. Cette fiche repose sur les seuls registres des autorités et ne dit rien de plus qu’eux."
+      "summary": "Mankato Clinic a déclaré au procureur général de l’Indiana une violation touchant 21 986 personnes, que les déclarations datent du 12 août 2026. La première déclaration recensée est datée du 16 octobre 2026. Cette fiche repose sur les seuls registres des autorités et ne dit rien de plus qu’eux. Selon l’avis de la clinique rapporté par The HIPAA Journal, un intrus a eu accès du 12 au 18 août 2026, a copié des fichiers et perturbé les systèmes sans affecter les soins ; les données comprennent noms, dates de naissance, informations d’assurance et Medicare ou Medicaid, facturation, diagnostics et prescriptions. Le groupe Chaos a revendiqué la clinique et 610 Go."
     }
   },
   "publishedAt": "2026-11-28T17:02:54.591Z",
   "createdAt": "2026-11-28T17:02:54.591Z",
-  "updatedAt": "2026-11-28T18:15:48.760Z"
+  "updatedAt": "2026-12-13T20:00:00.000Z"
 }

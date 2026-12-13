@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14343",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-certum",
+    "hash": "ed96d3ac1cd7b1c02f9445bba7bd672479b85f17d2e3645c8f1643e20f413861"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-03",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "tags": [
+    "ai-enabled"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Certum"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50005",
+      "name": "Certum"
+    }
+  ],
+  "references": [
+    "https://sekurak.pl/cyberatak-na-certum-zapewniajacej-m-in-uslugi-potwierdzajacej-tozsamosc-w-internecie/",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-certum-z-uzyciem-ai-problemy-z-podpisem-elektronicznym"
+  ],
+  "texts": {
+    "en": {
+      "title": "Certum: AI-assisted attack hits e-signature application system",
+      "summary": "Certum, the Asseco trust-services brand that issues certificates and electronic signatures in Poland, told customers that from 3 to 6 December 2026 part of its systems, including the system for applying for and renewing electronic signatures, was the target of a multi-vector attack using artificial intelligence, which its security mechanisms and administrators detected and blocked. It said fewer than 0.1% of users were affected and notified individually, that certificate and signature processes and cryptography were not involved, and that customers need not change passwords or replace certificates. Some services were back online while full restoration was still under way; Certum did not say what data, if any, was accessed."
+    },
+    "fr": {
+      "title": "Certum : une attaque assistée par l’IA touche les demandes de signature",
+      "summary": "Certum, la marque de services de confiance d’Asseco qui délivre certificats et signatures électroniques en Pologne, a informé ses clients que du 3 au 6 décembre 2026 une partie de ses systèmes, dont celui de demande et de renouvellement des signatures électroniques, a été visée par une attaque multivecteur recourant à l’intelligence artificielle, détectée et bloquée par ses mécanismes de sécurité et ses administrateurs. Elle indique que moins de 0,1 % des utilisateurs sont touchés et ont été prévenus individuellement, que les processus de certificats et de signature et la cryptographie ne sont pas concernés, et que les clients n’ont pas à changer de mot de passe ni de certificat. Une partie des services est rétablie, la restauration complète étant en cours ; Certum n’a pas dit quelles données, le cas échéant, ont été consultées."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:04.672Z",
+  "createdAt": "2026-12-13T20:56:04.672Z",
+  "updatedAt": "2026-12-13T20:56:04.672Z"
+}

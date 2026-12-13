@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-14389",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-sukl",
+    "hash": "e17a31c0a8799a5569dc529d76524095f9507bf52fd0985a3b99874dc05648b6"
+  },
+  "disclosedOn": "2026-12-12",
+  "occurredOn": "2026-12-11",
+  "classification": {
+    "confidence": "reported",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "CZ"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Státní ústav pro kontrolu léčiv"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50053",
+      "name": "Státní ústav pro kontrolu léčiv"
+    }
+  ],
+  "references": [
+    "https://www.seznamzpravy.cz/clanek/domaci-zivot-v-cesku-ustav-kvuli-podezreni-na-kyberutok-na-noc-odstavil-erecept-a-dalsi-sluzby-322771"
+  ],
+  "texts": {
+    "en": {
+      "title": "Czech drug agency SÚKL shuts e-prescriptions over suspected attack",
+      "summary": "The Czech State Institute for Drug Control (SÚKL) shut down its systems from 22:00 on Friday 11 December to 06:00 on Saturday 12 December 2026 over a suspected cyberattack, after its security monitoring detected operational anomalies; the eRecept e-prescription system and apps, the medication record, ePoukaz and the medical devices information system were affected. Most services returned during Saturday, the last at about 19:00, and doctors were advised to use paper prescriptions meanwhile, director Tomáš Boráň said. An attack has not been confirmed; the interior minister said the case was unrelated to the attack on his ministry."
+    },
+    "fr": {
+      "title": "Tchéquie : l’agence du médicament SÚKL coupe l’e-ordonnance",
+      "summary": "L’Institut national tchèque de contrôle des médicaments (SÚKL) a arrêté ses systèmes de 22 h le vendredi 11 décembre à 6 h le samedi 12 décembre 2026 en raison d’une suspicion de cyberattaque, après que sa surveillance de sécurité a détecté des anomalies ; le système d’e-ordonnance eRecept et ses applications, le dossier de médication, ePoukaz et le système d’information sur les dispositifs médicaux ont été touchés. La plupart des services sont revenus dans la journée de samedi, le dernier vers 19 h, et les médecins ont été invités à utiliser des ordonnances papier, a indiqué le directeur Tomáš Boráň. Aucune attaque n’est confirmée ; le ministre de l’Intérieur a précisé que l’affaire était sans lien avec l’attaque contre son ministère."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:09.322Z",
+  "createdAt": "2026-12-13T20:56:09.322Z",
+  "updatedAt": "2026-12-13T20:56:09.322Z"
+}

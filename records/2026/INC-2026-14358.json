@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14358",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-mobiliar",
+    "hash": "edea8f8a259a067203095b26f3b8b7b8dc47f409b02b0da4f6dd5bfe4829cddf"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "figures": {
+    "peopleAffected": 10000
+  },
+  "harm": {
+    "data": "exposed",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Mobiliar"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50018",
+      "name": "Mobiliar"
+    }
+  ],
+  "references": [
+    "https://www.netzwoche.ch/news/2026-12-11/mobiliar-sperrt-kundenportal-und-app-nach-cyberangriff",
+    "https://www.watson.ch/wirtschaft/schweiz/413833802-cyberangriff-auf-mobiliar-ueber-10-000-versicherte-betroffen",
+    "https://www.mobiliar.ch/ueber-uns/medien/medienmitteilung/mobiliar-schraenkt-nach-cyberangriff-digitale-kundendienste-ein"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mobiliar: attackers reach data of over 10,000 insured people",
+      "summary": "Swiss insurer Mobiliar said on 11 December 2026 that early that week it had noticed unusual access to a technical interface it uses to identify customers, and that attackers had, on current knowledge, gained unlawful access to the data of more than 10,000 insured people. It was still investigating whether data actually left the company and which data was involved. As a precaution it blocked its customer portal and the 'Meine Mobiliar' app until the gap is closed, while keeping phone, email and agency service open, and is informing the customers identified so far."
+    },
+    "fr": {
+      "title": "La Mobilière : des attaquants accèdent aux données de plus de 10 000 assurés",
+      "summary": "L’assureur suisse La Mobilière a indiqué le 11 décembre 2026 avoir remarqué en début de semaine des accès inhabituels à une interface technique servant à identifier ses clients, et que des attaquants avaient, en l’état des connaissances, accédé illicitement aux données de plus de 10 000 assurés. Il cherchait encore à savoir si des données étaient réellement sorties et lesquelles. Par précaution, il a bloqué son portail client et l’application « Meine Mobiliar » jusqu’à la fermeture de la faille, en maintenant le service par téléphone, e-mail et agences, et informe les clients identifiés à ce stade."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:06.112Z",
+  "createdAt": "2026-12-13T20:56:06.112Z",
+  "updatedAt": "2026-12-13T20:56:06.112Z"
+}

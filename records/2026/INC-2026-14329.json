@@ -1,0 +1,49 @@
+{
+  "id": "INC-2026-14329",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-paypal",
+    "hash": "30b05557f4c5de7cb389d47eac2f2134b7e64e5741c20fbab6064a2703f98d35"
+  },
+  "disclosedOn": "2026-12-10",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "PayPal"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-02940",
+      "name": "PayPal"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/paypal-des-clients-informes-cyberattaque-dune-fuite-de-donnees-chez-un-prestataire/"
+  ],
+  "texts": {
+    "en": {
+      "title": "PayPal: customers told of data breach at an unnamed provider",
+      "summary": "Cyberattaque.org reported on 10 December 2026 that PayPal had informed some customers of a security incident at a third-party provider involving a limited set of personal data; a PayPal spokesperson said PayPal's systems and the data in them were not affected. PayPal has not named the provider. The outlet, citing PayPal's documentation on data shared with providers, suggests it may be Maileva, used to send collection letters to French customers of its instalment-payment service, but this is its own inference and PayPal has not confirmed it. The exact data and number of customers concerned are not known."
+    },
+    "fr": {
+      "title": "PayPal : des clients informés d'une fuite chez un prestataire non nommé",
+      "summary": "Cyberattaque.org a rapporté le 10 décembre 2026 que PayPal avait informé certains clients d'un incident de sécurité chez un prestataire tiers portant sur un ensemble limité de données personnelles ; un porte-parole de PayPal a déclaré que ses systèmes et les données qu'ils contiennent n'avaient pas été touchés. PayPal n'a pas nommé le prestataire. S'appuyant sur la documentation de PayPal relative aux données partagées avec ses prestataires, le média avance qu'il pourrait s'agir de Maileva, utilisé pour les courriers de recouvrement aux clients français du paiement en plusieurs fois, mais c'est sa propre déduction, non confirmée par PayPal. Les données exactes et le nombre de clients concernés ne sont pas connus."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:03.138Z",
+  "createdAt": "2026-12-13T20:56:03.138Z",
+  "updatedAt": "2026-12-13T20:56:03.138Z"
+}

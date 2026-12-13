@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14387",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-pulmuone",
+    "hash": "aec40c0231f5564462c75e8eef155ee81b280621b7ae60daac30d9de0703051b"
+  },
+  "disclosedOn": "2026-12-12",
+  "occurredOn": "2026-12-09",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 570000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Pulmuone"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50052",
+      "name": "Pulmuone"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210207",
+    "https://www.boannews.com/news/articleView.html?idxno=147962"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pulmuone: data of 570,000 online shop customers leaked",
+      "summary": "South Korean food company Pulmuone apologised on 12 December 2026 for a breach of its online shop, Shop Pulmuone, after confirming unauthorised access by an outside attacker on the evening of 9 December, DailySecu and Boan News reported. Data of about 570,000 people (162,000 members, 14,000 gift-service customers and 393,000 dormant members) may be exposed, including IDs, encrypted passwords, names, phone numbers, emails, dates of birth, addresses and, for about 5,800, building entrance codes. The company blocked the intrusion path, rebuilt its servers and reported to the Personal Information Protection Commission and KISA."
+    },
+    "fr": {
+      "title": "Pulmuone : les données de 570 000 clients de sa boutique en ligne divulguées",
+      "summary": "Le groupe agroalimentaire sud-coréen Pulmuone s'est excusé le 12 décembre 2026 pour une intrusion dans sa boutique en ligne Shop Pulmuone, après avoir confirmé un accès non autorisé par un attaquant extérieur le soir du 9 décembre, ont rapporté DailySecu et Boan News. Les données d'environ 570 000 personnes (162 000 membres, 14 000 clients du service cadeaux et 393 000 membres inactifs) ont pu être exposées, dont identifiants, mots de passe chiffrés, noms, téléphones, e-mails, dates de naissance, adresses et, pour environ 5 800, codes d'entrée d'immeuble. L'entreprise a fermé la voie d'intrusion, reconstruit ses serveurs et prévenu la Commission de protection des informations personnelles et la KISA."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:09.133Z",
+  "createdAt": "2026-12-13T20:56:09.133Z",
+  "updatedAt": "2026-12-13T20:56:09.133Z"
+}

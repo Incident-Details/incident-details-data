@@ -1,0 +1,48 @@
+{
+  "id": "INC-2026-14375",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-9gag",
+    "hash": "90b4e7a7a2021f1805a54956ef94a0afc7145e9768fa8cbae5b3c2f35bd78d6c"
+  },
+  "disclosedOn": "2026-12-12",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "9GAG"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50038",
+      "name": "9GAG"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#9gag-2026-12-12",
+    "https://bonjourlafuite.eu.org/img/9gag.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "9GAG: users' names, emails and birth dates exposed",
+      "summary": "9GAG told its users in an email, listed by Bonjour la fuite on 12 December 2026, that it had discovered and shut off unauthorised access to part of its systems. It says names, email addresses and dates of birth, where given, may have been exposed, but not passwords; it holds no card details, ID documents, home addresses or phone numbers. 9GAG says it cut the access the day it found it, replaced its development secret keys and system credentials, and advises users to change their password and watch for phishing. No number of users or date of intrusion was given."
+    },
+    "fr": {
+      "title": "9GAG : noms, e-mails et dates de naissance d'utilisateurs exposés",
+      "summary": "9GAG a informé ses utilisateurs par e-mail, recensé par Bonjour la fuite le 12 décembre 2026, avoir découvert et coupé un accès non autorisé à une partie de ses systèmes. Selon le site, les noms, adresses e-mail et dates de naissance, lorsqu'elles avaient été fournies, ont pu être exposés, mais pas les mots de passe ; il ne détient ni données de carte, ni pièces d'identité, ni adresses, ni numéros de téléphone. 9GAG dit avoir coupé l'accès le jour de sa découverte, remplacé ses clés secrètes de développement et identifiants système, et conseille de changer de mot de passe et de se méfier de l'hameçonnage. Aucun nombre d'utilisateurs ni date d'intrusion n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:08.155Z",
+  "createdAt": "2026-12-13T20:56:08.155Z",
+  "updatedAt": "2026-12-13T20:56:08.155Z"
+}

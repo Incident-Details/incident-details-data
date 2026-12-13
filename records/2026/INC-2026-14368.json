@@ -1,0 +1,77 @@
+{
+  "id": "INC-2026-14368",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-ryanair",
+    "hash": "d26c23e062c48b6ac04d1035844e974297cdb57664dca5d19287363d1843f70a"
+  },
+  "eventKey": "chain:id-2026-12-11-apexx",
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "IE"
+  ],
+  "figures": {
+    "peopleAffected": 500000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Ryanair"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49998",
+      "name": "Ryanair"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49997",
+      "name": "APEXX",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14337",
+      "createdAt": "2026-12-13T20:56:23.022Z"
+    }
+  ],
+  "references": [
+    "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html",
+    "https://cyprus-mail.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-and-wizz-air-2",
+    "https://hotnews.ro/anuntul-de-ultima-ora-facut-de-ryanair-vineri-seara-500-000-de-pasageri-vizati-nu-au-fost-afectate-informatiile-de-plata-2429713",
+    "https://www.lrt.lt/naujienos/verslas/4/3141461/ryanair-duomenu-nutekejimas-paveike-apie-500-tukst-keleiviu",
+    "https://www.irishtimes.com/business/2026/12/11/personal-details-of-half-a-million-ryanair-passengers-compromised-in-data-breach/",
+    "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210208"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ryanair: 500,000 passengers' data stolen at payment firm APEXX",
+      "summary": "Ryanair said on 11 December 2026 that a breach at its third-party payment service provider APEXX exposed the names, contact details and booking references of about 500,000 passengers; no payment information was involved, and the airline said the incident occurred within APEXX's systems and did not affect its own IT. Ryanair is notifying affected customers, has locked online changes to the bookings concerned and has informed data protection authorities; APEXX will not process Ryanair payments until the incident is resolved. Security Affairs reports that the unauthorised access to APEXX's database took place around 3 December."
+    },
+    "fr": {
+      "title": "Ryanair : données de 500 000 passagers volées chez le prestataire APEXX",
+      "summary": "Ryanair a annoncé le 11 décembre 2026 qu’une fuite chez son prestataire de paiement APEXX avait exposé les noms, coordonnées et références de réservation d’environ 500 000 passagers ; aucune donnée de paiement n’est concernée, et la compagnie précise que l’incident s’est produit dans les systèmes d’APEXX sans toucher sa propre informatique. Ryanair prévient les clients concernés, a bloqué les modifications en ligne des réservations visées et a informé les autorités de protection des données ; APEXX ne traitera plus les paiements de Ryanair tant que l’incident n’est pas résolu. Selon Security Affairs, l’accès non autorisé à la base d’APEXX remonte à environ le 3 décembre."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:07.193Z",
+  "createdAt": "2026-12-13T20:56:07.193Z",
+  "updatedAt": "2026-12-13T20:56:07.193Z"
+}

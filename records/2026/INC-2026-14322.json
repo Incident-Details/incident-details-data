@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-14322",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-cmha-across-manitoba",
+    "hash": "70989cdc8fb6a03eadc5ec0e9696d7e49e54c3dfa95394f17194f81714f07b0c"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "CMHA Across Manitoba"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49980",
+      "name": "CMHA Across Manitoba"
+    }
+  ],
+  "references": [
+    "https://ca.news.yahoo.com/hackers-breach-private-records-canadian-164156883.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "CMHA Across Manitoba: clients' private records copied in cyberattack",
+      "summary": "CMHA Across Manitoba, the Manitoba branch of the Canadian Mental Health Association, sent notices to clients on 10 December 2026 saying that personal information had been accessed and copied from several of its systems, CBC News reported on 11 December. The information may show a person's use of its programmes and the support they received; the notice called some of it personal and sensitive. The unauthorised access was found on 13 August; the branch said its systems are secured, that it works with cybersecurity specialists and that it knows of no misuse. The number of people affected was not given."
+    },
+    "fr": {
+      "title": "CMHA Across Manitoba : des dossiers de clients copiés lors d'une cyberattaque",
+      "summary": "CMHA Across Manitoba, branche manitobaine de l'Association canadienne pour la santé mentale, a envoyé le 10 décembre 2026 des avis à ses clients indiquant que des informations personnelles avaient été consultées et copiées depuis plusieurs de ses systèmes, a rapporté CBC News le 11 décembre. Ces informations peuvent révéler la participation d'une personne à ses programmes et l'aide reçue ; l'avis en qualifie une partie de personnelle et sensible. L'accès non autorisé a été découvert le 13 août ; la branche dit avoir sécurisé ses systèmes, travailler avec des spécialistes et n'avoir connaissance d'aucun usage frauduleux. Le nombre de personnes touchées n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:02.059Z",
+  "createdAt": "2026-12-13T20:56:02.060Z",
+  "updatedAt": "2026-12-13T20:56:02.060Z"
+}

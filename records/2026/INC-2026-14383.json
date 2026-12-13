@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-14383",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-nalo",
+    "hash": "11575dbc48394a724bcb9c3585f0b9df6e9937eb6955afaabb9cae66510bcafa"
+  },
+  "disclosedOn": "2026-12-12",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Nalo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50047",
+      "name": "Nalo"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/nalo-assurance-vie-fuite-donnees-suspectee-phishing-mxkg5g2wu7ydv1e4d2j"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nalo: contact-form data accessed, clients targeted by phishing",
+      "summary": "Nalo, a French savings and life-insurance platform, confirmed a personal data breach after its clients received fraudulent emails on 11 December 2026, according to its notice as reported by FrenchBreaches on 12 December. Nalo says an unauthorised party accessed a contact form on its website, exposing last names, first names and email addresses; it blocked the access, checked its applications and reported the incident to the CNIL. It says client accounts, investments, contracts, bank details and logins were not affected; one client told FrenchBreaches the phishing emails quoted contract references, which does not show that contract data was taken."
+    },
+    "fr": {
+      "title": "Nalo : données d'un formulaire de contact consultées, clients visés par hameçonnage",
+      "summary": "Nalo, plateforme française d'épargne et d'assurance-vie, a confirmé une fuite de données personnelles après que ses clients ont reçu des e-mails frauduleux le 11 décembre 2026, selon sa notification rapportée par FrenchBreaches le 12 décembre. Nalo explique qu'un tiers non autorisé a accédé à un formulaire de contact de son site, exposant noms, prénoms et adresses e-mail ; il a bloqué l'accès, vérifié ses applications et signalé l'incident à la CNIL. Selon Nalo, ni les comptes clients, ni les placements, contrats, coordonnées bancaires ou identifiants ne sont touchés ; un client a indiqué à FrenchBreaches que les e-mails frauduleux citaient des références de contrat, ce qui ne prouve pas que des données de contrat aient été dérobées."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:08.789Z",
+  "createdAt": "2026-12-13T20:56:08.790Z",
+  "updatedAt": "2026-12-13T20:56:08.790Z"
+}

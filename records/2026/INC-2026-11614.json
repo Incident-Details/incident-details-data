@@ -1,6 +1,7 @@
 {
   "id": "INC-2026-11614",
-  "state": "published",
+  "state": "withdrawn",
+  "mergedInto": "INC-2026-11651",
   "source": {
     "key": "rl:vortex:karlstorz500gb",
     "hash": "820b3f6f030ee896ed7d08dbe98a5e91147a334137e99d31af1f6b741dd1d81d"
@@ -24,7 +25,7 @@
     "vortex"
   ],
   "victim": {
-    "name": "Karlstorz - 500 GB"
+    "name": "Karlstorz"
   },
   "actorNames": [
     "Vortex"
@@ -32,8 +33,8 @@
   "parties": [
     {
       "role": "victim",
-      "ref": "ORG-31628",
-      "name": "Karlstorz - 500 GB"
+      "ref": "ORG-31665",
+      "name": "Karlstorz"
     },
     {
       "role": "actor",
@@ -50,15 +51,15 @@
   ],
   "texts": {
     "en": {
-      "title": "Karlstorz - 500 GB ransomware attack (Vortex, 2026)",
+      "title": "Karlstorz ransomware attack (Vortex, 2026)",
       "summary": "Karlstorz - 500 GB was named on the Vortex data-leak (extortion) site on 9 November 2026. The record rests on the group's listing, as RansomLook recorded it."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Karlstorz - 500 GB (Vortex, 2026)",
+      "title": "Attaque par rançongiciel contre Karlstorz (Vortex, 2026)",
       "summary": "Karlstorz - 500 GB a été désigné sur le site de fuite (extorsion) du groupe Vortex le 9 novembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
     }
   },
   "publishedAt": "2026-11-09T12:00:00.000Z",
   "createdAt": "2026-12-01T13:38:36.949Z",
-  "updatedAt": "2026-12-01T13:38:36.949Z"
+  "updatedAt": "2026-12-13T20:55:46.620Z"
 }

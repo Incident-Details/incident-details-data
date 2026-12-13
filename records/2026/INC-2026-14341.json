@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-14341",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-boots",
+    "hash": "1c2890c79961dd3e2bd41c9cb1fa718d3dd940744c4dfa139ef2d9b4a97cbc18"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail",
+    "healthcare"
+  ],
+  "countries": [
+    "GB",
+    "IE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Boots"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-48220",
+      "name": "Boots"
+    }
+  ],
+  "references": [
+    "https://www.rte.ie/news/2026/1211/1602656-boots-cyber-incident/",
+    "https://www.thegrocer.co.uk/news/personal-data-of-boots-online-doctor-customers-accessed-by-hacker-in-cyberattack/726874.article"
+  ],
+  "texts": {
+    "en": {
+      "title": "Boots Online Doctor: customers' data accessed in cyber incident",
+      "summary": "Boots said on 11 December 2026 that an isolated cyber incident at its Boots Online Doctor service led to unauthorised access to information on a small proportion of customers, and that it shut the website down once it became aware, The Grocer and RTÉ reported. The Grocer cited dates of birth, security questions and answers, mobile numbers and home addresses, and Boots said it had no evidence that medical or payment details were accessed; the email to customers quoted by RTÉ also listed prescribed medicines, consultation history and Advantage Card numbers as possibly affected. The service has been restored."
+    },
+    "fr": {
+      "title": "Boots Online Doctor : des données de clients consultées lors d'un incident",
+      "summary": "Boots a indiqué le 11 décembre 2026 qu'un incident informatique isolé sur son service Boots Online Doctor avait permis un accès non autorisé à des informations concernant une petite partie de ses clients, et qu'il avait fermé le site dès qu'il en avait eu connaissance, ont rapporté The Grocer et RTÉ. The Grocer cite les dates de naissance, questions et réponses de sécurité, numéros de mobile et adresses, Boots affirmant n'avoir aucune preuve d'accès aux données médicales ou de paiement ; l'e-mail aux clients cité par RTÉ mentionne aussi comme possiblement touchés les médicaments prescrits, l'historique des consultations et les numéros de carte Advantage. Le service a été rétabli."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:04.458Z",
+  "createdAt": "2026-12-13T20:56:04.458Z",
+  "updatedAt": "2026-12-13T20:56:04.458Z"
+}

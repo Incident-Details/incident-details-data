@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-14320",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-cercle-du-marais",
+    "hash": "2f63ee4e1c168bc1c6532c2f156935f24d456985cf76eb650f566eb6f2e6afca"
+  },
+  "eventKey": "chain:id-2026-12-11-sportintech",
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Cercle du Marais"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49978",
+      "name": "Cercle du Marais"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49846",
+      "name": "Sportintech"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14187",
+      "source": "https://frenchbreaches.com/alertes/cercle-du-marais-monclub-cyberattaque-fuite-donnees-mxkptldeuv61gui2ch",
+      "createdAt": "2026-12-13T20:56:01.894Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/cercle-du-marais-monclub-cyberattaque-fuite-donnees-mxkptldeuv61gui2ch",
+    "https://bonjourlafuite.eu.org/#cercle-du-marais-2026-12-10"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cercle du Marais: swimming club members' data taken via MonClub",
+      "summary": "Cercle du Marais, a swimming association, told its members that its membership software provider MonClub, published by Sportintech, had informed it on 10 December 2026 of a cyberattack giving unauthorised access to some members' personal data; Bonjour la fuite listed the notice that day and FrenchBreaches reported it on 12 December. The data are names, email and postal addresses, phone numbers, dates of birth and registration details; according to MonClub, bank details, passwords and uploaded documents are not affected. The number of members concerned was not given."
+    },
+    "fr": {
+      "title": "Cercle du Marais : données d'adhérents du club de natation dérobées via MonClub",
+      "summary": "Le Cercle du Marais, association de natation, a informé ses adhérents que son prestataire de gestion des adhésions MonClub, édité par Sportintech, l'avait prévenu le 10 décembre 2026 d'une cyberattaque ayant permis un accès non autorisé à certaines données personnelles d'adhérents ; Bonjour la fuite a recensé la notification ce jour-là et FrenchBreaches l'a rapportée le 12 décembre. Les données sont les noms, adresses e-mail et postales, téléphones, dates de naissance et informations d'inscription ; selon MonClub, ni coordonnées bancaires, ni mots de passe, ni documents déposés ne sont touchés. Le nombre d'adhérents concernés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:01.889Z",
+  "createdAt": "2026-12-13T20:56:01.889Z",
+  "updatedAt": "2026-12-13T20:56:01.889Z"
+}

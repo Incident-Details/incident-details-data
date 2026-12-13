@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14315",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-09-edoc-innovations",
+    "hash": "330c07ea05726c54ede7cfb19749f76725687a849b2a3043ea2952dfc0ed2ef0"
+  },
+  "disclosedOn": "2026-12-09",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "eDOC Innovations"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49972",
+      "name": "eDOC Innovations"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/edoc-innovations-cyber-incident-credit-union-services/?utm_source=rss",
+    "https://thecudaily.com/edoc-innovations-reports-restored-access-to-some-functionality-following-cyber-incident/"
+  ],
+  "texts": {
+    "en": {
+      "title": "eDOC Innovations: unauthorised access halts credit union check services",
+      "summary": "eDOC Innovations, a Vermont supplier of check processing, e-signature and document software to more than 900 US credit unions, said it suffered a cybersecurity incident involving unauthorised access to its systems and took its services offline. In an update on 9 December 2026 reported by Credit Union Daily, it said access to archived reports had been restored while remote check deposit and its document vault stayed offline, and that it was resetting e-signature passwords. It has hired forensic investigators and said it does not yet know what data, if any, was obtained."
+    },
+    "fr": {
+      "title": "eDOC Innovations : un accès non autorisé coupe des services aux credit unions",
+      "summary": "eDOC Innovations, fournisseur du Vermont de logiciels de traitement de chèques, de signature électronique et de gestion documentaire pour plus de 900 credit unions américaines, a fait état d'un incident de cybersécurité impliquant un accès non autorisé à ses systèmes et a mis ses services hors ligne. Dans un point du 9 décembre 2026 rapporté par Credit Union Daily, il indique avoir rétabli l'accès aux rapports archivés, tandis que le dépôt de chèques à distance et son coffre documentaire restaient coupés, et réinitialiser les mots de passe de signature électronique. Il a fait appel à des enquêteurs et ignore encore quelles données ont éventuellement été obtenues."
+    }
+  },
+  "publishedAt": "2026-12-13T20:55:51.990Z",
+  "createdAt": "2026-12-13T20:55:51.991Z",
+  "updatedAt": "2026-12-13T20:55:51.991Z"
+}

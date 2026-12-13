@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-14380",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-havaristen",
+    "hash": "727fed192201b59c0f77343a8cf02735400d8eead1587783f6d0ffe554f0d93a"
+  },
+  "eventKey": "2026-12-12-norway-refrigeration-intrusions",
+  "disclosedOn": "2026-12-12",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "NO"
+  ],
+  "harm": {
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Havaristen"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50044",
+      "name": "Havaristen"
+    }
+  ],
+  "references": [
+    "https://www.digi.no/sikkerhet/pst-etterforsker-hackerangrep-mot-norske-kjoleanlegg/7194010"
+  ],
+  "texts": {
+    "en": {
+      "title": "Havaristen: cooling system hijacked, PST investigating",
+      "summary": "Attackers remotely took control of the cooling system of the grocery store Havaristen in Follo, Norway, and raised the temperature, NTB reported on 12 December 2026; it is one of two such Norwegian cases, which Kripos first investigated before handing them to the Police Security Service (PST) as data intrusion. The transfer followed France's attribution of a similar wave of attacks on supermarket refrigeration to Iran, and businesses in Sweden, the UK and Italy were hit the same way about a day earlier. PST prosecutor Marianne Aune said the investigation is ongoing and there are no suspects; Iran denies involvement."
+    },
+    "fr": {
+      "title": "Havaristen : système de froid piraté, enquête du PST",
+      "summary": "Des attaquants ont pris à distance le contrôle du système de refroidissement de l’épicerie Havaristen, dans le Follo (Norvège) et en ont fait monter la température, a rapporté NTB le 12 décembre 2026 ; c’est l’un des deux cas norvégiens, d’abord traités par la Kripos puis confiés au service de sécurité de la police (PST) pour intrusion informatique. Ce transfert fait suite à l’attribution par la France à l’Iran d’une vague similaire d’attaques contre la réfrigération de supermarchés, et des entreprises en Suède, au Royaume-Uni et en Italie avaient été touchées de la même manière environ un jour plus tôt. La procureure du PST Marianne Aune indique que l’enquête se poursuit sans suspect ; l’Iran dément toute implication."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:08.589Z",
+  "createdAt": "2026-12-13T20:56:08.590Z",
+  "updatedAt": "2026-12-13T20:56:08.590Z"
+}

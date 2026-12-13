@@ -26,16 +26,27 @@
   "victim": {
     "name": "VD2E"
   },
+  "actorNames": [
+    "Alduin"
+  ],
   "parties": [
     {
       "role": "victim",
       "ref": "ORG-48687",
       "name": "VD2E"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01585",
+      "name": "Alduin",
+      "enriched": true,
+      "basis": "self-claimed"
     }
   ],
   "references": [
     "https://fuitesinfos.fr/article/2026-10-10-vd2e",
-    "https://frenchbreaches.com/alertes/vos-d-marches-co-energy-vd2e-mv2sw2z4fiwzi6m1jrn"
+    "https://frenchbreaches.com/alertes/vos-d-marches-co-energy-vd2e-mv2sw2z4fiwzi6m1jrn",
+    "https://www.ransomlook.io/group/alduin"
   ],
   "texts": {
     "en": {
@@ -49,5 +60,5 @@
   },
   "publishedAt": "2026-12-05T14:14:48.356Z",
   "createdAt": "2026-12-05T14:14:48.356Z",
-  "updatedAt": "2026-12-05T14:14:48.356Z"
+  "updatedAt": "2026-12-13T20:55:46.567Z"
 }

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-14333",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-uniseil",
+    "hash": "0b081c32fbecb9dcfba46bbeece408d5fde9844eaf3bf82837be086d8da50d6d"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "tags": [
+    "clickfix"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Uniseil"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49992",
+      "name": "Uniseil"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/wlamanie-do-polskiego-sklepu-z-linami-i-lancuchami-zagrozone-dane-klientow"
+  ],
+  "texts": {
+    "en": {
+      "title": "Uniseil: web shop server breached, fake check pushed malware",
+      "summary": "Polish steel rope and chain retailer Uniseil said on 10 December 2026 that it had found the day before that an attacker had been in its online shop server since 1 December at the latest, with access to customers' names, email addresses, phone numbers, addresses, order history, hashed account passwords, business customers' tax IDs and contact-form messages; it has no evidence the data was copied but cannot rule it out. The attacker also planted a script that, from 5 to 9 December, showed desktop visitors a fake Cloudflare check urging them to run a command that could install malware, seen from about 470 addresses. Uniseil reset passwords and sessions and reported the breach to the data protection authority (UODO)."
+    },
+    "fr": {
+      "title": "Uniseil : serveur de la boutique piraté, faux contrôle pour installer un malware",
+      "summary": "Le détaillant polonais de câbles et chaînes en acier Uniseil a indiqué le 10 décembre 2026 avoir découvert la veille qu’un attaquant se trouvait dans le serveur de sa boutique en ligne depuis le 1er décembre au plus tard, avec accès aux noms, e-mails, téléphones, adresses, historiques de commande, mots de passe hachés, numéros fiscaux des clients professionnels et messages du formulaire de contact ; il n’a pas de preuve de copie des données mais ne peut l’exclure. L’attaquant a aussi implanté un script qui, du 5 au 9 décembre, affichait aux visiteurs sur ordinateur une fausse vérification Cloudflare les incitant à exécuter une commande pouvant installer un logiciel malveillant, vue depuis environ 470 adresses. Uniseil a réinitialisé mots de passe et sessions et signalé la violation à l’autorité de protection des données (UODO)."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:03.486Z",
+  "createdAt": "2026-12-13T20:56:03.487Z",
+  "updatedAt": "2026-12-13T20:56:03.487Z"
+}

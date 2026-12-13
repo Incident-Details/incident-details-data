@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-14367",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-rese",
+    "hash": "3336a7b8450c2927dad517114568ce60e1fffacb3d7a1b53ea2f1834ee1fac7f"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-03",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "RESE"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50025",
+      "name": "RESE"
+    },
+    {
+      "role": "malware",
+      "ref": "malware/booba",
+      "name": "Booba"
+    }
+  ],
+  "references": [
+    "https://www.rese.fr/actualites/cyberattaque",
+    "https://frenchbreaches.com/alertes/eau-potable-charente-maritime-cyberattaque-fuite-donnees-mxkeqqh1qujnpjuxrq9"
+  ],
+  "texts": {
+    "en": {
+      "title": "RESE: ransomware shuts Charente-Maritime water utility's IT",
+      "summary": "RESE, the public water utility of the Eau 17 syndicate serving 361 communes in Charente-Maritime, says on its website that it detected a ransomware attack, named Booba, on 3 December 2026 that combined intrusion, extraction of personal data and encryption of systems. It shut down and isolated all its information systems; agencies, phone reception and the online customer area were closed, while drinking water and wastewater services continued unaffected. RESE notified ANSSI and the CNIL and filed a complaint; the nature and volume of the data taken, and whether it concerns subscribers, staff or partners, were still being established when the incident was reported on 11 December."
+    },
+    "fr": {
+      "title": "RESE : un rançongiciel paralyse l'informatique du service d'eau de Charente-Maritime",
+      "summary": "La RESE, régie publique de l'eau du syndicat Eau 17 qui dessert 361 communes de Charente-Maritime, indique sur son site avoir détecté le 3 décembre 2026 une attaque par rançongiciel, nommé Booba, mêlant intrusion, extraction de données personnelles et chiffrement des systèmes. Elle a arrêté et isolé l'ensemble de ses systèmes d'information ; agences, accueil téléphonique et espace client en ligne ont été fermés, tandis que la production d'eau potable et l'assainissement continuaient sans incidence. La RESE a prévenu l'ANSSI et la CNIL et porté plainte ; la nature et le volume des données emportées, et le fait qu'elles concernent des abonnés, des agents ou des partenaires, restaient à établir quand l'incident a été rapporté le 11 décembre."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:06.987Z",
+  "createdAt": "2026-12-13T20:56:06.988Z",
+  "updatedAt": "2026-12-13T20:56:06.988Z"
+}

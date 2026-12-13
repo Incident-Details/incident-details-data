@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-14316",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-09-etoffe-com",
+    "hash": "c8436fd0c960e4624100792c48873cf5ee28833c912c7b839d3d4a3e4b6b0edc"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-11-23",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Étoffe.com"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49973",
+      "name": "Étoffe.com"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/les-mots-de-passe-des-clients-detoffe-com-compromis-apres-une-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Étoffe.com: file of customer emails and passwords accessed",
+      "summary": "Étoffe.com, a French online seller of wallpaper and upholstery fabrics based in Joinville-le-Pont, told customers in an email, which Cyberattaque.org obtained and reported on 9 December 2026, that a third party had accessed on 23 November 2026 a file containing customers' email addresses and the passwords of their accounts. The company says no bank or payment data was involved, that it secured its systems once the incident was identified and that it informed the CNIL. It did not say how the passwords were stored, how the intrusion happened or how many customers are concerned."
+    },
+    "fr": {
+      "title": "Étoffe.com : un fichier d'e-mails et de mots de passe clients consulté",
+      "summary": "Étoffe.com, site français de vente de papiers peints et tissus d'ameublement installé à Joinville-le-Pont, a informé ses clients par un e-mail, obtenu et rapporté par Cyberattaque.org le 9 décembre 2026, qu'un tiers avait accédé le 23 novembre 2026 à un fichier contenant les adresses e-mail des clients et les mots de passe de leurs comptes. L'entreprise précise qu'aucune donnée bancaire ou de paiement n'est concernée, qu'elle a sécurisé ses systèmes dès l'identification de l'incident et qu'elle a informé la CNIL. Elle n'a dit ni comment les mots de passe étaient stockés, ni comment l'intrusion a eu lieu, ni combien de clients sont concernés."
+    }
+  },
+  "publishedAt": "2026-12-13T20:55:52.071Z",
+  "createdAt": "2026-12-13T20:55:52.071Z",
+  "updatedAt": "2026-12-13T20:55:52.071Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-14345",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-david-jones",
+    "hash": "fd4db26d98babcdf1c2ca06f6c4f0fdabe0319981b468a97611fddd221625e4e"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "David Jones"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50007",
+      "name": "David Jones"
+    }
+  ],
+  "references": [
+    "https://www.itnews.com.au/news/david-jones-customer-information-system-breached-631063?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
+  ],
+  "texts": {
+    "en": {
+      "title": "David Jones: customer information system breached",
+      "summary": "Australian department store chain David Jones disclosed on 11 December 2026 a breach of its customer information system in which names, email and postal addresses, phone numbers, dates of birth, purchase history and David Jones Rewards membership data were accessed, iTnews reported. The company said it had taken containment steps, called in external investigators, asked customers to reset their passwords and temporarily stopped in-store redemption of emailed Rewards vouchers. The number of customers affected and the attacker were not disclosed."
+    },
+    "fr": {
+      "title": "David Jones : intrusion dans son système d'informations clients",
+      "summary": "La chaîne australienne de grands magasins David Jones a fait état le 11 décembre 2026 d'une intrusion dans son système d'informations clients, au cours de laquelle noms, adresses e-mail et postales, téléphones, dates de naissance, historiques d'achats et données d'adhésion au programme David Jones Rewards ont été consultés, a rapporté iTnews. L'entreprise dit avoir pris des mesures de confinement, fait appel à des enquêteurs externes, demandé aux clients de changer leur mot de passe et suspendu temporairement l'utilisation en magasin des bons Rewards envoyés par e-mail. Le nombre de clients touchés et l'auteur n'ont pas été communiqués."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:04.887Z",
+  "createdAt": "2026-12-13T20:56:04.888Z",
+  "updatedAt": "2026-12-13T20:56:04.888Z"
+}

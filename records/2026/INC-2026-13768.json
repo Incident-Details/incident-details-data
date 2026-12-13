@@ -1,6 +1,7 @@
 {
   "id": "INC-2026-13768",
-  "state": "published",
+  "state": "withdrawn",
+  "mergedInto": "INC-2026-13919",
   "source": {
     "key": "rl:alduin:mula83k",
     "hash": "853d8fe38e2fc360045b422babec315f52094615876683ea89c491af1a438448"
@@ -24,7 +25,7 @@
     "alduin"
   ],
   "victim": {
-    "name": "MULA - 8.3K"
+    "name": "MULA"
   },
   "actorNames": [
     "Alduin"
@@ -32,8 +33,8 @@
   "parties": [
     {
       "role": "victim",
-      "ref": "ORG-49231",
-      "name": "MULA - 8.3K"
+      "ref": "ORG-49402",
+      "name": "MULA"
     },
     {
       "role": "actor",
@@ -50,15 +51,15 @@
   ],
   "texts": {
     "en": {
-      "title": "MULA - 8.3K ransomware attack (Alduin, 2026)",
+      "title": "MULA ransomware attack (Alduin, 2026)",
       "summary": "MULA - 8.3K was named on the Alduin data-leak (extortion) site on 7 December 2026. The record rests on the group's listing, as RansomLook recorded it."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre MULA - 8.3K (Alduin, 2026)",
+      "title": "Attaque par rançongiciel contre MULA (Alduin, 2026)",
       "summary": "MULA - 8.3K a été désigné sur le site de fuite (extorsion) du groupe Alduin le 7 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
     }
   },
   "publishedAt": "2026-12-07T12:00:00.000Z",
   "createdAt": "2026-12-08T05:55:42.623Z",
-  "updatedAt": "2026-12-08T05:55:42.623Z"
+  "updatedAt": "2026-12-13T20:55:46.461Z"
 }

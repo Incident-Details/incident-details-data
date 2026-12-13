@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-14364",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-11-paris-universite-club",
+    "hash": "3cb12e491b5e5252e686f45841d4a38db55ee06270437b61d3d4c0fb85590316"
+  },
+  "eventKey": "chain:id-2026-12-11-sportintech",
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Paris Université Club"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49847",
+      "name": "Paris Université Club"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49846",
+      "name": "Sportintech"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14187",
+      "source": "https://frenchbreaches.com/alertes/paris-universite-club-puc-cyberattaque-fuite-donnees-monclub-mxiutauimu4yzofsju",
+      "createdAt": "2026-12-13T20:56:06.688Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/paris-universite-club-puc-cyberattaque-fuite-donnees-monclub-mxiutauimu4yzofsju",
+    "https://frenchbreaches.com/alertes/monclub-cyberattaque-fuite-donnees-clubs-sportifs-mxixc0h4slje0qrhrc9"
+  ],
+  "texts": {
+    "en": {
+      "title": "Paris Université Club: members' data extracted via MonClub",
+      "summary": "Paris Université Club, a Paris multi-sport club with about 10,000 members, told its members, as FrenchBreaches reported on 11 December 2026, that its software provider had informed it of unauthorised access to its systems that led to personal data being extracted. The provider is MonClub, published by Sportintech, which said it detected the access on 7 December. The club lists names, email addresses, phone numbers, dates of birth and registration information, but not bank details, passwords or uploaded documents; it says it is in contact with the provider and taking steps with the CNIL. The number of members affected was not given."
+    },
+    "fr": {
+      "title": "Paris Université Club : données d'adhérents extraites via MonClub",
+      "summary": "Le Paris Université Club, club omnisports parisien d'environ 10 000 adhérents, a informé ses membres, comme l'a rapporté FrenchBreaches le 11 décembre 2026, que son prestataire logiciel lui avait signalé un accès non autorisé à ses systèmes ayant conduit à l'extraction de données personnelles. Ce prestataire est MonClub, édité par Sportintech, qui dit avoir détecté l'accès le 7 décembre. Le club cite les noms, adresses e-mail, téléphones, dates de naissance et informations d'inscription, mais ni coordonnées bancaires, ni mots de passe, ni documents déposés ; il indique être en contact avec le prestataire et mener des démarches auprès de la CNIL. Le nombre d'adhérents touchés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:06.685Z",
+  "createdAt": "2026-12-13T20:56:06.685Z",
+  "updatedAt": "2026-12-13T20:56:06.685Z"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14392",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-virgin-atlantic",
+    "hash": "27e5c6050de410d1bf2ae4c6cc0da05154c1d8542393d882377864802b66af95"
+  },
+  "eventKey": "chain:id-2026-12-11-apexx",
+  "disclosedOn": "2026-12-12",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Virgin Atlantic"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50000",
+      "name": "Virgin Atlantic"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49997",
+      "name": "APEXX",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14337",
+      "createdAt": "2026-12-13T20:56:23.154Z"
+    }
+  ],
+  "references": [
+    "https://www.insider.gr/epiheiriseis/436597/virgin-atlantic-peripoy-100-pelates-epireastikan-apo-diarroi-dedomenon-pliromon"
+  ],
+  "texts": {
+    "en": {
+      "title": "Virgin Atlantic: about 100 customers hit by APEXX breach",
+      "summary": "Virgin Atlantic said on 12 December 2026 that the personal data of about 100 of its customers was affected by the breach at payment processor APEXX, which had already hit Ryanair and Jet2, according to the Financial Times as relayed by insider.gr. The report does not specify which data fields were involved."
+    },
+    "fr": {
+      "title": "Virgin Atlantic : une centaine de clients touchés par la fuite chez APEXX",
+      "summary": "Virgin Atlantic a déclaré le 12 décembre 2026 que les données personnelles d’une centaine de ses clients étaient touchées par la fuite chez le prestataire de paiement APEXX, qui avait déjà frappé Ryanair et Jet2, selon le Financial Times repris par insider.gr. L’article ne précise pas quelles données sont concernées."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:09.601Z",
+  "createdAt": "2026-12-13T20:56:09.602Z",
+  "updatedAt": "2026-12-13T20:56:09.602Z"
+}

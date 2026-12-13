@@ -1,11 +1,23 @@
 {
   "id": "ORG-48609",
   "kind": "organization",
-  "slug": "reserver-fr-34k",
-  "name": "Reserver.fr - 34K",
+  "slug": "reserver-fr",
+  "name": "Reserver.fr",
   "aliases": [
+    "Reserver.fr - 34K",
+    "BACKUP"
+  ],
+  "sourceLabels": [
     "Reserver.fr - 34K (BACKUP)"
   ],
+  "names": [
+    {
+      "name": "Reserver.fr",
+      "key": "reserverfr",
+      "source": "rename",
+      "primary": true
+    }
+  ],
   "createdAt": "2026-12-05T14:00:01.309Z",
-  "updatedAt": "2026-12-05T14:00:01.309Z"
+  "updatedAt": "2026-12-13T20:55:43.161Z"
 }

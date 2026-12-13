@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14385",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-pricerite",
+    "hash": "136fff6649ca27aef77cd646b3658ff7a93ba3f78da85bec4efc19701c0f1881"
+  },
+  "disclosedOn": "2026-12-12",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "HK"
+  ],
+  "figures": {
+    "peopleAffected": 1339668
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Pricerite Group"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50050",
+      "name": "Pricerite Group"
+    }
+  ],
+  "references": [
+    "https://unwire.hk/2026/12/12/pricerite-two-data-breach-reports-member-details/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=pricerite-two-data-breach-reports-member-details"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pricerite: supplier platform breach may affect 1.34 million members",
+      "summary": "Hong Kong's Privacy Commissioner (PCPD) said it had received two data breach reports from Pricerite: one filed on 9 November 2026 by Pricerite Home, possibly involving names, phone numbers, addresses and purchase details, and one filed on 18 November by Pricerite Group after it found on 9 November a suspected intrusion into a third-party supplier's platform in which member account data was altered without authorisation. The PCPD estimates the second incident may affect about 1,339,668 members (names, email addresses and member IDs, plus phone numbers and addresses for 18 people); Pricerite says no bank or card data was involved, shut the platform down and is notifying members. The supplier was not named, and both incidents are under PCPD investigation."
+    },
+    "fr": {
+      "title": "Pricerite : piratage d’une plateforme fournisseur, 1,34 million de membres",
+      "summary": "Le commissaire à la vie privée de Hong Kong (PCPD) a indiqué avoir reçu deux signalements de violation de Pricerite : l’un déposé le 9 novembre 2026 par Pricerite Home, pouvant concerner noms, téléphones, adresses et détails d’achats, et l’autre le 18 novembre par Pricerite Group, qui avait découvert le 9 novembre une intrusion présumée dans la plateforme d’un fournisseur tiers, où des données de comptes membres avaient été modifiées sans autorisation. Le PCPD estime que le second incident pourrait toucher environ 1 339 668 membres (noms, e-mails et identifiants de membre, et pour 18 personnes téléphone et adresse) ; Pricerite affirme qu’aucune donnée bancaire ou de carte n’est concernée, a fermé la plateforme et prévient les membres. Le fournisseur n’a pas été nommé, et le PCPD enquête sur les deux incidents."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:08.998Z",
+  "createdAt": "2026-12-13T20:56:08.999Z",
+  "updatedAt": "2026-12-13T20:56:08.999Z"
+}

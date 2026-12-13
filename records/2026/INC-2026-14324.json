@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-14324",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-groupe-ozitem",
+    "hash": "ef74b346e1fc93dbf45e9970acd0f17481eee79b013601494c0e997cbc69cf29"
+  },
+  "eventKey": "chain:id-2026-11-18-flatchr",
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-11-15",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Groupe Ozitem"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49982",
+      "name": "Groupe Ozitem"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48838",
+      "name": "Flatchr"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/ozitem-cyberattaque-fuite-donnees-candidats-recrutement-mxhm4z6504mgqg6i885t"
+  ],
+  "texts": {
+    "en": {
+      "title": "Groupe Ozitem: job candidates' data viewed at recruitment provider",
+      "summary": "Groupe Ozitem, a French IT services company, told job candidates, as FrenchBreaches reported on 10 December 2026, that a third party had accessed candidate records held by its recruitment provider during the night of 15 to 16 November 2026, and that its investigation could not establish which records were viewed. Ozitem lists names, emails, phone numbers, work history, skills, profile links, positions applied for and cover-letter text, but not CVs, postal addresses, passwords or bank details. Ozitem did not name the provider; FrenchBreaches identifies it as Flatchr, whose breach happened the same night, a link neither company has confirmed. No number of candidates was given."
+    },
+    "fr": {
+      "title": "Groupe Ozitem : données de candidats consultées chez un prestataire de recrutement",
+      "summary": "Groupe Ozitem, entreprise française de services informatiques, a informé ses candidats, comme l'a rapporté FrenchBreaches le 10 décembre 2026, qu'un tiers avait accédé dans la nuit du 15 au 16 novembre 2026 à des dossiers de candidats détenus par son prestataire de recrutement, et que l'enquête n'avait pas permis d'établir lesquels avaient été consultés. Ozitem cite les noms, e-mails, téléphones, parcours, compétences, liens de profils, postes visés et textes de lettres de motivation, mais ni CV, ni adresses postales, ni mots de passe, ni données bancaires. Ozitem n'a pas nommé le prestataire ; FrenchBreaches l'identifie comme Flatchr, piraté la même nuit, lien qu'aucune des deux sociétés n'a confirmé. Aucun nombre de candidats n'a été donné."
+    }
+  },
+  "publishedAt": "2026-12-13T20:56:02.350Z",
+  "createdAt": "2026-12-13T20:56:02.350Z",
+  "updatedAt": "2026-12-13T20:56:02.350Z"
+}

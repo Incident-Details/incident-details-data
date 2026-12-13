@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-14312",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-30-pizza-pizza",
+    "hash": "259f0cf5b1e2300605cc9522fcc87f43d5cdf2d4639be88ac8b2cf9a4c934670"
+  },
+  "disclosedOn": "2026-11-30",
+  "confirmedOn": "2026-11-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Pizza Pizza"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49970",
+      "name": "Pizza Pizza"
+    }
+  ],
+  "references": [
+    "https://www.moneysense.ca/news/pizza-pizza-data-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pizza Pizza: online checkout data exposed, including card details",
+      "summary": "Canadian pizza chain Pizza Pizza told customers in a letter, and confirmed to The Canadian Press on 30 November 2026, that it noticed unusual activity on 23 November showing that an outside party had accessed some checkout information. Card numbers, expiry dates and security codes, names, mailing and email addresses and phone numbers of people who ordered on pizzapizza.ca and pizza73.com between 28 October and 23 November may be affected. The company said it found no access to its customer databases or stored passwords and estimates that fewer than one per cent of customers are affected."
+    },
+    "fr": {
+      "title": "Pizza Pizza : des données de paiement en ligne exposées, cartes comprises",
+      "summary": "La chaîne canadienne Pizza Pizza a informé ses clients par lettre, et confirmé à La Presse canadienne le 30 novembre 2026, avoir remarqué le 23 novembre une activité inhabituelle montrant qu'un tiers avait accédé à certaines informations de paiement. Numéros de carte, dates d'expiration et codes de sécurité, noms, adresses postales et électroniques et téléphones des clients ayant commandé sur pizzapizza.ca et pizza73.com entre le 28 octobre et le 23 novembre pourraient être concernés. L'entreprise dit n'avoir constaté aucun accès à ses bases clients ni aux mots de passe enregistrés et estime que moins de 1 % de ses clients sont touchés."
+    }
+  },
+  "publishedAt": "2026-12-13T20:55:51.687Z",
+  "createdAt": "2026-12-13T20:55:51.687Z",
+  "updatedAt": "2026-12-13T20:55:51.687Z"
+}

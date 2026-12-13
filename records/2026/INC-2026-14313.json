@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-14313",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-08-state-bank-of-india",
+    "hash": "8aab9b4ef32a6dee50fafbc93f56e61303d458485569c989b737b2f1b7631403"
+  },
+  "disclosedOn": "2026-12-08",
+  "claim": {
+    "victimResponse": "denied",
+    "responseOn": "2026-12-08",
+    "responseSource": "https://www.medianama.com/2026/12/223-sbi-hack-archived-pages-compromised-website/",
+    "checkedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "disputed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "State Bank of India"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03508",
+      "name": "State Bank of India"
+    }
+  ],
+  "references": [
+    "https://www.medianama.com/2026/12/223-sbi-hack-archived-pages-compromised-website/"
+  ],
+  "texts": {
+    "en": {
+      "title": "State Bank of India denies website defacement shown in archives",
+      "summary": "On 8 December 2026 an X account posting security news said the State Bank of India had been hacked, sharing screenshots of a page on home.sbi.bank.in showing the word REDLINE, the line \"STOP FUNDING TERRORISM\" and an embedded video. The bank answered the same day on X that the claims were false and misleading. MediaNama reported on 10 December that an Internet Archive capture dated 7 December shows the altered page, while its own look at the page source suggested the live site might be a restored copy; these are MediaNama's findings, not confirmed by the bank."
+    },
+    "fr": {
+      "title": "State Bank of India dément la défiguration de son site visible en archive",
+      "summary": "Le 8 décembre 2026, un compte X consacré à l'actualité de la sécurité a affirmé que la State Bank of India avait été piratée, captures à l'appui d'une page de home.sbi.bank.in affichant le mot REDLINE, la phrase « STOP FUNDING TERRORISM » et une vidéo intégrée. La banque a répondu le jour même sur X que ces affirmations étaient fausses et trompeuses. MediaNama a indiqué le 10 décembre qu'une capture de l'Internet Archive datée du 7 décembre montre la page modifiée, et que son propre examen du code source laisse penser que le site en ligne pourrait être une copie restaurée ; ce sont des constats de MediaNama, non confirmés par la banque."
+    }
+  },
+  "publishedAt": "2026-12-13T20:55:51.761Z",
+  "createdAt": "2026-12-13T20:55:51.762Z",
+  "updatedAt": "2026-12-13T20:55:51.762Z"
+}

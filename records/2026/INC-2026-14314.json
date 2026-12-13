@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-14314",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-09-air-premia",
+    "hash": "e7bea139ea29e4f302f4b7bc19c4fa3245269384449f65c623112e66e56f8536"
+  },
+  "eventKey": "chain:id-2026-12-04-mixpanel",
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-11-26",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Air Premia"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49971",
+      "name": "Air Premia"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03665",
+      "name": "Mixpanel"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13616",
+      "source": "https://www.dailysecu.com/news/articleView.html?idxno=210194",
+      "createdAt": "2026-12-13T20:55:51.908Z"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210194"
+  ],
+  "texts": {
+    "en": {
+      "title": "Air Premia: customer data taken through Mixpanel breach",
+      "summary": "South Korean airline Air Premia posted a breach notice on 9 December 2026 after its analytics provider Mixpanel told it that its data had been taken out in the Mixpanel intrusion that began on 26 November, DailySecu reported. Customer numbers, membership grades, names, dates of birth, email addresses, phone numbers, gender, nationality and usage data of members and non-members who used its website or app may be affected; booking, passport and payment data are not on the list. The airline reported to the Personal Information Protection Commission and KISA; the number of people is not known. It had disclosed on 26 November a separate possible leak at its call-centre contractor MetaM."
+    },
+    "fr": {
+      "title": "Air Premia : des données clients volées via l'intrusion chez Mixpanel",
+      "summary": "La compagnie aérienne sud-coréenne Air Premia a publié le 9 décembre 2026 un avis de fuite après que son prestataire d'analyse Mixpanel l'a informée que ses données avaient été extraites lors de l'intrusion chez Mixpanel commencée le 26 novembre, a rapporté DailySecu. Numéros et niveaux de membre, noms, dates de naissance, e-mails, téléphones, sexe, nationalité et données d'usage des membres et non-membres ayant utilisé son site ou son application pourraient être concernés ; réservations, passeports et paiements ne figurent pas dans la liste. La compagnie a prévenu la Commission de protection des informations personnelles et la KISA ; le nombre de personnes n'est pas connu. Elle avait annoncé le 26 novembre une autre fuite possible chez son sous-traitant de centre d'appels MetaM."
+    }
+  },
+  "publishedAt": "2026-12-13T20:55:51.903Z",
+  "createdAt": "2026-12-13T20:55:51.903Z",
+  "updatedAt": "2026-12-13T20:55:51.903Z"
+}
