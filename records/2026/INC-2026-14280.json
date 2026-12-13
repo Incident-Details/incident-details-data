@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14280",
+  "state": "published",
+  "source": {
+    "key": "rl:akira:bobrogerstravel",
+    "hash": "072627abca4a35bbfd53f7ca74e68cf5ab021895f79c637419712481417acd15"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "akira"
+  ],
+  "victim": {
+    "name": "Bob Rogers Travel, Inc"
+  },
+  "actorNames": [
+    "Akira"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49938",
+      "name": "Bob Rogers Travel, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00227",
+      "name": "Akira",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "akira|Bob Rogers Travel, Inc"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/akira"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bob Rogers Travel, Inc ransomware attack (Akira, 2026)",
+      "summary": "Bob Rogers Travel, Inc was named on the Akira data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Bob Rogers Travel, Inc (Akira, 2026)",
+      "summary": "Bob Rogers Travel, Inc a été désigné sur le site de fuite (extorsion) du groupe Akira le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:11.065Z",
+  "updatedAt": "2026-12-13T05:49:11.065Z"
+}

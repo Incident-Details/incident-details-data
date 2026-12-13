@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14297",
+  "state": "published",
+  "source": {
+    "key": "rl:interlock:jameswfowler",
+    "hash": "ee2d74ed55996ae5f423bcda57bb60226fabf8bdad5698b540d754261b3b3c41"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "interlock"
+  ],
+  "victim": {
+    "name": "James W. Fowler"
+  },
+  "actorNames": [
+    "Interlock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49955",
+      "name": "James W. Fowler"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01335",
+      "name": "Interlock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "interlock|James W. Fowler"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/interlock"
+  ],
+  "texts": {
+    "en": {
+      "title": "James W. Fowler ransomware attack (Interlock, 2026)",
+      "summary": "James W. Fowler was named on the Interlock data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre James W. Fowler (Interlock, 2026)",
+      "summary": "James W. Fowler a été désigné sur le site de fuite (extorsion) du groupe Interlock le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:12.238Z",
+  "updatedAt": "2026-12-13T05:49:12.238Z"
+}

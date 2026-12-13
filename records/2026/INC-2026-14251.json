@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14251",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-16-suncheon-jeil-college",
+    "hash": "2ece54b9d246a39b627fbdbe25727b7ae10727d42b1c4b319c1df00b9c168604"
+  },
+  "disclosedOn": "2026-11-16",
+  "confirmedOn": "2026-11-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 430
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "special",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Suncheon Jeil College"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49908",
+      "name": "Suncheon Jeil College"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210097"
+  ],
+  "texts": {
+    "en": {
+      "title": "Suncheon Jeil College: accounting system data of 430 staff leaked on Telegram",
+      "summary": "Suncheon Jeil College in South Korea was told on 15 November 2026 by the Ministry of Education's cyber safety centre that its data was circulating on Telegram; the files matched its accounting system, which was supplied by the Korea Foundation for the Promotion of Private School, and covered 430 staff who use it: names, resident or alien registration numbers, login IDs, stored password values, login times and IP addresses, but not bank account numbers, according to the college's notices as reported by Daily Secu. The college halted the system, cut outside access, reported to the ministry's centre and published the investigation results and completed measures on 8 December, 22 days after its first notice. A ministry list submitted to the National Assembly on 2 December counts 456 accounts for the college, a different unit; it is one of 18 universities where the ministry confirmed leaks in a wave of intrusions in November."
+    },
+    "fr": {
+      "title": "Suncheon Jeil College : données de 430 employés du système comptable diffusées sur Telegram",
+      "summary": "Le Suncheon Jeil College, en Corée du Sud, a été averti le 15 novembre 2026 par le centre de cybersécurité du ministère de l’Éducation que ses données circulaient sur Telegram ; les fichiers correspondaient à son système comptable, fourni par la Fondation coréenne pour la promotion des écoles privées, et concernaient les 430 employés qui l’utilisent : noms, numéros d’enregistrement de résident ou d’étranger, identifiants, valeurs de mot de passe stockées, heures de connexion et adresses IP, mais pas les numéros de compte, selon les avis de l’établissement rapportés par Daily Secu. Le collège a arrêté le système, coupé l’accès extérieur, prévenu le centre du ministère et publié le 8 décembre les résultats de l’enquête et les mesures prises, 22 jours après son premier avis. Une liste du ministère remise à l’Assemblée nationale le 2 décembre compte 456 comptes pour l’établissement, une autre unité de mesure ; il fait partie des 18 universités où le ministère a confirmé des fuites lors d’une vague d’intrusions en novembre."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:37.187Z",
+  "createdAt": "2026-12-13T05:48:37.188Z",
+  "updatedAt": "2026-12-13T05:48:37.188Z"
+}

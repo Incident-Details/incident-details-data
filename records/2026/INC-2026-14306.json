@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14306",
+  "state": "published",
+  "source": {
+    "key": "rl:alduin:poleecoconception56k",
+    "hash": "3e971d8170f6bd33437abec3ad7949bb3137a7284f26ae78e1a886809575e927"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "alduin"
+  ],
+  "victim": {
+    "name": "Pôle Éco-conception - 5.6K"
+  },
+  "actorNames": [
+    "Alduin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49961",
+      "name": "Pôle Éco-conception - 5.6K"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01585",
+      "name": "Alduin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "alduin|Pôle Éco-conception - 5.6K"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/alduin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pôle Éco-conception - 5.6K ransomware attack (Alduin, 2026)",
+      "summary": "Pôle Éco-conception - 5.6K was named on the Alduin data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Pôle Éco-conception - 5.6K (Alduin, 2026)",
+      "summary": "Pôle Éco-conception - 5.6K a été désigné sur le site de fuite (extorsion) du groupe Alduin le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:12.856Z",
+  "updatedAt": "2026-12-13T05:49:12.856Z"
+}

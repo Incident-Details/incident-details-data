@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14254",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-27-nhn-waplat",
+    "hash": "b2e9a113f33e92a88bc03efa090f7da2df2ade35de9347c0167e638a65553165"
+  },
+  "disclosedOn": "2026-11-27",
+  "occurredOn": "2026-11-24",
+  "confirmedOn": "2026-11-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "NHN Waplat"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49912",
+      "name": "NHN Waplat"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210166"
+  ],
+  "texts": {
+    "en": {
+      "title": "NHN Waplat: elderly-care service's admin API abused to collect user data",
+      "summary": "NHN Waplat, the NHN subsidiary that supplies AI-based care services for older people to South Korean local authorities and welfare bodies, said in a notice on its website on 27 November 2026 that from about 20:57 on 24 November to 03:08 the next day an attacker exploited an access-control flaw in some APIs of its administration system to collect administrator and user data, Daily Secu reported on 11 December. The data that may have leaked are names, mobile numbers, addresses, dates of birth, gender, hashed passwords, member numbers, affiliated organisations, phone models and external service IDs; the number of people was not disclosed. Waplat learned of it from its security monitoring centre at 01:27 on 25 November, blocked the IP and the API, suspended the service concerned, reported to KISA and the Personal Information Protection Commission the same day and notified those affected; Daily Secu notes no technical link has been found with the NHN Cloud intrusion that began on 29 November."
+    },
+    "fr": {
+      "title": "NHN Waplat : l’API d’administration d’un service d’aide aux seniors détournée",
+      "summary": "NHN Waplat, filiale de NHN qui fournit aux collectivités et organismes sociaux sud-coréens des services d’accompagnement des personnes âgées fondés sur l’IA, a indiqué dans un avis publié sur son site le 27 novembre 2026 qu’entre 20 h 57 environ le 24 novembre et 3 h 08 le lendemain, un attaquant avait exploité une faille de contrôle d’accès de certaines API de son système d’administration pour recueillir des données d’administrateurs et d’utilisateurs, selon Daily Secu le 11 décembre. Les données susceptibles d’avoir fuité sont nom, mobile, adresse, date de naissance, sexe, mot de passe haché, numéro de membre, organisme de rattachement, modèle de téléphone et identifiants de services externes ; le nombre de personnes n’a pas été communiqué. Alertée par son centre de surveillance à 1 h 27 le 25 novembre, Waplat a bloqué l’IP et l’API, suspendu le service concerné, prévenu le KISA et la Commission de protection des informations personnelles le jour même et informé les personnes touchées ; Daily Secu relève qu’aucun lien technique n’a été établi avec l’intrusion chez NHN Cloud commencée le 29 novembre."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:37.462Z",
+  "createdAt": "2026-12-13T05:48:37.463Z",
+  "updatedAt": "2026-12-13T05:48:37.463Z"
+}

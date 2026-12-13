@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14262",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-jysk",
+    "hash": "9a92caa24202644c207e2083ff9a353fcb5c86c6d467ea29f2846df3a36616d6"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-12-02",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "GR",
+    "PL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "JYSK"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49918",
+      "name": "JYSK"
+    }
+  ],
+  "references": [
+    "https://www.insider.gr/epiheiriseis/436133/ti-apanta-i-jysk-gia-tin-kybernoepithesi",
+    "https://crimesite.com/en/gr/kubernoepithese-sto-e-shop-tes-jysk-dierreusan-dedomena-b2b-pelaton-59626751",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-klientow-sklepu-jysk"
+  ],
+  "texts": {
+    "en": {
+      "title": "JYSK: business customers' data and invoices taken from B2B webshop",
+      "summary": "The home-furnishings retailer JYSK told business customers in Greece, as reported by Greek media on 9 December 2026, that unauthorised access to the business-customer section of its online shop was detected on 2 December, giving access to customer data and copies of issued invoices; it blocked access to that section, reported the incident to the authorities and warned of fake invoices and payment requests in its name. A similar notice to customers in Poland, quoted by Sekurak and CyberDefence24 on 10 December, says some business customers' data and invoice copies were downloaded. JYSK has not said how many customers are affected, and the notices do not name which JYSK company runs the affected shop."
+    },
+    "fr": {
+      "title": "JYSK : données et factures de clients professionnels dérobées sur sa boutique B2B",
+      "summary": "Le distributeur d'ameublement JYSK a informé ses clients professionnels en Grèce, selon des médias grecs le 9 décembre 2026, qu'un accès non autorisé à la partie de sa boutique en ligne réservée aux entreprises avait été détecté le 2 décembre, donnant accès à des données clients et à des copies de factures émises ; il a bloqué l'accès à cette partie, signalé l'incident aux autorités et mis en garde contre de fausses factures et demandes de paiement à son nom. Une notification semblable adressée aux clients en Pologne, citée par Sekurak et CyberDefence24 le 10 décembre, indique que des données de certains clients professionnels et des copies de factures ont été téléchargées. JYSK n'a pas précisé le nombre de clients touchés, et les notifications ne nomment pas la société du groupe qui exploite la boutique concernée."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:38.109Z",
+  "createdAt": "2026-12-13T05:48:38.109Z",
+  "updatedAt": "2026-12-13T05:48:38.109Z"
+}

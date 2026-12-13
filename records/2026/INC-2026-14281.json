@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14281",
+  "state": "published",
+  "source": {
+    "key": "rl:akira:falloncountyfederalcreditunion",
+    "hash": "785f56ce220bcb8746222239ba8dc2c9e282222ce427f208d95cd1eb1590e7ae"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "akira"
+  ],
+  "victim": {
+    "name": "Fallon County Federal Credit Union"
+  },
+  "actorNames": [
+    "Akira"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49939",
+      "name": "Fallon County Federal Credit Union"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00227",
+      "name": "Akira",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "akira|Fallon County Federal Credit Union"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/akira"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fallon County Federal Credit Union ransomware attack (Akira, 2026)",
+      "summary": "Fallon County Federal Credit Union was named on the Akira data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Fallon County Federal Credit Union (Akira, 2026)",
+      "summary": "Fallon County Federal Credit Union a été désigné sur le site de fuite (extorsion) du groupe Akira le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:11.134Z",
+  "updatedAt": "2026-12-13T05:49:11.134Z"
+}

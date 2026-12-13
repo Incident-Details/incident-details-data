@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14276",
+  "state": "published",
+  "source": {
+    "key": "rl:leakeddata:huntonandrewskurth",
+    "hash": "bd26e5deb72ad954be74547b7055b505454a11f4ea6743b87d89cdf1fc66f4bb"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "leakeddata"
+  ],
+  "victim": {
+    "name": "Hunton Andrews Kurth"
+  },
+  "actorNames": [
+    "Leakeddata"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49934",
+      "name": "Hunton Andrews Kurth"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01367",
+      "name": "Leakeddata",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "leakeddata|Hunton Andrews Kurth"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/leakeddata"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hunton Andrews Kurth ransomware attack (Leakeddata, 2026)",
+      "summary": "Hunton Andrews Kurth was named on the Leakeddata data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Hunton Andrews Kurth (Leakeddata, 2026)",
+      "summary": "Hunton Andrews Kurth a été désigné sur le site de fuite (extorsion) du groupe Leakeddata le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:10.787Z",
+  "updatedAt": "2026-12-13T05:49:10.787Z"
+}

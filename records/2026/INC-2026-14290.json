@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14290",
+  "state": "published",
+  "source": {
+    "key": "rl:azur-group:stateofalberta",
+    "hash": "35e756d606735229935206826213dea779bab6ded34f48f355ab51a02bf46b35"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "azurgroup"
+  ],
+  "victim": {
+    "name": "State of Alberta"
+  },
+  "actorNames": [
+    "Azur Group"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49948",
+      "name": "State of Alberta"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01613",
+      "name": "Azur Group",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "azur group|State of Alberta (Canada)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/azur%20group"
+  ],
+  "texts": {
+    "en": {
+      "title": "State of Alberta ransomware attack (Azur Group, 2026)",
+      "summary": "State of Alberta was named on the Azur Group data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre State of Alberta (Azur Group, 2026)",
+      "summary": "State of Alberta a été désigné sur le site de fuite (extorsion) du groupe Azur Group le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:11.756Z",
+  "updatedAt": "2026-12-13T05:49:11.756Z"
+}

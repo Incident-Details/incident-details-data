@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-14249",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-10-31-iprem-machado",
+    "hash": "96d8eec193fee5a2cdb1748b4da39a4481c07c0262a84252151936bb480e25a7"
+  },
+  "disclosedOn": "2026-10-31",
+  "confirmedOn": "2026-10-31",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "victim": {
+    "name": "IPREM Machado"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49906",
+      "name": "IPREM Machado"
+    }
+  ],
+  "references": [
+    "https://g1.globo.com/mg/sul-de-minas/noticia/2026/10/31/iprem-de-machado-perde-r-42-milhoes-em-ataque-cibernetico-policia-civil-investiga-destino-dos-recursos.ghtml",
+    "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/prejuizo-com-ataque-hacker-ao-iprem-de-machado-ultrapassa-r-57-milhoes.ghtml"
+  ],
+  "texts": {
+    "en": {
+      "title": "IPREM Machado: cyberattack drains over R$5.7m from pension fund",
+      "summary": "The municipal civil-service pension institute of Machado, Minas Gerais (IPREM) lost money in unauthorised transfers from its bank accounts after a cyberattack, according to G1. On 31 October 2026 the Civil Police put the loss at R$4.2 million in 68 transfers to 47 accounts and said it suspected an employee had clicked a fake banking-update link that installed spyware capturing passwords; the institute's lawyer later said transfers began on 9 October, were spotted on 16 October, when the accounts were frozen and the police informed, and that after further review the loss exceeds R$5.7 million. The institute is seeking reimbursement from the banks, has alerted the Central Bank and says pensions will be paid; the Federal Police, a municipal audit and an internal inquiry are also involved."
+    },
+    "fr": {
+      "title": "IPREM de Machado : plus de 5,7 millions de reais détournés",
+      "summary": "L'institut de retraite des fonctionnaires municipaux de Machado, dans le Minas Gerais (IPREM), a perdu des fonds par des virements non autorisés depuis ses comptes bancaires après une cyberattaque, selon G1. Le 31 octobre 2026, la police civile chiffrait la perte à 4,2 millions de reais en 68 virements vers 47 comptes et soupçonnait qu'un employé avait cliqué sur un faux lien de mise à jour bancaire installant un logiciel espion capturant les mots de passe ; l'avocat de l'institut a ensuite indiqué que les virements avaient commencé le 9 octobre, avaient été repérés le 16 octobre, date du gel des comptes et du signalement à la police, et qu'après un examen plus poussé la perte dépasse 5,7 millions de reais. L'institut demande un remboursement aux banques, a saisi la Banque centrale et assure que les pensions seront versées ; la police fédérale, un audit municipal et une enquête interne sont également en cours."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:37.035Z",
+  "createdAt": "2026-12-13T05:48:37.035Z",
+  "updatedAt": "2026-12-13T05:48:37.035Z"
+}

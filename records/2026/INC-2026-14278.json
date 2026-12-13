@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14278",
+  "state": "published",
+  "source": {
+    "key": "rl:redwire:wellnite",
+    "hash": "5c9128f204ea0ae05b3e2ab40a3d266b6157dd1c49dc106933c30dd00bc91118"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redwire"
+  ],
+  "victim": {
+    "name": "Wellnite"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49936",
+      "name": "Wellnite"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redwire|Wellnite"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redwire"
+  ],
+  "texts": {
+    "en": {
+      "title": "Wellnite ransomware attack (Redwire, 2026)",
+      "summary": "Wellnite was named on the Redwire data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Wellnite (Redwire, 2026)",
+      "summary": "Wellnite a été désigné sur le site de fuite (extorsion) du groupe Redwire le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:10.927Z",
+  "updatedAt": "2026-12-13T05:49:10.927Z"
+}

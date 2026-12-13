@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14303",
+  "state": "published",
+  "source": {
+    "key": "rl:inception:carvana",
+    "hash": "4db129af2fc462d59e22278d2a8ac17aec00846131dfac80f0f43901cd7ffcf9"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "inception"
+  ],
+  "victim": {
+    "name": "Carvana"
+  },
+  "actorNames": [
+    "Inception"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-12451",
+      "name": "Carvana"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01471",
+      "name": "Inception",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inception|Carvana Co."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inception"
+  ],
+  "texts": {
+    "en": {
+      "title": "Carvana ransomware attack (Inception, 2026)",
+      "summary": "Carvana was named on the Inception data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Carvana (Inception, 2026)",
+      "summary": "Carvana a été désigné sur le site de fuite (extorsion) du groupe Inception le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:12.651Z",
+  "updatedAt": "2026-12-13T05:49:12.651Z"
+}

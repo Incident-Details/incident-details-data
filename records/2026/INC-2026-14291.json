@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14291",
+  "state": "published",
+  "source": {
+    "key": "rl:orova:biztechcarecallcentersservice",
+    "hash": "036622d68a0da589f0cf167cf1af0f98b291aa77fec38bb4a50170b2d1b674b4"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "orova"
+  ],
+  "victim": {
+    "name": "Biztech Care Callcenters Service"
+  },
+  "actorNames": [
+    "Orova"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49949",
+      "name": "Biztech Care Callcenters Service"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01434",
+      "name": "Orova",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "orova|Biztech Care Callcenters Service"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/orova"
+  ],
+  "texts": {
+    "en": {
+      "title": "Biztech Care Callcenters Service ransomware attack (Orova, 2026)",
+      "summary": "Biztech Care Callcenters Service was named on the Orova data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Biztech Care Callcenters Service (Orova, 2026)",
+      "summary": "Biztech Care Callcenters Service a été désigné sur le site de fuite (extorsion) du groupe Orova le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:11.824Z",
+  "updatedAt": "2026-12-13T05:49:11.824Z"
+}

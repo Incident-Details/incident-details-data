@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14298",
+  "state": "published",
+  "source": {
+    "key": "rl:orova:processtechnologysolutions",
+    "hash": "00c14f0bb62deeb407bfb517a0294f9c5e0c13bac385d5d9d6c240c32b5dd87f"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "information"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "orova"
+  ],
+  "victim": {
+    "name": "Process Technology Solutions"
+  },
+  "actorNames": [
+    "Orova"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49956",
+      "name": "Process Technology Solutions"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01434",
+      "name": "Orova",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "orova|Process Technology Solutions"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/orova"
+  ],
+  "texts": {
+    "en": {
+      "title": "Process Technology Solutions ransomware attack (Orova, 2026)",
+      "summary": "Process Technology Solutions was named on the Orova data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Process Technology Solutions (Orova, 2026)",
+      "summary": "Process Technology Solutions a été désigné sur le site de fuite (extorsion) du groupe Orova le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:12.309Z",
+  "updatedAt": "2026-12-13T05:49:12.309Z"
+}

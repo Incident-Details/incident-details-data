@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14288",
+  "state": "published",
+  "source": {
+    "key": "rl:orova:xpressionsofmejewellerytrading",
+    "hash": "3628fdc64885137fa4914e41a8dfb4f887268ad1e1ade899bc6d7c223b27f81f"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "orova"
+  ],
+  "victim": {
+    "name": "XPRESSIONS Of Me Jewellery Trading LLC"
+  },
+  "actorNames": [
+    "Orova"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49946",
+      "name": "XPRESSIONS Of Me Jewellery Trading LLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01434",
+      "name": "Orova",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "orova|XPRESSIONS Of Me Jewellery Trading LLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/orova"
+  ],
+  "texts": {
+    "en": {
+      "title": "XPRESSIONS Of Me Jewellery Trading LLC ransomware attack (Orova, 2026)",
+      "summary": "XPRESSIONS Of Me Jewellery Trading LLC was named on the Orova data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre XPRESSIONS Of Me Jewellery Trading LLC (Orova, 2026)",
+      "summary": "XPRESSIONS Of Me Jewellery Trading LLC a été désigné sur le site de fuite (extorsion) du groupe Orova le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:11.617Z",
+  "updatedAt": "2026-12-13T05:49:11.617Z"
+}

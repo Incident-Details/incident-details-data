@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14270",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-simpliciti",
+    "hash": "b739c49d0de64042aa506c09a4feb0cdcace549a560df247774da2f50709e658"
+  },
+  "disclosedOn": "2026-12-10",
+  "classification": {
+    "confidence": "reported",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Simpliciti"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49927",
+      "name": "Simpliciti"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/citi-moov",
+      "name": "Citi'Moov"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-49928",
+      "name": "Vienne Condrieu Agglomération"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/blog/simpliciti-cyberattaque-transport-public-reservations-suspendues",
+    "https://cyberattaque.org/simpliciti-les-plateformes-de-reservation-de-transports-a-larret-en-france-apres-une-cyberattaque",
+    "https://www.vivre-villes.fr/vienne/vienne-a-la-une/2026/12/10/vienne-condrieu-agglomeration-a-la-suite-dune-cyberattaque-la-navette-a-la-demande-lva-et-pmr-suspendue-jusqua-nouvel-ordre/",
+    "https://www.lemagit.fr/actualites/366655727/Cyberhebdo-du-11-decembre-2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Simpliciti: cyberattack halts on-demand transport booking platforms",
+      "summary": "On 10 December 2026 L'va Mobilité, the on-demand shuttle network of Vienne Condrieu Agglomération, said its booking-software provider had suffered a cyberattack and had suspended access to the software as a precaution; the L'va and L'va PMR shuttles were halted from 11 December until further notice, including trips already booked. Public documents show the network's booking platform is hosted by the French software firm Simpliciti, and Cyberattaque.org found Simpliciti-run booking sites for MobiliTAD (Hauts-de-France) and TADOU (Doubs) also unreachable that evening. Simpliciti has not publicly confirmed it was attacked; the nature of the attack and any effect on users' personal data are not known."
+    },
+    "fr": {
+      "title": "Simpliciti : une cyberattaque met à l'arrêt des plateformes de transport à la demande",
+      "summary": "Le 10 décembre 2026, L'va Mobilité, réseau de navettes à la demande de Vienne Condrieu Agglomération, a annoncé que l'éditeur de son logiciel de réservation avait subi une cyberattaque et en avait suspendu l'accès par précaution ; les navettes L'va et L'va PMR sont interrompues depuis le 11 décembre jusqu'à nouvel ordre, y compris pour les trajets déjà réservés. Des documents publics montrent que la plateforme de réservation du réseau est hébergée par l'éditeur français Simpliciti, et Cyberattaque.org a constaté le soir même que les sites de réservation de MobiliTAD (Hauts-de-France) et de TADOU (Doubs), gérés par Simpliciti, étaient eux aussi inaccessibles. Simpliciti n'a pas confirmé publiquement avoir été attaqué ; la nature de l'attaque et ses éventuelles conséquences pour les données des usagers ne sont pas connues."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:39.097Z",
+  "createdAt": "2026-12-13T05:48:39.097Z",
+  "updatedAt": "2026-12-13T05:48:39.097Z"
+}

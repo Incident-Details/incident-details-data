@@ -1,0 +1,76 @@
+{
+  "id": "INC-2026-14269",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-optic-2000",
+    "hash": "010f9794ed9b4213cc05fe33b13c70239c92bb083fdf56637722e1bb423b0917"
+  },
+  "eventKey": "chain:id-2026-11-14-essilorluxottica",
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-10-29",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Optic 2000"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-02655",
+      "name": "Optic 2000"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/opsysweb",
+      "name": "OpsysWeb"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03681",
+      "name": "EssilorLuxottica"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13399",
+      "source": "https://www.cyberattaque.org/optic-2000-confirme-une-fuite-de-donnees-massive-cyberattaque-essilor/",
+      "createdAt": "2026-12-13T05:48:38.954Z"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/optic-2000-confirme-une-fuite-de-donnees-massive-cyberattaque-essilor/",
+    "https://frenchbreaches.com/alertes/optic-2000-essilor-bbgr-cyberattaque-fuite-donnees-mxic29bshrdwm26jmgw"
+  ],
+  "texts": {
+    "en": {
+      "title": "Optic 2000: customers' lens orders leaked in Essilor ordering-portal hack",
+      "summary": "The French optical retailer Optic 2000 told customers in a notice reported by Cyberattaque.org on 10 December 2026 that its lens suppliers Essilor and BBGR informed it that their lens-ordering portal had been hacked at the end of October 2026 and data from it published online, and that every lens order placed with them by French opticians between 7 August and 31 October 2026 is concerned, whatever the chain. The data are wearers' first and last names, the name and address of the ordering store and the type of lens (progressive or single-vision); postal addresses, emails, phone numbers, bank details and social security numbers are not included. Optic 2000 says it reported the breach to the CNIL and that its own systems were not compromised; it has not said how many of its customers are affected. EssilorLuxottica's investigation, cited by Cyberattaque.org, found that compromised credentials were used on its OpsysWeb platform between 29 and 31 October."
+    },
+    "fr": {
+      "title": "Optic 2000 : des commandes de verres de clients diffusées après le piratage d'Essilor",
+      "summary": "L'enseigne d'optique française Optic 2000 a indiqué à ses clients, dans une notification rapportée par Cyberattaque.org le 10 décembre 2026, que ses fournisseurs de verres Essilor et BBGR l'avaient informée du piratage de leur portail de commande de verres à la fin d'octobre 2026 et de la publication en ligne de données qui en sont issues, et que toutes les commandes de verres passées chez eux par les opticiens français entre le 7 août et le 31 octobre 2026 sont concernées, quelle que soit l'enseigne. Les données sont les noms et prénoms des porteurs, le nom et l'adresse du magasin et le type de verres (progressifs ou unifocaux) ; ni adresses postales, ni e-mails, ni téléphones, ni coordonnées bancaires, ni numéros de sécurité sociale ne sont concernés. Optic 2000 dit avoir déclaré la violation à la CNIL et que ses propres systèmes ne sont pas en cause ; elle n'a pas précisé le nombre de ses clients touchés. Selon l'enquête d'EssilorLuxottica citée par Cyberattaque.org, des identifiants compromis ont été utilisés sur sa plateforme OpsysWeb entre le 29 et le 31 octobre."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:38.949Z",
+  "createdAt": "2026-12-13T05:48:38.949Z",
+  "updatedAt": "2026-12-13T05:48:38.949Z"
+}

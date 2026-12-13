@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14256",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-29-nanum-and-nanum",
+    "hash": "758b4853d980a49853391d1c8cd151d3cd34155ee770a4cb9dc4631538652112"
+  },
+  "disclosedOn": "2026-11-29",
+  "occurredOn": "2026-11-26",
+  "confirmedOn": "2026-11-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Nanum and Nanum"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49913",
+      "name": "Nanum and Nanum"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/synology-nas",
+      "name": "Synology NAS"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210165"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nanum and Nanum: hacked backup NAS holds bereaved families' ID data",
+      "summary": "Nanum and Nanum, a South Korean non-profit that supports public funerals for people who die alone or in poverty, said in a notice on its website on 29 November 2026, revised on 2 December, that on 26 November an attacker obtained administrator rights on its Synology NAS backup device and installed a remote-access program, bypassing two-factor authentication through a flaw it believes was exploited, Daily Secu reported. The device held resident registration numbers, family-relation certificates and removed-register copies of bereaved relatives, funeral counselling records and call recordings, donors' resident and bank account numbers and donation records, current and former staff's pay and family data, and data on job applicants and volunteers. The group found no trace of files being taken but cannot rule out a leak because the attacker could reach the whole device; it reported to the Personal Information Protection Commission and KISA on 27 November and has not given a number of people."
+    },
+    "fr": {
+      "title": "Nanum and Nanum : NAS de sauvegarde piraté, données de familles endeuillées exposées",
+      "summary": "Nanum and Nanum, association sud-coréenne qui accompagne les funérailles publiques des personnes mortes isolées ou démunies, a indiqué dans un avis publié sur son site le 29 novembre 2026, modifié le 2 décembre, que le 26 novembre un attaquant avait obtenu les droits d’administrateur de son NAS de sauvegarde Synology et y avait installé un logiciel d’accès à distance, contournant l’authentification à deux facteurs par une faille qu’elle pense avoir été exploitée, selon Daily Secu. L’appareil contenait les numéros d’enregistrement de résident, certificats de relations familiales et extraits de registre de proches endeuillés, des comptes rendus d’entretiens et enregistrements d’appels sur les funérailles, les numéros d’identité et de compte bancaire et l’historique des dons des donateurs, les données de paie et familiales d’employés actuels et anciens, et des données de candidats et de bénévoles. L’association n’a trouvé aucune trace d’exfiltration mais ne peut exclure une fuite, l’attaquant ayant eu accès à tout l’appareil ; elle a prévenu la Commission de protection des informations personnelles et le KISA le 27 novembre, sans préciser de nombre de personnes."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:37.679Z",
+  "createdAt": "2026-12-13T05:48:37.680Z",
+  "updatedAt": "2026-12-13T05:48:37.680Z"
+}

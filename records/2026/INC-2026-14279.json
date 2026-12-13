@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14279",
+  "state": "published",
+  "source": {
+    "key": "rl:redwire:firststophealth",
+    "hash": "bd1ca86fada7cddf924dca118b50350c27f63188cb7898cd350331bcec9090e9"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redwire"
+  ],
+  "victim": {
+    "name": "First Stop Health"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49937",
+      "name": "First Stop Health"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redwire|First Stop Health"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redwire"
+  ],
+  "texts": {
+    "en": {
+      "title": "First Stop Health ransomware attack (Redwire, 2026)",
+      "summary": "First Stop Health was named on the Redwire data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre First Stop Health (Redwire, 2026)",
+      "summary": "First Stop Health a été désigné sur le site de fuite (extorsion) du groupe Redwire le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:10.997Z",
+  "updatedAt": "2026-12-13T05:49:10.997Z"
+}

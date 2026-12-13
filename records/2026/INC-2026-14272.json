@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14272",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-supreme-court-of-korea",
+    "hash": "4ba1c4278c2c54715688bab066b3f98d8c91d91a14f7909b12ce5159e5442758"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-07",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 21,
+    "peopleAffected": 29
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Supreme Court of Korea"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49930",
+      "name": "Supreme Court of Korea"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210176",
+    "https://www.boannews.com/news/articleView.html?idxno=147918"
+  ],
+  "texts": {
+    "en": {
+      "title": "Supreme Court of Korea: non-public rulings viewed via portal bypass",
+      "summary": "South Korea's National Court Administration, which runs the judiciary, said in a notice on 10 December 2026 that on 7 December it found that 21 non-public Supreme Court rulings handed down between 9 January 2025 and 25 June 2026 had been viewed from outside through an abnormal bypass route in the case-law search of its judicial information portal, exposing the names of 29 people and one person's sentence, as reported by Daily Secu and Boannews. It says it fixed the access controls, identified and contacted the users who viewed the data, had them delete it and confirmed the deletion, and it apologised. It has not disclosed the flaw involved, when the access first happened or how many users viewed the rulings."
+    },
+    "fr": {
+      "title": "Cour suprême de Corée : décisions non publiques consultées via un contournement du portail",
+      "summary": "L’Administration nationale des tribunaux de Corée du Sud, qui gère l’institution judiciaire, a indiqué dans un avis du 10 décembre 2026 avoir constaté le 7 décembre que 21 décisions non publiques de la Cour suprême, rendues entre le 9 janvier 2025 et le 25 juin 2026, avaient été consultées de l’extérieur par un chemin de contournement anormal dans la recherche de jurisprudence de son portail d’information judiciaire, exposant les noms de 29 personnes et la condamnation de l’une d’elles, selon Daily Secu et Boannews. Elle dit avoir corrigé les contrôles d’accès, identifié et contacté les utilisateurs ayant consulté les données, obtenu leur suppression et l’avoir vérifiée, et elle a présenté ses excuses. Elle n’a précisé ni la faille en cause, ni la date du premier accès, ni le nombre d’utilisateurs concernés."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:39.307Z",
+  "createdAt": "2026-12-13T05:48:39.307Z",
+  "updatedAt": "2026-12-13T05:48:39.307Z"
+}

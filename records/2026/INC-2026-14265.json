@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-14265",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-coway",
+    "hash": "05c9e14e558c6920f67b9a6e446394321437a8a77f51fc83df36fa4cbada4128"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 78000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Coway"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49922",
+      "name": "Coway"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210158",
+    "https://biz.heraldcorp.com/article/10965738"
+  ],
+  "texts": {
+    "en": {
+      "title": "Coway: flaw in sales agents' order app exposes 78,000 customers",
+      "summary": "South Korean home-appliance rental company Coway said on 10 December 2026 that an attacker exploited an authentication flaw in the mobile ordering system its sales agents use, from 02:13 on 8 December to 00:44 on 9 December according to Daily Secu, and obtained data of about 78,000 customers: names, mobile numbers, partial addresses, customer and order numbers, products, monthly rental fees, installation dates and the agent's name. Coway told The Herald Business that for about 900 of them dates of birth, gender, full addresses, card issuer or bank names and card expiry dates were also exposed, with card and account numbers only encrypted or truncated, and that resident registration numbers were not involved. It blocked the access route, patched the flaw, replaced credentials and signing keys, reported to KISA and the Personal Information Protection Commission and is notifying customers, 5,164 of whom it could only reach through its website."
+    },
+    "fr": {
+      "title": "Coway : une faille de l’appli de commande des vendeurs expose 78 000 clients",
+      "summary": "Le loueur sud-coréen d’appareils ménagers Coway a annoncé le 10 décembre 2026 qu’un attaquant avait exploité une faille d’authentification du système de commande mobile utilisé par ses vendeurs, du 8 décembre à 2 h 13 au 9 décembre à 0 h 44 selon Daily Secu, et obtenu les données d’environ 78 000 clients : noms, numéros de mobile, adresses partielles, numéros de client et de commande, produits, loyers mensuels, dates d’installation et nom du vendeur. Coway a indiqué au Herald Business que pour environ 900 d’entre eux, la date de naissance, le sexe, l’adresse complète, le nom de l’émetteur de carte ou de la banque et la date d’expiration de la carte étaient aussi exposés, les numéros de carte et de compte n’apparaissant que chiffrés ou tronqués, et qu’aucun numéro d’enregistrement de résident n’était concerné. L’entreprise a bloqué l’accès, corrigé la faille, remplacé identifiants et clés de signature, prévenu le KISA et la Commission de protection des informations personnelles et informe les clients, dont 5 164 ne sont joignables que par son site."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:38.385Z",
+  "createdAt": "2026-12-13T05:48:38.386Z",
+  "updatedAt": "2026-12-13T05:48:38.386Z"
+}

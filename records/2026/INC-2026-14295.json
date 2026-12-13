@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14295",
+  "state": "published",
+  "source": {
+    "key": "rl:bravox:druckereibloch",
+    "hash": "5cb419ef9a199d3f7062d78fbe6cd52bbc1721f55ad7ce0c79812263250aa601"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bravox"
+  ],
+  "victim": {
+    "name": "Druckerei Bloch AG"
+  },
+  "actorNames": [
+    "BravoX"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49953",
+      "name": "Druckerei Bloch AG"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01394",
+      "name": "BravoX",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bravox|Druckerei Bloch AG 🇨🇭"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bravox"
+  ],
+  "texts": {
+    "en": {
+      "title": "Druckerei Bloch AG ransomware attack (BravoX, 2026)",
+      "summary": "Druckerei Bloch AG was named on the BravoX data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Druckerei Bloch AG (BravoX, 2026)",
+      "summary": "Druckerei Bloch AG a été désigné sur le site de fuite (extorsion) du groupe BravoX le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:12.102Z",
+  "updatedAt": "2026-12-13T05:49:12.102Z"
+}

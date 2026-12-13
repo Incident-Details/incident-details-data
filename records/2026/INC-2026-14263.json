@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14263",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-appart-city",
+    "hash": "a082d33f0c99e48e3284711a4f7111a177ba22532f3116c957185f0621aa6f30"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Appart'City"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49919",
+      "name": "Appart'City"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/appartcity-cyberattaque-fuite-donnees-reservations-clients-mxic6d4epm2re2ozub",
+    "https://www.cyberattaque.org/appartcity-cyberattaque-fuite-donnees-clients-reservations/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Appart'City: guests' booking data exposed at a technical provider",
+      "summary": "Appart'City, the French aparthotel chain, told customers in a notice reported by Cyberattaque.org and FrenchBreaches on 10 and 11 December 2026 that one of its technical providers informed it on 23 October 2026 of an incident that may have let unauthorised parties view guests' names, email addresses, phone numbers, booking details, the establishments booked and stay dates; it says no card data was affected. It says the provider identified and fixed the two vulnerabilities behind the incident within hours and that it notified the CNIL within 72 hours. The provider is not named, and the number of guests and the booking period concerned are not known; the chain warns that it never sends payment links by WhatsApp or private message."
+    },
+    "fr": {
+      "title": "Appart'City : des données de réservation de clients exposées chez un prestataire",
+      "summary": "Appart'City, chaîne française d'appart-hôtels, a indiqué à ses clients, dans une notification rapportée par Cyberattaque.org et FrenchBreaches les 10 et 11 décembre 2026, qu'un de ses prestataires techniques l'avait informée le 23 octobre 2026 d'un incident ayant pu permettre à des tiers non autorisés de consulter les noms, adresses e-mail, numéros de téléphone, détails de réservation, établissements réservés et dates de séjour des clients ; aucune donnée de carte bancaire ne serait concernée. Elle précise que le prestataire a identifié et corrigé en quelques heures les deux vulnérabilités à l'origine de l'incident et qu'elle a notifié la CNIL dans les 72 heures. Le prestataire n'est pas nommé, et le nombre de clients comme la période des réservations concernées ne sont pas connus ; l'enseigne rappelle qu'elle n'envoie jamais de lien de paiement par WhatsApp ou message privé."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:38.179Z",
+  "createdAt": "2026-12-13T05:48:38.179Z",
+  "updatedAt": "2026-12-13T05:48:38.179Z"
+}

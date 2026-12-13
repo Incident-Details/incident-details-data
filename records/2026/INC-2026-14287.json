@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14287",
+  "state": "published",
+  "source": {
+    "key": "rl:orova:growngemsprivate",
+    "hash": "fb8927220c54c18e03861d85155bd4d42f1fd6a78bf4a16e10447f7b24aa5f90"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "orova"
+  ],
+  "victim": {
+    "name": "Grown Gems Private Limited"
+  },
+  "actorNames": [
+    "Orova"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49945",
+      "name": "Grown Gems Private Limited"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01434",
+      "name": "Orova",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "orova|Grown Gems Private Limited"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/orova"
+  ],
+  "texts": {
+    "en": {
+      "title": "Grown Gems Private Limited ransomware attack (Orova, 2026)",
+      "summary": "Grown Gems Private Limited was named on the Orova data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Grown Gems Private Limited (Orova, 2026)",
+      "summary": "Grown Gems Private Limited a été désigné sur le site de fuite (extorsion) du groupe Orova le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:11.549Z",
+  "updatedAt": "2026-12-13T05:49:11.549Z"
+}

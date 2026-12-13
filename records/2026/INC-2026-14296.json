@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14296",
+  "state": "published",
+  "source": {
+    "key": "rl:interlock:directionsgroup",
+    "hash": "a83d66e29a3eef51e4cad6d502378ef05a1f40eb42082c61f4145eac8fbf74ef"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "interlock"
+  ],
+  "victim": {
+    "name": "Directions Group"
+  },
+  "actorNames": [
+    "Interlock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49954",
+      "name": "Directions Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01335",
+      "name": "Interlock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "interlock|Directions Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/interlock"
+  ],
+  "texts": {
+    "en": {
+      "title": "Directions Group ransomware attack (Interlock, 2026)",
+      "summary": "Directions Group was named on the Interlock data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Directions Group (Interlock, 2026)",
+      "summary": "Directions Group a été désigné sur le site de fuite (extorsion) du groupe Interlock le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:12.170Z",
+  "updatedAt": "2026-12-13T05:49:12.170Z"
+}

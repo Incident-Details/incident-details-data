@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-14258",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-msi",
+    "hash": "d75dc3c9e6b7c86f986ee0047d3d24a93cc5c2fc05cf602ff5cec4bd9bafd7a1"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "TW"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "MSI"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-01065",
+      "name": "MSI"
+    }
+  ],
+  "references": [
+    "https://wccftech.com/msi-hit-by-another-security-scare-as-customer-accounts-may-have-been-compromised-one-user-reports-unauthorized-login-from-russia/"
+  ],
+  "texts": {
+    "en": {
+      "title": "MSI: suspected unauthorised access to member services platform",
+      "summary": "Taiwanese hardware maker MSI (Micro-Star International) said in a statement on 7 December 2026 that it had detected suspected unauthorised access to its member services system, used for product registration, warranty and support, which may involve some member data; it closed the suspected access route and is investigating, according to Wccftech. MSI has not said what data or how many members may be affected. One user published an MSI alert about a login to their account from Russia on 6 December that they did not make; no link to MSI's 2023 ransomware attack has been reported."
+    },
+    "fr": {
+      "title": "MSI : accès non autorisé présumé à sa plateforme de services aux membres",
+      "summary": "Le fabricant taïwanais de matériel MSI (Micro-Star International) a indiqué dans un communiqué du 7 décembre 2026 avoir détecté un accès non autorisé présumé à son système de services aux membres, utilisé pour l'enregistrement des produits, la garantie et l'assistance, pouvant concerner certaines données de membres ; il a fermé la voie d'accès suspectée et mène une enquête, selon Wccftech. MSI n'a pas précisé quelles données ni combien de membres pourraient être touchés. Un utilisateur a publié une alerte de MSI signalant une connexion à son compte depuis la Russie le 6 décembre dont il n'était pas l'auteur ; aucun lien avec l'attaque par rançongiciel subie par MSI en 2023 n'a été rapporté."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:37.814Z",
+  "createdAt": "2026-12-13T05:48:37.814Z",
+  "updatedAt": "2026-12-13T05:48:37.814Z"
+}

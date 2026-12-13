@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14252",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-20-dedoles",
+    "hash": "606b1d89909a611c2445c53452d237ffaacbc0b5a33c578bdb248d2c9cbf1966"
+  },
+  "disclosedOn": "2026-11-20",
+  "confirmedOn": "2026-11-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "SK",
+    "CZ",
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Dedoles"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49909",
+      "name": "Dedoles"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49910",
+      "name": "ui42"
+    }
+  ],
+  "references": [
+    "https://www.startitup.sk/znamy-slovensky-eshop-unik-osobnych-udajov-zakaznici/",
+    "https://www.lupa.cz/aktuality/z-dalsi-zname-znacky-ceske-e-commerce-unikla-data-zakazniku-utok-zasahl-dedoles/",
+    "https://frenchbreaches.com/alertes/dedoles-cyberattaque-fuite-donnees-clients-ui42-mxiuf6crrlcygiopumi"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dedoles: customer orders from nearly five years stolen via former agency ui42",
+      "summary": "Dedoles, the Slovak online retailer of socks and clothing, told customers on 20 November 2026 that its former web agency ui42 informed it on 16 November that an intruder had copied data from the e-shop system Dedoles used until July 2026, covering purchases from September 2021 to June 2026: names, billing and delivery addresses, email addresses, phone numbers, invoice numbers, purchase details and payment method, and bank account numbers of some customers who received refunds; it says passwords and card data were not affected, its current shop was not hit, and it informed the Slovak data protection office. ui42's chief executive said the intrusion happened in ui42's internal infrastructure, using one employee's compromised login credentials, and reached data from several client projects; FrenchBreaches reports ui42 said the attacker then tried to extort it. A forum post on 25 November claimed 1.1 million customer records, a figure Dedoles has not confirmed."
+    },
+    "fr": {
+      "title": "Dedoles : près de cinq ans de commandes clients volées via son ancienne agence ui42",
+      "summary": "Dedoles, e-commerçant slovaque de chaussettes et de vêtements, a informé ses clients le 20 novembre 2026 que son ancienne agence web ui42 l'avait prévenu le 16 novembre qu'un intrus avait copié des données de la boutique en ligne utilisée jusqu'en juillet 2026, couvrant les achats de septembre 2021 à juin 2026 : noms, adresses de facturation et de livraison, adresses e-mail, numéros de téléphone, numéros de facture, détails des achats et mode de paiement, ainsi que les numéros de compte bancaire de clients ayant été remboursés ; selon l'entreprise, ni mots de passe ni données de carte ne sont concernés, sa boutique actuelle n'a pas été touchée et l'autorité slovaque de protection des données a été informée. Le dirigeant d'ui42 a déclaré que l'intrusion avait eu lieu dans l'infrastructure interne de l'agence, au moyen des identifiants compromis d'un salarié, et avait atteint des données de plusieurs projets clients ; selon FrenchBreaches, ui42 indique que l'attaquant a ensuite tenté de la faire chanter. Une publication sur un forum, le 25 novembre, revendique 1,1 million d'enregistrements clients, chiffre que Dedoles n'a pas confirmé."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:37.324Z",
+  "createdAt": "2026-12-13T05:48:37.324Z",
+  "updatedAt": "2026-12-13T05:48:37.324Z"
+}

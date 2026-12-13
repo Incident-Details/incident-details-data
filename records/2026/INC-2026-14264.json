@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-14264",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-clermont-auvergne-metropole",
+    "hash": "eec21c295d90169e54b2e8986255b34e6d954ac5b65f945461e03a69059eeeb5"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Clermont Auvergne Métropole"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49920",
+      "name": "Clermont Auvergne Métropole"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49921",
+      "name": "Mailjet"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/clermont-auvergne-metropole-cyberattaque-mailjet-fuite-donnees-mxhpajmqtsd6cjtdtt",
+    "https://bonjourlafuite.eu.org/#clermont-metropole-2026-12-10",
+    "https://bonjourlafuite.eu.org/img/clermont-metropole.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Clermont Auvergne Métropole: recycling-centre users' emails exposed via Mailjet",
+      "summary": "Clermont Auvergne Métropole told users of its recycling centres in a notice published on 10 December 2026 that a security incident caused by a malicious, unauthorised third party had affected Mailjet, the subcontractor that sends emails about their recycling-centre formalities, and that investigations so far show only their email addresses are concerned. It relays that Mailjet says it contained the incident, strengthened its security and notified the authorities. The number of people affected and the date of the intrusion are not given; FrenchBreaches notes similar recent incidents at other French waste authorities but says no common cause has been established."
+    },
+    "fr": {
+      "title": "Clermont Auvergne Métropole : les e-mails d'usagers des déchetteries exposés via Mailjet",
+      "summary": "Clermont Auvergne Métropole a informé les usagers de ses déchetteries, dans une notification publiée le 10 décembre 2026, qu'un incident de sécurité dû à un tiers malveillant non autorisé avait touché Mailjet, le sous-traitant chargé de leur envoyer les e-mails liés à leurs démarches en déchetterie, et que les investigations établissent à ce stade que seule leur adresse e-mail est concernée. Elle rapporte que Mailjet dit avoir contenu l'incident, renforcé sa sécurité et notifié les autorités. Le nombre de personnes touchées et la date de l'intrusion ne sont pas précisés ; FrenchBreaches relève des incidents similaires récents chez d'autres collectivités chargées des déchets, sans qu'une origine commune soit établie."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:38.313Z",
+  "createdAt": "2026-12-13T05:48:38.314Z",
+  "updatedAt": "2026-12-13T05:48:38.314Z"
+}

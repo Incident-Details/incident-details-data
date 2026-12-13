@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14250",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-10-kohnan-hospital",
+    "hash": "3d71d2f4b2d84b9289200d96f1553ee6793c443f70862f795b1301bb55f7f3ce"
+  },
+  "disclosedOn": "2026-11-10",
+  "confirmedOn": "2026-11-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 124
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Kohnan Hospital"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49907",
+      "name": "Kohnan Hospital"
+    }
+  ],
+  "references": [
+    "https://www.kohnan-sendai.or.jp/news/patient/jyouhou.html",
+    "https://www.security-next.com/193164"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kohnan Hospital: nursing enquiry form data leaked in website hack",
+      "summary": "Kohnan Hospital in Sendai said on 10 November 2026 that a third party had broken into its website and that personal data entered in the nursing department's enquiry form had leaked: about 124 people's names, dates of birth, gender, email and postal addresses, phone numbers, schools attended and enquiry text, submitted between December 2022 and October 2026. A burst of suspicious form messages on 30 October led its website contractor to find the intrusion, which was blocked the same day. The hospital reported to the Personal Information Protection Commission, the health ministry and the police, and says medical systems and care were not affected; the cause is still being investigated."
+    },
+    "fr": {
+      "title": "Hôpital Kohnan : fuite des données du formulaire du service infirmier",
+      "summary": "L'hôpital Kohnan de Sendai a annoncé le 10 novembre 2026 qu'un tiers s'était introduit dans son site web et que des données personnelles saisies dans le formulaire de contact du service infirmier avaient fuité : noms, dates de naissance, sexe, adresses e-mail et postales, téléphones, établissements scolaires et contenu des demandes d'environ 124 personnes, transmis entre décembre 2022 et octobre 2026. Une rafale de messages suspects reçus par le formulaire le 30 octobre a conduit le prestataire du site à découvrir l'intrusion, bloquée le jour même. L'hôpital a prévenu la Commission de protection des informations personnelles, le ministère de la Santé et la police, et indique que les systèmes médicaux et les soins n'ont pas été touchés ; la cause est encore à l'étude."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:37.111Z",
+  "createdAt": "2026-12-13T05:48:37.112Z",
+  "updatedAt": "2026-12-13T05:48:37.112Z"
+}

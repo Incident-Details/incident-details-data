@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14302",
+  "state": "published",
+  "source": {
+    "key": "rl:falcon:valmetoyj",
+    "hash": "a3b2dacd4a06bb90d4b34d8bdcb71b9c4c8de051e43b2995a36734c90ff417ee"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "falcon"
+  ],
+  "victim": {
+    "name": "Valmet Oyj"
+  },
+  "actorNames": [
+    "Falcon"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49960",
+      "name": "Valmet Oyj"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00262",
+      "name": "Falcon",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "falcon|Valmet Oyj"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/falcon"
+  ],
+  "texts": {
+    "en": {
+      "title": "Valmet Oyj ransomware attack (Falcon, 2026)",
+      "summary": "Valmet Oyj was named on the Falcon data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Valmet Oyj (Falcon, 2026)",
+      "summary": "Valmet Oyj a été désigné sur le site de fuite (extorsion) du groupe Falcon le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:12.584Z",
+  "updatedAt": "2026-12-13T05:49:12.584Z"
+}

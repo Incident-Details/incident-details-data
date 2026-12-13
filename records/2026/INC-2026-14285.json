@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14285",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:dentaurum",
+    "hash": "02df9e041ed21315111f9a5a01592fdf61b6fc79801ff8b881e22edb122d0aa4"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Dentaurum"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49943",
+      "name": "Dentaurum"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Dentaurum"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dentaurum ransomware attack (Qilin, 2026)",
+      "summary": "Dentaurum was named on the Qilin data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Dentaurum (Qilin, 2026)",
+      "summary": "Dentaurum a été désigné sur le site de fuite (extorsion) du groupe Qilin le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:11.410Z",
+  "updatedAt": "2026-12-13T05:49:11.410Z"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14255",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-27-zozo",
+    "hash": "d49a9d1981ace83938b3a9eff8a5f81ba04aba3e69be4c4d507ae246c4fd74eb"
+  },
+  "disclosedOn": "2026-11-27",
+  "confirmedOn": "2026-11-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "ZOZO"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-48274",
+      "name": "ZOZO"
+    }
+  ],
+  "references": [
+    "https://corp.zozo.com/information/20261127-029115/",
+    "https://corp.zozo.com/information/20261204-742162/",
+    "https://scan.netsecurity.ne.jp/article/2026/12/11/57018.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "ZOZO: development-system flaw opens path to customer and partner data",
+      "summary": "Japanese fashion retailer ZOZO said on 27 November 2026 that an intruder exploited a vulnerability in a ZOZOTOWN development system, took cloud credentials from an admin page there and reached part of its production environment and a WEAR by ZOZO test environment; its monitoring flagged the activity on 21 October. ZOZO confirmed one customer's contact details leaked and said data on up to about 5.94 million customers (order and points history, gender, postal code, shoe size, with names and contact details masked), gift-card images of up to about 456,000 customers and profiles of up to 2,020 WEAR members may have leaked. In a second report on 4 December it added that names, addresses and payment terms of 3,324 business partners leaked, with bank account details for 1,506 of them, and that data on up to about 38,000 employees and 28,000 partner portal users may have leaked; it is reporting to the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "ZOZO : une faille d'un système de développement ouvre l'accès aux données",
+      "summary": "Le distributeur de mode japonais ZOZO a annoncé le 27 novembre 2026 qu'un intrus avait exploité une vulnérabilité d'un système de développement de ZOZOTOWN, récupéré sur une page d'administration des identifiants cloud et atteint une partie de son environnement de production ainsi qu'un environnement de test de WEAR by ZOZO ; sa surveillance a détecté l'activité le 21 octobre. ZOZO a confirmé la fuite des coordonnées d'un client et indiqué que les données de jusqu'à environ 5,94 millions de clients (historique de commandes et de points, sexe, code postal, pointure, noms et coordonnées masqués), les images de cartes-cadeaux de jusqu'à environ 456 000 clients et les profils de jusqu'à 2 020 membres de WEAR ont pu fuir. Dans un second rapport du 4 décembre, il a ajouté que les noms, adresses et conditions de paiement de 3 324 partenaires commerciaux ont fuité, avec les coordonnées bancaires de 1 506 d'entre eux, et que les données de jusqu'à environ 38 000 salariés et 28 000 utilisateurs du portail partenaires ont pu fuir ; il fait une déclaration à la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:37.598Z",
+  "createdAt": "2026-12-13T05:48:37.599Z",
+  "updatedAt": "2026-12-13T05:48:37.599Z"
+}

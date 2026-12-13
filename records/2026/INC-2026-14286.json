@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14286",
+  "state": "published",
+  "source": {
+    "key": "rl:orova:purecultureddiamonds",
+    "hash": "cd1b2493ff3f9b861937d60a10000c7c3e0df0b0f8b0b74d42be9776ff4b231b"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "orova"
+  ],
+  "victim": {
+    "name": "Pure Cultured Diamonds LLP"
+  },
+  "actorNames": [
+    "Orova"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49944",
+      "name": "Pure Cultured Diamonds LLP"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01434",
+      "name": "Orova",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "orova|Pure Cultured Diamonds LLP"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/orova"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pure Cultured Diamonds LLP ransomware attack (Orova, 2026)",
+      "summary": "Pure Cultured Diamonds LLP was named on the Orova data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Pure Cultured Diamonds LLP (Orova, 2026)",
+      "summary": "Pure Cultured Diamonds LLP a été désigné sur le site de fuite (extorsion) du groupe Orova le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:11.480Z",
+  "updatedAt": "2026-12-13T05:49:11.480Z"
+}

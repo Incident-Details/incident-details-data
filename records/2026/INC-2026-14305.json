@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14305",
+  "state": "published",
+  "source": {
+    "key": "rl:scarlettgroup:marchofdimes",
+    "hash": "ac64d685a592233c2db47576f39164b4d4db3d232b633f4b670cf16f36e75a4c"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "scarlettgroup"
+  ],
+  "victim": {
+    "name": "March of Dimes"
+  },
+  "actorNames": [
+    "Scarlettgroup"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-06243",
+      "name": "March of Dimes"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01326",
+      "name": "Scarlettgroup",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "scarlettgroup|marchofdimes.org"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/scarlettgroup"
+  ],
+  "texts": {
+    "en": {
+      "title": "March of Dimes ransomware attack (Scarlettgroup, 2026)",
+      "summary": "March of Dimes was named on the Scarlettgroup data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre March of Dimes (Scarlettgroup, 2026)",
+      "summary": "March of Dimes a été désigné sur le site de fuite (extorsion) du groupe Scarlettgroup le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:12.786Z",
+  "updatedAt": "2026-12-13T05:49:12.786Z"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "INC-2026-14271",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-soongsil-university",
+    "hash": "82d3f71149beb888e7f6ad52521ea9e6f88f3819ae4ac9d3902cbf58de084e80"
+  },
+  "eventKey": "chain:id-2026-12-06-nhn-cloud",
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-05",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 31718
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Soongsil University"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49929",
+      "name": "Soongsil University"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49122",
+      "name": "NHN Cloud"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13654",
+      "source": "https://www.dailysecu.com/news/articleView.html?idxno=210161",
+      "createdAt": "2026-12-13T05:48:39.235Z"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210161"
+  ],
+  "texts": {
+    "en": {
+      "title": "Soongsil University: data of 31,718 people taken in NHN Cloud hack",
+      "summary": "Soongsil University in Seoul said in a notice and apology on 10 December 2026 that, in an attack on its cloud provider NHN Cloud, data was extracted from some of its servers on that infrastructure on 5 December; NHN Cloud told it on 6 December and it concluded on 7 December that personal data had leaked, Daily Secu reported. Its laboratory safety system leaked data of 14,175 students and staff (student number, name, gender, email, phone numbers, affiliation, status, admission date) and its MetaAdvisor system data of 25,511 students and graduates (Korean and English names, student number, date of birth, gender, admission year): 31,718 people in all. The university says NHN Cloud has blocked the attack, it reported to the Personal Information Protection Commission and will notify people by email and text, and it is checking a third system retired in February."
+    },
+    "fr": {
+      "title": "Université Soongsil : données de 31 718 personnes dérobées dans le piratage de NHN Cloud",
+      "summary": "L’université Soongsil, à Séoul, a annoncé dans un avis d’excuses du 10 décembre 2026 que, lors d’une attaque contre son fournisseur d’informatique en nuage NHN Cloud, des données avaient été extraites le 5 décembre de certains de ses serveurs hébergés sur cette infrastructure ; NHN Cloud l’a avertie le 6 décembre et elle a conclu le 7 décembre à une fuite de données personnelles, selon Daily Secu. Son système de sécurité des laboratoires a laissé fuir les données de 14 175 étudiants et employés (numéro d’étudiant, nom, sexe, e-mail, téléphones, rattachement, statut, date d’entrée) et son système MetaAdvisor celles de 25 511 étudiants et diplômés (noms en coréen et en anglais, numéro d’étudiant, date de naissance, sexe, année d’entrée) : 31 718 personnes au total. L’université indique que NHN Cloud a bloqué l’attaque, qu’elle a prévenu la Commission de protection des informations personnelles et préviendra les personnes par e-mail et SMS, et qu’elle vérifie un troisième système arrêté en février."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:39.229Z",
+  "createdAt": "2026-12-13T05:48:39.230Z",
+  "updatedAt": "2026-12-13T05:48:39.230Z"
+}

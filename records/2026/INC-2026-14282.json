@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14282",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:ocr",
+    "hash": "5c86c9b843e4c3610cdda9825479d9baf4f3a14aa061923f6f07efc163313c65"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "OCR"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49940",
+      "name": "OCR"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|OCR"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "OCR ransomware attack (Rhysida, 2026)",
+      "summary": "OCR was named on the Rhysida data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre OCR (Rhysida, 2026)",
+      "summary": "OCR a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:11.204Z",
+  "updatedAt": "2026-12-13T05:49:11.204Z"
+}

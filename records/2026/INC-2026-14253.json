@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14253",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-24-isb",
+    "hash": "5b5ab8636e0a8c55a892b8502a3a8e6dbcefa816fc35252fb431caab2d689f20"
+  },
+  "disclosedOn": "2026-11-24",
+  "confirmedOn": "2026-11-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "ISB"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49911",
+      "name": "ISB"
+    }
+  ],
+  "references": [
+    "https://www.isb.co.jp/newsroom/general-news/release20261124/",
+    "https://www.isb.co.jp/newsroom/general-news/release20261130/",
+    "https://www.isb.co.jp/newsroom/general-news/release20261207/",
+    "https://scan.netsecurity.ne.jp/article/2026/12/11/57019.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "ISB: ransomware halts FiT SDM device-management and signage services",
+      "summary": "Japanese IT company ISB said on 24 November 2026 that it had found traces of unauthorised access on servers running its FiT SDM mobile device management service and its FiT Signage digital-signage service, suspended both that morning and cut the servers off from outside networks. On 7 December it disclosed that the attack was ransomware that encrypted files on some of those servers and that data stored on them, possibly including personal information, may have leaked, reversing its earlier statement that no leak had been found. ISB has consulted the police, reported to the Personal Information Protection Commission, and says both services remain suspended with no restart date; how many customers are affected is not known."
+    },
+    "fr": {
+      "title": "ISB : un rançongiciel paralyse ses services FiT SDM et d'affichage",
+      "summary": "L'entreprise informatique japonaise ISB a annoncé le 24 novembre 2026 avoir trouvé des traces d'accès non autorisé sur les serveurs de son service de gestion de terminaux mobiles FiT SDM et de son service d'affichage numérique FiT Signage, qu'elle a suspendus le matin même en coupant les serveurs des réseaux externes. Le 7 décembre, elle a révélé qu'il s'agissait d'un rançongiciel ayant chiffré des fichiers sur certains de ces serveurs et que des données qui y étaient stockées, peut-être des informations personnelles, ont pu fuir, revenant sur sa déclaration antérieure selon laquelle aucune fuite n'avait été constatée. ISB a consulté la police, fait une déclaration à la Commission de protection des informations personnelles et indique que les deux services restent suspendus sans date de reprise ; le nombre de clients touchés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:37.394Z",
+  "createdAt": "2026-12-13T05:48:37.394Z",
+  "updatedAt": "2026-12-13T05:48:37.394Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14275",
+  "state": "published",
+  "source": {
+    "key": "rl:majinahanashi:greencirclegrowers",
+    "hash": "5932753781ddfbed847f014dc8b7462212b9f656d6d17f27a7fcc79d4a598ad9"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "agriculture"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "majinahanashi"
+  ],
+  "victim": {
+    "name": "Green Circle Growers"
+  },
+  "actorNames": [
+    "Majinahanashi"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49933",
+      "name": "Green Circle Growers"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01425",
+      "name": "Majinahanashi",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "majinahanashi|Green Circle Growers"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/majinahanashi"
+  ],
+  "texts": {
+    "en": {
+      "title": "Green Circle Growers ransomware attack (Majinahanashi, 2026)",
+      "summary": "Green Circle Growers was named on the Majinahanashi data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Green Circle Growers (Majinahanashi, 2026)",
+      "summary": "Green Circle Growers a été désigné sur le site de fuite (extorsion) du groupe Majinahanashi le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:10.718Z",
+  "updatedAt": "2026-12-13T05:49:10.718Z"
+}

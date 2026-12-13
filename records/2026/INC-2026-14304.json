@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14304",
+  "state": "published",
+  "source": {
+    "key": "rl:inception:arthrex",
+    "hash": "f0a92066ecb2059c9f506dee114cae39eb379ce463a0436556afcc0117156c63"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "inception"
+  ],
+  "victim": {
+    "name": "ARTHREX"
+  },
+  "actorNames": [
+    "Inception"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-31661",
+      "name": "ARTHREX"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01471",
+      "name": "Inception",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inception|Arthrex"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inception"
+  ],
+  "texts": {
+    "en": {
+      "title": "Arthrex ransomware attack (Inception, 2026)",
+      "summary": "Arthrex was named on the Inception data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Arthrex (Inception, 2026)",
+      "summary": "Arthrex a été désigné sur le site de fuite (extorsion) du groupe Inception le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:12.718Z",
+  "updatedAt": "2026-12-13T05:49:12.718Z"
+}

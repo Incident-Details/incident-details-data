@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14268",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-lotte-shopping",
+    "hash": "224032b4462b80b5d8135adcc6cb9422555a6c729f555f28ec1b395df99ca765"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-05",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 7140000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Lotte Shopping"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49926",
+      "name": "Lotte Shopping"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=147917",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210157",
+    "https://biz.heraldcorp.com/article/10965811"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lotte Shopping: Lotte ON hack leaks data of 7.14 million members",
+      "summary": "Lotte ON, the online marketplace of Lotte Shopping, said in a notice and apology on 10 December 2026 that an outside attacker had logged in illegitimately through abnormal system calls at about 10 a.m. on 5 December, which it found on 7 December, and that data of about 7.14 million individual members leaked: for about 3.36 million only their identity-verification linking code (CI), for about 3.78 million other details too. Because it cannot tell which items leaked for each member, it lists all possible ones: member number, ID, name, mobile number, email, date of birth, gender, refund bank account, delivery addresses and contacts, building entrance codes and order history; Boannews adds nickname, customs clearance code and Lotte Members (L.Point) customer numbers. Lotte ON blocked the attacking IPs, reported to KISA and the Personal Information Protection Commission, asked police to investigate and is notifying members; the head of Lotte e-Commerce apologised."
+    },
+    "fr": {
+      "title": "Lotte Shopping : le piratage de Lotte ON touche 7,14 millions de membres",
+      "summary": "Lotte ON, la place de marché en ligne de Lotte Shopping, a annoncé dans un avis d’excuses du 10 décembre 2026 qu’un attaquant extérieur s’était connecté de façon illégitime par des appels système anormaux vers 10 h le 5 décembre, ce qu’elle a découvert le 7 décembre, et que les données d’environ 7,14 millions de membres particuliers avaient fuité : pour environ 3,36 millions seulement leur code de liaison d’identité (CI), pour environ 3,78 millions d’autres données aussi. Ne pouvant déterminer quelles données ont fuité pour chaque membre, elle cite toutes celles possibles : numéro de membre, identifiant, nom, mobile, e-mail, date de naissance, sexe, compte bancaire de remboursement, adresses et contacts de livraison, codes d’entrée d’immeuble et historique des commandes ; Boannews ajoute le pseudonyme, le code de dédouanement personnel et les numéros client Lotte Members (L.Point). Lotte ON a bloqué les IP de l’attaquant, prévenu le KISA et la Commission de protection des informations personnelles, saisi la police et prévient les membres ; le dirigeant de Lotte e-Commerce s’est excusé."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:38.820Z",
+  "createdAt": "2026-12-13T05:48:38.821Z",
+  "updatedAt": "2026-12-13T05:48:38.821Z"
+}

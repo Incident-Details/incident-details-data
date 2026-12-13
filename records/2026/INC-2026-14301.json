@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14301",
+  "state": "published",
+  "source": {
+    "key": "rl:anubis:460realty",
+    "hash": "6bc773e284a3a6413780580e9b2e4f54b80ed69b155923c6c3a778fc70b00c9a"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "anubis"
+  ],
+  "victim": {
+    "name": "460 Realty"
+  },
+  "actorNames": [
+    "Anubis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49959",
+      "name": "460 Realty"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00228",
+      "name": "Anubis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "anubis|460 Realty"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/anubis"
+  ],
+  "texts": {
+    "en": {
+      "title": "460 Realty ransomware attack (Anubis, 2026)",
+      "summary": "460 Realty was named on the Anubis data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre 460 Realty (Anubis, 2026)",
+      "summary": "460 Realty a été désigné sur le site de fuite (extorsion) du groupe Anubis le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:12.513Z",
+  "updatedAt": "2026-12-13T05:49:12.513Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14259",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-gites-de-france-haute-savoie",
+    "hash": "9c5c60e12fe2764c180cd97dde0d45788106a5e26e68911ce1c8ebb35902062d"
+  },
+  "disclosedOn": "2026-12-08",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Gîtes de France Haute-Savoie"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49915",
+      "name": "Gîtes de France Haute-Savoie"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#gites-de-france-haute-savoie-2026-12-08",
+    "https://bonjourlafuite.eu.org/img/gites-de-france-74.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Gîtes de France Haute-Savoie: booking data viewed on a provider's platform",
+      "summary": "Gîtes de France Haute-Savoie, the network's booking service in Haute-Savoie, told customers in an email listed by Bonjour la fuite on 8 December 2026 that unauthorised access to booking data had been found on a platform used by one of its technical providers, detected on the evening of 8 December. It says the access may have exposed the names, addresses and emails of customers and the people staying with them, and stay dates, details and amounts, but no bank details, and that the CNIL is being notified. It warns of fraud attempts on WhatsApp, which it says appears to be the fraudsters' method, and says it never asks for booking confirmation or bank details by instant messaging; the provider and the number of customers are not named. Gîtes de France Savoie reported a similar incident the same evening."
+    },
+    "fr": {
+      "title": "Gîtes de France Haute-Savoie : des données de réservation consultées chez un prestataire",
+      "summary": "Gîtes de France Haute-Savoie, service de réservation du réseau en Haute-Savoie, a informé ses clients par un courriel recensé par Bonjour la fuite le 8 décembre 2026 qu'un accès non autorisé à des données de réservation avait été identifié sur une plateforme utilisée par l'un de ses prestataires techniques, détecté dans la soirée du 8 décembre. Selon elle, cet accès a pu exposer les noms, adresses et e-mails des clients et des personnes séjournant avec eux, ainsi que les dates, détails et montants des séjours, mais aucune donnée bancaire, et la CNIL est en cours de notification. Elle met en garde contre des tentatives de fraude sur WhatsApp, qui semblent être le mode opératoire des fraudeurs, et rappelle qu'elle ne demande jamais de confirmation de réservation ni de coordonnées bancaires par messagerie instantanée ; ni le prestataire ni le nombre de clients ne sont précisés. Gîtes de France Savoie a signalé un incident semblable le même soir."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:37.882Z",
+  "createdAt": "2026-12-13T05:48:37.883Z",
+  "updatedAt": "2026-12-13T05:48:37.883Z"
+}

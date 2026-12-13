@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-14261",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-iparts",
+    "hash": "f9096e2f2957d9f5b3ad918d627ec2d01172bebe10dd15b3dc274f83881b0788"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-12-01",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "credential-abuse",
+    "causes": [
+      "ICE-104"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "iParts"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49917",
+      "name": "iParts"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/ucando",
+      "name": "Ucando"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/dane-sklepu-motoryzacyjnego-zagrozone-iparts-informuje-o-cyberataku"
+  ],
+  "texts": {
+    "en": {
+      "title": "iParts: archived customer data accessed through API with exposed credentials",
+      "summary": "The Polish online car-parts shop iParts.pl told customers in a notice made public on 9 December 2026 that on 2 December it found that an unauthorised person had, on 1 December, accessed the API of iparts.pl and of its Ucando mobile app, using access credentials that were improperly secured in code. It says the access concerned an archived database from before 2019 holding names, addresses, email addresses, phone numbers, company names and tax (NIP) numbers, but no logins, passwords or payment data. The number of people affected and whether the data was copied have not been disclosed, CyberDefence24 reported on 10 December."
+    },
+    "fr": {
+      "title": "iParts : des données clients archivées consultées via une API aux identifiants exposés",
+      "summary": "La boutique polonaise de pièces automobiles en ligne iParts.pl a informé ses clients, dans une notification rendue publique le 9 décembre 2026, avoir découvert le 2 décembre qu'une personne non autorisée avait accédé le 1er décembre à l'API d'iparts.pl et de son application mobile Ucando, au moyen d'identifiants d'accès mal protégés dans le code. Selon elle, l'accès concernait une base de données archivée antérieure à 2019 contenant noms, adresses, adresses e-mail, numéros de téléphone, noms d'entreprise et numéros fiscaux (NIP), mais ni identifiants de connexion, ni mots de passe, ni données de paiement. Le nombre de personnes concernées et une éventuelle copie des données n'ont pas été précisés, a rapporté CyberDefence24 le 10 décembre."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:38.037Z",
+  "createdAt": "2026-12-13T05:48:38.037Z",
+  "updatedAt": "2026-12-13T05:48:38.037Z"
+}

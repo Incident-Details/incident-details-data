@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14274",
+  "state": "published",
+  "source": {
+    "key": "rl:majinahanashi:rwdienstleistungsgroup",
+    "hash": "f5b486d0d22be71a56dd1ee6c78580ddc7ca8f5c895d0dbde7dd9a3661aa75a7"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "majinahanashi"
+  ],
+  "victim": {
+    "name": "RW Dienstleistungs Group"
+  },
+  "actorNames": [
+    "Majinahanashi"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49932",
+      "name": "RW Dienstleistungs Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01425",
+      "name": "Majinahanashi",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "majinahanashi|RW Dienstleistungs Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/majinahanashi"
+  ],
+  "texts": {
+    "en": {
+      "title": "RW Dienstleistungs Group ransomware attack (Majinahanashi, 2026)",
+      "summary": "RW Dienstleistungs Group was named on the Majinahanashi data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre RW Dienstleistungs Group (Majinahanashi, 2026)",
+      "summary": "RW Dienstleistungs Group a été désigné sur le site de fuite (extorsion) du groupe Majinahanashi le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:10.648Z",
+  "updatedAt": "2026-12-13T05:49:10.648Z"
+}

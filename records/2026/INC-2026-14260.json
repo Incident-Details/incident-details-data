@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14260",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-montbell",
+    "hash": "2ff4ca827c1c897664e787c2ac92aafe75f8cbcd424a9045ed97551f2ac6d86b"
+  },
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 4390000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Montbell"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49916",
+      "name": "Montbell"
+    }
+  ],
+  "references": [
+    "https://news.web.nhk/newsweb/na/nd-20261208de88677",
+    "https://watch.impress.co.jp/docs/news/2163319.html",
+    "https://www.security-next.com/194002"
+  ],
+  "texts": {
+    "en": {
+      "title": "Montbell: website breach exposes about 4.39 million customer records",
+      "summary": "Japanese outdoor-gear maker Montbell said on 8 December 2026 that its montbell.jp website had been accessed without authorisation and that a third party had obtained customer personal data, about 4.39 million records counting duplicates, according to NHK and Impress Watch. The data covers Montbell Club members since October 2015 and people who applied on the site, including hometown-tax donors: names, addresses, phone numbers, gender, dates of birth, email addresses, customer numbers, login IDs, encrypted passwords and point balances, plus for some customers the first two and last three or four digits of a card number and its expiry date. Montbell, which learned of the intrusion on 7 December, suspended the site's services, reported to the Personal Information Protection Commission and is still investigating the entry route and the number of people affected."
+    },
+    "fr": {
+      "title": "Montbell : environ 4,39 millions de fiches clients dérobées sur son site",
+      "summary": "Le fabricant japonais d'équipement de plein air Montbell a annoncé le 8 décembre 2026 que son site montbell.jp avait fait l'objet d'un accès non autorisé et qu'un tiers avait obtenu des données personnelles de clients, soit environ 4,39 millions de fiches en comptant les doublons, selon NHK et Impress Watch. Les données concernent les membres du Montbell Club depuis octobre 2015 et les personnes ayant fait une demande sur le site, dont des dons au titre de la taxe natale : noms, adresses, téléphones, sexe, dates de naissance, adresses e-mail, numéros client, identifiants, mots de passe chiffrés et soldes de points, ainsi que, pour certains clients, les deux premiers et les trois ou quatre derniers chiffres d'un numéro de carte et sa date d'expiration. Montbell, qui a pris connaissance de l'intrusion le 7 décembre, a suspendu les services du site, fait une déclaration à la Commission de protection des informations personnelles et enquête encore sur la voie d'entrée et le nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:37.955Z",
+  "createdAt": "2026-12-13T05:48:37.956Z",
+  "updatedAt": "2026-12-13T05:48:37.956Z"
+}

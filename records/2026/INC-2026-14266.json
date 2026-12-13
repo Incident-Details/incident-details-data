@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-14266",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-gites-de-france-savoie",
+    "hash": "4a25f095e7d800980a8dfc23e7ecc66fd57ad623f214192fbcecb57870bd8c37"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Gîtes de France Savoie"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49923",
+      "name": "Gîtes de France Savoie"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/gites-de-france-savoie-cyberattaque-fuite-donnees-elloha-mxhtqctdxqkb6udpgpa",
+    "https://www.ici.fr/auvergne-rhone-alpes/savoie-73/gites-de-france-de-savoie-apres-une-cyberattaque-700-clients-cibles-par-une-arnaque-a-la-reservation-1672654",
+    "https://fuitesinfos.fr/article/2026-12-10-gites-de-france-savoie"
+  ],
+  "texts": {
+    "en": {
+      "title": "Gîtes de France Savoie: booking data stolen and used in WhatsApp scam",
+      "summary": "Gîtes de France Savoie, the association running the holiday-rental network's booking service in Savoie, told customers on 10 December 2026 that a security incident had hit one of the IT tools it uses to manage bookings late on 8 December, exposing travellers' names, contact details, and stay dates and places, but no bank details; it says it contained the incident and informed the CNIL. Fraudulent WhatsApp messages using real stay details, under the name \"Surf4Life Support\", have asked travellers to confirm their booking with bank details. Its director told ICI that about 700 of the 4,000 customers booked for the winter holidays received such messages; the tool or provider involved has not been named. The Haute-Savoie booking service reported a similar incident the same evening."
+    },
+    "fr": {
+      "title": "Gîtes de France Savoie : des données de réservation volées et exploitées pour une arnaque",
+      "summary": "Gîtes de France Savoie, association qui gère le service de réservation du réseau en Savoie, a informé ses clients le 10 décembre 2026 qu'un incident de sécurité avait touché, le 8 décembre en fin de journée, l'un des outils informatiques qu'elle utilise pour gérer les réservations, exposant les noms, coordonnées, dates et lieux de séjour des voyageurs, mais aucune donnée bancaire ; elle dit avoir contenu l'incident et informé la CNIL. Des messages WhatsApp frauduleux reprenant de vraies informations de séjour, sous le nom « Surf4Life Support », invitent les voyageurs à confirmer leur réservation en donnant leurs coordonnées bancaires. Sa directrice a indiqué à ICI qu'environ 700 des 4 000 clients ayant réservé pour les vacances d'hiver ont reçu ces messages ; l'outil ou le prestataire en cause n'a pas été nommé. Le service de réservation de Haute-Savoie a signalé un incident semblable le même soir."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:38.462Z",
+  "createdAt": "2026-12-13T05:48:38.462Z",
+  "updatedAt": "2026-12-13T05:48:38.462Z"
+}

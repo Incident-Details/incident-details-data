@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14273",
+  "state": "published",
+  "source": {
+    "key": "rl:black-x:waterfund",
+    "hash": "3df9fb1d243fbf6b584d9222d32d25789bada9b239b0234d7732e8e65932bf59"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "blackx"
+  ],
+  "victim": {
+    "name": "WaterFund"
+  },
+  "actorNames": [
+    "Black X"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49931",
+      "name": "WaterFund"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01422",
+      "name": "Black X",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "black x|WaterFund"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/black%20x"
+  ],
+  "texts": {
+    "en": {
+      "title": "WaterFund ransomware attack (Black X, 2026)",
+      "summary": "WaterFund was named on the Black X data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre WaterFund (Black X, 2026)",
+      "summary": "WaterFund a été désigné sur le site de fuite (extorsion) du groupe Black X le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-13T05:49:10.558Z",
+  "updatedAt": "2026-12-13T05:49:10.558Z"
+}

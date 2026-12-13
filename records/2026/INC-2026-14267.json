@@ -1,0 +1,76 @@
+{
+  "id": "INC-2026-14267",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-incross",
+    "hash": "8bed033c308e592e8d71f798b3fe8e1f67f1aebeb4a81c53d216865bc7e18b98"
+  },
+  "eventKey": "chain:id-2026-12-06-nhn-cloud",
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-04",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Incross"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49924",
+      "name": "Incross"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49122",
+      "name": "NHN Cloud"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-20696",
+      "name": "SK Telecom"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13654",
+      "source": "https://www.dailysecu.com/news/articleView.html?idxno=210163",
+      "createdAt": "2026-12-13T05:48:38.676Z"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210163",
+    "https://zdnet.co.kr/view/?no=20261210094116"
+  ],
+  "texts": {
+    "en": {
+      "title": "Incross: SK Telecom T deal customers' data taken in NHN Cloud hack",
+      "summary": "Incross, the SK Networks digital advertising subsidiary that runs SK Telecom's T deal shopping service under contract, said in a notice on its website on 10 December 2026 that some customer data it processed for SK Telecom had leaked; after NHN Cloud informed it of the intrusion at the cloud provider on 7 December, it found that unauthorised commands had run on its operating server on 4 and 5 December and that data had been taken out, Daily Secu and ZDNet Korea reported. The data are internal customer identifiers and point records (point numbers, earning and use, event names, dates); Incross says the identifiers alone do not reveal names or phone numbers and that names, addresses and payment data were not involved. It reported to KISA on 7 December and to the Personal Information Protection Commission on 9 December and has not given the number of people affected."
+    },
+    "fr": {
+      "title": "Incross : données de clients T deal de SK Telecom dérobées via NHN Cloud",
+      "summary": "Incross, filiale de publicité numérique de SK Networks qui exploite par contrat le service d’achat T deal de SK Telecom, a annoncé dans un avis publié sur son site le 10 décembre 2026 qu’une partie des données clients qu’elle traitait pour SK Telecom avait fuité ; après avoir été informée le 7 décembre par NHN Cloud de l’intrusion chez ce fournisseur d’informatique en nuage, elle a constaté que des commandes non autorisées avaient été exécutées sur son serveur d’exploitation les 4 et 5 décembre et que des données avaient été exfiltrées, selon Daily Secu et ZDNet Korea. Il s’agit d’identifiants internes de clients et de relevés de points (numéros de points, cumul et utilisation, noms d’opérations, dates) ; selon Incross, ces identifiants ne permettent pas à eux seuls de connaître noms ou numéros de téléphone, et ni noms, ni adresses, ni données de paiement ne sont concernés. Elle a prévenu le KISA le 7 décembre et la Commission de protection des informations personnelles le 9 décembre, sans préciser le nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:38.669Z",
+  "createdAt": "2026-12-13T05:48:38.669Z",
+  "updatedAt": "2026-12-13T05:48:38.669Z"
+}

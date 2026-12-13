@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14257",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-stair-crusher-club",
+    "hash": "740faa46ecfe4936c287ede8962e31c45e119a9496f6c61b9ebd0f05848dfd0e"
+  },
+  "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-11-24",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Stair Crusher Club"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49914",
+      "name": "Stair Crusher Club"
+    }
+  ],
+  "references": [
+    "https://staircrusher.club/privacy-notice",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210114"
+  ],
+  "texts": {
+    "en": {
+      "title": "Stair Crusher Club: accessibility app's database breached, member data leaked",
+      "summary": "Stair Crusher Club, a South Korean service whose app maps the accessibility of shops, cafés and other places for wheelchair users and others with reduced mobility, said in a notice on its website dated 4 December 2026 that an outsider had accessed its app's database without authorisation between 24 and 28 November. It says some members' personal data was actually leaked and that a leak of other members' data cannot be ruled out, and it offers members an email lookup to learn which of their details are concerned. Neither the notice nor Daily Secu, which reported it on 9 December, gives the number of members affected or the data items involved."
+    },
+    "fr": {
+      "title": "Stair Crusher Club : base de l’appli d’accessibilité piratée, données de membres volées",
+      "summary": "Stair Crusher Club, service sud-coréen dont l’application recense l’accessibilité des commerces, cafés et autres lieux pour les personnes en fauteuil roulant et à mobilité réduite, a indiqué dans un avis publié sur son site le 4 décembre 2026 qu’un tiers avait accédé sans autorisation à la base de données de son application entre le 24 et le 28 novembre. Selon lui, des données personnelles de certains membres ont effectivement fuité et une fuite concernant d’autres membres ne peut être exclue ; il propose aux membres une recherche par adresse e-mail pour savoir quelles informations les concernent. Ni l’avis ni Daily Secu, qui l’a relayé le 9 décembre, ne précisent le nombre de membres touchés ni les données en cause."
+    }
+  },
+  "publishedAt": "2026-12-13T05:48:37.748Z",
+  "createdAt": "2026-12-13T05:48:37.749Z",
+  "updatedAt": "2026-12-13T05:48:37.749Z"
+}
