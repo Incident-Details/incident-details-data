@@ -58,6 +58,43 @@
       "id": "CVE-2025-61882"
     }
   ],
+  "iocs": [
+    {
+      "type": "ipv4",
+      "value": "185.181.60.11",
+      "note": "IP Oracle listed for potential exploit GET and POST activity",
+      "source": "https://www.oracle.com/security-alerts/alert-cve-2025-61882.html",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "200.107.207.26",
+      "note": "IP Oracle listed for potential exploit GET and POST activity",
+      "source": "https://www.oracle.com/security-alerts/alert-cve-2025-61882.html",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "6fd538e4a8e3493dda6f9fcdc96e814bdd14f3e2ef8aa46f0143bff34b882c1b",
+      "note": "Exploit server.py hash listed by Oracle",
+      "source": "https://www.oracle.com/security-alerts/alert-cve-2025-61882.html",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "76b6d36e04e367a2334c445b51e1ecce97e4c614e88dfb4f72b104ca0f31235d",
+      "note": "Exploit archive hash listed by Oracle",
+      "source": "https://www.oracle.com/security-alerts/alert-cve-2025-61882.html",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "aa0d3859d6633b62bccfb69017d33a8979a3be1f3f0a5a4bf6960d6c73d41121",
+      "note": "Exploit script exp.py hash listed by Oracle",
+      "source": "https://www.oracle.com/security-alerts/alert-cve-2025-61882.html",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "clop-oracle-e-business-suite-2026-08-13"
   },

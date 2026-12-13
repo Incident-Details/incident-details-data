@@ -68,6 +68,43 @@
       "name": "Lazarus cryptocurrency-theft programme"
     }
   ],
+  "iocs": [
+    {
+      "type": "crypto-address",
+      "value": "0x5227f603c1ee34ce3c06efe6477003bdfccb2f8c",
+      "note": "Subject Address A, received stolen USDC per DOJ forfeiture complaint",
+      "source": "https://www.justice.gov/usao-dc/media/1473936/dl",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "0x80358c5b8f9b2cc27147a1e0f2a6c9a30eb2c397",
+      "note": "Received stolen AVAX from Subject Address A",
+      "source": "https://www.justice.gov/usao-dc/media/1473936/dl",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "0xA97bF7836F8A08F9Ed91D41453D371493FAE8d10",
+      "note": "Subject Address B, received stolen USDC per DOJ complaint",
+      "source": "https://www.justice.gov/usao-dc/media/1473936/dl",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "0xB3ddeC0cCC5C3ba733FCdf5a15f98c95Ec5a5FdB",
+      "note": "Subject Address C, used to swap stolen USDe",
+      "source": "https://www.justice.gov/usao-dc/media/1473936/dl",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "0xc39e690bea48448cc47e7acddfe30e6453e09824",
+      "note": "Subject Address D, received laundered stolen funds",
+      "source": "https://www.justice.gov/usao-dc/media/1473936/dl",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "binance-2026-10-29"
   },

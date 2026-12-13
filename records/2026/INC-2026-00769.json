@@ -45,6 +45,29 @@
       "name": "ConnectWise"
     }
   ],
+  "iocs": [
+    {
+      "type": "ipv4",
+      "value": "144.172.64.128",
+      "note": "IP used with compromised Cloud Backup app credential",
+      "source": "https://connectwise.com/company/trust/advisories",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "144.172.64.60",
+      "note": "Additional IP indicator for the Cloud Backup incident",
+      "source": "https://connectwise.com/company/trust/advisories",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "144.172.64.99",
+      "note": "Additional IP indicator for the Cloud Backup incident",
+      "source": "https://connectwise.com/company/trust/advisories",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "connectwise-cloud-backup-2026-10-17"
   },

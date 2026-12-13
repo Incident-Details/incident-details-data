@@ -90,6 +90,50 @@
       "id": "CVE-2021-30118"
     }
   ],
+  "iocs": [
+    {
+      "type": "ipv4",
+      "value": "161.35.239.148",
+      "note": "IP Kaseya saw accessing VSA servers to run the attack",
+      "source": "https://helpdesk.kaseya.com/hc/en-gb/articles/4403584098961",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "162.253.124.162",
+      "note": "IP Kaseya saw accessing VSA servers to run the attack",
+      "source": "https://helpdesk.kaseya.com/hc/en-gb/articles/4403584098961",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "35.226.94.113",
+      "note": "IP Kaseya saw accessing VSA servers to run the attack",
+      "source": "https://helpdesk.kaseya.com/hc/en-gb/articles/4403584098961",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "561cffbaba71a6e8cc1cdceda990ead4",
+      "note": "agent.exe decoded from agent.crt, per Kaseya",
+      "source": "https://helpdesk.kaseya.com/hc/en-gb/articles/4403584098961",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "939aae3cc456de8964cb182c75a5f8cc",
+      "note": "agent.crt encoded malicious content, per Kaseya",
+      "source": "https://helpdesk.kaseya.com/hc/en-gb/articles/4403584098961",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "a47cf00aedf769d60d58bfe00c0b5421",
+      "note": "mpsvc.dll ransomware payload, per Kaseya",
+      "source": "https://helpdesk.kaseya.com/hc/en-gb/articles/4403584098961",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "kaseya-vsa-2021"
   },

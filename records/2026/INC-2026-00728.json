@@ -59,6 +59,36 @@
       "name": "Lazarus cryptocurrency-theft programme"
     }
   ],
+  "iocs": [
+    {
+      "type": "crypto-address",
+      "value": "0x770b10b273fc44fe9197d6bf20f145c2e98463ee",
+      "note": "EVM receiving address Bitget named as attacker-controlled",
+      "source": "https://www.bitget.com/support/articles/12560603896108",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "TBWNguTTgezw9dVorX441C6nDrZpRxYwKD",
+      "note": "TRON receiving address Bitget named as attacker-controlled",
+      "source": "https://www.bitget.com/support/articles/12560603896108",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "rwNhefsz1UQEusxhCvHip3RANinWi4CTck",
+      "note": "XRP receiving address Bitget named as attacker-controlled",
+      "source": "https://www.bitget.com/support/articles/12560603896108",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "t1WgMdtND8NF7NDUuYmq8MpMj1NTCXkMDVG",
+      "note": "Zcash receiving address Bitget named as attacker-controlled",
+      "source": "https://www.bitget.com/support/articles/12560603896108",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "bitget-2026-09-25"
   },

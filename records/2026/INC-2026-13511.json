@@ -30,6 +30,78 @@
       "name": "Optimizely"
     }
   ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "1688360.cc",
+      "note": "Main attacker server hosting injected script and receiving data",
+      "source": "https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "domain",
+      "value": "5vobauua3ojpklx.icu",
+      "note": "Served second-stage script to iPhones and iPads",
+      "source": "https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "domain",
+      "value": "eil786npto9u5bq.icu",
+      "note": "Host Optimizely listed as indicator",
+      "source": "https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "domain",
+      "value": "fldubai.com",
+      "note": "Email domain of rogue users or invitations",
+      "source": "https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "domain",
+      "value": "webshell.lol",
+      "note": "Domain used in the attacker's early test phase",
+      "source": "https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "103.107.197.171",
+      "note": "Host IP Optimizely listed as indicator",
+      "source": "https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "136.113.106.136",
+      "note": "Host IP Optimizely listed as indicator",
+      "source": "https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "34.8.47.29",
+      "note": "Host IP Optimizely listed as indicator",
+      "source": "https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "34.87.36.58",
+      "note": "Host IP Optimizely listed as indicator",
+      "source": "https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "34.96.213.201",
+      "note": "Host IP Optimizely listed as indicator",
+      "source": "https://www.optimizely.com/field-notes/articles/web-experimentation-security-incident-update",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "references": [
     "https://www.csoonline.com/article/4249925/optimizely-confirms-massive-cyberattack-on-customer-websites-injected-stealer-malware.html"
   ],

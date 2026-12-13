@@ -61,6 +61,29 @@
       "id": "CVE-2021-27065"
     }
   ],
+  "iocs": [
+    {
+      "type": "sha1",
+      "value": "0aa3cda37ab80bbe30fa73a803c984b334d73894",
+      "note": "Batch script test.bat CMF found in the intrusion",
+      "source": "https://www.cmfchile.cl/portal/prensa/625/w4-article-47219.html",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha1",
+      "value": "0b15c14d0f7c3986744e83c208429a78769587b5",
+      "note": "Web shell error_page.aspx CMF found on its Exchange server",
+      "source": "https://www.cmfchile.cl/portal/prensa/625/w4-article-47219.html",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha1",
+      "value": "bcb42014b8dd9d9068f23c573887bf1d5c2fc00e",
+      "note": "Web shell supp0rt.aspx CMF found on its Exchange server",
+      "source": "https://www.cmfchile.cl/portal/prensa/625/w4-article-47219.html",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "references": [
     "http://www.cmfchile.cl/portal/principal/623/w4-article-47227.html",
     "https://www.bleepingcomputer.com/news/security/chiles-bank-regulator-shares-iocs-after-microsoft-exchange-hack/"

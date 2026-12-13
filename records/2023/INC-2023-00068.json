@@ -63,6 +63,127 @@
       "id": "CVE-2023-4966"
     }
   ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "adobe-us-updatefiles.digital",
+      "note": "Domain used to download obfuscated toolsets",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "104.21.1.180",
+      "note": "IP of the tool-download domain",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "141.98.9.137",
+      "note": "Remote IP exploiting Citrix Bleed",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "168.100.9.137",
+      "note": "SSH port-forwarding infrastructure",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "172.67.129.176",
+      "note": "IP of the tool-download domain",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "193.201.9.224",
+      "note": "Russian-geolocated IP reached by FTP from compromised system",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "206.188.197.22",
+      "note": "PowerShell reverse shell destination",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.129.137.233",
+      "note": "IP contacted by compromised device during intrusion",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "62.233.50.25",
+      "note": "Russian-geolocated IP contacted from compromised system",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "81.19.135.219",
+      "note": "Russian-geolocated IP serving HTA files via mshta",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "81.19.135.220",
+      "note": "Russian-geolocated IP seen outbound in logs",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "81.19.135.226",
+      "note": "Russian-geolocated IP seen outbound in logs",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "498ba0afa5d3b390f852af66bd6e763945bf9b6bff2087015ed8612a18372155",
+      "note": "Network scanner hash listed in the advisory",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "9b6b722ba4a691a2fe21747cd5b8a2d18811a173413d4934949047e04e40b30a",
+      "note": "Splashtop utility hash listed in the advisory",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "cc21c77e1ee7e916c9c48194fad083b2d4b2023df703e544ffb2d6a0bfc90a63",
+      "note": "Mag.dll persistence component hash",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "ed5d694d561c97b4d70efe934936286fe562addf7d6836f795b336d9791a5c44",
+      "note": "123.ps1 script hash",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "url",
+      "value": "http://81.19.135.219/F8PtZ87fE8dJWqe.hta",
+      "note": "HTA download URL listed in the advisory",
+      "source": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-325a",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "boeing-lockbit-2023"
   },

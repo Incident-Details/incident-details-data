@@ -42,6 +42,57 @@
       "name": "DigiCert, Inc."
     }
   ],
+  "iocs": [
+    {
+      "type": "ipv4",
+      "value": "154.12.185.30",
+      "note": "IP DigiCert says the attacker used to install certificates",
+      "source": "https://bugzilla.mozilla.org/show_bug.cgi?id=2033170",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "154.12.185.32",
+      "note": "IP DigiCert says the attacker used to install certificates",
+      "source": "https://bugzilla.mozilla.org/show_bug.cgi?id=2033170",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "203.160.68.2",
+      "note": "IP DigiCert says the attacker used to install certificates",
+      "source": "https://bugzilla.mozilla.org/show_bug.cgi?id=2033170",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.144.227.12",
+      "note": "IP DigiCert says the attacker used to install certificates",
+      "source": "https://bugzilla.mozilla.org/show_bug.cgi?id=2033170",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.144.227.29",
+      "note": "IP DigiCert says the attacker used to install certificates",
+      "source": "https://bugzilla.mozilla.org/show_bug.cgi?id=2033170",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "62.197.153.45",
+      "note": "IP DigiCert says the attacker used to install certificates",
+      "source": "https://bugzilla.mozilla.org/show_bug.cgi?id=2033170",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "82.23.186.8",
+      "note": "IP DigiCert says the attacker used to install certificates",
+      "source": "https://bugzilla.mozilla.org/show_bug.cgi?id=2033170",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "digicert-2026-04-18"
   },

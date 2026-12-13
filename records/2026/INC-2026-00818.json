@@ -62,6 +62,92 @@
       "createdAt": "2026-11-28T09:47:20.632Z"
     }
   ],
+  "iocs": [
+    {
+      "type": "ipv4",
+      "value": "134.209.82.225",
+      "note": "Attacker server for reverse SSH tunnel and beacon",
+      "source": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "34e491161e056c9b899a79b602ac73b9",
+      "note": "Malicious VSIX 2.1.313 for darwin-arm64",
+      "source": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "7838a3be2ca0ff08c1bdb160ef516d39",
+      "note": "Malicious VSIX 2.1.313 for win32-x64",
+      "source": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "bd3b71ddf3d0cc3af76249afd2c0eda1",
+      "note": "Malicious VSIX 2.1.312 for win32-x64",
+      "source": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "e0d64d53e802a0217ba6f0e656ed2f20",
+      "note": "Malicious VSIX 2.1.312 for darwin-arm64",
+      "source": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "f49bcd657ef1e626e85ce858958c1769",
+      "note": "Modified extension.js payload",
+      "source": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "3de1722901165769893bef57c72594e9a54459faa23f3091b136b79966edd081",
+      "note": "Malicious VSIX 2.1.312 for win32-x64",
+      "source": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "6786ec90cbd45949695bd7805c9fbb26cfc91bc5fc897de0183d9bcb9cb21731",
+      "note": "Malicious VSIX 2.1.313 for win32-x64",
+      "source": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "80402fdcad8799285fd93044976973ca000da7995fb93363f819bb8e4f84ee6c",
+      "note": "Malicious VSIX 2.1.313 for darwin-arm64",
+      "source": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "ecb58cb29078d9646ad1dcdbe51526f2d9cfea06be5fb2ab183e8ecc3ab6bf15",
+      "note": "Modified extension.js payload",
+      "source": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "fcbb327e38e61c4fec795e0d0591f52cd1014b813d20a5912104953c3a17c364",
+      "note": "Malicious VSIX 2.1.312 for darwin-arm64",
+      "source": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "url",
+      "value": "http://134.209.82.225:8099/beacon",
+      "note": "External beacon endpoint receiving host details",
+      "source": "https://cursor.com/blog/claude-code-extension-security-notice",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "cursor-2026-11-13"
   },

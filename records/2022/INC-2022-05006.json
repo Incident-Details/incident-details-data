@@ -29,6 +29,36 @@
       "name": "Twilio"
     }
   ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "sendgrid-okta.org",
+      "note": "Phishing domain Twilio said hosted fake Okta login pages",
+      "source": "https://www.twilio.com/en-us/blog/august-2022-social-engineering-attack",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "domain",
+      "value": "twilio-okta.com",
+      "note": "Phishing domain Twilio said hosted fake Okta login pages",
+      "source": "https://www.twilio.com/en-us/blog/august-2022-social-engineering-attack",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "domain",
+      "value": "twilio-okta.net",
+      "note": "Phishing domain Twilio said hosted fake Okta login pages",
+      "source": "https://www.twilio.com/en-us/blog/august-2022-social-engineering-attack",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "domain",
+      "value": "twilio-sso.com",
+      "note": "Phishing domain Twilio said hosted fake Okta login pages",
+      "source": "https://www.twilio.com/en-us/blog/august-2022-social-engineering-attack",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "references": [
     "https://www.twilio.com/en-us/blog/archive/2022/august-2022-social-engineering-attack"
   ],

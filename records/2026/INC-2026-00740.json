@@ -47,6 +47,22 @@
       "id": "CVE-2026-104286"
     }
   ],
+  "iocs": [
+    {
+      "type": "ipv4",
+      "value": "45.129.0.192",
+      "note": "IP Fortinet listed as indicator of compromise",
+      "source": "https://fortiguard.fortinet.com/psirt/FG-IR-26-175",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "79.141.169.187",
+      "note": "IP Fortinet listed as indicator; also remote archive destination",
+      "source": "https://fortiguard.fortinet.com/psirt/FG-IR-26-175",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "fortinet-fortimail-cve-2026-104286-2026-10-01"
   },

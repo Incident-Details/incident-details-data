@@ -28,6 +28,15 @@
       "name": "Cyberhaven"
     }
   ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "cyberhavenext.pro",
+      "note": "Attacker domain receiving stolen sessions, per Cyberhaven's customer email",
+      "source": "https://www.bleepingcomputer.com/news/security/cybersecurity-firms-chrome-extension-hijacked-to-steal-users-data/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "cyberhaven-2024-12-25-blf"
   },

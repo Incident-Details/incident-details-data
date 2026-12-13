@@ -39,6 +39,15 @@
       "name": "Awesome Motive"
     }
   ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "tidio.cc",
+      "note": "Lookalike attacker domain OptinMonster listed as infrastructure",
+      "source": "https://optinmonster.com/security-incident-tampered-script-served-via-optinmonster-and-trustpulse",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "awesome-motive-optinmonster-supply-chain-2026-06-13"
   },

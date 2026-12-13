@@ -93,6 +93,106 @@
     "T1620",
     "T1678"
   ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "akamaicontainer.com",
+      "note": "C2 domain Mandiant found in 3CX environment, published by 3CX",
+      "source": "https://www.3cx.com/blog/news/mandiant-initial-results/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "domain",
+      "value": "azureonlinecloud.com",
+      "note": "C2 domain Mandiant found in 3CX environment, published by 3CX",
+      "source": "https://www.3cx.com/blog/news/mandiant-initial-results/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "domain",
+      "value": "journalide.org",
+      "note": "C2 domain Mandiant found in 3CX environment, published by 3CX",
+      "source": "https://www.3cx.com/blog/news/mandiant-initial-results/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "domain",
+      "value": "msboxonline.com",
+      "note": "C2 domain Mandiant found in 3CX environment, published by 3CX",
+      "source": "https://www.3cx.com/blog/news/mandiant-initial-results/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "00a43d64f9b5187a1e1f922b99b09b77",
+      "note": "Setup.exe from trojanised X_TRADER package",
+      "source": "https://www.3cx.com/blog/news/mandiant-security-update2/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "19dbffec4e359a198daf4ffca1ab9165",
+      "note": "Malicious MsMpEng.exe from trojanised X_TRADER package",
+      "source": "https://www.3cx.com/blog/news/mandiant-security-update2/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "d9d19abffc2c7dac11a16745f4aea44f",
+      "note": "SIMPLESEA macOS backdoor found in 3CX environment",
+      "source": "https://www.3cx.com/blog/news/mandiant-initial-results/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "ef4ab22e565684424b4142b1294f1f4d",
+      "note": "Trojanised X_TRADER installer that started the 3CX intrusion",
+      "source": "https://www.3cx.com/blog/news/mandiant-security-update2/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha1",
+      "value": "3bda9ca504146ad5558939de9fece0700f57c1c0",
+      "note": "Setup.exe from trojanised X_TRADER package",
+      "source": "https://www.3cx.com/blog/news/mandiant-security-update2/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha1",
+      "value": "ced671856bbaef2f1878a2469fb44e9be8c20055",
+      "note": "Trojanised X_TRADER installer that started the 3CX intrusion",
+      "source": "https://www.3cx.com/blog/news/mandiant-security-update2/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha1",
+      "value": "d7ba13662fbfb254acaad7ae10ad51e0bd631933",
+      "note": "Malicious MsMpEng.exe from trojanised X_TRADER package",
+      "source": "https://www.3cx.com/blog/news/mandiant-security-update2/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "24d5dd3006c63d0f46fb33cbc1f576325d4e7e03e3201ff4a3c1ffa604f1b74a",
+      "note": "Malicious MsMpEng.exe from trojanised X_TRADER package",
+      "source": "https://www.3cx.com/blog/news/mandiant-security-update2/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "6e11c02485ddd5a3798bf0f77206f2be37487ba04d3119e2d5ce12501178b378",
+      "note": "Setup.exe from trojanised X_TRADER package",
+      "source": "https://www.3cx.com/blog/news/mandiant-security-update2/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "fbc50755913de619fb830fb95882e9703dbfda67dbd0f75bc17eadc9eda61370",
+      "note": "Trojanised X_TRADER installer that started the 3CX intrusion",
+      "source": "https://www.3cx.com/blog/news/mandiant-security-update2/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "mitre-attack": "C0057",
     "cyberbreaches": "3cx-2023"

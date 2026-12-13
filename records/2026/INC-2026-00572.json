@@ -72,6 +72,134 @@
       "id": "CVE-2026-50752"
     }
   ],
+  "iocs": [
+    {
+      "type": "ipv4",
+      "value": "144.208.127.134",
+      "note": "Attacker IP Check Point added on 11 June",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "144.208.127.155",
+      "note": "Attacker IP Check Point listed for VPN exploitation",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "146.71.81.184",
+      "note": "Attacker IP Check Point added on 10 June",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "158.247.195.147",
+      "note": "Attacker IP Check Point added on 11 June",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "162.33.177.101",
+      "note": "Attacker IP Check Point listed for VPN exploitation",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "208.123.119.167",
+      "note": "Attacker IP Check Point added on 11 June",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "209.182.225.136",
+      "note": "Attacker IP Check Point listed for VPN exploitation",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "38.54.107.167",
+      "note": "Attacker IP Check Point listed for VPN exploitation",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "38.54.88.201",
+      "note": "Attacker IP Check Point listed for VPN exploitation",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "38.60.157.139",
+      "note": "Attacker IP Check Point listed for VPN exploitation",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.61.136.173",
+      "note": "Attacker IP Check Point added on 9 June",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.63.104.106",
+      "note": "Attacker IP Check Point added on 9 June",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.76.26.42",
+      "note": "Attacker IP Check Point listed for VPN exploitation",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.77.149.152",
+      "note": "Attacker IP Check Point listed for VPN exploitation",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "64.176.228.109",
+      "note": "Attacker IP Check Point added on 11 June",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "66.42.99.200",
+      "note": "Attacker IP Check Point listed for VPN exploitation",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "51d39aa39478beeac94f2d12f682ecce",
+      "note": "File hash Check Point listed as an indicator",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "52fda5c1b9704544f32ee98d9060e689",
+      "note": "File hash Check Point listed as an indicator",
+      "source": "https://blog.checkpoint.com/security/check-point-releases-important-hotfix-for-vulnerabilities-in-deprecated-ikev1-vpn-protocol/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "check-point-vpn-cve-2026-50751-2026-06-08"
   },

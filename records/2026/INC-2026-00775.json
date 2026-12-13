@@ -45,6 +45,36 @@
       "name": "LiteLLM"
     }
   ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "webhook.site",
+      "note": "Service the attacker's workflow runs posted stolen secrets to",
+      "source": "https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "199.91.221.39",
+      "note": "IP that approved the production release gate with stolen token",
+      "source": "https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "69.48.229.143",
+      "note": "IP the attacker used to call the Agent Platform API",
+      "source": "https://docs.litellm.ai/blog/security-incident-oct-21-2026-attack-chain",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "sha256",
+      "value": "1bbcb1443bc962e45f5aad53fe3d2c30600e0379715fb6c664cdd3ac126c339e",
+      "note": "Digest of compromised v1.107.0 Docker image index",
+      "source": "https://docs.litellm.ai/blog/security-incident-oct-21-2026",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "litellm-2026-10-21"
   },

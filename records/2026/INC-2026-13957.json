@@ -40,6 +40,78 @@
       "name": "Airbyte"
     }
   ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "webhook.site",
+      "note": "Outbound traffic destination Airbyte listed as an indicator",
+      "source": "https://airbyte.com/blog/what-happened-in-november",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "domain",
+      "value": "www.fastsafecheck.com",
+      "note": "Exfiltration domain used by tampered November 25 images",
+      "source": "https://airbyte.com/blog/what-happened-in-november",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "104.21.73.150",
+      "note": "Shared Cloudflare IP the exfiltration endpoint resolved to",
+      "source": "https://airbyte.com/blog/what-happened-in-november",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "137.184.237.237",
+      "note": "Source of unsuccessful attack attempts after containment",
+      "source": "https://airbyte.com/blog/what-happened-in-november",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "143.244.178.43",
+      "note": "Source of unsuccessful attack attempts after containment",
+      "source": "https://airbyte.com/blog/what-happened-in-november",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "147.182.253.105",
+      "note": "Source of unsuccessful attack attempts after containment",
+      "source": "https://airbyte.com/blog/what-happened-in-november",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "172.67.163.102",
+      "note": "Shared Cloudflare IP the exfiltration endpoint resolved to",
+      "source": "https://airbyte.com/blog/what-happened-in-november",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "192.142.18.138",
+      "note": "IP address Airbyte listed among attacker indicators",
+      "source": "https://airbyte.com/blog/what-happened-in-november",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "216.203.20.186",
+      "note": "IP address Airbyte listed among attacker indicators",
+      "source": "https://airbyte.com/blog/what-happened-in-november",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "url",
+      "value": "http://www.fastsafecheck.com/safecheck",
+      "note": "Exfiltration endpoint used by tampered November 25 images",
+      "source": "https://airbyte.com/blog/what-happened-in-november",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "references": [
     "https://dysruptionhub.com/airbyte-cloud-cyberattack-recovery/?utm_source=rss",
     "https://airbyte.com/blog/what-happened-in-november"

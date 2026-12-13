@@ -50,6 +50,169 @@
       "name": "okta-support-har-token-theft"
     }
   ],
+  "iocs": [
+    {
+      "type": "ipv4",
+      "value": "104.251.211.122",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "162.210.194.35",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "198.16.66.124",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "198.16.66.156",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "198.16.70.28",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "198.16.74.203",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "198.16.74.204",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "198.16.74.205",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "198.98.49.203",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "2.56.164.52",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "202.59.10.100",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "207.244.71.82",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "207.244.71.84",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "207.244.89.161",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "207.244.89.162",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "23.105.182.19",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "23.106.249.52",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "23.106.56.11",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "23.106.56.21",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "23.106.56.36",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "23.106.56.37",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "23.106.56.38",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "23.106.56.54",
+      "note": "IP address Okta listed as used by the threat actor",
+      "source": "https://sec.okta.com/articles/2023/10/tracking-unauthorized-access-oktas-support-system",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "okta-support-2023"
   },

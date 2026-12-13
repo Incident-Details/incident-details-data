@@ -85,6 +85,22 @@
       "id": "CVE-2017-0145"
     }
   ],
+  "iocs": [
+    {
+      "type": "md5",
+      "value": "5bef35496fcbdbe841c82f4d1ab8b7c2",
+      "note": "WannaCry dropper analysed by US-CERT",
+      "source": "https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "url",
+      "value": "http://www.iuqerfsodp9ifjaposdfjhgosurijfaewrwergwea.com",
+      "note": "Kill-switch URI the WannaCry dropper contacts, per US-CERT",
+      "source": "https://www.cisa.gov/news-events/alerts/2017/05/12/indicators-associated-wannacry-ransomware",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "wannacry-2017"
   },

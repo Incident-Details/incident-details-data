@@ -69,6 +69,22 @@
       "createdAt": "2026-11-28T09:47:21.107Z"
     }
   ],
+  "iocs": [
+    {
+      "type": "ipv4",
+      "value": "208.68.36.90",
+      "note": "DigitalOcean IP Cloudflare saw the attacker use for data exfiltration",
+      "source": "https://blog.cloudflare.com/response-to-salesloft-drift-incident/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "44.215.108.109",
+      "note": "AWS-hosted IP Cloudflare saw the attacker use to log into Salesforce",
+      "source": "https://blog.cloudflare.com/response-to-salesloft-drift-incident/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "salesloft-drift-salesforce-2026-09-02"
   },

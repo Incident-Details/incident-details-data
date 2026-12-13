@@ -71,6 +71,29 @@
       "createdAt": "2026-12-02T18:45:46.550Z"
     }
   ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "avsvmcloud.com",
+      "note": "SUNBURST C2 domain FireEye identified",
+      "source": "https://cloud.google.com/blog/topics/threat-intelligence/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "02af7cec58b9a5da1c542b5a32151ba1",
+      "note": "Orion update package carrying the backdoored DLL, per FireEye",
+      "source": "https://cloud.google.com/blog/topics/threat-intelligence/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "md5",
+      "value": "b91ce2fa41029f6955bff20079468448",
+      "note": "Backdoored SolarWinds.Orion.Core.BusinessLayer.dll, per FireEye",
+      "source": "https://cloud.google.com/blog/topics/threat-intelligence/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "references": [
     "https://cloud.google.com/blog/topics/threat-intelligence/unauthorized-access-of-fireeye-red-team-tools",
     "https://cisa.gov/news-events/alerts/2020/12/08/theft-fireeye-red-team-tools",

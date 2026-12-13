@@ -38,6 +38,22 @@
       "name": "Rank Math"
     }
   ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "rank1cdn.com",
+      "note": "Malicious domain the backdoored plugin connects to",
+      "source": "https://rankmath.com/kb/pro-3-0-123-security-incident/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    },
+    {
+      "type": "domain",
+      "value": "wp-mail.net",
+      "note": "Email domain of rogue administrator accounts",
+      "source": "https://rankmath.com/kb/pro-3-0-123-security-incident/",
+      "createdAt": "2026-12-13T22:53:26.000Z"
+    }
+  ],
   "crosswalk": {
     "cyberbreaches": "rank-math-2026-10-16"
   },
