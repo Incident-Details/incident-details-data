@@ -9,7 +9,7 @@
   "confirmedOn": "2026-12-07",
   "classification": {
     "confidence": "confirmed",
-    "impact": "exposure"
+    "impact": "data-theft"
   },
   "sectors": [
     "information"
@@ -18,7 +18,7 @@
     "KR"
   ],
   "harm": {
-    "data": "exposed",
+    "data": "stolen",
     "sensitivity": "financial",
     "downstreamOrgs": 2
   },
@@ -44,19 +44,20 @@
   ],
   "references": [
     "https://www.dailysecu.com/news/articleView.html?idxno=210043",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210044"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210044",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210203"
   ],
   "texts": {
     "en": {
       "title": "Haengbok ICT: local-food system servers breached",
-      "summary": "Haengbok ICT, a foundation that builds and runs a smart local-food sales system, apologised on 7 December 2026 for a possible leak after its security monitoring provider flagged unauthorised access to its database server on the evening of 4 December; it reported the incident to KISA that night and later found database dump files holding personal data on the server. Sejong Local Food, which uses the system, said members' names, phone numbers, addresses and dates of birth, producers' contact and bank settlement details and administrators' data were in the files; data of Gimpo Local Food, whose service ended in 2022, was also stored there. No count has been given, and it is not yet known whether the data left the system."
+      "summary": "Haengbok ICT, a foundation that builds and runs a smart local-food sales system, apologised on 7 December 2026 for a possible leak after its security monitoring provider flagged unauthorised access to its database server on the evening of 4 December; it reported the incident to KISA that night and later found database dump files holding personal data on the server. Sejong Local Food, which uses the system, said members' names, phone numbers, addresses and dates of birth, producers' contact and bank settlement details and administrators' data were in the files; data of Gimpo Local Food, whose service ended in 2022, was also stored there. In a joint notice posted on 11 December, Haengbok ICT and Sejong Local Food said they had confirmed on 8 December that the data had actually leaked, including farmers' representative and contact names, dates of birth, phone numbers, addresses, settlement bank account details and business registration numbers, Daily Secu reported; whether consumer members' and administrators' data also leaked was still being checked, and no count has been given."
     },
     "fr": {
       "title": "Haengbok ICT : serveurs d’un système de vente locale piratés",
-      "summary": "Haengbok ICT, fondation qui développe et exploite un système de vente de produits locaux, s’est excusée le 7 décembre 2026 d’une possible fuite après que son prestataire de surveillance a détecté, le soir du 4 décembre, un accès non autorisé à son serveur de base de données ; elle a signalé l’incident à la KISA dans la nuit, puis trouvé sur le serveur des fichiers d’extraction contenant des données personnelles. Sejong Local Food, qui utilise ce système, indique que noms, téléphones, adresses et dates de naissance des membres, coordonnées et comptes bancaires de règlement des producteurs, ainsi que des données d’administrateurs figuraient dans ces fichiers ; des données de Gimpo Local Food, dont le service a cessé en 2022, y étaient aussi conservées. Aucun chiffre n’a été donné et l’on ignore encore si les données sont sorties du système."
+      "summary": "Haengbok ICT, fondation qui développe et exploite un système de vente de produits locaux, s’est excusée le 7 décembre 2026 d’une possible fuite après que son prestataire de surveillance a détecté, le soir du 4 décembre, un accès non autorisé à son serveur de base de données ; elle a signalé l’incident à la KISA dans la nuit, puis trouvé sur le serveur des fichiers d’extraction contenant des données personnelles. Sejong Local Food, qui utilise ce système, indique que noms, téléphones, adresses et dates de naissance des membres, coordonnées et comptes bancaires de règlement des producteurs, ainsi que des données d’administrateurs figuraient dans ces fichiers ; des données de Gimpo Local Food, dont le service a cessé en 2022, y étaient aussi conservées. Dans un avis commun du 11 décembre, Haengbok ICT et Sejong Local Food ont dit avoir confirmé le 8 décembre la fuite effective de données d’agriculteurs : noms des représentants et contacts, dates de naissance, téléphones, adresses, comptes de règlement et numéros d’entreprise, selon Daily Secu ; le sort des données des consommateurs et administrateurs reste à vérifier, sans chiffre."
     }
   },
   "publishedAt": "2026-12-09T19:44:08.294Z",
   "createdAt": "2026-12-09T19:44:08.295Z",
-  "updatedAt": "2026-12-09T19:44:08.295Z"
+  "updatedAt": "2026-12-13T07:00:00.000Z"
 }

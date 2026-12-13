@@ -6,17 +6,22 @@
     "hash": "4a615a0f84ddc046f5215c940f4fdb099ca856ba7854ee2fc5268e2b2551fb15"
   },
   "disclosedOn": "2026-12-12",
+  "confirmedOn": "2026-12-12",
   "claim": {
-    "claimedOn": "2026-12-12"
+    "claimedOn": "2026-12-12",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-12",
+    "responseSource": "https://www.cyberattaque.org/cegedim-cyberattaque-ransomware-chu-bordeaux/",
+    "checkedOn": "2026-12-13"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "information"
   ],
   "countries": [
     "FR"
@@ -26,6 +31,9 @@
     "leak-site",
     "scarlettgroup"
   ],
+  "harm": {
+    "data": "stolen"
+  },
   "victim": {
     "name": "Cegedim"
   },
@@ -49,19 +57,20 @@
     "ransomlook": "scarlettgroup|cegedim.com"
   },
   "references": [
-    "https://www.ransomlook.io/group/scarlettgroup"
+    "https://www.ransomlook.io/group/scarlettgroup",
+    "https://www.cyberattaque.org/cegedim-cyberattaque-ransomware-chu-bordeaux/"
   ],
   "texts": {
     "en": {
-      "title": "Cegedim ransomware attack (Scarlettgroup, 2026)",
-      "summary": "Cegedim was named on the Scarlettgroup data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Cegedim confirms data theft through an Ivanti ticketing application",
+      "summary": "The Scarlettgroup extortion group listed Cegedim, the French healthcare software and services company, on its leak site on 12 December 2026, claiming about 911,000 files (84 GB), including patient and laboratory records and bank details, and giving the company about a week before wider publication. Late on 12 December Cegedim confirmed on LinkedIn a cyberattack with data theft, according to Cyberattaque.org: the intrusion reached an Ivanti ITSM ticketing application used by some clients of its subsidiary Cegedim Outsourcing, while its teams were deploying Ivanti's recent security patches; Cegedim said the incident was contained and that its medical, payroll and insurance software was not affected. Cegedim has not said how much data or how many clients or people are concerned; the group's figures are unverified."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Cegedim (Scarlettgroup, 2026)",
-      "summary": "Cegedim a été désigné sur le site de fuite (extorsion) du groupe Scarlettgroup le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Cegedim confirme un vol de données via une application de tickets Ivanti",
+      "summary": "Le groupe d’extorsion Scarlettgroup a affiché Cegedim, l’éditeur et prestataire français de logiciels et services de santé, sur son site de fuite le 12 décembre 2026, en revendiquant environ 911 000 fichiers (84 Go), dont des dossiers de patients, des résultats de laboratoire et des coordonnées bancaires, et en laissant à l’entreprise environ une semaine avant une publication plus large. Tard le 12 décembre, Cegedim a confirmé sur LinkedIn une cyberattaque avec vol de données, selon Cyberattaque.org : l’intrusion a touché une application de gestion de tickets Ivanti ITSM utilisée par certains clients de sa filiale Cegedim Outsourcing, alors que ses équipes déployaient les correctifs de sécurité récemment publiés par Ivanti ; Cegedim indique que l’incident est contenu et que ses logiciels médicaux, de paie et d’assurance ne sont pas touchés. Cegedim n’a précisé ni le volume de données ni le nombre de clients ou de personnes concernés ; les chiffres du groupe ne sont pas vérifiés."
     }
   },
   "publishedAt": "2026-12-12T12:00:00.000Z",
   "createdAt": "2026-12-12T05:49:10.543Z",
-  "updatedAt": "2026-12-12T05:49:28.848Z"
+  "updatedAt": "2026-12-13T08:30:00.000Z"
 }
