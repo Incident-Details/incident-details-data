@@ -1,0 +1,122 @@
+{
+  "id": "INC-2023-07124",
+  "state": "published",
+  "source": {
+    "key": "id:2023-01-04-circleci",
+    "hash": "dca6ab36b098f1b3257679d1b1de97683e0f47f89e45ede9300d05966c9fc96f"
+  },
+  "disclosedOn": "2023-01-04",
+  "occurredOn": "2022-12-16",
+  "confirmedOn": "2023-01-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "malware",
+    "responseStatus": "resolved"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "CircleCI"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50059",
+      "name": "CircleCI"
+    }
+  ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "potrax.com",
+      "note": "Domain CircleCI advised customers to block",
+      "source": "https://circleci.com/blog/jan-4-2023-incident-report/",
+      "createdAt": "2026-12-13T23:50:56.555Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "111.90.149.55",
+      "note": "IP address CircleCI identified as used by the threat actor",
+      "source": "https://circleci.com/blog/jan-4-2023-incident-report/",
+      "createdAt": "2026-12-13T23:50:56.555Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "178.249.214.10",
+      "note": "IP address CircleCI identified as used by the threat actor",
+      "source": "https://circleci.com/blog/jan-4-2023-incident-report/",
+      "createdAt": "2026-12-13T23:50:56.555Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "178.249.214.25",
+      "note": "IP address CircleCI identified as used by the threat actor",
+      "source": "https://circleci.com/blog/jan-4-2023-incident-report/",
+      "createdAt": "2026-12-13T23:50:56.555Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "188.68.229.52",
+      "note": "IP address CircleCI identified as used by the threat actor",
+      "source": "https://circleci.com/blog/jan-4-2023-incident-report/",
+      "createdAt": "2026-12-13T23:50:56.555Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "72.18.132.58",
+      "note": "IP address CircleCI identified as used by the threat actor",
+      "source": "https://circleci.com/blog/jan-4-2023-incident-report/",
+      "createdAt": "2026-12-13T23:50:56.555Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "89.36.78.109",
+      "note": "IP address CircleCI identified as used by the threat actor",
+      "source": "https://circleci.com/blog/jan-4-2023-incident-report/",
+      "createdAt": "2026-12-13T23:50:56.555Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "89.36.78.135",
+      "note": "IP address CircleCI identified as used by the threat actor",
+      "source": "https://circleci.com/blog/jan-4-2023-incident-report/",
+      "createdAt": "2026-12-13T23:50:56.555Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "89.36.78.75",
+      "note": "IP address CircleCI identified as used by the threat actor",
+      "source": "https://circleci.com/blog/jan-4-2023-incident-report/",
+      "createdAt": "2026-12-13T23:50:56.555Z"
+    },
+    {
+      "type": "sha256",
+      "value": "8913e38592228adc067d82f66c150d87004ec946e579d4a00c53b61444ff35bf",
+      "note": "Hash of malicious PTX-Player.dmg file CircleCI told customers to remove",
+      "source": "https://circleci.com/blog/jan-4-2023-incident-report/",
+      "createdAt": "2026-12-13T23:50:56.555Z"
+    }
+  ],
+  "references": [
+    "https://circleci.com/blog/jan-4-2023-incident-report/"
+  ],
+  "texts": {
+    "en": {
+      "title": "CircleCI: engineer's laptop malware leads to theft of customer secrets",
+      "summary": "CircleCI alerted customers on 4 January 2023 to a security incident and urged them to rotate every secret stored on its platform. In its report of 12 January, the company said malware on an engineer's laptop, compromised on 16 December 2022 and missed by antivirus, stole a 2FA-backed single sign-on session; the intruder used it to reach production systems and on 22 December exfiltrated customer environment variables, tokens and keys, along with encryption keys taken from a running process. CircleCI said fewer than five customers had reported resulting unauthorised access to third-party systems, and it published attacker IP addresses, a malicious file hash and a domain."
+    },
+    "fr": {
+      "title": "CircleCI : un logiciel malveillant sur un poste mène au vol de secrets clients",
+      "summary": "CircleCI a alerté ses clients le 4 janvier 2023 d'un incident de sécurité et leur a demandé de renouveler tous les secrets stockés sur sa plateforme. Dans son rapport du 12 janvier, l'entreprise explique qu'un logiciel malveillant installé sur l'ordinateur portable d'un ingénieur, compromis le 16 décembre 2022 et non détecté par l'antivirus, a volé une session d'authentification unique protégée par double facteur ; l'intrus s'en est servi pour atteindre des systèmes de production et a exfiltré le 22 décembre des variables d'environnement, jetons et clés de clients, ainsi que des clés de chiffrement extraites d'un processus en cours. CircleCI indique que moins de cinq clients ont signalé un accès non autorisé à des systèmes tiers qui en découle, et a publié les adresses IP de l'attaquant, l'empreinte d'un fichier malveillant et un domaine."
+    }
+  },
+  "publishedAt": "2026-12-13T23:50:56.549Z",
+  "createdAt": "2026-12-13T23:50:56.550Z",
+  "updatedAt": "2026-12-13T23:50:56.550Z"
+}

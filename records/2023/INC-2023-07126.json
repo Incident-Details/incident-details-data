@@ -1,0 +1,83 @@
+{
+  "id": "INC-2023-07126",
+  "state": "published",
+  "source": {
+    "key": "id:2023-05-10-dragos",
+    "hash": "eaaedbec4b9b930479869442ccfc52684ab33068d82ef4c9e42f050d96a05c90"
+  },
+  "disclosedOn": "2023-05-10",
+  "occurredOn": "2023-05-08",
+  "confirmedOn": "2023-05-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "vector": "social-engineering",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Dragos"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50061",
+      "name": "Dragos"
+    }
+  ],
+  "techniques": [
+    "T1078",
+    "T1526",
+    "T1530",
+    "T1567",
+    "T1586.002",
+    "T1591.004",
+    "T1593",
+    "T1621"
+  ],
+  "iocs": [
+    {
+      "type": "email",
+      "value": "dragos.negotiations@proton.me",
+      "note": "Email address Dragos listed among the extortion attempt's indicators",
+      "source": "https://www.dragos.com/blog/deconstructing-a-cybersecurity-event/",
+      "createdAt": "2026-12-13T23:50:56.703Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "144.202.42.216",
+      "note": "IP address Dragos listed as an indicator of the intrusion",
+      "source": "https://www.dragos.com/blog/deconstructing-a-cybersecurity-event/",
+      "createdAt": "2026-12-13T23:50:56.703Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "162.33.179.126",
+      "note": "IP address Dragos listed as an indicator of the intrusion",
+      "source": "https://www.dragos.com/blog/deconstructing-a-cybersecurity-event/",
+      "createdAt": "2026-12-13T23:50:56.703Z"
+    }
+  ],
+  "references": [
+    "https://www.dragos.com/blog/deconstructing-a-cybersecurity-event/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dragos: criminals pose as new hire, then try to extort the company",
+      "summary": "Dragos said on 10 May 2023 that on 8 May a known cybercriminal group compromised the personal email of a new sales employee before the start date and used it to impersonate the person during onboarding. The group reached SharePoint and the contract management system, including a report with a customer's IP addresses, but Dragos said it failed to deploy ransomware, move laterally or gain persistence. The criminals then tried to extort Dragos executives, at times referring to their families; Dragos refused to engage and said data it lost would likely be made public. It published two IP addresses and an email address as indicators."
+    },
+    "fr": {
+      "title": "Dragos : des criminels se font passer pour une recrue puis tentent l'extorsion",
+      "summary": "Dragos a indiqué le 10 mai 2023 que le 8 mai un groupe cybercriminel connu avait compromis la messagerie personnelle d'un nouveau commercial avant son arrivée et s'en était servi pour se faire passer pour lui pendant l'intégration. Le groupe a accédé à SharePoint et au système de gestion des contrats, dont un rapport contenant les adresses IP d'un client, mais Dragos affirme qu'il n'a pu ni déployer de rançongiciel, ni se déplacer latéralement, ni s'installer durablement. Les criminels ont ensuite tenté d'extorquer les dirigeants de Dragos, en évoquant parfois leurs familles ; Dragos a refusé de répondre et estime que les données perdues seront probablement rendues publiques. L'entreprise a publié deux adresses IP et une adresse électronique comme indicateurs."
+    }
+  },
+  "publishedAt": "2026-12-13T23:50:56.696Z",
+  "createdAt": "2026-12-13T23:50:56.696Z",
+  "updatedAt": "2026-12-13T23:50:56.696Z"
+}

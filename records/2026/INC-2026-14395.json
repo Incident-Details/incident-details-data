@@ -1,0 +1,111 @@
+{
+  "id": "INC-2026-14395",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-11-screenconnect-partners",
+    "hash": "68fde91fa6816742ea0a8377bb76dedd195b24b4ffc0f3f696dc6f8c55445353"
+  },
+  "disclosedOn": "2026-11-11",
+  "confirmedOn": "2026-11-11",
+  "classification": {
+    "confidence": "confirmed"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "victim": {
+    "name": "ConnectWise ScreenConnect partners",
+    "kind": "group"
+  },
+  "parties": [
+    {
+      "role": "malware",
+      "ref": "malware/sckit",
+      "name": "SCKit"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/connectwise-screenconnect",
+      "name": "ConnectWise ScreenConnect"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/rmm",
+      "name": "RMM+"
+    }
+  ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "cdn007-digitaldownloads.com",
+      "note": "Domain ConnectWise tied to another rogue ScreenConnect deployment",
+      "source": "https://connectwise.com/company/trust/advisories",
+      "createdAt": "2026-12-13T23:50:57.207Z"
+    },
+    {
+      "type": "domain",
+      "value": "newnewnew.gotdns.org",
+      "note": "Attacker command-and-control host ConnectWise listed",
+      "source": "https://connectwise.com/company/trust/advisories",
+      "createdAt": "2026-12-13T23:50:57.207Z"
+    },
+    {
+      "type": "domain",
+      "value": "ns.mo7sen.dev",
+      "note": "Domain ConnectWise listed as delivering a malicious PowerShell loader",
+      "source": "https://connectwise.com/company/trust/advisories",
+      "createdAt": "2026-12-13T23:50:57.207Z"
+    },
+    {
+      "type": "domain",
+      "value": "sc.payproofkit.com",
+      "note": "Rogue ScreenConnect deployment and command-and-control domain ConnectWise listed",
+      "source": "https://connectwise.com/company/trust/advisories",
+      "createdAt": "2026-12-13T23:50:57.207Z"
+    },
+    {
+      "type": "domain",
+      "value": "soxnewwork.homedns.org",
+      "note": "Attacker command-and-control host ConnectWise listed",
+      "source": "https://connectwise.com/company/trust/advisories",
+      "createdAt": "2026-12-13T23:50:57.207Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "155.94.150.39",
+      "note": "Secondary command-and-control server ConnectWise listed from researcher reports",
+      "source": "https://connectwise.com/company/trust/advisories",
+      "createdAt": "2026-12-13T23:50:57.207Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.99.255.28",
+      "note": "Attacker-controlled ScreenConnect relay ConnectWise listed from researcher reports",
+      "source": "https://connectwise.com/company/trust/advisories",
+      "createdAt": "2026-12-13T23:50:57.207Z"
+    },
+    {
+      "type": "url",
+      "value": "https://ns.mo7sen.dev/EadF.php?p=4",
+      "note": "Payload staging URL ConnectWise listed among reported indicators",
+      "source": "https://connectwise.com/company/trust/advisories",
+      "createdAt": "2026-12-13T23:50:57.207Z"
+    }
+  ],
+  "references": [
+    "https://connectwise.com/company/trust/advisories"
+  ],
+  "texts": {
+    "en": {
+      "title": "ScreenConnect partners: consoles accessed via third-party extensions",
+      "summary": "ConnectWise said on 11 November 2026 that it was aware of unauthorised access to ScreenConnect partner accounts and of unauthorised remote-access software being deployed in customer environments. It disabled five independent third-party extensions of the RMM+ family (Labtech Plus, RMM Plus, RMM+, RMM Plus Password Link, RMM+ Password Link) in about 400 cloud partner environments, a count of installations rather than confirmed compromises, and found no compromise of its own infrastructure or of a ScreenConnect flaw for initial access. Citing researchers, it reported attackers deploying rogue ScreenConnect clients and a toolkit called SCKit meant to spread to technicians' workstations, a technique blocked by ScreenConnect 26.6.5; ConnectWise closed its investigation on 16 November and published reported indicators."
+    },
+    "fr": {
+      "title": "Partenaires ScreenConnect : consoles infiltrées via des extensions tierces",
+      "summary": "ConnectWise a indiqué le 11 novembre 2026 avoir connaissance d'accès non autorisés à des comptes partenaires ScreenConnect et du déploiement de logiciels d'accès à distance non autorisés chez des clients. L'éditeur a désactivé cinq extensions tierces indépendantes de la famille RMM+ (Labtech Plus, RMM Plus, RMM+, RMM Plus Password Link, RMM+ Password Link) dans environ 400 environnements cloud de partenaires, un nombre d'installations et non de compromissions confirmées, et n'a trouvé ni compromission de sa propre infrastructure ni faille de ScreenConnect à l'origine de l'accès. Citant des chercheurs, il rapporte que les attaquants ont déployé des clients ScreenConnect illégitimes et une boîte à outils nommée SCKit destinée à se propager aux postes des techniciens, technique bloquée par ScreenConnect 26.6.5 ; ConnectWise a clos son enquête le 16 novembre et publié les indicateurs signalés."
+    }
+  },
+  "publishedAt": "2026-12-13T23:50:57.202Z",
+  "createdAt": "2026-12-13T23:50:57.202Z",
+  "updatedAt": "2026-12-13T23:50:57.202Z"
+}

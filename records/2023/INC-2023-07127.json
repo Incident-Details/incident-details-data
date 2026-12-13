@@ -1,0 +1,327 @@
+{
+  "id": "INC-2023-07127",
+  "state": "published",
+  "source": {
+    "key": "id:2023-07-12-jumpcloud",
+    "hash": "b131687cb99a45568c6d0964473fd63beece1d45374a1e4c1cc1fef355286c15"
+  },
+  "disclosedOn": "2023-07-12",
+  "occurredOn": "2023-06-20",
+  "confirmedOn": "2023-07-12",
+  "classification": {
+    "confidence": "confirmed",
+    "vector": "phishing",
+    "responseStatus": "resolved",
+    "actorType": "state"
+  },
+  "sectors": [
+    "information"
+  ],
+  "stateAttributions": [
+    {
+      "basis": "victim-statement",
+      "source": "https://jumpcloud.com/blog/security-update-incident-details",
+      "country": "KP",
+      "certainty": "stated"
+    }
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "JumpCloud"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50062",
+      "name": "JumpCloud"
+    }
+  ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "Canolagroove.com",
+      "note": "Domain JumpCloud told customers to block for ingress and egress",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "domain",
+      "value": "Reggedrobin.com",
+      "note": "Domain JumpCloud told customers to block for ingress and egress",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "domain",
+      "value": "alwaysckain.com",
+      "note": "Domain JumpCloud told customers to block for ingress and egress",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "domain",
+      "value": "centos-pkg.org",
+      "note": "Domain JumpCloud told customers to block for ingress and egress",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "domain",
+      "value": "centos-repos.org",
+      "note": "Domain JumpCloud told customers to block for ingress and egress",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "domain",
+      "value": "datadog-cloud.com",
+      "note": "Domain JumpCloud told customers to block for ingress and egress",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "domain",
+      "value": "datadog-graph.com",
+      "note": "Domain JumpCloud told customers to block for ingress and egress",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "domain",
+      "value": "launchruse.com",
+      "note": "Domain JumpCloud told customers to block for ingress and egress",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "domain",
+      "value": "nomadpkg.com",
+      "note": "Domain JumpCloud told customers to block for ingress and egress",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "domain",
+      "value": "nomadpkgs.com",
+      "note": "Domain JumpCloud told customers to block for ingress and egress",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "domain",
+      "value": "primerosauxiliosperu.com",
+      "note": "Domain JumpCloud told customers to block for ingress and egress",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "domain",
+      "value": "toyourownbeat.com",
+      "note": "Domain JumpCloud told customers to block for ingress and egress",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "domain",
+      "value": "zscaler-api.org",
+      "note": "Domain JumpCloud told customers to block for ingress and egress",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "1.254.24.19",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "100.21.104.112",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "104.223.86.8",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "116.202.251.38",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "144.217.92.197",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "162.19.3.23",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "162.241.248.14",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "167.114.188.40",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "179.43.151.196",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.152.67.39",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "192.185.5.189",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "23.29.115.171",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "23.95.182.5",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.82.250.186",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "66.187.75.186",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "70.39.103.3",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "78.141.223.50",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "89.44.9.202",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "91.234.199.179",
+      "note": "Malicious IP JumpCloud listed for log review, June 20 to July 5",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "md5",
+      "value": "3a9c24c92c221658a8bf9ce61d758e1a",
+      "note": "Malicious file hash JumpCloud said must not be executed",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "md5",
+      "value": "b8724109e5473b4ca79a13c33b865e32",
+      "note": "Malicious file hash JumpCloud said must not be executed",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "sha1",
+      "value": "92480e506d51d920fcc1d4dba7206c3185317f61",
+      "note": "Malicious file hash JumpCloud said must not be executed",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "sha1",
+      "value": "cb0e71340f963f7f2f404a0431d82ac809d2b15d",
+      "note": "Malicious file hash JumpCloud said must not be executed",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "sha256",
+      "value": "4dc71b659c9277c7bb704392f8af5b6b2fbc9a66d3ad80d8cb4df0bd686f0e86",
+      "note": "Malicious file hash JumpCloud said must not be executed",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    },
+    {
+      "type": "sha256",
+      "value": "9151ff77b65eeacd5cdddd13c041db3ad9818fd2aebe05d8745227fac7e516b8",
+      "note": "Malicious file hash JumpCloud said must not be executed",
+      "source": "https://jumpcloud.com/support/july-2023-iocs",
+      "createdAt": "2026-12-13T23:50:56.784Z"
+    }
+  ],
+  "references": [
+    "https://jumpcloud.com/support/july-2023-iocs",
+    "https://jumpcloud.com/blog/security-update-incident-details",
+    "https://jumpcloud.com/blog/security-update-june-20-incident-details-and-remediation"
+  ],
+  "texts": {
+    "en": {
+      "title": "JumpCloud: North Korean spear-phishing used to push commands to clients",
+      "summary": "JumpCloud disclosed on 12 July 2023 that a nation-state actor had breached its systems to target a small set of customers; it later said it identified, and CrowdStrike confirmed, the actor as North Korea. According to its incident report, a JumpCloud software engineer was spear-phished on 20 June 2023 and downloaded malicious code, giving developer-level access; the actor pivoted to other systems and on 27 June injected data into the commands framework to make target devices download malware. Fewer than 10 devices at fewer than 5 customer organisations were hit; JumpCloud force-rotated all admin API keys on 5 July and published indicators of compromise."
+    },
+    "fr": {
+      "title": "JumpCloud : un hameçonnage nord-coréen sert à pousser des commandes aux clients",
+      "summary": "JumpCloud a révélé le 12 juillet 2023 qu'un acteur étatique avait pénétré ses systèmes pour viser un petit nombre de clients ; l'entreprise a ensuite indiqué avoir identifié la Corée du Nord, ce que CrowdStrike a confirmé. Selon son rapport d'incident, un ingénieur logiciel de JumpCloud a été victime d'un hameçonnage ciblé le 20 juin 2023 et a téléchargé du code malveillant, donnant un accès de niveau développeur ; l'acteur a rebondi vers d'autres systèmes et, le 27 juin, a injecté des données dans le cadre d'exécution des commandes pour faire télécharger un logiciel malveillant aux appareils visés. Moins de 10 appareils chez moins de 5 organisations clientes ont été touchés ; JumpCloud a imposé le renouvellement de toutes les clés API d'administration le 5 juillet et a publié des indicateurs de compromission."
+    }
+  },
+  "publishedAt": "2026-12-13T23:50:56.775Z",
+  "createdAt": "2026-12-13T23:50:56.776Z",
+  "updatedAt": "2026-12-13T23:50:56.776Z"
+}

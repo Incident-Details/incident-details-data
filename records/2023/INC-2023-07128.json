@@ -1,0 +1,70 @@
+{
+  "id": "INC-2023-07128",
+  "state": "published",
+  "source": {
+    "key": "id:2023-12-14-ledger",
+    "hash": "94195e1cd8c452e6151ab872e0110b67be844b65c592677ab90a3388f9bb3d29"
+  },
+  "disclosedOn": "2023-12-14",
+  "occurredOn": "2023-12-14",
+  "confirmedOn": "2023-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "vector": "phishing",
+    "motive": "financial",
+    "responseStatus": "resolved"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Ledger"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00648",
+      "name": "Ledger"
+    },
+    {
+      "role": "malware",
+      "ref": "malware/angel-drainer",
+      "name": "Angel Drainer"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/ledger-connect-kit",
+      "name": "Ledger Connect Kit"
+    }
+  ],
+  "iocs": [
+    {
+      "type": "crypto-address",
+      "value": "0x658729879fca881d9526480b82ae00efc54b5c2d",
+      "note": "Address Ledger believes received the drained funds",
+      "source": "https://www.ledger.com/blog/a-letter-from-ledger-chairman-ceo-pascal-gauthier-regarding-ledger-connect-kit-exploit",
+      "createdAt": "2026-12-13T23:50:56.866Z"
+    }
+  ],
+  "references": [
+    "https://www.ledger.com/blog/a-letter-from-ledger-chairman-ceo-pascal-gauthier-regarding-ledger-connect-kit-exploit",
+    "https://www.ledger.com/blog/security-incident-report"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ledger: phished npm account used to plant wallet drainer in Connect Kit",
+      "summary": "Ledger said on 14 December 2023 that a former employee had been phished that morning, giving an attacker the person's NPMJS account, whose access had not been revoked; the attacker used a session token to get past two-factor authentication. The attacker published malicious Ledger Connect Kit versions 1.1.5 to 1.1.7, which loaded the Angel Drainer malware into third-party DApps and routed users' assets to the attacker through a rogue WalletConnect project. Ledger said it deployed a fix within 40 minutes of learning of it, the malicious file stayed reachable for about five hours and assets were drained for under two hours; Ledger hardware and Ledger Live were not affected, Tether froze the attacker's USDT and Ledger named the address that received the funds."
+    },
+    "fr": {
+      "title": "Ledger : un compte npm hameçonné sert à piéger le Connect Kit",
+      "summary": "Ledger a indiqué le 14 décembre 2023 qu'un ancien employé avait été hameçonné le matin même, livrant à un attaquant son compte NPMJS, dont l'accès n'avait pas été révoqué ; l'attaquant a contourné la double authentification grâce à un jeton de session. Il a publié des versions malveillantes 1.1.5 à 1.1.7 du Ledger Connect Kit, qui chargeaient le logiciel Angel Drainer dans des DApps tierces et détournaient les actifs des utilisateurs vers l'attaquant via un projet WalletConnect frauduleux. Ledger dit avoir déployé un correctif dans les 40 minutes après en avoir eu connaissance ; le fichier malveillant est resté accessible environ cinq heures et les actifs ont été siphonnés pendant moins de deux heures. Les appareils Ledger et Ledger Live n'ont pas été touchés, Tether a gelé les USDT de l'attaquant et Ledger a publié l'adresse ayant reçu les fonds."
+    }
+  },
+  "publishedAt": "2026-12-13T23:50:56.860Z",
+  "createdAt": "2026-12-13T23:50:56.860Z",
+  "updatedAt": "2026-12-13T23:50:56.860Z"
+}

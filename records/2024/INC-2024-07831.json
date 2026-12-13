@@ -1,0 +1,112 @@
+{
+  "id": "INC-2024-07831",
+  "state": "published",
+  "source": {
+    "key": "id:2024-02-01-cloudflare",
+    "hash": "e03127f2ed042cf298b0e54626d5b530d929df610327eff8866e2e902801ad59"
+  },
+  "disclosedOn": "2024-02-01",
+  "occurredOn": "2023-11-14",
+  "confirmedOn": "2024-02-01",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
+    "responseStatus": "resolved"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "Cloudflare"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50063",
+      "name": "Cloudflare"
+    },
+    {
+      "role": "malware",
+      "ref": "malware/sliver",
+      "name": "Sliver"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/atlassian-bitbucket",
+      "name": "Atlassian Bitbucket"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/atlassian-confluence",
+      "name": "Atlassian Confluence"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/atlassian-jira",
+      "name": "Atlassian Jira"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-00849",
+      "name": "Okta"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2023-00067",
+      "source": "https://blog.cloudflare.com/thanksgiving-2023-security-incident/",
+      "createdAt": "2026-12-13T23:50:57.026Z"
+    }
+  ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "idowall.com",
+      "note": "Domain Cloudflare says served the Sliver payload",
+      "source": "https://blog.cloudflare.com/thanksgiving-2023-security-incident/",
+      "createdAt": "2026-12-13T23:50:57.042Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "193.142.58.126",
+      "note": "Main threat actor infrastructure Cloudflare listed, hosted by M247",
+      "source": "https://blog.cloudflare.com/thanksgiving-2023-security-incident/",
+      "createdAt": "2026-12-13T23:50:57.042Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "198.244.174.214",
+      "note": "Sliver command-and-control server Cloudflare listed, hosted by OVH",
+      "source": "https://blog.cloudflare.com/thanksgiving-2023-security-incident/",
+      "createdAt": "2026-12-13T23:50:57.042Z"
+    },
+    {
+      "type": "sha256",
+      "value": "bdd1a085d651082ad567b03e5186d1d46d822bb7794157ab8cce95d850a3caaf",
+      "note": "Hash of the Sliver payload jvm-agent Cloudflare published",
+      "source": "https://blog.cloudflare.com/thanksgiving-2023-security-incident/",
+      "createdAt": "2026-12-13T23:50:57.042Z"
+    }
+  ],
+  "references": [
+    "https://blog.cloudflare.com/thanksgiving-2023-security-incident/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cloudflare: Okta-stolen credentials used to reach its Atlassian servers",
+      "summary": "Cloudflare said on 1 February 2024 that a threat actor, which it believes was a nation-state attacker, used one access token and three service account credentials stolen in the October 2023 Okta compromise, and never rotated, to enter its self-hosted Atlassian environment. From 14 November 2023 the intruder read 202 wiki pages and 36 Jira tickets, installed the Sliver framework on 22 November and used Bitbucket to download 76 source code repositories, which Cloudflare treats as exfiltrated; a bid to reach a console server in its unopened São Paulo data center failed. Detected on 23 November and cut off on 24 November, the attack touched no customer data or systems, according to Cloudflare and CrowdStrike."
+    },
+    "fr": {
+      "title": "Cloudflare : des identifiants volés chez Okta ouvrent ses serveurs Atlassian",
+      "summary": "Cloudflare a indiqué le 1er février 2024 qu'un acteur malveillant, selon elle un attaquant étatique, a utilisé un jeton d'accès et trois identifiants de comptes de service volés lors de la compromission d'Okta d'octobre 2023, et jamais renouvelés, pour pénétrer son environnement Atlassian auto-hébergé. À partir du 14 novembre 2023, l'intrus a consulté 202 pages du wiki et 36 tickets Jira, installé le framework Sliver le 22 novembre et téléchargé via Bitbucket 76 dépôts de code source, que Cloudflare considère comme exfiltrés ; une tentative d'atteindre un serveur console de son centre de données de São Paulo, pas encore en service, a échoué. Détectée le 23 novembre et stoppée le 24, l'attaque n'a touché aucune donnée ni aucun système client, selon Cloudflare et CrowdStrike."
+    }
+  },
+  "publishedAt": "2026-12-13T23:50:57.019Z",
+  "createdAt": "2026-12-13T23:50:57.020Z",
+  "updatedAt": "2026-12-13T23:50:57.020Z"
+}

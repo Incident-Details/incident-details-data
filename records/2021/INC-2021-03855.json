@@ -1,0 +1,141 @@
+{
+  "id": "INC-2021-03855",
+  "state": "published",
+  "source": {
+    "key": "id:2021-04-15-codecov",
+    "hash": "16fb7362d5f145d9114f856276263b2a62780107053c3ff96650107d19e3d64e"
+  },
+  "disclosedOn": "2021-04-15",
+  "occurredOn": "2021-01-31",
+  "confirmedOn": "2021-04-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "misconfiguration",
+    "responseStatus": "resolved"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Codecov"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50058",
+      "name": "Codecov"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/codecov-bash-uploader",
+      "name": "Codecov Bash Uploader"
+    }
+  ],
+  "iocs": [
+    {
+      "type": "ipv4",
+      "value": "104.248.94.23",
+      "note": "Destination IP receiving data sent by the altered Bash Uploader",
+      "source": "https://about.codecov.io/security-update/",
+      "createdAt": "2026-12-13T23:50:56.230Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "106.107.253.89",
+      "note": "IP Codecov listed as possibly related, not confirmed by Codecov",
+      "source": "https://about.codecov.io/security-update/",
+      "createdAt": "2026-12-13T23:50:56.230Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "118.24.150.193",
+      "note": "IP Codecov listed as possibly related, not confirmed by Codecov",
+      "source": "https://about.codecov.io/security-update/",
+      "createdAt": "2026-12-13T23:50:56.230Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "122.228.19.79",
+      "note": "IP Codecov listed as possibly related, not confirmed by Codecov",
+      "source": "https://about.codecov.io/security-update/",
+      "createdAt": "2026-12-13T23:50:56.230Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "178.62.86.114",
+      "note": "Destination IP receiving data sent by the altered Bash Uploader",
+      "source": "https://about.codecov.io/security-update/",
+      "createdAt": "2026-12-13T23:50:56.230Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.211.156.78",
+      "note": "IP Codecov found likely tied to the threat actor's accounts",
+      "source": "https://about.codecov.io/security-update/",
+      "createdAt": "2026-12-13T23:50:56.230Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.27.192.99",
+      "note": "IP Codecov listed as possibly related, not confirmed by Codecov",
+      "source": "https://about.codecov.io/security-update/",
+      "createdAt": "2026-12-13T23:50:56.230Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.71.67.56",
+      "note": "IP Codecov listed as possibly related, not confirmed by Codecov",
+      "source": "https://about.codecov.io/security-update/",
+      "createdAt": "2026-12-13T23:50:56.230Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "218.92.0.247",
+      "note": "IP Codecov listed as possibly related, not confirmed by Codecov",
+      "source": "https://about.codecov.io/security-update/",
+      "createdAt": "2026-12-13T23:50:56.230Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "37.203.243.207",
+      "note": "IP Codecov listed as possibly related, not confirmed by Codecov",
+      "source": "https://about.codecov.io/security-update/",
+      "createdAt": "2026-12-13T23:50:56.230Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.146.164.164",
+      "note": "IP Codecov listed as possibly related, not confirmed by Codecov",
+      "source": "https://about.codecov.io/security-update/",
+      "createdAt": "2026-12-13T23:50:56.230Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "79.135.72.34",
+      "note": "Codecov says this IP was used to modify the Bash Uploader script",
+      "source": "https://about.codecov.io/security-update/",
+      "createdAt": "2026-12-13T23:50:56.230Z"
+    }
+  ],
+  "references": [
+    "https://about.codecov.io/security-update/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Codecov: Bash Uploader altered to send customers' CI secrets out",
+      "summary": "Codecov disclosed on 15 April 2021 that, from 31 January, a third party had repeatedly modified its Bash Uploader script so that it sent the environment of customers' continuous-integration runs, including credentials, tokens and keys, to a server outside Codecov. The company said an error in its Docker image creation process let the actor extract the Google Cloud Storage key needed to change the script; a customer spotted a checksum mismatch on 1 April. The uploaders built on the script for GitHub Actions, CircleCI and Bitrise were also affected; Codecov reported the matter to law enforcement and later published the IP addresses involved."
+    },
+    "fr": {
+      "title": "Codecov : le Bash Uploader modifié pour exfiltrer les secrets CI des clients",
+      "summary": "Codecov a révélé le 15 avril 2021 qu'à partir du 31 janvier un tiers avait modifié à plusieurs reprises son script Bash Uploader afin qu'il envoie l'environnement des exécutions d'intégration continue de ses clients, y compris identifiants, jetons et clés, vers un serveur extérieur à Codecov. L'entreprise explique qu'une erreur dans son processus de création d'images Docker a permis à l'acteur d'extraire la clé Google Cloud Storage nécessaire pour modifier le script ; un client a repéré une somme de contrôle discordante le 1er avril. Les outils d'envoi bâtis sur ce script pour GitHub Actions, CircleCI et Bitrise étaient aussi touchés ; Codecov a saisi les forces de l'ordre et a ensuite publié les adresses IP en cause."
+    }
+  },
+  "publishedAt": "2026-12-13T23:50:56.175Z",
+  "createdAt": "2026-12-13T23:50:56.175Z",
+  "updatedAt": "2026-12-13T23:50:56.175Z"
+}

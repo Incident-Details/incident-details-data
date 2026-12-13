@@ -1,0 +1,68 @@
+{
+  "id": "INC-2024-07832",
+  "state": "published",
+  "source": {
+    "key": "id:2024-07-18-zettai",
+    "hash": "eebc58bfec2fe239a83ca22dbc65e1775fc6280e714213a3e234363080cf7f16"
+  },
+  "disclosedOn": "2024-07-18",
+  "occurredOn": "2024-07-18",
+  "confirmedOn": "2024-07-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "motive": "financial",
+    "actorType": "state"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "stateAttributions": [
+    {
+      "basis": "victim-statement",
+      "source": "https://wazirx.com/blog/wazirx-cyber-attack-day-wise-report/",
+      "country": "KP",
+      "certainty": "stated"
+    }
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Zettai"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50064",
+      "name": "Zettai"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50065",
+      "name": "Liminal"
+    }
+  ],
+  "references": [
+    "https://wazirx.com/blog/preliminary-report-cyber-attack-on-wazirx-multisig-wallet/",
+    "https://wazirx.com/blog/important-update-cyber-attack-incident-and-measures-to-protect-your-assets/",
+    "https://wazirx.com/blog/wazirx-announces-bounty/",
+    "https://wazirx.com/blog/wazirx-cyber-attack-day-wise-report/"
+  ],
+  "texts": {
+    "en": {
+      "title": "WazirX: over $230 million stolen from a multisig wallet",
+      "summary": "Indian crypto exchange WazirX reported on 18 July 2024 a cyber attack on one of its multisig wallets, run on Liminal's custody infrastructure, with a loss it put at more than $230 million. Its preliminary report said what Liminal's interface showed did not match what the signers actually approved, and it suspects the payload was swapped to hand wallet control to the attacker. WazirX paused deposits, withdrawals and trading, offered a bounty of up to $23 million and later cited a joint US, Japan and South Korea statement linking North Korea to $235 million stolen from it; Zettai Pte Ltd, the company behind the platform, then sought a moratorium and a scheme of arrangement in Singapore."
+    },
+    "fr": {
+      "title": "WazirX : plus de 230 millions de dollars volés dans un portefeuille multisig",
+      "summary": "La plateforme indienne de cryptomonnaies WazirX a signalé le 18 juillet 2024 une cyberattaque contre l'un de ses portefeuilles multisignatures, géré sur l'infrastructure de conservation de Liminal, avec une perte qu'elle chiffre à plus de 230 millions de dollars. Son rapport préliminaire indique que ce qu'affichait l'interface de Liminal ne correspondait pas à ce que les signataires ont réellement approuvé, et elle soupçonne un remplacement de la transaction pour céder le contrôle du portefeuille à l'attaquant. WazirX a suspendu dépôts, retraits et échanges, proposé une prime allant jusqu'à 23 millions de dollars et a ensuite cité une déclaration commune des États-Unis, du Japon et de la Corée du Sud liant la Corée du Nord à 235 millions de dollars dérobés chez elle ; Zettai Pte Ltd, la société derrière la plateforme, a ensuite demandé un moratoire et un plan de restructuration à Singapour."
+    }
+  },
+  "publishedAt": "2026-12-13T23:50:57.186Z",
+  "createdAt": "2026-12-13T23:50:57.186Z",
+  "updatedAt": "2026-12-13T23:50:57.186Z"
+}

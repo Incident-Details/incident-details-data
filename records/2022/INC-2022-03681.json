@@ -2,29 +2,44 @@
   "id": "INC-2022-03681",
   "state": "published",
   "source": {
-    "key": "rl:yanluowang:hotnewsstraightfromcisco:2022-08-18",
-    "hash": "07a44fe369ecd099947295d428dbf9d066c37d82344bef84dc9db148582ea23f"
+    "key": "id:2022-08-10-cisco-systems",
+    "hash": "6a4f1d3083f8d69c0c1404cba79dae6541563b3a945b83b818641b7cbde86ff3"
   },
-  "disclosedOn": "2022-08-18",
+  "disclosedOn": "2022-08-10",
+  "confirmedOn": "2022-08-10",
   "claim": {
-    "claimedOn": "2022-08-18"
+    "claimedOn": "2022-08-18",
+    "victimResponse": "confirmed",
+    "responseOn": "2022-09-11",
+    "responseSource": "https://sec.cloudapps.cisco.com/security/center/resources/corp_network_security_incident",
+    "checkedOn": "2026-12-13"
   },
   "classification": {
-    "confidence": "claimed",
-    "impact": "extortion",
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "social-engineering",
     "motive": "financial",
+    "responseStatus": "resolved",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "manufacturing"
+  ],
+  "countries": [
+    "US"
   ],
   "tags": [
-    "ransomware",
+    "yanluowang",
     "leak-site",
-    "yanluowang"
+    "vishing",
+    "mfa-fatigue"
   ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "credentials"
+  },
   "victim": {
-    "name": "Hot news straight from Cisco"
+    "name": "Cisco Systems"
   },
   "actorNames": [
     "Yanluowang"
@@ -32,33 +47,742 @@
   "parties": [
     {
       "role": "victim",
-      "ref": "ORG-35333",
-      "name": "Hot news straight from Cisco"
+      "ref": "ORG-04632",
+      "name": "Cisco Systems"
     },
     {
       "role": "actor",
       "ref": "ACT-01506",
       "name": "Yanluowang",
-      "basis": "self-claimed"
+      "certainty": "suspected",
+      "basis": "vendor-report",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/"
+    },
+    {
+      "role": "malware",
+      "ref": "malware/cobalt-strike",
+      "name": "Cobalt Strike"
+    },
+    {
+      "role": "malware",
+      "ref": "malware/mimikatz",
+      "name": "Mimikatz"
     }
   ],
-  "crosswalk": {
-    "ransomlook": "yanluowang|Hot news straight from Cisco"
-  },
+  "techniques": [
+    "T1003.001",
+    "T1003.002",
+    "T1003.003",
+    "T1012",
+    "T1021",
+    "T1036.005",
+    "T1048",
+    "T1070",
+    "T1070.001",
+    "T1071.001",
+    "T1078",
+    "T1090.003",
+    "T1098.005",
+    "T1112",
+    "T1136.001",
+    "T1219",
+    "T1546.012",
+    "T1562.004",
+    "T1566",
+    "T1569.002",
+    "T1573.002",
+    "T1621"
+  ],
+  "iocs": [
+    {
+      "type": "domain",
+      "value": "cisco-help.cf",
+      "note": "Cisco look-alike domain Talos tied to the attack",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "domain",
+      "value": "cisco-helpdesk.cf",
+      "note": "Cisco look-alike domain Talos tied to the attack",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "domain",
+      "value": "ciscovpn1.com",
+      "note": "Cisco look-alike domain Talos tied to the attack",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "domain",
+      "value": "ciscovpn2.com",
+      "note": "Cisco look-alike domain Talos tied to the attack",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "domain",
+      "value": "ciscovpn3.com",
+      "note": "Cisco look-alike domain Talos tied to the attack",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "domain",
+      "value": "devcisco.com",
+      "note": "Cisco look-alike domain Talos tied to the attack",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "domain",
+      "value": "devciscoprograms.com",
+      "note": "Cisco look-alike domain Talos tied to the attack",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "domain",
+      "value": "helpzonecisco.com",
+      "note": "Cisco look-alike domain Talos tied to the attack",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "domain",
+      "value": "kazaboldu.net",
+      "note": "Domain Talos tied to the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "domain",
+      "value": "mycisco-helpdesk.ml",
+      "note": "Cisco look-alike domain Talos tied to the attack",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "domain",
+      "value": "mycisco.cf",
+      "note": "Cisco look-alike domain Talos tied to the attack",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "domain",
+      "value": "mycisco.gq",
+      "note": "Cisco look-alike domain Talos tied to the attack",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "domain",
+      "value": "primecisco.com",
+      "note": "Cisco look-alike domain Talos tied to the attack",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "domain",
+      "value": "pwresetcisco.com",
+      "note": "Cisco look-alike domain Talos tied to the attack",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "email",
+      "value": "costacancordia@protonmail.com",
+      "note": "Email address Talos listed as an indicator of the attack",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "104.131.30.201",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "108.191.224.47",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "131.150.216.118",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "134.209.88.140",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "138.68.227.71",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "139.177.192.145",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "139.60.160.20",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "139.60.161.99",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "143.198.110.248",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "143.198.131.210",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "159.65.246.188",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "161.35.137.163",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "162.33.177.27",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "162.33.178.244",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "162.33.179.17",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "165.227.219.211",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "165.227.23.218",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "165.232.154.73",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "166.205.190.23",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "167.99.160.91",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "172.56.42.39",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "172.58.220.52",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "172.58.239.34",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "174.205.239.164",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "176.59.109.115",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "178.128.171.206",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.100.244",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.101.10",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.101.13",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.101.15",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.101.16",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.101.2",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.101.20",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.101.34",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.101.45",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.101.6",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.101.65",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.101.73",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.101.79",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.102.242",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "185.220.102.250",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "192.241.133.130",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "194.165.16.98",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "195.149.87.136",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "24.6.144.43",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.145.67.170",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.227.255.215",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.32.141.138",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.32.228.189",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.32.228.190",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.55.36.143",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.61.136.207",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.61.136.5",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "45.61.136.83",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "46.161.27.117",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "5.165.200.7",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "52.154.0.241",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "64.227.0.177",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "64.4.238.56",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "65.188.102.43",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "66.42.97.210",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "67.171.114.251",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "68.183.200.63",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "68.46.232.60",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "73.153.192.98",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "74.119.194.203",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "74.119.194.4",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "76.22.236.142",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "82.116.32.77",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "87.251.67.41",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "ipv4",
+      "value": "94.142.241.194",
+      "note": "IP address Talos associated with the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "sha256",
+      "value": "184a2570d71eedc3c77b63fd9d2a066cd025d20ceef0f75d428c6f7e5c6965f3",
+      "note": "File hash Talos observed in the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "sha256",
+      "value": "2fc5bf9edcfa19d48e235315e8f571638c99a1220be867e24f3965328fe94a03",
+      "note": "File hash Talos observed in the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "sha256",
+      "value": "542c9da985633d027317e9a226ee70b4f0742dcbc59dfd2d4e59977bb870058d",
+      "note": "File hash Talos observed in the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "sha256",
+      "value": "61176a5756c7b953bc31e5a53580d640629980a344aa5ff147a20fb7d770b610",
+      "note": "File hash Talos observed in the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "sha256",
+      "value": "753952aed395ea845c52e3037f19738cfc9a415070515de277e1a1baeff20647",
+      "note": "File hash Talos observed in the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "sha256",
+      "value": "8df89eef51cdf43b2a992ade6ad998b267ebb5e61305aeb765e4232e66eaf79a",
+      "note": "File hash Talos observed in the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "sha256",
+      "value": "8e5733484982d0833abbd9c73a05a667ec2d9d005bbf517b1c8cd4b1daf57190",
+      "note": "File hash Talos observed in the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "sha256",
+      "value": "99be6e7e31f0a1d7eebd1e45ac3b9398384c1f0fa594565137abb14dc28c8a7f",
+      "note": "File hash Talos observed in the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "sha256",
+      "value": "bb62138d173de997b36e9b07c20b2ca13ea15e9e6cd75ea0e8162e0d3ded83b7",
+      "note": "File hash Talos observed in the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    },
+    {
+      "type": "sha256",
+      "value": "eb3452c64970f805f1448b78cd3c05d851d758421896edd5dfbe68e08e783d18",
+      "note": "File hash Talos observed in the attack on Cisco",
+      "source": "https://blog.talosintelligence.com/recent-cyber-attack/",
+      "createdAt": "2026-12-13T23:50:56.451Z"
+    }
+  ],
   "references": [
+    "https://blog.talosintelligence.com/recent-cyber-attack/",
+    "https://sec.cloudapps.cisco.com/security/center/resources/corp_network_security_incident",
     "https://www.ransomlook.io/group/yanluowang"
   ],
   "texts": {
     "en": {
-      "title": "Hot news straight from Cisco ransomware attack (Yanluowang, 2022)",
-      "summary": "Hot news straight from Cisco was named on the Yanluowang data-leak (extortion) site on 18 August 2022. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Cisco Systems: vishing and MFA fatigue open corporate network to attacker",
+      "summary": "Cisco disclosed on 10 August 2022 that it had detected an intrusion on its corporate network on 24 May 2022. Its Talos unit said the attacker took an employee's Cisco credentials from a personal Google account that synced browser passwords, then used voice phishing and repeated MFA push requests to get onto the VPN, escalated to domain controllers and stole the contents of one employee's Box folder and employee authentication data from Active Directory; no ransomware was deployed. Talos assessed with moderate to high confidence that the attacker was an initial access broker with ties to UNC2447, Lapsus$ and the Yanluowang ransomware operators. Yanluowang listed Cisco on its leak site; Cisco said the files posted on 11 September matched what it had already disclosed."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Hot news straight from Cisco (Yanluowang, 2022)",
-      "summary": "Hot news straight from Cisco a été désigné sur le site de fuite (extorsion) du groupe Yanluowang le 18 août 2022. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Cisco Systems : hameçonnage vocal et saturation MFA ouvrent son réseau interne",
+      "summary": "Cisco a révélé le 10 août 2022 avoir détecté le 24 mai 2022 une intrusion dans son réseau d'entreprise. Son équipe Talos explique que l'attaquant a obtenu les identifiants Cisco d'un employé via un compte Google personnel qui synchronisait les mots de passe du navigateur, puis a utilisé l'hameçonnage vocal et des demandes MFA répétées pour accéder au VPN, est monté jusqu'aux contrôleurs de domaine et a dérobé le contenu du dossier Box d'un employé ainsi que des données d'authentification d'employés issues d'Active Directory ; aucun rançongiciel n'a été déployé. Talos estime avec une confiance moyenne à élevée que l'attaquant était un courtier en accès initial lié à UNC2447, à Lapsus$ et aux opérateurs du rançongiciel Yanluowang. Yanluowang a affiché Cisco sur son site de fuite ; Cisco a indiqué que les fichiers publiés le 11 septembre correspondaient à ce qu'elle avait déjà divulgué."
     }
   },
   "publishedAt": "2022-08-18T12:00:00.000Z",
   "createdAt": "2026-12-01T22:16:51.533Z",
-  "updatedAt": "2026-12-01T22:16:51.533Z"
+  "updatedAt": "2026-12-13T23:50:56.470Z"
 }

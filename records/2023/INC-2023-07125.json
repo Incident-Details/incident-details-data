@@ -1,0 +1,137 @@
+{
+  "id": "INC-2023-07125",
+  "state": "published",
+  "source": {
+    "key": "id:2023-03-13-euler-finance",
+    "hash": "3d50215dd96778e5eb2d52b9250cece9e20b0819411e4997e4b46ec96970b09f"
+  },
+  "disclosedOn": "2023-03-13",
+  "occurredOn": "2023-03-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "vector": "vulnerability-exploit",
+    "motive": "financial",
+    "responseStatus": "resolved"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "victim": {
+    "name": "Euler Finance"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50060",
+      "name": "Euler Finance"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/euler-protocol",
+      "name": "Euler Protocol"
+    }
+  ],
+  "iocs": [
+    {
+      "type": "crypto-address",
+      "value": "0x036cec1a199234fc02f72d29e596a09440825f1c",
+      "note": "Exploit smart contract deployed by the attacker (Euler Exploit Contract 2)",
+      "source": "https://www.euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery",
+      "createdAt": "2026-12-13T23:50:56.627Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "0x0d1b0c32b52583fd155ea6a2df10214270da9843",
+      "note": "Attacker-controlled address that received 20M DAI",
+      "source": "https://www.euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery",
+      "createdAt": "2026-12-13T23:50:56.627Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "0x46e0be2df97dac791fc8e30cf2b2e4f58c50cf55",
+      "note": "One of four attacker addresses that received ETH and DAI",
+      "source": "https://www.euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery",
+      "createdAt": "2026-12-13T23:50:56.627Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "0x5f259d0b76665c337c6104145894f4d1d2758b8c",
+      "note": "Euler Finance Exploiter 3, front-running address that stole about $8.8M",
+      "source": "https://www.euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery",
+      "createdAt": "2026-12-13T23:50:56.627Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "0x8765a35394c98e81b9d56d44248e1199d8e38a4c",
+      "note": "One of four attacker addresses that received ETH and DAI",
+      "source": "https://www.euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery",
+      "createdAt": "2026-12-13T23:50:56.627Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "0xa1b44d4b5b4c361f51e029b81bf2db9cf4d8e676",
+      "note": "One of four attacker addresses that received ETH and DAI",
+      "source": "https://www.euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery",
+      "createdAt": "2026-12-13T23:50:56.627Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "0xb2698c2d99ad2c302a95a8db26b08d17a77cedd4",
+      "note": "Euler Finance Exploiter 1, the main attacker address per Euler",
+      "source": "https://www.euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery",
+      "createdAt": "2026-12-13T23:50:56.627Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "0xb66cd966670d962c227b3eaba30a872dbfb995db",
+      "note": "Euler Finance Exploiter 2, attacker address holding most stolen funds",
+      "source": "https://www.euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery",
+      "createdAt": "2026-12-13T23:50:56.627Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "0xc4e04ac48639ff077ebb36e7cfe0c4993b7b208e",
+      "note": "One of four attacker addresses that received ETH and DAI",
+      "source": "https://www.euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery",
+      "createdAt": "2026-12-13T23:50:56.627Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "0xc66dfa84bc1b93df194bd964a41282da65d73c9a",
+      "note": "Euler Finance Exploiter 4, attacker address used to move ETH",
+      "source": "https://www.euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery",
+      "createdAt": "2026-12-13T23:50:56.627Z"
+    },
+    {
+      "type": "crypto-address",
+      "value": "0xebc29199c817dc47ba12e3f86102564d640cbf99",
+      "note": "Copy of the exploit contract deployed by Exploiter 3",
+      "source": "https://www.euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery",
+      "createdAt": "2026-12-13T23:50:56.627Z"
+    },
+    {
+      "type": "email",
+      "value": "sheeps4music@xyzmailhub.com",
+      "note": "Email the attacker gave, which Euler used to contact them",
+      "source": "https://www.euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery",
+      "createdAt": "2026-12-13T23:50:56.627Z"
+    }
+  ],
+  "references": [
+    "https://www.euler.finance/blog/war-peace-behind-the-scenes-of-eulers-240m-exploit-recovery"
+  ],
+  "texts": {
+    "en": {
+      "title": "Euler Finance: lending protocol drained, then all funds returned",
+      "summary": "On 13 March 2023 an attacker exploited the Euler lending protocol on Ethereum, taking assets Euler Labs puts at about $197 million. In its account, Euler says the attacker abused a missing health check in the donateToReserves function to make their own position liquidatable and then liquidate it for a bonus larger than the donation. Over about three weeks of on-chain messages, emails and calls, during which some funds were sent to Tornado Cash and to an address attributed to Lazarus, the attacker returned the stolen assets; Euler says 100% were recovered."
+    },
+    "fr": {
+      "title": "Euler Finance : protocole de prêt vidé, puis fonds intégralement rendus",
+      "summary": "Le 13 mars 2023, un attaquant a exploité le protocole de prêt Euler sur Ethereum et emporté des actifs qu'Euler Labs évalue à environ 197 millions de dollars. Selon son récit, l'attaquant a profité de l'absence de contrôle de santé dans la fonction donateToReserves pour rendre sa propre position liquidable, puis la liquider en touchant une prime supérieure au don. Après environ trois semaines de messages sur la blockchain, de courriels et d'appels, pendant lesquelles une partie des fonds est passée par Tornado Cash et vers une adresse attribuée à Lazarus, l'attaquant a rendu les actifs volés ; Euler indique les avoir récupérés à 100 %."
+    }
+  },
+  "publishedAt": "2026-12-13T23:50:56.622Z",
+  "createdAt": "2026-12-13T23:50:56.622Z",
+  "updatedAt": "2026-12-13T23:50:56.622Z"
+}
