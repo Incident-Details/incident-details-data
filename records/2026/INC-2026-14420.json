@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14420",
+  "state": "published",
+  "source": {
+    "key": "rl:pear:mississippidepartmentoftransportation",
+    "hash": "b760683b1279594796d296b57c4fb0de484095c03a46e1f9376372d2a9a2e9b5"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "pear"
+  ],
+  "victim": {
+    "name": "Mississippi Department of Transportation"
+  },
+  "actorNames": [
+    "PEAR"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50093",
+      "name": "Mississippi Department of Transportation"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00252",
+      "name": "PEAR",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "pear|Mississippi Department of Transportation"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/pear"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mississippi Department of Transportation ransomware attack (PEAR, 2026)",
+      "summary": "Mississippi Department of Transportation was named on the PEAR data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mississippi Department of Transportation (PEAR, 2026)",
+      "summary": "Mississippi Department of Transportation a été désigné sur le site de fuite (extorsion) du groupe PEAR le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:13.791Z",
+  "updatedAt": "2026-12-14T05:46:13.791Z"
+}

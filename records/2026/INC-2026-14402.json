@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-14402",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-youvape",
+    "hash": "79633e08b0899382e55014eb84846a29dcda0174f737c63de8aaeaf307f50d3b"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "YouVape"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50078",
+      "name": "YouVape"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#you-vape-2026-12-10",
+    "https://www.cyberattaque.org/youvape-victime-dune-cyberattaque-les-coordonnees-de-ses-clients-en-fuite/"
+  ],
+  "texts": {
+    "en": {
+      "title": "YouVape: intruder views customer data in internal tool",
+      "summary": "French e-cigarette retailer YouVape told customers by email that on 10 December 2026 an unauthorised person had accessed one of its internal management tools and been able to view some customer data, as shown by Bonjour la fuite and reported by Cyberattaque.org. The data includes names and email addresses and, depending on the customer, postal addresses, phone numbers, dates of birth and order details such as dates, amounts and payment method; passwords and bank details were not affected. The company said the access was detected and blocked the same day, the flaw was fixed and the CNIL was notified; it gave no count."
+    },
+    "fr": {
+      "title": "YouVape : un intrus consulte des données clients dans un outil interne",
+      "summary": "Le revendeur français de cigarettes électroniques YouVape a informé ses clients par courriel que le 10 décembre 2026 une personne non autorisée avait accédé à l'un de ses outils internes de gestion et pu consulter certaines données clients, selon le message relayé par Bonjour la fuite et Cyberattaque.org. Sont concernés les noms et adresses électroniques et, selon les cas, l'adresse postale, le téléphone, la date de naissance et des données de commandes comme les dates, montants et moyen de paiement ; ni les mots de passe ni les données bancaires ne sont touchés. L'entreprise dit avoir détecté et bloqué l'accès le jour même, corrigé la faille et notifié la CNIL ; elle n'a pas donné de nombre."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:35.241Z",
+  "createdAt": "2026-12-14T05:45:35.241Z",
+  "updatedAt": "2026-12-14T05:45:35.241Z"
+}

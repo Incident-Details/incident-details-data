@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14424",
+  "state": "published",
+  "source": {
+    "key": "rl:scarlettgroup:yanfeng",
+    "hash": "d01de4ff2f86e3a5a9760d002cb3bc206e9612ff8989def450399dabb3156de8"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "scarlettgroup"
+  ],
+  "victim": {
+    "name": "yanfeng.com"
+  },
+  "actorNames": [
+    "Scarlettgroup"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50097",
+      "name": "yanfeng.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01326",
+      "name": "Scarlettgroup",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "scarlettgroup|yanfeng.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/scarlettgroup"
+  ],
+  "texts": {
+    "en": {
+      "title": "yanfeng.com ransomware attack (Scarlettgroup, 2026)",
+      "summary": "yanfeng.com was named on the Scarlettgroup data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre yanfeng.com (Scarlettgroup, 2026)",
+      "summary": "yanfeng.com a été désigné sur le site de fuite (extorsion) du groupe Scarlettgroup le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:14.187Z",
+  "updatedAt": "2026-12-14T05:46:14.187Z"
+}

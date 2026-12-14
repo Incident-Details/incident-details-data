@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-14399",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-01-surutto-kansai",
+    "hash": "f8839f7b9d0abd2bca94d9355d5d72683f786f60a191e860f75838232d365bb5"
+  },
+  "disclosedOn": "2026-12-01",
+  "confirmedOn": "2026-12-01",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 6
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Surutto KANSAI"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50074",
+      "name": "Surutto KANSAI"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50075",
+      "name": "Wellnet"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/14/57031.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Surutto KANSAI: QRtto ticket platform accessed, six members' data",
+      "summary": "Surutto KANSAI, operator of the Kansai digital ticket service Surutto QRtto, said on 1 December 2026 that platform provider Wellnet had reported on 26 November unauthorised access by a third party to the platform, attributed to a configuration problem Wellnet has since corrected, Scan reported. Names, email addresses, phone numbers, birth years, gender and area codes of six members may have been viewed or taken; the affected members were emailed the same day."
+    },
+    "fr": {
+      "title": "Surutto KANSAI : plateforme de billets QRtto consultée, six membres touchés",
+      "summary": "Surutto KANSAI, exploitant du service de billets numériques du Kansai Surutto QRtto, a indiqué le 1er décembre 2026 que le fournisseur de la plateforme, Wellnet, lui avait signalé le 26 novembre un accès non autorisé d'un tiers, attribué à un problème de configuration depuis corrigé, a rapporté Scan. Noms, courriels, téléphones, années de naissance, sexe et codes de zone de six membres ont pu être consultés ou dérobés ; les membres concernés ont été prévenus le jour même."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:34.995Z",
+  "createdAt": "2026-12-14T05:45:34.995Z",
+  "updatedAt": "2026-12-14T05:45:34.995Z"
+}

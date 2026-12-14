@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14411",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-13-cooperative-u",
+    "hash": "fd896b185bd23e52038a595f2a32b5c4496840d5c428114876cf369f54c66fc4"
+  },
+  "eventKey": "chain:rl-n0n-bazaarvoice",
+  "disclosedOn": "2026-12-13",
+  "confirmedOn": "2026-12-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Coopérative U"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50087",
+      "name": "Coopérative U"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48292",
+      "name": "Bazaarvoice"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13152",
+      "source": "https://bonjourlafuite.eu.org/#cooperative-u-2026-12-13",
+      "createdAt": "2026-12-14T05:45:36.250Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#cooperative-u-2026-12-13",
+    "https://www.cyberattaque.org/super-u-les-achats-des-clients-exposes-apres-une-cyberattaque-mondiale/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Coopérative U: Courses U customers' data exposed via Bazaarvoice",
+      "summary": "Coopérative U, the French retail cooperative behind Super U and Hyper U, told customers by email, published by Bonjour la fuite on 13 December 2026, that its review provider Bazaarvoice had notified it in late November of an intrusion by an unauthorised third party. Names, email addresses, postal codes, purchases and order amounts of customers of its Courses U site and app may have been exposed, but no bank data or plaintext passwords; it stopped the service on 3 December, notified the CNIL and is filing a complaint. It gave no count of customers affected."
+    },
+    "fr": {
+      "title": "Coopérative U : données de clients de Courses U exposées via Bazaarvoice",
+      "summary": "Coopérative U, la coopérative de Super U et Hyper U, a informé ses clients par courriel, publié par Bonjour la fuite le 13 décembre 2026, que son prestataire d'avis Bazaarvoice lui avait signalé fin novembre l'intrusion d'un tiers non autorisé. Noms, adresses électroniques, codes postaux, achats et montants de commandes des clients du site et de l'application Courses U ont pu être exposés, sans données bancaires ni mots de passe en clair ; le service a été arrêté le 3 décembre, la CNIL notifiée et une plainte est en cours. Le nombre de clients concernés n'a pas été donné."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:36.245Z",
+  "createdAt": "2026-12-14T05:45:36.245Z",
+  "updatedAt": "2026-12-14T05:45:36.245Z"
+}

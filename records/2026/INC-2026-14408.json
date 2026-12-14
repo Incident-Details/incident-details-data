@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-14408",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-ultramar",
+    "hash": "66e2640577200a76e6c74d5da2ab7db66b5023f75d4b9de6166e63168a778eb9"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "MX"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Ultramar"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50084",
+      "name": "Ultramar"
+    }
+  ],
+  "references": [
+    "https://quintafuerza.mx/quintana-roo/ciberataque-retraso-operaciones-ultramar-fin-de-semana/",
+    "https://riviera-maya-news.com/ultramar-ferry-passenger-services-affected-by-weekend-cyberattack/2026.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ultramar: cyberattack knocks out ferry ticketing in Quintana Roo",
+      "summary": "Mexican ferry operator Ultramar said on 11 December 2026 that its system had been breached in a cyberattack, Riviera Maya News and Quinta Fuerza reported. Its website went offline and its ticket sales system stopped working, so tickets were issued by hand at the terminals, delaying departures between Cancún and Isla Mujeres and between Playa del Carmen and Cozumel; the site was still down on 12 December. The company has not said whether data was taken or who was behind the attack."
+    },
+    "fr": {
+      "title": "Ultramar : une cyberattaque paralyse la billetterie des ferries au Quintana Roo",
+      "summary": "Le transporteur maritime mexicain Ultramar a indiqué le 11 décembre 2026 que son système avait été compromis par une cyberattaque, ont rapporté Riviera Maya News et Quinta Fuerza. Son site est tombé et son système de vente de billets ne fonctionnait plus : les billets ont été émis à la main aux terminaux, ce qui a retardé les départs entre Cancún et Isla Mujeres et entre Playa del Carmen et Cozumel ; le site était toujours hors ligne le 12 décembre. L'entreprise n'a pas dit si des données avaient été dérobées ni qui était derrière l'attaque."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:35.919Z",
+  "createdAt": "2026-12-14T05:45:35.920Z",
+  "updatedAt": "2026-12-14T05:45:35.920Z"
+}

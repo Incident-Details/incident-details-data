@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14436",
+  "state": "published",
+  "source": {
+    "key": "rl:play:maschekautomobile",
+    "hash": "6b8b23faaceb9892854379136b76794f0916c47c4fd4315d493a268b1e9dda2a"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "Maschek Automobile GmbH"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50109",
+      "name": "Maschek Automobile GmbH"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|Maschek Automobile GmbH"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "Maschek Automobile GmbH ransomware attack (Play, 2026)",
+      "summary": "Maschek Automobile GmbH was named on the Play data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Maschek Automobile GmbH (Play, 2026)",
+      "summary": "Maschek Automobile GmbH a été désigné sur le site de fuite (extorsion) du groupe Play le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:15.294Z",
+  "updatedAt": "2026-12-14T05:46:15.294Z"
+}

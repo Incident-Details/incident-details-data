@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14422",
+  "state": "published",
+  "source": {
+    "key": "rl:pear:southernmedical",
+    "hash": "60fa1b6ab9ed2ddd7da6d0047d0023c93896f548566a9775220d632a3e5f2a9c"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "pear"
+  ],
+  "victim": {
+    "name": "Southern Medical Corporation, Inc"
+  },
+  "actorNames": [
+    "PEAR"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50095",
+      "name": "Southern Medical Corporation, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00252",
+      "name": "PEAR",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "pear|Southern Medical Corporation, Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/pear"
+  ],
+  "texts": {
+    "en": {
+      "title": "Southern Medical Corporation, Inc ransomware attack (PEAR, 2026)",
+      "summary": "Southern Medical Corporation, Inc was named on the PEAR data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Southern Medical Corporation, Inc (PEAR, 2026)",
+      "summary": "Southern Medical Corporation, Inc a été désigné sur le site de fuite (extorsion) du groupe PEAR le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:13.977Z",
+  "updatedAt": "2026-12-14T05:46:13.977Z"
+}

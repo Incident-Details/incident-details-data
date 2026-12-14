@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14429",
+  "state": "published",
+  "source": {
+    "key": "rl:orova:dynamatictechnologies",
+    "hash": "9fe452aa15cdbc7146aa74c259bdc758ecd3efc5617d50967401cc5a27318488"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "information"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "orova"
+  ],
+  "victim": {
+    "name": "Dynamatic Technologies Limited"
+  },
+  "actorNames": [
+    "Orova"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50102",
+      "name": "Dynamatic Technologies Limited"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01434",
+      "name": "Orova",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "orova|Dynamatic Technologies Limited"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/orova"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dynamatic Technologies Limited ransomware attack (Orova, 2026)",
+      "summary": "Dynamatic Technologies Limited was named on the Orova data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Dynamatic Technologies Limited (Orova, 2026)",
+      "summary": "Dynamatic Technologies Limited a été désigné sur le site de fuite (extorsion) du groupe Orova le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:14.645Z",
+  "updatedAt": "2026-12-14T05:46:14.645Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-14444",
+  "state": "published",
+  "source": {
+    "key": "rl:alduin:atlantiquecaissessystemes",
+    "hash": "23e44a835d22694053e87522aa4b256785e8852e355900cbe695c462f168ed78"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "alduin"
+  ],
+  "victim": {
+    "name": "Atlantique Caisses Systèmes"
+  },
+  "actorNames": [
+    "Alduin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50117",
+      "name": "Atlantique Caisses Systèmes"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01585",
+      "name": "Alduin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "alduin|Atlantique Caisses Systèmes (ACS) | CRM DATA - 8K"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/alduin",
+    "https://www.cyberattaque.org/atlantique-caisses-systemes-les-donnees-de-8-000-clients-et-prospects-en-fuite-apres-une-cyberattaque/",
+    "https://frenchbreaches.com/alertes/atlantique-caisses-systemes-cyberattaque-fuite-donnees-crm-mxmmtqttw9i9dyffqsq"
+  ],
+  "texts": {
+    "en": {
+      "title": "Atlantique Caisses Systèmes ransomware attack (Alduin, 2026)",
+      "summary": "Atlantique Caisses Systèmes was named on the Alduin data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it. Cyberattaque.org and FrenchBreaches reported that the group claims a CRM export of about 8,000 client and prospect records of the western French cash-register and payment-terminal supplier, with company names, phone numbers, addresses, SIRET numbers, maintenance contracts and equipment serial numbers in the samples, and threatens publication around 17 December; the samples could not be verified and the company has not commented."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Atlantique Caisses Systèmes (Alduin, 2026)",
+      "summary": "Atlantique Caisses Systèmes a été désigné sur le site de fuite (extorsion) du groupe Alduin le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée. Selon Cyberattaque.org et FrenchBreaches, le groupe revendique un export CRM d'environ 8 000 fiches de clients et prospects de ce fournisseur de caisses enregistreuses et terminaux de paiement de l'Ouest, avec dans les échantillons noms d'entreprises, téléphones, adresses, numéros SIRET, contrats de maintenance et numéros de série d'équipements, et menace de publier vers le 17 décembre ; les échantillons n'ont pu être vérifiés et l'entreprise ne s'est pas exprimée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:15.997Z",
+  "updatedAt": "2026-12-14T07:00:00.000Z"
+}

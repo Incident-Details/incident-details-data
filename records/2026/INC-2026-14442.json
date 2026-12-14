@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14442",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:vromautomation",
+    "hash": "a049400a2ad230e691a5ee852b891a146b473097bb94c04c6e5194d4e192009a"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "VROM Automation"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50115",
+      "name": "VROM Automation"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|VROM Automation"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "VROM Automation ransomware attack (Qilin, 2026)",
+      "summary": "VROM Automation was named on the Qilin data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre VROM Automation (Qilin, 2026)",
+      "summary": "VROM Automation a été désigné sur le site de fuite (extorsion) du groupe Qilin le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:15.820Z",
+  "updatedAt": "2026-12-14T05:46:15.820Z"
+}

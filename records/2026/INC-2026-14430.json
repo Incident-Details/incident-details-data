@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14430",
+  "state": "published",
+  "source": {
+    "key": "rl:ven0m:jmco",
+    "hash": "be29db3c80888b1ef22bd621b8b0fcaadd3e038822ea3bc721280fe1db8c4d33"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ven0m"
+  ],
+  "victim": {
+    "name": "JMCO"
+  },
+  "actorNames": [
+    "Ven0m"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50103",
+      "name": "JMCO"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01619",
+      "name": "Ven0m",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ven0m|JMCO"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ven0m"
+  ],
+  "texts": {
+    "en": {
+      "title": "JMCO ransomware attack (Ven0m, 2026)",
+      "summary": "JMCO was named on the Ven0m data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre JMCO (Ven0m, 2026)",
+      "summary": "JMCO a été désigné sur le site de fuite (extorsion) du groupe Ven0m le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:14.748Z",
+  "updatedAt": "2026-12-14T05:46:14.748Z"
+}

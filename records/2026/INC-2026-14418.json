@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-14418",
+  "state": "withdrawn",
+  "mergedInto": "INC-2026-14300",
+  "source": {
+    "key": "rl:alduin:charliecraneparis",
+    "hash": "c58217432cd6acd11615aaaf21684f6450f8dc38a0f9407ed837574162cd2e57"
+  },
+  "disclosedOn": "2026-12-12",
+  "claim": {
+    "claimedOn": "2026-12-12"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "alduin"
+  ],
+  "victim": {
+    "name": "Charlie Crane Paris"
+  },
+  "actorNames": [
+    "Alduin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49958",
+      "name": "Charlie Crane Paris"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01585",
+      "name": "Alduin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "alduin|Charlie Crane Paris - 8.9GB"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/alduin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Charlie Crane Paris ransomware attack (Alduin, 2026)",
+      "summary": "Charlie Crane Paris was named on the Alduin data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Charlie Crane Paris (Alduin, 2026)",
+      "summary": "Charlie Crane Paris a été désigné sur le site de fuite (extorsion) du groupe Alduin le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-12T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:13.088Z",
+  "updatedAt": "2026-12-14T07:00:00.000Z"
+}

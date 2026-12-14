@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14428",
+  "state": "published",
+  "source": {
+    "key": "rl:soul:philippinegrocerybusiness",
+    "hash": "b46cb0bca07692d69f6c35efd44aa92d5a0033b0cd97ec2cb53ab34c26b06e9a"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "soul"
+  ],
+  "victim": {
+    "name": "Philippine grocery business"
+  },
+  "actorNames": [
+    "Soul"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50101",
+      "name": "Philippine grocery business"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01465",
+      "name": "Soul",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "soul|Philippine grocery business"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/soul"
+  ],
+  "texts": {
+    "en": {
+      "title": "Philippine grocery business ransomware attack (Soul, 2026)",
+      "summary": "Philippine grocery business was named on the Soul data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Philippine grocery business (Soul, 2026)",
+      "summary": "Philippine grocery business a été désigné sur le site de fuite (extorsion) du groupe Soul le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:14.541Z",
+  "updatedAt": "2026-12-14T05:46:14.541Z"
+}

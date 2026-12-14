@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14398",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-01-mori-building-hospitality",
+    "hash": "6cb1bdcfcc0198a53692e077ac18226fc33313d4ab19bd1088cb62681c5ea848"
+  },
+  "disclosedOn": "2026-12-01",
+  "confirmedOn": "2026-12-01",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 1200
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Mori Building Hospitality"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50073",
+      "name": "Mori Building Hospitality"
+    }
+  ],
+  "references": [
+    "https://www.mori-hospitality.com/ja/InfoAppendItems/file_preview/41/20261201",
+    "https://scan.netsecurity.ne.jp/article/2026/12/14/57030.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mori Building Hospitality: Ark Hills Club member logins exposed",
+      "summary": "Mori Building Hospitality, which runs Tokyo's Ark Hills Club, said on 1 December 2026 that a third party had accessed the club's member-only web pages without authorisation, found on 27 November. Names, email addresses, passwords and member numbers of up to 1,200 members holding a member-page ID may have leaked; no access to the separate member-management system has been found. The club website was suspended and a preliminary report made to the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "Mori Building Hospitality : identifiants des membres de l'Ark Hills Club exposés",
+      "summary": "Mori Building Hospitality, qui exploite l'Ark Hills Club à Tokyo, a indiqué le 1er décembre 2026 qu'un tiers avait accédé sans autorisation aux pages réservées aux membres du club, ce qui a été découvert le 27 novembre. Noms, courriels, mots de passe et numéros de membre de 1 200 membres au plus, titulaires d'un identifiant, ont pu fuiter ; aucun accès au système distinct de gestion des membres n'a été constaté. Le site du club a été suspendu et un rapport préliminaire adressé à la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:34.835Z",
+  "createdAt": "2026-12-14T05:45:34.835Z",
+  "updatedAt": "2026-12-14T05:45:34.835Z"
+}

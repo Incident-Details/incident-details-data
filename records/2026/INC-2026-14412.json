@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14412",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-13-nice-information-telecommunication",
+    "hash": "0448cb33d349b61c04010e830a78f3a3479e290daa0056454a407f0a0343e07a"
+  },
+  "disclosedOn": "2026-12-13",
+  "occurredOn": "2026-12-09",
+  "confirmedOn": "2026-12-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 45980
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "NICE Information & Telecommunication"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50088",
+      "name": "NICE Information & Telecommunication"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210213"
+  ],
+  "texts": {
+    "en": {
+      "title": "NICE Information & Telecommunication: 45,980 records stolen in hack",
+      "summary": "South Korean payment network company NICE Information & Telecommunication said on 13 December 2026 that outside attackers had accessed its MoneyPlus merchant service and its terminal shipment management system from about 11:28 p.m. on 9 December, and that it detected the intrusion on the morning of 10 December, Daily Secu reported. It put the leak at 45,980 records: contact details of 45,460 merchant staff and the IDs, passwords, names and contact details of 520 of its own head-office and agency staff; it said no card, account or resident registration numbers were involved. The company reported to the PIPC and financial regulators, patched the systems and engaged a forensic firm; it has not said how the attackers got in."
+    },
+    "fr": {
+      "title": "NICE Information & Telecommunication : 45 980 enregistrements volés",
+      "summary": "La société sud-coréenne de réseau de paiement NICE Information & Telecommunication a annoncé le 13 décembre 2026 que des attaquants extérieurs avaient accédé à son service pour commerçants MoneyPlus et à son système de gestion des expéditions de terminaux à partir du 9 décembre vers 23 h 28, et qu'elle avait détecté l'intrusion le 10 au matin, a rapporté Daily Secu. Elle chiffre la fuite à 45 980 enregistrements : les coordonnées de 45 460 employés de commerçants et les identifiants, mots de passe, noms et coordonnées de 520 de ses propres salariés du siège et des agences ; aucun numéro de carte, de compte ou d'identité ne serait concerné. L'entreprise a prévenu la PIPC et les régulateurs financiers, corrigé ses systèmes et fait appel à un cabinet d'investigation ; elle n'a pas dit comment les attaquants sont entrés."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:36.343Z",
+  "createdAt": "2026-12-14T05:45:36.343Z",
+  "updatedAt": "2026-12-14T05:45:36.343Z"
+}

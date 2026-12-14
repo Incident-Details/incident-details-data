@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14425",
+  "state": "published",
+  "source": {
+    "key": "rl:scarlettgroup:sasol",
+    "hash": "4ffe9e30d06edc2133b386d64c164a17cddef287a4f87e341d43cb7fe1014beb"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "scarlettgroup"
+  ],
+  "victim": {
+    "name": "sasol.com"
+  },
+  "actorNames": [
+    "Scarlettgroup"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50098",
+      "name": "sasol.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01326",
+      "name": "Scarlettgroup",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "scarlettgroup|sasol.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/scarlettgroup"
+  ],
+  "texts": {
+    "en": {
+      "title": "sasol.com ransomware attack (Scarlettgroup, 2026)",
+      "summary": "sasol.com was named on the Scarlettgroup data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre sasol.com (Scarlettgroup, 2026)",
+      "summary": "sasol.com a été désigné sur le site de fuite (extorsion) du groupe Scarlettgroup le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:14.275Z",
+  "updatedAt": "2026-12-14T05:46:14.275Z"
+}

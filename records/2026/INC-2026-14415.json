@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-14415",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-daewoo-st",
+    "hash": "13b24575ae84f6f9e593668b117bbbd86ae81251cc1b275a37ef01ee3e26ba5d"
+  },
+  "eventKey": "chain:id-2026-10-23-douzone-bizon",
+  "disclosedOn": "2026-12-14",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Daewoo ST"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50091",
+      "name": "Daewoo ST"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48936",
+      "name": "Douzone Bizon"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13504",
+      "source": "https://www.boannews.com/news/articleView.html?idxno=147979",
+      "createdAt": "2026-12-14T05:45:36.772Z"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=147979"
+  ],
+  "texts": {
+    "en": {
+      "title": "Daewoo ST: staff and payee data possibly taken in Douzone breach",
+      "summary": "Daewoo ST said Douzone Bizon told it on 19 November 2026 that data it kept in Douzone's ERP service may have leaked in the intrusion into Douzone's backup server, Boan News reported on 14 December. The data, described as encrypted, covers employee information and, for freelancers and other payees, names, resident registration numbers, contact details and addresses, with bank names and account numbers for some. No count was given."
+    },
+    "fr": {
+      "title": "Daewoo ST : données de salariés et de prestataires possiblement volées chez Douzone",
+      "summary": "Daewoo ST a indiqué que Douzone Bizon l'avait avertie le 19 novembre 2026 que des données qu'elle conservait dans le service ERP de Douzone avaient pu fuiter lors de l'intrusion dans le serveur de sauvegarde de Douzone, a rapporté Boan News le 14 décembre. Ces données, décrites comme chiffrées, comprennent des informations sur les salariés et, pour les indépendants et autres bénéficiaires de paiements, noms, numéros d'enregistrement de résident, coordonnées et adresses, avec pour certains le nom de la banque et le numéro de compte. Aucun nombre n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:36.767Z",
+  "createdAt": "2026-12-14T05:45:36.768Z",
+  "updatedAt": "2026-12-14T05:45:36.768Z"
+}

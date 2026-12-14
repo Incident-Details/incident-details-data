@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-14414",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-daesung-construction",
+    "hash": "5ba1a35e66af733ca0cd9b92d9ab7f6f02624120335315bb664df51e5430bfa6"
+  },
+  "eventKey": "chain:id-2026-10-23-douzone-bizon",
+  "disclosedOn": "2026-12-14",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "construction"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "victim": {
+    "name": "Daesung Construction"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50090",
+      "name": "Daesung Construction"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48936",
+      "name": "Douzone Bizon"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13504",
+      "source": "https://www.boannews.com/news/articleView.html?idxno=147979",
+      "createdAt": "2026-12-14T05:45:36.612Z"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=147979"
+  ],
+  "texts": {
+    "en": {
+      "title": "Daesung Construction: possible data leak in Douzone ERP breach",
+      "summary": "Daesung Construction said it had been told that personal data may have leaked through the intrusion into Douzone Bizon's ERP backup server, Boan News reported on 14 December 2026. The company said it was checking whether its encrypted backup had been accessed, whether it held personal data and whether anything had leaked; it did not say which data or how many people."
+    },
+    "fr": {
+      "title": "Daesung Construction : fuite possible de données via l'intrusion chez Douzone",
+      "summary": "Daesung Construction a indiqué avoir été avertie que des données personnelles avaient pu fuiter à la suite de l'intrusion dans le serveur de sauvegarde ERP de Douzone Bizon, a rapporté Boan News le 14 décembre 2026. L'entreprise dit vérifier si sa sauvegarde chiffrée a été consultée, si elle contient des données personnelles et si quelque chose a fuité ; elle n'a précisé ni les données ni le nombre de personnes."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:36.607Z",
+  "createdAt": "2026-12-14T05:45:36.607Z",
+  "updatedAt": "2026-12-14T05:45:36.607Z"
+}

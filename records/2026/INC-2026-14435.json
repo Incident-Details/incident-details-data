@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14435",
+  "state": "published",
+  "source": {
+    "key": "rl:play:westernscale",
+    "hash": "847e56178ac912b1bf83b25f8bcd6fe1f79aa3e419c4505a42ca1d28305ea738"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "Western Scale"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50108",
+      "name": "Western Scale"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|Western Scale"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "Western Scale ransomware attack (Play, 2026)",
+      "summary": "Western Scale was named on the Play data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Western Scale (Play, 2026)",
+      "summary": "Western Scale a été désigné sur le site de fuite (extorsion) du groupe Play le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:15.207Z",
+  "updatedAt": "2026-12-14T05:46:15.207Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-14413",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-13-sgcarmart",
+    "hash": "beaf9477bba0ead9ee9b358398c0defee6786060838919b3e8caae287063425d"
+  },
+  "disclosedOn": "2026-12-13",
+  "confirmedOn": "2026-12-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Sgcarmart"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50089",
+      "name": "Sgcarmart"
+    }
+  ],
+  "references": [
+    "https://goodyfeed.com/sgcarmart-mycarforum-membership-database-breached-addresses-vehicle-numbers-potentially-exposed/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sgcarmart: membership database shared with MyCarForum breached",
+      "summary": "Singapore car marketplace Sgcarmart told members by email on 13 December 2026 that there had been unauthorised access to part of its systems, affecting the membership database it shares with the MyCarForum forum. Names, email addresses, mobile numbers, dates of birth, home addresses and vehicle registration numbers may have been accessed, though not every account holds all of them; the company said it had found no evidence of misuse, reset members' passwords, brought in forensic specialists and notified the Personal Data Protection Commission. It has not said how many members are affected or how the intruders got in."
+    },
+    "fr": {
+      "title": "Sgcarmart : la base de membres partagée avec MyCarForum piratée",
+      "summary": "La place de marché automobile singapourienne Sgcarmart a informé ses membres par courriel le 13 décembre 2026 d'un accès non autorisé à une partie de ses systèmes, touchant la base de membres qu'elle partage avec le forum MyCarForum. Noms, adresses électroniques, numéros de mobile, dates de naissance, adresses postales et numéros d'immatriculation ont pu être consultés, sans que chaque compte contienne toutes ces données ; l'entreprise dit n'avoir relevé aucun signe d'utilisation abusive, a réinitialisé les mots de passe, fait appel à des spécialistes en investigation et prévenu la Personal Data Protection Commission. Elle n'a précisé ni le nombre de membres concernés ni le mode d'intrusion."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:36.429Z",
+  "createdAt": "2026-12-14T05:45:36.429Z",
+  "updatedAt": "2026-12-14T05:45:36.429Z"
+}

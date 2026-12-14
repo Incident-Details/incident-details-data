@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14405",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-iid",
+    "hash": "34ddca365f5acccb9e2a535f78487a98888e8f22d79c2f1d4ab6d97f3e9aad3a"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 38765
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "IID"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49023",
+      "name": "IID"
+    }
+  ],
+  "references": [
+    "https://response.jp/pages/info/notice.html",
+    "https://scan.netsecurity.ne.jp/article/2026/12/14/57039.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "IID: member data of 38,765 people taken via business-system flaw",
+      "summary": "Japanese web media company IID said on 11 December 2026 that a third party had exploited a vulnerability in its internal business system and taken member information of 38,765 people registered with its Response and Media Innovation sites; its systems detected the anomaly on 27 November. Email addresses, names, profile image URLs and social-login IDs leaked for all of them, company names for some and, for a very small number, phone numbers, dates of birth, job details and vehicle information; login passwords were not involved and the company holds no card data. IID cut the connection, restricted access to related systems and reported to the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "IID : données de 38 765 membres dérobées via une faille d'un système interne",
+      "summary": "L'éditeur japonais de médias en ligne IID a indiqué le 11 décembre 2026 qu'un tiers avait exploité une vulnérabilité de son système de gestion interne pour dérober les informations de 38 765 membres de ses sites Response et Media Innovation ; ses systèmes avaient détecté l'anomalie le 27 novembre. Adresses électroniques, noms, URL d'images de profil et identifiants de connexion via réseaux sociaux ont fuité pour tous, le nom de l'entreprise pour certains et, pour un très petit nombre, téléphone, date de naissance, informations professionnelles et données de véhicule ; les mots de passe ne sont pas concernés et l'entreprise ne détient pas de données de carte. IID a coupé la connexion, restreint l'accès aux systèmes liés et prévenu la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:35.583Z",
+  "createdAt": "2026-12-14T05:45:35.584Z",
+  "updatedAt": "2026-12-14T05:45:35.584Z"
+}

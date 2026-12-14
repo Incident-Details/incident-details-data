@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-14400",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-seibu-holdings",
+    "hash": "f9e13d47332f0404ff77ee8fb4178ca3b33a29e5cbeb686bdbeb1e1ba6e322b5"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-11-19",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 2860000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Seibu Holdings"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50076",
+      "name": "Seibu Holdings"
+    }
+  ],
+  "references": [
+    "https://www.seibuholdings.co.jp//file/20261207_spcweb_jp.pdf",
+    "https://scan.netsecurity.ne.jp/article/2026/12/14/57034.html",
+    "https://scan.netsecurity.ne.jp/article/2026/12/14/57033.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Seibu: data of about 2.86 million Prince Club members leaked",
+      "summary": "Seibu Holdings and Seibu Prince Hotels Worldwide said on 7 December 2026 that between 19 November and 1 December a third party had repeatedly called, from outside, the mechanism the Seibu Prince Global Rewards app uses to display its member magazine, which returned SEIBU PRINCE CLUB member data; suspicious access was found on 4 December. Data of about 2.86 million members leaked, including customer numbers, names, dates of birth, gender, marital status, addresses, phone numbers, email addresses, point balances and registered PASMO numbers, but no passwords or card numbers. The companies stopped the functions involved; on 8 December PASMO suspended moving physical cards to Android phones because the leaked card numbers could be misused, Scan reported."
+    },
+    "fr": {
+      "title": "Seibu : fuite des données d'environ 2,86 millions de membres du Prince Club",
+      "summary": "Seibu Holdings et Seibu Prince Hotels Worldwide ont indiqué le 7 décembre 2026 qu'entre le 19 novembre et le 1er décembre un tiers avait interrogé à répétition, depuis l'extérieur, le mécanisme qu'utilise l'application Seibu Prince Global Rewards pour afficher le magazine des membres, lequel renvoyait des données des membres du SEIBU PRINCE CLUB ; un accès suspect a été découvert le 4 décembre. Les données d'environ 2,86 millions de membres ont fuité : numéros de client, noms, dates de naissance, sexe, situation familiale, adresses, téléphones, courriels, soldes de points et numéros PASMO enregistrés, mais ni mots de passe ni numéros de carte. Les sociétés ont arrêté les fonctions concernées ; le 8 décembre, PASMO a suspendu le transfert des cartes physiques vers les téléphones Android, les numéros divulgués pouvant être détournés, selon Scan."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:35.080Z",
+  "createdAt": "2026-12-14T05:45:35.080Z",
+  "updatedAt": "2026-12-14T05:45:35.080Z"
+}

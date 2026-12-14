@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14438",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:mecatherapies",
+    "hash": "9434878ecf031b929dc59c74ee8fd5205d3c7255b00c804050047b7d84942c74"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "MECA Therapies"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50111",
+      "name": "MECA Therapies"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|MECA Therapies"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "MECA Therapies ransomware attack (Inc Ransom, 2026)",
+      "summary": "MECA Therapies was named on the Inc Ransom data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre MECA Therapies (Inc Ransom, 2026)",
+      "summary": "MECA Therapies a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:15.477Z",
+  "updatedAt": "2026-12-14T05:46:15.477Z"
+}

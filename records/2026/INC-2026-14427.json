@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14427",
+  "state": "published",
+  "source": {
+    "key": "rl:m3rx:prophac",
+    "hash": "d946fa7375200fef5b70ed7414d2263789a7cddc3a10ace77a0ae2d22ba46bb8"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "LU"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "m3rx"
+  ],
+  "victim": {
+    "name": "prophac.lu"
+  },
+  "actorNames": [
+    "M3RX"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50100",
+      "name": "prophac.lu"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01417",
+      "name": "M3RX",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "m3rx|prophac.lu"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/m3rx"
+  ],
+  "texts": {
+    "en": {
+      "title": "prophac.lu ransomware attack (M3RX, 2026)",
+      "summary": "prophac.lu was named on the M3RX data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre prophac.lu (M3RX, 2026)",
+      "summary": "prophac.lu a été désigné sur le site de fuite (extorsion) du groupe M3RX le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:14.452Z",
+  "updatedAt": "2026-12-14T05:46:43.034Z"
+}

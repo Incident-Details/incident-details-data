@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-14433",
+  "state": "published",
+  "source": {
+    "key": "rl:ven0m:btee",
+    "hash": "0147a778c8ebbbda9e0dd9b29e0727bef3a2bb5f1704f687fa9027a555dc90c8"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ven0m"
+  ],
+  "victim": {
+    "name": "BTEE SA"
+  },
+  "actorNames": [
+    "Ven0m"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50106",
+      "name": "BTEE SA"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01619",
+      "name": "Ven0m",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ven0m|BTEE SA"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ven0m",
+    "https://frenchbreaches.com/blog/btee-cyberattaque-fuite-donnees-aeroports-paris-cdg-orly"
+  ],
+  "texts": {
+    "en": {
+      "title": "BTEE SA ransomware attack (Ven0m, 2026)",
+      "summary": "BTEE SA was named on the Ven0m data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it. FrenchBreaches reported on 13 December, from exchanges with the group, that BTEE is a Swiss firm whose wildlife-hazard software is used by airports and that Ven0m claims 1 to 1.5 TB of data from some 30 organisations hosted with it, including 62 airports such as Paris-CDG and Orly, with publication announced for 18 December; none of this has been confirmed by BTEE or the airports."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre BTEE SA (Ven0m, 2026)",
+      "summary": "BTEE SA a été désigné sur le site de fuite (extorsion) du groupe Ven0m le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée. FrenchBreaches a rapporté le 13 décembre, à partir d'échanges avec le groupe, que BTEE est une société suisse dont le logiciel de gestion du péril animalier est utilisé par des aéroports et que Ven0m revendique 1 à 1,5 To de données d'une trentaine d'organisations hébergées chez elle, dont 62 aéroports comme Paris-CDG et Orly, avec une publication annoncée pour le 18 décembre ; rien n'a été confirmé par BTEE ni par les aéroports."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:15.034Z",
+  "updatedAt": "2026-12-14T07:00:00.000Z"
+}

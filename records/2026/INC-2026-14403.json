@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14403",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-flobal",
+    "hash": "ee78e046ddaab8b6b3d784d7c61480848971b20272432c4f9e72f6d0f994ae42"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Flobal"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50079",
+      "name": "Flobal"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261214595770.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Flobal: Rakunet customer site breached through Microsoft flaw",
+      "summary": "Flobal, a company listed on Tokyo Pro Market, said that around 11:30 a.m. on 11 December 2026 its security systems detected an unauthorised file running on the server of its customer site Rakunet, and suspended the service. In a progress report on 14 December it said the intruders had exploited a vulnerability in Microsoft software disclosed on 9 December, that unauthorised operations through the file were confirmed but none leading to a leak of personal data so far, and that Rakunet resumed on the evening of 11 December after patching; the investigation continues."
+    },
+    "fr": {
+      "title": "Flobal : le site client Rakunet compromis via une faille Microsoft",
+      "summary": "Flobal, société cotée sur le Tokyo Pro Market, a indiqué que le 11 décembre 2026 vers 11 h 30 ses systèmes de sécurité avaient détecté l'exécution d'un fichier non autorisé sur le serveur de son site client Rakunet, et suspendu le service. Dans un point du 14 décembre, elle précise que les intrus ont exploité une vulnérabilité d'un logiciel Microsoft publiée le 9 décembre, que des opérations non autorisées via ce fichier sont confirmées mais aucune menant à une fuite de données personnelles à ce stade, et que Rakunet a rouvert le soir du 11 décembre après correctif ; l'enquête se poursuit."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:35.320Z",
+  "createdAt": "2026-12-14T05:45:35.320Z",
+  "updatedAt": "2026-12-14T05:45:35.320Z"
+}

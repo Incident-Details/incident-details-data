@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14434",
+  "state": "published",
+  "source": {
+    "key": "rl:play:edoppler",
+    "hash": "814fc44e14ecfce2377f6c0d5a450d5217e2a0b5164185f5f019df76ea783034"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "E doppler"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50107",
+      "name": "E doppler"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|E doppler"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "E doppler ransomware attack (Play, 2026)",
+      "summary": "E doppler was named on the Play data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre E doppler (Play, 2026)",
+      "summary": "E doppler a été désigné sur le site de fuite (extorsion) du groupe Play le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:15.119Z",
+  "updatedAt": "2026-12-14T05:46:15.119Z"
+}

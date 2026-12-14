@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-14407",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-ligue-francophone-de-football-en-salle",
+    "hash": "0774d3d3e47d494c5177f9b3765f77c7824b198776c523a28b05e75d1a6b6da4"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Ligue Francophone de Football en Salle"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50082",
+      "name": "Ligue Francophone de Football en Salle"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50083",
+      "name": "BigLeagues"
+    }
+  ],
+  "references": [
+    "https://www.lffs.eu/news/information-importante-concernant-la-securite-de-vos-donnees-de-membre/",
+    "https://frenchbreaches.com/alertes/lffs-football-en-salle-belgique-fuite-donnees-bigleagues-mxm69v3j8auqsjidqds"
+  ],
+  "texts": {
+    "en": {
+      "title": "LFFS: members list downloaded via BigLeagues admin account",
+      "summary": "Belgium's French-speaking indoor football league, the LFFS, said in a notice on 11 December 2026 that unauthorised access through an administrator account on BigLeagues, the member-management platform it uses, had been detected on 2 November and that a list of members had been downloaded. The list holds member numbers, names, club numbers, roles, dates of birth, gender and sporting and affiliation status, but no addresses, email addresses, phone numbers, bank, health or identity-document data. The league informed the Belgian data protection authority; it did not say how many members are concerned."
+    },
+    "fr": {
+      "title": "LFFS : la liste des membres téléchargée via un compte administrateur BigLeagues",
+      "summary": "La Ligue francophone de football en salle (LFFS), en Belgique, a indiqué dans un avis du 11 décembre 2026 qu'un accès non autorisé via un compte administrateur de BigLeagues, la plateforme de gestion des membres qu'elle utilise, avait été détecté le 2 novembre et qu'une liste des membres avait été téléchargée. Elle contient numéros de membre, noms, numéros de club, fonctions, dates de naissance, sexe et statuts sportif et d'affiliation, mais ni adresse, ni courriel, ni téléphone, ni données bancaires, de santé ou d'identité. La ligue a informé l'Autorité de protection des données ; elle n'a pas précisé le nombre de membres concernés."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:35.823Z",
+  "createdAt": "2026-12-14T05:45:35.824Z",
+  "updatedAt": "2026-12-14T05:45:35.824Z"
+}

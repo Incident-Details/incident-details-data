@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-14417",
+  "state": "withdrawn",
+  "mergedInto": "INC-2026-14162",
+  "source": {
+    "key": "rl:alduin:freedomto",
+    "hash": "3738e3c5048da07f9bf20aefb0fb8135fd890a80328fef5f53c497e641983b19"
+  },
+  "disclosedOn": "2026-12-11",
+  "claim": {
+    "claimedOn": "2026-12-11"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "alduin"
+  ],
+  "victim": {
+    "name": "FreedomTo"
+  },
+  "actorNames": [
+    "Alduin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49819",
+      "name": "FreedomTo"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01585",
+      "name": "Alduin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "alduin|FreedomTo - 1K"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/alduin"
+  ],
+  "texts": {
+    "en": {
+      "title": "FreedomTo ransomware attack (Alduin, 2026)",
+      "summary": "FreedomTo was named on the Alduin data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre FreedomTo (Alduin, 2026)",
+      "summary": "FreedomTo a été désigné sur le site de fuite (extorsion) du groupe Alduin le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-11T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:05.495Z",
+  "updatedAt": "2026-12-14T07:00:00.000Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14401",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-south-carolina-department-of-employment-and-workforce",
+    "hash": "ff0f9bc8b728b5441682033600f7b479ade8fc28c51bd0ea3526f59fabda5fed"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 2400
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "South Carolina Department of Employment and Workforce"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50077",
+      "name": "South Carolina Department of Employment and Workforce"
+    }
+  ],
+  "references": [
+    "https://scdailygazette.com/2026/12/10/cybersecurity-breach-impacted-personal-information-of-2400-sc-workers/",
+    "https://www.wrdw.com/2026/12/10/data-breach-hits-thousands-cyberattack-sc-unemployment-system/",
+    "https://abc7.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/"
+  ],
+  "texts": {
+    "en": {
+      "title": "South Carolina employment agency: data of about 2,400 workers taken",
+      "summary": "South Carolina's Department of Employment and Workforce said on 10 December 2026 that an unauthorised user had downloaded documents from its State Unemployment Insurance Tax System, the portal employers use to report wages, exposing the names, wages and last four digits of the Social Security numbers of about 2,400 workers, as reported by the SC Daily Gazette and WRDW. The agency took the portal offline with state authorities and the system's vendor, shut it again for a second patch after the vendor found a new flaw exploited in another state, and reopened it that evening; it will notify the workers and offer credit monitoring. AP reported that unemployment systems in at least 17 states had been targeted since 4 December."
+    },
+    "fr": {
+      "title": "Caroline du Sud : données d'environ 2 400 salariés dérobées à l'agence de l'emploi",
+      "summary": "Le département de l'emploi de Caroline du Sud a indiqué le 10 décembre 2026 qu'un utilisateur non autorisé avait téléchargé des documents depuis son système de cotisations d'assurance chômage, le portail où les employeurs déclarent les salaires, exposant les noms, salaires et quatre derniers chiffres du numéro de sécurité sociale d'environ 2 400 salariés, selon le SC Daily Gazette et WRDW. L'agence a mis le portail hors ligne avec les autorités de l'État et le fournisseur du système, l'a de nouveau fermé pour un second correctif après que le fournisseur eut découvert une nouvelle faille exploitée dans un autre État, puis l'a rouvert le soir même ; elle préviendra les salariés et leur offrira une surveillance de crédit. Selon AP, les systèmes d'assurance chômage d'au moins 17 États sont visés depuis le 4 décembre."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:35.161Z",
+  "createdAt": "2026-12-14T05:45:35.162Z",
+  "updatedAt": "2026-12-14T05:45:35.162Z"
+}

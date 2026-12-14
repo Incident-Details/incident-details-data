@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14406",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-lalasweet",
+    "hash": "851ab4eae7aca58c266280b45f25992d596768f896caab8f2ba113eb9580b86f"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Lalasweet"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50081",
+      "name": "Lalasweet"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210217"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lalasweet: customer order file sent to the wrong customer",
+      "summary": "Lalasweet, a South Korean low-sugar ice-cream brand, said in a notice on its website on 11 December 2026 that on the evening of 10 December a staff member answering a customer's email had sent another customer a link to a file of customer data, Daily Secu reported. The file covered recipients of orders placed on its online mall between 10 November and 10 December: names, mobile numbers, delivery addresses, order details and delivery messages, some of which held building entrance codes. The company called it a handling error, not a hack, said no resident registration, card or account numbers were included, blocked the link, asked the recipient to delete the file and reported to KISA; it gave no count of people affected."
+    },
+    "fr": {
+      "title": "Lalasweet : un fichier de commandes envoyé au mauvais client",
+      "summary": "Lalasweet, marque sud-coréenne de glaces allégées en sucre, a indiqué dans un avis publié sur son site le 11 décembre 2026 qu'un employé répondant au courriel d'un client avait envoyé le 10 décembre au soir à un autre client un lien vers un fichier de données clients, a rapporté Daily Secu. Le fichier portait sur les destinataires des commandes passées sur sa boutique en ligne entre le 10 novembre et le 10 décembre : noms, numéros de mobile, adresses de livraison, détails des commandes et messages de livraison, dont certains contenaient des codes d'accès d'immeubles. L'entreprise parle d'une erreur de manipulation et non d'un piratage, assure qu'aucun numéro d'identité, de carte ou de compte n'y figurait, a bloqué le lien, demandé au destinataire de supprimer le fichier et prévenu la KISA ; elle n'a pas donné le nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:35.671Z",
+  "createdAt": "2026-12-14T05:45:35.671Z",
+  "updatedAt": "2026-12-14T05:45:35.671Z"
+}

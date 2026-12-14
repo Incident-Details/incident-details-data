@@ -1,0 +1,90 @@
+{
+  "id": "INC-2026-14396",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-10-08-pk-softech",
+    "hash": "dc1c6e48ea5cd4f503944e14fb135dcc72386ee08f28057b7bf8ffec48bf7a23"
+  },
+  "disclosedOn": "2026-10-08",
+  "confirmedOn": "2026-10-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "integrity": "destroyed"
+  },
+  "victim": {
+    "name": "PK Softech"
+  },
+  "actorNames": [
+    "Akira"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50066",
+      "name": "PK Softech"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00227",
+      "name": "Akira",
+      "basis": "press-report",
+      "source": "https://www.watson.ch/wirtschaft/schweiz/516764273-ransomware-attacke-gegen-pk-softech-publica-raeumt-versaeumnis-ein"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50067",
+      "name": "Publica"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50068",
+      "name": "Migros-Pensionskasse"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50069",
+      "name": "PK Post"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50070",
+      "name": "Pensionskasse Stadt Zürich"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50071",
+      "name": "Bernische Pensionskasse"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/wirtschaft/schweiz/516764273-ransomware-attacke-gegen-pk-softech-publica-raeumt-versaeumnis-ein",
+    "https://www.publica.ch/de/cyberangriff-auf-softwarelieferanten"
+  ],
+  "texts": {
+    "en": {
+      "title": "PK Softech: ransomware hits Swiss pension funds' software supplier",
+      "summary": "PK Softech, a Swiss supplier of software to pension funds, was attacked at the end of September 2026; Publica, the federal pension fund, told its insured persons and the federal data protection commissioner on 8 October that test data held by PK Softech, covering names, dates of birth, AHV numbers, addresses, salaries, savings and IBANs of current, former and retired members, may have been taken. PK Softech said it must assume all its client funds are affected, and Watson named Akira as the attackers and the Migros, Post, Zurich city and Bernese pension funds among the clients. In December Publica admitted the test data had only been pseudonymised and that the attackers had destroyed data, so exactly what leaked cannot be established; no ransom was paid."
+    },
+    "fr": {
+      "title": "PK Softech : un rançongiciel frappe le fournisseur de caisses de pension suisses",
+      "summary": "PK Softech, fournisseur suisse de logiciels pour caisses de pension, a été attaqué fin septembre 2026 ; Publica, la caisse de pension de la Confédération, a informé ses assurés et le préposé fédéral à la protection des données le 8 octobre que des données de test détenues par PK Softech, comprenant noms, dates de naissance, numéros AVS, adresses, salaires, avoirs et IBAN des assurés actifs, anciens et retraités, avaient pu être dérobées. PK Softech dit devoir considérer toutes ses caisses clientes comme touchées, et Watson cite Akira comme auteur et les caisses de Migros, de la Poste, de la ville de Zurich et du canton de Berne parmi les clients. En décembre, Publica a reconnu que les données de test n'étaient que pseudonymisées et que les attaquants avaient détruit des données, si bien qu'on ne peut établir exactement ce qui a fui ; aucune rançon n'a été payée."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:34.642Z",
+  "createdAt": "2026-12-14T05:45:34.642Z",
+  "updatedAt": "2026-12-14T05:45:34.642Z"
+}

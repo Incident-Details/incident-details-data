@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14423",
+  "state": "published",
+  "source": {
+    "key": "rl:pear:wastecostsolutions",
+    "hash": "89e51d2cb279ec3366d193ff2ca9f66d7a8c6b95b52e5608cd7f6cbe5c1ec927"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "pear"
+  ],
+  "victim": {
+    "name": "Waste Cost Solutions"
+  },
+  "actorNames": [
+    "PEAR"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50096",
+      "name": "Waste Cost Solutions"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00252",
+      "name": "PEAR",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "pear|Waste Cost Solutions"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/pear"
+  ],
+  "texts": {
+    "en": {
+      "title": "Waste Cost Solutions ransomware attack (PEAR, 2026)",
+      "summary": "Waste Cost Solutions was named on the PEAR data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Waste Cost Solutions (PEAR, 2026)",
+      "summary": "Waste Cost Solutions a été désigné sur le site de fuite (extorsion) du groupe PEAR le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:14.083Z",
+  "updatedAt": "2026-12-14T05:46:14.083Z"
+}

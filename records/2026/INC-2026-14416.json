@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-14416",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-korea-nagase",
+    "hash": "03f7365505255fceb4062c9a015ef28b24af5c0f9136937e21a5dc20b4d1638a"
+  },
+  "eventKey": "chain:id-2026-10-23-douzone-bizon",
+  "disclosedOn": "2026-12-14",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Korea Nagase"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50092",
+      "name": "Korea Nagase"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48936",
+      "name": "Douzone Bizon"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13504",
+      "source": "https://www.boannews.com/news/articleView.html?idxno=147979",
+      "createdAt": "2026-12-14T05:45:36.948Z"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=147979"
+  ],
+  "texts": {
+    "en": {
+      "title": "Korea Nagase: staff data possibly taken in Douzone ERP breach",
+      "summary": "Korea Nagase said that Douzone Bizon had told it on 19 November 2026 that personal data it held in Douzone's ERP service may have been taken in the intrusion into Douzone's backup server, Boan News reported on 14 December. The data possibly involved covers names, resident and foreign registration numbers, dates of birth, contact details, addresses, education, employment dates, positions, salary history and bank account numbers. The company said it had blocked foreign IP addresses, was cooperating with the authorities and had reported the incident; it gave no count."
+    },
+    "fr": {
+      "title": "Korea Nagase : données du personnel possiblement volées chez Douzone",
+      "summary": "Korea Nagase a indiqué que Douzone Bizon l'avait avertie le 19 novembre 2026 que des données personnelles qu'elle conservait dans le service ERP de Douzone avaient pu être emportées lors de l'intrusion dans le serveur de sauvegarde de Douzone, a rapporté Boan News le 14 décembre. Les données potentiellement concernées comprennent noms, numéros d'enregistrement de résident et d'étranger, dates de naissance, coordonnées, adresses, formation, dates d'embauche, postes, historique des salaires et numéros de compte bancaire. L'entreprise dit avoir bloqué les adresses IP étrangères, coopérer avec les autorités et avoir signalé l'incident ; elle n'a pas donné de nombre."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:36.943Z",
+  "createdAt": "2026-12-14T05:45:36.944Z",
+  "updatedAt": "2026-12-14T05:45:36.944Z"
+}

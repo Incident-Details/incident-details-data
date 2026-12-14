@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-14397",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-27-bic-camera",
+    "hash": "0b8ef1ba326980e65d811c3bf08defad279d04eaa973480f10ddf4a6722c8549"
+  },
+  "disclosedOn": "2026-11-27",
+  "confirmedOn": "2026-11-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 154034
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Bic Camera"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50072",
+      "name": "Bic Camera"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/14/57029.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bic Camera: delivery and business-customer data possibly leaked",
+      "summary": "Japanese electronics retailer Bic Camera said on 27 November 2026 that part of its systems had been accessed without authorisation, with traces of intrusion found on 1 November and personal data confirmed in the affected area on 18 November, Scan reported. Delivery records (name, address, phone, product, delivery date) of 921 Bic Camera, 199 Kojima and 40 Sofmap customers and contact data of 87,851, 42,838 and 22,185 business-customer contacts of the three companies may have leaked, 154,034 records in all; no exfiltration has been found so far. The company isolated the system, closed the possible entry routes and reported to the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "Bic Camera : données de livraison et de clients professionnels possiblement divulguées",
+      "summary": "Le distributeur japonais d'électronique Bic Camera a indiqué le 27 novembre 2026 qu'une partie de ses systèmes avait fait l'objet d'un accès non autorisé, des traces d'intrusion ayant été trouvées le 1er novembre et des données personnelles confirmées dans la zone touchée le 18 novembre, a rapporté Scan. Les données de livraison (nom, adresse, téléphone, produit, date) de 921 clients de Bic Camera, 199 de Kojima et 40 de Sofmap et les coordonnées de 87 851, 42 838 et 22 185 contacts de clients professionnels des trois sociétés ont pu fuiter, soit 154 034 enregistrements ; aucune exfiltration n'a été constatée à ce stade. L'entreprise a isolé le système, fermé les accès possibles et prévenu la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:34.753Z",
+  "createdAt": "2026-12-14T05:45:34.753Z",
+  "updatedAt": "2026-12-14T05:45:34.753Z"
+}

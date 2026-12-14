@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-14404",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-greenpeace-korea",
+    "hash": "4d3cef3155216745616061dc952e9c877b3a5856426929be993e6de750bd2cec"
+  },
+  "eventKey": "chain:id-2026-11-14-metam",
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 15
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Greenpeace Korea"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50080",
+      "name": "Greenpeace Korea"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49355",
+      "name": "MetaM"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13892",
+      "source": "https://www.dailysecu.com/news/articleView.html?idxno=210214",
+      "createdAt": "2026-12-14T05:45:35.474Z"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210214"
+  ],
+  "texts": {
+    "en": {
+      "title": "Greenpeace Korea: donors' numbers taken in MetaM call-centre hack",
+      "summary": "Greenpeace in South Korea announced on 11 December 2026 that donor data had been exposed in the hack of MetaM, the call-centre firm it used for donor calls from July to October 2024, Daily Secu reported. MetaM, which detected the intrusion on 12 November, told Greenpeace on 9 December that consultation records had not been deleted when the contract ended; the mobile numbers of 15 donors are confirmed so far, and Greenpeace said other data may yet be found. Greenpeace asked MetaM for a written account and said it would report to KISA itself."
+    },
+    "fr": {
+      "title": "Greenpeace Corée : numéros de donateurs volés lors du piratage de MetaM",
+      "summary": "Greenpeace en Corée du Sud a annoncé le 11 décembre 2026 que des données de donateurs avaient été exposées lors du piratage de MetaM, le centre d'appels auquel elle confiait des appels aux donateurs de juillet à octobre 2024, a rapporté Daily Secu. MetaM, qui a détecté l'intrusion le 12 novembre, a informé Greenpeace le 9 décembre que les historiques d'appels n'avaient pas été supprimés à la fin du contrat ; les numéros de mobile de 15 donateurs sont confirmés à ce stade, et Greenpeace indique que d'autres données pourraient s'y ajouter. L'organisation a demandé à MetaM un rapport écrit et dit qu'elle fera elle-même un signalement à la KISA."
+    }
+  },
+  "publishedAt": "2026-12-14T05:45:35.469Z",
+  "createdAt": "2026-12-14T05:45:35.470Z",
+  "updatedAt": "2026-12-14T05:45:35.470Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14445",
+  "state": "published",
+  "source": {
+    "key": "rl:space-bears:ryboahaimatrading",
+    "hash": "d1dfaed602d9918c5f7411d5edae8c03ee20540b7d7fdfc3f5bf06012c99c811"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "spacebears"
+  ],
+  "victim": {
+    "name": "RYBOA HAIMA TRADING CO LLC"
+  },
+  "actorNames": [
+    "SpaceBears"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50118",
+      "name": "RYBOA HAIMA TRADING CO LLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00197",
+      "name": "SpaceBears",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "space bears|RYBOA HAIMA TRADING CO LLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/space%20bears"
+  ],
+  "texts": {
+    "en": {
+      "title": "RYBOA HAIMA TRADING CO LLC ransomware attack (SpaceBears, 2026)",
+      "summary": "RYBOA HAIMA TRADING CO LLC was named on the SpaceBears data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre RYBOA HAIMA TRADING CO LLC (SpaceBears, 2026)",
+      "summary": "RYBOA HAIMA TRADING CO LLC a été désigné sur le site de fuite (extorsion) du groupe SpaceBears le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:16.082Z",
+  "updatedAt": "2026-12-14T05:46:16.082Z"
+}

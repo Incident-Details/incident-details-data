@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14421",
+  "state": "published",
+  "source": {
+    "key": "rl:pear:physicianbillingsolutions",
+    "hash": "63a1765410dfff5ebe50e6b281347573d4027017966d7118c5d1c16c6f7640f7"
+  },
+  "disclosedOn": "2026-12-13",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "pear"
+  ],
+  "victim": {
+    "name": "Physician Billing Solutions, LLC"
+  },
+  "actorNames": [
+    "PEAR"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50094",
+      "name": "Physician Billing Solutions, LLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00252",
+      "name": "PEAR",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "pear|Physician Billing Solutions, LLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/pear"
+  ],
+  "texts": {
+    "en": {
+      "title": "Physician Billing Solutions, LLC ransomware attack (PEAR, 2026)",
+      "summary": "Physician Billing Solutions, LLC was named on the PEAR data-leak (extortion) site on 13 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Physician Billing Solutions, LLC (PEAR, 2026)",
+      "summary": "Physician Billing Solutions, LLC a été désigné sur le site de fuite (extorsion) du groupe PEAR le 13 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-13T12:00:00.000Z",
+  "createdAt": "2026-12-14T05:46:13.887Z",
+  "updatedAt": "2026-12-14T05:46:13.887Z"
+}
