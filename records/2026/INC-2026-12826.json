@@ -6,11 +6,17 @@
     "hash": "7b0aad00fdf183b8bb95960dd57c164c7a192b7dbc34c9bc8877c30708601180"
   },
   "disclosedOn": "2026-12-01",
+  "occurredOn": "2026-11-27",
+  "confirmedOn": "2026-12-13",
   "claim": {
-    "claimedOn": "2026-12-01"
+    "claimedOn": "2026-12-01",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-13",
+    "responseSource": "https://www.t13.cl/noticia/nacional/su-sitio-web-sigue-sin-funcionar-se-sabe-del-ciberataque-afecto-fundacion-integ-13-12-2026",
+    "checkedOn": "2026-12-14"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
@@ -28,7 +34,8 @@
   ],
   "harm": {
     "data": "published",
-    "sensitivity": "special"
+    "sensitivity": "special",
+    "disrupted": true
   },
   "victim": {
     "name": "Integra Chile"
@@ -54,19 +61,20 @@
   },
   "references": [
     "https://www.ransomlook.io/group/wallstreet",
-    "https://www.security-chu.com/2026/12/WallStreet-ransomware-ataca-Chile.html"
+    "https://www.security-chu.com/2026/12/WallStreet-ransomware-ataca-Chile.html",
+    "https://www.t13.cl/noticia/nacional/su-sitio-web-sigue-sin-funcionar-se-sabe-del-ciberataque-afecto-fundacion-integ-13-12-2026"
   ],
   "texts": {
     "en": {
-      "title": "Integra Chile ransomware attack (WallStreet, 2026)",
-      "summary": "Integra Chile was named on the WallStreet data-leak (extortion) site on 1 December 2026. The record rests on the group's listing, as RansomLook recorded it. The Chilean security blog Security-Chu reported on 8 December 2026 that WallStreet had posted the data, including staff payrolls, criminal-record certificates and identity cards; Integra's own statement has not been read."
+      "title": "Fundación Integra: cyberattack takes site down, WallStreet posts data",
+      "summary": "Integra Chile, the Fundación Integra early-childhood education network, was named on the WallStreet data-leak (extortion) site on 1 December 2026, as RansomLook recorded. The Chilean security blog Security-Chu reported on 8 December that WallStreet had posted the data, including staff payrolls, criminal-record certificates and identity cards. In a statement quoted by T13 on 13 December, Integra confirmed a cybersecurity incident that occurred on 27 November, saying it had activated its security protocols and opened an internal investigation; its website was still down and unions said December salary payments were hampered. Integra has not confirmed that data was taken."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Integra Chile (WallStreet, 2026)",
-      "summary": "Integra Chile a été désigné sur le site de fuite (extorsion) du groupe WallStreet le 1 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée. Le blog chilien Security-Chu a indiqué le 8 décembre 2026 que WallStreet avait publié les données, dont des fiches de paie, des extraits de casier judiciaire et des pièces d’identité de salariés ; la déclaration d’Integra n’a pas été consultée."
+      "title": "Fundación Integra : site hors service après une cyberattaque, WallStreet publie des données",
+      "summary": "Integra Chile, le réseau d'éducation de la petite enfance Fundación Integra, a été désigné sur le site de fuite (extorsion) du groupe WallStreet le 1er décembre 2026, selon RansomLook. Le blog chilien Security-Chu a rapporté le 8 décembre que WallStreet avait publié les données, dont des fiches de paie, des extraits de casier judiciaire et des cartes d'identité du personnel. Dans un communiqué cité par T13 le 13 décembre, Integra a confirmé un incident de cybersécurité survenu le 27 novembre, indiquant avoir activé ses protocoles de sécurité et ouvert une enquête interne ; son site restait hors service et les syndicats signalent des difficultés pour le paiement des salaires de décembre. Integra n'a pas confirmé de vol de données."
     }
   },
   "publishedAt": "2026-12-01T12:00:00.000Z",
   "createdAt": "2026-12-01T22:41:57.331Z",
-  "updatedAt": "2026-12-09T20:00:00.000Z"
+  "updatedAt": "2026-12-14T07:00:00.000Z"
 }

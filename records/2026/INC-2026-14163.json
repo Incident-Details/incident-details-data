@@ -6,23 +6,35 @@
     "hash": "cfd32e64fd8b040d3170efe814f6f5f6d610b8a9a2036118257adffc7c0af44f"
   },
   "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
   "claim": {
-    "claimedOn": "2026-12-11"
+    "claimedOn": "2026-12-11",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-11",
+    "responseSource": "https://insider-gaming.com/fnatic-cyberattack-data-stolen-users/",
+    "checkedOn": "2026-12-14"
   },
   "classification": {
-    "confidence": "claimed",
-    "impact": "extortion",
+    "confidence": "confirmed",
+    "impact": "data-theft",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "arts-entertainment"
   ],
   "tags": [
     "ransomware",
     "leak-site",
     "thecabal"
   ],
+  "figures": {
+    "recordsAffected": 265960
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "credentials"
+  },
   "victim": {
     "name": "Fnatic"
   },
@@ -46,19 +58,22 @@
     "ransomlook": "the cabal|Fnatic"
   },
   "references": [
-    "https://www.ransomlook.io/group/the%20cabal"
+    "https://www.ransomlook.io/group/the%20cabal",
+    "https://insider-gaming.com/fnatic-cyberattack-data-stolen-users/",
+    "https://frenchbreaches.com/en/blog/fnatic-cyberattack-data-leak-305000-accounts",
+    "https://haveibeenpwned.com/Breach/Fnatic"
   ],
   "texts": {
     "en": {
-      "title": "Fnatic ransomware attack (The Cabal, 2026)",
-      "summary": "Fnatic was named on the The Cabal data-leak (extortion) site on 11 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Fnatic: user data published after AI-assisted cyberattack",
+      "summary": "Esports organisation Fnatic said on 11 December 2026 that a sophisticated, AI-assisted cyberattack had affected several of its services and exposed usernames, email addresses and hashed passwords; it said it had secured its systems, fixed the vulnerabilities and reported to the authorities, Insider Gaming reported. The same day The Cabal listed Fnatic on its leak site and published an archive; FrenchBreaches counted 305,230 unique accounts in it, 265,960 after excluding placeholder addresses, and Have I Been Pwned, which added about 269,700 addresses on 12 December, also lists dates of birth, locations and purchases. Fnatic has not named the attacker or given a count."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Fnatic (The Cabal, 2026)",
-      "summary": "Fnatic a été désigné sur le site de fuite (extorsion) du groupe The Cabal le 11 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Fnatic : données d’utilisateurs publiées après une cyberattaque assistée par IA",
+      "summary": "L'organisation d'esport Fnatic a indiqué le 11 décembre 2026 qu'une cyberattaque sophistiquée, assistée par IA, avait touché plusieurs de ses services et exposé noms d'utilisateur, adresses électroniques et mots de passe hachés ; elle dit avoir sécurisé ses systèmes, corrigé les failles et prévenu les autorités, selon Insider Gaming. Le même jour, The Cabal a affiché Fnatic sur son site de fuite et publié une archive ; FrenchBreaches y a compté 305 230 comptes uniques, 265 960 hors adresses de substitution, et Have I Been Pwned, qui a ajouté environ 269 700 adresses le 12 décembre, y relève aussi dates de naissance, localisations et achats. Fnatic n'a ni nommé l'attaquant ni donné de nombre."
     }
   },
   "publishedAt": "2026-12-11T12:00:00.000Z",
   "createdAt": "2026-12-11T05:53:23.037Z",
-  "updatedAt": "2026-12-11T05:53:23.037Z"
+  "updatedAt": "2026-12-14T07:00:00.000Z"
 }

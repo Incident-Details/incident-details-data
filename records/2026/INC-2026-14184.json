@@ -12,6 +12,7 @@
   "classification": {
     "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "contained"
   },
   "sectors": [
@@ -21,7 +22,7 @@
     "JP"
   ],
   "figures": {
-    "peopleAffected": 1696
+    "peopleAffected": 391795
   },
   "harm": {
     "data": "stolen",
@@ -40,19 +41,20 @@
   ],
   "references": [
     "https://www.release.tdnet.info/inbs/140120261211595230.pdf",
-    "https://www.release.tdnet.info/inbs/140120261211595614.pdf"
+    "https://www.release.tdnet.info/inbs/140120261211595614.pdf",
+    "https://www.release.tdnet.info/inbs/140120261214595693.pdf"
   ],
   "texts": {
     "en": {
-      "title": "Ame Kaze Taiyo: Pocket Marche hacked, data of 1,696 users leaked",
-      "summary": "Ame Kaze Taiyo, the Tokyo-listed operator of the Pocket Marche farm-to-consumer marketplace, told the Tokyo Stock Exchange on 11 December 2026 that its systems were accessed without authorisation from about 3 p.m. on 10 December; it noticed at 7.19 p.m., shut down all Pocket Marche services at 9.03 p.m. and has cut off the access. In a second filing the same day it said it had confirmed the leak of data on 1,696 people: names, email addresses and registration documents of 752 producers, and nicknames and email addresses of 944 consumers, including encrypted passwords for 15 and the last four card digits and expiry dates for 4. It said it is reporting to the Personal Information Protection Commission, consulting the police and keeping the service closed while it investigates."
+      "title": "Ame Kaze Taiyo: Pocket Marche hacked, data of 391,795 users leaked",
+      "summary": "Ame Kaze Taiyo, the Tokyo-listed operator of the Pocket Marche farm-to-consumer marketplace, told the Tokyo Stock Exchange on 11 December 2026 that its systems were accessed without authorisation from about 3 p.m. on 10 December; it noticed at 7.19 p.m., shut down all Pocket Marche services at 9.03 p.m. and has cut off the access. In a second filing the same day it said it had confirmed the leak of data on 1,696 people: names, email addresses and registration documents of 752 producers, and nicknames and email addresses of 944 consumers, including encrypted passwords for 15 and the last four card digits and expiry dates for 4. It said it is reporting to the Personal Information Protection Commission, consulting the police and keeping the service closed while it investigates. In a third filing on 14 December it said the attacker had exploited a flaw in an internal data-analysis tool to copy a database replicating production customer data, then used credentials found there to log in to the site, and confirmed the leak of data on 385,024 consumers (delivery addresses and phone numbers for 346,893, order details for 71,524) and transfer amounts of 6,771 producers; it corrected its second report, whose confirmed figure becomes 1,655, and said email addresses, encrypted passwords, partial card data, producers' bank details and hometown-tax donors' data may also have been accessed."
     },
     "fr": {
-      "title": "Ame Kaze Taiyo : Pocket Marche piraté, données de 1 696 personnes",
-      "summary": "Ame Kaze Taiyo, exploitant coté à Tokyo de la place de marché Pocket Marche qui relie producteurs agricoles et consommateurs, a indiqué à la Bourse de Tokyo le 11 décembre 2026 que ses systèmes avaient subi un accès non autorisé à partir d'environ 15 h le 10 décembre ; l'entreprise s'en est aperçue à 19 h 19, a arrêté tous les services de Pocket Marche à 21 h 03 et a coupé l'accès. Dans un second avis le même jour, elle confirme la fuite de données concernant 1 696 personnes : noms, adresses e-mail et documents d'inscription de 752 producteurs, pseudonymes et adresses e-mail de 944 consommateurs, dont des mots de passe chiffrés pour 15 et les quatre derniers chiffres et la date d'expiration de la carte pour 4. Elle dit signaler l'incident à la Commission de protection des informations personnelles, consulter la police et garder le service fermé pendant l'enquête."
+      "title": "Ame Kaze Taiyo : Pocket Marche piraté, données de 391 795 utilisateurs",
+      "summary": "Ame Kaze Taiyo, exploitant coté à Tokyo de la place de marché Pocket Marche qui relie producteurs agricoles et consommateurs, a indiqué à la Bourse de Tokyo le 11 décembre 2026 que ses systèmes avaient subi un accès non autorisé à partir d'environ 15 h le 10 décembre ; l'entreprise s'en est aperçue à 19 h 19, a arrêté tous les services de Pocket Marche à 21 h 03 et a coupé l'accès. Dans un second avis le même jour, elle confirme la fuite de données concernant 1 696 personnes : noms, adresses e-mail et documents d'inscription de 752 producteurs, pseudonymes et adresses e-mail de 944 consommateurs, dont des mots de passe chiffrés pour 15 et les quatre derniers chiffres et la date d'expiration de la carte pour 4. Elle dit signaler l'incident à la Commission de protection des informations personnelles, consulter la police et garder le service fermé pendant l'enquête. Dans une troisième déclaration du 14 décembre, elle indique que l'attaquant a exploité une faille d'un outil interne d'analyse de données pour copier une base reproduisant les données clients de production, puis utilisé des identifiants qui s'y trouvaient pour se connecter au site, et confirme la fuite des données de 385 024 consommateurs (adresses de livraison et téléphones pour 346 893, détails de commandes pour 71 524) et des montants de virement de 6 771 producteurs ; elle corrige son deuxième rapport, dont le chiffre confirmé passe à 1 655, et indique que courriels, mots de passe chiffrés, données partielles de carte, coordonnées bancaires des producteurs et données des donateurs de la taxe de ville natale ont aussi pu être consultés."
     }
   },
   "publishedAt": "2026-12-12T05:48:41.816Z",
   "createdAt": "2026-12-12T05:48:41.817Z",
-  "updatedAt": "2026-12-12T05:48:41.817Z"
+  "updatedAt": "2026-12-14T07:00:00.000Z"
 }

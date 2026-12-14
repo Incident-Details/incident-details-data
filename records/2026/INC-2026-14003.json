@@ -10,13 +10,13 @@
     "claimedOn": "2026-12-09"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "healthcare"
   ],
   "tags": [
     "ransomware",
@@ -46,19 +46,21 @@
     "ransomlook": "rhysida|ASL 2 Savonese"
   },
   "references": [
-    "https://www.ransomlook.io/group/rhysida"
+    "https://www.ransomlook.io/group/rhysida",
+    "https://www.cybersecurity360.it/nuove-minacce/grave-attacco-allasl-di-savona-i-rischi-per-i-pazienti/",
+    "https://www.quotidiano.net/ultimaora/attacco-informatico-alla-asl2-di-fcc01598"
   ],
   "texts": {
     "en": {
-      "title": "ASL 2 Savonese ransomware attack (Rhysida, 2026)",
-      "summary": "ASL 2 Savonese was named on the Rhysida data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "ASL 2 Savonese: Rhysida claims theft of imaging data",
+      "summary": "Rhysida listed ASL 2 Savonese, the Savona health district now part of ATS Liguria, on its leak site on 9 December 2026, claiming data from its diagnostic imaging (PACS) system, publishing images as proof and asking 13 bitcoin, Cybersecurity360 reported. That evening Liguria Digitale, the region's IT company, confirmed an incident affecting the health authority's own systems, not its infrastructure, and said there was no sign that systems were blocked or data made unusable and that services were running, according to ANSA. The volume of data claimed, about 193,000 exams on some 97,000 patients, rests on the group's word; the health authority had made no statement by 10 December."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre ASL 2 Savonese (Rhysida, 2026)",
-      "summary": "ASL 2 Savonese a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "ASL 2 Savonese : Rhysida revendique le vol de données d'imagerie",
+      "summary": "Rhysida a affiché le 9 décembre 2026 sur son site de fuite l'ASL 2 Savonese, le district sanitaire de Savone intégré à l'ATS Liguria, revendiquant des données de son système d'imagerie diagnostique (PACS), publiant des images comme preuve et réclamant 13 bitcoins, a rapporté Cybersecurity360. Le soir même, Liguria Digitale, la société informatique de la région, a confirmé un incident touchant les systèmes propres de l'autorité sanitaire et non son infrastructure, indiquant qu'aucun système n'était bloqué ni aucune donnée rendue inutilisable et que les services fonctionnaient, selon l'ANSA. Le volume revendiqué, quelque 193 000 examens concernant environ 97 000 patients, repose sur la parole du groupe ; l'autorité sanitaire ne s'était pas exprimée au 10 décembre."
     }
   },
   "publishedAt": "2026-12-09T12:00:00.000Z",
   "createdAt": "2026-12-10T06:01:53.183Z",
-  "updatedAt": "2026-12-10T06:01:53.183Z"
+  "updatedAt": "2026-12-14T07:00:00.000Z"
 }

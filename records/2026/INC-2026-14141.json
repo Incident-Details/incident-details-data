@@ -6,11 +6,16 @@
     "hash": "d3da7d4d3401207032d7f971a9ef5748c4d0e35fb79e1522a3b1497f1b8c2383"
   },
   "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-11",
   "claim": {
-    "claimedOn": "2026-12-10"
+    "claimedOn": "2026-12-10",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-11",
+    "responseSource": "https://mwakilishi.com/news/2026-12-11/hackers-claim-to-steal-244gb-of-kenya-airways-files-in-cyberattack",
+    "checkedOn": "2026-12-14"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
@@ -46,19 +51,21 @@
     "ransomlook": "everest|Kenya Airways"
   },
   "references": [
-    "https://www.ransomlook.io/group/everest"
+    "https://www.ransomlook.io/group/everest",
+    "https://mwakilishi.com/news/2026-12-11/hackers-claim-to-steal-244gb-of-kenya-airways-files-in-cyberattack",
+    "https://techpoint.africa/news/kenya-airways-everest-ransomware/"
   ],
   "texts": {
     "en": {
-      "title": "Kenya Airways ransomware attack (Everest, 2026)",
-      "summary": "Kenya Airways was named on the Everest data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Kenya Airways contains intrusion after Everest claims data theft",
+      "summary": "Kenya Airways was named on the Everest data-leak site on 10 December 2026, the group claiming 244 GB of files including safety audits, aircraft inspection records, cargo files and ground-handling contracts. On 11 December the airline said it had detected and contained unauthorised activity on one of its internal platforms, had not identified any impact on customer information and that flight operations were normal; it did not address the group's claims about the files, Mwakilishi reported. The claimed volume and content rest on Everest's word."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Kenya Airways (Everest, 2026)",
-      "summary": "Kenya Airways a été désigné sur le site de fuite (extorsion) du groupe Everest le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Kenya Airways contient une intrusion après une revendication d'Everest",
+      "summary": "Kenya Airways a été désignée le 10 décembre 2026 sur le site de fuite d'Everest, qui revendique 244 Go de fichiers, dont des audits de sécurité, des dossiers d'inspection d'avions, des fichiers de fret et des contrats d'assistance au sol. Le 11 décembre, la compagnie a indiqué avoir détecté et contenu une activité non autorisée sur l'une de ses plateformes internes, n'avoir relevé aucun impact sur les données clients et que les vols se déroulaient normalement ; elle n'a pas répondu sur les fichiers revendiqués, selon Mwakilishi. Le volume et le contenu revendiqués reposent sur la parole d'Everest."
     }
   },
   "publishedAt": "2026-12-10T12:00:00.000Z",
   "createdAt": "2026-12-11T05:53:21.262Z",
-  "updatedAt": "2026-12-11T05:53:21.262Z"
+  "updatedAt": "2026-12-14T07:00:00.000Z"
 }
