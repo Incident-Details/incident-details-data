@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14918",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:mixedsoftwareprojectdump",
+    "hash": "8f158c067705aa455804207de9d3ea63468ee4e602827029d92f3593b9d5dfc9"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "information"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Mixed software project dump"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50579",
+      "name": "Mixed software project dump"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Mixed software project dump"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mixed software project dump ransomware attack (Bavacai, 2026)",
+      "summary": "Mixed software project dump was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mixed software project dump (Bavacai, 2026)",
+      "summary": "Mixed software project dump a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:09.509Z",
+  "updatedAt": "2026-12-19T05:49:09.509Z"
+}

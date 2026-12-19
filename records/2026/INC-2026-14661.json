@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14661",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:eversheds",
+    "hash": "611e8b2a9b6859e2bfb2c274f81023a295dde561f9d2cc16f136579be7591eaf"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "FI"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "eversheds.fi"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50331",
+      "name": "eversheds.fi"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|eversheds.fi"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "eversheds.fi ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "eversheds.fi was named on the 2027 Dataleaks data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre eversheds.fi (2027 Dataleaks, 2026)",
+      "summary": "eversheds.fi a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:47.754Z",
+  "updatedAt": "2026-12-19T05:49:44.251Z"
+}

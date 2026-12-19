@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14457",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-brunello-cucinelli",
+    "hash": "9882cd2f5f877fe7d1e717208136bccde5b00569699206b9b0e64c5b6d9dd21c"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "IT"
+  ],
+  "harm": {
+    "disrupted": false
+  },
+  "victim": {
+    "name": "Brunello Cucinelli"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50138",
+      "name": "Brunello Cucinelli"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed",
+      "source": "https://www.punto-informatico.it/attacco-brunello-cucinelli-rivendicato-emperador/"
+    }
+  ],
+  "references": [
+    "https://www.teleborsa.it/DettaglioNews/129_2026-12-16_TLB/Brunello-Cucinelli-conferma-attacco-informatico-ma-assicura-nessun-impatto-sulloperativit.html",
+    "https://www.punto-informatico.it/attacco-brunello-cucinelli-rivendicato-emperador/",
+    "https://news.google.com/rss/articles/CBMijgJBVV95cUxQY0Zrb0I3QTdsRHkwRVY3dmE2Y2RyY2NkVnhaSHZKTzZTUnlLWXQ3OENkaUJlbFJoVTY2Vm92TzlYVUFqRS1kM0poWVg3Z1RGXy1jZVVLRGx5eVZiQ1cyWEpzX0d4S090TDlKb2xzN3Nfd1lfd21nWXRSX0VtUEJJM2twS0VTOURuWWktdlplN1JiT0VodDM2WTF4QU1waF85cjVqZExLVExOWHk4eHp5dlIyd1dldHJ2bDE0N0ZFSGgwLUkzR2lneFpZU19aLW9UTUxiRU1LMnBRSjNTd1l3VTZCY0lmb1B1aDJnUEJPdzF6YmRUbVZqSDlIYV9hSk41eFJ1UW1NUDdoLW5aQkE?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Brunello Cucinelli: investor site server breached, Emperador claims",
+      "summary": "Italian luxury fashion house Brunello Cucinelli confirmed on 16 December 2026 a cyber incident after first seeing signs of intrusion on 15 December on the server hosting its investor-relations website. The same day a group calling itself Emperador claimed the attack, said it had taken data such as job applications, shipment information and investor-alert subscriptions, and made a financial demand; the company said it was checking the claim and the published samples and had not confirmed the attribution. It said stores and management systems kept running normally, that it was in contact with the Polizia di Stato and would cooperate with CSIRT Italia and the data protection authority."
+    },
+    "fr": {
+      "title": "Brunello Cucinelli : serveur du site investisseurs piraté, Emperador revendique",
+      "summary": "La maison de mode de luxe italienne Brunello Cucinelli a confirmé le 16 décembre 2026 un incident cyber, après avoir relevé le 15 décembre les premiers signes d'intrusion sur le serveur hébergeant son site de relations investisseurs. Le même jour, un groupe se faisant appeler Emperador a revendiqué l'attaque, affirmé avoir pris des données comme des candidatures, des informations d'expédition et des inscriptions aux alertes investisseurs, et formulé une demande financière ; l'entreprise dit vérifier cette revendication et les échantillons publiés, sans en confirmer l'attribution. Elle indique que boutiques et systèmes de gestion ont fonctionné normalement, qu'elle est en contact avec la Polizia di Stato et coopérera avec le CSIRT Italia et l'autorité de protection des données."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:22.475Z",
+  "createdAt": "2026-12-19T05:48:22.476Z",
+  "updatedAt": "2026-12-19T05:48:22.476Z"
+}

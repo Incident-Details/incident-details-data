@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14702",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:hilgerslaw",
+    "hash": "3bcb23b67cfa4c30052f4ce12af3d1855310687568990bc4bb764ac7786eddef"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "hilgerslaw.com"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50370",
+      "name": "hilgerslaw.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|hilgerslaw.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "hilgerslaw.com ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "hilgerslaw.com was named on the 2027 Dataleaks data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre hilgerslaw.com (2027 Dataleaks, 2026)",
+      "summary": "hilgerslaw.com a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:51.219Z",
+  "updatedAt": "2026-12-19T05:48:51.219Z"
+}

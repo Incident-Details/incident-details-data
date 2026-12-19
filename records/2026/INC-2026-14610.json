@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14610",
+  "state": "published",
+  "source": {
+    "key": "rl:tempest:onthehubkivuto",
+    "hash": "dcca8b80fef4a73afba215ef52f236595ea51b2bcef8f367d56cc8267a24c224"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "tempest"
+  ],
+  "victim": {
+    "name": "ONTHEHUB / KIVUTO"
+  },
+  "actorNames": [
+    "Tempest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50283",
+      "name": "ONTHEHUB / KIVUTO"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01626",
+      "name": "Tempest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "tempest|ONTHEHUB / KIVUTO"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/tempest"
+  ],
+  "texts": {
+    "en": {
+      "title": "ONTHEHUB / KIVUTO ransomware attack (Tempest, 2026)",
+      "summary": "ONTHEHUB / KIVUTO was named on the Tempest data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ONTHEHUB / KIVUTO (Tempest, 2026)",
+      "summary": "ONTHEHUB / KIVUTO a été désigné sur le site de fuite (extorsion) du groupe Tempest le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:43.386Z",
+  "updatedAt": "2026-12-19T05:48:43.386Z"
+}

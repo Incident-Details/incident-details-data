@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14626",
+  "state": "published",
+  "source": {
+    "key": "rl:sanguis:rawabiholding",
+    "hash": "840ce2862812a9f56975848eb19226558d1752fbef3f930e487718f45e448745"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "sanguis"
+  ],
+  "victim": {
+    "name": "RAWABI HOLDING"
+  },
+  "actorNames": [
+    "Sanguis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50299",
+      "name": "RAWABI HOLDING"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01625",
+      "name": "Sanguis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "sanguis|RAWABI HOLDING"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/sanguis"
+  ],
+  "texts": {
+    "en": {
+      "title": "RAWABI HOLDING ransomware attack (Sanguis, 2026)",
+      "summary": "RAWABI HOLDING was named on the Sanguis data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre RAWABI HOLDING (Sanguis, 2026)",
+      "summary": "RAWABI HOLDING a été désigné sur le site de fuite (extorsion) du groupe Sanguis le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:44.767Z",
+  "updatedAt": "2026-12-19T05:48:44.767Z"
+}

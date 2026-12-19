@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15018",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:frisbyconstruction",
+    "hash": "8a0400fbf13a51a229aba38c425e1797f3d3cf18d11d31a493c92bb58355445d"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "construction"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Frisby Construction"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50679",
+      "name": "Frisby Construction"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Frisby Construction"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Frisby Construction ransomware attack (Bavacai, 2026)",
+      "summary": "Frisby Construction was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Frisby Construction (Bavacai, 2026)",
+      "summary": "Frisby Construction a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:18.240Z",
+  "updatedAt": "2026-12-19T05:49:18.240Z"
+}

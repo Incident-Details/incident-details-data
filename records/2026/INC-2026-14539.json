@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14539",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:abbinterieurs",
+    "hash": "7e381a76eb127f2c889e6cb6b62b316a26b845fd180899a4fb950f42549559e1"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "ABB interieurs"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50217",
+      "name": "ABB interieurs"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|ABB interieurs"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "ABB interieurs ransomware attack (Rhysida, 2026)",
+      "summary": "ABB interieurs was named on the Rhysida data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ABB interieurs (Rhysida, 2026)",
+      "summary": "ABB interieurs a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:37.278Z",
+  "updatedAt": "2026-12-19T05:48:37.278Z"
+}

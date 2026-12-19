@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14474",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-tauron-sprzedaz",
+    "hash": "c40ad8a698bb2204ef7dd621656b8bbfdd8d00e6d8de7de27da57668c6bd59e0"
+  },
+  "eventKey": "tauron-sprzedaz-2026-12-17",
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "TAURON Sprzedaż"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50153",
+      "name": "TAURON Sprzedaż"
+    }
+  ],
+  "references": [
+    "https://sekurak.pl/incydent-bezpieczenstwa-wyciek-w-tauron-tauron-sprzedaz-tauron-sprzedaz-gze/",
+    "https://www.seznamzpravy.cz/clanek/zahranicni-hackeri-kteri-napadli-orlen-a-tauron-pozadovali-vykupne-pisi-polska-media-323366",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/orlen-padl-ofiara-ataku-ransomware-gawkowski-potwierdza",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/sluzby-sa-w-orlenie-i-tauronie-wiceminister-cyfryzacji-nie-siejmy-paniki",
+    "https://cyberdefence24.pl/polityka-i-prawo/cyberataki-na-orlen-i-tauron-donald-tusk-zapowiada-zmiany-w-prawie"
+  ],
+  "texts": {
+    "en": {
+      "title": "TAURON Sprzedaż: customer data possibly taken in cyberattack",
+      "summary": "TAURON Sprzedaż, an electricity sales company of the Tauron group, said on 17 December 2026 that it had information pointing to possible unauthorised access to data in IT systems it shares with TAURON Sprzedaż GZE, and that early findings suggested personal data of a significant part of their customer base may have been obtained. Some customer service portals were temporarily unavailable; Tauron advised customers to block their PESEL numbers and to beware of suspicious messages, and said it was working with the authorities. Rzeczpospolita reported, unofficially, that the attackers demanded a ransom; no count of affected customers has been published."
+    },
+    "fr": {
+      "title": "TAURON Sprzedaż : données clients possiblement dérobées lors d'une cyberattaque",
+      "summary": "TAURON Sprzedaż, société de vente d'électricité du groupe Tauron, a indiqué le 17 décembre 2026 disposer d'informations laissant penser à un accès non autorisé à des données dans des systèmes informatiques qu'elle partage avec TAURON Sprzedaż GZE, et que les premières constatations suggéraient que des données personnelles d'une part importante de leur clientèle avaient pu être obtenues. Certains portails du service client ont été temporairement indisponibles ; Tauron a conseillé à ses clients de bloquer leur numéro PESEL et de se méfier des messages suspects, et dit coopérer avec les autorités. Selon Rzeczpospolita, de source officieuse, les attaquants ont exigé une rançon ; aucun nombre de clients touchés n'a été publié."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:24.252Z",
+  "createdAt": "2026-12-19T05:48:24.252Z",
+  "updatedAt": "2026-12-19T05:48:24.252Z"
+}

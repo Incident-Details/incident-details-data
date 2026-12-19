@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14831",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:bawavaa",
+    "hash": "4abf1c91750f9b2a446be81653daf0a877551f1ada9808c31277e8689696944b"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "bawavaa"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50493",
+      "name": "bawavaa"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|bawavaa"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "bawavaa ransomware attack (Bavacai, 2026)",
+      "summary": "bawavaa was named on the Bavacai data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre bawavaa (Bavacai, 2026)",
+      "summary": "bawavaa a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:02.201Z",
+  "updatedAt": "2026-12-19T05:49:02.201Z"
+}

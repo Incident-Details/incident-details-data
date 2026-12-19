@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14885",
+  "state": "published",
+  "source": {
+    "key": "rl:nightspire:mgrmpinnacle",
+    "hash": "77e3207e7820350fa52f5e1f684cb97401ef2ef1a7bd9dcf1d5762d18224e0f7"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "nightspire"
+  ],
+  "victim": {
+    "name": "MGRM Pinnacle, Inc"
+  },
+  "actorNames": [
+    "NightSpire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50546",
+      "name": "MGRM Pinnacle, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01331",
+      "name": "NightSpire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "nightspire|MGRM Pinnacle, Inc"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/nightspire"
+  ],
+  "texts": {
+    "en": {
+      "title": "MGRM Pinnacle, Inc ransomware attack (NightSpire, 2026)",
+      "summary": "MGRM Pinnacle, Inc was named on the NightSpire data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre MGRM Pinnacle, Inc (NightSpire, 2026)",
+      "summary": "MGRM Pinnacle, Inc a été désigné sur le site de fuite (extorsion) du groupe NightSpire le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:06.750Z",
+  "updatedAt": "2026-12-19T05:49:06.750Z"
+}

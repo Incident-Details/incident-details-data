@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14567",
+  "state": "published",
+  "source": {
+    "key": "rl:payload:bickery",
+    "hash": "5b5a17331129b32b2464b15b95f384cfd862a01cbeeacf08433b3f0a32236899"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "payload"
+  ],
+  "victim": {
+    "name": "Bickery"
+  },
+  "actorNames": [
+    "Payload"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50243",
+      "name": "Bickery"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01398",
+      "name": "Payload",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "payload|Bickery"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/payload"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bickery ransomware attack (Payload, 2026)",
+      "summary": "Bickery was named on the Payload data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Bickery (Payload, 2026)",
+      "summary": "Bickery a été désigné sur le site de fuite (extorsion) du groupe Payload le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:39.670Z",
+  "updatedAt": "2026-12-19T05:48:39.670Z"
+}

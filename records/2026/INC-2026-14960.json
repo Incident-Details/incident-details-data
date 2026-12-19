@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14960",
+  "state": "published",
+  "source": {
+    "key": "rl:climax:apptechnologyexperts",
+    "hash": "b6177379e5b9a1d3cc90156f054797f87aa16ec3ed87072cd0df149b9db74ddd"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "climax"
+  ],
+  "victim": {
+    "name": "APPTechnology Experts, Inc"
+  },
+  "actorNames": [
+    "Climax"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50621",
+      "name": "APPTechnology Experts, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01466",
+      "name": "Climax",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "climax|APPTechnology Experts, Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/climax"
+  ],
+  "texts": {
+    "en": {
+      "title": "APPTechnology Experts, Inc ransomware attack (Climax, 2026)",
+      "summary": "APPTechnology Experts, Inc was named on the Climax data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre APPTechnology Experts, Inc (Climax, 2026)",
+      "summary": "APPTechnology Experts, Inc a été désigné sur le site de fuite (extorsion) du groupe Climax le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:13.105Z",
+  "updatedAt": "2026-12-19T05:49:13.105Z"
+}

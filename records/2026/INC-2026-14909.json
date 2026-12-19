@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14909",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:indianclienttaxandfinancialdocumentsarchive",
+    "hash": "1a17ea897e1a9b8a8dced0239ed498f14667b532bca3edf7408597b4ff249432"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Indian client tax and financial documents archive"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50570",
+      "name": "Indian client tax and financial documents archive"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Indian client tax and financial documents archive"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Indian client tax and financial documents archive ransomware attack (Bavacai, 2026)",
+      "summary": "Indian client tax and financial documents archive was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Indian client tax and financial documents archive (Bavacai, 2026)",
+      "summary": "Indian client tax and financial documents archive a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:08.757Z",
+  "updatedAt": "2026-12-19T05:49:08.757Z"
+}

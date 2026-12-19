@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14513",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:resnicklouis",
+    "hash": "72359f3c9dba0c0f66e6f158f838e30316f30b08fe9c7ba681c03044c29bffce"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "Resnick & Louis"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50192",
+      "name": "Resnick & Louis"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|Resnick & Louis"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Resnick & Louis ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "Resnick & Louis was named on the 2027 Dataleaks data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Resnick & Louis (2027 Dataleaks, 2026)",
+      "summary": "Resnick & Louis a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:35.075Z",
+  "updatedAt": "2026-12-19T05:48:35.075Z"
+}

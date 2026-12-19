@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14880",
+  "state": "published",
+  "source": {
+    "key": "rl:takeover:americana",
+    "hash": "4b87b5be884215edd8e1fa31c78e5905bd03a9213c0422f51ec7ee162f2d2c2b"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "takeover"
+  ],
+  "victim": {
+    "name": "Americana"
+  },
+  "actorNames": [
+    "Takeover"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50541",
+      "name": "Americana"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01628",
+      "name": "Takeover",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "takeover|Americana (KFC)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/takeover"
+  ],
+  "texts": {
+    "en": {
+      "title": "Americana ransomware attack (Takeover, 2026)",
+      "summary": "Americana was named on the Takeover data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Americana (Takeover, 2026)",
+      "summary": "Americana a été désigné sur le site de fuite (extorsion) du groupe Takeover le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:06.332Z",
+  "updatedAt": "2026-12-19T05:49:06.332Z"
+}

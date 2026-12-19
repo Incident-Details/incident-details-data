@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15029",
+  "state": "published",
+  "source": {
+    "key": "rl:the-cabal:uspssamplepack",
+    "hash": "55555f2cb6d92f503ad1f73a8bae0d90e68dfd3f7df7fccb0318b5cb7aa5edbc"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thecabal"
+  ],
+  "victim": {
+    "name": "USPS — Sample Pack"
+  },
+  "actorNames": [
+    "The Cabal"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50689",
+      "name": "USPS — Sample Pack"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01586",
+      "name": "The Cabal",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the cabal|USPS — Sample Pack (10 datasets)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20cabal"
+  ],
+  "texts": {
+    "en": {
+      "title": "USPS — Sample Pack ransomware attack (The Cabal, 2026)",
+      "summary": "USPS — Sample Pack was named on the The Cabal data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre USPS — Sample Pack (The Cabal, 2026)",
+      "summary": "USPS — Sample Pack a été désigné sur le site de fuite (extorsion) du groupe The Cabal le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:19.416Z",
+  "updatedAt": "2026-12-19T05:49:19.416Z"
+}

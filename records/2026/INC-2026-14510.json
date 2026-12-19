@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14510",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:cgw",
+    "hash": "27a39630a124612311044f91013c0b8290b62345ef6d2d559b50ee8ac7c2396f"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "cgw.com.au"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50189",
+      "name": "cgw.com.au"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|cgw.com.au"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "cgw.com.au ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "cgw.com.au was named on the 2027 Dataleaks data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre cgw.com.au (2027 Dataleaks, 2026)",
+      "summary": "cgw.com.au a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:34.818Z",
+  "updatedAt": "2026-12-19T05:49:44.229Z"
+}

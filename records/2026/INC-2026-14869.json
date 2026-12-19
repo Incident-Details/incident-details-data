@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14869",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:etoro",
+    "hash": "8fc7ba9378722206e715e036cd9540f940e0c3bf26d1f3d1e3ea14dd2a5f7c68"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "eToro"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50530",
+      "name": "eToro"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|eToro"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "eToro ransomware attack (Emperador, 2026)",
+      "summary": "eToro was named on the Emperador data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre eToro (Emperador, 2026)",
+      "summary": "eToro a été désigné sur le site de fuite (extorsion) du groupe Emperador le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:05.403Z",
+  "updatedAt": "2026-12-19T05:49:05.403Z"
+}

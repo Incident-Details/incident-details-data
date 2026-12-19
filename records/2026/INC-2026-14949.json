@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14949",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:suzhouminghaosensingtechnology",
+    "hash": "21b22def1b415385f2a74b3720b005ba2d24134f118016db5e5982739cbde4c7"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Suzhou Minghao Sensing Technology"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50610",
+      "name": "Suzhou Minghao Sensing Technology"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Suzhou Minghao Sensing Technology"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Suzhou Minghao Sensing Technology ransomware attack (Bavacai, 2026)",
+      "summary": "Suzhou Minghao Sensing Technology was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Suzhou Minghao Sensing Technology (Bavacai, 2026)",
+      "summary": "Suzhou Minghao Sensing Technology a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:12.178Z",
+  "updatedAt": "2026-12-19T05:49:12.178Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14808",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:nitin",
+    "hash": "f6c6cb7f5ad5eb3f1858c8436236b7877047f2fc70cc88e24575aba48ff01342"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Nitin"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50470",
+      "name": "Nitin"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Nitin"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nitin ransomware attack (Bavacai, 2026)",
+      "summary": "Nitin was named on the Bavacai data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Nitin (Bavacai, 2026)",
+      "summary": "Nitin a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:00.246Z",
+  "updatedAt": "2026-12-19T05:49:00.246Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14600",
+  "state": "published",
+  "source": {
+    "key": "rl:aoqin-leaks:grupoprilux",
+    "hash": "2314de7b818133cb5f37f13a7a585ae90d3282213c255fcd83c58231572e4626"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "aoqinleaks"
+  ],
+  "victim": {
+    "name": "Grupo Prilux"
+  },
+  "actorNames": [
+    "Aoqin Leaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-32586",
+      "name": "Grupo Prilux"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01468",
+      "name": "Aoqin Leaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "aoqin leaks|Grupo Prilux"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/aoqin%20leaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Grupo Prilux ransomware attack (Aoqin Leaks, 2026)",
+      "summary": "Grupo Prilux was named on the Aoqin Leaks data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Grupo Prilux (Aoqin Leaks, 2026)",
+      "summary": "Grupo Prilux a été désigné sur le site de fuite (extorsion) du groupe Aoqin Leaks le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:42.510Z",
+  "updatedAt": "2026-12-19T05:48:42.510Z"
+}

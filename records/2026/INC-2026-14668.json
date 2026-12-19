@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14668",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:warrigal",
+    "hash": "bb032f25fb95d1c9ca64e5955778f84750b9653b5ce0013c67a626493ee71524"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "warrigal.com.au"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50338",
+      "name": "warrigal.com.au"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|warrigal.com.au"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "warrigal.com.au ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "warrigal.com.au was named on the 2027 Dataleaks data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre warrigal.com.au (2027 Dataleaks, 2026)",
+      "summary": "warrigal.com.au a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:48.345Z",
+  "updatedAt": "2026-12-19T05:49:44.253Z"
+}

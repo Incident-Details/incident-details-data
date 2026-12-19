@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14642",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:complete",
+    "hash": "e7a3a79ba2388386cf98ede501739c16e77cb22fe79b4b63f336c042af93ee77"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "Complete"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-23099",
+      "name": "Complete"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|complete-care.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Complete ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "complete was named on the 2027 Dataleaks data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Complete (2027 Dataleaks, 2026)",
+      "summary": "complete a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:46.161Z",
+  "updatedAt": "2026-12-19T05:48:46.161Z"
+}

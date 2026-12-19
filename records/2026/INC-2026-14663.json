@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14663",
+  "state": "published",
+  "source": {
+    "key": "rl:tempest:cyntexaallspecialtyunderwriting",
+    "hash": "07a78fb9c59676d5c10307e74c2769223d15c62b7d6991885f83684bd3b7de26"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "tempest"
+  ],
+  "victim": {
+    "name": "CYNTEXA / ALL SPECIALTY UNDERWRITING"
+  },
+  "actorNames": [
+    "Tempest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50333",
+      "name": "CYNTEXA / ALL SPECIALTY UNDERWRITING"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01626",
+      "name": "Tempest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "tempest|CYNTEXA / ALL SPECIALTY UNDERWRITING"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/tempest"
+  ],
+  "texts": {
+    "en": {
+      "title": "CYNTEXA / ALL SPECIALTY UNDERWRITING ransomware attack (Tempest, 2026)",
+      "summary": "CYNTEXA / ALL SPECIALTY UNDERWRITING was named on the Tempest data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre CYNTEXA / ALL SPECIALTY UNDERWRITING (Tempest, 2026)",
+      "summary": "CYNTEXA / ALL SPECIALTY UNDERWRITING a été désigné sur le site de fuite (extorsion) du groupe Tempest le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:47.921Z",
+  "updatedAt": "2026-12-19T05:48:47.921Z"
+}

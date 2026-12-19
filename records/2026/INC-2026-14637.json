@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14637",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:eip",
+    "hash": "a4479acf35223d2329f738ab48ccc58ce75f342a161736ac305102a9f2b64097"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "eip.com"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50309",
+      "name": "eip.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|eip.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "eip.com ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "eip.com was named on the 2027 Dataleaks data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre eip.com (2027 Dataleaks, 2026)",
+      "summary": "eip.com a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:45.743Z",
+  "updatedAt": "2026-12-19T05:48:45.743Z"
+}

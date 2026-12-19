@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14580",
+  "state": "published",
+  "source": {
+    "key": "rl:scarlettgroup:welspun",
+    "hash": "65e7f7f0a7eaac0daf4c1319cd2a83c1be900834a47215a88e908bbd3178e532"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "scarlettgroup"
+  ],
+  "victim": {
+    "name": "welspun.com"
+  },
+  "actorNames": [
+    "Scarlettgroup"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50255",
+      "name": "welspun.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01326",
+      "name": "Scarlettgroup",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "scarlettgroup|welspun.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/scarlettgroup"
+  ],
+  "texts": {
+    "en": {
+      "title": "welspun.com ransomware attack (Scarlettgroup, 2026)",
+      "summary": "welspun.com was named on the Scarlettgroup data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre welspun.com (Scarlettgroup, 2026)",
+      "summary": "welspun.com a été désigné sur le site de fuite (extorsion) du groupe Scarlettgroup le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:40.776Z",
+  "updatedAt": "2026-12-19T05:48:40.776Z"
+}

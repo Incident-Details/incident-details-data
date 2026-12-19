@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14856",
+  "state": "published",
+  "source": {
+    "key": "rl:syntax:digitecgalaxus",
+    "hash": "ba43fc01f6578ddca27cfd889796a88fa28be8e6b6b2eb014fcea0ba217fa9ce"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "syntax"
+  ],
+  "victim": {
+    "name": "Digitec Galaxus"
+  },
+  "actorNames": [
+    "Syntax"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50518",
+      "name": "Digitec Galaxus"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01623",
+      "name": "Syntax",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "syntax|Digitec Galaxus"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/syntax"
+  ],
+  "texts": {
+    "en": {
+      "title": "Digitec Galaxus ransomware attack (Syntax, 2026)",
+      "summary": "Digitec Galaxus was named on the Syntax data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Digitec Galaxus (Syntax, 2026)",
+      "summary": "Digitec Galaxus a été désigné sur le site de fuite (extorsion) du groupe Syntax le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:04.331Z",
+  "updatedAt": "2026-12-19T05:49:04.331Z"
+}

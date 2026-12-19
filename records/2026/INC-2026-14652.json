@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14652",
+  "state": "published",
+  "source": {
+    "key": "rl:genesis:stantech",
+    "hash": "34c360abaa0e04110009349937250ccd7570808beba7ad2e6ac1022e5e2a5e6f"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "genesis"
+  ],
+  "victim": {
+    "name": "StanTech"
+  },
+  "actorNames": [
+    "GENESIS"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50322",
+      "name": "StanTech"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00255",
+      "name": "GENESIS",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "genesis|StanTech"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/genesis"
+  ],
+  "texts": {
+    "en": {
+      "title": "StanTech ransomware attack (GENESIS, 2026)",
+      "summary": "StanTech was named on the GENESIS data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre StanTech (GENESIS, 2026)",
+      "summary": "StanTech a été désigné sur le site de fuite (extorsion) du groupe GENESIS le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:47.003Z",
+  "updatedAt": "2026-12-19T05:48:47.003Z"
+}

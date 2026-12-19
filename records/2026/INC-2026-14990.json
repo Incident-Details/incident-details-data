@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14990",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:terminaisdonorte",
+    "hash": "8b0bfb1b2af7cb21d73e1183f53266f9563f74cb27e95431f54b05bdb4679011"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Terminais Do Norte"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50651",
+      "name": "Terminais Do Norte"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Terminais Do Norte"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Terminais Do Norte ransomware attack (Bavacai, 2026)",
+      "summary": "Terminais Do Norte was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Terminais Do Norte (Bavacai, 2026)",
+      "summary": "Terminais Do Norte a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:15.901Z",
+  "updatedAt": "2026-12-19T05:49:15.901Z"
+}

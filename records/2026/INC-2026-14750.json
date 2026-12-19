@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14750",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:aspirelifestyles",
+    "hash": "4dd7e08482d9a5b08cf97efe5613330cd6bf8a0bcba10bc051372b032aa0049c"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Aspire Lifestyles"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50416",
+      "name": "Aspire Lifestyles"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Aspire Lifestyles"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Aspire Lifestyles ransomware attack (n0n, 2026)",
+      "summary": "Aspire Lifestyles was named on the n0n data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Aspire Lifestyles (n0n, 2026)",
+      "summary": "Aspire Lifestyles a été désigné sur le site de fuite (extorsion) du groupe n0n le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:55.261Z",
+  "updatedAt": "2026-12-19T05:48:55.261Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14917",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:productionexecutionserversoftwarearchive",
+    "hash": "9a0df6bd9dc73a746d71cf237da39cdefc205006c71d3a90d7d1efaf09448388"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "information"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Production Execution Server Software Archive"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50578",
+      "name": "Production Execution Server Software Archive"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Production Execution Server Software Archive"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Production Execution Server Software Archive ransomware attack (Bavacai, 2026)",
+      "summary": "Production Execution Server Software Archive was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Production Execution Server Software Archive (Bavacai, 2026)",
+      "summary": "Production Execution Server Software Archive a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:09.428Z",
+  "updatedAt": "2026-12-19T05:49:09.428Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14779",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:baxauar",
+    "hash": "a05a524c0e43722564bc6a725abd9b8014a3b46b277fe9682570614c1d06f37a"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "baxauar"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50442",
+      "name": "baxauar"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|baxauar"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "baxauar ransomware attack (Bavacai, 2026)",
+      "summary": "baxauar was named on the Bavacai data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre baxauar (Bavacai, 2026)",
+      "summary": "baxauar a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:57.802Z",
+  "updatedAt": "2026-12-19T05:48:57.802Z"
+}

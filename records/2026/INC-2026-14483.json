@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14483",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-tu-delft",
+    "hash": "548adaadc0a89cabb4847323b2a0f0c5e8372f94af44b11f3e5adecf90006bf2"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Delft University of Technology"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50164",
+      "name": "Delft University of Technology"
+    }
+  ],
+  "references": [
+    "https://nos.nl/l/2644451",
+    "https://www.security.nl/posting/966469/Servers+TU+Delft+gehackt%3A+%27Combinatie+van+technische+en+menselijke+factoren%27?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "TU Delft: research data stolen from a lab's servers",
+      "summary": "Delft University of Technology told its magazine Delta, as NOS and Security.NL reported on 18 December 2026, that attackers had broken into the servers of one of its laboratories in October 2026 and stolen research data, through what it called a combination of technical and human factors. The university shut several servers, accounts and laboratories to stop the targeted intrusion and warned other institutions; it suspects a state-backed actor from the attackers' methods but names no country, saying attribution is for the government. It has not said which lab or which data were involved, and waited until the systems were secured before going public."
+    },
+    "fr": {
+      "title": "TU Delft : des données de recherche volées sur les serveurs d'un labo",
+      "summary": "L'Université de technologie de Delft a indiqué à son magazine Delta, selon NOS et Security.NL le 18 décembre 2026, que des attaquants avaient pénétré en octobre 2026 dans les serveurs de l'un de ses laboratoires et volé des données de recherche, grâce à ce qu'elle décrit comme une combinaison de facteurs techniques et humains. L'université a fermé plusieurs serveurs, comptes et laboratoires pour stopper cette intrusion ciblée et a prévenu d'autres établissements ; elle soupçonne, au vu des méthodes employées, un acteur étatique, sans nommer de pays, l'attribution relevant selon elle du gouvernement. Elle n'a précisé ni le laboratoire ni les données concernés et a attendu que ses systèmes soient sécurisés avant de communiquer."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:25.252Z",
+  "createdAt": "2026-12-19T05:48:25.253Z",
+  "updatedAt": "2026-12-19T05:48:25.253Z"
+}

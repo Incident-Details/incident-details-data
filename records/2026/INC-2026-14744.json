@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14744",
+  "state": "published",
+  "source": {
+    "key": "rl:gorgona:rtpitanie",
+    "hash": "5a2b127b2e8bdb4051f067abacaa16562e1161e17905419f709aef0808190dc1"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "RU"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "gorgona"
+  ],
+  "victim": {
+    "name": "rt-pitanie.ru"
+  },
+  "actorNames": [
+    "Gorgona"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50411",
+      "name": "rt-pitanie.ru"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01624",
+      "name": "Gorgona",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "gorgona|rt-pitanie.ru"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/gorgona"
+  ],
+  "texts": {
+    "en": {
+      "title": "rt-pitanie.ru ransomware attack (Gorgona, 2026)",
+      "summary": "rt-pitanie.ru was named on the Gorgona data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre rt-pitanie.ru (Gorgona, 2026)",
+      "summary": "rt-pitanie.ru a été désigné sur le site de fuite (extorsion) du groupe Gorgona le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:54.777Z",
+  "updatedAt": "2026-12-19T05:49:44.264Z"
+}

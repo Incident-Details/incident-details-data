@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14598",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:avionicstestanalysis",
+    "hash": "fd2ed19680416edeb81284cc38305f7d3e8ebc3a5371ee3b22431d1373cb2c72"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "Avionics Test & Analysis Corporation"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50273",
+      "name": "Avionics Test & Analysis Corporation"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|Avionics Test & Analysis Corporation"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "Avionics Test & Analysis Corporation ransomware attack (Inc Ransom, 2026)",
+      "summary": "Avionics Test & Analysis Corporation was named on the Inc Ransom data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Avionics Test & Analysis Corporation (Inc Ransom, 2026)",
+      "summary": "Avionics Test & Analysis Corporation a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:42.339Z",
+  "updatedAt": "2026-12-19T05:48:42.339Z"
+}

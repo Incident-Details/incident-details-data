@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14525",
+  "state": "published",
+  "source": {
+    "key": "rl:endzone:jakackibagbarrel",
+    "hash": "8c7ad29a503efbdcce8f04e88bc2cda3f156f11ccd8982213c7dddb9fc5da274"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "endzone"
+  ],
+  "victim": {
+    "name": "Jakacki Bag & Barrel, Inc"
+  },
+  "actorNames": [
+    "Endzone"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50203",
+      "name": "Jakacki Bag & Barrel, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01452",
+      "name": "Endzone",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "endzone|Jakacki Bag & Barrel, Inc"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/endzone"
+  ],
+  "texts": {
+    "en": {
+      "title": "Jakacki Bag & Barrel, Inc ransomware attack (Endzone, 2026)",
+      "summary": "Jakacki Bag & Barrel, Inc was named on the Endzone data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Jakacki Bag & Barrel, Inc (Endzone, 2026)",
+      "summary": "Jakacki Bag & Barrel, Inc a été désigné sur le site de fuite (extorsion) du groupe Endzone le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:36.092Z",
+  "updatedAt": "2026-12-19T05:48:36.092Z"
+}

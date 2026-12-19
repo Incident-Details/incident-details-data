@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-14446",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-10-15-sourcenext",
+    "hash": "466e62eb49df613c07f4a91b233f8bbdd2da28f16c87f3c55affb5dcdf5c5709"
+  },
+  "disclosedOn": "2026-10-15",
+  "occurredOn": "2026-10-09",
+  "confirmedOn": "2026-10-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "misconfiguration",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 22519986
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Sourcenext"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50119",
+      "name": "Sourcenext"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/17/57082.html",
+    "https://www.sourcenext.com/support/i/2026/1211_info/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sourcenext: 22.5 million member records pulled through an open API",
+      "summary": "Japanese software publisher Sourcenext said in its final report of 11 December 2026 that an outside party used automated mass queries between 9 and 11 October 2026 to retrieve the data of 22,519,986 Sourcenext ID accounts, 26 more than it announced on 15 October. The data includes email addresses, login IDs, passwords, names, addresses, phone numbers, dates of birth, company details and service usage; no card data was stored there. The company says a member lookup API meant for internal use had been left reachable from the internet without authentication since its July 2023 launch because its contractor missed the access restriction, and that an unapproved maintenance change by the contractor made it return passwords decrypted. It invalidated all passwords on 15 October, reported to the Personal Information Protection Commission and the police, and has confirmed no secondary damage."
+    },
+    "fr": {
+      "title": "Sourcenext : 22,5 millions de comptes extraits via une API ouverte",
+      "summary": "L'éditeur japonais de logiciels Sourcenext a indiqué dans son rapport final du 11 décembre 2026 qu'un tiers avait, par des requêtes automatisées massives entre le 9 et le 11 octobre 2026, récupéré les données de 22 519 986 comptes Sourcenext ID, soit 26 de plus qu'annoncé le 15 octobre. Elles comprennent adresses e-mail, identifiants, mots de passe, noms, adresses, téléphones, dates de naissance, informations sur l'entreprise et l'usage des services ; aucune donnée de carte n'y était conservée. Selon la société, une API de consultation des membres destinée à un usage interne était accessible depuis internet sans authentification depuis sa mise en service en juillet 2023, son sous-traitant ayant omis la restriction d'accès, et une modification de maintenance non approuvée de ce sous-traitant lui faisait renvoyer les mots de passe déchiffrés. Elle a invalidé tous les mots de passe le 15 octobre, fait une déclaration à la Commission de protection des informations personnelles et à la police, et ne constate aucun dommage secondaire."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:20.773Z",
+  "createdAt": "2026-12-19T05:48:20.773Z",
+  "updatedAt": "2026-12-19T05:48:20.773Z"
+}

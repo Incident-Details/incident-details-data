@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14686",
+  "state": "published",
+  "source": {
+    "key": "rl:memory-hole:fzr",
+    "hash": "6acf6caa7db0707378f7a0b9ee4ce86f3fc81b35c41ef78828d1413857d23108"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "memoryhole"
+  ],
+  "victim": {
+    "name": "fzr.ch"
+  },
+  "actorNames": [
+    "Memory Hole"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50355",
+      "name": "fzr.ch"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01627",
+      "name": "Memory Hole",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "memory hole|fzr.ch"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/memory%20hole"
+  ],
+  "texts": {
+    "en": {
+      "title": "fzr.ch ransomware attack (Memory Hole, 2026)",
+      "summary": "fzr.ch was named on the Memory Hole data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre fzr.ch (Memory Hole, 2026)",
+      "summary": "fzr.ch a été désigné sur le site de fuite (extorsion) du groupe Memory Hole le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:49.875Z",
+  "updatedAt": "2026-12-19T05:49:44.256Z"
+}

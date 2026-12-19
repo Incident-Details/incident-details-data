@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14490",
+  "state": "published",
+  "source": {
+    "key": "rl:metaencryptor:protitleusa",
+    "hash": "c1c99d4f6f8b8336431f81fe7b1c1b3a601cf46cadf22b8b5ab82c5b427955de"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "metaencryptor"
+  ],
+  "victim": {
+    "name": "ProTitleUSA Inc"
+  },
+  "actorNames": [
+    "Metaencryptor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50171",
+      "name": "ProTitleUSA Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00210",
+      "name": "Metaencryptor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "metaencryptor|ProTitleUSA Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/metaencryptor"
+  ],
+  "texts": {
+    "en": {
+      "title": "ProTitleUSA Inc ransomware attack (Metaencryptor, 2026)",
+      "summary": "ProTitleUSA Inc was named on the Metaencryptor data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ProTitleUSA Inc (Metaencryptor, 2026)",
+      "summary": "ProTitleUSA Inc a été désigné sur le site de fuite (extorsion) du groupe Metaencryptor le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:33.120Z",
+  "updatedAt": "2026-12-19T05:48:33.120Z"
+}

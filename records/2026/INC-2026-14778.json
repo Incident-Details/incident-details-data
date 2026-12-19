@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14778",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:mebrasmetaisdobrasilltdaemrecuperacaojudicial",
+    "hash": "4d2b133b2b9981e95e0e6b87f6e0bb560d832dd7bd2a447959450610df9b0179"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Mebras Metais Do Brasil Ltda Em Recuperação Judicial"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50441",
+      "name": "Mebras Metais Do Brasil Ltda Em Recuperação Judicial"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Mebras Metais Do Brasil Ltda Em Recuperação Judicial"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mebras Metais Do Brasil Ltda Em Recuperação Judicial ransomware attack (Bavacai, 2026)",
+      "summary": "Mebras Metais Do Brasil Ltda Em Recuperação Judicial was named on the Bavacai data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mebras Metais Do Brasil Ltda Em Recuperação Judicial (Bavacai, 2026)",
+      "summary": "Mebras Metais Do Brasil Ltda Em Recuperação Judicial a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:57.717Z",
+  "updatedAt": "2026-12-19T05:48:57.717Z"
+}

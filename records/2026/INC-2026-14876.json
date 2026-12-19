@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14876",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:paycheckadvance",
+    "hash": "9343be3d1742633c05c7b315306f01eb220cac2f3539e3b93f3ed51adf72f5ab"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Paycheck Advance"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50537",
+      "name": "Paycheck Advance"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Paycheck Advance"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Paycheck Advance ransomware attack (Qilin, 2026)",
+      "summary": "Paycheck Advance was named on the Qilin data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Paycheck Advance (Qilin, 2026)",
+      "summary": "Paycheck Advance a été désigné sur le site de fuite (extorsion) du groupe Qilin le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:05.992Z",
+  "updatedAt": "2026-12-19T05:49:05.992Z"
+}

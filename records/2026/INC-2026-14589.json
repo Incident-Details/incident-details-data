@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14589",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:pelotongroup",
+    "hash": "a2c0249d62e96263370fb2a706adfda85a3e7e9256868bc122f1583b129cc804"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "pelotongroup.com"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50264",
+      "name": "pelotongroup.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|pelotongroup.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "pelotongroup.com ransomware attack (Brain Cipher, 2026)",
+      "summary": "pelotongroup.com was named on the Brain Cipher data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre pelotongroup.com (Brain Cipher, 2026)",
+      "summary": "pelotongroup.com a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:41.560Z",
+  "updatedAt": "2026-12-19T05:48:41.560Z"
+}

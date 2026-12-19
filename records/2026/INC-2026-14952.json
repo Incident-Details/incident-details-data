@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14952",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:mcgimpiantifumari",
+    "hash": "7052209b540819f3292487e495874162369709e93f908c9c4153846bdef3c36e"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "MCG Impianti Fumari"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50613",
+      "name": "MCG Impianti Fumari"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|MCG Impianti Fumari"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "MCG Impianti Fumari ransomware attack (Bavacai, 2026)",
+      "summary": "MCG Impianti Fumari was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre MCG Impianti Fumari (Bavacai, 2026)",
+      "summary": "MCG Impianti Fumari a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:12.426Z",
+  "updatedAt": "2026-12-19T05:49:12.426Z"
+}

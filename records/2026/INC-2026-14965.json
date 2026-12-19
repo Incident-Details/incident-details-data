@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14965",
+  "state": "published",
+  "source": {
+    "key": "rl:wallstreet:theatrefrancaisdetoronto",
+    "hash": "b48203f9c4a6563122bbd8d5b64cad35a9ef8f6698d004487305072b30ef9d60"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wallstreet"
+  ],
+  "victim": {
+    "name": "Théâtre français de Toronto"
+  },
+  "actorNames": [
+    "WallStreet"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50626",
+      "name": "Théâtre français de Toronto"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00269",
+      "name": "WallStreet",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wallstreet|Théâtre français de Toronto"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wallstreet"
+  ],
+  "texts": {
+    "en": {
+      "title": "Théâtre français de Toronto ransomware attack (WallStreet, 2026)",
+      "summary": "Théâtre français de Toronto was named on the WallStreet data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Théâtre français de Toronto (WallStreet, 2026)",
+      "summary": "Théâtre français de Toronto a été désigné sur le site de fuite (extorsion) du groupe WallStreet le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:13.528Z",
+  "updatedAt": "2026-12-19T05:49:13.528Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14762",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:amazon",
+    "hash": "159f335ee655525fc8eaf2455b142dda4bee85fa0499c3ffed05f66d308fc05b"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Amazon"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49545",
+      "name": "Amazon"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Amazon"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Amazon ransomware attack (n0n, 2026)",
+      "summary": "Amazon was named on the n0n data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Amazon (n0n, 2026)",
+      "summary": "Amazon a été désigné sur le site de fuite (extorsion) du groupe n0n le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:56.326Z",
+  "updatedAt": "2026-12-19T05:48:56.326Z"
+}

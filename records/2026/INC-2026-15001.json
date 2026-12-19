@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15001",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:baudirektionkantonzurich",
+    "hash": "7c07a0fa64de1abfa47814000201b38b2efc71f3cb07cb7844f3387c67c4c42b"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Baudirektion Kanton Zürich"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50662",
+      "name": "Baudirektion Kanton Zürich"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Baudirektion Kanton Zürich"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Baudirektion Kanton Zürich ransomware attack (Bavacai, 2026)",
+      "summary": "Baudirektion Kanton Zürich was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Baudirektion Kanton Zürich (Bavacai, 2026)",
+      "summary": "Baudirektion Kanton Zürich a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:16.822Z",
+  "updatedAt": "2026-12-19T05:49:16.822Z"
+}

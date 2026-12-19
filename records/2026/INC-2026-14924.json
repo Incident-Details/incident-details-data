@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14924",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:pcmanufacturingoperationsarchive",
+    "hash": "d671530af26ef58c89abce534be18793eb3fe1c69eee547f3379920e1eba7277"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "PC Manufacturing Operations Archive"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50585",
+      "name": "PC Manufacturing Operations Archive"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|PC Manufacturing Operations Archive"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "PC Manufacturing Operations Archive ransomware attack (Bavacai, 2026)",
+      "summary": "PC Manufacturing Operations Archive was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre PC Manufacturing Operations Archive (Bavacai, 2026)",
+      "summary": "PC Manufacturing Operations Archive a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:10.020Z",
+  "updatedAt": "2026-12-19T05:49:10.020Z"
+}

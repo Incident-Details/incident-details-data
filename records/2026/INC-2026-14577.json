@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14577",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:careoptionsforkids",
+    "hash": "cf5cdb56e2821b7f4d6e6937bc71a001ccc99d32e768eab5ee92d4d62fa924bd"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "careoptionsforkids.com"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50253",
+      "name": "careoptionsforkids.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|careoptionsforkids.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "careoptionsforkids.com ransomware attack (Brain Cipher, 2026)",
+      "summary": "careoptionsforkids.com was named on the Brain Cipher data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre careoptionsforkids.com (Brain Cipher, 2026)",
+      "summary": "careoptionsforkids.com a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:40.519Z",
+  "updatedAt": "2026-12-19T05:48:40.519Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14565",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:townofeastgreenwich",
+    "hash": "1fcda5630ba3c4d7a474d49ed09aee90fb14bd75c050cd4dbab8d64b1771be72"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "Town of East Greenwich"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50241",
+      "name": "Town of East Greenwich"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|Town of East Greenwich"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "Town of East Greenwich ransomware attack (Inc Ransom, 2026)",
+      "summary": "Town of East Greenwich was named on the Inc Ransom data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Town of East Greenwich (Inc Ransom, 2026)",
+      "summary": "Town of East Greenwich a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:39.499Z",
+  "updatedAt": "2026-12-19T05:48:39.499Z"
+}

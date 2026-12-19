@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-14459",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-gol-linhas-aereas",
+    "hash": "5602d643f6195b83f441fef361cd920fddee652906e5219740b3c2005288a9dc"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Gol Linhas Aéreas"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50141",
+      "name": "Gol Linhas Aéreas"
+    }
+  ],
+  "references": [
+    "https://iclnoticias.com.br/gol-confirma-vazamento-de-dados/",
+    "https://sbtnews.sbt.com.br/noticia/brasil/gol-confirma-acesso-indevido-a-dados-de-passageiros-de-voos-futuros",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRXBHa3BYOG1tOGpPVVJvY2NSQ2dDd2JSb2pWUlRUdEZJcmVvT3V0bUp5dWxUdmt3VDBwQ2tBQzZTd3lTa0dwZXliQUdhZThJdHdNUWRIZlY2RmljZ21CQ29WaTMyNHZCazdsTTVrc0FQTUFJcTlxU1VFY2d0Rk1fWUVHUlk5RTlHT29kNmlobnZiTHBENnFJTjBJdDRfLVVGbm1FRUVMMWVDV3pZcW1IX1lrNDE0NF9SWER4Q25SMzI?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcklMU2I3U0VHeFM5emFPN2lWWHBBZmx5LVU0WHBiVTNwYmVsVmU2MVBhVFJxR0dwbFNrdlR6YlN6cHJNemxXV2RUemlrdkI5aF9FMTc5c21TUW01VW9ZanFqYzdzVEVaNnY4eGJMbjRDZVU2RjBqNGF4UUFOaUI1bXpHMnVyZWNTdnZDY0s4bEY2Sk5RaTJkVE43SDV1dERTN1NjTGxFVnFhdjJW?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVVNkeXV6dklLeUFOTms5d0tpOHBpaTdOUjZNU2VxcGZ5eGdGV0hXRjFxb3RiT2pwRms3SC1kS3o5c2pTUGlCR3JYdnVGRHFJNWx2YVNhQkFyNHFyQXdfUXhqTmFlMVJkRVF5R2lYZXNOcUVjbXdZc19xY3dvMlI0d2NuMGVhLUxtOWhNUDg4Vkd5NV84M2Y4aHkzYlBfV1BrdnVCT1kwNkpfbFUyXzdJ?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS2Z1eXBFY2MteVg0OEVXd1RiNEg2MHJnVzM4bENCQWh2UVA3S05ZLUJyc2JIZ2ZGOEJueTJrSi1LcHZsYUhEWDBSY19MWTZkZTExOVZnM1RCWDl5WVMteHRaS1YycHg0U0IyZlY1NVA2U0F2UGZpYS1yN3VvTDI0SFVmOWVUQUwzZGM0TWxXMnAxYWYtaE9XSFlVS3dQX3NJb3c?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSVc5ZWV2dFdEUXUzV1lKWms4RUlxRlFCbm02QTQxOEtZWk9vLTREd044a2IyQmRsRGRrQW41ekstZVh0a3BFSG40d2tIeF9kMlhTdDF6T2FOZUhENlFnYk11LXl0YkZvMnpkbXlIakZPWFNaSHdlcktiZjJVYVlxR3YyVE5ZN0ozUlAwSTNhSFhIT1VpLVM2Q2JsSm42dGlnZW1CeU5LdFk3WTlKNU0zWUhMYVoyWk9hZWNSLWNIN0R6dEJxOFNNR0N2T3NZdHRSQ2drdUxB0gHkAUFVX3lxTE9mQkJLNFc2bVVqZktsUVhJUktQWWJvdG5ZQ2k3MWsxNE8tNmVTd19ZN0VWeHlvbFJQTnhBY1F4eVBxdEJjQW9ubmV5bjB0TDZPMGVJRDRoQlZsWDJIdl9jUl8zTGF4ckZPSTFmSDVicktadmdvLUNNX1pSMHpCTkFtN1M1QWRxbHNCTnpnS243eWs5bXA3YTZ6OG5nM043QTZWaHJLTHBHMW42YmsyYUFTM0J6RU56NG1hSkg4NkJxM2NWeWRHMFVrMXdtaUFlNHpKNUxzZGZReFNCX25HSTJHa0Y0cw?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tZ3JOSnZlNVJuWUNWVElsWHRJRnlaeDc1NlktOHdfUC10LVE0clBXb3Y1amhPaGVlRkRzM3FzaUxyN1g0dlZSTGdFNUhMVXo0R0wzUlIxNFV6SllZaVZzTHl1VTZuQ080dUhz?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdXZS04U2RvUmh0azhyWjllR1c1VkpiOEE3Wlozenp1XzE4YmwyUlpKaWs0Vzl3TkFNcEZVQ3FiUTdnRXQtVUM1RGQtRElKcExsMHpoSURlYW9nMHF4TFVGOXNRRHE5UUtFT2l5S3FaQm1GTWhNLWtDTmJpNmZLdmw1Y1pfQ0wtdURvTC1YR01CTnRydzh1YkRPcFkxNzI2bjVDVFJmejNrdnUtOE5kR011WXFpMU03QkVUQVd2d3lYZw?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWTNNMlZXd0w0cFVNOXROX25HUS1uVFpxTlhRTmloZzBJRjBkdGtxQ0xpaFdQbk9yUDc1QzY4ZXNEYWZMb1Q3YjUyTjJES3JGSjA2LWJiSjdtS1NpOFVmNzRsOGI4TXNXQlV5MmxUQkNqaG5sbVo3NlFjd2VpZnNCREhMNUtJblFLMUdUZHNYdzFfamYweVdFOFkwdkpVWU16VXBXSzNKdW1OQzhfcU5DZHFTVFNnUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbGZiUFJXM0dNUkIyM01mbzBUdnh0YUx4c1lKSFhaQ3JRT0k1N0VXbVI0aC10ZHZoNzRxX2M5LWdocXhVY2FQcVpvOTdrTmlEcVV6dURDQmdMMVZpNURMZ3NQRFVJblV4cExOUW5yT0tFR0dNX2M2VFdEYnBPUkxIU1NxZHN4QXJYR2h1WW1B?oc=5",
+    "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSGxsdlNWdm05aDIwWDhGN1NhMHJTTTNhTnhvZWIxbVlmRE5wbHhFTW1HRWp5ano3MXRTMVVtZ3hpc1JnR0wtcmFYazd1MXpvUFlBUlFSbFQwd2NtaTZTVFVHR21lckJPeTg2d0EwMHF1SUJXY2xqV01TRGo0bXRudnNCXzNJN3FiMkIzM2xyMnFpN3B6bVJRQUpmWVA0OWM0QnhROXA2TGtyV0RHV2pHX29qTW1odVMxUkZxZmF0NDAtS1pwY2lTV2s2cjdiY2hiRGNqMGNaTE9nQVdWX0VLNlBDNmkxU1pnUUwwMkZHekJtcmM?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS1hob1JSbDZqc2h1MU5sYXBCU0p5dTB0cnQ4d0ZkZ29mV1dmejI1TTdSM3dZOXJub2o3RkstUUJNTjNFQld2bU9fNUVCemQyYkVRRnJHM1l4dFpKWHhtSm9HaUpHN0NjR3NsMzlFbUpTb1J4RmkteHV6NEF4OEt6ejB3UmVzY09hUjh6b05XbklqSU9xN2UwVjBraV9UcFNleVlXaVE2djluY0NsckF4TDg4U1RDVm1IeWs1M1BHbEg3UURsQW5QaUFNOHluWjTSAd4BQVVfeXFMTjQ2NVBhZFI1Q2FjeTJHRjVjYnBBRDlzZ2xobmpKbGk0RWZ5LVNoT0JQSmJJRzhtM1MzYjFaU1BILTRwTHJVeWtrUzZveEt2SER3RWdKbFU0aWRWVnJuUDU4c1B1aGJiRDR5S1AwR25vLWZpd1dENjZBaW5iNnBXYWR1eEFiTmNyVTdWOFdFWm5XdEg5Qm5hV3pDVXNDTHdEd012WXFoak9taks2S3h1UGd0NWt3VFJOem50Tk9HcmlUTF8zRWJ1Qjk1azN6RVp2ZnRkM01iT2htRkNoZzRR?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE15QjI3dDFfd3EwSGpzSlJyZnlNRENCVHFnODl2dURxZGsxdkx6QWduX3BueEN4Qmo2M3o0d3BTTXZMWTZMOWNHeGludXJrcUVMMUh6MWJfM2paNGVKNEVTbTdpQ19sdmJJUFE?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeC1JSS1LWkVpRjdqbUNpanNac3N2WFg4akVqbkhLNHNUVXNFcVU5TlVFWTdIblFwUk9JTzFYYmI3RWt5d2dyZlVfdFVzQU1nWVZPcm5VU2RKeW52cEF3REJ4MFlFT3RyNnlOSlAtTzR4NFRkbmVDTzBUbm1GVmRhQzNvWjlMVU5iN19HVXFqc2syeURyeFNUYzkxYnMzX3V1YXhlYmRvMXRyUC1uaFduNXY2Q29ybVZnYU1odTFlenBwT1BESW4zSkUtMm9VbTI0MVHSAeABQVVfeXFMUFlER1hHX2NCdk16MzRfQkFBbTZFdU8taGRPVXozSWVIVUNFU0ljSEZEMldSa1BlcU4zbFB6aGJud0dFcEY5STNNYmRxbEJWckk0UC1ROUNES25QaF94eEtJaFZtV1VGWjZDRmo1elFrV052aFdiSEJ5eXRjdG1oMTBkQ2U2aVU5Sm1ON1kwaHVkVGZMMHBPWC1yS3pmX3B2bl9zQlk1RWYwTDJMLTUyTnRORDFLSFpkOHdrVHQ2VVZpdzd1U215YTBEbFkwRGZNWkxVcUhlbXk0VWRkWm00dDg?oc=5",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd25OQi03bllNejFvc2RvYVlhRkxfeUxlWUVfdlZkdkJkcWdxNGpnTmdhQlMzblhyZzRmaUlGUEhhd2VPODZ0M0IxSmZaT1lHSUg4NWM5N2g5NWpUcnVYYndKakllTEdDdVh5bV9LRENSclVUTjJKTzVOVVRMbUZET2dQZzA4dzMzQkViMnVhajl0aXRiMHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVUdjVmdFRV9uVGhHTEN2dWFRTzBEZDRVSjVhOUJ3OElJOFQteVFudTI0c2hoNVJ5RTJlMzBCQ01zLVBBVnJ0QXJScjJBUUU3XzJlWEQ2MHlkbHlYcUpVekcyYkNNeURzNVJWRzM4YmZ4d0ZKcDhEVl94NnlTbk5FSW82bmlPeUNwRmNsRmFVVVgybGdROUdlbktJcGxxMDRZSVVLOGNQWnVmQkFsRVNWUUZvQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNnF1TFZtT2R5aGk2bVRxbmVnQVlVT1FGT3NrcHE5ZGxGZkJnWXZpWFNmc08tMDdtT2VnZ0lRUmxJTnkwb2JrcUMtVDhKMUlnaDAtOC0xVjM0ejFGLWNwRnJkU0dPWlZjUHJkVWM3dGVvQ040MHh2bmhBYVoyam9GY0tiUi1YenB4aGNMR1R4MFhYOUNacFdsS1dkT2JJeFc0MFE?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Gol Linhas Aéreas: passenger booking data accessed",
+      "summary": "Brazilian airline Gol said on 15 December 2026 that it had detected, on 10 December, unauthorised access to one of its digital environments. According to the company, an investigation with independent specialists found the access was limited to registration and booking data of passengers holding tickets for future flights: names, CPF tax numbers, phone numbers, booking codes, travel dates, origins and destinations. Gol said bank and card details and passwords were not reached, that no customer account was entered and no booking changed; it did not say how many passengers are concerned and warned them against scam messages asking for fees."
+    },
+    "fr": {
+      "title": "Gol Linhas Aéreas : accès aux données de réservation de passagers",
+      "summary": "La compagnie aérienne brésilienne Gol a annoncé le 15 décembre 2026 avoir détecté, le 10 décembre, un accès non autorisé à l'un de ses environnements numériques. Selon l'entreprise, l'enquête menée avec des spécialistes indépendants montre que l'accès s'est limité aux données d'identification et de réservation des passagers titulaires de billets pour des vols à venir : noms, numéros fiscaux CPF, téléphones, codes de réservation, dates de voyage, origines et destinations. Gol affirme que les données bancaires et de carte et les mots de passe n'ont pas été atteints, qu'aucun compte client n'a été ouvert ni aucune réservation modifiée ; elle n'a pas indiqué le nombre de passagers concernés et les a mis en garde contre des messages frauduleux réclamant des frais."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:22.707Z",
+  "createdAt": "2026-12-19T05:48:22.708Z",
+  "updatedAt": "2026-12-19T05:48:22.708Z"
+}

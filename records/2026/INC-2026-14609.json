@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14609",
+  "state": "published",
+  "source": {
+    "key": "rl:tempest:onestoremorpheusone",
+    "hash": "a031f6fc4908ecc7565180f2f324253cb66b0611f614e99f25e4b360941747e2"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "tempest"
+  ],
+  "victim": {
+    "name": "ONE.STORE / MORPHEUSONE"
+  },
+  "actorNames": [
+    "Tempest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50282",
+      "name": "ONE.STORE / MORPHEUSONE"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01626",
+      "name": "Tempest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "tempest|ONE.STORE / MORPHEUSONE"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/tempest"
+  ],
+  "texts": {
+    "en": {
+      "title": "ONE.STORE / MORPHEUSONE ransomware attack (Tempest, 2026)",
+      "summary": "ONE.STORE / MORPHEUSONE was named on the Tempest data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ONE.STORE / MORPHEUSONE (Tempest, 2026)",
+      "summary": "ONE.STORE / MORPHEUSONE a été désigné sur le site de fuite (extorsion) du groupe Tempest le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:43.298Z",
+  "updatedAt": "2026-12-19T05:48:43.298Z"
+}

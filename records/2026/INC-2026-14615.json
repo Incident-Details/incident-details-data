@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14615",
+  "state": "published",
+  "source": {
+    "key": "rl:tempest:bioniqhealth",
+    "hash": "dfd49256023e070b5a33563a208018d47df6e730a049f1409cde319401674cd0"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "tempest"
+  ],
+  "victim": {
+    "name": "BIONIQ HEALTH"
+  },
+  "actorNames": [
+    "Tempest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50288",
+      "name": "BIONIQ HEALTH"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01626",
+      "name": "Tempest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "tempest|BIONIQ HEALTH"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/tempest"
+  ],
+  "texts": {
+    "en": {
+      "title": "BIONIQ HEALTH ransomware attack (Tempest, 2026)",
+      "summary": "BIONIQ HEALTH was named on the Tempest data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre BIONIQ HEALTH (Tempest, 2026)",
+      "summary": "BIONIQ HEALTH a été désigné sur le site de fuite (extorsion) du groupe Tempest le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:43.822Z",
+  "updatedAt": "2026-12-19T05:48:43.822Z"
+}

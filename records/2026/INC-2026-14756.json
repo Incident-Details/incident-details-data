@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14756",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:homecentre",
+    "hash": "e32812377d9a11182ac235ff06ed3867831a390755c5229bc00e4e8c00b5f34e"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Home Centre"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50421",
+      "name": "Home Centre"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Home Centre"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Home Centre ransomware attack (n0n, 2026)",
+      "summary": "Home Centre was named on the n0n data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Home Centre (n0n, 2026)",
+      "summary": "Home Centre a été désigné sur le site de fuite (extorsion) du groupe n0n le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:55.812Z",
+  "updatedAt": "2026-12-19T05:48:55.812Z"
+}

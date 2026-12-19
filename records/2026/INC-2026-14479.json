@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14479",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-fps-finance",
+    "hash": "126fb6f4c7b29a17e47537811d043f43df69472c49133edaeb4449f269af3f2f"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "figures": {
+    "peopleAffected": 600000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "FPS Finance"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50159",
+      "name": "FPS Finance"
+    }
+  ],
+  "references": [
+    "https://vrtnws.be/p.y31D3VbWa",
+    "https://www.vrt.be/vrtnws/p.y31D3VbWa",
+    "https://www.cyberattaque.org/belgique-le-fisc-victime-dune-nouvelle-cyberattaque-des-donnees-personnelles-et-bancaires-derobees/",
+    "https://frenchbreaches.com/alertes/belgique-spf-finances-cyberattaque-fuite-donnees-600000-personnes-mxtc8fk7j2wpx9dy"
+  ],
+  "texts": {
+    "en": {
+      "title": "FPS Finance: personal data of 600,000 Belgians stolen in cyberattack",
+      "summary": "Belgium's Federal Public Service Finance announced on its website on 18 December 2026 that attackers had obtained personal data in a cyberattack in the preceding days, VRT NWS reported: names and postcodes of about 600,000 people, and for about 27,000 of them, in older files from before mid-2020, home addresses and bank account numbers as well. The FPS says its security systems detected the attack and stopped further data transfers, that it informed the Centre for Cybersecurity Belgium, the Data Protection Authority and the federal police, and that it will contact affected people individually through eBox from 21 December; it warns of targeted fraud. The entry point and the attackers are not known; an attack in late October 2026 that disrupted MyMinfin involved no data leak, according to the FPS, and no link between the two has been established."
+    },
+    "fr": {
+      "title": "SPF Finances : les données de 600 000 Belges volées lors d'une cyberattaque",
+      "summary": "Le Service public fédéral Finances belge a annoncé sur son site le 18 décembre 2026 que des attaquants avaient obtenu des données personnelles lors d'une cyberattaque survenue les jours précédents, selon VRT NWS : noms et codes postaux d'environ 600 000 personnes et, pour environ 27 000 d'entre elles, dans des fichiers anciens antérieurs à la mi-2020, également l'adresse du domicile et le numéro de compte bancaire. Le SPF indique que ses systèmes de sécurité ont détecté l'attaque et stoppé la suite des transferts, qu'il a informé le Centre pour la cybersécurité Belgique, l'Autorité de protection des données et la police fédérale, et qu'il contactera les personnes concernées individuellement via l'eBox à partir du 21 décembre ; il met en garde contre des fraudes ciblées. Le point d'entrée et les auteurs ne sont pas connus ; une attaque fin octobre 2026, qui avait perturbé MyMinfin, n'avait selon le SPF entraîné aucune fuite de données, et aucun lien entre les deux n'est établi."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:24.794Z",
+  "createdAt": "2026-12-19T05:48:24.794Z",
+  "updatedAt": "2026-12-19T05:48:24.794Z"
+}

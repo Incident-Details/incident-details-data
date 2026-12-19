@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14458",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-floa",
+    "hash": "67c8f479ceb9e6ae3b099c7686f86469551647f554c502af3bcc9dd03c93d7f6"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Floa"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50139",
+      "name": "Floa"
+    }
+  ],
+  "references": [
+    "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
+    "https://bonjourlafuite.eu.org/#floa-2026-12-16"
+  ],
+  "texts": {
+    "en": {
+      "title": "Floa: customer names, emails and IBANs extracted without authorisation",
+      "summary": "Floa, the BNP Paribas subsidiary for consumer credit and split payment, confirmed on 15 December 2026 an unauthorised extraction of customer data, Le Monde Informatique reported: names, email addresses and, for some customers, IBANs; it says card numbers, login identifiers and passwords were not taken. Early reports say the extraction was carried out by someone inside the company rather than through an outside intrusion; Floa has opened an internal investigation, filed a complaint and notified the CNIL, and says it has seen no publication or fraudulent use of the data. Le Parisien reported fewer than 80,000 accounts affected, a figure Floa has not confirmed."
+    },
+    "fr": {
+      "title": "Floa : noms, e-mails et IBAN de clients extraits sans autorisation",
+      "summary": "Floa, filiale de BNP Paribas spécialisée dans le crédit à la consommation et le paiement fractionné, a confirmé le 15 décembre 2026 une extraction non autorisée de données de clients, a rapporté Le Monde Informatique : noms, adresses e-mail et, pour une partie des clients, IBAN ; l'entreprise affirme que les numéros de carte, identifiants de connexion et mots de passe n'ont pas été pris. Selon les premières informations, l'extraction serait le fait d'une personne interne et non d'une intrusion extérieure ; Floa a ouvert une enquête interne, porté plainte et notifié la CNIL, et dit n'avoir constaté ni publication ni usage frauduleux des données. Le Parisien a évoqué moins de 80 000 comptes touchés, un chiffre que Floa n'a pas confirmé."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:22.556Z",
+  "createdAt": "2026-12-19T05:48:22.556Z",
+  "updatedAt": "2026-12-19T05:48:22.556Z"
+}

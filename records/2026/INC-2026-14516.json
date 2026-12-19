@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14516",
+  "state": "published",
+  "source": {
+    "key": "rl:metaencryptor:doowon",
+    "hash": "f93d2bb81bd1be680cf2242737a4bede1c6fbd78046d82969e66758a88b4007c"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "metaencryptor"
+  ],
+  "victim": {
+    "name": "Doowon.Co., Ltd"
+  },
+  "actorNames": [
+    "Metaencryptor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50195",
+      "name": "Doowon.Co., Ltd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00210",
+      "name": "Metaencryptor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "metaencryptor|Doowon.Co., Ltd."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/metaencryptor"
+  ],
+  "texts": {
+    "en": {
+      "title": "Doowon.Co., Ltd ransomware attack (Metaencryptor, 2026)",
+      "summary": "Doowon.Co., Ltd was named on the Metaencryptor data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Doowon.Co., Ltd (Metaencryptor, 2026)",
+      "summary": "Doowon.Co., Ltd a été désigné sur le site de fuite (extorsion) du groupe Metaencryptor le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:35.346Z",
+  "updatedAt": "2026-12-19T05:48:35.346Z"
+}

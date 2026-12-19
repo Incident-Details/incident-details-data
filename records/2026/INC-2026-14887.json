@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14887",
+  "state": "published",
+  "source": {
+    "key": "rl:nightspire:immachinefabrication",
+    "hash": "e8e59a7b000c3fdac8b9f73a69ac6720626953b5340d1fb23780548763559235"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "nightspire"
+  ],
+  "victim": {
+    "name": "I&M Machine & Fabrication Corp"
+  },
+  "actorNames": [
+    "NightSpire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50548",
+      "name": "I&M Machine & Fabrication Corp"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01331",
+      "name": "NightSpire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "nightspire|I&M Machine & Fabrication Corp"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/nightspire"
+  ],
+  "texts": {
+    "en": {
+      "title": "I&M Machine & Fabrication Corp ransomware attack (NightSpire, 2026)",
+      "summary": "I&M Machine & Fabrication Corp was named on the NightSpire data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre I&M Machine & Fabrication Corp (NightSpire, 2026)",
+      "summary": "I&M Machine & Fabrication Corp a été désigné sur le site de fuite (extorsion) du groupe NightSpire le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:06.917Z",
+  "updatedAt": "2026-12-19T05:49:06.917Z"
+}

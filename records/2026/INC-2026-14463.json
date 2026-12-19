@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14463",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-vienna-life",
+    "hash": "4275c2a8a834796734af0451d682c9c00c3bee6783e372e788d1424884e9984f"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Vienna Life"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50143",
+      "name": "Vienna Life"
+    }
+  ],
+  "references": [
+    "https://sekurak.pl/wyciek-z-vienna-life-w-szczegolnosci-wyciekly-numery-dowodow-osobistych/",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-z-vienna-life-objal-dane-klientow-z-polski-ubezpieczyciel-komentuje"
+  ],
+  "texts": {
+    "en": {
+      "title": "Vienna Life: clients' PESEL and ID card numbers leaked",
+      "summary": "Polish life insurer Vienna Life told clients in letters reported by Sekurak and CyberDefence24 in mid-December 2026 that a cyberattack on one of its systems had put some clients' personal data in unauthorised hands and that the data had been made public. It spotted suspicious activity on 5 December and confirmed the attack on 8 December; names, PESEL numbers, dates of birth, ID card numbers, phone numbers and email addresses may be involved. A spokesperson told PAP that only the Polish companies were affected, that the system mainly held data on clients with lapsed policies, that no health data was found to be involved, and that no reliable count is available yet."
+    },
+    "fr": {
+      "title": "Vienna Life : numéros PESEL et de carte d'identité de clients divulgués",
+      "summary": "L'assureur vie polonais Vienna Life a informé ses clients, dans des courriers relayés par Sekurak et CyberDefence24 à la mi-décembre 2026, qu'une cyberattaque contre l'un de ses systèmes avait fait tomber des données personnelles de certains clients entre des mains non autorisées et que ces données avaient été rendues publiques. Une activité suspecte a été repérée le 5 décembre et l'attaque confirmée le 8 décembre ; noms, numéros PESEL, dates de naissance, numéros de carte d'identité, téléphones et adresses e-mail peuvent être concernés. Une porte-parole a indiqué à la PAP que seules les sociétés polonaises étaient touchées, que le système contenait surtout des données de clients aux contrats échus, qu'aucune donnée de santé ne semblait en cause et qu'aucun décompte fiable n'était encore disponible."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:23.169Z",
+  "createdAt": "2026-12-19T05:48:23.170Z",
+  "updatedAt": "2026-12-19T05:48:23.170Z"
+}

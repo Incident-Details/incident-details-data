@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14606",
+  "state": "published",
+  "source": {
+    "key": "rl:vortex:vandapharmaceuticals",
+    "hash": "8e4efc8282760abd085b3da3637a90e3ab3748bb7a238dc3d68ff613963ba23f"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vortex"
+  ],
+  "victim": {
+    "name": "Vanda Pharmaceuticals"
+  },
+  "actorNames": [
+    "Vortex"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50280",
+      "name": "Vanda Pharmaceuticals"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01467",
+      "name": "Vortex",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vortex|Vanda Pharmaceuticals"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vortex"
+  ],
+  "texts": {
+    "en": {
+      "title": "Vanda Pharmaceuticals ransomware attack (Vortex, 2026)",
+      "summary": "Vanda Pharmaceuticals was named on the Vortex data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Vanda Pharmaceuticals (Vortex, 2026)",
+      "summary": "Vanda Pharmaceuticals a été désigné sur le site de fuite (extorsion) du groupe Vortex le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:43.042Z",
+  "updatedAt": "2026-12-19T05:48:43.042Z"
+}

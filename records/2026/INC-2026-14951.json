@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14951",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:salesandshippingdocumentationarchive",
+    "hash": "b605eb50547b806b9294b57f207ad9936065c2e3a06c3a6715b62048bd5dce6c"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Sales and Shipping Documentation Archive"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50612",
+      "name": "Sales and Shipping Documentation Archive"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Sales and Shipping Documentation Archive"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sales and Shipping Documentation Archive ransomware attack (Bavacai, 2026)",
+      "summary": "Sales and Shipping Documentation Archive was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Sales and Shipping Documentation Archive (Bavacai, 2026)",
+      "summary": "Sales and Shipping Documentation Archive a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:12.346Z",
+  "updatedAt": "2026-12-19T05:49:12.346Z"
+}

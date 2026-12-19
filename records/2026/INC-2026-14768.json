@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14768",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:shopify",
+    "hash": "48800142e8f613273fb2d2b430eb522b78d94c06363c75d0f3b36ca6e668cfec"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Shopify"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50432",
+      "name": "Shopify"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Shopify"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Shopify ransomware attack (n0n, 2026)",
+      "summary": "Shopify was named on the n0n data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Shopify (n0n, 2026)",
+      "summary": "Shopify a été désigné sur le site de fuite (extorsion) du groupe n0n le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:56.834Z",
+  "updatedAt": "2026-12-19T05:48:56.834Z"
+}

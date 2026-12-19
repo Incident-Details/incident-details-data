@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14889",
+  "state": "published",
+  "source": {
+    "key": "rl:hyflock:aecidspanishagencyforinternationaldevelopmentcooperation",
+    "hash": "5eca81bb0330e757facb681554f9166716d1465181ca8c9d0cbb30d2649844a7"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "hyflock"
+  ],
+  "victim": {
+    "name": "AECID = Spanish Agency for International Development Cooperation"
+  },
+  "actorNames": [
+    "Hyflock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50550",
+      "name": "AECID = Spanish Agency for International Development Cooperation"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01459",
+      "name": "Hyflock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "hyflock|AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/hyflock"
+  ],
+  "texts": {
+    "en": {
+      "title": "AECID = Spanish Agency for International Development Cooperation ransomware attack (Hyflock, 2026)",
+      "summary": "AECID = Spanish Agency for International Development Cooperation was named on the Hyflock data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre AECID = Spanish Agency for International Development Cooperation (Hyflock, 2026)",
+      "summary": "AECID = Spanish Agency for International Development Cooperation a été désigné sur le site de fuite (extorsion) du groupe Hyflock le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:07.084Z",
+  "updatedAt": "2026-12-19T05:49:07.084Z"
+}

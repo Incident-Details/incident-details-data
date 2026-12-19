@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14765",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:tradedesk",
+    "hash": "17fa43be3ab084f71b12912fa46a6d3f3414ac254cf1b621e5967ef50cc454b0"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "The Trade Desk"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50429",
+      "name": "The Trade Desk"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|The Trade Desk"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "The Trade Desk ransomware attack (n0n, 2026)",
+      "summary": "The Trade Desk was named on the n0n data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre The Trade Desk (n0n, 2026)",
+      "summary": "The Trade Desk a été désigné sur le site de fuite (extorsion) du groupe n0n le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:56.582Z",
+  "updatedAt": "2026-12-19T05:48:56.582Z"
+}

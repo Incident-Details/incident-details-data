@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14614",
+  "state": "published",
+  "source": {
+    "key": "rl:tempest:lundbeck",
+    "hash": "ff68f2876ad829a5654b4f5e7723b71a8eac8a1e8b9cd8ee1530b01d400a851d"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "tempest"
+  ],
+  "victim": {
+    "name": "LUNDBECK"
+  },
+  "actorNames": [
+    "Tempest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50287",
+      "name": "LUNDBECK"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01626",
+      "name": "Tempest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "tempest|LUNDBECK (H. LUNDBECK A/S)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/tempest"
+  ],
+  "texts": {
+    "en": {
+      "title": "LUNDBECK ransomware attack (Tempest, 2026)",
+      "summary": "LUNDBECK was named on the Tempest data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre LUNDBECK (Tempest, 2026)",
+      "summary": "LUNDBECK a été désigné sur le site de fuite (extorsion) du groupe Tempest le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:43.732Z",
+  "updatedAt": "2026-12-19T05:48:43.732Z"
+}

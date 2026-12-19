@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-14478",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-direction-generale-de-la-cohesion-sociale",
+    "hash": "b6601747b3e4d6701cfb91b9ef33ca76db60288b82ea28371a0ec996d0ff58fc"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Direction générale de la cohésion sociale"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50158",
+      "name": "Direction générale de la cohésion sociale"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#direction-generale-de-la-cohesion-sociale-2026-12-18",
+    "https://frenchbreaches.com/alertes/ministeres-sociaux-fuite-donnees-sensibles-mxswh8slzb3db5zplym",
+    "https://www.cyberattaque.org/cyberattaque-au-ministere-de-la-sante-des-signalements-sensibles-exposes/"
+  ],
+  "texts": {
+    "en": {
+      "title": "DGCS: complaints and reports application accessed without authorisation",
+      "summary": "France's Directorate General for Social Cohesion (DGCS), part of the social affairs ministries, notified affected people on 18 December 2026 that an application used to file complaints and reports in the health, social and medico-social sectors had been accessed without authorisation, an incident discovered on 9 December, Cyberattaque.org and FrenchBreaches reported. Names, contact details and information on the complaints and the facts reported may have been reached; the notice does not name the application, give a number of people or say whether data was copied. The ministries say the systems are secured, the data intact and investigations ongoing; the cause and the attacker are not known."
+    },
+    "fr": {
+      "title": "DGCS : accès non autorisé à une application de réclamations et signalements",
+      "summary": "La Direction générale de la cohésion sociale (DGCS), qui relève des ministères sociaux, a informé le 18 décembre 2026 les personnes concernées qu'une application servant à déposer des réclamations et signalements dans les secteurs sanitaire, social et médico-social avait fait l'objet d'un accès non autorisé, découvert le 9 décembre, ont rapporté Cyberattaque.org et FrenchBreaches. Noms, coordonnées et informations sur les réclamations et les faits signalés ont pu être atteints ; la notification ne nomme pas l'application, ne donne pas de nombre de personnes et ne dit pas si des données ont été copiées. Les ministères indiquent que les systèmes sont sécurisés, les données intègres et les investigations en cours ; la cause et l'auteur ne sont pas connus."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:24.714Z",
+  "createdAt": "2026-12-19T05:48:24.714Z",
+  "updatedAt": "2026-12-19T05:48:24.714Z"
+}

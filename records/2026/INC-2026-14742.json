@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14742",
+  "state": "published",
+  "source": {
+    "key": "rl:endzone:law",
+    "hash": "778f742b9565a3aa48b3ed99547f798923622566a56d4aa0c66700a128439a44"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "endzone"
+  ],
+  "victim": {
+    "name": "law.com"
+  },
+  "actorNames": [
+    "Endzone"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-20812",
+      "name": "law.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01452",
+      "name": "Endzone",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "endzone|***law.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/endzone"
+  ],
+  "texts": {
+    "en": {
+      "title": "law.com ransomware attack (Endzone, 2026)",
+      "summary": "law.com was named on the Endzone data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre law.com (Endzone, 2026)",
+      "summary": "law.com a été désigné sur le site de fuite (extorsion) du groupe Endzone le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:54.619Z",
+  "updatedAt": "2026-12-19T05:49:19.834Z"
+}

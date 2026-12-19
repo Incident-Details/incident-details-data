@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14592",
+  "state": "published",
+  "source": {
+    "key": "rl:play:alamode",
+    "hash": "ef35b2c16c374ea52fc892a28f5cb4ea1dbd7130d9792fb4a474036b956fc672"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "A la mode"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50267",
+      "name": "A la mode"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|A la mode"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "A la mode ransomware attack (Play, 2026)",
+      "summary": "A la mode was named on the Play data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre A la mode (Play, 2026)",
+      "summary": "A la mode a été désigné sur le site de fuite (extorsion) du groupe Play le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:41.822Z",
+  "updatedAt": "2026-12-19T05:48:41.822Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14602",
+  "state": "published",
+  "source": {
+    "key": "rl:anubis:rsassociatescpapsc",
+    "hash": "9f5e439449bfcdc90f37a4d35389870ba71f23c7a71c13c809887fb7f679bedf"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "anubis"
+  ],
+  "victim": {
+    "name": "R. S. & Associates, CPA-PSC"
+  },
+  "actorNames": [
+    "Anubis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50276",
+      "name": "R. S. & Associates, CPA-PSC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00228",
+      "name": "Anubis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "anubis|R. S. & Associates, CPA-PSC."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/anubis"
+  ],
+  "texts": {
+    "en": {
+      "title": "R. S. & Associates, CPA-PSC ransomware attack (Anubis, 2026)",
+      "summary": "R. S. & Associates, CPA-PSC was named on the Anubis data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre R. S. & Associates, CPA-PSC (Anubis, 2026)",
+      "summary": "R. S. & Associates, CPA-PSC a été désigné sur le site de fuite (extorsion) du groupe Anubis le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:42.692Z",
+  "updatedAt": "2026-12-19T05:48:42.692Z"
+}

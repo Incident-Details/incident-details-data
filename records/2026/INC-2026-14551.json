@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14551",
+  "state": "published",
+  "source": {
+    "key": "rl:gorgona:grgroups",
+    "hash": "00331f34734e3fed3155d4db301fd6bfdc0fe389a65cb59a7027abc60c87d9aa"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "RU"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "gorgona"
+  ],
+  "victim": {
+    "name": "gr-groups.ru"
+  },
+  "actorNames": [
+    "Gorgona"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50227",
+      "name": "gr-groups.ru"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01624",
+      "name": "Gorgona",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "gorgona|gr-groups.ru"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/gorgona"
+  ],
+  "texts": {
+    "en": {
+      "title": "gr-groups.ru ransomware attack (Gorgona, 2026)",
+      "summary": "gr-groups.ru was named on the Gorgona data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre gr-groups.ru (Gorgona, 2026)",
+      "summary": "gr-groups.ru a été désigné sur le site de fuite (extorsion) du groupe Gorgona le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:38.296Z",
+  "updatedAt": "2026-12-19T05:49:44.242Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14531",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:fanniemae",
+    "hash": "d2755b6fdd021e2f50eb2b865ff81d244d024672669c0fd433b6a9f8ebc73d40"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "Fannie Mae"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50209",
+      "name": "Fannie Mae"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|Fannie Mae"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fannie Mae ransomware attack (Emperador, 2026)",
+      "summary": "Fannie Mae was named on the Emperador data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Fannie Mae (Emperador, 2026)",
+      "summary": "Fannie Mae a été désigné sur le site de fuite (extorsion) du groupe Emperador le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:36.607Z",
+  "updatedAt": "2026-12-19T05:48:36.607Z"
+}

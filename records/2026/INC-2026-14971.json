@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14971",
+  "state": "published",
+  "source": {
+    "key": "rl:whitearmor:responseregardingrecentcloudsekarticle",
+    "hash": "cbe46829d98117d0019c8fd525e26c3b344011294fdfcbaa4ab42ffd8c188d3e"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "whitearmor"
+  ],
+  "victim": {
+    "name": "Response regarding the recent CloudSEK article"
+  },
+  "actorNames": [
+    "WhiteArmor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50632",
+      "name": "Response regarding the recent CloudSEK article"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00280",
+      "name": "WhiteArmor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "whitearmor|Response regarding the recent CloudSEK article"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/whitearmor"
+  ],
+  "texts": {
+    "en": {
+      "title": "Response regarding the recent CloudSEK article ransomware attack (WhiteArmor, 2026)",
+      "summary": "Response regarding the recent CloudSEK article was named on the WhiteArmor data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Response regarding the recent CloudSEK article (WhiteArmor, 2026)",
+      "summary": "Response regarding the recent CloudSEK article a été désigné sur le site de fuite (extorsion) du groupe WhiteArmor le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:14.047Z",
+  "updatedAt": "2026-12-19T05:49:14.047Z"
+}

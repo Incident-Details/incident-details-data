@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14710",
+  "state": "published",
+  "source": {
+    "key": "rl:pear:freedomsoft303",
+    "hash": "a71a9e7dd43beaca11f1cc168e94771774673a6720dd9a4525ebb02b453f645a"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "pear"
+  ],
+  "victim": {
+    "name": "FreedomSoft 303, LLC"
+  },
+  "actorNames": [
+    "PEAR"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50378",
+      "name": "FreedomSoft 303, LLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00252",
+      "name": "PEAR",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "pear|FreedomSoft 303, LLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/pear"
+  ],
+  "texts": {
+    "en": {
+      "title": "FreedomSoft 303, LLC ransomware attack (PEAR, 2026)",
+      "summary": "FreedomSoft 303, LLC was named on the PEAR data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre FreedomSoft 303, LLC (PEAR, 2026)",
+      "summary": "FreedomSoft 303, LLC a été désigné sur le site de fuite (extorsion) du groupe PEAR le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:51.883Z",
+  "updatedAt": "2026-12-19T05:48:51.883Z"
+}

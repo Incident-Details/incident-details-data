@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14546",
+  "state": "published",
+  "source": {
+    "key": "rl:gorgona:trtech",
+    "hash": "067b1bab4a47b1640b06494f398fef682391a092f17ad7a338423c8b5d49ee3b"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "RU"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "gorgona"
+  ],
+  "victim": {
+    "name": "tr-tech.ru"
+  },
+  "actorNames": [
+    "Gorgona"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50222",
+      "name": "tr-tech.ru"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01624",
+      "name": "Gorgona",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "gorgona|tr-tech.ru"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/gorgona"
+  ],
+  "texts": {
+    "en": {
+      "title": "tr-tech.ru ransomware attack (Gorgona, 2026)",
+      "summary": "tr-tech.ru was named on the Gorgona data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre tr-tech.ru (Gorgona, 2026)",
+      "summary": "tr-tech.ru a été désigné sur le site de fuite (extorsion) du groupe Gorgona le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:37.873Z",
+  "updatedAt": "2026-12-19T05:49:44.239Z"
+}

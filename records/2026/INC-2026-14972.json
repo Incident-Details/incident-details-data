@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14972",
+  "state": "published",
+  "source": {
+    "key": "rl:shiba:cityandcountyofhonolulu",
+    "hash": "fa45940186a0ea9976e66e3abe7054e9fb21db304bee428605c32eaffda0a5fa"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "shiba"
+  ],
+  "victim": {
+    "name": "City And County Of Honolulu"
+  },
+  "actorNames": [
+    "Shiba"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50633",
+      "name": "City And County Of Honolulu"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01455",
+      "name": "Shiba",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "shiba|City And County Of Honolulu"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/shiba"
+  ],
+  "texts": {
+    "en": {
+      "title": "City And County Of Honolulu ransomware attack (Shiba, 2026)",
+      "summary": "City And County Of Honolulu was named on the Shiba data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre City And County Of Honolulu (Shiba, 2026)",
+      "summary": "City And County Of Honolulu a été désigné sur le site de fuite (extorsion) du groupe Shiba le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:14.137Z",
+  "updatedAt": "2026-12-19T05:49:14.137Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14974",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:levittsafety",
+    "hash": "85cc4260d808c2f4d6260bbf0c5085696543b91c6eb1a777084d9396350fae64"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Levitt-Safety"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50635",
+      "name": "Levitt-Safety"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Levitt-Safety"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Levitt-Safety ransomware attack (Rhysida, 2026)",
+      "summary": "Levitt-Safety was named on the Rhysida data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Levitt-Safety (Rhysida, 2026)",
+      "summary": "Levitt-Safety a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:14.555Z",
+  "updatedAt": "2026-12-19T05:49:14.555Z"
+}

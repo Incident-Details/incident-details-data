@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14548",
+  "state": "published",
+  "source": {
+    "key": "rl:gorgona:railsrv",
+    "hash": "e812cfab49d982e29c06740c8c78a8582ff925c86231ea51735dc5723edda210"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "RU"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "gorgona"
+  ],
+  "victim": {
+    "name": "railsrv.ru"
+  },
+  "actorNames": [
+    "Gorgona"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50224",
+      "name": "railsrv.ru"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01624",
+      "name": "Gorgona",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "gorgona|railsrv.ru"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/gorgona"
+  ],
+  "texts": {
+    "en": {
+      "title": "railsrv.ru ransomware attack (Gorgona, 2026)",
+      "summary": "railsrv.ru was named on the Gorgona data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre railsrv.ru (Gorgona, 2026)",
+      "summary": "railsrv.ru a été désigné sur le site de fuite (extorsion) du groupe Gorgona le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:38.042Z",
+  "updatedAt": "2026-12-19T05:49:44.241Z"
+}

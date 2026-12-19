@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14585",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:winona",
+    "hash": "de839cc98c1fb03fe0cba140223533b821b64b78e09f36b5aa8e83c24ecd2216"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "winona.edu"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50260",
+      "name": "winona.edu"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|winona.edu"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "winona.edu ransomware attack (Brain Cipher, 2026)",
+      "summary": "winona.edu was named on the Brain Cipher data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre winona.edu (Brain Cipher, 2026)",
+      "summary": "winona.edu a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:41.206Z",
+  "updatedAt": "2026-12-19T05:48:41.206Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14915",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:arabicperiodicalsarticlesindex",
+    "hash": "6bb3591ab0459178f7f9a631ae8feb6a3856edf908c61f0063778a02c0114d55"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Arabic Periodicals Articles Index"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50576",
+      "name": "Arabic Periodicals Articles Index"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Arabic Periodicals Articles Index"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Arabic Periodicals Articles Index ransomware attack (Bavacai, 2026)",
+      "summary": "Arabic Periodicals Articles Index was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Arabic Periodicals Articles Index (Bavacai, 2026)",
+      "summary": "Arabic Periodicals Articles Index a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:09.259Z",
+  "updatedAt": "2026-12-19T05:49:09.259Z"
+}

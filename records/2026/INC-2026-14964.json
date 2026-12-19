@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14964",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:nanccontabilidade",
+    "hash": "909100591d57f951cd8e730b9df73d13559ebf8096d4a3f8505c060eafbca627"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Nanc Contabilidade"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50625",
+      "name": "Nanc Contabilidade"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Nanc Contabilidade"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nanc Contabilidade ransomware attack (Rhysida, 2026)",
+      "summary": "Nanc Contabilidade was named on the Rhysida data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Nanc Contabilidade (Rhysida, 2026)",
+      "summary": "Nanc Contabilidade a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:13.442Z",
+  "updatedAt": "2026-12-19T05:49:13.442Z"
+}

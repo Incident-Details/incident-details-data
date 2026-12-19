@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14515",
+  "state": "published",
+  "source": {
+    "key": "rl:metaencryptor:kccinformationcommunication",
+    "hash": "1fab1593e027e5263440743b31d753c09d19e141ff32937762abd33067154e5f"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "metaencryptor"
+  ],
+  "victim": {
+    "name": "KCC Information & Communication"
+  },
+  "actorNames": [
+    "Metaencryptor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50194",
+      "name": "KCC Information & Communication"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00210",
+      "name": "Metaencryptor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "metaencryptor|KCC Information & Communication"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/metaencryptor"
+  ],
+  "texts": {
+    "en": {
+      "title": "KCC Information & Communication ransomware attack (Metaencryptor, 2026)",
+      "summary": "KCC Information & Communication was named on the Metaencryptor data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre KCC Information & Communication (Metaencryptor, 2026)",
+      "summary": "KCC Information & Communication a été désigné sur le site de fuite (extorsion) du groupe Metaencryptor le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:35.257Z",
+  "updatedAt": "2026-12-19T05:48:35.257Z"
+}

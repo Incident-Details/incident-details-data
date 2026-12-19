@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14575",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:ceenta",
+    "hash": "70c11ebbe0e3615a721a8ab819c40e3e86612c2e0ed55b84aaa22f112594f512"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "ceenta.com"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50251",
+      "name": "ceenta.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|ceenta.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "ceenta.com ransomware attack (Brain Cipher, 2026)",
+      "summary": "ceenta.com was named on the Brain Cipher data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ceenta.com (Brain Cipher, 2026)",
+      "summary": "ceenta.com a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:40.349Z",
+  "updatedAt": "2026-12-19T05:48:40.349Z"
+}

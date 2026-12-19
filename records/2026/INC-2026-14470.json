@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-14470",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-energir",
+    "hash": "0070ed48d9c63e1f9519aa85e47174b998f772619acd29390cf5a7b25d025a37"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "figures": {
+    "recordsAffected": 100000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Énergir"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50148",
+      "name": "Énergir"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVXpFN3hFVExpaXRqR2tfUkpFQzh3THE1d2dEc180X3BRcTVtRXEtbER3V3YxMzFNX1Q2NTlPZFpUd3lOcmNvSHM1WXdtMUdreWszTnFNT1pzNDhTTU5pX2l2MXVNVjZLd1NmLWI3c3V1SmRtTTVCdWxaVlRCZUk5dEN1aHhfZ2FHNGtDR0lYeXYtcFh5VkJHUnJ2UE5PaVE1Q2VyYg?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS0poYVRUVGJzTjdjRmw4cVFGc0tnUC1Uay1wUkt6Yi1HY3ZfSUdaOW5fc3dBWlMteXhJRVBjQUN1ekJzR2Ytblp3UGdZRU1fWTNQVWI5c2hVMVJMcTl6OUhqbEM1aUFHSzZkY1B1SFUwSjlPMFE4VjhjLVBGVl93SDh5QW9Hb2hzbU1CSFRrYUtiaXQ1ZjFrY0hqUjVyb2EyUnNqbmpYN1JtNkZtUmppQ1puMlo1SzlYM3RzUlRHNnEtYXlKQzREdF93?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSG1UTzV6b2NGbk1uRGdXNUpKeVo4VkdzV1k2R3RiZ1pHUWwtRnFDVXdmUFJkbmFpNVVYQzBqQk02RmpnV2pickN5U1RVa2JUaHpqek9JQ1lHQjBkNk1Lc2xaNmo3aVVIeG56bnBoVTZrNlNMb09DNHBkdmNBci1DQl9BRG1vLVY2WXI1R09NLXJnZng1bW1hOS1yOS1PZ1V4S2F5TjFwZmVjSXRy?oc=5",
+    "https://www.noovo.info/nouvelles/societe/article/cyberattaque-environ-100-000-clients-denergir-touches/",
+    "https://www.ctvnews.ca/montreal/article/about-100000-energir-customers-affected-by-cyberattack/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Énergir: cyberattack reaches data on about 100,000 customer accounts",
+      "summary": "Quebec natural gas distributor Énergir said in a press release on 17 December 2026 that personal information tied to about 100,000 residential and commercial customer accounts was affected after it detected suspicious activity on some of its online spaces on 3 December. The data may include names, addresses, email addresses, phone numbers, gas consumption and billed amounts; the company said banking details and passwords were not compromised. Énergir closed some online portals as a precaution, several customer-area functions were still unavailable, and it brought in outside cybersecurity experts and began contacting affected customers, warning of phishing and payment-diversion attempts."
+    },
+    "fr": {
+      "title": "Énergir : une cyberattaque touche les données d’environ 100 000 comptes",
+      "summary": "Le distributeur de gaz naturel québécois Énergir a annoncé par communiqué le 17 décembre 2026 que des renseignements personnels liés à environ 100 000 comptes de clients résidentiels et commerciaux avaient été touchés, après la détection le 3 décembre d’activités suspectes sur certains de ses espaces en ligne. Les données peuvent comprendre noms, adresses, adresses courriel, numéros de téléphone, consommation de gaz et montants facturés ; l’entreprise affirme que les informations bancaires et les mots de passe n’ont pas été compromis. Énergir a fermé par précaution certains portails, plusieurs fonctions de l’espace client restaient indisponibles, et elle a fait appel à des experts externes et commencé à joindre les clients concernés, en les mettant en garde contre l’hameçonnage et le détournement de paiements."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:23.724Z",
+  "createdAt": "2026-12-19T05:48:23.725Z",
+  "updatedAt": "2026-12-19T05:48:23.725Z"
+}

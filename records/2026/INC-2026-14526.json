@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14526",
+  "state": "published",
+  "source": {
+    "key": "rl:endzone:fabtekaero",
+    "hash": "22a1e304b47d176b3911e67e31d520ddf3a944ef98b9deb44548b1b927a830fc"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "endzone"
+  ],
+  "victim": {
+    "name": "Fabtek Aero"
+  },
+  "actorNames": [
+    "Endzone"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50204",
+      "name": "Fabtek Aero"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01452",
+      "name": "Endzone",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "endzone|Fabtek Aero"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/endzone"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fabtek Aero ransomware attack (Endzone, 2026)",
+      "summary": "Fabtek Aero was named on the Endzone data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Fabtek Aero (Endzone, 2026)",
+      "summary": "Fabtek Aero a été désigné sur le site de fuite (extorsion) du groupe Endzone le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:36.175Z",
+  "updatedAt": "2026-12-19T05:48:36.175Z"
+}

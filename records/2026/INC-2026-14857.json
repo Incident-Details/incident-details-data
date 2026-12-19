@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14857",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:signalcrafttechnologies",
+    "hash": "a93fbe234944b1054d8503e3bdf717134d758c503660c1f88544bbf94d2c571b"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "information"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Signal Craft Technologies"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50519",
+      "name": "Signal Craft Technologies"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Signal Craft Technologies"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Signal Craft Technologies ransomware attack (Qilin, 2026)",
+      "summary": "Signal Craft Technologies was named on the Qilin data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Signal Craft Technologies (Qilin, 2026)",
+      "summary": "Signal Craft Technologies a été désigné sur le site de fuite (extorsion) du groupe Qilin le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:04.415Z",
+  "updatedAt": "2026-12-19T05:49:04.415Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14561",
+  "state": "published",
+  "source": {
+    "key": "rl:sanguis:biolabpayfortmerged",
+    "hash": "6489ae934eb03f3aacfe8ccea522e43453888a620be3f645e37941497b76dabf"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "sanguis"
+  ],
+  "victim": {
+    "name": "BIOLAB / PAYFORT MERGED"
+  },
+  "actorNames": [
+    "Sanguis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50237",
+      "name": "BIOLAB / PAYFORT MERGED"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01625",
+      "name": "Sanguis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "sanguis|BIOLAB / PAYFORT MERGED"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/sanguis"
+  ],
+  "texts": {
+    "en": {
+      "title": "BIOLAB / PAYFORT MERGED ransomware attack (Sanguis, 2026)",
+      "summary": "BIOLAB / PAYFORT MERGED was named on the Sanguis data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre BIOLAB / PAYFORT MERGED (Sanguis, 2026)",
+      "summary": "BIOLAB / PAYFORT MERGED a été désigné sur le site de fuite (extorsion) du groupe Sanguis le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:39.155Z",
+  "updatedAt": "2026-12-19T05:48:39.155Z"
+}

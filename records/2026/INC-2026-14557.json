@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14557",
+  "state": "published",
+  "source": {
+    "key": "rl:barracuda:builders",
+    "hash": "12c8932122e06f85498cbf8e4908dffabb2977693cb89941184e54ae25c506e7"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "construction"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "barracuda"
+  ],
+  "victim": {
+    "name": "Builders Corp., Inc"
+  },
+  "actorNames": [
+    "Barracuda"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50233",
+      "name": "Builders Corp., Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00268",
+      "name": "Barracuda",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "barracuda|Builders Corp., Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/barracuda"
+  ],
+  "texts": {
+    "en": {
+      "title": "Builders Corp., Inc ransomware attack (Barracuda, 2026)",
+      "summary": "Builders Corp., Inc was named on the Barracuda data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Builders Corp., Inc (Barracuda, 2026)",
+      "summary": "Builders Corp., Inc a été désigné sur le site de fuite (extorsion) du groupe Barracuda le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:38.807Z",
+  "updatedAt": "2026-12-19T05:48:38.807Z"
+}

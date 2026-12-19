@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14495",
+  "state": "published",
+  "source": {
+    "key": "rl:akira:constructionandrestoration",
+    "hash": "6f14012848ba2bfff57fb6237b62a1824157f5136b72dde817198b050a2465bf"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "construction"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "akira"
+  ],
+  "victim": {
+    "name": "Construction and Restoration"
+  },
+  "actorNames": [
+    "Akira"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50176",
+      "name": "Construction and Restoration"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00227",
+      "name": "Akira",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "akira|Construction and Restoration"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/akira"
+  ],
+  "texts": {
+    "en": {
+      "title": "Construction and Restoration ransomware attack (Akira, 2026)",
+      "summary": "Construction and Restoration was named on the Akira data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Construction and Restoration (Akira, 2026)",
+      "summary": "Construction and Restoration a été désigné sur le site de fuite (extorsion) du groupe Akira le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:33.553Z",
+  "updatedAt": "2026-12-19T05:48:33.553Z"
+}

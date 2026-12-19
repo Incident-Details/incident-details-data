@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14884",
+  "state": "published",
+  "source": {
+    "key": "rl:nightspire:hellermaasmoromagilllpa",
+    "hash": "3c9e14ff93469204a8cf165410f1b9f6ba288591c63b15724526397cfc6140bc"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "nightspire"
+  ],
+  "victim": {
+    "name": "Heller, maas, Moro & Magill Co., LPA"
+  },
+  "actorNames": [
+    "NightSpire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50545",
+      "name": "Heller, maas, Moro & Magill Co., LPA"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01331",
+      "name": "NightSpire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "nightspire|Heller, maas, Moro & Magill Co., LPA"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/nightspire"
+  ],
+  "texts": {
+    "en": {
+      "title": "Heller, maas, Moro & Magill Co., LPA ransomware attack (NightSpire, 2026)",
+      "summary": "Heller, maas, Moro & Magill Co., LPA was named on the NightSpire data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Heller, maas, Moro & Magill Co., LPA (NightSpire, 2026)",
+      "summary": "Heller, maas, Moro & Magill Co., LPA a été désigné sur le site de fuite (extorsion) du groupe NightSpire le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:06.667Z",
+  "updatedAt": "2026-12-19T05:49:06.667Z"
+}

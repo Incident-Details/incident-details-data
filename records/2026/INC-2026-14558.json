@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14558",
+  "state": "published",
+  "source": {
+    "key": "rl:barracuda:wallenpaupackareaschooldistrict",
+    "hash": "0f1f0290b9af7195ecd9cc39da0970162f487db8d3631bcfe19e60b4c1737377"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "education"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "barracuda"
+  ],
+  "victim": {
+    "name": "Wallenpaupack Area School District"
+  },
+  "actorNames": [
+    "Barracuda"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50234",
+      "name": "Wallenpaupack Area School District"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00268",
+      "name": "Barracuda",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "barracuda|Wallenpaupack Area School District"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/barracuda"
+  ],
+  "texts": {
+    "en": {
+      "title": "Wallenpaupack Area School District ransomware attack (Barracuda, 2026)",
+      "summary": "Wallenpaupack Area School District was named on the Barracuda data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Wallenpaupack Area School District (Barracuda, 2026)",
+      "summary": "Wallenpaupack Area School District a été désigné sur le site de fuite (extorsion) du groupe Barracuda le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:38.897Z",
+  "updatedAt": "2026-12-19T05:48:38.897Z"
+}

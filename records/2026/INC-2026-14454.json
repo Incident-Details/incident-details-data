@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-14454",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-region-of-waterloo",
+    "hash": "efa9a57b7d21680e32ca21e658d0f0999ec6f4890faaf4d8d9ebbf40f3361573"
+  },
+  "disclosedOn": "2026-12-14",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Region of Waterloo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50135",
+      "name": "Region of Waterloo"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50136",
+      "name": "iCreate"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNXF5VjI2UDczUGxnNVdpcmNNcWJXWDRvX093LWtlSU5icml5Y0hLVzBVaU9FUTZMVTlneWVMRFFfWmNJOWRZTVBLaGNWNG5aS2hEeWViZko0NlM3Y2tCcGVnajZBZE1oMkkxdHgxcENuYlRWNjBCckduRXhyM25nYkZvQkpFanJSRkV2aGswc3hoYTVSUjBHR0hKLVg?oc=5",
+    "https://ca.news.yahoo.com/usernames-email-addresses-may-exposed-184435924.html",
+    "https://www.ctvnews.ca/kitchener/article/region-of-waterloo-says-names-and-email-addresses-may-have-been-accessed-in-data-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Region of Waterloo: calendar subscribers' details exposed at supplier",
+      "summary": "The Region of Waterloo in Ontario emailed people on 14 December 2026 to warn that details they gave when signing up for email updates on its former online calendar, run by the supplier iCreate, may have been exposed, CBC News reported. The region said iCreate discovered the breach on 3 November and finished its investigation on 13 November, that the data was ultimately found to be limited to email addresses and usernames (its first notice also mentioned names), and that it notified Ontario's Information and Privacy Commissioner on 10 December. Its new website platform was not affected, and the iCreate system is to be retired by the end of the year; the region has not said how many people were notified."
+    },
+    "fr": {
+      "title": "Région de Waterloo : des abonnés au calendrier exposés chez un fournisseur",
+      "summary": "La Région de Waterloo, en Ontario, a averti par courriel le 14 décembre 2026 que les renseignements fournis lors de l’inscription aux alertes de son ancien calendrier en ligne, exploité par le fournisseur iCreate, ont pu être exposés, selon CBC News. La région indique qu’iCreate a découvert l’intrusion le 3 novembre et achevé son enquête le 13 novembre, que les données se limitent finalement aux adresses courriel et aux noms d’utilisateur (son premier avis mentionnait aussi les noms), et qu’elle a avisé le Commissaire à l’information et à la protection de la vie privée de l’Ontario le 10 décembre. Son nouveau site n’a pas été touché et le système d’iCreate doit être retiré d’ici la fin de l’année ; la région n’a pas précisé combien de personnes ont été avisées."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:22.222Z",
+  "createdAt": "2026-12-19T05:48:22.223Z",
+  "updatedAt": "2026-12-19T05:48:22.223Z"
+}

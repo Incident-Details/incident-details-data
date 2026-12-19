@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14556",
+  "state": "published",
+  "source": {
+    "key": "rl:syntax:beckerpoliakoff",
+    "hash": "0416f99ce1b4ff451547ea7cb44abba84cb21162befee58a0043d35d45c46562"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "syntax"
+  ],
+  "victim": {
+    "name": "Becker & Poliakoff"
+  },
+  "actorNames": [
+    "Syntax"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50232",
+      "name": "Becker & Poliakoff"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01623",
+      "name": "Syntax",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "syntax|Becker & Poliakoff"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/syntax"
+  ],
+  "texts": {
+    "en": {
+      "title": "Becker & Poliakoff ransomware attack (Syntax, 2026)",
+      "summary": "Becker & Poliakoff was named on the Syntax data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Becker & Poliakoff (Syntax, 2026)",
+      "summary": "Becker & Poliakoff a été désigné sur le site de fuite (extorsion) du groupe Syntax le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:38.723Z",
+  "updatedAt": "2026-12-19T05:48:38.723Z"
+}

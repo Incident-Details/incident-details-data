@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-14465",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-alwaysdata",
+    "hash": "268d15867860913b24b2b95f6e998ba325d206b22f0bf987f4926ff5098b7c44"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-15",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "alwaysdata"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50145",
+      "name": "alwaysdata"
+    }
+  ],
+  "references": [
+    "https://help.alwaysdata.com/fr/blog/2026-12-18-security-bulletin-december-15-intrusion/",
+    "https://bonjourlafuite.eu.org/#alwaysdata-2026-12-15",
+    "https://frenchbreaches.com/alertes/alwaysdata-cyberattaque-fuite-donnees-clients-mxsw7n0g4a06ovioxaj",
+    "https://www.cyberattaque.org/alwaysdata-lintegralite-des-donnees-hebergees-exposee-apres-une-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "alwaysdata: intruder extracts customers' secrets from hosting servers",
+      "summary": "French web host alwaysdata said in a security bulletin on 18 December 2026 that an attacker was active on its infrastructure for about 30 hours from 06:55 on 15 December, with access to all hosted data, and extracted secrets found on the servers in a targeted way: passwords, SSH keys and API tokens. It says it saw no retrieval of customer files, databases or hosted email, though these, account details and IBANs were accessible; it does not store card numbers. The host renewed all customer API tokens, suspended and then restored services on 17 December, says the initial flaw is fixed without describing it, is notifying the CNIL and CERT-FR and filing a complaint, and asks customers to treat every secret on its servers as compromised."
+    },
+    "fr": {
+      "title": "alwaysdata : un intrus extrait les secrets des clients de l'hébergeur",
+      "summary": "L'hébergeur web français alwaysdata a indiqué dans un bulletin de sécurité du 18 décembre 2026 qu'un attaquant a été actif sur son infrastructure pendant environ 30 heures à partir du 15 décembre à 6 h 55, avec accès à l'ensemble des données hébergées, et a extrait de façon ciblée des secrets trouvés sur les serveurs : mots de passe, clés SSH et jetons d'API. Il dit n'avoir constaté aucune récupération de fichiers, de bases de données ou de courriels des clients, bien que ceux-ci, les données de compte et les IBAN aient été accessibles ; il ne conserve pas de numéros de carte. L'hébergeur a renouvelé tous les jetons d'API des clients, suspendu puis rétabli les services le 17 décembre, dit avoir corrigé la faille initiale sans la décrire, déclare l'incident à la CNIL et au CERT-FR, porte plainte et demande à ses clients de considérer tous les secrets présents sur ses serveurs comme compromis."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:23.329Z",
+  "createdAt": "2026-12-19T05:48:23.330Z",
+  "updatedAt": "2026-12-19T05:48:23.330Z"
+}

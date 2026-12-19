@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14995",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:qualisteelfundicaodeprecisaoltda",
+    "hash": "8d71738b3933e17f7e455c04b211ac8c3bb565d94abbbd2dbb94ebe87c11d7d2"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Qualisteel Fundicao De Precisao Ltda"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50656",
+      "name": "Qualisteel Fundicao De Precisao Ltda"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Qualisteel Fundicao De Precisao Ltda"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Qualisteel Fundicao De Precisao Ltda ransomware attack (Bavacai, 2026)",
+      "summary": "Qualisteel Fundicao De Precisao Ltda was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Qualisteel Fundicao De Precisao Ltda (Bavacai, 2026)",
+      "summary": "Qualisteel Fundicao De Precisao Ltda a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:16.322Z",
+  "updatedAt": "2026-12-19T05:49:16.322Z"
+}

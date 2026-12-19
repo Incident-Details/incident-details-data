@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14523",
+  "state": "published",
+  "source": {
+    "key": "rl:iah647:mortenson",
+    "hash": "fe3265284894cd0e6efea6f01982cd0f4103c1b9ce620c88dcf12d459ad332dd"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "iah647"
+  ],
+  "victim": {
+    "name": "mortenson"
+  },
+  "actorNames": [
+    "Iah647"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50201",
+      "name": "mortenson"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01445",
+      "name": "Iah647",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "iah647|mortenson"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/iah647"
+  ],
+  "texts": {
+    "en": {
+      "title": "mortenson ransomware attack (Iah647, 2026)",
+      "summary": "mortenson was named on the Iah647 data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre mortenson (Iah647, 2026)",
+      "summary": "mortenson a été désigné sur le site de fuite (extorsion) du groupe Iah647 le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:35.933Z",
+  "updatedAt": "2026-12-19T05:48:35.933Z"
+}

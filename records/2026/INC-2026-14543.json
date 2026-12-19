@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14543",
+  "state": "published",
+  "source": {
+    "key": "rl:syntax:nelsonmullinsrileyscarborough",
+    "hash": "c6b4a291a11732c4451ded68153824a5566cac27b4746a4a1ef8ef10892415e6"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "syntax"
+  ],
+  "victim": {
+    "name": "Nelson Mullins Riley & Scarborough"
+  },
+  "actorNames": [
+    "Syntax"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-30520",
+      "name": "Nelson Mullins Riley & Scarborough"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01623",
+      "name": "Syntax",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "syntax| Nelson Mullins Riley & Scarborough"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/syntax"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nelson Mullins Riley & Scarborough ransomware attack (Syntax, 2026)",
+      "summary": "Nelson Mullins Riley & Scarborough was named on the Syntax data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Nelson Mullins Riley & Scarborough (Syntax, 2026)",
+      "summary": "Nelson Mullins Riley & Scarborough a été désigné sur le site de fuite (extorsion) du groupe Syntax le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:37.617Z",
+  "updatedAt": "2026-12-19T05:48:37.617Z"
+}

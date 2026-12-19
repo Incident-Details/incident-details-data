@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-14464",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-aena",
+    "hash": "c272cacadba89fd3a496cfa23b424e6559e3f4e790b127ab291e64e7a9c0ab75"
+  },
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": false
+  },
+  "victim": {
+    "name": "Aena"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50144",
+      "name": "Aena"
+    }
+  ],
+  "references": [
+    "https://www.aena.es/es/prensa/comunicado-de-prensa-de-aena-del-16-12-2026.html",
+    "https://www.escudodigital.com/ciberseguridad/aena-parking-reconoce-una-brecha-de-seguridad-en-plena-oleada-de-fraudes-que-explotan-datos-reales-de-reservas.html",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdmdIV2hFT2VTbzFPakMwd1hxR2V1RHhZNkpkOUhpcXlUVnlod3RZYkNiZjlsclU2Zk05Tm5jTnUtVWpLTjI1ckVBNF95alJZZlJablo3NVBIdTgtV3JzNDQ5N3lfb2dUSnN6VWtxdUZaTzh5LTQxYUlJc2RiS3c3TnJPLTZKWEhldzRyemFKTnZySm9IT2VUV0l6dWJtX2JJTE00SkRPY3R2X0xPMExHWUZ6MTFIM2FMcTh1c3RjTlgyeXp5UEVhTEJB?oc=5",
+    "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZ01hOW1uS3JDRUxIT1ExRktoU01GT3BMTFV5dWoxNTBtNFQwZkZQSlpyb2pYQ3JsWHJBZkg3YXgxUUppZWVPamlZUExXQ2FVWkpwZFBRZFhvM2ZrenFCbVZNeWtPVkxxY05SMFZ1Umd1Vzh2UHlPRHVjclhTN0plZldVdHEyY0NaWUEyc1AxdENESWVxaTdJOEFFZ0dGU1NTSVU0cTYxZGg0MGFGTEwwXzhUdVBsWEJTdUpHajJrWENlMkxfSURSY3hoX0RqUDdIQlJVLWNzbjVXWGpZS3U0eE5KNTAxR0N4ZEllM29udFREV21pN1VVTElBcVU1RTFKY2hnYlhaeldBVXlzMkVOV3AzUHNjbEpFa3Fn0gGgAkFVX3lxTE9xNENQdWJscV9kbW9mc2FEN1lFMk5HMko4RmNfUW5PQ1psaEdtNExESTFERzVvdTdzTTQxYzJwYUxqOFFKTlgtOUpmd0lWQzRyaVEyaXJ6cU9GNmYtY2pYSnFHZy1Db2hfazlSbmlHQlhldjlvZ2Nsc2JFMGFybTItVFF3OXUwb3dRX0JxUkZyTnVjNl9Tc3JkdGVLOUpOMnZNTnJwWjFBdm8zVmpoR24zLXF1VlpmOFlfZnlSMkJRUl9Dd0dRX0RMUEJmYmRBaW5YNW1XOTJzV1dpa2JFOTl5QTlGVUoyc0NKc3RkQjBIeUhRMG9QWld0ZGZiMDkzd1R6bFhfTzFnVUk4dHBSSFh3RzZPR2pwTmNxdmJDVXVraQ?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd2RaMEZUZUpnemxlbGMydThyNE1kdC1XLWRxV3hua0J4TGdmS0JKTTdTenVBUGNXYy00dFREMGRQbTVuUE95QlQ5dGpEY1hhT29VajBkUGo5ZzNZZTVydlhhLTBXbFNGWUt3OEd3Y3BCMGh3MTN3eFBvejFTZE9VLUVLSkYyRl9POXpVeDNTOEV6SVlONGNBVTB5TERWNmc?oc=5",
+    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZ0U2LTlhM2hIV3JYeElSTXZEYnE2UWJ5VE5sUkpLdS1jUkRIVzU2Y1RpOTVUdEZ0S1owS0VRempxRzB6R3ZULTZIWG4ycm9xSTJpT2hXNTJfUldoNGdpNU9pSUlmQUJSM0tlcE12dVg2VXBkdEpTdnN5bGt4Tk9UblZVdXpGLTF4WGVPTlRvYUg5aGlrbldnaVMzYUFHenZvNXB2QWhXeG1UZ3Zta1FvREMxTThGQWRNZzRwWWpfbjQ1SXZSREFFeWpSWl9INzBLemtoTHY2NkxEUExmYU1vWENQemVrOEo3b3ktX3phUHh5SGNRY1psbw?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Aena: outsider takes data from document repositories",
+      "summary": "Spanish airport operator Aena said on 16 December 2026 that it had learned on 14 December of a security incident in which, according to its first findings, an external actor accessed without authorisation and took information from several of its document repositories; it said airport operations were not affected and that it had informed the National Police, the AEPD, CCN-CERT, the Cybersecurity Coordination Office and CNPIC. Customers of its airport car-park service were told by email that personal data linked to their bookings had been extracted, which Escudo Digital reports includes names, email addresses, phone numbers and number plates. Aena has not said how many people are affected or how the intruder got in."
+    },
+    "fr": {
+      "title": "Aena : un tiers extrait des données de ses dépôts documentaires",
+      "summary": "Le gestionnaire d'aéroports espagnol Aena a annoncé le 16 décembre 2026 avoir appris le 14 décembre un incident de sécurité au cours duquel, selon ses premières constatations, un acteur externe a accédé sans autorisation à plusieurs de ses dépôts documentaires et en a extrait des informations ; il précise que l'exploitation des aéroports n'a pas été touchée et qu'il a informé la Police nationale, l'AEPD, le CCN-CERT, l'Office de coordination de la cybersécurité et le CNPIC. Les clients de son service de parkings d'aéroport ont été prévenus par e-mail que des données personnelles liées à leurs réservations avaient été extraites, à savoir, selon Escudo Digital, noms, adresses e-mail, numéros de téléphone et plaques d'immatriculation. Aena n'a pas indiqué le nombre de personnes concernées ni la manière dont l'intrus est entré."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:23.252Z",
+  "createdAt": "2026-12-19T05:48:23.252Z",
+  "updatedAt": "2026-12-19T05:48:23.252Z"
+}

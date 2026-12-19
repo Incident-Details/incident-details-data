@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14489",
+  "state": "published",
+  "source": {
+    "key": "rl:shiba:alamedacountycommunityfoodbank",
+    "hash": "ba13e2cf6a58b276cc54714b9f5f178c994874c10136467fb08be984badaa112"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "shiba"
+  ],
+  "victim": {
+    "name": "Alameda County Community Food Bank"
+  },
+  "actorNames": [
+    "Shiba"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50170",
+      "name": "Alameda County Community Food Bank"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01455",
+      "name": "Shiba",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "shiba|Alameda County Community Food Bank"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/shiba"
+  ],
+  "texts": {
+    "en": {
+      "title": "Alameda County Community Food Bank ransomware attack (Shiba, 2026)",
+      "summary": "Alameda County Community Food Bank was named on the Shiba data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Alameda County Community Food Bank (Shiba, 2026)",
+      "summary": "Alameda County Community Food Bank a été désigné sur le site de fuite (extorsion) du groupe Shiba le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:33.029Z",
+  "updatedAt": "2026-12-19T05:48:33.029Z"
+}

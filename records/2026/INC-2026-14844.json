@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14844",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:abdullamasoodgentr",
+    "hash": "b64c349f9c7dd0bdfb5378fe7926e735131063cd9cbfd1de0d87ef00c9ba9ef9"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Abdulla Masood Gen Tr"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50506",
+      "name": "Abdulla Masood Gen Tr"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Abdulla Masood Gen Tr"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Abdulla Masood Gen Tr ransomware attack (Bavacai, 2026)",
+      "summary": "Abdulla Masood Gen Tr was named on the Bavacai data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Abdulla Masood Gen Tr (Bavacai, 2026)",
+      "summary": "Abdulla Masood Gen Tr a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:03.301Z",
+  "updatedAt": "2026-12-19T05:49:03.301Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14751",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:shionogi",
+    "hash": "6361fb59afec18a202d638cf44d20c8aaacabd7d4c7a6f1d5e1bcc791d5f71cd"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Shionogi & Co., Ltd"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50417",
+      "name": "Shionogi & Co., Ltd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Shionogi & Co., Ltd."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Shionogi & Co., Ltd ransomware attack (n0n, 2026)",
+      "summary": "Shionogi & Co., Ltd was named on the n0n data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Shionogi & Co., Ltd (n0n, 2026)",
+      "summary": "Shionogi & Co., Ltd a été désigné sur le site de fuite (extorsion) du groupe n0n le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:55.352Z",
+  "updatedAt": "2026-12-19T05:48:55.352Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14601",
+  "state": "published",
+  "source": {
+    "key": "rl:anubis:conradburnettnorrisgordon",
+    "hash": "e6d7c620f8f1caa68d82dd3173a70c94e3517e7a98ea168fc5db443def8fdfe7"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "anubis"
+  ],
+  "victim": {
+    "name": "Conrad, Burnett, Norris, & Gordon, LLC"
+  },
+  "actorNames": [
+    "Anubis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50275",
+      "name": "Conrad, Burnett, Norris, & Gordon, LLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00228",
+      "name": "Anubis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "anubis|Conrad, Burnett, Norris, & Gordon, LLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/anubis"
+  ],
+  "texts": {
+    "en": {
+      "title": "Conrad, Burnett, Norris, & Gordon, LLC ransomware attack (Anubis, 2026)",
+      "summary": "Conrad, Burnett, Norris, & Gordon, LLC was named on the Anubis data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Conrad, Burnett, Norris, & Gordon, LLC (Anubis, 2026)",
+      "summary": "Conrad, Burnett, Norris, & Gordon, LLC a été désigné sur le site de fuite (extorsion) du groupe Anubis le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:42.598Z",
+  "updatedAt": "2026-12-19T05:48:42.598Z"
+}

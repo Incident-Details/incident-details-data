@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14966",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:iwatani",
+    "hash": "acc579dca1dc137d8b0dc0d865805b82a31a1c7c267871bb08cbf9e5d084814e"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Iwatani Corporation"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50627",
+      "name": "Iwatani Corporation"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Iwatani Corporation"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Iwatani Corporation ransomware attack (Bavacai, 2026)",
+      "summary": "Iwatani Corporation was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Iwatani Corporation (Bavacai, 2026)",
+      "summary": "Iwatani Corporation a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:13.618Z",
+  "updatedAt": "2026-12-19T05:49:13.618Z"
+}

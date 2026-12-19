@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14770",
+  "state": "published",
+  "source": {
+    "key": "rl:pear:einkholdings",
+    "hash": "907fd6d2696266368f6c688ca03399332518d23ec831437dd8ec336b58825667"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "pear"
+  ],
+  "victim": {
+    "name": "E Ink Holdings Inc"
+  },
+  "actorNames": [
+    "PEAR"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50433",
+      "name": "E Ink Holdings Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00252",
+      "name": "PEAR",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "pear|E Ink Holdings Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/pear"
+  ],
+  "texts": {
+    "en": {
+      "title": "E Ink Holdings Inc ransomware attack (PEAR, 2026)",
+      "summary": "E Ink Holdings Inc was named on the PEAR data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre E Ink Holdings Inc (PEAR, 2026)",
+      "summary": "E Ink Holdings Inc a été désigné sur le site de fuite (extorsion) du groupe PEAR le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:56.999Z",
+  "updatedAt": "2026-12-19T05:48:56.999Z"
+}

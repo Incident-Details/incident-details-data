@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14745",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:chesterfieldtownship",
+    "hash": "ca6fa047d58da60157ef699ed2219a582b001b2bd8db2e381d261418f4503b25"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Chesterfield Township"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50412",
+      "name": "Chesterfield Township"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Chesterfield Township"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Chesterfield Township ransomware attack (Rhysida, 2026)",
+      "summary": "Chesterfield Township was named on the Rhysida data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Chesterfield Township (Rhysida, 2026)",
+      "summary": "Chesterfield Township a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:54.859Z",
+  "updatedAt": "2026-12-19T05:48:54.859Z"
+}

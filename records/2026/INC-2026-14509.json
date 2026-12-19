@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14509",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:synlab",
+    "hash": "661fdb15fb3fe5e890f427ac744554527d2f2a0ad9695b3b33e9b268ac15e153"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "synlab.com"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-41948",
+      "name": "synlab.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|synlab.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "synlab.com ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "synlab.com was named on the 2027 Dataleaks data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre synlab.com (2027 Dataleaks, 2026)",
+      "summary": "synlab.com a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:34.734Z",
+  "updatedAt": "2026-12-19T05:48:34.734Z"
+}

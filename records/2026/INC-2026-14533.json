@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14533",
+  "state": "published",
+  "source": {
+    "key": "rl:osiris2026:trollsystems",
+    "hash": "c8eac3c89d1cec929fadcb03fa2155b416ee0bf130c96e99ab604b7cc05fcbfc"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "osiris2026"
+  ],
+  "victim": {
+    "name": "Troll Systems"
+  },
+  "actorNames": [
+    "Osiris"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50211",
+      "name": "Troll Systems"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01389",
+      "name": "Osiris",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "osiris2026|Troll Systems"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/osiris2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Troll Systems ransomware attack (Osiris, 2026)",
+      "summary": "Troll Systems was named on the Osiris data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Troll Systems (Osiris, 2026)",
+      "summary": "Troll Systems a été désigné sur le site de fuite (extorsion) du groupe Osiris le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:36.777Z",
+  "updatedAt": "2026-12-19T05:48:36.777Z"
+}

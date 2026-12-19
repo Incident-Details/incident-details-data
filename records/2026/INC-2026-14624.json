@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14624",
+  "state": "published",
+  "source": {
+    "key": "rl:sanguis:eyewarecruitment",
+    "hash": "d887528ec1b524e8f9f87dfd4cc1b485a60d728cb301e6308a21d5ad13adadb1"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "sanguis"
+  ],
+  "victim": {
+    "name": "EYEWA RECRUITMENT"
+  },
+  "actorNames": [
+    "Sanguis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50297",
+      "name": "EYEWA RECRUITMENT"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01625",
+      "name": "Sanguis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "sanguis|EYEWA RECRUITMENT"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/sanguis"
+  ],
+  "texts": {
+    "en": {
+      "title": "EYEWA RECRUITMENT ransomware attack (Sanguis, 2026)",
+      "summary": "EYEWA RECRUITMENT was named on the Sanguis data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre EYEWA RECRUITMENT (Sanguis, 2026)",
+      "summary": "EYEWA RECRUITMENT a été désigné sur le site de fuite (extorsion) du groupe Sanguis le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:44.597Z",
+  "updatedAt": "2026-12-19T05:48:44.597Z"
+}

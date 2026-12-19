@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14694",
+  "state": "published",
+  "source": {
+    "key": "rl:memory-hole:accountingbusinesscoach",
+    "hash": "a7d2c585779f85614d978f5efaf3134062858b49ff8286fd5cec804f3fa547e6"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "memoryhole"
+  ],
+  "victim": {
+    "name": "The Accounting & Business Coach LLC"
+  },
+  "actorNames": [
+    "Memory Hole"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50363",
+      "name": "The Accounting & Business Coach LLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01627",
+      "name": "Memory Hole",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "memory hole|The Accounting & Business Coach LLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/memory%20hole"
+  ],
+  "texts": {
+    "en": {
+      "title": "The Accounting & Business Coach LLC ransomware attack (Memory Hole, 2026)",
+      "summary": "The Accounting & Business Coach LLC was named on the Memory Hole data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre The Accounting & Business Coach LLC (Memory Hole, 2026)",
+      "summary": "The Accounting & Business Coach LLC a été désigné sur le site de fuite (extorsion) du groupe Memory Hole le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:50.550Z",
+  "updatedAt": "2026-12-19T05:48:50.550Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14712",
+  "state": "published",
+  "source": {
+    "key": "rl:play:rhodeislandnovelty",
+    "hash": "602c1bb0734adad7d1314692c6b389b849d4cd796951f8c95eb1e22db24d09a1"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "Rhode Island Novelty"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50380",
+      "name": "Rhode Island Novelty"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|Rhode Island Novelty"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rhode Island Novelty ransomware attack (Play, 2026)",
+      "summary": "Rhode Island Novelty was named on the Play data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Rhode Island Novelty (Play, 2026)",
+      "summary": "Rhode Island Novelty a été désigné sur le site de fuite (extorsion) du groupe Play le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:52.052Z",
+  "updatedAt": "2026-12-19T05:48:52.052Z"
+}

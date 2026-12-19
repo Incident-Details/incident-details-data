@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14878",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:brasbolaltodagloria",
+    "hash": "7bf29ed97d25ddf82f3ebbfd3f97a476f059c2d00a8b7d7dbb715804daf0d08c"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Brasbol Alto Da Gloria"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50539",
+      "name": "Brasbol Alto Da Gloria"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Brasbol Alto Da Gloria"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Brasbol Alto Da Gloria ransomware attack (Bavacai, 2026)",
+      "summary": "Brasbol Alto Da Gloria was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Brasbol Alto Da Gloria (Bavacai, 2026)",
+      "summary": "Brasbol Alto Da Gloria a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:06.163Z",
+  "updatedAt": "2026-12-19T05:49:06.163Z"
+}

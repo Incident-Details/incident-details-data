@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14973",
+  "state": "published",
+  "source": {
+    "key": "rl:alduin:carlsbergpolska",
+    "hash": "3f58e0d7947577d01a3c770aae04b182b19ffa163c51e664fb194063b6fbf663"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "alduin"
+  ],
+  "victim": {
+    "name": "Carlsberg Polska"
+  },
+  "actorNames": [
+    "Alduin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50634",
+      "name": "Carlsberg Polska"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01585",
+      "name": "Alduin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "alduin|Carlsberg Polska - 222K"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/alduin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Carlsberg Polska ransomware attack (Alduin, 2026)",
+      "summary": "Carlsberg Polska was named on the Alduin data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Carlsberg Polska (Alduin, 2026)",
+      "summary": "Carlsberg Polska a été désigné sur le site de fuite (extorsion) du groupe Alduin le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:14.470Z",
+  "updatedAt": "2026-12-19T05:49:14.470Z"
+}

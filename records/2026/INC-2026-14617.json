@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14617",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:aereoleste",
+    "hash": "d557237814b97dbe3c0ec0121957f739afd48eb1f34e1eaa4d7a20ff4695f694"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Aereo Leste"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50290",
+      "name": "Aereo Leste"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Aereo Leste"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Aereo Leste ransomware attack (Rhysida, 2026)",
+      "summary": "Aereo Leste was named on the Rhysida data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Aereo Leste (Rhysida, 2026)",
+      "summary": "Aereo Leste a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:43.993Z",
+  "updatedAt": "2026-12-19T05:48:43.993Z"
+}

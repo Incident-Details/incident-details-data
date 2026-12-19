@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14492",
+  "state": "published",
+  "source": {
+    "key": "rl:akira:iploca",
+    "hash": "75bb3d221ae7b959b077005a4ba279b14c156973e14b281b4b7eaea772cf1307"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "akira"
+  ],
+  "victim": {
+    "name": "IPLOCA"
+  },
+  "actorNames": [
+    "Akira"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50173",
+      "name": "IPLOCA"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00227",
+      "name": "Akira",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "akira|IPLOCA"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/akira"
+  ],
+  "texts": {
+    "en": {
+      "title": "IPLOCA ransomware attack (Akira, 2026)",
+      "summary": "IPLOCA was named on the Akira data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre IPLOCA (Akira, 2026)",
+      "summary": "IPLOCA a été désigné sur le site de fuite (extorsion) du groupe Akira le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:33.294Z",
+  "updatedAt": "2026-12-19T05:48:33.294Z"
+}

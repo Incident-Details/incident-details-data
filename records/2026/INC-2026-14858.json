@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14858",
+  "state": "published",
+  "source": {
+    "key": "rl:booba-team:gatewaymedicalassociates",
+    "hash": "5d3100e9652d19a54b663f517efe7c7726b6277d2d8ebbee8b36d33a1ca8fff2"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "boobateam"
+  ],
+  "victim": {
+    "name": "Gateway Medical Associates"
+  },
+  "actorNames": [
+    "Booba Team"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50520",
+      "name": "Gateway Medical Associates"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01433",
+      "name": "Booba Team",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "booba team|Gateway Medical Associates"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/booba%20team"
+  ],
+  "texts": {
+    "en": {
+      "title": "Gateway Medical Associates ransomware attack (Booba Team, 2026)",
+      "summary": "Gateway Medical Associates was named on the Booba Team data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Gateway Medical Associates (Booba Team, 2026)",
+      "summary": "Gateway Medical Associates a été désigné sur le site de fuite (extorsion) du groupe Booba Team le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:04.498Z",
+  "updatedAt": "2026-12-19T05:49:04.498Z"
+}

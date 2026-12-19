@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14447",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-21-tower-records-japan",
+    "hash": "bbf57e38b985da63471b2e9a06e2e747b976d443f9f7e4971d7087a7474d98d8"
+  },
+  "disclosedOn": "2026-11-21",
+  "confirmedOn": "2026-11-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 10214652
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Tower Records Japan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50120",
+      "name": "Tower Records Japan"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/16/57070.html",
+    "https://watch.impress.co.jp/docs/news/2158821.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tower Records Japan: online store breach leaks about 11m member records",
+      "summary": "Tower Records in Japan announced on 21 November 2026 that an outside intrusion into its Tower Records Online store, confirmed around 17:10 on 19 November, led to the leak of member data, about 11 million records in all, Impress Watch and ScanNetSecurity reported. The company listed 10,214,652 records of email addresses, member IDs and password hashes, 2,784,514 of names, dates of birth, gender and postcodes, and 776,953 of delivery addresses, names and phone numbers, covering Tower Records Members including those who left within the past three years; it says no card data was included. The store was taken offline for emergency maintenance and was still suspended in mid-December; the cause has not been disclosed."
+    },
+    "fr": {
+      "title": "Tower Records Japan : environ 11 millions de fiches de membres dérobées",
+      "summary": "Tower Records au Japon a annoncé le 21 novembre 2026 qu'une intrusion extérieure dans sa boutique Tower Records Online, constatée vers 17 h 10 le 19 novembre, avait entraîné la fuite de données de membres, environ 11 millions de fiches au total, selon Impress Watch et ScanNetSecurity. L'entreprise a recensé 10 214 652 fiches d'adresses e-mail, identifiants de membre et empreintes de mots de passe, 2 784 514 de noms, dates de naissance, sexe et codes postaux, et 776 953 d'adresses de livraison, noms et téléphones, concernant les membres Tower Records Members, y compris ceux partis depuis moins de trois ans ; aucune donnée de carte n'en ferait partie. La boutique a été fermée pour maintenance d'urgence et restait suspendue mi-décembre ; la cause n'a pas été rendue publique."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:20.896Z",
+  "createdAt": "2026-12-19T05:48:20.897Z",
+  "updatedAt": "2026-12-19T05:48:20.897Z"
+}

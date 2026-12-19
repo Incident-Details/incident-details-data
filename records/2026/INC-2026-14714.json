@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14714",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:tailoredmanagement",
+    "hash": "573aeee288d13ca26a6916a2a4a0b44b400bfd0a30b57f077bb1dca8468f1746"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "tailoredmanagement.com"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50382",
+      "name": "tailoredmanagement.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|tailoredmanagement.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "tailoredmanagement.com ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "tailoredmanagement.com was named on the 2027 Dataleaks data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre tailoredmanagement.com (2027 Dataleaks, 2026)",
+      "summary": "tailoredmanagement.com a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:52.236Z",
+  "updatedAt": "2026-12-19T05:48:52.236Z"
+}

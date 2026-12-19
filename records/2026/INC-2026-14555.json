@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14555",
+  "state": "published",
+  "source": {
+    "key": "rl:syntax:hadefpartners",
+    "hash": "a1f4c628055c64d0e86d610a0d5071db52f5dda084dc489ad040f10dee475a7e"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "syntax"
+  ],
+  "victim": {
+    "name": "Hadef & Partners"
+  },
+  "actorNames": [
+    "Syntax"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50231",
+      "name": "Hadef & Partners"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01623",
+      "name": "Syntax",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "syntax|Hadef & Partners"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/syntax"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hadef & Partners ransomware attack (Syntax, 2026)",
+      "summary": "Hadef & Partners was named on the Syntax data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Hadef & Partners (Syntax, 2026)",
+      "summary": "Hadef & Partners a été désigné sur le site de fuite (extorsion) du groupe Syntax le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:38.639Z",
+  "updatedAt": "2026-12-19T05:48:38.639Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15026",
+  "state": "published",
+  "source": {
+    "key": "rl:tempest:mercurydrug",
+    "hash": "1b847bbf95d3d7ce533845e7e77605c5679caf50851c2ce93144075d08398b76"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "tempest"
+  ],
+  "victim": {
+    "name": "MERCURY DRUG CORPORATION"
+  },
+  "actorNames": [
+    "Tempest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50687",
+      "name": "MERCURY DRUG CORPORATION"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01626",
+      "name": "Tempest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "tempest|MERCURY DRUG CORPORATION"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/tempest"
+  ],
+  "texts": {
+    "en": {
+      "title": "MERCURY DRUG CORPORATION ransomware attack (Tempest, 2026)",
+      "summary": "MERCURY DRUG CORPORATION was named on the Tempest data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre MERCURY DRUG CORPORATION (Tempest, 2026)",
+      "summary": "MERCURY DRUG CORPORATION a été désigné sur le site de fuite (extorsion) du groupe Tempest le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:19.046Z",
+  "updatedAt": "2026-12-19T05:49:19.046Z"
+}

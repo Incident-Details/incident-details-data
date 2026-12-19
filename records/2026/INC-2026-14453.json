@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-14453",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-redsys",
+    "hash": "ddf0336011b4e41437d0338273cbca9dc2093284db57ba5a57321020e6f2ed5b"
+  },
+  "disclosedOn": "2026-12-14",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "figures": {
+    "recordsAffected": 500000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Redsys"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50134",
+      "name": "Redsys"
+    }
+  ],
+  "references": [
+    "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
+    "https://www.eldiario.es/tecnologia/ciberataque-redsys-no-comunico-si-tarjeta-afectada_1_13737392.html",
+    "http://blog.segu-info.com.ar/2026/12/redsys-espana-confirma-robo-de-datos-de.html",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaDlPXzN1SFBSSDBwSUNMeUl2OTJpWU9WNk1VRzZzMkZ4VklBMVhGRzgxR0xDNWVlTVFIb0JGRFA4d2JveWxHcFhRdzJrXzVBeGNuRWlwdVlBdlBIN2ZQNURydXZhVVg2b3RBTmlTZGF2cFhoYWd1TGpQZklZeDhZeGc4TzJ5dnFoWGdjUDdjSnJhaFZsVzVJSG9mbndBY1dZV3VobnI4UzhLRVp0cXZ2aGo5ZGFZYTJnN0JjcDdfZ2FRdnV3bjN1UkFZRmFfVXRmT1BFR3Vjb2YwdUNMbFZjcGFxYzFmWkRZ0gH8AUFVX3lxTE9qckJLelNsOU53bDNTeFRJZEpVNTV4eURNeHVMTkRpUGI1d0JnMWlaaWxwOG5ZenRQZlhzYUJXYi03bjBOaXFkaHR5dlFWa01ETXNrNlYtaVRSaFlGa1NkcTNLNmlrM28wRlZLUU15cW5IYlp1QW5ObDItempQWkl4eWxXcmU2UG9xZHZaMUNzQ19CekdMSzl2Y0RqRFRtVzJCd09HSWN6MkhfVXEtcmtuZ2JncXdTeEZ5RDNmanJUWFhtYktBMi1QYWc1RWVPQ1ZEMkFBZ1RDZ0xac3dxRURNZ3BMbVMtM2JDT1plMlBMSHFkc0Y1MzgwNkxuUA?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZHBjbnJ2bW5GZF9wQi11dWRWZXNKV2x2TGtIZVluNF9xWG9OdTVaUG5mSmhQR1Bkd0hnLVZuV092a0pxWHRPX0tLdFFrQ2YxalBqVmxiclZrZWFXQjlpS2Q4R1RUcHRlbm1PQkJoY3pvajE0Z2ZLQWxlNzBjYnN4X05SUWdET18xN09ONU9DY05MX2ZFZUZOWk5Oc2VWOGw3N2pKU1lSc3dzY2ppQy1pRXBWMndZYjVKWllud1p2TW5QdUtXSk5MVdIBzgFBVV95cUxQeWlTMUlfZnpQajR1LWZSUktSUFhoWVBGUENHb2ZPbHNQc29YMUx6c003NTlBQlpJbEtwdncxS2tNWmlScjE4U3BhMWFCSlNtT0xfeElnYWt6dDQwQ05hQnd1NUt6NnZnVXVRTTdmR0ZGazR3M3lxQTZxM1pwUGV4WWRNVkhyQnFPRTJKMWhKZDZSa0FTWm1NLXVZSG9jTUxEU1ZUdmlFYVRFOHk0MWFtbTBTb2M0bzVGTElJa3NMck54LW4yZzVEYjg5cnlXUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRFBubFhEYWEzQVdXLWc0YXVzcmZ1ckQ0Z29MVWpKalNoZkFEektJVDI3UW15WGJGaVJ4YkN5WXZ2WmxZaW1PYWU1Z2NnUXFNcFN5Z2dnOXo2MlVaa0lEQWhQNUNZZkNRMl9BMklCTXNvVEVLS1hQZ1k2R2RnU3VlMU13c1FUTm9PZm1GQXFwbElqbXV2Y2g4bmE1N2pDQlJzWDhpV1B4S2dYa2xqaks0?oc=5",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUEpZb3VIRzFYMS1VdzMybHRvQWJKSlBfUUlIU3phNWh2c293WGVNLUNyUkZ5Sk1qbFZ0Y012N0EtYkF5VXkwZ01WRnBrei1YX2xobmJqVnVwaVlRR0VYNm1qYVk5WmZfNllMSG4yMUp1NXRYZTJ3SkpEdHFSS0oyR016dnQ0cWVobmxFMW1rLU9sbXktNWViUFRnUWZqaDFnZkZROExoc25SZFNuTFJnUXp2YlpzY2tfMHVaMklyYV9MZFVHRDY2bHp3OENfVlhhbkZGRVBjR3FTZ9IB7gFBVV95cUxNYWxXLVVEZHdPa21ieUw5Y3FYVFFoSHdNVmt3WmpiUnZrNDdYVGJKSHdzb2oza0dkcVRnbmY1VkRJcUdoR1JDekw2OHRDSm54X0dSRVJGZElocy1iNjZLNHlVOGN0N2JHYWFFeTJhMkE2ZUVPemtZWXVkV0U1YlFjQWtEWUhYWXd5MWRDWGlKb2xzNmktVHpCZDUxeFRlUnJXUTlESG81djFXX2cwRDlEbERBWklPZW90RFlhVml4UXJzbmppUFJrWWZyc1MwaWtVOG5hTWtoSHg1cm11Ti05TjNyS09TeFFsczRSQzNn?oc=5",
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxQaGJkaWRKeFlFMXlMbkxpWVlpdmRtVkFWN1V5d2JYRzZGalVZeWJNWlp0NVBxLXFOVlROVi1wY05Sam1oUlJSRFFESVBaTlU3MXRWZG4zT2E5U0g2ZWN1bFk4SzZ3TGdIU21BWVJEMXZndGd6ZEdZWWhtc3prc1lreEdRekhrQkpwT2s1NVI5VVZSamFsN0o4RlpLT2ZQTDNVUzFfaUk3NnhMMHBkeENKR19mLXNSdXg4ZUtUMElhTlNXUTU4ZnRKaWlqTzc4VnQ3cVQ1eEE4ZEwtcUZXTzh6ZzVoTUgyZ2YtcjJrLVRkRDFtNTJibUU0MmdfZHBzUF9wR1HSAZwCQVVfeXFMTUNLcTVQa1Vib2YzRmUycEx1M3ZCVDJqbE5ZdFk2Q1V4ZXdabXV1OXcwbHBHY0FxaklPVGZGZy1jd2RWUHJ1UGluNWREY1RvblNjakRnUllWNWtQdDBvX2xSR0c5bmx6YWxEd0FKM05qck1RNUVGa0RrR2JtNFBSUFhGZWlrVl9fLWV1R0VOQ1BWQTRaTUVGa1ZETDVyM2RGekdDdjluZmU4SXhLWXVtSHJwTUhTOUE3ZTU0cEp6WlZGR3BuejFvTVUtWWxXMk9nWGVyR1V3WE9MaUNfRkVPSzhWdGlJbHBBY0Izc0t4U2d4cm9VSFZMSEp0TTdUTFNFRU52eWhHaTV1WjZCMEtKYWNfVnJmUHdFT2d0bW0?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLVh0NnBCbTRsQkNVdGtYaGt0eU1xQ3d2Y21mRGRiU1BDWFkxVjQ3TVVSTndHVlNRLTdCZjA1RVNsT2ZLTUNkYl9DVFZoNVM3TDRhdUIxb1FPaTlFT0dVQVB0ME41dXhyMFo2SW1WOWVDNjhwUTJoano5OTFreFlWU1BNZWpiUUMyY2pVRGpiUF8zQmpKVEQtbzVQcVNueXJIa3NwLXpoamZtWThWWWF6Q1d4dlVnUzRReG9XWm9GTXp5UGhXZTAxQ0VyX2Z5UdIB4gFBVV95cUxNcE96SWVOcFhKcUVRMy1fT2Iyc3lHNkxNMXdscEdOWWNYTTY5elNSX2F4cnhwcFdVdXhRb3puZUpGdkJwN1R2bEZjamFTMlNZRDVOT2NPdmtoaUJoaTUxXzBaS3BlS3A3RG52amxZUG5fckdVUk5JUXBORnlFOHJCbGZoWWFqLUJGYThNRmhjVDlDTG93ekVMejFIN1MxQ1hnUGU1NDVLMEY0MDFHZlNYTUw3SFotUnZfZ2IzMlh2ajFHT3hhMFFIM2JmZmpnbzloeDN1VFlxcTQ5ZDZ2ZTRxcEVB?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbVlvX1pKZDR4eDFhWm5DODZhV2xFZUV3TzJLdGFIN0hJOFNhWGlHWVBqd3dYdUJVQ2tlUUNodEtUN0hBY3NsTzB4d1RlbzIxOG0ybk9hek5oYWU4ZVhmU0pLWlRmcHdTWjNCd256V0MwWlg0TUZrQ0M1Wmx1V1oyUjlXb05HY09DblBFNXU0WGtXZVRqQTNCVWxPT3BaVXFUTEZv?oc=5",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBGNzZ0amVhWG9uMng1ckhBM1pZbC1RN0xzLWxObVBRckdsZTY1QWhKZk5hZTRDd1ByaFc4?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSWc5dTJJdGY0bzl0akI2dDROTjJEYThRN2NoWUVyZWhiRXNScld4ampZdjc0YnZoV2NwMFg1NWNMd0lDLTZNbFRnX3h4UG1mbFFTcDBIR0dwVDRlX29lNlFLSzhEZlIwOGZMZy0xLVNCT081WkxfQUx0TDBKWnp5VjkyVVhwZ3ZucEQtYWtOQ3o3RDExeXlSTnl5bWxlNVZXYkE?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWx5WVcwWFNwaEkxcnNlZGhSLWlzcmxtbGRpc3RQMUxBV09MLUJuRTMzWjFrLUJnb3VFZnFlZ2RTSkp3OU1zc21YYTk0Q2pPNmpRSy1HMG1fWUs0b3hmb3ZfNTQ3ZVUyS2trVS1ZRGVDT2JWYjlFZEYwSVMyUDhoNWEyNi1SUGpuNUlNOVdxZlNoczh3X2pyWVViblpaVEVzanROYWd3aw?oc=5",
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWDlrUzByUHUyOW84cXNqYV8tOVFWTXlpa01LWGp2eS0xajlyUk9JT0lpZW5NNk8xTjhSbklJZldDYzdzU0FJbzdLOWFTUkxwbk1oM3JhZTN0aTZackRwbDhiR1JyVERWRXZaR0J3QXl6WEYtZHhZVC1IcnBpc1RFaXlaVGdzSmw4VWhPblRaUGJvZnV1RlNfcktLTWxqbUhPbEVjbmNrbHdNR3A3WDlkVVpLQ21Val9GZmJueVplVWhVX214NElUMW5GcDdJQkJYRDc1d0lOSEQwaFhVRWFlY3JQWGxQUjEyUWxhRU9CQk4?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMFdwNTIyZUVMOTdPc1VsdW1CeFB6RWRVS2FRQnV6RkZLdlNkNFduUGdXaWtrX0I3eEROR3BkTkV4anNDLXZzU1dndzdKZXQxZDR4Rk5RdFNWem51R1lJc0N5LTRXazN4c21qNUFfMGwteFNiR2otZTZjQU9HRThMUnJMUmplcXpleVppOGdXRDRiLUlfYkRuSHFhQXlMYU0yT19DZDFXU3FIaHN2LTFublR3UHkyaWhxRnNhNDl0YzRKbHVJV002TWt6OWItT01p?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZzVSWDRWRHZsb3NHdXl4M1h1SWVzRDJrd1hULWY0bmpmMzdGMWtPeklTU3FTcjBXTUJDd2RaYlNRempva3RPV1dITUNxOFRuS3h6bl9KLWs2YS0wdW8tLW1MVExwT3B5eTRoUExzNjVlUGh4czVNWnFtVktLbVJlUVNmbDZsaVdVMkEybjc2OGFoY3JUdjhMM3RkMVpra2pVLTlmWWkzWXJKYlZmZmI1bUZSLTdmdWVjZEdIeHUyRXNLX1pSdnVsUjF4TGNjNERiMndUQTZtekE2bkZIRl84Y1dB0gH2AUFVX3lxTE5GSHhNZmNXS2JIUTRmcEdKcHNxTURBaXR5WFloWVhxazVlUENGdzdEbzc5eHh2ZUJkdTBUSGU5TW5YTjhUaU5fbThsMTlNRDJLNXBzSmYwUG54cjhYcnBGZTFoVDc1TWQyOXZGek5zVjVpa29GeFFOTS0zSkd1YVJLakw3Y1FiSTJyZGl6cGNBbnRkTDhYOGpzajBKNnFrTVNaR1I1VWc3MnZlMDVGNEZ6MzAtSW1UMFlzX0syUmhQVlNwSEFwbnhIa1RzSEUxTms3bG1BcmpnQlVKMGx3U3RaZTFZbFlZblJKYlRnczFpN24zQ2xMUQ?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Redsys: card data of about 500,000 online shoppers stolen",
+      "summary": "Redsys, the card-payment processor owned by Spain's main banks, acknowledged on 14 December 2026 that an intruder had taken the card number, expiry date and security code of cards typed by hand into its online payment gateway around the Black Friday and Cyber Monday weekend; it says it detected and stopped the intrusion on 30 November. Redsys puts the number of cards at about 500,000 (397,000 Spanish and 103,000 foreign) and says cardholder names, in-store payments, Bizum and saved cards were not involved and that it has seen no fraud linked to the theft; banking sources quoted by El Confidencial speak of two to three million cards. It says it informed the Bank of Spain, the data-protection agency AEPD, CNPIC and the Cybersecurity Coordination Office; banks have since blocked and replaced cards."
+    },
+    "fr": {
+      "title": "Redsys : données de quelque 500 000 cartes bancaires volées",
+      "summary": "Redsys, le processeur de paiements par carte détenu par les principales banques espagnoles, a reconnu le 14 décembre 2026 qu'un intrus avait pris le numéro, la date d'expiration et le code de sécurité des cartes saisies à la main sur sa passerelle de paiement en ligne autour du Black Friday et du Cyber Monday ; il dit avoir détecté et stoppé l'intrusion le 30 novembre. Redsys évalue le nombre de cartes à environ 500 000 (397 000 espagnoles et 103 000 étrangères) et affirme que les noms des titulaires, les paiements en magasin, Bizum et les cartes enregistrées ne sont pas concernés et qu'aucune fraude liée au vol n'a été constatée ; des sources bancaires citées par El Confidencial parlent de deux à trois millions de cartes. Il dit avoir informé la Banque d'Espagne, l'autorité de protection des données AEPD, le CNPIC et l'Office de coordination de la cybersécurité ; les banques ont depuis bloqué et remplacé des cartes."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:22.069Z",
+  "createdAt": "2026-12-19T05:48:22.069Z",
+  "updatedAt": "2026-12-19T05:48:22.069Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14913",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:vatandbranchpurchaserecordsarchive",
+    "hash": "50f79a1988cb3de715c06ddc00bf0841ce2e20d6cde67dce2ae45654df6c2a1a"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "VAT and Branch Purchase Records Archive"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50574",
+      "name": "VAT and Branch Purchase Records Archive"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|VAT and Branch Purchase Records Archive"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "VAT and Branch Purchase Records Archive ransomware attack (Bavacai, 2026)",
+      "summary": "VAT and Branch Purchase Records Archive was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre VAT and Branch Purchase Records Archive (Bavacai, 2026)",
+      "summary": "VAT and Branch Purchase Records Archive a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:09.092Z",
+  "updatedAt": "2026-12-19T05:49:09.092Z"
+}

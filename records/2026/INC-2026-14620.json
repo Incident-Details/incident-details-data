@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14620",
+  "state": "published",
+  "source": {
+    "key": "rl:aurora:hoglundmrozikpllc",
+    "hash": "45af4d0279bf7811360d732ac8dde16c20a0bd8296c7d90307e03358041ff639"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "aurora"
+  ],
+  "victim": {
+    "name": "Hoglund & Mrozik, P.L.L.C"
+  },
+  "actorNames": [
+    "Aurora"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50293",
+      "name": "Hoglund & Mrozik, P.L.L.C"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00254",
+      "name": "Aurora",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "aurora|Hoglund & Mrozik, P.L.L.C."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/aurora"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hoglund & Mrozik, P.L.L.C ransomware attack (Aurora, 2026)",
+      "summary": "Hoglund & Mrozik, P.L.L.C was named on the Aurora data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Hoglund & Mrozik, P.L.L.C (Aurora, 2026)",
+      "summary": "Hoglund & Mrozik, P.L.L.C a été désigné sur le site de fuite (extorsion) du groupe Aurora le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:44.256Z",
+  "updatedAt": "2026-12-19T05:48:44.256Z"
+}

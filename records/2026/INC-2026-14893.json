@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14893",
+  "state": "published",
+  "source": {
+    "key": "rl:vortex:teaminc",
+    "hash": "5f125f1a38f7611daceebe20f0b6e80c28fafb652d3175e6846dbbe7bb3baad0"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vortex"
+  ],
+  "victim": {
+    "name": "TeamInc"
+  },
+  "actorNames": [
+    "Vortex"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50554",
+      "name": "TeamInc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01467",
+      "name": "Vortex",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vortex|TeamInc"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vortex"
+  ],
+  "texts": {
+    "en": {
+      "title": "TeamInc ransomware attack (Vortex, 2026)",
+      "summary": "TeamInc was named on the Vortex data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre TeamInc (Vortex, 2026)",
+      "summary": "TeamInc a été désigné sur le site de fuite (extorsion) du groupe Vortex le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:07.418Z",
+  "updatedAt": "2026-12-19T05:49:07.418Z"
+}

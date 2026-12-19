@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14853",
+  "state": "published",
+  "source": {
+    "key": "rl:ailock:lanzatech",
+    "hash": "26fa479906b93c95e4611fae3ea56d86b712a185163bb358629543443e97d3a5"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ailock"
+  ],
+  "victim": {
+    "name": "LanzaTech"
+  },
+  "actorNames": [
+    "AiLock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50515",
+      "name": "LanzaTech"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01402",
+      "name": "AiLock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ailock|LanzaTech"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ailock"
+  ],
+  "texts": {
+    "en": {
+      "title": "LanzaTech ransomware attack (AiLock, 2026)",
+      "summary": "LanzaTech was named on the AiLock data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre LanzaTech (AiLock, 2026)",
+      "summary": "LanzaTech a été désigné sur le site de fuite (extorsion) du groupe AiLock le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:04.080Z",
+  "updatedAt": "2026-12-19T05:49:04.080Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14874",
+  "state": "published",
+  "source": {
+    "key": "rl:play:mtwsolutions",
+    "hash": "a875a4bb557540f560e80db9d2971120325a9e380c431331a1a6ce32f8cb1451"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "MTW Solutions"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50535",
+      "name": "MTW Solutions"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|MTW Solutions"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "MTW Solutions ransomware attack (Play, 2026)",
+      "summary": "MTW Solutions was named on the Play data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre MTW Solutions (Play, 2026)",
+      "summary": "MTW Solutions a été désigné sur le site de fuite (extorsion) du groupe Play le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:05.822Z",
+  "updatedAt": "2026-12-19T05:49:05.822Z"
+}

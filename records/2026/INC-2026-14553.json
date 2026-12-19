@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14553",
+  "state": "published",
+  "source": {
+    "key": "rl:shard:interfaithcommunityservices",
+    "hash": "d9679281558461d804952d2de89aa2b7dddb32833d29772165ae5f4c4e394de8"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "shard"
+  ],
+  "victim": {
+    "name": "Interfaith Community Services"
+  },
+  "actorNames": [
+    "Shard"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50229",
+      "name": "Interfaith Community Services"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01620",
+      "name": "Shard",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "shard|Interfaith Community Services"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/shard"
+  ],
+  "texts": {
+    "en": {
+      "title": "Interfaith Community Services ransomware attack (Shard, 2026)",
+      "summary": "Interfaith Community Services was named on the Shard data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Interfaith Community Services (Shard, 2026)",
+      "summary": "Interfaith Community Services a été désigné sur le site de fuite (extorsion) du groupe Shard le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:38.468Z",
+  "updatedAt": "2026-12-19T05:48:38.468Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14554",
+  "state": "published",
+  "source": {
+    "key": "rl:shard:suncityhiltonheadcommunityassociation",
+    "hash": "ca5353b7185eaa838c917126bc52ec761ffc2a5897a249435e9cd5674eea7fd3"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "shard"
+  ],
+  "victim": {
+    "name": "Sun City Hilton Head Community Association"
+  },
+  "actorNames": [
+    "Shard"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50230",
+      "name": "Sun City Hilton Head Community Association"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01620",
+      "name": "Shard",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "shard|Sun City Hilton Head Community Association"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/shard"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sun City Hilton Head Community Association ransomware attack (Shard, 2026)",
+      "summary": "Sun City Hilton Head Community Association was named on the Shard data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Sun City Hilton Head Community Association (Shard, 2026)",
+      "summary": "Sun City Hilton Head Community Association a été désigné sur le site de fuite (extorsion) du groupe Shard le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:38.554Z",
+  "updatedAt": "2026-12-19T05:48:38.554Z"
+}

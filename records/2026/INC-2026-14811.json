@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14811",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:falariosecialtda",
+    "hash": "2a86d2cd857ae070218e13fe0b8fb87b67be6c07052e5d4a38699f1d3bf3b9ff"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "F A Larios E Cia Ltda"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50473",
+      "name": "F A Larios E Cia Ltda"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|F A Larios E Cia Ltda"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "F A Larios E Cia Ltda ransomware attack (Bavacai, 2026)",
+      "summary": "F A Larios E Cia Ltda was named on the Bavacai data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre F A Larios E Cia Ltda (Bavacai, 2026)",
+      "summary": "F A Larios E Cia Ltda a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:00.504Z",
+  "updatedAt": "2026-12-19T05:49:00.504Z"
+}

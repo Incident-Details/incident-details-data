@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14872",
+  "state": "published",
+  "source": {
+    "key": "rl:play:egain",
+    "hash": "081c6de25d13f8198f0ed65dac61e920cc2c5fe740d1b91aa7ca1d6519f728ba"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "eGain"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50533",
+      "name": "eGain"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|eGain"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "eGain ransomware attack (Play, 2026)",
+      "summary": "eGain was named on the Play data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre eGain (Play, 2026)",
+      "summary": "eGain a été désigné sur le site de fuite (extorsion) du groupe Play le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:05.653Z",
+  "updatedAt": "2026-12-19T05:49:05.653Z"
+}

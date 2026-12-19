@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14475",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-tmoney-mobility",
+    "hash": "2a105d0dd88c9d9c40e38c3af75cf665e74b6c658a6bbe0cdfa4171765240028"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 62659
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Tmoney Mobility"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50154",
+      "name": "Tmoney Mobility"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210315",
+    "https://www.boannews.com/news/articleView.html?idxno=148101"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tmoney Mobility: payment gateway admin site hacked, payment data leaked",
+      "summary": "Tmoney Mobility said on 17 December 2026 that an intruder had logged into the administrator website of its payment gateway service and taken customer payment records, merchant data and employee data, Daily Secu and Boan News reported; the breach was detected on the evening of 14 December. The company counted 86,734 payment transaction records, or 62,659 once duplicates are removed, including order names, masked or encrypted card numbers, phone numbers, amounts and approval details, plus 141 merchants and 60 employees; it said decryption keys were not taken and the number of affected people is still being established. It shut the system, blocked the attack path and reported to the Financial Supervisory Service, KISA and the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "Tmoney Mobility : site d'administration de paiement piraté, données fuitées",
+      "summary": "Tmoney Mobility a annoncé le 17 décembre 2026 qu'un intrus s'était connecté au site d'administration de son service de passerelle de paiement et avait pris des historiques de paiement de clients, des données de commerçants et de salariés, selon Daily Secu et Boan News ; l'intrusion a été détectée le soir du 14 décembre. L'entreprise a compté 86 734 enregistrements de transactions, soit 62 659 une fois les doublons retirés, comprenant noms de commande, numéros de carte masqués ou chiffrés, numéros de téléphone, montants et détails d'autorisation, ainsi que 141 commerçants et 60 salariés ; elle précise que les clés de déchiffrement n'ont pas été prises et que le nombre de personnes touchées reste à établir. Elle a fermé le système, bloqué la voie d'attaque et prévenu le Financial Supervisory Service, la KISA et la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:24.402Z",
+  "createdAt": "2026-12-19T05:48:24.402Z",
+  "updatedAt": "2026-12-19T05:48:24.402Z"
+}

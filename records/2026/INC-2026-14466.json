@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-14466",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-banco-de-la-nacion",
+    "hash": "a47a788e60f336efff8b6da651ea079bcf9155a97ffc2738d24c093e50c95572"
+  },
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "PE"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Banco de la Nación"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50146",
+      "name": "Banco de la Nación"
+    }
+  ],
+  "references": [
+    "https://rpp.pe/peru/actualidad/banco-de-la-nacion-suspende-pagalope-por-incidente-de-seguridad-noticia-1723146",
+    "https://caretas.pe/sociedad/banco-de-la-nacion-confirma-incidente-de-ciberseguridad-en-pagalo-pe-y-descarta-que-fondos-de-clientes-hayan-sido-afectados/",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0NxbUV5U2Rad0UySnZ2aHF2ekw4Y212TFE3OEJTQW9pZ1ZrZ08ybHM1b2NoNU1OTnB3bUQ2ZmdLWWtRU3NmanF2cFRmZ1Jqc3BiLU5EcVd3VnNhdzlRRm40SVREdzhBRE5fajUzQVlRWWhnRGhINHF2amZFRVBFbVlzSFJMOFhpal9PX1l3cmJ5UElMNUJsR3JJMVl2cGJweEI4RFp5dkItN2JhcEI4?oc=5",
+    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTFBkWHZ3TkVUNTBHLWVfYTBSYlNJYWhQZ0R4ei1UdEE5cG12NC1Ha3g4aGdWNUkyanQyRGloRDFUdkhSeGh6UW5WR0VSbEEwN1BsdExQY3Q3WFFaM29XdFlHZ2xST2tvVTVfNjdsWmQtd1cxV0NxT3JpWnlXZW1OTEd0RXlDeVIwM3pIUVRURlVfY2tVX3VZZmxNMVZKNU5nb1QxVUpydmlCeE44X05aN3NLTElMWUpJa3B3V2YxVlY3NVhUZUlWSHNCdDV1TW1kdnFncXZIR0o3ZEw0RXo4ZkFhRGhUZ3lFTW90WHJObVVpRUdWRXRSUNIBkwJBVV95cUxQQUhFNFBnNDk4U3ZJM1l5RC1OMTFNSzlPekxrLXRwYnQ3WFZGSWptWHBkQVJqOEZEeWpNOGJqSF9SbTNvbGxsUmpiU3hNcEdUdUwtNFBLSHZnRklQUjQ2Ty1GMzJ0bmJITXZuQTlKcDFkMnZ0RFVxblkyM21qT1VEd0VMaUVLLTdqZ0tlZzd2NVQxcTJWeVlCMXgxaG56ZUJCd3FVTEVQNnJjT1A3ZnFMR3BtcGlKNnpqOUhSeEd3U1lJUzItSjBUYUtRRjZpMTNfeVhzR1ZVdG0xNmtha3J6d0FDVDFyaF9uSVRzUllPWEotOVM2SWhhMjNJUUR5OGZ6UEdwTEhGNFBkNmZiUERFY2JIWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU0duOVhJRW4wQ0g3MVM5dXp4NUNIQTFlcWZoTFVsX2hIMEw2X1VvZWRGc094Tno1QXk0aTZhTEFVTm9jNUxJLWlJMUxPVS1qNlBINHMtS3FFZUZnTmF1ZU5rRmZWRV92cFgxMnZFWVlVRWU0WjI2X2pzUklaY3lhSDB0bFVkRTMwaFp5U2haOHZFVnp3N1lOSFB0Y0JaWVJXVGVUV0x4VWtxU0pWVlRuRl82bw?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxObmZPeDQzcXdURE5ONm84X245ZU44b29fV1FQdTRrNWwzaFZxR29QTTE5ZU5jSnh5bkZFLTRiaXRrcGl5NXc5VE01V1VpMzRmMmxmZzFKeV95UmFiWWVpQjhodzZ5TlRQNG9ZWHRYVlo2N242NG83bm4xTG1EenlicnJ6QlpFeS1ja3BiaU92OTBoLXJ4U1ZtcDB1cEJ4OVIta0ViWGlTWTMwbEJKUExVaGtDSHUzeVBuMzN2OV9B0gHSAUFVX3lxTE9ldWlVQnBaMTc2OV9RQnpObUdqZHZwQzZNOGJvTzVOMDNQSld0dTRLcVpDajh3T0ZwYS1vODF3ZmhvRE53ZXhhVktIMVI5YmNRTDJ5TzVVc2VfSnQ4U3B4ZFExYTgyeFBPTHRuc21fMVdCY081SzZsVGhkamFaYUIySDFRRi1pNEhORWo5YWgza2dBNkVwOUFqSUtaM2theHN5aTJMdWNnRXpsQmR4UDVJREFvQU5VTGd4NVlQV1pQVUQ4TXk0U0FZVlpUNW5TeUpwUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa1ZIbUpBVTRTQi1VOFh3clRhSTd6dkRBbUdpM0EyMmpQSmFPTFAzYlp2RGFaVS1oN2tXX2VDM2pENzNBUmZwd0VTWEVNOXNHdFN6WHdsTGlNYmpVMDlYbVdKU3BBT0NQaXJpWkRGYzlYSG9XcWhyTjQtdi1fdVVuaVdZa3JBckRITnBIak1BUWdZamxYenVaTnBNOXdjSnpWZ0NHcW80VDVMNFhHRTdteGt6NDljTTdRWk50cTFYazVDY1Z4OThIMXdLUHpVcjBjRHcwV2EwMDc?oc=5",
+    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWlJBNDIwVTdwUkdESlFyVXBTT3FJbF95aEJFVTBKVHdVbUdjeVp5Uk5MTkRyVVNlSjlfUnhaSjZ0aXpEQ0dRRmU1dUZwQVZueldWQWNyRjU2eERkQkdUdElkVEp0Y0VjemxhMzVJMXpOelNNSzlsSTlQSHVmZVYzUGR4b0pLVDdXSUpUdlAxTDVsVlpWcDlXSlRDYWNhTjJtU0U2d3dTdUNLRFZVaEhnSGRYYkh1TVE1dUV5a0xieWZPMDI5YzJleFFpbHRCQ0N5eTJMdm9obEFDeUM4ZTVWVkxHTnZDSzNHQlN2Ty1SZU80Y0RaaWhlMGVn?oc=5",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMXY5WFMxSjVNXzVpU2FQYlpMeU1PUkJrMVZVajNQVGktd0wybU9jSlFLdDdWc0hMT2NwTjNaY2R5QUNoN25TUmJCOWNzMzNadC1VbWxueHJDVmdJUHdwSlNiT0ZfcUVXTEhYTVFkWGV4dEljSzFhcWl3WENOU2lyMUlPLUVKcGtGa3JfNGEzaGhfRExGaW9mZi14OWFRTnp4dkxHMDY0VC1NVWtRaUtWYXRZU2NMQlc5enJQeHhPSmVPdHZmQXhGNTlSNXhqcENr0gHQAUFVX3lxTE92aXNXQkdUZERwakM5d1liQW9HSlFqakVUcWxtZFU2a2w5YzR4R0ZqckxSRFJMTGlmSTVDb3gzXzZyd3FZbDY4b0dpX1ZpcVRhVVktMHd4bENSXzlReWxJcUNNNVB5Z0t3bk43TTZXU1lMRHI1R1BJLWVGV3hIemNZckdyYTRfLWdrSnhfV20tZU4zemhYNUMtX2JjdzI4M1BVMGxockpKQnZEYkNkTW9Vam9tcFhDMzJwOXVaS3plbDNfSDZtQmNvLVZ4QUlMckk?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVFZYTFlNY0FTQWYtVDRPWHBFZVozRDJmaEIteU1fekwycGREVEpzb3Bya1kwblVINUtpOU5rT1RiN1ZyajVUNWNmVl8wWEJNS3J3bEoxai1sVnM1R1BJRUdBRXA4b09xcnhMOVE1VF9GRmdMdWJrdUVSdDZ1b0w3c2xGYmhZaF9xanMtRUJ2V2JuRnJsLWJwc19BRmpSVldZSG1oVTNoZmdIbHVQYUZVQ3JUcUp2RjdqWEJjUGg5cVRVaEhqeXZIU1NCWllxSGZaZnFZ0gHTAUFVX3lxTE1UVlhMWU1jQVNBZi1UNE9YcEVlWjNEMmZoQi15TV96TDJwZERUSnNvcHJrWTBuVUg1S2k5TmtPVGI3VnJqNVQ1Y2ZWXzBYQk1LcndsSjFqLWxWczVHUElFR0FFcDhvT3FyeEw5UTVUX0ZGZ0x1Ymt1RVJ0NnVvTDdzbEZiaFloX3Fqcy1FQnZXYm5GcmwtYnBzX0FGalJWV1lIbWhVM2hmZ0hsdVBhRlVDclRxSnZGN2pYQmNQaDlxVFVoSGp5dkhTU0JaWXFIZlpmcVk?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdFZ0bmVvTXBidEJ0bEs4U1JhRXpMdWlkR1paZkI2eWNITGNHSmVOd1IwMDJlREctNWppR2xoWjNzeGlvOUxGaVFkd191QXpqZFpKMUZsdXE0LTkwVHZ4Y1RMQWtOdG1TZmlUVmZZYjNWSnFRaFNJRlhIa2NOY0F0bG0yZnZuMTRhV3J4NFZqYkg2U0pRc1FFLVVwVWxXaWJkbTlDQWVibWRaTXdTejJucVR2M3Y5ZFZIQk1jaDdsT2tGR0tYRXNqbW5EYTNCcGJEVnU4?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Banco de la Nación suspends Págalo.pe after a cyber incident",
+      "summary": "Peru's state bank Banco de la Nación said in a statement dated 16 December 2026 that it had detected a cyber security incident on Págalo.pe, its online platform for paying fees owed to public bodies, on 8 December, activated its security protocols and suspended access to the platform as a precaution. It said its assessment showed no effect on customers' funds, that it had informed the competent authorities and that its other channels worked normally; fees could still be paid at branches and BN agents. The bank had earlier reported the platform as unavailable without giving a cause, and announced no date for its return."
+    },
+    "fr": {
+      "title": "Banco de la Nación suspend Págalo.pe après un incident cyber",
+      "summary": "La banque publique péruvienne Banco de la Nación a indiqué dans un communiqué daté du 16 décembre 2026 avoir détecté le 8 décembre un incident de cybersécurité sur Págalo.pe, sa plateforme en ligne de paiement des droits dus aux organismes publics, activé ses protocoles de sécurité et suspendu l'accès à la plateforme par précaution. Elle affirme que son évaluation ne montre aucune atteinte aux fonds des clients, qu'elle a informé les autorités compétentes et que ses autres canaux fonctionnent normalement ; les droits restent payables en agence et chez les agents BN. La banque avait auparavant signalé l'indisponibilité de la plateforme sans en donner la cause, et n'a annoncé aucune date de remise en service."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:23.408Z",
+  "createdAt": "2026-12-19T05:48:23.408Z",
+  "updatedAt": "2026-12-19T05:48:23.408Z"
+}

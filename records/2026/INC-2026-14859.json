@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14859",
+  "state": "published",
+  "source": {
+    "key": "rl:morpheus:pwxsolutions",
+    "hash": "58e6db599ca4515b560668cc472ea7154135048b7c3229eff0aa9bb5e8b1515b"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "morpheus"
+  ],
+  "victim": {
+    "name": "PWX Solutions"
+  },
+  "actorNames": [
+    "Morpheus"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50521",
+      "name": "PWX Solutions"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01384",
+      "name": "Morpheus",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "morpheus|PWX Solutions"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/morpheus"
+  ],
+  "texts": {
+    "en": {
+      "title": "PWX Solutions ransomware attack (Morpheus, 2026)",
+      "summary": "PWX Solutions was named on the Morpheus data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre PWX Solutions (Morpheus, 2026)",
+      "summary": "PWX Solutions a été désigné sur le site de fuite (extorsion) du groupe Morpheus le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:04.581Z",
+  "updatedAt": "2026-12-19T05:49:04.581Z"
+}

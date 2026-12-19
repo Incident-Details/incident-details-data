@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14651",
+  "state": "published",
+  "source": {
+    "key": "rl:genesis:coopercoopercpa",
+    "hash": "87c41db5dca4c085cf5512db18b4215b6953d046c7e3d71422dbe872bf482b0d"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "genesis"
+  ],
+  "victim": {
+    "name": "Cooper & Cooper CPA"
+  },
+  "actorNames": [
+    "GENESIS"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50321",
+      "name": "Cooper & Cooper CPA"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00255",
+      "name": "GENESIS",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "genesis|Cooper & Cooper CPA"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/genesis"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cooper & Cooper CPA ransomware attack (GENESIS, 2026)",
+      "summary": "Cooper & Cooper CPA was named on the GENESIS data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Cooper & Cooper CPA (GENESIS, 2026)",
+      "summary": "Cooper & Cooper CPA a été désigné sur le site de fuite (extorsion) du groupe GENESIS le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:46.919Z",
+  "updatedAt": "2026-12-19T05:48:46.919Z"
+}

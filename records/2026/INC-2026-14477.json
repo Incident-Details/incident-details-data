@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-14477",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-club-med",
+    "hash": "a7d1c88385b578a50df1dabc84d825c8153c3f3cfbd17f04c378cec61e70069e"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Club Med"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50156",
+      "name": "Club Med"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/cyberattaque-au-club-med-les-hackers-exploitent-deja-les-donnees-de-reservation-des-clients/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Club Med: customer booking data accessed, used in phishing",
+      "summary": "Resort operator Club Med told affected customers that an external malicious act led to unauthorised access to its customer database, including booking information, and that the access has been contained, Cyberattaque.org reported on 18 December 2026. Club Med says its investigation found no compromise of passwords or bank details and that it informed the CNIL and the relevant authorities. From 17 December customers reported phishing messages quoting their names, phone numbers, destinations and resorts, exact travel dates and booking references; the number of customers affected, the date and the origin of the intrusion have not been disclosed."
+    },
+    "fr": {
+      "title": "Club Med : données de réservation de clients consultées, exploitées par hameçonnage",
+      "summary": "Club Med a informé des clients qu'un acte de malveillance externe avait permis un accès non autorisé à sa base de données clients, y compris à des informations de réservation, et que cet accès était maîtrisé, a rapporté Cyberattaque.org le 18 décembre 2026. Le groupe affirme que ses investigations n'ont révélé aucune compromission des mots de passe ni des données bancaires et dit avoir informé la CNIL et les autorités compétentes. Depuis le 17 décembre, des clients signalent des messages d'hameçonnage citant leurs noms, numéros de téléphone, destinations et villages, dates exactes de séjour et références de réservation ; le nombre de clients touchés, la date et l'origine de l'intrusion n'ont pas été communiqués."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:24.560Z",
+  "createdAt": "2026-12-19T05:48:24.561Z",
+  "updatedAt": "2026-12-19T05:48:24.561Z"
+}

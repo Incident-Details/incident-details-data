@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14740",
+  "state": "published",
+  "source": {
+    "key": "rl:vortex:grifols",
+    "hash": "2dd77e9848775d1f057288b7ffbb26bec3f138e491c161e84286626246ad0a55"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vortex"
+  ],
+  "victim": {
+    "name": "Grifols"
+  },
+  "actorNames": [
+    "Vortex"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50408",
+      "name": "Grifols"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01467",
+      "name": "Vortex",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vortex|Grifols"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vortex"
+  ],
+  "texts": {
+    "en": {
+      "title": "Grifols ransomware attack (Vortex, 2026)",
+      "summary": "Grifols was named on the Vortex data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Grifols (Vortex, 2026)",
+      "summary": "Grifols a été désigné sur le site de fuite (extorsion) du groupe Vortex le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:54.457Z",
+  "updatedAt": "2026-12-19T05:48:54.457Z"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14547",
+  "state": "published",
+  "source": {
+    "key": "rl:gorgona:trgruz",
+    "hash": "a6ccdb4c239c7731bb4fa27bb367a28cee01e5a5f25bb946d25e4890334c3919"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "RU"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "gorgona"
+  ],
+  "victim": {
+    "name": "tr-gruz.ru"
+  },
+  "actorNames": [
+    "Gorgona"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50223",
+      "name": "tr-gruz.ru"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01624",
+      "name": "Gorgona",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "gorgona|tr-gruz.ru"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/gorgona"
+  ],
+  "texts": {
+    "en": {
+      "title": "tr-gruz.ru ransomware attack (Gorgona, 2026)",
+      "summary": "tr-gruz.ru was named on the Gorgona data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre tr-gruz.ru (Gorgona, 2026)",
+      "summary": "tr-gruz.ru a été désigné sur le site de fuite (extorsion) du groupe Gorgona le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:37.956Z",
+  "updatedAt": "2026-12-19T05:49:44.240Z"
+}

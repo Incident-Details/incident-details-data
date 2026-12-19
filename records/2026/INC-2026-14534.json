@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14534",
+  "state": "published",
+  "source": {
+    "key": "rl:osiris2026:visionresourcesofcentralpennsylvania",
+    "hash": "46b3909be64ae1d4b6d29ebec0d26098ad2c99f56dc00553fe22b1943589a696"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "osiris2026"
+  ],
+  "victim": {
+    "name": "Vision Resources of Central Pennsylvania"
+  },
+  "actorNames": [
+    "Osiris"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50212",
+      "name": "Vision Resources of Central Pennsylvania"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01389",
+      "name": "Osiris",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "osiris2026|Vision Resources of Central Pennsylvania"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/osiris2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Vision Resources of Central Pennsylvania ransomware attack (Osiris, 2026)",
+      "summary": "Vision Resources of Central Pennsylvania was named on the Osiris data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Vision Resources of Central Pennsylvania (Osiris, 2026)",
+      "summary": "Vision Resources of Central Pennsylvania a été désigné sur le site de fuite (extorsion) du groupe Osiris le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:36.861Z",
+  "updatedAt": "2026-12-19T05:48:36.861Z"
+}

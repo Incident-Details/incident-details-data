@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14493",
+  "state": "published",
+  "source": {
+    "key": "rl:akira:chamberlaincompanies",
+    "hash": "561db151cf009015d727f930b630ee7c81ed078b0fcb664a173e44b5c3c991ad"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "akira"
+  ],
+  "victim": {
+    "name": "Chamberlain Companies"
+  },
+  "actorNames": [
+    "Akira"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50174",
+      "name": "Chamberlain Companies"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00227",
+      "name": "Akira",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "akira|Chamberlain Companies"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/akira"
+  ],
+  "texts": {
+    "en": {
+      "title": "Chamberlain Companies ransomware attack (Akira, 2026)",
+      "summary": "Chamberlain Companies was named on the Akira data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Chamberlain Companies (Akira, 2026)",
+      "summary": "Chamberlain Companies a été désigné sur le site de fuite (extorsion) du groupe Akira le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:33.382Z",
+  "updatedAt": "2026-12-19T05:48:33.382Z"
+}

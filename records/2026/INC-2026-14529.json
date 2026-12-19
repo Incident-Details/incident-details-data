@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14529",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:pradagroup",
+    "hash": "198a2335e535e8fedbad8d2fe3a6828600ff0e81e91ec136313e434ebb2eecae"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "Prada Group"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50207",
+      "name": "Prada Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|Prada Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "Prada Group ransomware attack (Emperador, 2026)",
+      "summary": "Prada Group was named on the Emperador data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Prada Group (Emperador, 2026)",
+      "summary": "Prada Group a été désigné sur le site de fuite (extorsion) du groupe Emperador le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:36.427Z",
+  "updatedAt": "2026-12-19T05:48:36.427Z"
+}

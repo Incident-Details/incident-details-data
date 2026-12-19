@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14881",
+  "state": "published",
+  "source": {
+    "key": "rl:nightspire:tectoneglobalithalatihracatvepazarlamaas",
+    "hash": "965f0992e46ab24759a163fee2036e4f550f26964ca2b1fb8ee9d1d7be74db97"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "nightspire"
+  ],
+  "victim": {
+    "name": "Tectone Global İthalat İhracat ve Pazarlama A.Ş"
+  },
+  "actorNames": [
+    "NightSpire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50542",
+      "name": "Tectone Global İthalat İhracat ve Pazarlama A.Ş"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01331",
+      "name": "NightSpire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "nightspire|Tectone Global İthalat İhracat ve Pazarlama A.Ş."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/nightspire"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tectone Global İthalat İhracat ve Pazarlama A.Ş ransomware attack (NightSpire, 2026)",
+      "summary": "Tectone Global İthalat İhracat ve Pazarlama A.Ş was named on the NightSpire data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Tectone Global İthalat İhracat ve Pazarlama A.Ş (NightSpire, 2026)",
+      "summary": "Tectone Global İthalat İhracat ve Pazarlama A.Ş a été désigné sur le site de fuite (extorsion) du groupe NightSpire le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:06.417Z",
+  "updatedAt": "2026-12-19T05:49:06.417Z"
+}

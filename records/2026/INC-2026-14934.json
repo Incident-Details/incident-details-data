@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14934",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:mixeditandfiscaldocumentarchive",
+    "hash": "7d15e44406336a69fdab5485f122bc5b1ec405d69b371882e588f3306864984b"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Mixed IT and fiscal document archive"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50595",
+      "name": "Mixed IT and fiscal document archive"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Mixed IT and fiscal document archive"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mixed IT and fiscal document archive ransomware attack (Bavacai, 2026)",
+      "summary": "Mixed IT and fiscal document archive was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mixed IT and fiscal document archive (Bavacai, 2026)",
+      "summary": "Mixed IT and fiscal document archive a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:10.915Z",
+  "updatedAt": "2026-12-19T05:49:10.915Z"
+}

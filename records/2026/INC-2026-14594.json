@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14594",
+  "state": "published",
+  "source": {
+    "key": "rl:play:westernwater",
+    "hash": "26f4f26747e0aec3dfd85f171f112ac8e5a1a35a6121cf0d566f201510c162ce"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "Western Water"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50269",
+      "name": "Western Water"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|Western Water"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "Western Water ransomware attack (Play, 2026)",
+      "summary": "Western Water was named on the Play data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Western Water (Play, 2026)",
+      "summary": "Western Water a été désigné sur le site de fuite (extorsion) du groupe Play le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:41.994Z",
+  "updatedAt": "2026-12-19T05:48:41.994Z"
+}

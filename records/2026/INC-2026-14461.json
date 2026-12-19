@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-14461",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-metlife",
+    "hash": "ee4b2bf9739a46a676cb7fb010146af688bf78f309a9af8c47d19ea1f01fad6f"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "MetLife"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-04981",
+      "name": "MetLife"
+    }
+  ],
+  "references": [
+    "https://www.sec.gov/Archives/edgar/data/0001099219/000109921926000069/met-20261118.htm",
+    "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWlJOUUhuWUV1M0FtUVoxSTRkVEdKNzBnV0NfbFFDUjhWWkk1Q1k4M2FMY2Q4UHE4ZWRvMWQycWdxd0ktZXQ4WlFOaTAxbXFCNkR6Z084Z19PVjMzb3JkaVBBZDZuT2o0VjFjUTZwSWtON0tmRVhPcVJUOExIMUVVZ0lNLXBRYmFiR3RzS1pqVjNUUGo2YWZYQTE1a0RRVmZTSWxhdHVGM0lKYThKNHJweURaVlp1djktVkVheVRSaUVPdHM?oc=5",
+    "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+  ],
+  "texts": {
+    "en": {
+      "title": "MetLife: data exposed in its US group benefits portals",
+      "summary": "MetLife said in an SEC Form 8-K (Item 8.01) signed on 15 December 2026 that it identified a security event affecting its U.S. Group Benefits portals on 18 November 2026 and has determined that certain data in those portals was exposed. Some systems were taken offline for less than a day; the company said the portals are operational, that its ability to provide benefits was not impaired, that it notified law enforcement and engaged forensic experts, and that it does not expect a material impact. It has not said what data was involved or how many people are affected."
+    },
+    "fr": {
+      "title": "MetLife : données exposées dans ses portails d’avantages collectifs américains",
+      "summary": "MetLife a indiqué dans un formulaire 8-K (point 8.01) déposé auprès de la SEC et signé le 15 décembre 2026 avoir identifié le 18 novembre 2026 un événement de sécurité touchant ses portails U.S. Group Benefits, et avoir établi que certaines données de ces portails avaient été exposées. Certains systèmes ont été coupés moins d'une journée ; l'entreprise affirme que les portails fonctionnent, que sa capacité à verser les prestations n'a pas été affectée, qu'elle a prévenu les forces de l'ordre et fait appel à des experts en investigation, et qu'elle n'attend pas d'impact significatif. Elle n'a pas précisé les données concernées ni le nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:22.938Z",
+  "createdAt": "2026-12-19T05:48:22.939Z",
+  "updatedAt": "2026-12-19T05:48:22.939Z"
+}

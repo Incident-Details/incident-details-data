@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14597",
+  "state": "published",
+  "source": {
+    "key": "rl:spirals:birddogmedia",
+    "hash": "368e1956b16d4f1bab0f1192a6f1d1c2d358263c1412573a54f6c1c4380db4ac"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "information"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "spirals"
+  ],
+  "victim": {
+    "name": "BirdDog Media"
+  },
+  "actorNames": [
+    "Spirals"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50272",
+      "name": "BirdDog Media"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01451",
+      "name": "Spirals",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "spirals|BirdDog Media"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/spirals"
+  ],
+  "texts": {
+    "en": {
+      "title": "BirdDog Media ransomware attack (Spirals, 2026)",
+      "summary": "BirdDog Media was named on the Spirals data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre BirdDog Media (Spirals, 2026)",
+      "summary": "BirdDog Media a été désigné sur le site de fuite (extorsion) du groupe Spirals le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:42.251Z",
+  "updatedAt": "2026-12-19T05:48:42.251Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14618",
+  "state": "published",
+  "source": {
+    "key": "rl:aurora:inspiria",
+    "hash": "75b93aaa2a011a8978ac0919efa224b02bfbb2e9b314231aaa5139e0e18a08d6"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "aurora"
+  ],
+  "victim": {
+    "name": "Inspiria, Inc"
+  },
+  "actorNames": [
+    "Aurora"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50291",
+      "name": "Inspiria, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00254",
+      "name": "Aurora",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "aurora|Inspiria, Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/aurora"
+  ],
+  "texts": {
+    "en": {
+      "title": "Inspiria, Inc ransomware attack (Aurora, 2026)",
+      "summary": "Inspiria, Inc was named on the Aurora data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Inspiria, Inc (Aurora, 2026)",
+      "summary": "Inspiria, Inc a été désigné sur le site de fuite (extorsion) du groupe Aurora le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:44.079Z",
+  "updatedAt": "2026-12-19T05:48:44.079Z"
+}

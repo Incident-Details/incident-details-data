@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14690",
+  "state": "published",
+  "source": {
+    "key": "rl:memory-hole:gsdds",
+    "hash": "67dc90f3738b939928a9ba788a66707d506a0f148050cb36fe14b5ade2016396"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "memoryhole"
+  ],
+  "victim": {
+    "name": "gsdds.com"
+  },
+  "actorNames": [
+    "Memory Hole"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50359",
+      "name": "gsdds.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01627",
+      "name": "Memory Hole",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "memory hole|gsdds.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/memory%20hole"
+  ],
+  "texts": {
+    "en": {
+      "title": "gsdds.com ransomware attack (Memory Hole, 2026)",
+      "summary": "gsdds.com was named on the Memory Hole data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre gsdds.com (Memory Hole, 2026)",
+      "summary": "gsdds.com a été désigné sur le site de fuite (extorsion) du groupe Memory Hole le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:50.214Z",
+  "updatedAt": "2026-12-19T05:48:50.214Z"
+}

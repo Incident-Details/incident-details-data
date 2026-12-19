@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-14468",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-united-states-department-of-justice",
+    "hash": "25ca244e41f47a8f3cc124b2004a43117004febdd2ce3220851238d9588e73a0"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "United States Department of Justice"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03685",
+      "name": "United States Department of Justice"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-iis",
+      "name": "Microsoft IIS"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-net-framework",
+      "name": "Microsoft .NET Framework",
+      "enriched": true
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-142748"
+    }
+  ],
+  "references": [
+    "https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/",
+    "https://dysruptionhub.com/justice-department-emergency-alerts-server-cyber-incident/?utm_source=rss",
+    "https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "US Justice Department alert system breached via NemesIIS flaw",
+      "summary": "The US Justice Department confirmed on 16 December 2026, after Forbes reported it, that an attack had affected a legacy system it was decommissioning and that it had taken the system offline, with no significant service disruption to report; the system was an older server, hosted in AWS GovCloud, used to send emergency alerts to staff. Gambit Security, which found the intruders' exposed logs, said they broke in on 10 December through the NemesIIS remote-code-execution flaw in Microsoft IIS (CVE-2026-142748, per Security Affairs), using an AI-driven toolkit, and took the platform's databases, including a user list with hashed passwords and, it believes, phone numbers and text messages. The department has not confirmed any data theft or named an attacker."
+    },
+    "fr": {
+      "title": "Ministère américain de la Justice : système d'alerte piraté via la faille NemesIIS",
+      "summary": "Le ministère américain de la Justice a confirmé le 16 décembre 2026, après un article de Forbes, qu'une attaque avait touché un ancien système en cours de retrait et qu'il l'avait mis hors ligne, sans perturbation notable du service ; il s'agissait d'un serveur hébergé dans AWS GovCloud servant à envoyer des alertes d'urgence au personnel. Gambit Security, qui a découvert les journaux laissés exposés par les intrus, affirme qu'ils sont entrés le 10 décembre par la faille d'exécution de code à distance NemesIIS de Microsoft IIS (CVE-2026-142748, selon Security Affairs), à l'aide d'outils pilotés par l'IA, et ont emporté les bases de données de la plateforme, dont une liste d'utilisateurs avec mots de passe hachés et, selon elle, des numéros de téléphone et des messages texte. Le ministère n'a confirmé aucun vol de données ni désigné d'attaquant."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:23.568Z",
+  "createdAt": "2026-12-19T05:48:23.568Z",
+  "updatedAt": "2026-12-19T05:48:23.568Z"
+}

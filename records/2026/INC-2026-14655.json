@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14655",
+  "state": "published",
+  "source": {
+    "key": "rl:genesis:twowaycommunications",
+    "hash": "071e9a889bc7e31e755c4a4097ff2c7062d3a317e9f0d7f1490e6aa4278a9da0"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "genesis"
+  ],
+  "victim": {
+    "name": "Twoway Communications"
+  },
+  "actorNames": [
+    "GENESIS"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50325",
+      "name": "Twoway Communications"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00255",
+      "name": "GENESIS",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "genesis|Twoway Communications"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/genesis"
+  ],
+  "texts": {
+    "en": {
+      "title": "Twoway Communications ransomware attack (GENESIS, 2026)",
+      "summary": "Twoway Communications was named on the GENESIS data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Twoway Communications (GENESIS, 2026)",
+      "summary": "Twoway Communications a été désigné sur le site de fuite (extorsion) du groupe GENESIS le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:47.249Z",
+  "updatedAt": "2026-12-19T05:48:47.249Z"
+}

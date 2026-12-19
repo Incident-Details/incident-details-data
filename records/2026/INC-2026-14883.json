@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14883",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:hommasterequipamentosdesegurancaltda",
+    "hash": "bec8ef65ca95673c8b9c4c36887cc62046be105932851d6e5be676c6a3299fe7"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Hom Master Equipamentos De Seguranca Ltda"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50544",
+      "name": "Hom Master Equipamentos De Seguranca Ltda"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Hom Master Equipamentos De Seguranca Ltda"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hom Master Equipamentos De Seguranca Ltda ransomware attack (Bavacai, 2026)",
+      "summary": "Hom Master Equipamentos De Seguranca Ltda was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Hom Master Equipamentos De Seguranca Ltda (Bavacai, 2026)",
+      "summary": "Hom Master Equipamentos De Seguranca Ltda a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:06.582Z",
+  "updatedAt": "2026-12-19T05:49:06.582Z"
+}

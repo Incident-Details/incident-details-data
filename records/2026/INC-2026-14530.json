@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14530",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:loropiana",
+    "hash": "31dc1f92315937d22fb4e457af40cb2dc87861072514aa3bdd95f4653536e886"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "Loro Piana"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50208",
+      "name": "Loro Piana"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|Loro Piana"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "Loro Piana ransomware attack (Emperador, 2026)",
+      "summary": "Loro Piana was named on the Emperador data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Loro Piana (Emperador, 2026)",
+      "summary": "Loro Piana a été désigné sur le site de fuite (extorsion) du groupe Emperador le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:36.514Z",
+  "updatedAt": "2026-12-19T05:48:36.514Z"
+}

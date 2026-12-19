@@ -1,0 +1,73 @@
+{
+  "id": "INC-2026-14472",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-orlen",
+    "hash": "9bfe24a6bc526eb84cb3891da51e87ab203cf46368ee34ddf2feacddcc0c37b1"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion"
+  },
+  "sectors": [
+    "manufacturing",
+    "retail"
+  ],
+  "countries": [
+    "PL",
+    "LT",
+    "SK",
+    "CZ"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Orlen"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50150",
+      "name": "Orlen"
+    }
+  ],
+  "references": [
+    "https://sekurak.pl/powazny-cyberatak-na-orlen-wystepuja-problemy-z-dostepem-do-niektorych-systemow/",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/orlen-potwierdza-atak-hakerski",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-orlen",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/orlen-padl-ofiara-ataku-ransomware-gawkowski-potwierdza",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/orlen-przywraca-funkcjonalnosc-systemow-po-cyberataku",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/orlen-stanal-na-nogi-o-cyberataku",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/sluzby-sa-w-orlenie-i-tauronie-wiceminister-cyfryzacji-nie-siejmy-paniki",
+    "https://cyberdefence24.pl/polityka-i-prawo/cyberataki-na-orlen-i-tauron-donald-tusk-zapowiada-zmiany-w-prawie",
+    "https://www.heise.de/news/Cyberangriff-auf-Mineraloelkonzern-Orlen-stoert-Kartenzahlungen-11566595.html",
+    "https://www.lrt.lt/naujienos/verslas/4/3148446/po-kibernetines-atakos-kuria-itariama-rusija-pagrindines-orlen-sistemos-vel-veikia",
+    "https://www.delfi.lv/46713439/arzemes/120146984/polijas-energetikas-uznemums-orlen-cietis-plasa-kiberuzbrukuma",
+    "https://www.seznamzpravy.cz/clanek/zahranicni-hackeri-kteri-napadli-orlen-a-tauron-pozadovali-vykupne-pisi-polska-media-323366",
+    "https://zive.aktuality.sk/clanok/H72FcZP/podrobnosti-o-kyberutoku-na-spolocnost-orlen-taky-bol-ciel-skodliveho-virusu/",
+    "https://dennikn.sk/5920695/na-cerpackach-orlen-na-slovensku-nenatankovali-soferi-ani-v-piatok-na-obed-okolnosti-kyberutoku-su-stale-nejasne/",
+    "https://www.digi24.ro/stiri/externe/ue/atac-cibernetic-major-asupra-unui-gigant-petrolier-european-operatiuni-perturbate-in-trei-tari-suspiciuni-privind-rusia-4085625",
+    "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+    "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+    "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Orlen: ransomware attack disrupts fuel stations in four countries",
+      "summary": "Orlen, Poland's state-controlled oil and energy group, said a serious cyberattack hit its infrastructure on the morning of 17 December 2026; Digital Affairs Minister Krzysztof Gawkowski said ransomware was used. Card payments failed at some stations, fuel dispatch from depots was limited, gas trading on the Polish energy exchange was suspended and aircraft refuelling at Warsaw Chopin airport was delayed, while stations in Lithuania, Slovakia and the Czech Republic were also hit; the company said its refineries and power plants kept running. On 18 December Orlen said all affected fuel depots were working again and stations accepted cards; it said the attack probably came from the east, but the government has named no perpetrator."
+    },
+    "fr": {
+      "title": "Orlen : un rançongiciel perturbe ses stations dans quatre pays",
+      "summary": "Orlen, le groupe pétrolier et énergétique polonais contrôlé par l'État, a annoncé qu'une cyberattaque grave avait frappé son infrastructure le matin du 17 décembre 2026 ; le ministre du Numérique, Krzysztof Gawkowski, a indiqué qu'un rançongiciel avait été utilisé. Le paiement par carte a échoué dans certaines stations, les sorties de carburant des dépôts ont été limitées, les échanges de gaz sur la bourse polonaise de l'énergie ont été suspendus et l'avitaillement des avions à l'aéroport Chopin de Varsovie a été retardé ; des stations en Lituanie, en Slovaquie et en Tchéquie ont aussi été touchées, tandis que raffineries et centrales ont continué de fonctionner selon l'entreprise. Le 18 décembre, Orlen a annoncé que tous les dépôts touchés fonctionnaient de nouveau et que les stations acceptaient les cartes ; l'attaque viendrait probablement de l'est selon elle, mais le gouvernement n'a désigné aucun auteur."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:24.019Z",
+  "createdAt": "2026-12-19T05:48:24.019Z",
+  "updatedAt": "2026-12-19T05:48:24.019Z"
+}

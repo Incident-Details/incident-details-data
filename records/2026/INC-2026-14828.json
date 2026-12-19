@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14828",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:escalaagrologisticaltda",
+    "hash": "f2d26de92320ba16ab8e99b37ccfeae322ce98f0a85f525d8899329f70e6f3cb"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Escala Agro Logistica Ltda"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50490",
+      "name": "Escala Agro Logistica Ltda"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Escala Agro Logistica Ltda"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Escala Agro Logistica Ltda ransomware attack (Bavacai, 2026)",
+      "summary": "Escala Agro Logistica Ltda was named on the Bavacai data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Escala Agro Logistica Ltda (Bavacai, 2026)",
+      "summary": "Escala Agro Logistica Ltda a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:01.946Z",
+  "updatedAt": "2026-12-19T05:49:01.946Z"
+}

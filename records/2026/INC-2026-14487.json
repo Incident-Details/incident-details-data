@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14487",
+  "state": "published",
+  "source": {
+    "key": "rl:nightspire:cgnkoreaholdings",
+    "hash": "207dee4d36545c6f4ec73de82eda09f7a0e1ce20dfc87eb8f8e8a05f60ee51cc"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "nightspire"
+  ],
+  "victim": {
+    "name": "CGN Korea Holdings Co., Ltd"
+  },
+  "actorNames": [
+    "NightSpire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50168",
+      "name": "CGN Korea Holdings Co., Ltd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01331",
+      "name": "NightSpire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "nightspire|CGN Korea Holdings Co., Ltd."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/nightspire"
+  ],
+  "texts": {
+    "en": {
+      "title": "CGN Korea Holdings Co., Ltd ransomware attack (NightSpire, 2026)",
+      "summary": "CGN Korea Holdings Co., Ltd was named on the NightSpire data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre CGN Korea Holdings Co., Ltd (NightSpire, 2026)",
+      "summary": "CGN Korea Holdings Co., Ltd a été désigné sur le site de fuite (extorsion) du groupe NightSpire le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:32.854Z",
+  "updatedAt": "2026-12-19T05:48:32.854Z"
+}

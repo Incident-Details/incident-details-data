@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14711",
+  "state": "published",
+  "source": {
+    "key": "rl:whitearmor:ardian",
+    "hash": "bc1c971915252608e259a0d9288eb7b905698261b862f783efb385a02a90bcc5"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "whitearmor"
+  ],
+  "victim": {
+    "name": "Ardian"
+  },
+  "actorNames": [
+    "WhiteArmor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50379",
+      "name": "Ardian"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00280",
+      "name": "WhiteArmor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "whitearmor|Ardian"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/whitearmor"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ardian ransomware attack (WhiteArmor, 2026)",
+      "summary": "Ardian was named on the WhiteArmor data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Ardian (WhiteArmor, 2026)",
+      "summary": "Ardian a été désigné sur le site de fuite (extorsion) du groupe WhiteArmor le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:51.967Z",
+  "updatedAt": "2026-12-19T05:48:51.967Z"
+}

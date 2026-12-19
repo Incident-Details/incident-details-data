@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14683",
+  "state": "published",
+  "source": {
+    "key": "rl:memory-hole:bom",
+    "hash": "b8ca729c01647159ab232b7b976fccb8a5d89c10a2df58301d9eb0be8a818b60"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "memoryhole"
+  ],
+  "victim": {
+    "name": "bom.gov.au"
+  },
+  "actorNames": [
+    "Memory Hole"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50352",
+      "name": "bom.gov.au"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01627",
+      "name": "Memory Hole",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "memory hole|bom.gov.au"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/memory%20hole"
+  ],
+  "texts": {
+    "en": {
+      "title": "bom.gov.au ransomware attack (Memory Hole, 2026)",
+      "summary": "bom.gov.au was named on the Memory Hole data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre bom.gov.au (Memory Hole, 2026)",
+      "summary": "bom.gov.au a été désigné sur le site de fuite (extorsion) du groupe Memory Hole le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:49.612Z",
+  "updatedAt": "2026-12-19T05:49:44.256Z"
+}

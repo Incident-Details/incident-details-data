@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14752",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:harleydavidsonmotor",
+    "hash": "ccc659214c0d91f89647f3d35f234f5a2ef373a368a5d82b079aab7468886da8"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Harley Davidson Motor Company"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50418",
+      "name": "Harley Davidson Motor Company"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Harley Davidson Motor Company"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Harley Davidson Motor Company ransomware attack (n0n, 2026)",
+      "summary": "Harley Davidson Motor Company was named on the n0n data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Harley Davidson Motor Company (n0n, 2026)",
+      "summary": "Harley Davidson Motor Company a été désigné sur le site de fuite (extorsion) du groupe n0n le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:55.445Z",
+  "updatedAt": "2026-12-19T05:48:55.445Z"
+}

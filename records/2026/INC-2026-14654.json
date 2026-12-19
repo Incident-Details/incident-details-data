@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14654",
+  "state": "published",
+  "source": {
+    "key": "rl:genesis:staffordsmith",
+    "hash": "b15c1258d9a98fccfcbc9be14eb55df21f49b736b4c54c26061be7bfe601671a"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "genesis"
+  ],
+  "victim": {
+    "name": "Stafford-Smith, Inc"
+  },
+  "actorNames": [
+    "GENESIS"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50324",
+      "name": "Stafford-Smith, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00255",
+      "name": "GENESIS",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "genesis|Stafford-Smith, Inc"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/genesis"
+  ],
+  "texts": {
+    "en": {
+      "title": "Stafford-Smith, Inc ransomware attack (GENESIS, 2026)",
+      "summary": "Stafford-Smith, Inc was named on the GENESIS data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Stafford-Smith, Inc (GENESIS, 2026)",
+      "summary": "Stafford-Smith, Inc a été désigné sur le site de fuite (extorsion) du groupe GENESIS le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:47.169Z",
+  "updatedAt": "2026-12-19T05:48:47.169Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14603",
+  "state": "published",
+  "source": {
+    "key": "rl:vortex:biomarin",
+    "hash": "7096659924199d215fe154124b38d7e345ccfb578f42d1f47c68ac5803c7d347"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vortex"
+  ],
+  "victim": {
+    "name": "BioMarin"
+  },
+  "actorNames": [
+    "Vortex"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50277",
+      "name": "BioMarin"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01467",
+      "name": "Vortex",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vortex|BioMarin"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vortex"
+  ],
+  "texts": {
+    "en": {
+      "title": "BioMarin ransomware attack (Vortex, 2026)",
+      "summary": "BioMarin was named on the Vortex data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre BioMarin (Vortex, 2026)",
+      "summary": "BioMarin a été désigné sur le site de fuite (extorsion) du groupe Vortex le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:42.780Z",
+  "updatedAt": "2026-12-19T05:48:42.780Z"
+}

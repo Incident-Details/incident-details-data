@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14680",
+  "state": "published",
+  "source": {
+    "key": "rl:memory-hole:loadxpert",
+    "hash": "d7b6c82069ca95221cc72c71aab6162838b10be551aaf3367da1edec1b4068d4"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "memoryhole"
+  ],
+  "victim": {
+    "name": "loadxpert"
+  },
+  "actorNames": [
+    "Memory Hole"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50349",
+      "name": "loadxpert"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01627",
+      "name": "Memory Hole",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "memory hole|loadxpert"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/memory%20hole"
+  ],
+  "texts": {
+    "en": {
+      "title": "loadxpert ransomware attack (Memory Hole, 2026)",
+      "summary": "loadxpert was named on the Memory Hole data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre loadxpert (Memory Hole, 2026)",
+      "summary": "loadxpert a été désigné sur le site de fuite (extorsion) du groupe Memory Hole le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:49.360Z",
+  "updatedAt": "2026-12-19T05:48:49.360Z"
+}

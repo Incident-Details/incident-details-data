@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-14467",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-ministerio-publico-do-parana",
+    "hash": "bc2663bf2f072d143ba408d90934c199ab4a0aba358e38471b8147a28093c0db"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-08-03",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "figures": {
+    "recordsAffected": 530
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Ministério Público do Estado do Paraná"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50147",
+      "name": "Ministério Público do Estado do Paraná"
+    }
+  ],
+  "references": [
+    "https://convergenciadigital.com.br/seguranca/banco-central-relata-vazamento-de-dados-de-chaves-pix-no-ministerio-publico-do-parana/",
+    "https://bpmoney.com.br/politica/banco-central/dados-530-chaves-pix-expostos-parana-agosto/",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYUZEM0V0SU9iY2RPaS0xaWlmZnpvM0pJX1ZqZ2JmaWtZazZ0azhaMS1tWmdkaHA0a1FFUWVRZ1VPbEFFdG95ZmRDaWg4aEl6M1l4R2ZTU0pIellfRVMwOUVoaTgyUU5lVFlSelBqNkc2eUI1N1o2aFY2Vi1XQUsxWTZoMWhCb3Etend1S1dRa1F2ODYzTkI2T1RiaVM3Tlp0UEFKaFhUQjBKb0NwSXc?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd25vNl9ROC1JVDg0Y3pMVmhXSEhBM3RidDc0emlDc2dMeGlpNU5CQXlfcTB4ems4bDNFZlNzeHFVaEVoQnlwaEticjBPZ2UyUkk4Wm5UVXVhRjF4TTdBdF9uRENua1VKWEdYdXpqeG05d2NOTkpWcl9NVzk2SmVlaFFkYnlTTW5BVWtFTG1tYkV2cVFnelk1ODJn?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUlgtOGluOXdWdU1ueFhIWFJBYkVmckd2bk03T1ZaUlN1S09QbzZINnNjV0ZLRnJwYl9pbks1cGtYaFpNVFhCRzlZaHRScVFCeDhsN0kxbDZOV0xmQVNwdGJhMTZvZjZneVpVYWlCSG4wWUtSS1FMX0VsZzV1UlplVDlXbnBOdFV1cjV5MGRqcG8yMWJrekktQ3liOVQzUDdMUFdMMmtKV2RvUm5UUjU2OENONjJVS0JfSnNyOEExbUg5X21fbnlxdHQ5bw?oc=5",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbWFfNE5Va3FVRHdOY2hCRWx3dnpDM29rTzNJMWZPTUdNemZuUmtfTTA2SFpqQmdrbEY1OW5fVnMxenZHa2NzVldGYUhuNHlOYTAydWRWT1hzM3JOd1JYVVl0NGdpSVhsTlg4OWtfU3NsanZncjNERXNmRE9zUGdUa1FuRUY0bkhGZzg4dnZlay1zTVdOVVZhOFNRZlh0cDlCdGN2cWt1cjFiU2VSajE4VTUxNWFzMHh1b0VqZDMzb05vUk12aGgzZ3lWLWo2WHlGUVhvQUJKbWFnOUZkNS1j0gHuAUFVX3lxTE5ZT1dHaXhCdjVHbElfVnVueXg4bWJSa1pHTXV5Q2NvNm4xYThhZmRHbmI5TkFGRzUzWWhiZmpwbDlKTkV1TGw2Z1cxeEJ0cHlwNDZGaGFvaVhodjRKV0VDR3ROcWV5RTl5bDl3cGpjYzh3TDNNd0VwU0ZyV3VfRjlUS3dHc2lEOElRLVJUSVJSTlU5eU03d3I0NDBaZW1HRFotS21JQkRiUnhOejdWcWtka3cyeTIzTzdTcV8tUVpVbG1qWHpabnpWeFB0eVNvUnhtU1prX3NDOHdHZUlPelVFQllUVmpMQ3F3LTFYbUE?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV3pyLVFMMGttN3BvcXRtSTJ2SnRVMVRKM2JfRmVqbVE2bG12OXUxZXBrb2Zha1Uzbm5ua0lSRVd3Wm12RGlLYzc5SmR6RUhYRnFDb2poOXZrcjYxemtkR2ZfbGdmN0I4eC1YeHhBTG9WU0lPQWRULWNGTTlrTXJiT3dBMlB1WnF2YWpJTVJrQVVrSXQ1UE9RSWYySnBGNy00QnYxczV1b3pvWm1TbDVkZlRJbzRQVmpXUDdUSW1JYnhOb3lucXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWM4NkVGUmkwcnUxbmZpaldlQnV5QzVqcjNidHFsNWllcmNZTzVSQW9FNm0wTkFtT1VvVTdpVk5vcjJtbXgwVFNXMDEtbklveDItcWFxWndhZmRVRjI2VDV6b3JUdnpmZ0ZMQTFTVHJfQ3ZURTNEd0xBdU0xazhuNzlxSlpRbkM1bU1oTXJmNWNhcWo0eDdsUGZJN0pTQ0RhU09OVkZQT3dHYng4MkZDS0lKaFU5cUNvWlFvSFk2a2w4Zw?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Paraná prosecutors’ office: Pix key data reached through its system",
+      "summary": "Brazil's central bank said on 16 December 2026 that registration data linked to 530 Pix keys was exposed through improper access to a system operated by the Paraná state prosecutors' office (MPPR) between 3 and 28 August 2026, BP Money reported. The data includes names, CPF or CNPJ numbers, the keys themselves (phone numbers and emails) and linked account details such as bank, branch and account number; the central bank said passwords, balances and information under bank secrecy were not involved and that it had seen no public release. The MPPR found the problem in a routine check on 28 August, cut the access that day, blocked the accounts used and tightened access to the system."
+    },
+    "fr": {
+      "title": "Ministère public du Paraná : données de clés Pix atteintes via son système",
+      "summary": "La banque centrale du Brésil a indiqué le 16 décembre 2026 que des données d'identification liées à 530 clés Pix avaient été exposées à la suite d'accès indus à un système exploité par le ministère public de l'État du Paraná (MPPR) entre le 3 et le 28 août 2026, a rapporté BP Money. Les données comprennent noms, numéros CPF ou CNPJ, les clés elles-mêmes (téléphones et courriels) et des informations sur les comptes liés, comme la banque, l'agence et le numéro de compte ; la banque centrale précise que mots de passe, soldes et informations couvertes par le secret bancaire ne sont pas concernés et qu'elle n'a constaté aucune diffusion publique. Le MPPR a repéré le problème lors d'une vérification de routine le 28 août, a coupé l'accès le jour même, bloqué les comptes utilisés et restreint l'accès au système."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:23.488Z",
+  "createdAt": "2026-12-19T05:48:23.489Z",
+  "updatedAt": "2026-12-19T05:48:23.489Z"
+}

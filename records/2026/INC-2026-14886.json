@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14886",
+  "state": "published",
+  "source": {
+    "key": "rl:nightspire:emg3",
+    "hash": "138134b97711c7e064c3b1f57b03d6bf8f47ef358fff441a176b5c5806b649de"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "nightspire"
+  ],
+  "victim": {
+    "name": "EMG3 LLC"
+  },
+  "actorNames": [
+    "NightSpire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50547",
+      "name": "EMG3 LLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01331",
+      "name": "NightSpire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "nightspire|EMG3 LLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/nightspire"
+  ],
+  "texts": {
+    "en": {
+      "title": "EMG3 LLC ransomware attack (NightSpire, 2026)",
+      "summary": "EMG3 LLC was named on the NightSpire data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre EMG3 LLC (NightSpire, 2026)",
+      "summary": "EMG3 LLC a été désigné sur le site de fuite (extorsion) du groupe NightSpire le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:06.834Z",
+  "updatedAt": "2026-12-19T05:49:06.834Z"
+}

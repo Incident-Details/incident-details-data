@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14488",
+  "state": "published",
+  "source": {
+    "key": "rl:azur-group:reliascom",
+    "hash": "550e2fbdd6adfd8e786d54dce548c14d868969192c8de113e9bf944ef6134c39"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "azurgroup"
+  ],
+  "victim": {
+    "name": "Relias.com /"
+  },
+  "actorNames": [
+    "Azur Group"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50169",
+      "name": "Relias.com /"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01613",
+      "name": "Azur Group",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "azur group|Relias.com / Nurse.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/azur%20group"
+  ],
+  "texts": {
+    "en": {
+      "title": "Relias.com / ransomware attack (Azur Group, 2026)",
+      "summary": "Relias.com / was named on the Azur Group data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Relias.com / (Azur Group, 2026)",
+      "summary": "Relias.com / a été désigné sur le site de fuite (extorsion) du groupe Azur Group le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:32.942Z",
+  "updatedAt": "2026-12-19T05:48:32.942Z"
+}

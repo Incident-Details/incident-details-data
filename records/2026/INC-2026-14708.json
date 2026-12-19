@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14708",
+  "state": "published",
+  "source": {
+    "key": "rl:anubis:irccsospedalesanraffaele",
+    "hash": "9a521b3feb076849ecc74dee42f0434aa738007ef5472f2bb9e08a316a085a3d"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "anubis"
+  ],
+  "victim": {
+    "name": "IRCCS Ospedale San Raffaele"
+  },
+  "actorNames": [
+    "Anubis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50376",
+      "name": "IRCCS Ospedale San Raffaele"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00228",
+      "name": "Anubis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "anubis|IRCCS Ospedale San Raffaele"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/anubis"
+  ],
+  "texts": {
+    "en": {
+      "title": "IRCCS Ospedale San Raffaele ransomware attack (Anubis, 2026)",
+      "summary": "IRCCS Ospedale San Raffaele was named on the Anubis data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre IRCCS Ospedale San Raffaele (Anubis, 2026)",
+      "summary": "IRCCS Ospedale San Raffaele a été désigné sur le site de fuite (extorsion) du groupe Anubis le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:51.718Z",
+  "updatedAt": "2026-12-19T05:48:51.718Z"
+}

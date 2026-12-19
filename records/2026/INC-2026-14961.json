@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14961",
+  "state": "published",
+  "source": {
+    "key": "rl:climax:hoodooskiarea",
+    "hash": "6e8ed9bc4e39c3a92541287edf216238890a3926a732d335dfcd78e3e6cd607d"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "climax"
+  ],
+  "victim": {
+    "name": "Hoodoo Ski Area"
+  },
+  "actorNames": [
+    "Climax"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50622",
+      "name": "Hoodoo Ski Area"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01466",
+      "name": "Climax",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "climax|Hoodoo Ski Area"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/climax"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hoodoo Ski Area ransomware attack (Climax, 2026)",
+      "summary": "Hoodoo Ski Area was named on the Climax data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Hoodoo Ski Area (Climax, 2026)",
+      "summary": "Hoodoo Ski Area a été désigné sur le site de fuite (extorsion) du groupe Climax le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:13.191Z",
+  "updatedAt": "2026-12-19T05:49:13.191Z"
+}

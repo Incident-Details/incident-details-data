@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14954",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:rumahduitpropertydataexportarchive",
+    "hash": "d703c132e99f73a222ca411b948e4e3c5739a307c1abb0fa4a481290cee0e388"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Rumahduit property data export archive"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50615",
+      "name": "Rumahduit property data export archive"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Rumahduit property data export archive"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rumahduit property data export archive ransomware attack (Bavacai, 2026)",
+      "summary": "Rumahduit property data export archive was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Rumahduit property data export archive (Bavacai, 2026)",
+      "summary": "Rumahduit property data export archive a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:12.593Z",
+  "updatedAt": "2026-12-19T05:49:12.593Z"
+}

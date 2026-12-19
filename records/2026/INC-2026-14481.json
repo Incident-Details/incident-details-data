@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-14481",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-hm-revenue-and-customs",
+    "hash": "2a30d3d7804e207abf4dee974e1567ad1ffce451ff4fe35edf8665377616fb98"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "resolved",
+    "causes": [
+      "ICE-201"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "figures": {
+    "recordsAffected": 8500000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "HM Revenue and Customs"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50162",
+      "name": "HM Revenue and Customs"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/oracle-weblogic-server",
+      "name": "Oracle WebLogic Server",
+      "enriched": true
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2017-10271"
+    }
+  ],
+  "references": [
+    "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+    "https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident"
+  ],
+  "texts": {
+    "en": {
+      "title": "HMRC: 8.5 million contact records taken in 2023 intrusion",
+      "summary": "HM Revenue and Customs said on 18 December 2026, responding to a reprimand from the Information Commission, that an unauthorised party had accessed 8.5 million customer contact records (names, addresses and when customers had contacted the department) in a legacy data centre in late 2023; the National Cyber Security Centre alerted it in January 2024 and it reported the incident to the regulator in February 2024. According to The Record, the regulator found that intruders had exploited a long-known Oracle WebLogic flaw (CVE-2017-10271) that HMRC had been told about in March 2023 but left unpatched, and that data was extracted several times until at least late October 2023. HMRC said no customer accounts were accessed and no financial loss was found, has not named an attacker and does not plan to contact the people concerned."
+    },
+    "fr": {
+      "title": "HMRC : 8,5 millions de fiches de contact prises lors d'une intrusion en 2023",
+      "summary": "L'administration fiscale britannique HM Revenue and Customs a indiqué le 18 décembre 2026, en réponse à un rappel à l'ordre de l'autorité de protection des données (Information Commission), qu'un tiers non autorisé avait accédé fin 2023 à 8,5 millions de fiches de contact de contribuables (noms, adresses et dates de leurs appels à l'administration) dans un ancien centre de données ; le National Cyber Security Centre l'a alertée en janvier 2024 et elle a déclaré l'incident à l'autorité en février 2024. Selon The Record, l'autorité a établi que les intrus avaient exploité une faille connue de longue date d'Oracle WebLogic (CVE-2017-10271), signalée à HMRC en mars 2023 mais non corrigée, et que des données avaient été extraites à plusieurs reprises jusqu'à fin octobre 2023 au moins. HMRC affirme qu'aucun compte client n'a été consulté ni aucune perte financière constatée ; elle n'a désigné aucun attaquant et ne prévoit pas de prévenir les personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:25.023Z",
+  "createdAt": "2026-12-19T05:48:25.024Z",
+  "updatedAt": "2026-12-19T05:48:25.024Z"
+}

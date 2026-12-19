@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14521",
+  "state": "published",
+  "source": {
+    "key": "rl:iah647:apollo",
+    "hash": "a78cd86f1e484db53be0b20f2b772eca64e7f2bd6d6dfa7d83855cfc4af76ec1"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "US"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "iah647"
+  ],
+  "victim": {
+    "name": "Apollo"
+  },
+  "actorNames": [
+    "Iah647"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00460",
+      "name": "Apollo"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01445",
+      "name": "Iah647",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "iah647|apollo"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/iah647"
+  ],
+  "texts": {
+    "en": {
+      "title": "Apollo ransomware attack (Iah647, 2026)",
+      "summary": "Apollo was named on the Iah647 data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Apollo (Iah647, 2026)",
+      "summary": "Apollo a été désigné sur le site de fuite (extorsion) du groupe Iah647 le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:35.764Z",
+  "updatedAt": "2026-12-19T05:49:44.236Z"
+}

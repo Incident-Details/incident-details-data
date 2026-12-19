@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14491",
+  "state": "published",
+  "source": {
+    "key": "rl:akira:naturasihealtionlafinestradulcielo",
+    "hash": "731d7d74df183e29c64f1d961a5028df48fe403fddb7ff1dffc0510c9d228861"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "akira"
+  ],
+  "victim": {
+    "name": "NaturaSì, Healtion, la Finestra Dul Cielo"
+  },
+  "actorNames": [
+    "Akira"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50172",
+      "name": "NaturaSì, Healtion, la Finestra Dul Cielo"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00227",
+      "name": "Akira",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "akira|NaturaSì, Healtion, la Finestra Dul Cielo"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/akira"
+  ],
+  "texts": {
+    "en": {
+      "title": "NaturaSì, Healtion, la Finestra Dul Cielo ransomware attack (Akira, 2026)",
+      "summary": "NaturaSì, Healtion, la Finestra Dul Cielo was named on the Akira data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre NaturaSì, Healtion, la Finestra Dul Cielo (Akira, 2026)",
+      "summary": "NaturaSì, Healtion, la Finestra Dul Cielo a été désigné sur le site de fuite (extorsion) du groupe Akira le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:33.207Z",
+  "updatedAt": "2026-12-19T05:48:33.207Z"
+}

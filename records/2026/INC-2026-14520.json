@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14520",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:twpdlaw",
+    "hash": "7100224f9e2cc6f709d9638c3469e885c3b5044f74058fb3ab24688c40b74289"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "TWPD Law"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50199",
+      "name": "TWPD Law"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|TWPD Law"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "TWPD Law ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "TWPD Law was named on the 2027 Dataleaks data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre TWPD Law (2027 Dataleaks, 2026)",
+      "summary": "TWPD Law a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:35.682Z",
+  "updatedAt": "2026-12-19T05:48:35.682Z"
+}

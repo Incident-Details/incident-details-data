@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14578",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:cantexcc",
+    "hash": "f57fd69a858ef4348cd10b074345d7ca20e0bcd6240f5c8aff56493dedd4e4d9"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "cantexcc.com"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50254",
+      "name": "cantexcc.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|cantexcc.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "cantexcc.com ransomware attack (Brain Cipher, 2026)",
+      "summary": "cantexcc.com was named on the Brain Cipher data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre cantexcc.com (Brain Cipher, 2026)",
+      "summary": "cantexcc.com a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:40.607Z",
+  "updatedAt": "2026-12-19T05:48:40.607Z"
+}

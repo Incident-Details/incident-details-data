@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14955",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:rangtatva",
+    "hash": "c46e26a0862e588661ac31a093d593b30cc9c868ff22058834664ee548a2511c"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Rang Tatva LLP"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50616",
+      "name": "Rang Tatva LLP"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Rang Tatva LLP"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rang Tatva LLP ransomware attack (Bavacai, 2026)",
+      "summary": "Rang Tatva LLP was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Rang Tatva LLP (Bavacai, 2026)",
+      "summary": "Rang Tatva LLP a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:12.675Z",
+  "updatedAt": "2026-12-19T05:49:12.675Z"
+}

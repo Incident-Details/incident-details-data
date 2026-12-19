@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14528",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:gucci",
+    "hash": "69ccbb383f7acf53ca72b9e0d9606db561d64cdf36f49c6b9f6d8bdda8e5c142"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "Gucci"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50206",
+      "name": "Gucci"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|Gucci"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "Gucci ransomware attack (Emperador, 2026)",
+      "summary": "Gucci was named on the Emperador data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Gucci (Emperador, 2026)",
+      "summary": "Gucci a été désigné sur le site de fuite (extorsion) du groupe Emperador le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:36.343Z",
+  "updatedAt": "2026-12-19T05:48:36.343Z"
+}

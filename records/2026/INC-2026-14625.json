@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14625",
+  "state": "published",
+  "source": {
+    "key": "rl:sanguis:chalhoubgroup",
+    "hash": "1aae6b29a503afa8b8efe1fbfecd8d87287fad03879e948d5fc47fa33e4d5c8e"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "sanguis"
+  ],
+  "victim": {
+    "name": "CHALHOUB GROUP"
+  },
+  "actorNames": [
+    "Sanguis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50298",
+      "name": "CHALHOUB GROUP"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01625",
+      "name": "Sanguis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "sanguis|CHALHOUB GROUP"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/sanguis"
+  ],
+  "texts": {
+    "en": {
+      "title": "CHALHOUB GROUP ransomware attack (Sanguis, 2026)",
+      "summary": "CHALHOUB GROUP was named on the Sanguis data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre CHALHOUB GROUP (Sanguis, 2026)",
+      "summary": "CHALHOUB GROUP a été désigné sur le site de fuite (extorsion) du groupe Sanguis le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:44.682Z",
+  "updatedAt": "2026-12-19T05:48:44.682Z"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14552",
+  "state": "published",
+  "source": {
+    "key": "rl:gorgona:fijisportclub",
+    "hash": "9382f39d66207bb4bc5212967b624985b0ed78451431931e2fec625b6f2f0fad"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "RU"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "gorgona"
+  ],
+  "victim": {
+    "name": "fijisportclub.ru"
+  },
+  "actorNames": [
+    "Gorgona"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50228",
+      "name": "fijisportclub.ru"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01624",
+      "name": "Gorgona",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "gorgona|fijisportclub.ru"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/gorgona"
+  ],
+  "texts": {
+    "en": {
+      "title": "fijisportclub.ru ransomware attack (Gorgona, 2026)",
+      "summary": "fijisportclub.ru was named on the Gorgona data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre fijisportclub.ru (Gorgona, 2026)",
+      "summary": "fijisportclub.ru a été désigné sur le site de fuite (extorsion) du groupe Gorgona le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:38.381Z",
+  "updatedAt": "2026-12-19T05:49:44.243Z"
+}

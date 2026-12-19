@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14867",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:baincapital",
+    "hash": "b962686d0bba47d0a87f3641241d9fedc0794fefcf3499e36646f85586923a0f"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "Bain Capital"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-15613",
+      "name": "Bain Capital"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|Bain Capital"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bain Capital ransomware attack (Emperador, 2026)",
+      "summary": "Bain Capital was named on the Emperador data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Bain Capital (Emperador, 2026)",
+      "summary": "Bain Capital a été désigné sur le site de fuite (extorsion) du groupe Emperador le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:05.234Z",
+  "updatedAt": "2026-12-19T05:49:05.234Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14923",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:healthandrehabilitationcenterdocumentarchive",
+    "hash": "3506a36c595ac6b40ec692768b1a1ae84781c77b6bac33619ad2cc2a3b45c34f"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Health and Rehabilitation Center Document Archive"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50584",
+      "name": "Health and Rehabilitation Center Document Archive"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Health and Rehabilitation Center Document Archive"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Health and Rehabilitation Center Document Archive ransomware attack (Bavacai, 2026)",
+      "summary": "Health and Rehabilitation Center Document Archive was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Health and Rehabilitation Center Document Archive (Bavacai, 2026)",
+      "summary": "Health and Rehabilitation Center Document Archive a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:09.929Z",
+  "updatedAt": "2026-12-19T05:49:09.929Z"
+}

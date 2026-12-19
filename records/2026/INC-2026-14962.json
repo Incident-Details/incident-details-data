@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-14962",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:issep",
+    "hash": "fd910ad5e4102ba96a274e6fa574a778c61cd8f2db2df952f5751aa6706b1833"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "issep.be"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50623",
+      "name": "issep.be"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|www.issep.be"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "issep.be ransomware attack (Inc Ransom, 2026)",
+      "summary": "issep.be was named on the Inc Ransom data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre issep.be (Inc Ransom, 2026)",
+      "summary": "issep.be a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:13.275Z",
+  "updatedAt": "2026-12-19T05:49:44.266Z"
+}

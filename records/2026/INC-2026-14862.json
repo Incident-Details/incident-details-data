@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14862",
+  "state": "published",
+  "source": {
+    "key": "rl:aoqin-leaks:uniongapschooldistrict",
+    "hash": "d874ae2ab816cb2e3c098908d10afc3c24074efbeeaf034f0bd1167975c003b2"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "education"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "aoqinleaks"
+  ],
+  "victim": {
+    "name": "Union Gap School District"
+  },
+  "actorNames": [
+    "Aoqin Leaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50524",
+      "name": "Union Gap School District"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01468",
+      "name": "Aoqin Leaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "aoqin leaks|Union Gap School District"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/aoqin%20leaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Union Gap School District ransomware attack (Aoqin Leaks, 2026)",
+      "summary": "Union Gap School District was named on the Aoqin Leaks data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Union Gap School District (Aoqin Leaks, 2026)",
+      "summary": "Union Gap School District a été désigné sur le site de fuite (extorsion) du groupe Aoqin Leaks le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:04.821Z",
+  "updatedAt": "2026-12-19T05:49:04.821Z"
+}

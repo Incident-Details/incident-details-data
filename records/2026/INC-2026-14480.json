@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14480",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-hancom-with",
+    "hash": "e52e85988c7b1b22d1311df9602c058544d98071b73753fe8a117dc725cdc098"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-11-25",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 25903,
+    "peopleAffected": 25072
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Hancom With"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50160",
+      "name": "Hancom With"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210358"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hancom With: website and email backup servers hacked, 25,072 people hit",
+      "summary": "Hancom With, the Hancom group's security software company, began emailing affected people on 18 December 2026 about a hack of an unused external email backup server, accessed between 25 and 27 November, and of its website server, accessed from 26 November to 8 December, Daily Secu reported. The company found the leak on 10 December; its analysis put the backup server leak at 25,903 records, plus 158 product enquiries from the website, and it said 25,072 people had been confirmed as affected so far. Names, dates of birth, gender, phone numbers, email and postal addresses, employers and job titles were involved; the company isolated the servers and reported to the authorities."
+    },
+    "fr": {
+      "title": "Hancom With : serveurs web et de sauvegarde e-mail piratés, 25 072 personnes",
+      "summary": "Hancom With, l'éditeur de logiciels de sécurité du groupe Hancom, a commencé le 18 décembre 2026 à écrire aux personnes touchées par le piratage d'un serveur externe de sauvegarde d'e-mails inutilisé, consulté entre le 25 et le 27 novembre, et de son serveur web, consulté du 26 novembre au 8 décembre, selon Daily Secu. L'entreprise a constaté la fuite le 10 décembre ; son analyse chiffre la fuite du serveur de sauvegarde à 25 903 enregistrements, plus 158 demandes de renseignements sur ses produits issues du site, et elle indique que 25 072 personnes sont confirmées touchées à ce stade. Noms, dates de naissance, sexe, numéros de téléphone, adresses électroniques et postales, employeurs et fonctions sont concernés ; l'entreprise a isolé les serveurs et prévenu les autorités."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:24.873Z",
+  "createdAt": "2026-12-19T05:48:24.873Z",
+  "updatedAt": "2026-12-19T05:48:24.873Z"
+}

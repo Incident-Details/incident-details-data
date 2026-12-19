@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14739",
+  "state": "published",
+  "source": {
+    "key": "rl:genesis:intercityagency",
+    "hash": "f0b79add617ebe9d5c9ffafbf5f87abea4c5e30e2dc7fc1948ea5bdfbd987eac"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "genesis"
+  ],
+  "victim": {
+    "name": "InterCity Agency"
+  },
+  "actorNames": [
+    "GENESIS"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50407",
+      "name": "InterCity Agency"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00255",
+      "name": "GENESIS",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "genesis|InterCity Agency"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/genesis"
+  ],
+  "texts": {
+    "en": {
+      "title": "InterCity Agency ransomware attack (GENESIS, 2026)",
+      "summary": "InterCity Agency was named on the GENESIS data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre InterCity Agency (GENESIS, 2026)",
+      "summary": "InterCity Agency a été désigné sur le site de fuite (extorsion) du groupe GENESIS le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:54.373Z",
+  "updatedAt": "2026-12-19T05:48:54.373Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14959",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:lpojeanmoulinbeziers",
+    "hash": "df8069cf369dd4efbd53b9da37d7e9ff26058562d1e82880d9f67e2f2b6b8713"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Lpo Jean Moulin Beziers"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50620",
+      "name": "Lpo Jean Moulin Beziers"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Lpo Jean Moulin Beziers"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lpo Jean Moulin Beziers ransomware attack (Bavacai, 2026)",
+      "summary": "Lpo Jean Moulin Beziers was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Lpo Jean Moulin Beziers (Bavacai, 2026)",
+      "summary": "Lpo Jean Moulin Beziers a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:13.018Z",
+  "updatedAt": "2026-12-19T05:49:13.018Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14738",
+  "state": "published",
+  "source": {
+    "key": "rl:termite:bottomleyfarms",
+    "hash": "aac5dacb0a9a9c2f36c329aa1d3b86bb3a8ed4c1e05de6c6f06ae9d79ae9419b"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "termite"
+  ],
+  "victim": {
+    "name": "bottomleyfarms.com"
+  },
+  "actorNames": [
+    "Termite"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50406",
+      "name": "bottomleyfarms.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00198",
+      "name": "Termite",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "termite|https://bottomleyfarms.com/"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/termite"
+  ],
+  "texts": {
+    "en": {
+      "title": "bottomleyfarms.com ransomware attack (Termite, 2026)",
+      "summary": "bottomleyfarms.com was named on the Termite data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre bottomleyfarms.com (Termite, 2026)",
+      "summary": "bottomleyfarms.com a été désigné sur le site de fuite (extorsion) du groupe Termite le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:54.290Z",
+  "updatedAt": "2026-12-19T05:48:54.290Z"
+}

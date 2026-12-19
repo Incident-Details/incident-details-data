@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14653",
+  "state": "published",
+  "source": {
+    "key": "rl:genesis:lechamp",
+    "hash": "20c8d992948fbc288807dad80492dd97035a1dbd8d2a0de4568abce507872fe7"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "genesis"
+  ],
+  "victim": {
+    "name": "Le Champ"
+  },
+  "actorNames": [
+    "GENESIS"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50323",
+      "name": "Le Champ"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00255",
+      "name": "GENESIS",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "genesis|Le Champ"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/genesis"
+  ],
+  "texts": {
+    "en": {
+      "title": "Le Champ ransomware attack (GENESIS, 2026)",
+      "summary": "Le Champ was named on the GENESIS data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Le Champ (GENESIS, 2026)",
+      "summary": "Le Champ a été désigné sur le site de fuite (extorsion) du groupe GENESIS le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:47.087Z",
+  "updatedAt": "2026-12-19T05:48:47.087Z"
+}

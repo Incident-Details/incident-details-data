@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14496",
+  "state": "published",
+  "source": {
+    "key": "rl:akira:envoysource",
+    "hash": "e24796982c2d9b209b12fef207046e5ee432b70fc6603cd8fadc41831596b645"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "akira"
+  ],
+  "victim": {
+    "name": "Envoy Source"
+  },
+  "actorNames": [
+    "Akira"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50177",
+      "name": "Envoy Source"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00227",
+      "name": "Akira",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "akira|Envoy Source"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/akira"
+  ],
+  "texts": {
+    "en": {
+      "title": "Envoy Source ransomware attack (Akira, 2026)",
+      "summary": "Envoy Source was named on the Akira data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Envoy Source (Akira, 2026)",
+      "summary": "Envoy Source a été désigné sur le site de fuite (extorsion) du groupe Akira le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:33.638Z",
+  "updatedAt": "2026-12-19T05:48:33.638Z"
+}

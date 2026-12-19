@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-14476",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-woori-bank",
+    "hash": "4583693c82b34bae83984ebb1fe8fa6bffb39657f19158e1504ec39b1fc73063"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 14175
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Woori Bank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50155",
+      "name": "Woori Bank"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148067"
+  ],
+  "texts": {
+    "en": {
+      "title": "Woori Bank: affiliate service application system hacked, 14,175 records leaked",
+      "summary": "Woori Bank said on 17 December 2026 that its internal system for applying to partner services had been hacked and that 14,175 records were leaked: 13,437 relating to bank employees and 738 to applicants, Boan News reported. Names, user IDs, phone numbers and email addresses were involved; the bank said resident registration numbers and financial information were not. It planned to email the people concerned and compensate any resulting harm; Boan News reported that the attack came from IP addresses in South America and Europe."
+    },
+    "fr": {
+      "title": "Woori Bank : système de demande de services partenaires piraté, 14 175 fiches",
+      "summary": "Woori Bank a annoncé le 17 décembre 2026 que son système interne de demande de services partenaires avait été piraté et que 14 175 enregistrements avaient fuité : 13 437 concernant des salariés de la banque et 738 des demandeurs, selon Boan News. Noms, identifiants, numéros de téléphone et adresses électroniques sont concernés ; la banque précise que les numéros d'enregistrement de résident et les informations financières ne le sont pas. Elle prévoyait d'écrire aux personnes concernées et d'indemniser tout préjudice ; Boan News indique que l'attaque provenait d'adresses IP situées en Amérique du Sud et en Europe."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:24.481Z",
+  "createdAt": "2026-12-19T05:48:24.482Z",
+  "updatedAt": "2026-12-19T05:48:24.482Z"
+}

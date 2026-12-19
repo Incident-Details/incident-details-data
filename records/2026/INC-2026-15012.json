@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15012",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:dsvconsulting",
+    "hash": "15dc9c26c04c5a7aa9bb452fa9e85ab0362a6e6063dd91294cbfb6e4c36c03dd"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "DSV Consulting"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50673",
+      "name": "DSV Consulting"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|DSV Consulting"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "DSV Consulting ransomware attack (Bavacai, 2026)",
+      "summary": "DSV Consulting was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre DSV Consulting (Bavacai, 2026)",
+      "summary": "DSV Consulting a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:17.742Z",
+  "updatedAt": "2026-12-19T05:49:17.742Z"
+}

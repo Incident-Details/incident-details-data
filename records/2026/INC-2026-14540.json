@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14540",
+  "state": "published",
+  "source": {
+    "key": "rl:genesis:softlogiclife",
+    "hash": "e861f6f5e5384093128b7dd218942e4703c2dbed944d68782b5f768829d1e0ba"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "genesis"
+  ],
+  "victim": {
+    "name": "Softlogic Life"
+  },
+  "actorNames": [
+    "GENESIS"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50218",
+      "name": "Softlogic Life"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00255",
+      "name": "GENESIS",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "genesis|Softlogic Life"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/genesis"
+  ],
+  "texts": {
+    "en": {
+      "title": "Softlogic Life ransomware attack (GENESIS, 2026)",
+      "summary": "Softlogic Life was named on the GENESIS data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Softlogic Life (GENESIS, 2026)",
+      "summary": "Softlogic Life a été désigné sur le site de fuite (extorsion) du groupe GENESIS le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:37.361Z",
+  "updatedAt": "2026-12-19T05:48:37.361Z"
+}

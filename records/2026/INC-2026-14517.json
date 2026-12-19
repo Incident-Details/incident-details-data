@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14517",
+  "state": "published",
+  "source": {
+    "key": "rl:metaencryptor:shinwooeng",
+    "hash": "3f4e9e1bb3b43adebf3a8a0df6fc2cd5d571b2ad7df85555e4020b599f1205c7"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "metaencryptor"
+  ],
+  "victim": {
+    "name": "SHINWOO ENG CO., LTD"
+  },
+  "actorNames": [
+    "Metaencryptor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50196",
+      "name": "SHINWOO ENG CO., LTD"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00210",
+      "name": "Metaencryptor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "metaencryptor|SHINWOO ENG CO., LTD."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/metaencryptor"
+  ],
+  "texts": {
+    "en": {
+      "title": "SHINWOO ENG CO., LTD ransomware attack (Metaencryptor, 2026)",
+      "summary": "SHINWOO ENG CO., LTD was named on the Metaencryptor data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre SHINWOO ENG CO., LTD (Metaencryptor, 2026)",
+      "summary": "SHINWOO ENG CO., LTD a été désigné sur le site de fuite (extorsion) du groupe Metaencryptor le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:35.430Z",
+  "updatedAt": "2026-12-19T05:48:35.430Z"
+}

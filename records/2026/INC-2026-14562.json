@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14562",
+  "state": "published",
+  "source": {
+    "key": "rl:sanguis:bshbahrainhospital",
+    "hash": "54a39bf606d187b0a06daa2b6b6abb5490b79dfb78409240a31a94bec2fbfab0"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "sanguis"
+  ],
+  "victim": {
+    "name": "BSH BAHRAIN HOSPITAL"
+  },
+  "actorNames": [
+    "Sanguis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50238",
+      "name": "BSH BAHRAIN HOSPITAL"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01625",
+      "name": "Sanguis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "sanguis|BSH BAHRAIN HOSPITAL"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/sanguis"
+  ],
+  "texts": {
+    "en": {
+      "title": "BSH BAHRAIN HOSPITAL ransomware attack (Sanguis, 2026)",
+      "summary": "BSH BAHRAIN HOSPITAL was named on the Sanguis data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre BSH BAHRAIN HOSPITAL (Sanguis, 2026)",
+      "summary": "BSH BAHRAIN HOSPITAL a été désigné sur le site de fuite (extorsion) du groupe Sanguis le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:39.242Z",
+  "updatedAt": "2026-12-19T05:48:39.242Z"
+}

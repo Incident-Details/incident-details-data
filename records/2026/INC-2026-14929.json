@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14929",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:mixedtechnicaldocumentsarchive",
+    "hash": "9061ac05238be53afe9058de426d7f849b9e2d3980d07789f93b62e98fd47621"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Mixed technical documents archive"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50590",
+      "name": "Mixed technical documents archive"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Mixed technical documents archive"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mixed technical documents archive ransomware attack (Bavacai, 2026)",
+      "summary": "Mixed technical documents archive was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mixed technical documents archive (Bavacai, 2026)",
+      "summary": "Mixed technical documents archive a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:10.453Z",
+  "updatedAt": "2026-12-19T05:49:10.453Z"
+}

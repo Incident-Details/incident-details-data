@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-14456",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-biznet-gio-nusantara",
+    "hash": "a1fd111dfaeb1face41069419b0255bc6bcb58df1e43df1e2e7921e5c7fe3894"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "ID"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Biznet Gio Nusantara"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50137",
+      "name": "Biznet Gio Nusantara"
+    }
+  ],
+  "references": [
+    "https://www.cnbcindonesia.com/tech/20261215133512-37-794352/biznet-gio-cloud-down-2-hari-ceo-akhirnya-ngaku-kena-ransomware",
+    "https://www.cnnindonesia.com/teknologi/20261215180457-185-1439227/biznet-gio-cloud-down-ceo-ngaku-gara-gara-kena-ransomware",
+    "https://www.cnbcindonesia.com/tech/20261215162918-37-794451/biznet-gio-cloud-kena-ransomware-data-pelanggan-bisa-hilang",
+    "https://www.cnbcindonesia.com/tech/20261217124535-37-795075/biznet-gio-akui-data-pelanggan-mungkin-hilang-buka-opsi-kompensasi"
+  ],
+  "texts": {
+    "en": {
+      "title": "Biznet Gio: ransomware takes cloud services down, data may be lost",
+      "summary": "Indonesian cloud provider PT Biznet Gio Nusantara confirmed on 15 December 2026 that ransomware had hit several of its Biznet Gio Cloud services, after an outage that began on 14 December; CEO Dondy Bappedyanto said on Threads that full data recovery might not be possible, CNBC Indonesia and CNN Indonesia reported. Object storage, NEO Lite clusters, virtual compute, backup services, server-management and internal backup infrastructure, the customer portal and the website were among the systems affected; the company isolated them and restricted international traffic. In a statement updated on 17 December it said customer data on the affected services may have been lost, that several services had been restored, and that it would offer compensation once recovery was complete; no group or count of affected customers has been named."
+    },
+    "fr": {
+      "title": "Biznet Gio : un rançongiciel paralyse ses services cloud, des données perdues",
+      "summary": "Le fournisseur de cloud indonésien PT Biznet Gio Nusantara a confirmé le 15 décembre 2026 qu'un rançongiciel avait touché plusieurs services de Biznet Gio Cloud, après une panne commencée le 14 décembre ; son directeur général Dondy Bappedyanto a indiqué sur Threads qu'une récupération complète des données pourrait être impossible, selon CNBC Indonesia et CNN Indonesia. Le stockage objet, des clusters NEO Lite, le calcul virtuel, les services de sauvegarde, l'infrastructure de gestion des serveurs et de sauvegarde interne, le portail client et le site web figurent parmi les systèmes touchés ; l'entreprise les a isolés et a restreint le trafic international. Dans un communiqué mis à jour le 17 décembre, elle a indiqué que des données de clients des services touchés pourraient être perdues, que plusieurs services avaient été rétablis et qu'elle proposerait une compensation une fois la remise en état terminée ; aucun groupe ni nombre de clients touchés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:22.388Z",
+  "createdAt": "2026-12-19T05:48:22.389Z",
+  "updatedAt": "2026-12-19T05:48:22.389Z"
+}

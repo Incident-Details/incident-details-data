@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15027",
+  "state": "published",
+  "source": {
+    "key": "rl:redwire:stanleyblackdecker",
+    "hash": "9476c357efbcbb3122661fc9a4c1ffca06b933bdbdc35098f43da225d349a70b"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redwire"
+  ],
+  "victim": {
+    "name": "Stanley Black & Decker"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-04014",
+      "name": "Stanley Black & Decker"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redwire|Stanley Black & Decker"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redwire"
+  ],
+  "texts": {
+    "en": {
+      "title": "Stanley Black & Decker ransomware attack (Redwire, 2026)",
+      "summary": "Stanley Black & Decker was named on the Redwire data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Stanley Black & Decker (Redwire, 2026)",
+      "summary": "Stanley Black & Decker a été désigné sur le site de fuite (extorsion) du groupe Redwire le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:19.131Z",
+  "updatedAt": "2026-12-19T05:49:19.131Z"
+}

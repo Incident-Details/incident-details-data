@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-14455",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-allstate",
+    "hash": "6854e1e1646ca578239aebe18214ac9d1625e6c2de3bebd44231a112ebe39240"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-11-18",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Allstate"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-28334",
+      "name": "Allstate"
+    }
+  ],
+  "references": [
+    "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+    "https://www.allstate.com/serviceupdate",
+    "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Allstate says weeks-long outage stemmed from AI-driven cyberattacks",
+      "summary": "The Allstate Corporation said in an SEC filing reported by TechCrunch on 15 December 2026 that, from 18 November 2026, it had identified periods of suspicious activity in its technology environment, which it now believes were AI-driven cyberattacks, and that it had taken applications offline and suspended access to other systems. The widespread outage, which began before Thanksgiving, left customers unable to reach their accounts and agents unable to quote or bind policies; on its service update page Allstate said its defence required rolling shutdowns of systems, some supporting customer service. The insurer said it is still investigating the scope of the incident, does not expect a material financial impact, has not said whether personal data was accessed, and will remediate customer losses."
+    },
+    "fr": {
+      "title": "Allstate attribue sa longue panne à des cyberattaques pilotées par l'IA",
+      "summary": "The Allstate Corporation a indiqué dans un document déposé auprès de la SEC, rapporté par TechCrunch le 15 décembre 2026, avoir relevé à partir du 18 novembre 2026 des périodes d'activité suspecte dans son environnement informatique, qu'elle attribue désormais à des cyberattaques pilotées par l'intelligence artificielle, et avoir mis des applications hors ligne et suspendu l'accès à d'autres systèmes. La panne, commencée avant Thanksgiving, a privé les clients de l'accès à leur compte et empêché les agents d'établir des devis ou de souscrire des contrats ; sur sa page d'information, l'assureur explique que sa défense a imposé des arrêts successifs de systèmes, dont certains servent au service client. Allstate dit poursuivre l'enquête, ne pas attendre d'impact financier significatif, n'a pas précisé si des données personnelles ont été consultées et promet de réparer les pertes des clients."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:22.303Z",
+  "createdAt": "2026-12-19T05:48:22.304Z",
+  "updatedAt": "2026-12-19T05:48:22.304Z"
+}

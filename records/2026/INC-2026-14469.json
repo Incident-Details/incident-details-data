@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-14469",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-booking-com",
+    "hash": "f700a70b5814706b4244552d8fbf13910319fb9f5ba558ff7aff406821e48a1e"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Booking.com"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03111",
+      "name": "Booking.com"
+    }
+  ],
+  "references": [
+    "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
+    "https://www.security.nl/posting/966307/Booking_com+meldt+datalek+met+identiteitsbewijzen+van+gebruikers?channel=rss",
+    "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
+    "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/bookingcom-ostrzega-przed-wyciekiem-selfie-i-danych-z-paszportow",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVWMxVk8yUm9ENXh2eG1wblBLcGxqVnEzdDZtOHZwSHNrSTNGZ0ZSM2ozLWJKVzJGbzI0QU1zXzh2dmp1X1NraUxfWE9hQjVSSUtibUo5QnF6S3ZaYmYxbWV1SXc5aS14eGMxUWdRbkViUEtFN1NQaEQyUmdkZE1ZOGh1U0FuVEpGSlk3VjRoWEduYm1iNWV0d1F6QTJ0enZWZ2ZiQw?oc=5",
+    "https://www.cnnindonesia.com/teknologi/20261218091445-185-1440320/bookingcom-ungkap-potensi-kebocoran-data-paspor-jelang-libur-nataru",
+    "https://www.computerworld.dk/art/298220/booking-com-ramt-af-data-laek-nu-kan-paskopier-flagre-omkring-paa-nettet?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS",
+    "https://zive.aktuality.sk/clanok/AF6DjQ9/velky-problem-bookingcom-hackeri-mozno-maju-cisla-pasov-a-obcianskych-preukazov/",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ1hKSUlkaVVrVWdxU3kwbFlTY2xmbWNDMjlld3VkT0VUbDNpMWU1dm5MZWdsa3FTeGprOWp0NUwwcFFWckJKWGNDWlk2QWx1djJfRUFtdEppaUNNWXFaZjVyVEhLM0hDTFppc1JiMjZ3dldtZVRXQkpBMmdkb05NTVUxcFZBU1BaaGd6d09hT0RPOG9leGlIVHo1TGZ2ZmFGekNUZldIMkhiUQ?oc=5",
+    "https://www.tivi.fi/uutiset/a/197acc93-f37c-475e-ab78-d400160a57fc?utm_source=rss",
+    "https://www.cert.at/de/tagesberichte/2026/12/tagesberichte-18122026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Booking.com: ID verification data exposed at an outside provider",
+      "summary": "Booking.com began warning some users around 17 December 2026 that data they had submitted to verify their identity may have been accessed by unauthorised parties at an independent identity verification provider it uses, which it did not name. According to Help Net Security and Security.NL, the data includes details from passports and identity cards, the images uploaded during verification and the verification result; Booking.com says its own systems were not affected and that the provider has contained the incident. It has not said when the access happened or how many people are affected; this is separate from the reservation data incident it disclosed in April 2026."
+    },
+    "fr": {
+      "title": "Booking.com : données de vérification d'identité exposées chez un prestataire",
+      "summary": "Booking.com a commencé vers le 17 décembre 2026 à prévenir certains utilisateurs que les données fournies pour vérifier leur identité avaient pu être consultées par des tiers non autorisés chez un prestataire indépendant de vérification d'identité, qu'il ne nomme pas. Selon Help Net Security et Security.NL, il s'agit d'informations issues de passeports et de cartes d'identité, des images envoyées lors de la vérification et du résultat de celle-ci ; Booking.com affirme que ses propres systèmes n'ont pas été touchés et que le prestataire a circonscrit l'incident. L'entreprise n'a précisé ni la date de l'accès ni le nombre de personnes concernées ; l'incident est distinct de celui sur les données de réservation révélé en avril 2026."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:23.647Z",
+  "createdAt": "2026-12-19T05:48:23.647Z",
+  "updatedAt": "2026-12-19T05:48:23.647Z"
+}

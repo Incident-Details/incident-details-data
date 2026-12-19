@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14940",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:mixedcorporatedocumentdump",
+    "hash": "c620c1c78913351bec6d91b87f1bcfb98a352ec6c541ab823b88199957960968"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Mixed corporate document dump"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50601",
+      "name": "Mixed corporate document dump"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Mixed corporate document dump"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mixed corporate document dump ransomware attack (Bavacai, 2026)",
+      "summary": "Mixed corporate document dump was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mixed corporate document dump (Bavacai, 2026)",
+      "summary": "Mixed corporate document dump a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:11.435Z",
+  "updatedAt": "2026-12-19T05:49:11.435Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14975",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:aidkit",
+    "hash": "396c57a7a2ec23ede2d40a82c7c35fe3871786f1830e6c55186772356fcceb28"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "AidKit"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50636",
+      "name": "AidKit"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|AidKit"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "AidKit ransomware attack (Rhysida, 2026)",
+      "summary": "AidKit was named on the Rhysida data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre AidKit (Rhysida, 2026)",
+      "summary": "AidKit a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:14.640Z",
+  "updatedAt": "2026-12-19T05:49:14.640Z"
+}

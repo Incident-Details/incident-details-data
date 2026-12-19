@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14503",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:fnzbankse",
+    "hash": "457d81553921bfb141fddf82c9e973db490ff0c08a36762b152b695db2beafb2"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "FNZ Bank SE"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50184",
+      "name": "FNZ Bank SE"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|FNZ Bank SE"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "FNZ Bank SE ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "FNZ Bank SE was named on the 2027 Dataleaks data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre FNZ Bank SE (2027 Dataleaks, 2026)",
+      "summary": "FNZ Bank SE a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:34.234Z",
+  "updatedAt": "2026-12-19T05:48:34.234Z"
+}

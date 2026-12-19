@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14564",
+  "state": "published",
+  "source": {
+    "key": "rl:sanguis:medxjordan",
+    "hash": "6da4e5debd2b60bb6f69e2a6b132a7e560235636f0e718ebe218412104165255"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "sanguis"
+  ],
+  "victim": {
+    "name": "MEDXJORDAN"
+  },
+  "actorNames": [
+    "Sanguis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50240",
+      "name": "MEDXJORDAN"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01625",
+      "name": "Sanguis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "sanguis|MEDXJORDAN"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/sanguis"
+  ],
+  "texts": {
+    "en": {
+      "title": "MEDXJORDAN ransomware attack (Sanguis, 2026)",
+      "summary": "MEDXJORDAN was named on the Sanguis data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre MEDXJORDAN (Sanguis, 2026)",
+      "summary": "MEDXJORDAN a été désigné sur le site de fuite (extorsion) du groupe Sanguis le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:39.414Z",
+  "updatedAt": "2026-12-19T05:48:39.414Z"
+}

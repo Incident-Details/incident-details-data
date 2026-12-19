@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14656",
+  "state": "published",
+  "source": {
+    "key": "rl:genesis:andersoncapitalpartners",
+    "hash": "cb2985d4b43053a2f885edc5ba9a35cdddc207728c25983c5600f59fcb5f80ef"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "genesis"
+  ],
+  "victim": {
+    "name": "Anderson Capital Partners"
+  },
+  "actorNames": [
+    "GENESIS"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50326",
+      "name": "Anderson Capital Partners"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00255",
+      "name": "GENESIS",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "genesis|Anderson Capital Partners"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/genesis"
+  ],
+  "texts": {
+    "en": {
+      "title": "Anderson Capital Partners ransomware attack (GENESIS, 2026)",
+      "summary": "Anderson Capital Partners was named on the GENESIS data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Anderson Capital Partners (GENESIS, 2026)",
+      "summary": "Anderson Capital Partners a été désigné sur le site de fuite (extorsion) du groupe GENESIS le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:47.331Z",
+  "updatedAt": "2026-12-19T05:48:47.331Z"
+}

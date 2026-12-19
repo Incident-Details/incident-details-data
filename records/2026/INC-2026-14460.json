@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-14460",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-indigo-books-music",
+    "hash": "89e5c4021d86866135956ec71821ce752203b2c78ddaa21e6b438985a33ebaa0"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Indigo Books & Music"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50123",
+      "name": "Indigo Books & Music"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQTRfZldGV3lNZmM3UzhsTXRoZHVpSTFMY2Z1Z2haWkUtVExidnZON0NSSUV4UTFqX3BIV1kzNllUbG5BRWFDSEJTNTB1eEJfd2tUYjZENGpDYzlXREFlbGN6Q1VtVDU1UjB0RkhIOFNROVY5R3ZmTTBBYVlNRGF2M3F3NkEyVHNZcTJOM28tY0JyQXlwQ0JZeEFaRVB2OVI5ODB3NEpjV1lVM1pVakZfM2lxUEhMMVdmSVFoZXBZYW1oSVQ3RVpVYWNNd3FuaXc5WVdZ?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd0FVcFYzWElHQWZmelQ1U0YycXE0M0t5OXNtNDd2V1hpWmlodDFEZk51UXMzdTk1dWNjUHpVcW90d2VHaWtYaEt6TEFpZDdWcHlzMmZ0R3ktM0EyTnVGMjZRTl9zcmVLZW9QUV9qcjFQTVd6NVBhODJOY0QwWWFPYmpCMA?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vZGRwTm81VjA5WmZ5dU9yRU9WOXhzSm9oVEMxWHNFaXZsbV9oQkN3Tzk2Nldtc2loMGpVdjl4UHFjeERleVpDMXFqMVhtcVpMbTFXLUVqYmVkTUZaVDNZcU1sWmRpZw?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BVDBqcENieUo2dGl2STM0eVdRa19oWjJBanhXYkJpQjd0MXNEZXZ2RUhLV1hrYVZzSU9MVjNzRGp5RTdMR0RYSkFrVFp5YWFLallZdDRYUWFBSExnenhsbGZpM2EwZS1zUlotZ0lQcVRLbzZrM2RJQg?oc=5",
+    "https://globalnews.ca/news/12194112/indigo-cyberattack/",
+    "https://www.insauga.com/another-canadian-company-reports-cyberattack/",
+    "https://www.yotpo.com/blog/notice-of-security-incident/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Indigo: customer contact details taken in the Yotpo breach",
+      "summary": "Canadian book retailer Indigo told some customers by email in December 2026 that their names, email addresses and phone numbers were accessed in a security incident at Yotpo, the provider that manages customer reviews on its website, Global News reported on 15 December. Indigo said Yotpo confirmed the unauthorised access to it on 12 December, that the access is believed to have taken place before 10 December and has been stopped, and that Indigo's own systems, account details, payment information and purchase history were not reached. It has not said how many customers are concerned and has asked Yotpo for a full account of what happened."
+    },
+    "fr": {
+      "title": "Indigo : des coordonnées de clients dérobées lors de l’intrusion chez Yotpo",
+      "summary": "Le libraire canadien Indigo a informé certains clients par courriel en décembre 2026 que leurs noms, adresses courriel et numéros de téléphone avaient été consultés lors d’un incident de sécurité chez Yotpo, le prestataire qui gère les avis clients de son site, selon Global News le 15 décembre. Indigo indique que Yotpo lui a confirmé l’accès non autorisé le 12 décembre, que celui-ci aurait eu lieu avant le 10 décembre et a été stoppé, et que ses propres systèmes, les détails de compte, les informations de paiement et l’historique d’achats n’ont pas été atteints. L’entreprise n’a pas dit combien de clients sont concernés et a demandé à Yotpo un compte rendu complet de l’incident."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:22.859Z",
+  "createdAt": "2026-12-19T05:48:22.860Z",
+  "updatedAt": "2026-12-19T05:48:22.860Z"
+}

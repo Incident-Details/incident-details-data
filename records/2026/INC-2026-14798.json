@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14798",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:mineracaosparltda",
+    "hash": "fa264e08f8d1050a91245dc45ac4c7a26cee1558eba9bbba3ec30c5a6efec4e4"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Mineracao Spar Ltda"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50460",
+      "name": "Mineracao Spar Ltda"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Mineracao Spar Ltda"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mineracao Spar Ltda ransomware attack (Bavacai, 2026)",
+      "summary": "Mineracao Spar Ltda was named on the Bavacai data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mineracao Spar Ltda (Bavacai, 2026)",
+      "summary": "Mineracao Spar Ltda a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:59.393Z",
+  "updatedAt": "2026-12-19T05:48:59.393Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-14448",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-29-nhk-culture-center",
+    "hash": "e394904176e574f79e457d14881f0dc3f53a039e61ccd2c991d3d25acb0ea41f"
+  },
+  "disclosedOn": "2026-11-29",
+  "confirmedOn": "2026-11-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 1210000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "NHK Culture Center"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50121",
+      "name": "NHK Culture Center"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/18/57096.html",
+    "https://news.web.nhk/newsweb/na/nd-20261129de83350"
+  ],
+  "texts": {
+    "en": {
+      "title": "NHK Culture Center: data of about 1.21 million learners leaked",
+      "summary": "NHK Culture Center, which runs adult education courses across Japan, announced on 29 November 2026 that its website had been accessed without authorisation and that learners' personal data had leaked, NHK reported. Its maintenance contractor warned it around 20:30 on 28 November that the site was under attack, and the company took the site down that evening; in a second report on 2 December it said all the data it held, on about 1.21 million people, had been downloaded, including member numbers, names, addresses, phone numbers, dates of birth, gender and email addresses, ScanNetSecurity reported. The method of attack has not been disclosed."
+    },
+    "fr": {
+      "title": "NHK Culture Center : fuite des données d'environ 1,21 million d'élèves",
+      "summary": "NHK Culture Center, qui propose des cours pour adultes dans tout le Japon, a annoncé le 29 novembre 2026 que son site avait fait l'objet d'un accès non autorisé et que des données personnelles de ses élèves avaient fuité, a rapporté NHK. Son prestataire de maintenance l'a prévenue vers 20 h 30 le 28 novembre que le site était attaqué, et l'entreprise l'a mis hors ligne le soir même ; dans un deuxième communiqué du 2 décembre, elle a indiqué que toutes les données qu'elle détenait, sur environ 1,21 million de personnes, avaient été téléchargées, dont numéros de membre, noms, adresses, téléphones, dates de naissance, sexe et adresses e-mail, selon ScanNetSecurity. Le mode d'attaque n'a pas été rendu public."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:20.997Z",
+  "createdAt": "2026-12-19T05:48:20.997Z",
+  "updatedAt": "2026-12-19T05:48:20.997Z"
+}

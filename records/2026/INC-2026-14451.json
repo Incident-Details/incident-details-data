@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-14451",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-13-flair-airlines",
+    "hash": "d1309e8d3f791388742b221b24456725128eb15fccb0fcd7554c450ec1f119e9"
+  },
+  "disclosedOn": "2026-12-13",
+  "occurredOn": "2026-11-27",
+  "confirmedOn": "2026-12-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Flair Airlines"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50132",
+      "name": "Flair Airlines"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rSWFOMGhaSUM5eDl5OUNNNGFtdDdIV1Q4Qm1NVnhCbUk4YkpmcTR2M1I4X0hFUmo5WkpsVmF5NDUzV1pEcDY1ZVU1ZDE3SkZWekE1cGk1Y3lWdlBKVHgzNlRsY1JkX0R4bEVqZXg0NUY?oc=5",
+    "https://www.cp24.com/news/money/2026/12/14/flair-airlines-warns-of-scam-emails-after-customer-data-accessed-in-breach/",
+    "https://insurancebusinessmag.com/ca/news/cyber/hackers-get-into-flair-airlines-bookings-through-thirdparty-system-601039.aspx"
+  ],
+  "texts": {
+    "en": {
+      "title": "Flair Airlines: passenger booking records reached via a supplier's system",
+      "summary": "Flair Airlines emailed customers late on 13 December 2026 to confirm that an unauthorised party had reached passenger reservation records on 27 November through a vulnerability in a third-party booking system it did not name. The airline said names, dates of birth and contact details may have been accessed, but not payment information or account passwords; it has not said how many passengers are concerned. Customers had already received scam emails posing as Flair, some quoting real booking details, asking them to confirm payment; Flair said it had fixed the flaw, cut off the access and was investigating with an outside firm, CTV News reported."
+    },
+    "fr": {
+      "title": "Flair Airlines : des réservations consultées via le système d’un fournisseur",
+      "summary": "Flair Airlines a confirmé par courriel à ses clients, tard le 13 décembre 2026, qu’un tiers non autorisé avait atteint des dossiers de réservation de passagers le 27 novembre en exploitant une faille d’un système de réservation tiers, qu’elle n’a pas nommé. Selon la compagnie, les noms, dates de naissance et coordonnées ont pu être consultés, mais pas les informations de paiement ni les mots de passe ; elle n’a pas dit combien de passagers sont concernés. Des clients avaient déjà reçu de faux courriels au nom de Flair, citant parfois de vrais détails de réservation, leur demandant de confirmer un paiement ; Flair dit avoir corrigé la faille, coupé l’accès et enquêter avec une firme externe, selon CTV News."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:21.898Z",
+  "createdAt": "2026-12-19T05:48:21.899Z",
+  "updatedAt": "2026-12-19T05:48:21.899Z"
+}

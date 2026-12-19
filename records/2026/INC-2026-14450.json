@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-14450",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-deephealth",
+    "hash": "fe5ef442826c6983ebe59984e77b69a605e971050233a109c159457121909f16"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information",
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "DeepHealth"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50131",
+      "name": "DeepHealth"
+    }
+  ],
+  "references": [
+    "https://www.hipaajournal.com/radnet-three-cybersecurity-incidents/",
+    "https://www.sec.gov/Archives/edgar/data/0000790526/000168316826009451/radnet_8k.htm"
+  ],
+  "texts": {
+    "en": {
+      "title": "DeepHealth: cloud incident disrupts RadNet imaging centres",
+      "summary": "RadNet, the US outpatient imaging operator, told the SEC in a Form 8-K dated 11 December 2026 that a cybersecurity incident in December had hit the cloud environment of its wholly owned subsidiary DeepHealth, a radiology software provider; isolating environments and taking some services offline interrupted operations for a limited set of DeepHealth customers and some clinical and workflow operations at RadNet-owned and managed centres. RadNet said restoration and its investigation of any impact on customer or patient information were ongoing and that the incidents had not materially disrupted its business. The same filing reports two earlier incidents with potential patient data exposure: an October exploit of a flaw in older eRAD software affecting one DeepHealth customer and a November compromise of a third-party integration server used for eRAD data exchange."
+    },
+    "fr": {
+      "title": "DeepHealth : un incident dans le cloud perturbe les centres d'imagerie RadNet",
+      "summary": "RadNet, exploitant américain de centres d'imagerie médicale, a indiqué à la SEC dans un formulaire 8-K daté du 11 décembre 2026 qu'un incident de cybersécurité survenu en décembre avait touché l'environnement cloud de sa filiale à 100 % DeepHealth, éditeur de logiciels de radiologie ; l'isolement des environnements et la coupure de certains services ont interrompu l'activité d'un nombre limité de clients de DeepHealth ainsi que certaines opérations cliniques dans les centres détenus ou gérés par RadNet. RadNet précise que le rétablissement et l'enquête sur un éventuel impact sur les données des clients ou des patients se poursuivent, et que les incidents n'ont pas perturbé significativement son activité. Le même document signale deux incidents antérieurs avec exposition possible de données de patients : l'exploitation en octobre d'une faille d'anciennes versions du logiciel eRAD chez un client de DeepHealth, et la compromission en novembre d'un serveur d'intégration tiers servant aux échanges de données d'eRAD."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:21.749Z",
+  "createdAt": "2026-12-19T05:48:21.750Z",
+  "updatedAt": "2026-12-19T05:48:21.750Z"
+}

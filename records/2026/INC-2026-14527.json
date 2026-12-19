@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14527",
+  "state": "published",
+  "source": {
+    "key": "rl:sub-rosa:360behavioralhealth",
+    "hash": "91345fdeeb8c83a2f178c72c0a304b433a8ddeb0d4c3f874228dce2d7c39481e"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "subrosa"
+  ],
+  "victim": {
+    "name": "360 Behavioral Health"
+  },
+  "actorNames": [
+    "Sub-Rosa"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50205",
+      "name": "360 Behavioral Health"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01622",
+      "name": "Sub-Rosa",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "sub-rosa|360 Behavioral Health"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/sub-rosa"
+  ],
+  "texts": {
+    "en": {
+      "title": "360 Behavioral Health ransomware attack (Sub-Rosa, 2026)",
+      "summary": "360 Behavioral Health was named on the Sub-Rosa data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre 360 Behavioral Health (Sub-Rosa, 2026)",
+      "summary": "360 Behavioral Health a été désigné sur le site de fuite (extorsion) du groupe Sub-Rosa le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:36.260Z",
+  "updatedAt": "2026-12-19T05:48:36.260Z"
+}

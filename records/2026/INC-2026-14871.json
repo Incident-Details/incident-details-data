@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14871",
+  "state": "published",
+  "source": {
+    "key": "rl:play:slmfacilities",
+    "hash": "f957e20de0cd3e1fe62d99a53196efeb88203f0ca16ffdbd1b2155184edf8b70"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "SLM Facilities"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50532",
+      "name": "SLM Facilities"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|SLM Facilities"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "SLM Facilities ransomware attack (Play, 2026)",
+      "summary": "SLM Facilities was named on the Play data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre SLM Facilities (Play, 2026)",
+      "summary": "SLM Facilities a été désigné sur le site de fuite (extorsion) du groupe Play le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:05.568Z",
+  "updatedAt": "2026-12-19T05:49:05.568Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15028",
+  "state": "published",
+  "source": {
+    "key": "rl:endzone:banlaw",
+    "hash": "f47017c35cb79957639c77009e70850a932ea41b1fc56cbc260f1b054397f17c"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "endzone"
+  ],
+  "victim": {
+    "name": "banlaw.com"
+  },
+  "actorNames": [
+    "Endzone"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50688",
+      "name": "banlaw.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01452",
+      "name": "Endzone",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "endzone|Banlaw.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/endzone"
+  ],
+  "texts": {
+    "en": {
+      "title": "banlaw.com ransomware attack (Endzone, 2026)",
+      "summary": "banlaw.com was named on the Endzone data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre banlaw.com (Endzone, 2026)",
+      "summary": "banlaw.com a été désigné sur le site de fuite (extorsion) du groupe Endzone le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:19.329Z",
+  "updatedAt": "2026-12-19T05:49:19.329Z"
+}

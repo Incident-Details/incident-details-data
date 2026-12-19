@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14747",
+  "state": "published",
+  "source": {
+    "key": "rl:leakeddata:weinbergwheelerhudginsgunndial",
+    "hash": "7a2a96bdcb2a924c8b22996032ebd519381f07cc63ef4628e790ca3742f46dc5"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "leakeddata"
+  ],
+  "victim": {
+    "name": "Weinberg Wheeler Hudgins Gunn & Dial"
+  },
+  "actorNames": [
+    "Leakeddata"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-12407",
+      "name": "Weinberg Wheeler Hudgins Gunn & Dial"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01367",
+      "name": "Leakeddata",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "leakeddata|Weinberg Wheeler Hudgins Gunn & Dial"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/leakeddata"
+  ],
+  "texts": {
+    "en": {
+      "title": "Weinberg Wheeler Hudgins Gunn & Dial ransomware attack (Leakeddata, 2026)",
+      "summary": "Weinberg Wheeler Hudgins Gunn & Dial was named on the Leakeddata data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Weinberg Wheeler Hudgins Gunn & Dial (Leakeddata, 2026)",
+      "summary": "Weinberg Wheeler Hudgins Gunn & Dial a été désigné sur le site de fuite (extorsion) du groupe Leakeddata le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:55.018Z",
+  "updatedAt": "2026-12-19T05:48:55.018Z"
+}

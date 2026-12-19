@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14677",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:rfpropertyaustralia",
+    "hash": "3a4c3336e48c29bdf389be2f6feb7d995dd87dab45da63521b11c823506b8631"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "R&F Property Australia"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50346",
+      "name": "R&F Property Australia"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|R&F Property Australia"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "R&F Property Australia ransomware attack (Inc Ransom, 2026)",
+      "summary": "R&F Property Australia was named on the Inc Ransom data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre R&F Property Australia (Inc Ransom, 2026)",
+      "summary": "R&F Property Australia a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:49.105Z",
+  "updatedAt": "2026-12-19T05:48:49.105Z"
+}

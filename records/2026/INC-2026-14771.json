@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14771",
+  "state": "published",
+  "source": {
+    "key": "rl:metaencryptor:steptoejohnsonpllc",
+    "hash": "3d1f4e8c0533174ebf2c6bb130366ebd0d19fecaccf8f21d18d49bcc95747d94"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "metaencryptor"
+  ],
+  "victim": {
+    "name": "Steptoe & Johnson PLLC"
+  },
+  "actorNames": [
+    "Metaencryptor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50434",
+      "name": "Steptoe & Johnson PLLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00210",
+      "name": "Metaencryptor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "metaencryptor|Steptoe & Johnson PLLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/metaencryptor"
+  ],
+  "texts": {
+    "en": {
+      "title": "Steptoe & Johnson PLLC ransomware attack (Metaencryptor, 2026)",
+      "summary": "Steptoe & Johnson PLLC was named on the Metaencryptor data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Steptoe & Johnson PLLC (Metaencryptor, 2026)",
+      "summary": "Steptoe & Johnson PLLC a été désigné sur le site de fuite (extorsion) du groupe Metaencryptor le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:57.084Z",
+  "updatedAt": "2026-12-19T05:48:57.084Z"
+}

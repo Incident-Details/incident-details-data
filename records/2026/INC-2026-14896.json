@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14896",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:feereceiptprintarchive",
+    "hash": "39c26ad7c81bb9f060dd4bcef97c97c2898d1ff5ba9c46594d9056b0b29e1941"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Fee Receipt Print Archive"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50557",
+      "name": "Fee Receipt Print Archive"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Fee Receipt Print Archive"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fee Receipt Print Archive ransomware attack (Bavacai, 2026)",
+      "summary": "Fee Receipt Print Archive was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Fee Receipt Print Archive (Bavacai, 2026)",
+      "summary": "Fee Receipt Print Archive a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:07.669Z",
+  "updatedAt": "2026-12-19T05:49:07.669Z"
+}

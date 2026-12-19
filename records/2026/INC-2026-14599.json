@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14599",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:pmp",
+    "hash": "bd6aa72da3bf8fb0b03d8ecb5955dbed25b86d7aadf163ba745b3db9e98d0335"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "pmp inc"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50274",
+      "name": "pmp inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|pmp inc"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "pmp inc ransomware attack (Inc Ransom, 2026)",
+      "summary": "pmp inc was named on the Inc Ransom data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre pmp inc (Inc Ransom, 2026)",
+      "summary": "pmp inc a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:42.425Z",
+  "updatedAt": "2026-12-19T05:48:42.425Z"
+}

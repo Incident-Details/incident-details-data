@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14484",
+  "state": "published",
+  "source": {
+    "key": "rl:hyflock:prefacedatabreaches",
+    "hash": "9eedb9ff3fc3d8f18dc45ccec978c5bdc26785afe3e8856b1acb7e024b9930c0"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "hyflock"
+  ],
+  "victim": {
+    "name": "Preface: Data Breaches"
+  },
+  "actorNames": [
+    "Hyflock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50165",
+      "name": "Preface: Data Breaches"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01459",
+      "name": "Hyflock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "hyflock|Preface: Data Breaches"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/hyflock"
+  ],
+  "texts": {
+    "en": {
+      "title": "Preface: Data Breaches ransomware attack (Hyflock, 2026)",
+      "summary": "Preface: Data Breaches was named on the Hyflock data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Preface: Data Breaches (Hyflock, 2026)",
+      "summary": "Preface: Data Breaches a été désigné sur le site de fuite (extorsion) du groupe Hyflock le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:32.563Z",
+  "updatedAt": "2026-12-19T05:48:32.563Z"
+}

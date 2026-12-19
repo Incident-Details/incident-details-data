@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14608",
+  "state": "published",
+  "source": {
+    "key": "rl:tempest:mayoclinic",
+    "hash": "b7b760add824248340cbdac9cde59504bb7cebd1bd2997f2104b73db3c01e930"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "tempest"
+  ],
+  "victim": {
+    "name": "Mayo Clinic"
+  },
+  "actorNames": [
+    "Tempest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-11392",
+      "name": "Mayo Clinic"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01626",
+      "name": "Tempest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "tempest|MAYO CLINIC (ROCHESTER)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/tempest"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mayo Clinic ransomware attack (Tempest, 2026)",
+      "summary": "Mayo Clinic was named on the Tempest data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mayo Clinic (Tempest, 2026)",
+      "summary": "Mayo Clinic a été désigné sur le site de fuite (extorsion) du groupe Tempest le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:43.214Z",
+  "updatedAt": "2026-12-19T05:48:43.214Z"
+}

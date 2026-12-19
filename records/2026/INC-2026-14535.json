@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14535",
+  "state": "published",
+  "source": {
+    "key": "rl:takahashi:brillio",
+    "hash": "72b08e9107d29e7cfed79c524415ce6aaf31b8bef6972e1cc5930efca7e27257"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "takahashi"
+  ],
+  "victim": {
+    "name": "Brillio"
+  },
+  "actorNames": [
+    "Takahashi"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50213",
+      "name": "Brillio"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01472",
+      "name": "Takahashi",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "takahashi|Brillio"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/takahashi"
+  ],
+  "texts": {
+    "en": {
+      "title": "Brillio ransomware attack (Takahashi, 2026)",
+      "summary": "Brillio was named on the Takahashi data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Brillio (Takahashi, 2026)",
+      "summary": "Brillio a été désigné sur le site de fuite (extorsion) du groupe Takahashi le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:36.944Z",
+  "updatedAt": "2026-12-19T05:48:36.944Z"
+}

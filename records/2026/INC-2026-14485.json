@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14485",
+  "state": "published",
+  "source": {
+    "key": "rl:nightspire:casalsreig",
+    "hash": "30529f155940e542ffb02c5c980fded636576f9f25f79bf7d44d067bcd2056d3"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "nightspire"
+  ],
+  "victim": {
+    "name": "casalsreig"
+  },
+  "actorNames": [
+    "NightSpire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50166",
+      "name": "casalsreig"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01331",
+      "name": "NightSpire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "nightspire|casalsreig"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/nightspire"
+  ],
+  "texts": {
+    "en": {
+      "title": "casalsreig ransomware attack (NightSpire, 2026)",
+      "summary": "casalsreig was named on the NightSpire data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre casalsreig (NightSpire, 2026)",
+      "summary": "casalsreig a été désigné sur le site de fuite (extorsion) du groupe NightSpire le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:32.676Z",
+  "updatedAt": "2026-12-19T05:48:32.676Z"
+}

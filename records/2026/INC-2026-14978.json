@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14978",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:falcosistemas",
+    "hash": "611109dc003b31150397eb2e0e62eb226a978032c97e623e358bfcf91121c7d2"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "FALCO SISTEMAS"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50639",
+      "name": "FALCO SISTEMAS"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|FALCO SISTEMAS"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "FALCO SISTEMAS ransomware attack (Bavacai, 2026)",
+      "summary": "FALCO SISTEMAS was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre FALCO SISTEMAS (Bavacai, 2026)",
+      "summary": "FALCO SISTEMAS a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:14.887Z",
+  "updatedAt": "2026-12-19T05:49:14.887Z"
+}

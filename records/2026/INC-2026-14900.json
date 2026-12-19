@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14900",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:chromevalleylodge",
+    "hash": "34eb13d5ba8df90881ccc468cc0233ad71dd28fe24d2163a5b9b03db56cbd63e"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Chrome Valley Lodge"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50561",
+      "name": "Chrome Valley Lodge"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Chrome Valley Lodge"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Chrome Valley Lodge ransomware attack (Bavacai, 2026)",
+      "summary": "Chrome Valley Lodge was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Chrome Valley Lodge (Bavacai, 2026)",
+      "summary": "Chrome Valley Lodge a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:08.007Z",
+  "updatedAt": "2026-12-19T05:49:08.007Z"
+}

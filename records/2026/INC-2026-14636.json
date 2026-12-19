@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14636",
+  "state": "published",
+  "source": {
+    "key": "rl:run-some-wares:waverlyhealthcenter",
+    "hash": "d8a1cf27269a946e15b14f19ddb15c05c3bb6673f12acb560305db3d6ceb540e"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "runsomewares"
+  ],
+  "victim": {
+    "name": "Waverly Health Center"
+  },
+  "actorNames": [
+    "Run Some Wares"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50308",
+      "name": "Waverly Health Center"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01364",
+      "name": "Run Some Wares",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "run some wares|Waverly Health Center"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/run%20some%20wares"
+  ],
+  "texts": {
+    "en": {
+      "title": "Waverly Health Center ransomware attack (Run Some Wares, 2026)",
+      "summary": "Waverly Health Center was named on the Run Some Wares data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Waverly Health Center (Run Some Wares, 2026)",
+      "summary": "Waverly Health Center a été désigné sur le site de fuite (extorsion) du groupe Run Some Wares le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:45.658Z",
+  "updatedAt": "2026-12-19T05:48:45.658Z"
+}

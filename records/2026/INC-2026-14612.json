@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14612",
+  "state": "published",
+  "source": {
+    "key": "rl:tempest:sportsbikeshop",
+    "hash": "7cbfa2de625e7c4103cae7789fe1a922d3cd441462ca09b29056f93c7a383b11"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "tempest"
+  ],
+  "victim": {
+    "name": "SPORTS BIKE SHOP"
+  },
+  "actorNames": [
+    "Tempest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50285",
+      "name": "SPORTS BIKE SHOP"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01626",
+      "name": "Tempest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "tempest|SPORTS BIKE SHOP"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/tempest"
+  ],
+  "texts": {
+    "en": {
+      "title": "SPORTS BIKE SHOP ransomware attack (Tempest, 2026)",
+      "summary": "SPORTS BIKE SHOP was named on the Tempest data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre SPORTS BIKE SHOP (Tempest, 2026)",
+      "summary": "SPORTS BIKE SHOP a été désigné sur le site de fuite (extorsion) du groupe Tempest le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:43.561Z",
+  "updatedAt": "2026-12-19T05:48:43.561Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14895",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:jgcombatecomerciovarejistademoveis",
+    "hash": "9502b6bc4630091340e2374b5f7bf2521fb82708bab438b4932adf98c5a042a0"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "J G Combate Comercio Varejista De Moveis"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50556",
+      "name": "J G Combate Comercio Varejista De Moveis"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|J G Combate Comercio Varejista De Moveis"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "J G Combate Comercio Varejista De Moveis ransomware attack (Bavacai, 2026)",
+      "summary": "J G Combate Comercio Varejista De Moveis was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre J G Combate Comercio Varejista De Moveis (Bavacai, 2026)",
+      "summary": "J G Combate Comercio Varejista De Moveis a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:07.583Z",
+  "updatedAt": "2026-12-19T05:49:07.583Z"
+}

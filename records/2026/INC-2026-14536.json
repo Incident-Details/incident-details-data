@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14536",
+  "state": "published",
+  "source": {
+    "key": "rl:takahashi:fivesgroup",
+    "hash": "62811dd46836119d46aa8f1ec39bf146fdb5a3cec6f063822cfb216d7fd836f8"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "takahashi"
+  ],
+  "victim": {
+    "name": "Fives Group"
+  },
+  "actorNames": [
+    "Takahashi"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50214",
+      "name": "Fives Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01472",
+      "name": "Takahashi",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "takahashi|Fives Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/takahashi"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fives Group ransomware attack (Takahashi, 2026)",
+      "summary": "Fives Group was named on the Takahashi data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Fives Group (Takahashi, 2026)",
+      "summary": "Fives Group a été désigné sur le site de fuite (extorsion) du groupe Takahashi le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:37.027Z",
+  "updatedAt": "2026-12-19T05:48:37.027Z"
+}

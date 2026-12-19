@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14532",
+  "state": "published",
+  "source": {
+    "key": "rl:osiris2026:macefieldventures",
+    "hash": "8b8f4744847e56b6a5cae9d771b5626ecfd235fa3b1b46fda6dc8539e46af64b"
+  },
+  "disclosedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-15"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "osiris2026"
+  ],
+  "victim": {
+    "name": "macefield ventures"
+  },
+  "actorNames": [
+    "Osiris"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50210",
+      "name": "macefield ventures"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01389",
+      "name": "Osiris",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "osiris2026|macefield ventures"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/osiris2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "macefield ventures ransomware attack (Osiris, 2026)",
+      "summary": "macefield ventures was named on the Osiris data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre macefield ventures (Osiris, 2026)",
+      "summary": "macefield ventures a été désigné sur le site de fuite (extorsion) du groupe Osiris le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-15T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:36.693Z",
+  "updatedAt": "2026-12-19T05:48:36.693Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14709",
+  "state": "published",
+  "source": {
+    "key": "rl:payoutsking:norleegroup",
+    "hash": "f1a811a854dfd52a74ad17fee687595d3c16e551c511cbad26cd12ca30e474b9"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "payoutsking"
+  ],
+  "victim": {
+    "name": "Norlee Group"
+  },
+  "actorNames": [
+    "Payouts King"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50377",
+      "name": "Norlee Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01346",
+      "name": "Payouts King",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "payoutsking|Norlee Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/payoutsking"
+  ],
+  "texts": {
+    "en": {
+      "title": "Norlee Group ransomware attack (Payouts King, 2026)",
+      "summary": "Norlee Group was named on the Payouts King data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Norlee Group (Payouts King, 2026)",
+      "summary": "Norlee Group a été désigné sur le site de fuite (extorsion) du groupe Payouts King le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:51.801Z",
+  "updatedAt": "2026-12-19T05:48:51.801Z"
+}

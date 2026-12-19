@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14873",
+  "state": "published",
+  "source": {
+    "key": "rl:play:tridus",
+    "hash": "c63f38f0a5c3cfa204dca9e1d1205f407677e25e66616f720cd1ce3f207973b2"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "Tridus"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50534",
+      "name": "Tridus"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|Tridus"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tridus ransomware attack (Play, 2026)",
+      "summary": "Tridus was named on the Play data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Tridus (Play, 2026)",
+      "summary": "Tridus a été désigné sur le site de fuite (extorsion) du groupe Play le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:05.738Z",
+  "updatedAt": "2026-12-19T05:49:05.738Z"
+}

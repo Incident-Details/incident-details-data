@@ -1,0 +1,73 @@
+{
+  "id": "INC-2026-14471",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-government-of-nova-scotia",
+    "hash": "ab418ee9311a53d86fb73c1ace925e24c7ca4ccf8a1e5fd7e3c4891ad3cf39e4"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-11-30",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "phishing",
+    "causes": [
+      "ICE-301"
+    ]
+  },
+  "sectors": [
+    "public-administration",
+    "healthcare"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "downstreamOrgs": 2
+  },
+  "victim": {
+    "name": "Government of Nova Scotia"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-48215",
+      "name": "Government of Nova Scotia"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-48216",
+      "name": "Nova Scotia Health"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50149",
+      "name": "IWK Health"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VVW9JUlZSYU81MjBvQkkwRk1YZjZOdjNuMWZTbVhjcElOTHNLYjA4bi13eWRrR2gtazVKRzd4U1BsYUZNcUdSLXdld3dwRlpQQWN6eEo4NDFwTkJnNExwdXF6cWFRREMtUm9NaVg0OTZ4eFhPeXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVXNWY2RWdTljSVUwT19vdWZEZ1l0UzIzVG4zekMxTUI1UTRaTU1ENVdab05Xdlp5ajFHWVJYcV9URnlncG1FRGY4cWVVZ3hiVk5KSDZENjVsODVpOVFwdVRlRjQ3Mmx2TXM2R3FJUHR5cmw1WWdCUks4ZEtsQjI3eGRpZTE5ekRIVGc?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOR05SOVFib2gyZHNXbUdaR3dSd0hPaHptZzJfVlkzLXh3SzVNWVVUQXp6eXU5ZjI1Q09mcF9rWW90LXlINk0wajB6WWlvaUdNRmpaNjRQMXJiS1FyaGdSS0JOTVJaUGFfN1BtOWZNaXZ1VWlncGFlVlNRZGVfY0R0b0Rxclo5NW9nWEw3Y1R6TUhiSklHZE9TMmJlSmF5Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWjFPY0pXOTJHTml1Z1I3Zno4NmJNVXl1dVBQVmlKa2RacVAwOHJwWVJwdDdOQzVXSU10Nm5mcDlSM2tVYTZCZ290YURaMVRuX1VRREtoclAyMTIyNnVRYndJWWViaV9XbmpfSXc2MU9aSW9oMk54YUtXenkwYWxDRXZSTjVabWxNcmJSeDdqMA?oc=5",
+    "https://globalnews.ca/news/12196743/nova-scotia-health-cyberattack/",
+    "https://yourtricounties.ca/possible-cyberattack-on-nova-scotia-health-investigation-underway/",
+    "https://www.insurancebusinessmag.com/ca/news/cyber/criminal-group-leaked-albertans-sins-and-health-numbers-in-government-hack-province-says-601646.aspx"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nova Scotia government: 17,007 files taken after a fake IT-support link",
+      "summary": "Nova Scotia officials said on 17 December 2026 that on 30 November someone posing as IT support got a government employee to click a link, giving access to an internal government system from which 17,007 files belonging to the province, Nova Scotia Health and IWK Health were taken, Global News reported. Deputy minister Jennifer LaPlante said the files were operational documents such as forms and guides and, on the review so far, held no personal information; Nova Scotia Health said no clinical system was compromised and services were not disrupted. People claiming to be a ransomware group, and an unverified claim of patient and employee records, surfaced from 15 December; the province says it is not engaging with them and has informed the RCMP, Halifax Regional Police and the Canadian Centre for Cyber Security."
+    },
+    "fr": {
+      "title": "Gouvernement de la Nouvelle-Écosse : 17 007 fichiers volés via un faux lien",
+      "summary": "Les autorités de la Nouvelle-Écosse ont indiqué le 17 décembre 2026 que, le 30 novembre, une personne se faisant passer pour le soutien informatique a amené un employé du gouvernement à cliquer sur un lien, ouvrant l’accès à un système interne d’où 17 007 fichiers appartenant à la province, à Nova Scotia Health et à IWK Health ont été emportés, selon Global News. La sous-ministre Jennifer LaPlante a précisé qu’il s’agit de documents de fonctionnement, comme des formulaires et des guides, qui ne contiennent pas de renseignements personnels selon l’examen mené jusqu’ici ; Nova Scotia Health affirme qu’aucun système clinique n’a été compromis et que les soins n’ont pas été perturbés. Des personnes se présentant comme un groupe de rançongiciel, ainsi qu’une revendication non vérifiée portant sur des dossiers de patients et d’employés, se sont manifestées à partir du 15 décembre ; la province dit ne pas leur répondre et a avisé la GRC, la police régionale d’Halifax et le Centre canadien pour la cybersécurité."
+    }
+  },
+  "publishedAt": "2026-12-19T05:48:23.939Z",
+  "createdAt": "2026-12-19T05:48:23.939Z",
+  "updatedAt": "2026-12-19T05:48:23.939Z"
+}

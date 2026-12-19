@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14522",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:worldfreight",
+    "hash": "7a0ce551a4957334e3f61a19097ea24201d1d17b9c071d3c0339696ac8f22595"
+  },
+  "disclosedOn": "2026-12-14",
+  "claim": {
+    "claimedOn": "2026-12-14"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "World Freight Company"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50200",
+      "name": "World Freight Company"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|World Freight Company"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "World Freight Company ransomware attack (Qilin, 2026)",
+      "summary": "World Freight Company was named on the Qilin data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre World Freight Company (Qilin, 2026)",
+      "summary": "World Freight Company a été désigné sur le site de fuite (extorsion) du groupe Qilin le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-14T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:35.849Z",
+  "updatedAt": "2026-12-19T05:48:35.849Z"
+}

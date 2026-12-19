@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15005",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:lindahnewpc",
+    "hash": "c341aa2962035be2f5a5b177b6508fe25eb1baaa56709ff90ae979cf58a2fa8e"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Lindah & Newpc"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50666",
+      "name": "Lindah & Newpc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Lindah & Newpc"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lindah & Newpc ransomware attack (Bavacai, 2026)",
+      "summary": "Lindah & Newpc was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Lindah & Newpc (Bavacai, 2026)",
+      "summary": "Lindah & Newpc a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:17.158Z",
+  "updatedAt": "2026-12-19T05:49:17.158Z"
+}

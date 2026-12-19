@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14970",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:shelbycountyindiana",
+    "hash": "4117fc8dc1e2cd73dfb5362318591a1f28fdb20cbf9affdbb3a02a537194912a"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Shelby County, Indiana"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50631",
+      "name": "Shelby County, Indiana"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Shelby County, Indiana"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Shelby County, Indiana ransomware attack (Rhysida, 2026)",
+      "summary": "Shelby County, Indiana was named on the Rhysida data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Shelby County, Indiana (Rhysida, 2026)",
+      "summary": "Shelby County, Indiana a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-18T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:13.957Z",
+  "updatedAt": "2026-12-19T05:49:13.957Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14830",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:conectubosatacadoltdaepp",
+    "hash": "242c1bae4bcbbfcf62d23de518ea027761a312a168f7bd7ebb627b7b4689e817"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Conectubos Atacado Ltda Epp"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50492",
+      "name": "Conectubos Atacado Ltda Epp"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Conectubos Atacado Ltda Epp"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Conectubos Atacado Ltda Epp ransomware attack (Bavacai, 2026)",
+      "summary": "Conectubos Atacado Ltda Epp was named on the Bavacai data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Conectubos Atacado Ltda Epp (Bavacai, 2026)",
+      "summary": "Conectubos Atacado Ltda Epp a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-17T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:49:02.114Z",
+  "updatedAt": "2026-12-19T05:49:02.114Z"
+}

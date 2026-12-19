@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-14707",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:atlantismanagementgroup",
+    "hash": "46eeece8a65b85065424822b3c1ef6a8d98f1d7e68c509c0119137fd034e051d"
+  },
+  "disclosedOn": "2026-12-16",
+  "claim": {
+    "claimedOn": "2026-12-16"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Atlantis Management Group"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50375",
+      "name": "Atlantis Management Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Atlantis Management Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Atlantis Management Group ransomware attack (Qilin, 2026)",
+      "summary": "Atlantis Management Group was named on the Qilin data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Atlantis Management Group (Qilin, 2026)",
+      "summary": "Atlantis Management Group a été désigné sur le site de fuite (extorsion) du groupe Qilin le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-16T12:00:00.000Z",
+  "createdAt": "2026-12-19T05:48:51.632Z",
+  "updatedAt": "2026-12-19T05:48:51.632Z"
+}
