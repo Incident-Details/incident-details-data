@@ -17,7 +17,12 @@
   "countries": [
     "PL"
   ],
+  "figures": {
+    "peopleAffected": 5000
+  },
   "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
     "disrupted": true,
     "service": "halted",
     "reach": "national"
@@ -33,19 +38,20 @@
     }
   ],
   "references": [
-    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-biznesgovpl-gawkowski-prewencyjne-wylaczenie"
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-biznesgovpl-gawkowski-prewencyjne-wylaczenie",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-danebiznesgovpl-mogly-wyciec-dane-5-tys-osob"
   ],
   "texts": {
     "en": {
       "title": "Poland's biznes.gov.pl portal taken offline after cyberattack",
-      "summary": "Poland's Deputy Prime Minister and Digital Affairs Minister Krzysztof Gawkowski confirmed on 11 December 2026 that the government business services portal biznes.gov.pl had been hit by a cyberattack and was taken offline as a precaution. According to CyberDefence24, a team from the Ministry of Development and Technology identified and stopped the attack, and the Central IT Centre (COI) was checking whether linked state services were affected. No data loss was reported and no restoration date was given."
+      "summary": "Poland's Deputy Prime Minister and Digital Affairs Minister Krzysztof Gawkowski confirmed on 11 December 2026 that the government business services portal biznes.gov.pl had been hit by a cyberattack and was taken offline as a precaution. According to CyberDefence24, a team from the Ministry of Development and Technology identified and stopped the attack, and the Central IT Centre (COI) was checking whether linked state services were affected. At first no data loss was reported. On 18 December 2026 the Ministry of Development and Technology said the attack, detected on 11 December, may have exposed the names, email addresses and PESEL numbers of about 5,000 people, held in a token used to access its Data Warehouse application; it notified those people and filed a preliminary notice with the data protection authority UODO, and informed the ABW. The portal is back online."
     },
     "fr": {
       "title": "Pologne : le portail biznes.gov.pl coupé après une cyberattaque",
-      "summary": "Le vice-Premier ministre et ministre polonais du Numérique, Krzysztof Gawkowski, a confirmé le 11 décembre 2026 que le portail public de services aux entreprises biznes.gov.pl avait subi une cyberattaque et avait été coupé par précaution. Selon CyberDefence24, une équipe du ministère du Développement et de la Technologie a repéré et stoppé l’attaque, et le Centre informatique central (COI) vérifiait si des services publics liés étaient touchés. Aucune perte de données n’a été signalée et aucune date de rétablissement n’a été donnée."
+      "summary": "Le vice-Premier ministre et ministre polonais du Numérique, Krzysztof Gawkowski, a confirmé le 11 décembre 2026 que le portail public de services aux entreprises biznes.gov.pl avait subi une cyberattaque et avait été coupé par précaution. Selon CyberDefence24, une équipe du ministère du Développement et de la Technologie a repéré et stoppé l’attaque, et le Centre informatique central (COI) vérifiait si des services publics liés étaient touchés. Dans un premier temps, aucune perte de données n’a été signalée. Le 18 décembre 2026, le ministère du Développement et de la Technologie a indiqué que l'attaque, détectée le 11 décembre, avait pu exposer les noms, adresses e-mail et numéros PESEL d'environ 5 000 personnes, contenus dans un jeton servant à accéder à son application d'entrepôt de données ; il a prévenu les personnes concernées, déposé une notification préliminaire auprès de l'autorité de protection des données UODO et informé l'ABW. Le portail est de nouveau en ligne."
     }
   },
   "publishedAt": "2026-12-13T20:56:06.041Z",
   "createdAt": "2026-12-13T20:56:06.042Z",
-  "updatedAt": "2026-12-13T20:56:06.042Z"
+  "updatedAt": "2026-12-19T05:46:32.000Z"
 }

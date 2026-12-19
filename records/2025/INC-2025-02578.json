@@ -8,7 +8,8 @@
   "disclosedOn": "2025-06-12",
   "occurredOn": "2024-10-16",
   "classification": {
-    "confidence": "confirmed"
+    "confidence": "confirmed",
+    "impact": "extortion"
   },
   "sectors": [
     "healthcare"
@@ -18,6 +19,11 @@
   ],
   "figures": {
     "peopleAffected": 1669853
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "disrupted": true
   },
   "victim": {
     "name": "Central Kentucky Radiology"
@@ -31,19 +37,21 @@
   ],
   "references": [
     "https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf",
-    "https://www.in.gov/attorneygeneral/consumer-protection-division/id-theft-prevention/"
+    "https://www.in.gov/attorneygeneral/consumer-protection-division/id-theft-prevention/",
+    "https://www.hipaajournal.com/central-kentucky-radiology-hipaa-settlement/",
+    "https://databreaches.net/2026/12/17/hhs-office-for-civil-rights-settles-ransomware-investigation-of-central-kentucky-radiology-pllc/"
   ],
   "texts": {
     "en": {
       "title": "Central Kentucky Radiology: breach affecting 1,669,853 people, filed with 2 US regulators",
-      "summary": "Central Kentucky Radiology notified the US Department of Health and Human Services' Office for Civil Rights and the Indiana Attorney General of a breach affecting 1,669,853 people, which the filings date to 16 October 2024. The first filing on record is dated 12 June 2025. The registers give the cause as a hacking or IT incident. This record is built from the regulators' registers alone and says nothing they do not."
+      "summary": "Central Kentucky Radiology notified the US Department of Health and Human Services' Office for Civil Rights and the Indiana Attorney General of a breach affecting 1,669,853 people, which the filings date to 16 October 2024. The first filing on record is dated 12 June 2025. The registers give the cause as a hacking or IT incident. This record is built from the regulators' registers alone and says nothing they do not. On 17 December 2026 HHS OCR announced that Central Kentucky Radiology paid $185,000 and agreed to a two-year corrective action plan to settle its investigation of a ransomware attack between 16 and 18 October 2024, in which an intruder copied files and deployed ransomware; OCR cited a failure to carry out an accurate risk analysis (The HIPAA Journal). The OCR account gives 166,953 people affected, against 1,669,853 in the registers."
     },
     "fr": {
       "title": "Central Kentucky Radiology : violation touchant 1 669 853 personnes, déclarée à 2 autorités américaines",
-      "summary": "Central Kentucky Radiology a déclaré au Bureau des droits civils du ministère américain de la Santé et au procureur général de l’Indiana une violation touchant 1 669 853 personnes, que les déclarations datent du 16 octobre 2024. La première déclaration recensée est datée du 12 juin 2025. Les registres donnent pour cause un piratage ou un incident informatique. Cette fiche repose sur les seuls registres des autorités et ne dit rien de plus qu’eux."
+      "summary": "Central Kentucky Radiology a déclaré au Bureau des droits civils du ministère américain de la Santé et au procureur général de l’Indiana une violation touchant 1 669 853 personnes, que les déclarations datent du 16 octobre 2024. La première déclaration recensée est datée du 12 juin 2025. Les registres donnent pour cause un piratage ou un incident informatique. Cette fiche repose sur les seuls registres des autorités et ne dit rien de plus qu’eux. Le 17 décembre 2026, le Bureau des droits civils (OCR) du ministère américain de la Santé a annoncé que Central Kentucky Radiology avait payé 185 000 dollars et accepté un plan de mise en conformité de deux ans pour clore son enquête sur une attaque par rançongiciel survenue du 16 au 18 octobre 2024, au cours de laquelle un intrus a copié des fichiers puis déployé le rançongiciel ; l'OCR lui reproche l'absence d'analyse de risques rigoureuse (The HIPAA Journal). Le compte rendu de l'OCR fait état de 166 953 personnes touchées, contre 1 669 853 dans les registres."
     }
   },
   "publishedAt": "2026-11-28T17:01:28.079Z",
   "createdAt": "2026-11-28T17:01:28.080Z",
-  "updatedAt": "2026-11-28T20:28:17.248Z"
+  "updatedAt": "2026-12-19T05:46:15.000Z"
 }

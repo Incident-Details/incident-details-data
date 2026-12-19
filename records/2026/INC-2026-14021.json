@@ -6,11 +6,12 @@
     "hash": "75f1673f5d84e4b7171bf18151562f7d9c0e9c311850ee62f09f16674d577180"
   },
   "disclosedOn": "2026-12-09",
+  "confirmedOn": "2026-12-11",
   "claim": {
     "claimedOn": "2026-12-09"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
@@ -23,6 +24,10 @@
     "leak-site",
     "n0n"
   ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
   "victim": {
     "name": "Gumtree"
   },
@@ -46,19 +51,21 @@
     "ransomlook": "n0n|Gumtree"
   },
   "references": [
-    "https://www.ransomlook.io/group/n0n"
+    "https://www.ransomlook.io/group/n0n",
+    "https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
+    "https://startwithidentity.com/blog/2026-12-11-gumtree-tells-users-to-change-passwords-after-attackers-copied-names-emails-and-password-hashes/"
   ],
   "texts": {
     "en": {
-      "title": "Gumtree ransomware attack (n0n, 2026)",
-      "summary": "Gumtree was named on the n0n data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Gumtree: names, emails and password hashes copied",
+      "summary": "Gumtree was named on the n0n data-leak (extortion) site on 9 December 2026. The record rests on the group's listing, as RansomLook recorded it. On 11 December 2026 Gumtree told users that an unauthorised party had temporary access to part of its systems and copied names, email addresses, hashed passwords and, where given, phone numbers, but no card or bank details, and asked them to change their passwords; it gave no number of affected users. No source has linked the notice to n0n's listing."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Gumtree (n0n, 2026)",
-      "summary": "Gumtree a été désigné sur le site de fuite (extorsion) du groupe n0n le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Gumtree : noms, e-mails et mots de passe hachés copiés",
+      "summary": "Gumtree a été désigné sur le site de fuite (extorsion) du groupe n0n le 9 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée. Le 11 décembre 2026, Gumtree a informé ses utilisateurs qu'un tiers non autorisé avait eu un accès temporaire à une partie de ses systèmes et copié noms, adresses e-mail, mots de passe hachés et, le cas échéant, numéros de téléphone, sans données de carte ni bancaires, et leur a demandé de changer de mot de passe ; il n'a pas donné le nombre d'utilisateurs touchés. Aucune source n'a relié cet avis à la revendication de n0n."
     }
   },
   "publishedAt": "2026-12-09T12:00:00.000Z",
   "createdAt": "2026-12-10T06:01:55.182Z",
-  "updatedAt": "2026-12-10T06:01:55.182Z"
+  "updatedAt": "2026-12-19T05:46:15.000Z"
 }

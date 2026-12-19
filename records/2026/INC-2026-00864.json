@@ -7,12 +7,31 @@
   },
   "eventKey": "chain:origin-arara",
   "disclosedOn": "2026-11-09",
+  "occurredOn": "2026-10-27",
+  "confirmedOn": "2026-10-29",
   "classification": {
-    "confidence": "reported"
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
   },
   "sectors": [
     "information"
   ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 82035384
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true,
+    "downstreamOrgs": 369
+  },
   "rated": "PB:V/PS:1/OB:V/OS:1/SB:N/SS:0/H:P-PRI1+O-TRU1+O-FUN1",
   "victim": {
     "name": "Arara"
@@ -27,19 +46,21 @@
   "references": [
     "https://www.infosecurity-magazine.com/news/email-sega-customers-vendor-breach/",
     "https://cybersecuritynews.com/sega-confirms-data-breach/",
-    "https://betanews.com/article/sega-newsletter-data-breach/"
+    "https://betanews.com/article/sega-newsletter-data-breach/",
+    "https://scan.netsecurity.ne.jp/article/2026/12/17/57079.html",
+    "https://www.arara.com/dcms_media/other/arara_20261204.pdf"
   ],
   "texts": {
     "en": {
-      "title": "Breach at Arara, reported by one organisation reached through it",
-      "summary": "Arara has no report of its own on record. SEGA says it was reached through a breach of Arara. This record stands for that breach, as the origin of the event, and is built only from what that record states; it carries no figure of its own."
+      "title": "Arara: SQL injection exposes 82 million email addresses",
+      "summary": "Arara, the PayCloud Holdings subsidiary that runs the Arara Message email delivery service, said on 4 December 2026 that an SQL injection flaw on the service's servers let a third party obtain server connection details from 27-28 October and use them to enter client companies' dedicated environments on 29-30 October and take database contents. The intruder took 82,035,384 email addresses, counted after duplicates and not equal to people, with names, gender, dates of birth, phone numbers, member numbers or addresses depending on the client, from 369 client companies. It also sent up to about 7.13 million suspicious emails from the platform. Arara halted the service on 31 October, reported to the police and the Personal Information Protection Commission, and is rebuilding it in a new environment."
     },
     "fr": {
-      "title": "Compromission de Arara, rapportée par une organisation atteinte par son intermédiaire",
-      "summary": "Aucun rapport propre à Arara n’est recensé. SEGA dit avoir été atteinte à la suite d’une compromission de Arara. Cette fiche tient lieu de cette compromission, origine de l’événement, et ne repose que sur ce que cette fiche établit ; elle ne porte aucun chiffre propre."
+      "title": "Arara : une injection SQL expose 82 millions d'adresses e-mail",
+      "summary": "Arara, filiale de PayCloud Holdings qui exploite le service d'envoi d'e-mails Arara Message, a indiqué le 4 décembre 2026 qu'une faille d'injection SQL sur les serveurs du service avait permis à un tiers d'obtenir, les 27 et 28 octobre, des informations de connexion aux serveurs, puis de pénétrer les 29 et 30 octobre dans les environnements dédiés de ses clients et d'en extraire le contenu des bases de données. L'intrus a pris 82 035 384 adresses e-mail, comptées sans doublons et distinctes du nombre de personnes, avec selon les clients noms, sexe, dates de naissance, téléphones, numéros de membre ou adresses, chez 369 entreprises clientes. Il a aussi envoyé jusqu'à environ 7,13 millions d'e-mails suspects depuis la plateforme. Arara a arrêté le service le 31 octobre, a alerté la police et la Commission de protection des informations personnelles, et le reconstruit dans un nouvel environnement."
     }
   },
   "publishedAt": "2026-11-28T09:47:20.414Z",
   "createdAt": "2026-11-28T09:47:20.415Z",
-  "updatedAt": "2026-12-02T16:11:57.725Z"
+  "updatedAt": "2026-12-19T05:46:15.000Z"
 }

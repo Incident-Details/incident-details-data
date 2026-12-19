@@ -6,12 +6,17 @@
     "hash": "35e756d606735229935206826213dea779bab6ded34f48f355ab51a02bf46b35"
   },
   "disclosedOn": "2026-12-12",
+  "confirmedOn": "2026-12-16",
   "claim": {
-    "claimedOn": "2026-12-12"
+    "claimedOn": "2026-12-12",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-16",
+    "responseSource": "https://globalnews.ca/news/12195530/alberta-government-cyberattack/",
+    "checkedOn": "2026-12-19"
   },
   "classification": {
-    "confidence": "claimed",
-    "impact": "extortion",
+    "confidence": "confirmed",
+    "impact": "data-theft",
     "motive": "financial",
     "actorType": "criminal"
   },
@@ -23,6 +28,10 @@
     "leak-site",
     "azurgroup"
   ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "special"
+  },
   "victim": {
     "name": "State of Alberta"
   },
@@ -46,19 +55,39 @@
     "ransomlook": "azur group|State of Alberta (Canada)"
   },
   "references": [
-    "https://www.ransomlook.io/group/azur%20group"
+    "https://www.ransomlook.io/group/azur%20group",
+    "https://globalnews.ca/news/12195530/alberta-government-cyberattack/",
+    "https://www.insurancebusinessmag.com/ca/news/cyber/criminal-group-leaked-albertans-sins-and-health-numbers-in-government-hack-province-says-601646.aspx",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3ROOTZDMURQTWViMzA1TjZZZXdiUTNvT0FmVW0zQ01HdExUQ3ZEM1dpQzJCUGRraGRmaHVQZXNVN0FMb1h3VFFYRGt5dUJ2VFhjRUVfMVlqdkZaRThfTlFvOFJuMzFFTjAyNkE0N3hudUtEOVN6akZsd0tuLXZGOVFFQnI5QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdENicXY5ajlCYVpqOEw5UmRrV0p5bF9Yb2JjYzJjWHV4THpXakhvTWJhZHdpOVFfMHFGbm9fVXFvbzA2OVRXMzRTYUJQdFhMaHA5akh6N0FjdERDTUNNTElubVdhU0k5Q3hxVHdOaGdzd0txMWJoM1hCWDU0SFB2dDg2Y2MwZw?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYmlqUGx6T2hZSFVVb0J2Q09aNFRaRDY5cFFPZ2NnVlo2d2VVLWtLN3BsQkFXQ0pfNjVWNXhCakRpeEFCS2VEdUFYWkR1TE9TYUs4WmFRb2phY0hiTy1oNFRHQzJQMk1pcklUcEpIYVVtU2EwdklFVHhWcTdMNzBoclo5Y04xTXczWXY4ag?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPempaUmdhTUJmUmNVZXBqQXNod3N0MW8taUFJcmhhZGF1a0VfMnFmU0pQTUlPaTlCbnNZYTZ5eDYzaFFuanVfMU9YdXhTSVk1QUVKZ05tVTc3NWVteTA3Q2JqM1IyemVNVHZfQ1ZBMHNQNXJ4aloxZmY5anp1eUctQ0owNA?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTUxoWWlUQnZ4TlNNUVMxeEVJRjhmY3NrM0d6ZmtGRjFPNG0xV2x5cDNKWklrOWhKM3hfS0lyeVNKb1VGWmh0Q2pVblRteG9zVGdDaVJlcWFsWURZSzVZRDNKRUEtSnRvbFRhUjFCOFN4QXM0ck5IeHEtUXA1dHV2OW5rOHYwRUxEcnViWW9oUVdFTEF6TVRaY01RZ24?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZHJoSGE4QVNvYnEwM2M5OUFHVzVSTndQZEt5TXBMZllxS0dKbGcySU1yNE51TGF6MHRVanJRUWxpM2NCMVZ0eDlvN21ScEV3enpSSHV6Q0lScjFBY05EanFKYlRSTW1jRG1iQ3V1V001ZkNSX0ZGQnBKQlJsSW5ZWnRZQXpXenBUNkpqRDR6SkM5V09HSll6MFBGbW5LNlZ4cWRiVlZGUXo2ZWtPbFRkcHNmclNaTl9YdWRrMXBrWXI5MHFwRXc?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZk5OZmMwamU5aXppY1hCdElta3NBeUNuQmszemxpck1MZVd1bWhBN185T0lWS1QxZUVvck14eUU3bXpPM0hvVnRkZjdvdDZHOVNuTFpNYkFmZ3dpVUgyd3JaZ1JheHE2QzZOeWUtV2l0VWIwaUNJX0FaYVc1Tlp2VUhyYXYzMmgxcFZ3VzhNX295Q2R0TUJ1bg?oc=5",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTTJwQkxHLUNoZWVxUFVYWVV4TTdlZ2xVUU9Xb2JmanZDMDBoZ19KMkg4OFlCeHJSQTNPWDlNX2trZGloUTJYdGlDZDBDRUtyRFVhU3lwZ203cFRJdm5tQi1xMi1VODFjeFJEUXpER2FjTGtzODdIbDY4ZjhCVjA3S0Jjemk1bWFaMFFaemRXWFBJNlhOVm9JeWplOGFTTFhTT2RFamR2N1J4UURlb0VPLXZVNk9Pd0poUmp0dmtjSldNcnZtQ2JoS3hObW1xd0xoSWpR0gHYAUFVX3lxTE5RcHpKNXFSeEFDRkJoX25Ccm05MGZqek9ERnE2ODk0LXRqVzhtZVJQVVdkaHZlUzNHVHBVLWJRSE5iWXJIN2lTM00tX0lkNmdrS004NEtQQWlPamtMYjg1Zm1jajlFT3RyZFc3YWRZRWV4dUhRODRaRHh6bVFjUDB0X3NLTVpicXVDRWdha3F2WUtRN3cycFVneURWQ3FXazBLd21mTlVUdExVM3ZLbndER0VSY0IydWtZVnNid2tsZ3pFMXl0QV9VaTFuUnVfSjJRYU9lNkROVA?oc=5",
+    "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUkRaMGpSZFV0MXpmeEl3SjN3dUwyeTM3Nk5KWTBvVTRkekFhVURJQXY2RDlqQlpsTGVIVWtpZURDU2JIWjl6U3R0TERHUzZwazJGVjljd0VRQ2FJYTViOXpHaE5Wb1N2VjlNcGZEZlZGdzNPTlZLQm0yLXB2NHlmeHhacDlTbUxvZXNZSWJMMlRfZEtBT0trbDhkUkxZdjN0OWYzd19ralZvN0xNa1hLS0NBWHNEbjFVVjVUYzk3X1NIVGRTYU1vS29IS21sTWhrN0JOd1BSQkVLdzd1X24ycC1iWWN5OXFQQm1DSWhIeG9QNGhGSXFHNFM4R1c?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVE8yUGhsTElQY2drdnJlLW5FSms4OG4yMEc2Vndia1FFd1dLYW4wMVZkNU1jdlZsMGdSWnRtVUY0RHFlcGFfRzJTNjRvUzR0UzRubi1qRFBHZjFGOEI4OVpEQzRnRWR4eHJPbGFGbGM5R1FES2NlN0JyVnZHM2psMDF4a3pHenA4bUtPcmdIX1FPMWRPZFhR?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTFozTmZkTWNTek9KdGFDZG1mOFdQTjA0dWhyUHhzV2JYdjMwSmNxTXFrMGRzc1UycVNhMGNxMEtXRjFBdmp3RXM5cHhlQUNSWllKUEloRGF5T2daSW0wVlNSX2hFUVhTanR5TGNWVEFpV2k1cGxsSmk5Rk9PWWphaHVnTUhIZTJkczRhQmo0bmRPYW40TUFLVnpZSmJSdkt4QnJuZm1kd0pja2R3czc0M1F4Z0o?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzRzOG9oSWZZYkE3XzRkTzY5OURtNzZyT0p2cUs1ZjVobnFQanFNSFVXMl83dTlpbWFyYk9ROG1FU2RXYWNPbnJubmdpb3FUU09DTmtUMF9iVDFfMk51YTNyOEZXUVRmTlFPVEVjSlpVWnlEUEtvbi1Qc1Npcmo5TDBvdWNLUDNzUmlwWnQ4S0xsT3ZoUmxSMDZ3?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWDNsejBSRDI2eEpEcGoteHBFSTVqXzJCTnI5NS1fUXRreGZXVmp6TDNkcklZU2lsSHZvTG5oMVNUeVlvbTdfQWVmanlicWIxSV9wS1duWlhkUjRxWXk5SDdYLUpuRXFGU2RQNnlLNFVWNkJwMDZZNldyVFZkTS1CdVhjbXE?oc=5",
+    "https://www.ctvnews.ca/edmonton/article/province-confirms-cybersecurity-breach-hours-after-smith-says-alberta-at-the-forefront-of-patching/",
+    "https://www.bnnbloomberg.ca/business/politics/2026/12/14/no-evidence-of-data-breach-alberta-minister-responds-to-government-data-theft-claims/",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYd1FncENvSm1wZGpzV0N4UGVDeE85dlZQWmVDSHhPY1BiQ0plOFMwc3IxUEtpWEtMOFoyd0J6U2JqeDN3OFZNZWRjNGYtb1BWcDdhb2ZiM08xZ0ItXzdlN0FBQ3dvZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdDUzS2I4RlFZMXpDbXkyMXRzYkxfcUZBVldfdnVwSTlnMXhEUXRBWThmM2JwNHN3cmNCNTJtRVE5NTh1alhhWWhvc0lKUm5Pc0tGbW1USkpucVMyWmQwamlGeXFtcUhyR2psT0w0bThLWVFIVEZBdVlPODlGdU9zdFloS3o1OWRkUTZUN0tlbHJLZV9UZnI1dkhCZHNqUE91QzA4MllCcE9Hcm1HaVdtRGxrZ1pDdzdZemtPRm1aTTJHQQ?oc=5",
+    "https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/"
   ],
   "texts": {
     "en": {
-      "title": "State of Alberta ransomware attack (Azur Group, 2026)",
-      "summary": "State of Alberta was named on the Azur Group data-leak (extortion) site on 12 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Government of Alberta: Albertans' SINs and health numbers leaked",
+      "summary": "A group calling itself Azur listed the State of Alberta on its leak site on 12 December 2026. On 16 December Technology Minister Nate Glubish confirmed that some personal information of Albertans had been accessed, after his office had said it had no evidence of a breach. Deputy Minister Ron Anderson said on 17 December that 523 GB was taken from a government training system holding a mix of real and fabricated records, and that names, dates of birth, addresses, social insurance numbers and health care numbers are now online; the number of people affected is not known, no ransom was demanded, and police have been notified."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre State of Alberta (Azur Group, 2026)",
-      "summary": "State of Alberta a été désigné sur le site de fuite (extorsion) du groupe Azur Group le 12 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Gouvernement de l’Alberta : NAS et numéros d’assurance maladie divulgués",
+      "summary": "Un groupe se présentant comme Azur a inscrit le State of Alberta sur son site de fuite le 12 décembre 2026. Le 16 décembre, le ministre de la Technologie Nate Glubish a confirmé que des renseignements personnels d’Albertains avaient été consultés, alors que son cabinet affirmait jusque-là n’avoir aucune preuve d’intrusion. Le sous-ministre Ron Anderson a précisé le 17 décembre que 523 Go avaient été emportés d’un système de formation du gouvernement mêlant données réelles et fictives, et que des noms, dates de naissance, adresses, numéros d’assurance sociale et numéros d’assurance maladie se trouvent désormais en ligne ; le nombre de personnes touchées n’est pas connu, aucune rançon n’a été demandée et la police a été avisée."
     }
   },
   "publishedAt": "2026-12-12T12:00:00.000Z",
   "createdAt": "2026-12-13T05:49:11.756Z",
-  "updatedAt": "2026-12-13T05:49:11.756Z"
+  "updatedAt": "2026-12-19T05:46:15.000Z"
 }
