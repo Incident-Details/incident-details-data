@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15117",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:iqvia",
+    "hash": "1a3d5af2a098919c0813616edda7e663ba05d40543173299aa73c8edc4c38034"
+  },
+  "disclosedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "iqvia.com"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50774",
+      "name": "iqvia.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|iqvia.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "iqvia.com ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "iqvia.com was named on the 2027 Dataleaks data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre iqvia.com (2027 Dataleaks, 2026)",
+      "summary": "iqvia.com a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-20T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:13.914Z",
+  "updatedAt": "2026-12-20T05:52:13.914Z"
+}

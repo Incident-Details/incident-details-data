@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15065",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-collec-holdings",
+    "hash": "039ce3f5eacdc9807ab55d60052fe37f9d287c5b787bba5563bf98706fbd35ab"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Collec Holdings"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50723",
+      "name": "Collec Holdings"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261218599673.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Collec Holdings: web service server holding member data accessed",
+      "summary": "Collec Holdings said in a TDnet filing on 18 December 2026 that on 14 December it confirmed unauthorised access to the server of web services run by the group and its subsidiary Sanjunanado. The company says it found traces of access to a server storing personal data including member information, blocked the attacker and suspended the web services that may have been affected, some of which remain unavailable. It says the scope is still under investigation, that its web services hold no card data, and that it will contact affected people once the scope is known."
+    },
+    "fr": {
+      "title": "Collec Holdings : un serveur contenant des données de membres visité",
+      "summary": "Collec Holdings a indiqué dans un avis TDnet du 18 décembre 2026 avoir confirmé le 14 décembre un accès non autorisé au serveur des services web exploités par le groupe et sa filiale Sanjunanado. L'entreprise dit avoir trouvé des traces d'accès à un serveur stockant des données personnelles, dont des informations de membres, avoir bloqué l'attaquant et suspendu les services web susceptibles d'être touchés, dont certains restent indisponibles. Elle précise que l'ampleur est encore à l'étude, que ses services web ne détiennent pas de données de carte et qu'elle contactera les personnes concernées une fois l'ampleur connue."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:26.338Z",
+  "createdAt": "2026-12-20T05:51:26.339Z",
+  "updatedAt": "2026-12-20T05:51:26.339Z"
+}

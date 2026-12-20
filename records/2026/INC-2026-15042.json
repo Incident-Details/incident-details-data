@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15042",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-kinjiro",
+    "hash": "c7997be2c55f9f5ff01adc5030dc752f9ff3f9dbdec3437e6aff2ab8e8691678"
+  },
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "resolved"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Kinjiro"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50702",
+      "name": "Kinjiro"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261214596159.pdf",
+    "https://www.release.tdnet.info/inbs/140120261218599571.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kinjiro takes its attendance and HR cloud services offline after intrusion",
+      "summary": "Kinjiro, a Japanese provider of time-and-attendance and HR software, said on TDnet on 14 December 2026 that it detected suspicious traffic in its service environment on 10 December, found traces of unauthorised access, and from 20:50 that day shut down its Kinjiro Enterprise cloud, Kinjiro Lite/Smart cloud and KSB for SaaS services. In a second report on 18 December it said it rebuilt the services in a new environment and began restarting them at 13:00 that day. The company says it has found no leak or alteration of customer data and no secondary harm so far, and that its investigation with outside specialists continues."
+    },
+    "fr": {
+      "title": "Kinjiro coupe ses services RH en nuage après une intrusion",
+      "summary": "Kinjiro, éditeur japonais de logiciels de gestion des temps et des ressources humaines, a indiqué sur TDnet le 14 décembre 2026 avoir détecté un trafic suspect dans son environnement de services le 10 décembre, trouvé des traces d'accès non autorisé et arrêté à partir de 20 h 50 ce jour-là ses services Kinjiro Enterprise, Kinjiro Lite/Smart et KSB for SaaS en nuage. Dans un second rapport du 18 décembre, il précise avoir reconstruit les services dans un nouvel environnement et commencé à les relancer à 13 h ce jour-là. L'entreprise affirme n'avoir constaté à ce stade ni fuite ni altération des données clients, ni dommage secondaire, et poursuivre l'enquête avec des spécialistes externes."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:24.570Z",
+  "createdAt": "2026-12-20T05:51:24.571Z",
+  "updatedAt": "2026-12-20T05:51:24.571Z"
+}

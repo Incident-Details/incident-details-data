@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15129",
+  "state": "published",
+  "source": {
+    "key": "rl:shiba:brady",
+    "hash": "0d3776c7880764150e1bc5a357928ce984c396289fbaeca10e20fa77b205e5ef"
+  },
+  "disclosedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "shiba"
+  ],
+  "victim": {
+    "name": "Brady"
+  },
+  "actorNames": [
+    "Shiba"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50786",
+      "name": "Brady"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01455",
+      "name": "Shiba",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "shiba|Brady"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/shiba"
+  ],
+  "texts": {
+    "en": {
+      "title": "Brady ransomware attack (Shiba, 2026)",
+      "summary": "Brady was named on the Shiba data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Brady (Shiba, 2026)",
+      "summary": "Brady a été désigné sur le site de fuite (extorsion) du groupe Shiba le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-20T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:14.734Z",
+  "updatedAt": "2026-12-20T05:52:14.734Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15047",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-golf-do",
+    "hash": "f4bd117869d8ee56c32fd0f8ddf86bc30d96970a0589a4435bee811d79335407"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 29750
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Golf Do"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50707",
+      "name": "Golf Do"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261215597326.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Golf Do: online shop enquiry data of 29,750 people leaked",
+      "summary": "Golf Do, a Japanese second-hand golf equipment retailer, said in a TDnet filing on 15 December 2026 that customers reported unexpected password-reset emails on 14 December, and that its investigation found an outsider had exploited a vulnerability in the program behind the enquiry function of the Golf Do! Online Shop. The company says the names of 29,750 people who sent enquiries leaked, along with name readings and email addresses for some, and any address or phone number written in the message text; passwords and payment data were not involved. It fixed the program on 14 December, has seen no account misuse, and is reporting to the Personal Information Protection Commission and JIPDEC."
+    },
+    "fr": {
+      "title": "Golf Do : données de demandes de 29 750 personnes divulguées",
+      "summary": "Golf Do, détaillant japonais de matériel de golf d'occasion, a indiqué dans un avis TDnet du 15 décembre 2026 que des clients avaient signalé le 14 décembre des e-mails de réinitialisation de mot de passe inattendus, et que son enquête avait montré qu'un tiers avait exploité une vulnérabilité du programme gérant les demandes de contact du Golf Do! Online Shop. L'entreprise affirme que les noms de 29 750 personnes ayant envoyé une demande ont fuité, avec pour certaines la lecture du nom et l'adresse e-mail, ainsi que toute adresse ou tout numéro de téléphone écrit dans le message ; les mots de passe et données de paiement ne sont pas concernés. Elle a corrigé le programme le 14 décembre, n'a constaté aucun usage frauduleux de compte et fait les déclarations à la Commission de protection des informations personnelles et au JIPDEC."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:24.917Z",
+  "createdAt": "2026-12-20T05:51:24.917Z",
+  "updatedAt": "2026-12-20T05:51:24.917Z"
+}

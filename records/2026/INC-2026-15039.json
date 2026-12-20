@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15039",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-athene",
+    "hash": "048060711f5876f6da59f102991bb0bda3e84d53a33e1209a2886faf383738de"
+  },
+  "disclosedOn": "2026-12-14",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Athene"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50698",
+      "name": "Athene"
+    }
+  ],
+  "references": [
+    "https://ciso.economictimes.indiatimes.com/news/data-breaches/apollos-athene-reveals-data-breach-as-ai-fuelled-hacks-surge/136744885",
+    "https://www.claimsjournal.com/news/national/2026/12/15/341822.htm"
+  ],
+  "texts": {
+    "en": {
+      "title": "Athene: personal data of a substantial number of people accessed",
+      "summary": "Athene, the retirement-services insurer owned by Apollo Global Management, said in a filing on 14 December 2026 that it detected unauthorised activity on some of its systems on 9 December, took certain systems offline and found that the activity allowed access to personal information of a substantial number of individuals, Claims Journal reported. Athene did not give a number; it says the incident has not materially affected operations, that it has found no evidence of lost customer funds and keeps paying policyholders and annuity clients. It has engaged outside cybersecurity experts, reported the matter to law enforcement, notified regulators and plans to notify affected individuals as required."
+    },
+    "fr": {
+      "title": "Athene : données personnelles d'un nombre important de personnes consultées",
+      "summary": "Athene, l'assureur spécialisé dans l'épargne retraite détenu par Apollo Global Management, a indiqué dans un document déposé le 14 décembre 2026 avoir détecté le 9 décembre une activité non autorisée sur certains de ses systèmes, en avoir mis plusieurs hors ligne et constaté que cette activité avait permis d'accéder aux informations personnelles d'un nombre important de personnes, selon Claims Journal. Athene n'a pas donné de chiffre ; il affirme que l'incident n'a pas eu d'effet significatif sur son activité, qu'aucune perte de fonds de clients n'a été constatée et qu'il continue de payer ses assurés et clients de rentes. Il a fait appel à des experts externes, signalé les faits aux forces de l'ordre, informé les régulateurs et prévoit de prévenir les personnes concernées comme la loi l'exige."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:24.300Z",
+  "createdAt": "2026-12-20T05:51:24.301Z",
+  "updatedAt": "2026-12-20T05:51:24.301Z"
+}

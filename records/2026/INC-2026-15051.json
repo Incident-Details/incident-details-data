@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15051",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-swica",
+    "hash": "a2b624d311392a948499d016fd38482b82e79b9ff8891f8645c95da30d5b40d6"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Swica"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50710",
+      "name": "Swica"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/digital/datenschutz/793682601-feldschloesschen-swica-und-deloitte-wurden-gehackt"
+  ],
+  "texts": {
+    "en": {
+      "title": "Swica: employee details and internal documents taken via a provider",
+      "summary": "Swiss health and accident insurer Swica said that attackers obtained internal information through a security gap at an external service provider, watson reported on 15 December 2026. According to Swica, some non-sensitive employee information and a small number of internal documents without special confidentiality were affected, while the data of insured people and its core systems were not. The insurer says the gaps have been closed and that investigations with outside specialists are continuing; it has not named the provider or said when the intrusion took place."
+    },
+    "fr": {
+      "title": "Swica : données d'employés et documents internes dérobés via un prestataire",
+      "summary": "L'assureur maladie et accidents suisse Swica a indiqué que des attaquants avaient obtenu des informations internes en exploitant une faille chez un prestataire externe, selon watson le 15 décembre 2026. D'après Swica, quelques informations non sensibles sur des employés et un petit nombre de documents internes sans confidentialité particulière sont concernés, tandis que les données des assurés et ses systèmes centraux ne l'ont pas été. L'assureur dit avoir comblé les failles et poursuivre les investigations avec des spécialistes externes ; il n'a ni nommé le prestataire ni précisé la date de l'intrusion."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:25.194Z",
+  "createdAt": "2026-12-20T05:51:25.194Z",
+  "updatedAt": "2026-12-20T05:51:25.194Z"
+}

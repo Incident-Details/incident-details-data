@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15087",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:jgtwistretail",
+    "hash": "c90153042e473b2bc1fbcab5e9910767377f52c521bdbc191c25b19ed8fa9fc8"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "J. & G. Twist (Retail) Limited"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50745",
+      "name": "J. & G. Twist (Retail) Limited"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|J. & G. Twist (Retail) Limited"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "J. & G. Twist (Retail) Limited ransomware attack (Bavacai, 2026)",
+      "summary": "J. & G. Twist (Retail) Limited was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre J. & G. Twist (Retail) Limited (Bavacai, 2026)",
+      "summary": "J. & G. Twist (Retail) Limited a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:11.667Z",
+  "updatedAt": "2026-12-20T05:52:11.667Z"
+}

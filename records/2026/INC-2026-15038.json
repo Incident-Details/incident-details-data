@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15038",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-aj-bell",
+    "hash": "580fda475b0452011efbf84277d5c20630e86ab3ddd530df0b44f0359cb68f86"
+  },
+  "disclosedOn": "2026-12-14",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "AJ Bell"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50697",
+      "name": "AJ Bell"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+    "https://www.itpro.com/cyber-resilience/data-breaches/aj-bell-cyber-attack-what-we-know-so-far-as-investment-firm-confirms-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "AJ Bell: intruder accessed some customers' account information",
+      "summary": "UK investment platform AJ Bell said in mid-December 2026 that an unauthorised third party had accessed account information of a small number of its customers, according to ITPro on 15 December. AJ Bell says no customer assets or investments were accessed, that it is contacting the customers concerned, who may be targeted by phishing, and that it is working with the Information Commissioner's Office, the Financial Conduct Authority and the National Cyber Security Centre. It has not said what data was involved, how many customers are affected or how the intruder got in; the disclosure came days after Hargreaves Lansdown reported a breach, with no link established."
+    },
+    "fr": {
+      "title": "AJ Bell : un intrus a consulté des informations de comptes clients",
+      "summary": "La plateforme d'investissement britannique AJ Bell a indiqué mi-décembre 2026 qu'un tiers non autorisé avait consulté des informations de compte d'un petit nombre de ses clients, selon ITPro le 15 décembre. AJ Bell affirme qu'aucun actif ni placement de client n'a été touché, qu'elle contacte les clients concernés, susceptibles d'être visés par de l'hameçonnage, et qu'elle travaille avec l'Information Commissioner's Office, la Financial Conduct Authority et le National Cyber Security Centre. Elle n'a précisé ni les données en cause, ni le nombre de clients touchés, ni la manière dont l'intrus est entré ; l'annonce est intervenue quelques jours après celle d'une intrusion chez Hargreaves Lansdown, sans lien établi."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:24.228Z",
+  "createdAt": "2026-12-20T05:51:24.229Z",
+  "updatedAt": "2026-12-20T05:51:24.229Z"
+}

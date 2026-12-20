@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15081",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:rosado13comercialdecombustiveisltda",
+    "hash": "6387677eede111887132e85997214acbad494eee3936c978b3f86aa52024c3ab"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Rosado 13 - Comercial De Combustiveis Ltda"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50739",
+      "name": "Rosado 13 - Comercial De Combustiveis Ltda"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Rosado 13 - Comercial De Combustiveis Ltda"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rosado 13 - Comercial De Combustiveis Ltda ransomware attack (Bavacai, 2026)",
+      "summary": "Rosado 13 - Comercial De Combustiveis Ltda was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Rosado 13 - Comercial De Combustiveis Ltda (Bavacai, 2026)",
+      "summary": "Rosado 13 - Comercial De Combustiveis Ltda a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:11.243Z",
+  "updatedAt": "2026-12-20T05:52:11.243Z"
+}

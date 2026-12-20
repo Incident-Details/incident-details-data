@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15108",
+  "state": "published",
+  "source": {
+    "key": "rl:metaencryptor:msubillingsfoundation",
+    "hash": "0c8c4e489a6c8466371b72c20f35ed7d39a3ed9d84068f6a5e6a10ee13b25af7"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "metaencryptor"
+  ],
+  "victim": {
+    "name": "MSU Billings Foundation"
+  },
+  "actorNames": [
+    "Metaencryptor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50766",
+      "name": "MSU Billings Foundation"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00210",
+      "name": "Metaencryptor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "metaencryptor|MSU Billings Foundation"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/metaencryptor"
+  ],
+  "texts": {
+    "en": {
+      "title": "MSU Billings Foundation ransomware attack (Metaencryptor, 2026)",
+      "summary": "MSU Billings Foundation was named on the Metaencryptor data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre MSU Billings Foundation (Metaencryptor, 2026)",
+      "summary": "MSU Billings Foundation a été désigné sur le site de fuite (extorsion) du groupe Metaencryptor le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:13.204Z",
+  "updatedAt": "2026-12-20T05:52:13.204Z"
+}

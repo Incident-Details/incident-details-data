@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15088",
+  "state": "published",
+  "source": {
+    "key": "rl:falcon:hilcorpenergy",
+    "hash": "243516981a74b1ec60bdbdf9d90e6ecde02e0d3e06b1a58edd86893451aa1473"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "falcon"
+  ],
+  "victim": {
+    "name": "Hilcorp Energy Company"
+  },
+  "actorNames": [
+    "Falcon"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50746",
+      "name": "Hilcorp Energy Company"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00262",
+      "name": "Falcon",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "falcon|Hilcorp Energy Company"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/falcon"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hilcorp Energy Company ransomware attack (Falcon, 2026)",
+      "summary": "Hilcorp Energy Company was named on the Falcon data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Hilcorp Energy Company (Falcon, 2026)",
+      "summary": "Hilcorp Energy Company a été désigné sur le site de fuite (extorsion) du groupe Falcon le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:11.740Z",
+  "updatedAt": "2026-12-20T05:52:11.740Z"
+}

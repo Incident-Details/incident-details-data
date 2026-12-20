@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15041",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-ilovepdf",
+    "hash": "7c57b708a03e941fc1c9838c3b51fa3ec48fdf62f54637615123dec02a4123ed"
+  },
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-12-03",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "ES",
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "iLovePDF"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50701",
+      "name": "iLovePDF"
+    }
+  ],
+  "references": [
+    "https://www.lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM2FTOXIwejRiTm1xSmF3TEQyTjBGNl8wUjRsVDFUQ3NNTkltYWkzMEZSRjVnZVJvSkRlQkhXa0U5dUdiZmlUUEtQYS1nQURmekhuOEhBbG1aRXVOaVlaYzlKclpzUVZESzczSmhLTjc4LWVkTDJQM1l0UUpZS25rd3BQcWxuWDVlZFFaVXdjUG1NNzJjUFBWOHp1T01QVGox?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "iLovePDF: users' names and email addresses accessed in an intrusion",
+      "summary": "Spanish online PDF-processing service iLovePDF told users by email in December 2026 that a third party had gained unauthorised access to part of its infrastructure on 3 December 2026, and that its internal monitoring detected and blocked the intrusion; the incident became public on 14 December, Le Monde Informatique reported. The company says the names and email addresses of a limited number of users were concerned, that uploaded files, passwords and payment information were not, and that it isolated the affected system and notified the authorities. It has given neither the number of accounts nor how the intrusion happened."
+    },
+    "fr": {
+      "title": "iLovePDF : noms et adresses e-mail d’utilisateurs consultés lors d’une intrusion",
+      "summary": "Le service espagnol de traitement de fichiers PDF en ligne iLovePDF a informé ses utilisateurs par courriel en décembre 2026 qu’un tiers avait obtenu un accès non autorisé à une partie de son infrastructure le 3 décembre 2026, et que sa surveillance interne avait détecté et bloqué l’intrusion ; l’incident a été rendu public le 14 décembre, selon Le Monde Informatique. L’entreprise indique que les noms et adresses e-mail d’un nombre limité d’utilisateurs sont concernés, mais pas les fichiers téléversés, les mots de passe ni les informations de paiement, et qu’elle a isolé le système touché et prévenu les autorités. Elle n’a donné ni le nombre de comptes ni le mode d’intrusion."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:24.499Z",
+  "createdAt": "2026-12-20T05:51:24.500Z",
+  "updatedAt": "2026-12-20T05:51:24.500Z"
+}

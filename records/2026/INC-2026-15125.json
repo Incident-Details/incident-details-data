@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15125",
+  "state": "published",
+  "source": {
+    "key": "rl:ven0m:cityofliddes",
+    "hash": "e880178358b1d548d1dae8662014322c976c437bae7423de086835460d5f1fdd"
+  },
+  "disclosedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ven0m"
+  ],
+  "victim": {
+    "name": "City of Liddes"
+  },
+  "actorNames": [
+    "Ven0m"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50782",
+      "name": "City of Liddes"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01619",
+      "name": "Ven0m",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ven0m|City of Liddes"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ven0m"
+  ],
+  "texts": {
+    "en": {
+      "title": "City of Liddes ransomware attack (Ven0m, 2026)",
+      "summary": "City of Liddes was named on the Ven0m data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre City of Liddes (Ven0m, 2026)",
+      "summary": "City of Liddes a été désigné sur le site de fuite (extorsion) du groupe Ven0m le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-20T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:14.460Z",
+  "updatedAt": "2026-12-20T05:52:14.460Z"
+}

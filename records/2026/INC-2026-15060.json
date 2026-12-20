@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15060",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-vodafoneziggo",
+    "hash": "200c1831eab4ff527325b86d6fcf9ec1c28f1ccfe205faab93ed95b169a67629"
+  },
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "figures": {
+    "peopleAffected": 148000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "VodafoneZiggo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50037",
+      "name": "VodafoneZiggo"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/966137/VodafoneZiggo+meldt+datalek+met+persoonlijke+gegevens+148_000+klanten?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "VodafoneZiggo: data of 148,000 customers and staff taken at a voucher supplier",
+      "summary": "Dutch telecoms operator VodafoneZiggo said on 16 December 2026 that attackers had taken personal data of 148,000 customers and employees from an outside company that issues its vouchers, Security.NL reported. Names and email addresses of everyone affected were taken, and for some customers also mobile numbers, customer numbers and voucher details. VodafoneZiggo says it is working with the supplier, which it did not name, to find out how the breach happened, has suspended redemption of vouchers issued through it, has reported the breach to the Dutch Data Protection Authority and will inform those affected."
+    },
+    "fr": {
+      "title": "VodafoneZiggo : données de 148 000 clients et salariés volées chez un prestataire",
+      "summary": "L'opérateur télécoms néerlandais VodafoneZiggo a indiqué le 16 décembre 2026 que des attaquants avaient dérobé les données personnelles de 148 000 clients et salariés chez une entreprise extérieure qui émet ses bons d'achat, selon Security.NL. Les noms et adresses électroniques de toutes les personnes concernées ont été pris, et pour certains clients aussi les numéros de mobile, numéros de client et détails des bons. VodafoneZiggo dit travailler avec ce prestataire, qu'il n'a pas nommé, pour comprendre comment la fuite s'est produite, a suspendu l'utilisation des bons émis par son intermédiaire, a signalé la fuite à l'autorité néerlandaise de protection des données et informera les personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:25.945Z",
+  "createdAt": "2026-12-20T05:51:25.946Z",
+  "updatedAt": "2026-12-20T05:51:25.946Z"
+}

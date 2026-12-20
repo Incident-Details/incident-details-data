@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15092",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:fitaselasticasestreladonordesteltda",
+    "hash": "88e84a371e7f743e1af549755ade6c02301f75527422e86025773a2ea746d6a5"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Fitas Elasticas Estrela Do Nordeste Ltda"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50750",
+      "name": "Fitas Elasticas Estrela Do Nordeste Ltda"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Fitas Elasticas Estrela Do Nordeste Ltda"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fitas Elasticas Estrela Do Nordeste Ltda ransomware attack (Bavacai, 2026)",
+      "summary": "Fitas Elasticas Estrela Do Nordeste Ltda was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Fitas Elasticas Estrela Do Nordeste Ltda (Bavacai, 2026)",
+      "summary": "Fitas Elasticas Estrela Do Nordeste Ltda a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:12.038Z",
+  "updatedAt": "2026-12-20T05:52:12.038Z"
+}

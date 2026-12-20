@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15076",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:hospitaldecaridadesantarita",
+    "hash": "dd8eb022e1c2268a332d7603fc592656d99fc505d4cd2b6ded219888b21b8650"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Hospital de Caridade Santa Rita"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50734",
+      "name": "Hospital de Caridade Santa Rita"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Hospital de Caridade Santa Rita"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hospital de Caridade Santa Rita ransomware attack (Bavacai, 2026)",
+      "summary": "Hospital de Caridade Santa Rita was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Hospital de Caridade Santa Rita (Bavacai, 2026)",
+      "summary": "Hospital de Caridade Santa Rita a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:10.897Z",
+  "updatedAt": "2026-12-20T05:52:10.897Z"
+}

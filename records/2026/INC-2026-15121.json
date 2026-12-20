@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15121",
+  "state": "published",
+  "source": {
+    "key": "rl:sanguis:nazihgroup",
+    "hash": "93514382bc706b54d19763954134ef79c8c9dbd9c5829be98b5a7606ae22f4b5"
+  },
+  "disclosedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "sanguis"
+  ],
+  "victim": {
+    "name": "NAZIH GROUP"
+  },
+  "actorNames": [
+    "Sanguis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50778",
+      "name": "NAZIH GROUP"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01625",
+      "name": "Sanguis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "sanguis|NAZIH GROUP"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/sanguis"
+  ],
+  "texts": {
+    "en": {
+      "title": "NAZIH GROUP ransomware attack (Sanguis, 2026)",
+      "summary": "NAZIH GROUP was named on the Sanguis data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre NAZIH GROUP (Sanguis, 2026)",
+      "summary": "NAZIH GROUP a été désigné sur le site de fuite (extorsion) du groupe Sanguis le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-20T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:14.188Z",
+  "updatedAt": "2026-12-20T05:52:14.188Z"
+}

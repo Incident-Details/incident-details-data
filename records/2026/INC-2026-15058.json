@@ -1,0 +1,79 @@
+{
+  "id": "INC-2026-15058",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-nippon-rad",
+    "hash": "98f390f24281716489373377764300c466190c0338d5cb53314fc4c939b3f00b"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-11",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "vector": "vulnerability-exploit",
+    "motive": "financial",
+    "responseStatus": "ongoing",
+    "causes": [
+      "ICE-201"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "integrity": "altered",
+    "disrupted": true,
+    "downstreamOrgs": 2
+  },
+  "victim": {
+    "name": "Nippon RAD"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50718",
+      "name": "Nippon RAD"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-net-framework",
+      "name": "Microsoft .NET Framework",
+      "enriched": true
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-windows",
+      "name": "Microsoft Windows",
+      "enriched": true
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-105519"
+    },
+    {
+      "id": "CVE-2026-142748"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261216597855.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nippon RAD: ransomware hits two clients of its Atabo 5 cloud service",
+      "summary": "Nippon RAD said in a TDnet filing on 16 December 2026 that attackers exploited Microsoft IIS flaws (it cites CVE-2026-142748 and CVE-2026-105519, patched by Microsoft on 8 and 10 December) to break into part of its Atabo 5 on Azure survey-tabulation cloud service and deploy ransomware on 11 December, before its weekly Sunday Windows Update run had applied the fixes. The company found on 14 December that servers would not start, took all servers off the network, and says all service data of the two affected client companies became unusable. It says it is working with the clients and the police, that an independent firm will examine whether data leaked, and that it expects to restore the service in a new environment within the week."
+    },
+    "fr": {
+      "title": "Nippon RAD : rançongiciel chez deux clients de son service Atabo 5",
+      "summary": "Nippon RAD a indiqué dans un avis TDnet du 16 décembre 2026 que des attaquants avaient exploité des failles de Microsoft IIS (il cite CVE-2026-142748 et CVE-2026-105519, corrigées par Microsoft les 8 et 10 décembre) pour pénétrer une partie de son service en nuage de dépouillement d'enquêtes Atabo 5 on Azure et y déployer un rançongiciel le 11 décembre, avant que sa mise à jour Windows hebdomadaire du dimanche n'applique les correctifs. L'entreprise a constaté le 14 décembre que des serveurs ne démarraient plus, a déconnecté tous les serveurs du réseau et indique que toutes les données de service des deux entreprises clientes touchées sont devenues inutilisables. Elle dit travailler avec les clients et la police, faire examiner par un cabinet indépendant une éventuelle fuite de données et prévoir de rétablir le service dans un nouvel environnement dans la semaine."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:25.812Z",
+  "createdAt": "2026-12-20T05:51:25.812Z",
+  "updatedAt": "2026-12-20T05:51:25.812Z"
+}

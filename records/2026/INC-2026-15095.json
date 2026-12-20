@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15095",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:eusibgageuropaischestiftungfurinnovativebildung",
+    "hash": "d23164f77e997cebd47f1d953f963fec66b6ac4d9e5837781643f8231b18c496"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "EuSiB gAG Europäische Stiftung für innovative Bildung"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50753",
+      "name": "EuSiB gAG Europäische Stiftung für innovative Bildung"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|EuSiB gAG Europäische Stiftung für innovative Bildung"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "EuSiB gAG Europäische Stiftung für innovative Bildung ransomware attack (Bavacai, 2026)",
+      "summary": "EuSiB gAG Europäische Stiftung für innovative Bildung was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre EuSiB gAG Europäische Stiftung für innovative Bildung (Bavacai, 2026)",
+      "summary": "EuSiB gAG Europäische Stiftung für innovative Bildung a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:12.256Z",
+  "updatedAt": "2026-12-20T05:52:12.256Z"
+}

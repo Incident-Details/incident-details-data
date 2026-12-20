@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15123",
+  "state": "published",
+  "source": {
+    "key": "rl:ven0m:kimaivalais",
+    "hash": "6ca0e26a8c102e11ca030ba9c12ee4e20f623baeb673f390979468aafb3a2d60"
+  },
+  "disclosedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ven0m"
+  ],
+  "victim": {
+    "name": "Kimai Valais"
+  },
+  "actorNames": [
+    "Ven0m"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50780",
+      "name": "Kimai Valais"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01619",
+      "name": "Ven0m",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ven0m|Kimai Valais"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ven0m"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kimai Valais ransomware attack (Ven0m, 2026)",
+      "summary": "Kimai Valais was named on the Ven0m data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Kimai Valais (Ven0m, 2026)",
+      "summary": "Kimai Valais a été désigné sur le site de fuite (extorsion) du groupe Ven0m le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-20T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:14.321Z",
+  "updatedAt": "2026-12-20T05:52:14.321Z"
+}

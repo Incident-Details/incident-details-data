@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15114",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:extenetsystems",
+    "hash": "29bc6f8acdd8631479d502a2d2b857f6e64147233e28be86e86cb0908664b811"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "ExteNet Systems"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50771",
+      "name": "ExteNet Systems"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|ExteNet Systems"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "ExteNet Systems ransomware attack (Qilin, 2026)",
+      "summary": "ExteNet Systems was named on the Qilin data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ExteNet Systems (Qilin, 2026)",
+      "summary": "ExteNet Systems a été désigné sur le site de fuite (extorsion) du groupe Qilin le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:13.612Z",
+  "updatedAt": "2026-12-20T05:52:13.612Z"
+}

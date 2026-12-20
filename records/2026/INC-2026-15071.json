@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15071",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:tw2architects",
+    "hash": "bbbb40fb26e0508838a8c9cc8310babedda208fbebd23650b67b1705b8c52f7c"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "TW-2 Architects"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50729",
+      "name": "TW-2 Architects"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|TW-2 Architects"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "TW-2 Architects ransomware attack (Bavacai, 2026)",
+      "summary": "TW-2 Architects was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre TW-2 Architects (Bavacai, 2026)",
+      "summary": "TW-2 Architects a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:10.550Z",
+  "updatedAt": "2026-12-20T05:52:10.550Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15037",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-13-denmark-central-person-register",
+    "hash": "b2dbd8562e3749a889a908e71f333c08da72c63c489bb71f313b9f64936bdaa5"
+  },
+  "disclosedOn": "2026-12-13",
+  "confirmedOn": "2026-12-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "DK"
+  ],
+  "figures": {
+    "peopleAffected": 250
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Denmark Central Person Register"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03477",
+      "name": "Denmark Central Person Register"
+    }
+  ],
+  "references": [
+    "https://www.version2.dk/artikel/cpr-systemet-ramt-af-nyt-massivt-angreb-nyt-system-kan-tage-aarevis-udvikle",
+    "https://via.ritzau.dk/pressemeddelelse/15346465/massivt-angreb-pa-cpr-stoppet-i-weekenden"
+  ],
+  "texts": {
+    "en": {
+      "title": "Danish CPR register: third attack in four months reaches 250 people",
+      "summary": "Denmark's Ministry of Research, Education and Digitalisation said in a press release on 13 December 2026 that unauthorised parties had reached the names, addresses and CPR numbers of about 250 people in a large attack on the national CPR register during the night to Saturday, the third such attack in about four months. It said security measures introduced after the September breach stopped the attack, that parts of the system were temporarily shut down for some companies with access, and that people with name and address protection were not affected. The ministry did not say how the attackers got in; it announced monitoring of CPR lookups, stricter obligations for companies with access and a modernisation plan for 2027."
+    },
+    "fr": {
+      "title": "Registre danois CPR : troisième attaque en quatre mois, 250 personnes touchées",
+      "summary": "Le ministère danois de la Recherche, de l'Éducation et du Numérique a indiqué dans un communiqué du 13 décembre 2026 que des personnes non autorisées avaient obtenu les noms, adresses et numéros CPR d'environ 250 personnes lors d'une attaque d'ampleur contre le registre national CPR dans la nuit de vendredi à samedi, la troisième de ce type en quatre mois environ. Il précise que les mesures de sécurité introduites après la fuite de septembre ont stoppé l'attaque, que certaines parties du système ont été temporairement fermées pour des entreprises y ayant accès et que les personnes bénéficiant d'une protection de nom et d'adresse ne sont pas concernées. Le ministère n'a pas dit comment les attaquants sont entrés ; il annonce une surveillance des consultations du CPR, des obligations renforcées pour les entreprises ayant un accès et un plan de modernisation pour 2027."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:24.156Z",
+  "createdAt": "2026-12-20T05:51:24.156Z",
+  "updatedAt": "2026-12-20T05:51:24.156Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-15043",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-livero",
+    "hash": "e9b935a42a3cddbd0abf9911bfb1bfa9e95b4e0923a72b97b9026021a3e379bc"
+  },
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-08-13",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "resolved",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 4558
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Livero"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50703",
+      "name": "Livero"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261214596253.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Livero: corporate housing portal flaw leaks data of 4,558 employees",
+      "summary": "Livero, which runs the Shataku Rakutto NAVI corporate housing service, said in a TDnet filing on 14 December 2026 that an outsider had exploited a defect in the employee My Page system on 13 August 2026 and taken personal data. The company found the abuse on 9 December while checking logs after an extra third-party vulnerability assessment flagged the flaw, and fixed it the same day. It says phone numbers of 4,558 employees of client companies and email addresses of 4,365 of them were taken, with other data taken for one person only and no passwords, and that it has notified the client companies concerned."
+    },
+    "fr": {
+      "title": "Livero : une faille de portail de logement d'entreprise expose 4 558 salariés",
+      "summary": "Livero, qui exploite le service de logement d'entreprise Shataku Rakutto NAVI, a indiqué dans un avis TDnet du 14 décembre 2026 qu'un tiers avait exploité un défaut de l'espace salarié My Page le 13 août 2026 et pris des données personnelles. L'entreprise a découvert l'abus le 9 décembre en examinant ses journaux après qu'un audit de vulnérabilités supplémentaire mené par un tiers avait signalé la faille, corrigée le jour même. Elle indique que les numéros de téléphone de 4 558 salariés d'entreprises clientes et les adresses e-mail de 4 365 d'entre eux ont été pris, d'autres données ne l'ayant été que pour une seule personne et aucun mot de passe, et qu'elle a prévenu les entreprises clientes concernées."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:24.639Z",
+  "createdAt": "2026-12-20T05:51:24.639Z",
+  "updatedAt": "2026-12-20T05:51:24.639Z"
+}

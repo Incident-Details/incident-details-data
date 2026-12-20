@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15032",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-24-quironsalud",
+    "hash": "3989e4913f26a30f8b521c821f594346d72e1a7217706d723e9e764dabcc0e65"
+  },
+  "disclosedOn": "2026-11-24",
+  "occurredOn": "2026-11-16",
+  "confirmedOn": "2026-11-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "ES",
+    "CO"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Quironsalud"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-28847",
+      "name": "Quironsalud"
+    }
+  ],
+  "references": [
+    "https://www.eldiario.es/tecnologia/fundacion-jimenez-diaz-pide-pacientes-cambiar-contrasena-ciberataque-ia-quironsalud_1_13746004.html",
+    "https://www.eldiario.es/1_d0e205"
+  ],
+  "texts": {
+    "en": {
+      "title": "Quirónsalud: patients' email addresses stolen in AI-assisted attack",
+      "summary": "Spanish hospital group Quirónsalud told elDiario.es on 24 November 2026 that an attack, which it said targeted its patient web portal in Colombia and was contained, had taken email addresses from its databases, including those of patients of public hospitals it runs in Madrid; it said the portal holds no clinical data, forced users to reset their passwords and notified the data-protection agency AEPD and the police. The company said its forensic investigation found the ARTEX AI attack framework had been used. In mid-December the Fundación Jiménez Díaz hospital, run by the group, told its patients their email address had been extracted in the same intrusion, dated 16 November, after the General de Villalba hospital had sent a similar notice; no count has been given."
+    },
+    "fr": {
+      "title": "Quirónsalud : adresses e-mail de patients volées lors d'une attaque assistée par IA",
+      "summary": "Le groupe hospitalier espagnol Quirónsalud a indiqué à elDiario.es le 24 novembre 2026 qu'une attaque, visant selon lui son portail patients en Colombie et désormais contenue, avait permis de prendre des adresses e-mail dans ses bases, y compris celles de patients des hôpitaux publics qu'il gère à Madrid ; il affirme que le portail ne contient aucune donnée clinique, a imposé la réinitialisation des mots de passe et a prévenu l'autorité de protection des données AEPD et la police. Selon l'entreprise, l'enquête technique a établi l'usage du cadre d'attaque ARTEX AI. Mi-décembre, l'hôpital Fundación Jiménez Díaz, géré par le groupe, a informé ses patients que leur adresse e-mail avait été extraite lors de cette même intrusion, datée du 16 novembre, après un avis similaire de l'hôpital General de Villalba ; aucun nombre n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:23.797Z",
+  "createdAt": "2026-12-20T05:51:23.798Z",
+  "updatedAt": "2026-12-20T05:51:23.798Z"
+}

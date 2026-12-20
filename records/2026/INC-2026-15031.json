@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15031",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-10-23-value-design",
+    "hash": "db66c89cf8982e0d3771479d2ab6fba53fa74bc14062bd72855f542a02d0e732"
+  },
+  "disclosedOn": "2026-10-23",
+  "occurredOn": "2026-10-19",
+  "confirmedOn": "2026-10-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "resolved"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 1424748
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Value Design"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50691",
+      "name": "Value Design"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261218599649.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Value Design: Value Card e-money IDs and PINs stolen",
+      "summary": "PayCloud Holdings first disclosed on 23 October 2026 that its subsidiary Value Design, which issues in-house electronic money for retailers under the Value Card service, had suffered unauthorised access. In a final report on TDnet on 18 December, the group said the forensic investigation found that attackers exploited vulnerabilities in a web server and web application, obtained part of the service's credentials and took 1,424,748 ID numbers with PINs and balances (569,224 issued and 855,524 unissued IDs), with no personal data involved. A separate site Value Design runs for client companies was accessed on 19 and 21 October and 47,976 codes were taken; some may have been misused, so they were cancelled on 16 November. Value Design filed its final report with the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "Value Design : identifiants et codes PIN de monnaie électronique volés",
+      "summary": "PayCloud Holdings a révélé le 23 octobre 2026 un accès non autorisé chez sa filiale Value Design, qui émet de la monnaie électronique propre aux enseignes sous le service Value Card. Dans un rapport final publié sur TDnet le 18 décembre, le groupe indique que l'enquête technique a montré que les attaquants ont exploité des vulnérabilités d'un serveur web et d'une application web, obtenu une partie des identifiants du service et pris 1 424 748 numéros d'identifiant avec leurs codes PIN et soldes (569 224 identifiants émis et 855 524 non émis), sans données personnelles. Un site distinct que Value Design exploite pour des entreprises clientes a été visité les 19 et 21 octobre et 47 976 codes y ont été pris ; certains ayant pu être utilisés frauduleusement, ils ont été annulés le 16 novembre. Value Design a remis son rapport final à la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:23.653Z",
+  "createdAt": "2026-12-20T05:51:23.653Z",
+  "updatedAt": "2026-12-20T05:51:23.653Z"
+}

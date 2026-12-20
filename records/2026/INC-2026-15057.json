@@ -1,0 +1,47 @@
+{
+  "id": "INC-2026-15057",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-matrix42",
+    "hash": "ec2391caf05f98096aa66e570652167cdd5947532c195d2dd33cff37f0cb745f"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-13",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "victim": {
+    "name": "Matrix42"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50717",
+      "name": "Matrix42"
+    }
+  ],
+  "references": [
+    "https://borncity.com/blog/2026/12/16/cyberangriff-auf-it-dienstleister-matrix-42-dez-2026/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Matrix42: attack on internal IT systems repelled",
+      "summary": "Frankfurt-based IT service management software provider Matrix42 said in a statement on its website, quoted by the Borns IT- und Windows-Blog on 16 December 2026, that an attack on Sunday 13 December hit some of its internal IT systems and was repelled the same day it was detected. Matrix42 says its findings so far show no sign that customer data or the Matrix42 environment was accessed, though part of its email exchanges with a subset of customers may have been compromised, and it advises customers to change passwords and rotate keys and other credentials used with its environment. External experts are investigating; a reader's report that data had left the company has not been confirmed."
+    },
+    "fr": {
+      "title": "Matrix42 : une attaque contre ses systèmes internes repoussée",
+      "summary": "L'éditeur francfortois de logiciels de gestion des services informatiques Matrix42 a indiqué dans un communiqué sur son site, cité par le blog Borns IT- und Windows-Blog le 16 décembre 2026, qu'une attaque survenue le dimanche 13 décembre avait touché certains de ses systèmes informatiques internes et avait été repoussée le jour même de sa détection. Matrix42 affirme que rien n'indique à ce stade un accès aux données des clients ou à l'environnement Matrix42, mais qu'une partie de ses échanges de courriels avec certains clients a pu être compromise ; il conseille à ses clients de changer leurs mots de passe et de renouveler clés et identifiants utilisés avec son environnement. Des experts externes enquêtent ; le signalement d'un lecteur selon lequel des données seraient sorties de l'entreprise n'est pas confirmé."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:25.743Z",
+  "createdAt": "2026-12-20T05:51:25.743Z",
+  "updatedAt": "2026-12-20T05:51:25.743Z"
+}

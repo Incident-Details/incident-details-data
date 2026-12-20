@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15122",
+  "state": "published",
+  "source": {
+    "key": "rl:sanguis:iscksa",
+    "hash": "ff460506c9820359c5b2e0d5170cfbbde579a220a7534d7a140f084fad434a28"
+  },
+  "disclosedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "sanguis"
+  ],
+  "victim": {
+    "name": "ISCKSA"
+  },
+  "actorNames": [
+    "Sanguis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50779",
+      "name": "ISCKSA"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01625",
+      "name": "Sanguis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "sanguis|ISCKSA"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/sanguis"
+  ],
+  "texts": {
+    "en": {
+      "title": "ISCKSA ransomware attack (Sanguis, 2026)",
+      "summary": "ISCKSA was named on the Sanguis data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ISCKSA (Sanguis, 2026)",
+      "summary": "ISCKSA a été désigné sur le site de fuite (extorsion) du groupe Sanguis le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-20T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:14.255Z",
+  "updatedAt": "2026-12-20T05:52:14.255Z"
+}

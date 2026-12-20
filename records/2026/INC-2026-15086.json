@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15086",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:arobstransilvaniasoftware",
+    "hash": "c181ba6659a8da6df17ad680f3d4a8ee4e950987ff1337e33a6c89d01d3f63d9"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "information"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "AROBS Transilvania Software"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50744",
+      "name": "AROBS Transilvania Software"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|AROBS Transilvania Software"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "AROBS Transilvania Software ransomware attack (Bavacai, 2026)",
+      "summary": "AROBS Transilvania Software was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre AROBS Transilvania Software (Bavacai, 2026)",
+      "summary": "AROBS Transilvania Software a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:11.594Z",
+  "updatedAt": "2026-12-20T05:52:11.594Z"
+}

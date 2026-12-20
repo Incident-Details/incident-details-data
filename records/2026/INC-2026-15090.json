@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15090",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:tanzaniaimmigrationservicesdepartment",
+    "hash": "b2e17ef082f315f791e2320c49c0e2fd9b082e697cb6669b475ba3af48ed1504"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Tanzania Immigration Services Department"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50748",
+      "name": "Tanzania Immigration Services Department"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Tanzania Immigration Services Department"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tanzania Immigration Services Department ransomware attack (Bavacai, 2026)",
+      "summary": "Tanzania Immigration Services Department was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Tanzania Immigration Services Department (Bavacai, 2026)",
+      "summary": "Tanzania Immigration Services Department a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:11.887Z",
+  "updatedAt": "2026-12-20T05:52:11.887Z"
+}

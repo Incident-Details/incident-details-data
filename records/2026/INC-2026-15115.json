@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15115",
+  "state": "published",
+  "source": {
+    "key": "rl:ven0m:cens",
+    "hash": "4cd5747c62c5eae85c1109a2e9191bb6db0763c5cdeeaf001ce8c1870786ed76"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ven0m"
+  ],
+  "victim": {
+    "name": "Cens"
+  },
+  "actorNames": [
+    "Ven0m"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50772",
+      "name": "Cens"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01619",
+      "name": "Ven0m",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ven0m|Cens"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ven0m"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cens ransomware attack (Ven0m, 2026)",
+      "summary": "Cens was named on the Ven0m data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Cens (Ven0m, 2026)",
+      "summary": "Cens a été désigné sur le site de fuite (extorsion) du groupe Ven0m le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:13.775Z",
+  "updatedAt": "2026-12-20T05:52:13.775Z"
+}

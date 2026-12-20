@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15052",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-trend-micro",
+    "hash": "fada176abddcb39324ad692cb50ae6ac019271fc49ecbe9801066d484abeb422"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Trend Micro"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50711",
+      "name": "Trend Micro"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-net-framework",
+      "name": "Microsoft .NET Framework",
+      "enriched": true
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-142748"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/966066/Antivirusbedrijf+Trend+Micro+getroffen+door+datalek+na+hack+van+IIS-server?channel=rss",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-giganta-cyberbezpieczenstwa-trend-micro-potwierdza-wyciek-danych"
+  ],
+  "texts": {
+    "en": {
+      "title": "Trend Micro: partner-portal logins stolen via an IIS server flaw",
+      "summary": "Security company Trend Micro warned customers in a notice on its Japanese website dated 15 December 2026 that attackers had exploited the NemesIIS flaw in Microsoft .NET Framework (CVE-2026-142748) to get into one of its IIS servers and take names, email addresses, usernames and passwords of users of its partner portal, Security.NL reported. Trend Micro says the hack has no impact on its products or services and that all compromised passwords have been reset, and advises users who reused the password elsewhere to change it there. It has not said how many people are affected; Microsoft patched the flaw on 8 December and exploitation was reported hours later."
+    },
+    "fr": {
+      "title": "Trend Micro : identifiants du portail partenaires volés via une faille IIS",
+      "summary": "L'éditeur de sécurité Trend Micro a averti ses clients, dans un avis publié sur son site japonais daté du 15 décembre 2026, que des attaquants avaient exploité la faille NemesIIS de Microsoft .NET Framework (CVE-2026-142748) pour pénétrer l'un de ses serveurs IIS et dérober les noms, adresses électroniques, noms d'utilisateur et mots de passe des utilisateurs de son portail partenaires, selon Security.NL. Trend Micro affirme que l'intrusion n'a aucun effet sur ses produits et services et que tous les mots de passe compromis ont été réinitialisés ; il conseille à ceux qui réutilisaient ce mot de passe ailleurs de le changer. Il n'a pas indiqué le nombre de personnes touchées ; Microsoft a corrigé la faille le 8 décembre et son exploitation a été signalée quelques heures plus tard."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:25.260Z",
+  "createdAt": "2026-12-20T05:51:25.261Z",
+  "updatedAt": "2026-12-20T05:51:25.261Z"
+}

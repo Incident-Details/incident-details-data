@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15045",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-cdiscount",
+    "hash": "a66bb1e309b47be4ab9a7dd02567c0929ea5d66598957d292452d24fb938c031"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Cdiscount"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50705",
+      "name": "Cdiscount"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#cdiscount-2026-12-15",
+    "https://www.moneyvox.fr/votre-argent/actualites/111749/cdiscount-victime-une-cyberattaque-les-donnees-bancaires-des-clients-non-compromises",
+    "https://www.universfreebox.com/article/603074/fuite-de-donnees-chez-cdiscount-des-informations-personnelles-et-des-mots-de-passe-exposes",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbjBqalE2NVFRWm5ucjRKb2FMUnhzQmh1SmpzcWs0RjdMdmo4TlRGelRuUHhFWjZwTXRmYTdjVWJubkRsWG93Z0tTZWdRX0F6ZjdZRzU2bnNJaE9mOXgtSnNXbVZhN3pScHBuVWw2RE1BbG1BUlFGbWRnZmtZRGNVcTdCdVNOSzE2eXU5aVlMUm9TZWphelNSa19JN2J5T0s2ME1Id0pRRGVfME5iaUlvVFh2UndqQS0yMTRaY2gyQ0t2dXhIal9acGpzRmF4akVWMjRMRDN4dDkzdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcU1NckR5amJaT1k5a2Z6eHlZU09YbnFFTVZNcU1qa1FQM201MHQ3WURkeW1SVkZ2TDlDZHREbkppa2EzWDdnXzE5RDFSdExRVXhWNWtFem1jRm0xWUNhRjRQM0J1XzF2eXpmdjVzMWdVMlNjNmFBZVdCOW9XdmdRMnpGUWh2b2hwa0xLakNSaXJ0cER2akpYbTVLZ0FySVZUci1pQzdhRWd6Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSXVydlZfZEx3am1RSGRYOWNBaFY4WDlHdU9VMFlQSjhucW53eFU2NlNUX3ExRlhObV92UVFLX19oWUNNcXlTUWRUUnFOZnpQRVhGM0ljaE1OSk5KVENOaDk5dDBSSlo4VEk2YmFoUUJQTnpQNVZ2S25hQmtGZlVPdTZIVzNJUTVXc2x5X2NOX3Z1c3lXYnNMbUdYUDZ0blBZZDNpYlJvQ0xpYmFnN2FOYk90bEZUeGdFczBPTUVR?oc=5",
+    "https://news.google.com/rss/articles/CBMilwJBVV95cUxOandEaGNFanMzWUt4WEptUzF3djNRNUg3M3BDZnpFaDlhLW5oQ1VQUTcxZzJUSHR3VzV2c210MUd4UzNVTE5xS3ByTmVmUFIwLTZHMnJIekZpOXpfT2hNQlUwbnlzU2xGZm1mN2JzNVlfV2J4dUZnaWNlWlJpOFBNT2ZZejBXWG5LTlVYZC1DOWQtRm9GU0xiS2ZsMFBNeEVUNGxLWUhULW1zbjhjdlFfd3ZJWXFZV2R0blItcFF3UmtqMXpZZHd6aVJ5VlBfOHN4bUo4NTBkX1NYckhFcUVvbVgzbVU2dTk0RmZuVk9qTTd0b0o1MnlHWXY3VGRucUY2YjZYVDJ0LVhYbEtiNXJjMDVTZUs4OTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSFRvLWVrUENqU3V4bkVWYmtvQUNrZ2l6a2lCVnljVjBZY0tRQzd6TmlTNy1OWVZVUjM4bWpobFdFWDVrU1E5cDZGUmFKVlctRmVuT2w1QVREcFlHQ1o1RFl4WVNxb19rQ3ZNU2hCOHdPUFNxcjRkWFp5ZjV1RmRQS3V3enVocDhPNkxVMWllenh2UXp6dWFhRUJ6cmVQSmlaOGhMaHctMTlzOEo5WUFUeHhEaFk?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cdiscount: customers' details and passwords captured by a third party",
+      "summary": "French online retailer Cdiscount told some customers by email around 15 December 2026 that, through an act of outside malice, a third party may have captured data they entered while using its website: names, dates of birth, postal and email addresses and passwords; it says its information system was not intruded upon and that bank details are not concerned. The company, which confirmed the incident to AFP on 16 December, says it has reset the passwords concerned and intends to file a complaint and notify the CNIL. It has not said how many customers are affected, when the capture began or how it was done."
+    },
+    "fr": {
+      "title": "Cdiscount : coordonnées et mots de passe de clients captés par un tiers",
+      "summary": "Le site marchand français Cdiscount a informé certains clients par courriel vers le 15 décembre 2026 qu’à la suite d’un acte de malveillance externe, un tiers avait pu capter des données saisies lors de leur navigation sur le site : noms, dates de naissance, adresses postales et électroniques et mots de passe ; l’entreprise affirme qu’il n’y a pas eu d’intrusion dans son système d’information et que les données bancaires ne sont pas concernées. Cdiscount, qui a confirmé l’incident à l’AFP le 16 décembre, dit avoir réinitialisé les mots de passe concernés et compter porter plainte et prévenir la CNIL. Elle n’a précisé ni le nombre de clients touchés, ni le début de la captation, ni la méthode employée."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:24.776Z",
+  "createdAt": "2026-12-20T05:51:24.777Z",
+  "updatedAt": "2026-12-20T05:51:24.777Z"
+}

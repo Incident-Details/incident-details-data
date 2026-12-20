@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15119",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:officepublicdelhabitatdaubervilliers",
+    "hash": "a7a04de9396f7bf893a89e0a5b0bc324fc19409817a293e0123a32ab5a1dc009"
+  },
+  "disclosedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Office Public de l'Habitat d'Aubervilliers"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50776",
+      "name": "Office Public de l'Habitat d'Aubervilliers"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Office Public de l'Habitat d'Aubervilliers"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Office Public de l'Habitat d'Aubervilliers ransomware attack (Qilin, 2026)",
+      "summary": "Office Public de l'Habitat d'Aubervilliers was named on the Qilin data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Office Public de l'Habitat d'Aubervilliers (Qilin, 2026)",
+      "summary": "Office Public de l'Habitat d'Aubervilliers a été désigné sur le site de fuite (extorsion) du groupe Qilin le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-20T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:14.051Z",
+  "updatedAt": "2026-12-20T05:52:14.051Z"
+}

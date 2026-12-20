@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15106",
+  "state": "published",
+  "source": {
+    "key": "rl:falcon:transocean",
+    "hash": "c90e515b571277097af06bc07765f2b880693b4af3436400d31b9560f6a6505a"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "falcon"
+  ],
+  "victim": {
+    "name": "Transocean Ltd"
+  },
+  "actorNames": [
+    "Falcon"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50764",
+      "name": "Transocean Ltd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00262",
+      "name": "Falcon",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "falcon|Transocean Ltd"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/falcon"
+  ],
+  "texts": {
+    "en": {
+      "title": "Transocean Ltd ransomware attack (Falcon, 2026)",
+      "summary": "Transocean Ltd was named on the Falcon data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Transocean Ltd (Falcon, 2026)",
+      "summary": "Transocean Ltd a été désigné sur le site de fuite (extorsion) du groupe Falcon le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:13.069Z",
+  "updatedAt": "2026-12-20T05:52:13.069Z"
+}

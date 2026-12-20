@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15066",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-native-instruments",
+    "hash": "cff0e350a30ba63589d3304bfeb422c8552556efef57ff77ea931a802dade166"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Native Instruments"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50724",
+      "name": "Native Instruments"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#native-instruments-2026-12-18",
+    "https://bonjourlafuite.eu.org/img/native-instruments.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Native Instruments: customer account details copied with a stale credential",
+      "summary": "Music software and hardware maker Native Instruments told customers by email, in a notice published by the French tracker Bonjour la fuite on 18 December 2026, that a related party had kept a technical access credential that should have been removed when its access was withdrawn, and that on 1 December it found the credential had been used in November to copy a limited set of customer account information. The company says the copied data may include names, postal and email addresses and licence serial numbers, but not payment card or bank details, passwords or special-category data; it says it revoked the credential, has located the copied data and asked for its deletion, and notified the competent data-protection authority on 3 December. It has not said how many customers are concerned."
+    },
+    "fr": {
+      "title": "Native Instruments : données de comptes clients copiées via un accès oublié",
+      "summary": "Le fabricant de logiciels et d’instruments de musique Native Instruments a informé ses clients par courriel, dans un avis publié par le site de suivi français Bonjour la fuite le 18 décembre 2026, qu’un tiers lié avait conservé un identifiant d’accès technique qui aurait dû être supprimé lors du retrait de son accès, et qu’il avait constaté le 1er décembre que cet identifiant avait servi en novembre à copier un ensemble limité d’informations de comptes clients. L’entreprise indique que les données copiées peuvent comprendre noms, adresses postales et e-mail et numéros de série de licences, mais pas de données de carte ou de compte bancaire, de mots de passe ni de données sensibles ; elle dit avoir révoqué l’identifiant, localisé les données copiées et demandé leur suppression, et avoir notifié l’autorité de protection des données compétente le 3 décembre. Elle n’a pas précisé le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:26.405Z",
+  "createdAt": "2026-12-20T05:51:26.405Z",
+  "updatedAt": "2026-12-20T05:51:26.405Z"
+}

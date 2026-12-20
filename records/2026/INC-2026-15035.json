@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15035",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-12-leocare",
+    "hash": "f9cd717455acefbbf0c9e21d508123404ed4687b325b3f798b1a9bedcbfaa346"
+  },
+  "disclosedOn": "2026-12-12",
+  "occurredOn": "2026-12-11",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "downtimeHours": 74
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Leocare"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50695",
+      "name": "Leocare"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/leocare-les-donnees-personnelles-de-ses-assures-derobes-lors-dune-cyberattaque/",
+    "https://bonjourlafuite.eu.org/#Leo%20Care-2026-12-11",
+    "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM3Z5R3RfOTdsandKS3NhZ2xXWUIzbFBpYWNUTmM4MGI3c2NCTTBFVGlnMm1WQjNXUDRmS2Q2c3l4UW1yMnAwRmJLZTM5Vi1ENDhrNTM3TXlrclphanZLU3pXY29SX1NHLWxhamZTZC12b3p4VWVMQVJra0pneFBNeDJQeU1ZcExDWkdoeDNjMzV0OUlKYWtESmFXS0JCNFc3aTdiSFNrR3Q1RU94?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Leocare: policyholders' personal data extracted in an intrusion",
+      "summary": "French digital insurer Leocare acknowledged a cybersecurity incident on 12 December 2026 and later told policyholders that an unauthorised third party had entered its systems on 11 December and extracted personal data, which its notice lists as contract numbers, names, email addresses, phone numbers and dates and places of birth; Cyberattaque.org, which obtained the notice, also reports postal addresses and IBANs. Leocare says it suspended its platform as a precaution from 16:10 on 12 December until 18:30 on 15 December, that passwords and the validity of contracts are not affected, that the flaw used has been fixed and that it notified the CNIL. It has not said how many of its customers are concerned."
+    },
+    "fr": {
+      "title": "Leocare : des données personnelles d’assurés extraites lors d’une intrusion",
+      "summary": "L’assureur numérique français Leocare a reconnu un incident de cybersécurité le 12 décembre 2026, puis a informé ses assurés qu’un tiers non autorisé s’était introduit dans ses systèmes le 11 décembre et avait extrait des données personnelles, que son avis énumère : numéro de contrat, nom et prénom, adresse e-mail, numéro de téléphone, date et lieu de naissance ; Cyberattaque.org, qui s’est procuré l’avis, mentionne aussi l’adresse postale et l’IBAN. Leocare indique avoir suspendu sa plateforme par précaution du 12 décembre à 16 h 10 au 15 décembre à 18 h 30, que les mots de passe et la validité des contrats ne sont pas touchés, que la faille à l’origine de l’exfiltration a été corrigée et avoir notifié la CNIL. L’entreprise n’a pas dit combien de clients sont concernés."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:24.015Z",
+  "createdAt": "2026-12-20T05:51:24.016Z",
+  "updatedAt": "2026-12-20T05:51:24.016Z"
+}

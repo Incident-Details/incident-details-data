@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15036",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-13-atida-santediscount",
+    "hash": "7c83b95a2fd2db9306b4b25f99687592f13baa12cac482294001b753132f4cc3"
+  },
+  "disclosedOn": "2026-12-13",
+  "confirmedOn": "2026-12-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Atida Santédiscount"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50696",
+      "name": "Atida Santédiscount"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#atida-2026-12-13",
+    "https://bonjourlafuite.eu.org/img/atida.png",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWnpTN0d4TTZwdUJhRmJwUk9idGo5YmtOd1Y4Y1h6R1BzVWZCUEo5ZGRXMG9jZkliZFNYaklkV2laVEp4WVFwM196MlZDbFlqRkFkRUg5cmg3WDNPNHhyQlRQLXpicGJPRWVYODQzRmhOQTVtVHc2T0FudkZYN3luQ0VtVmdaUDQ0WjJFcXd4aDBHMldyamNNcG92RlBadUg5M2Yzd09sTmlsTXN6cWVNb1c2RnlaWm84dlVDS09Daw?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Atida Santédiscount: customer contact details taken at a review provider",
+      "summary": "French online pharmacy and health shop Atida Santédiscount told customers in December 2026 that the unnamed provider that runs product reviews on its site, and sends post-purchase review invitations in its name, informed it on 13 December that an unauthorised party had accessed one of its internal systems and downloaded data including information on Atida Santédiscount customers. The company says names, email addresses and phone numbers were viewed, that no payment data or passwords were exposed, that the provider has blocked the access used, that it has replaced the access keys linking its site to the provider and that it has notified the competent data-protection authorities. It has not said how many customers are concerned."
+    },
+    "fr": {
+      "title": "Atida Santédiscount : coordonnées de clients dérobées chez un prestataire d’avis",
+      "summary": "La pharmacie et parapharmacie en ligne Atida Santédiscount a informé ses clients en décembre 2026 que le prestataire, non nommé, qui gère les avis produits de son site et envoie en son nom les invitations à donner un avis après achat, l’avait prévenue le 13 décembre qu’un tiers non autorisé avait accédé à l’un de ses systèmes internes et téléchargé des données comprenant des informations sur des clients d’Atida Santédiscount. L’entreprise indique que les noms, adresses e-mail et numéros de téléphone ont été consultés, qu’aucune donnée de paiement ni aucun mot de passe n’a été exposé, que le prestataire a bloqué l’accès utilisé, qu’elle a remplacé les clés d’accès reliant son site au prestataire et qu’elle a notifié les autorités de protection des données compétentes. Elle n’a pas dit combien de clients sont concernés."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:24.087Z",
+  "createdAt": "2026-12-20T05:51:24.087Z",
+  "updatedAt": "2026-12-20T05:51:24.087Z"
+}

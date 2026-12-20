@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15082",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:hebeizhongyecommunicationtechnologyservice",
+    "hash": "875f171f2afd85d18053b017cca8f1fed48944825ce3d87a6957f5a32be7dc53"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Hebei Zhongye Communication Technology Service Co., Ltd"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50740",
+      "name": "Hebei Zhongye Communication Technology Service Co., Ltd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Hebei Zhongye Communication Technology Service Co., Ltd."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hebei Zhongye Communication Technology Service Co., Ltd ransomware attack (Bavacai, 2026)",
+      "summary": "Hebei Zhongye Communication Technology Service Co., Ltd was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Hebei Zhongye Communication Technology Service Co., Ltd (Bavacai, 2026)",
+      "summary": "Hebei Zhongye Communication Technology Service Co., Ltd a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:11.312Z",
+  "updatedAt": "2026-12-20T05:52:11.312Z"
+}

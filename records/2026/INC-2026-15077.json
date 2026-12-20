@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15077",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:casadedavidtabernaculoespiritaparaexcepcionais",
+    "hash": "a487e6b495f3baa58f589ebb759dbaffc96c455907cb66eb51d6fa25f1aa3610"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Casa de David Tabernáculo Espírita para Excepcionais"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50735",
+      "name": "Casa de David Tabernáculo Espírita para Excepcionais"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Casa de David Tabernáculo Espírita para Excepcionais"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Casa de David Tabernáculo Espírita para Excepcionais ransomware attack (Bavacai, 2026)",
+      "summary": "Casa de David Tabernáculo Espírita para Excepcionais was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Casa de David Tabernáculo Espírita para Excepcionais (Bavacai, 2026)",
+      "summary": "Casa de David Tabernáculo Espírita para Excepcionais a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:10.967Z",
+  "updatedAt": "2026-12-20T05:52:10.967Z"
+}

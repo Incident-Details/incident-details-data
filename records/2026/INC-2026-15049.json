@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15049",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-mercor-io",
+    "hash": "e4879bed5dde872f52b2d790ea528a68465adfb849290d768be9e1d1d910dcb6"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Mercor.io"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-15313",
+      "name": "Mercor.io"
+    }
+  ],
+  "references": [
+    "https://www.unite.ai/mercor-says-security-incident-was-contained-within-24-hours/",
+    "https://aiweekly.co/alerts/mercor-hack-not-china-row-drove-googles-pause-forbes",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcXdXRXEwMVZnX2NXOGFneWRaU0I0SHM5TlZfUW1NbHE3YkFFdW0tNVJKZnNZbE4xRG5kMThCYXZRd0pvcUdOeldmRy1FRkVvdHIzaWFDaFF5NDdLd1RSNzEycWQyaXJ2UlZRSG5vZVk5ZVZwVXVFcUx6dWZsTHlKbmVLMUxkRU90TjhyMDNQQzRtUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzcUlNaU96YTM4dE44cm13Y1NtdmhuVzZsTVJ4NGpKTzZEcm8zWUh1TWtyTVNGX2FzNDkwd3FvZXdySkJIQzY4VWdHUFppaW1VQzZRdW1pNUs4X3FaelRhTTdKSjFPMy1uS0hqNzAzR2xIRENwaGpn?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TZG9idEt4WUlJTXJYZktySi1VbTZ3dFFUYUc3cGw5aGRXeHlDVmVEV3pHMkJRaE9XdVJTa3lPWG5Gbk5uUmNkWktuZVBBVWVNODYybXVCdkliYTJveHRCTUF0ODV3Sl9CVXBWMEl5Z1g0R2JVTElV?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9oaFQtWjQ4TWt2bm1DYXRubGhUTzlFTm9WUldDUVowWUxKc2V5clprcjNLMVNDaWNxTXdrVURxb29wWGlYSUNsSDM2cVJBTDdOdkJzNkZ4QmFVampDTU00QkNHdjFjM0JzM1FBQlZmcG5vd2ZsNzdn?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mercor: AI training-data supplier hit by its second cyberattack of 2026",
+      "summary": "Forbes reported on 15 December 2026, citing five sources, that AI training-data company Mercor had suffered a cyberattack in late November that may have reached its customers OpenAI and Google, and that Google had paused work with it; the Mercor Studio platform went offline on 29 November and contractors could not log in until early December. On 17 December, after Forbes and Reuters reported that Anthropic had also suspended work, Mercor's chief executive said the incident had been contained within 24 hours, that only a small subset of customer projects had been paused and that all customers had been contacted; Mercor has not said what, if any, data was accessed. Anthropic said it had no evidence its models or customer data were affected."
+    },
+    "fr": {
+      "title": "Mercor : le fournisseur de données d'entraînement IA visé par une deuxième cyberattaque",
+      "summary": "Forbes a rapporté le 15 décembre 2026, citant cinq sources, que Mercor, fournisseur de données d'entraînement pour l'IA, avait subi fin novembre une cyberattaque qui a pu atteindre ses clients OpenAI et Google, et que Google avait suspendu sa collaboration ; la plateforme Mercor Studio a été coupée le 29 novembre et les prestataires n'ont pu s'y connecter qu'au début de décembre. Le 17 décembre, après que Forbes et Reuters ont rapporté qu'Anthropic avait aussi suspendu ses travaux, le PDG de Mercor a déclaré que l'incident avait été contenu en 24 heures, que seule une petite partie des projets clients avait été suspendue et que tous les clients avaient été contactés ; Mercor n'a pas dit quelles données, le cas échéant, ont été consultées. Anthropic dit n'avoir aucun élément montrant que ses modèles ou les données de ses clients aient été touchés."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:25.058Z",
+  "createdAt": "2026-12-20T05:51:25.058Z",
+  "updatedAt": "2026-12-20T05:51:25.058Z"
+}

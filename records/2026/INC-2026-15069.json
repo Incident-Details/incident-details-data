@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15069",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-19-birkenstock",
+    "hash": "4cae668ffb391998867e4e716569bba0438c6792d3e57dace03a54f871a3c2cd"
+  },
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "manufacturing",
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Birkenstock"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50727",
+      "name": "Birkenstock"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#birkenstock-2026-12-19",
+    "https://bonjourlafuite.eu.org/img/birkenstock.png",
+    "https://www.cyberattaque.org/birkenstock-les-donnees-personnelles-et-les-commandes-de-ses-clients-derobees-lors-dune-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Birkenstock: online-shop customers' order data taken at a provider",
+      "summary": "German footwear maker Birkenstock told customers of its online shop in a French-language notice reported on 19 December 2026 that an unnamed third-party service provider involved in running the shop had recently informed it that an unauthorised party accessed one of its systems and downloaded data, including shop customers' personal data. Birkenstock says names, email addresses and order details (dates, order numbers and product names) are concerned, that access to postal addresses cannot be ruled out, that passwords and payment card or bank details were not affected, and that its own IT systems were not touched. Cyberattaque.org, which obtained the notice, says neither the number of customers nor the countries concerned have been given, and links the provider to the Yotpo breach, which Birkenstock has not confirmed."
+    },
+    "fr": {
+      "title": "Birkenstock : données de commandes de clients dérobées chez un prestataire",
+      "summary": "Le fabricant allemand de chaussures Birkenstock a informé les clients de sa boutique en ligne, dans un avis en français rapporté le 19 décembre 2026, qu’un prestataire de services tiers non nommé contribuant à l’exploitation de la boutique l’avait récemment prévenu qu’un tiers non autorisé avait accédé à l’un de ses systèmes et téléchargé des données, dont des données personnelles de la clientèle. Birkenstock indique que les noms, adresses e-mail et informations de commande (dates, numéros de commande et noms des produits) sont concernés, qu’un accès aux adresses postales ne peut être exclu, que les mots de passe et les données de carte ou de compte bancaires ne sont pas touchés et que ses propres systèmes informatiques n’ont pas été atteints. Cyberattaque.org, qui s’est procuré l’avis, précise que ni le nombre de clients ni les pays concernés n’ont été communiqués et rapproche le prestataire de l’intrusion chez Yotpo, ce que Birkenstock n’a pas confirmé."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:26.730Z",
+  "createdAt": "2026-12-20T05:51:26.731Z",
+  "updatedAt": "2026-12-20T05:51:26.731Z"
+}

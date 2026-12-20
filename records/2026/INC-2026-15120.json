@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15120",
+  "state": "published",
+  "source": {
+    "key": "rl:sanguis:cirsa",
+    "hash": "b403980b3629d07d6e20472f79b2e314a7732b54ac1276fa95b033115a9d4ebe"
+  },
+  "disclosedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "sanguis"
+  ],
+  "victim": {
+    "name": "CIRSA"
+  },
+  "actorNames": [
+    "Sanguis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50777",
+      "name": "CIRSA"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01625",
+      "name": "Sanguis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "sanguis|CIRSA"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/sanguis"
+  ],
+  "texts": {
+    "en": {
+      "title": "CIRSA ransomware attack (Sanguis, 2026)",
+      "summary": "CIRSA was named on the Sanguis data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre CIRSA (Sanguis, 2026)",
+      "summary": "CIRSA a été désigné sur le site de fuite (extorsion) du groupe Sanguis le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-20T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:14.120Z",
+  "updatedAt": "2026-12-20T05:52:14.120Z"
+}

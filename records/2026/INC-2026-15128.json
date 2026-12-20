@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15128",
+  "state": "published",
+  "source": {
+    "key": "rl:ven0m:jmcofullfestivals",
+    "hash": "ed29e519e224b92170095622912da70441642106776d1fbf8b39ba1ce3dfd640"
+  },
+  "disclosedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ven0m"
+  ],
+  "victim": {
+    "name": "JMCO Full Festivals"
+  },
+  "actorNames": [
+    "Ven0m"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50785",
+      "name": "JMCO Full Festivals"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01619",
+      "name": "Ven0m",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ven0m|JMCO Full Festivals"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ven0m"
+  ],
+  "texts": {
+    "en": {
+      "title": "JMCO Full Festivals ransomware attack (Ven0m, 2026)",
+      "summary": "JMCO Full Festivals was named on the Ven0m data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre JMCO Full Festivals (Ven0m, 2026)",
+      "summary": "JMCO Full Festivals a été désigné sur le site de fuite (extorsion) du groupe Ven0m le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-20T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:14.667Z",
+  "updatedAt": "2026-12-20T05:52:14.667Z"
+}

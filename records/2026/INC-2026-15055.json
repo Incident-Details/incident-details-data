@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15055",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-linxo",
+    "hash": "2ce5bac2c2293294c3c791518a9cc5dc3ad5aa02698a560dae4ec855a8248df7"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-14",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Linxo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50714",
+      "name": "Linxo"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#linxo-2026-12-14",
+    "https://bonjourlafuite.eu.org/img/linxo.jpg",
+    "https://www.moneyvox.fr/banque/actualites/111765/groupe-credit-agricole-linxo-victime-un-vol-de-donnees-400-000-personnes-potentiellement-concernees",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbHJzNTVSb3NwTE1YLUNBMVVwU2FxZ2Y3Q015bWZNLW1QaWtrRzU4WndnNGM3VWVJel9qOUlpNHZnY0o1NUkwUTZYbk9oLVZPWGxONEh1S09uNWZhbnBpWU9Renh2dVctNkNsTzhNdkl6SjNIakwzajJFNjZFUks4aTRYNHdJRlZjSlhRWTRLd3VEU21Q?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWnB0SWN3WXBjUUFTblNDdTdhbk4xbFdlSUQ1eUZzS1hkQUVnRkNMcFk4Y2VoVjlkdkx3Y1dSWmVfRWZGRjFpWmhoREc5OTdLSklnbjZxcWFTZHdhQ01DUTMyeTBMQTdENG5ERVFVNnBPdUszQ1BCNVl0ck5nOERBeUFCZUFieDFUU1lVQ3ZHZ3pzaHJOMGZVbWx3aERvdnhwcHhrZU5JdUpEQnpIOHRldFFQUkFObGc?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Linxo: IBANs, balances and transactions of budgeting-app users stolen",
+      "summary": "Linxo, the budgeting and account-aggregation app majority-owned by Crédit Agricole, emailed users in December 2026 that after a malicious intrusion on 14 December a third party had viewed and illegally collected personal data of its users: names, email addresses, IBANs, account balances and transactions. Linxo says the logins and passwords of the bank accounts aggregated in the app were not compromised and that no banking operation could have been made without users' consent. Crédit Agricole confirmed the incident to AFP on 17 December, saying about 400,000 direct Linxo users are potentially concerned, that the intrusion has been contained and that it has filed a complaint; no group has claimed it."
+    },
+    "fr": {
+      "title": "Linxo : IBAN, soldes et transactions d’utilisateurs dérobés",
+      "summary": "Linxo, l’application de gestion de budget et d’agrégation de comptes détenue majoritairement par le Crédit Agricole, a écrit à ses utilisateurs en décembre 2026 qu’à la suite d’une intrusion malveillante le 14 décembre, un tiers avait consulté et collecté illégalement des données personnelles : nom, prénom, adresse e-mail, IBAN, soldes des comptes et transactions. Linxo affirme que les identifiants et mots de passe des comptes bancaires agrégés dans l’application n’ont pas été compromis et qu’aucune opération bancaire n’a pu être réalisée sans l’accord des utilisateurs. Le Crédit Agricole a confirmé l’incident à l’AFP le 17 décembre, indiquant qu’environ 400 000 utilisateurs directs de Linxo sont potentiellement concernés, que l’intrusion est contenue et qu’il a porté plainte ; aucun groupe ne l’a revendiquée."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:25.460Z",
+  "createdAt": "2026-12-20T05:51:25.461Z",
+  "updatedAt": "2026-12-20T05:51:25.461Z"
+}

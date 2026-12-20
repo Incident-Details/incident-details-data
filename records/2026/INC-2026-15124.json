@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15124",
+  "state": "published",
+  "source": {
+    "key": "rl:ven0m:valaisstateemployeeunion",
+    "hash": "7e998e5334acd61434929589c5b30a8cd2dfe76415aff0410cdaab7c0587de78"
+  },
+  "disclosedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ven0m"
+  ],
+  "victim": {
+    "name": "Valais State Employee Union"
+  },
+  "actorNames": [
+    "Ven0m"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50781",
+      "name": "Valais State Employee Union"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01619",
+      "name": "Ven0m",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ven0m|Valais State Employee Union"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ven0m"
+  ],
+  "texts": {
+    "en": {
+      "title": "Valais State Employee Union ransomware attack (Ven0m, 2026)",
+      "summary": "Valais State Employee Union was named on the Ven0m data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Valais State Employee Union (Ven0m, 2026)",
+      "summary": "Valais State Employee Union a été désigné sur le site de fuite (extorsion) du groupe Ven0m le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-20T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:14.391Z",
+  "updatedAt": "2026-12-20T05:52:14.391Z"
+}

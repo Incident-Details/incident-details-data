@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15103",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:kailashtraderandbroker",
+    "hash": "a5955ec381b121ce1ac7c00f1ef8ff4cb0b613f08e23c04b352c162a4e9a1de9"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Kailash Trader and Broker"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50761",
+      "name": "Kailash Trader and Broker"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Kailash Trader and Broker"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kailash Trader and Broker ransomware attack (Bavacai, 2026)",
+      "summary": "Kailash Trader and Broker was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Kailash Trader and Broker (Bavacai, 2026)",
+      "summary": "Kailash Trader and Broker a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:12.864Z",
+  "updatedAt": "2026-12-20T05:52:12.864Z"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15056",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-liverpool-fc",
+    "hash": "b7c02370411640c82880e4e2fb4924964fad7c4033df5421abac9de049436e0e"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Liverpool FC"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50716",
+      "name": "Liverpool FC"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-kibicow-liverpool-fc-klub-ostrzega-przed-oszustami",
+      "createdAt": "2026-12-20T05:51:25.659Z"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-kibicow-liverpool-fc-klub-ostrzega-przed-oszustami",
+    "https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "Liverpool FC: online-store customers' data taken in the Yotpo breach",
+      "summary": "Liverpool FC said in a notice published on 16 December 2026 that personal data of customers of its official online store had been accessed and taken without authorisation at Yotpo, the third-party provider of review and loyalty tools, not in the club's own systems, CyberDefence24 reported. The data may include names, email addresses, phone numbers, postal addresses and, in some cases, past orders; the club says passwords, payment card and bank details were not taken. Liverpool FC has paused sending customer data to Yotpo and warned past buyers about fraudulent messages; it has not said how many fans are affected."
+    },
+    "fr": {
+      "title": "Liverpool FC : données de clients de la boutique en ligne volées chez Yotpo",
+      "summary": "Le Liverpool FC a indiqué dans un avis publié le 16 décembre 2026 que des données personnelles de clients de sa boutique officielle en ligne avaient été consultées et emportées sans autorisation chez Yotpo, le prestataire d'outils d'avis et de fidélité, et non dans ses propres systèmes, selon CyberDefence24. Les données peuvent comprendre noms, adresses électroniques, numéros de téléphone, adresses postales et, dans certains cas, commandes passées ; le club affirme que mots de passe, cartes bancaires et coordonnées bancaires n'ont pas été pris. Le Liverpool FC a suspendu l'envoi de données clients à Yotpo et mis en garde ses anciens acheteurs contre les messages frauduleux ; il n'a pas précisé le nombre de supporters concernés."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:25.655Z",
+  "createdAt": "2026-12-20T05:51:25.655Z",
+  "updatedAt": "2026-12-20T05:51:25.655Z"
+}

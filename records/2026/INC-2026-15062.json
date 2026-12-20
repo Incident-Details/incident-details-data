@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15062",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-akkodis",
+    "hash": "dbceac2a3aceb37c5af8a104f97bdf0626152ed4810ac738a2c06b0c2ed30146"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Akkodis"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50720",
+      "name": "Akkodis"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#akkodis-2026-12-17",
+    "https://bonjourlafuite.eu.org/img/akkodis.png",
+    "https://www.leto.legal/news/akkodis-adecco-iban-salaries-prestataire-violation-2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Akkodis: French employees' names, addresses and IBANs exposed at a provider",
+      "summary": "Engineering and technology consultancy Akkodis, part of the Adecco group, wrote to current and former employees in France in December 2026 that on 17 November 2026 it discovered a cybersecurity incident involving an outside service provider, and that its investigation established on 18 November that an unauthorised party had accessed some of their personal data: names, postal addresses and bank account numbers (IBAN). Akkodis says it took steps to limit the consequences, called in an outside cybersecurity expert and notified the CNIL on 20 November 2026. It has named neither the provider nor the number of people concerned."
+    },
+    "fr": {
+      "title": "Akkodis : noms, adresses et IBAN de salariés exposés chez un prestataire",
+      "summary": "La société de conseil en ingénierie et technologies Akkodis, filiale du groupe Adecco, a écrit en décembre 2026 à ses salariés et anciens salariés en France qu’elle avait découvert le 17 novembre 2026 un incident de cybersécurité impliquant un prestataire de services externe, et que ses investigations avaient établi le 18 novembre qu’un tiers non autorisé avait eu accès à certaines de leurs données personnelles : nom, prénom, adresse postale et numéro de compte bancaire (IBAN). Akkodis indique avoir pris des mesures pour en limiter les conséquences, fait appel à un expert externe en cybersécurité et notifié la CNIL le 20 novembre 2026. Elle n’a nommé ni le prestataire ni le nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:26.080Z",
+  "createdAt": "2026-12-20T05:51:26.081Z",
+  "updatedAt": "2026-12-20T05:51:26.081Z"
+}

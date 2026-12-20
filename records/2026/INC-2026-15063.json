@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15063",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-visasq",
+    "hash": "3772ce0488803ab922b0624994fc2db41b580f7c50016e86970296431c29921b"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-16",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "VisasQ"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50721",
+      "name": "VisasQ"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261218599602.pdf",
+    "https://smartscope.blog/blog/visasq-unauthorized-access-some-data-leaked-scope-under-2026/"
+  ],
+  "texts": {
+    "en": {
+      "title": "VisasQ: intruder logs into staff account and takes service data",
+      "summary": "VisasQ, the Tokyo-based expert network, disclosed on 17 December 2026 that some information held in one of its group's services had leaked after unauthorised access. In its third report on TDnet on 18 December, it said an outsider logged into a business account on 16 December at about 14:47 and began retrieving information, that a flood of password-reset emails then reached staff, and that it detected the intrusion at 16:34, cut all outside access at 16:45 and reopened the service that night after fixing its authentication function. VisasQ said the systems of the services used by most of its Japanese corporate clients were not affected, that it holds no card data, and that it will contact people who may be affected."
+    },
+    "fr": {
+      "title": "VisasQ : un intrus se connecte à un compte interne et prend des données",
+      "summary": "VisasQ, le réseau d'experts basé à Tokyo, a révélé le 17 décembre 2026 qu'une partie des informations détenues par l'un des services de son groupe avait fuité après un accès non autorisé. Dans son troisième rapport publié sur TDnet le 18 décembre, il indique qu'un tiers s'est connecté à un compte professionnel le 16 décembre vers 14 h 47 et a commencé à récupérer des informations, qu'une avalanche d'e-mails de réinitialisation de mot de passe a ensuite visé des employés, et qu'il a détecté l'intrusion à 16 h 34, coupé tout accès extérieur à 16 h 45 et rouvert le service le soir même après avoir corrigé sa fonction d'authentification. VisasQ précise que les systèmes des services utilisés par la plupart de ses clients japonais ne sont pas touchés, qu'il ne détient pas de données de carte et qu'il contactera les personnes susceptibles d'être concernées."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:26.206Z",
+  "createdAt": "2026-12-20T05:51:26.207Z",
+  "updatedAt": "2026-12-20T05:51:26.207Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15068",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-xpollens",
+    "hash": "59577469cff3b2779ace2d68e559e7b8bcbd8bb574523959f94dc0f0eb2e46bf"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-13",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Xpollens"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50726",
+      "name": "Xpollens"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/bitstack-les-iban-et-soldes-de-comptes-de-ses-clients-menaces-apres-un-incident-chez-xpollens/",
+    "https://frenchbreaches.com/alertes/bitstack-bitcoin-xpollens-fuite-donnees-bancaires-mxt9gazik090a77vm3q"
+  ],
+  "texts": {
+    "en": {
+      "title": "Xpollens: personal and bank details of Bitstack users possibly exposed",
+      "summary": "Xpollens, the banking-as-a-service subsidiary of French banking group BPCE that provides accounts and payments to fintechs such as the bitcoin app Bitstack, told affected users that a security incident on 13 and 14 December 2026 may have exposed their names, dates of birth, email addresses, phone numbers, IBANs and Xpollens account balances, according to the notice published by Cyberattaque.org on 18 December. Xpollens says financial assets, transaction history, Bitstack crypto accounts, login details and passwords were not concerned, that it suspended the accesses involved and restricted access to its platform, which is fully working again, and that it notified the CNIL and filed a complaint. It has given neither the number of people concerned nor the cause."
+    },
+    "fr": {
+      "title": "Xpollens : données personnelles et bancaires d’utilisateurs de Bitstack exposées",
+      "summary": "Xpollens, la filiale de Banking-as-a-Service du groupe BPCE qui fournit comptes et moyens de paiement à des fintechs comme l’application bitcoin Bitstack, a informé les utilisateurs concernés qu’un incident de sécurité survenu les 13 et 14 décembre 2026 avait pu exposer leurs nom et prénom, date de naissance, adresse e-mail, numéro de téléphone, IBAN et solde du compte Xpollens, selon la notification publiée par Cyberattaque.org le 18 décembre. Xpollens affirme que les avoirs, l’historique des opérations, les comptes crypto Bitstack, les identifiants et les mots de passe ne sont pas concernés, qu’elle a suspendu les accès en cause et restreint l’accès à sa plateforme, de nouveau pleinement opérationnelle, et qu’elle a notifié la CNIL et porté plainte. Elle n’a communiqué ni le nombre de personnes touchées ni l’origine de l’incident."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:26.604Z",
+  "createdAt": "2026-12-20T05:51:26.605Z",
+  "updatedAt": "2026-12-20T05:51:26.605Z"
+}

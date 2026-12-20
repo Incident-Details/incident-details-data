@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-15030",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-10-23-green-monster",
+    "hash": "60b1469e8cd26da3c6a42489c9f6c6af02773c8b5302d76089479d64755417ee"
+  },
+  "disclosedOn": "2026-10-23",
+  "occurredOn": "2026-04-27",
+  "confirmedOn": "2026-10-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "resolved",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 6190000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Green Monster"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50690",
+      "name": "Green Monster"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261217598613.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Green Monster: FX Navi app data of about 6.19 million users exposed",
+      "summary": "Green Monster, the Tokyo company behind the FX Navi demo-trading app, first reported on 23 October 2026 that user data might have been taken after it spotted unauthorised access on 17 October. In its final report filed on TDnet on 17 December, it said a third party had pulled data through a function of the app's API from 27 to 30 April 2026, and that information on about 6.19 million users may have been obtained, including 64,950 email addresses, nicknames, gender, age bands, occupations, survey answers, device and advertising IDs, IP addresses and login credentials. The company said it fixed the API, revoked all earlier login credentials, has seen no misuse, found failed attempts against its Kabutasu and Toushika services, and filed its final report with the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "Green Monster : données d'environ 6,19 millions d'utilisateurs de FX Navi exposées",
+      "summary": "Green Monster, la société tokyoïte éditrice de l'application d'entraînement au trading FX Navi, a signalé le 23 octobre 2026 un possible vol de données d'utilisateurs après avoir repéré un accès non autorisé le 17 octobre. Dans son rapport final publié sur TDnet le 17 décembre, elle indique qu'un tiers a extrait des données par une fonction de l'API de l'application du 27 au 30 avril 2026 et que les informations d'environ 6,19 millions d'utilisateurs ont pu être obtenues, dont 64 950 adresses e-mail, pseudonymes, sexe, tranches d'âge, professions, réponses à des questionnaires, identifiants d'appareil et publicitaires, adresses IP et identifiants de connexion. L'entreprise dit avoir corrigé l'API, révoqué tous les anciens identifiants de connexion, n'avoir constaté aucun usage frauduleux, avoir relevé des tentatives infructueuses contre ses services Kabutasu et Toushika, et avoir remis son rapport final à la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:23.550Z",
+  "createdAt": "2026-12-20T05:51:23.551Z",
+  "updatedAt": "2026-12-20T05:51:23.551Z"
+}

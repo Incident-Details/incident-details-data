@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15061",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-agencia-tributaria",
+    "hash": "a3b95ed3b3fea9b07513e3452e374862a5aa13d4a54531747a5e0b99e0985130"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-04",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Agencia Tributaria"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-21422",
+      "name": "Agencia Tributaria"
+    }
+  ],
+  "references": [
+    "https://xataka.com/seguridad/hacienda-ha-detectado-su-web-consultas-masivas-no-autorizadas-nombres-apellidos-usando-solo-nif",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWnpSZTEtYUhWRVdoSVJueHRuaXR3UmFMcXJTWk1OYWVtNTdBVlFTbXg3ZHp0MnlOQTJGcUVoUWZxUE5SRl9jSkJrQVZiMUpRb1NkOTFuUC1URGhoMkdwbmY1a3JEdXZxVDdMY21YbWhPdi1FSjN5S3lYbnlTWmRKTmlFSm5POHRlRXp0ZjFaYWlSSUxvS3hVNmdxSmNvOEdwVFZZa2hyZU9UcXpBNUZB?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Spain's Tax Agency: taxpayers' names looked up in mass unauthorised queries",
+      "summary": "Spain's Tax Agency (AEAT) said in a notice in December 2026, reported by Xataka on 18 December, that between 4 and 9 December someone had run mass queries on the form for model 289 in its online office, entering tax ID numbers (NIF) to obtain the matching person's or company's name. The agency said the queries used valid electronic certificates of authorised tax intermediaries that may have been stolen by those responsible, that it blocked the access and closed the form, and that no tax data, bank accounts or passwords were reached. It has not said how many taxpayers were looked up, and warned that the names could be used in phishing messages."
+    },
+    "fr": {
+      "title": "Fisc espagnol : noms de contribuables obtenus par des requêtes massives",
+      "summary": "L'Agence fiscale espagnole (AEAT) a indiqué dans un avis de décembre 2026, rapporté par Xataka le 18 décembre, qu'entre le 4 et le 9 décembre quelqu'un avait lancé des requêtes massives sur le formulaire du modèle 289 de son site, en saisissant des numéros d'identification fiscale (NIF) pour obtenir le nom de la personne ou de l'entreprise correspondante. Selon l'agence, ces requêtes ont utilisé des certificats électroniques valides d'intermédiaires fiscaux agréés, qui ont pu être dérobés par les auteurs ; elle a bloqué ces accès et fermé le formulaire, et assure qu'aucune donnée fiscale, aucun compte bancaire ni mot de passe n'a été atteint. Elle n'a pas dit combien de contribuables sont concernés et met en garde contre l'usage de ces noms dans des messages d'hameçonnage."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:26.009Z",
+  "createdAt": "2026-12-20T05:51:26.009Z",
+  "updatedAt": "2026-12-20T05:51:26.009Z"
+}

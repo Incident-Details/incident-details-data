@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15107",
+  "state": "published",
+  "source": {
+    "key": "rl:metaencryptor:beetmann",
+    "hash": "66be1b904d704c87f22ea8d3918e916351ad1984e439df87bfadbd8a069abae0"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "metaencryptor"
+  ],
+  "victim": {
+    "name": "Beetmann"
+  },
+  "actorNames": [
+    "Metaencryptor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50765",
+      "name": "Beetmann"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00210",
+      "name": "Metaencryptor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "metaencryptor|Beetmann"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/metaencryptor"
+  ],
+  "texts": {
+    "en": {
+      "title": "Beetmann ransomware attack (Metaencryptor, 2026)",
+      "summary": "Beetmann was named on the Metaencryptor data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Beetmann (Metaencryptor, 2026)",
+      "summary": "Beetmann a été désigné sur le site de fuite (extorsion) du groupe Metaencryptor le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:13.137Z",
+  "updatedAt": "2026-12-20T05:52:13.137Z"
+}

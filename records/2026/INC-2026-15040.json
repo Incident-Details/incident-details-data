@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-15040",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-hitomile",
+    "hash": "df20549ebc23bb76efed6cda93d88639dccfe78161f7a2458198c8662cc4ef96"
+  },
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-12-11",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 1291116
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Hitomile"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50700",
+      "name": "Hitomile"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261214596368.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hitomile: data of 1.29 million Kakuyasu online shop accounts leaked",
+      "summary": "Hitomile, which runs the Kakuyasu Net Shopping liquor delivery site, said in a TDnet filing on 14 December 2026 that an outsider exploited a defect in the program managing customer data on its e-commerce site on the evening of 11 December. The company says data of 1,291,116 accounts was taken between 20:40 and 22:47 that night: names, dates of birth, gender, addresses, phone numbers and email addresses. It says passwords, card details and bank account data were not taken, that it has seen no publication or misuse of the data, and that it has reported to the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "Hitomile : données de 1,29 million de comptes Kakuyasu dérobées",
+      "summary": "Hitomile, qui exploite le site de livraison de boissons Kakuyasu Net Shopping, a indiqué dans un avis TDnet du 14 décembre 2026 qu'un tiers avait exploité un défaut du programme gérant les données clients de son site marchand le soir du 11 décembre. L'entreprise affirme que les données de 1 291 116 comptes ont été prises entre 20 h 40 et 22 h 47 ce soir-là : noms, dates de naissance, sexe, adresses, téléphones et e-mails. Elle précise que les mots de passe, les données de carte et de compte bancaire n'ont pas été pris, qu'elle n'a constaté ni publication ni usage frauduleux des données, et qu'elle a prévenu la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:24.430Z",
+  "createdAt": "2026-12-20T05:51:24.431Z",
+  "updatedAt": "2026-12-20T05:51:24.431Z"
+}

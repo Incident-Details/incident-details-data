@@ -1,0 +1,73 @@
+{
+  "id": "INC-2026-15067",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-passage-du-desir",
+    "hash": "ee0eaf97886b473806de736e26c1baf0479ae6acaecf4b2d2305722a1af7ea2c"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Passage du Désir"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50725",
+      "name": "Passage du Désir"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://www.cyberattaque.org/passage-du-desir-les-achats-intimes-de-ses-clients-exposes-apres-une-cyberattaque/",
+      "createdAt": "2026-12-20T05:51:26.535Z"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/passage-du-desir-les-achats-intimes-de-ses-clients-exposes-apres-une-cyberattaque/",
+    "https://bonjourlafuite.eu.org/#passage-du-desir-2026-12-18",
+    "https://frenchbreaches.com/alertes/passage-du-desir-fuite-donnees-yotpo-mxt3sv36t5iehn9n",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS3hBUFpkUEduOUUwVkFHV3NfSnZBTTQtckE5Z0ZxSEY4QXVSMDVVR25Lb09WV2lvZ2RfeTlhS0h1Rm9kaUUtYWx1OXRUNkF4alBQMFFmT3BreW9oQnNEclBQN3dvTGRaVGw4S18xRGJHc0JObDVlbFN4ZHFPM0VDbWIzMXVydVhuWkdod08yLWtSVDhhUHVmV2M0Vk1vNllVUWE5a3VsUFl2aktKbnJIeg?oc=5",
+    "https://www.yotpo.com/blog/notice-of-security-incident/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Passage du Désir: customers' orders exposed in the Yotpo breach",
+      "summary": "French adult-products retailer Passage du Désir told customers by email, as reported by Cyberattaque.org on 18 December 2026, that an unauthorised third party had accessed information held in the systems of Yotpo, the provider that collects and manages its product reviews. According to that account, the data concerned include names, email addresses, phone numbers, postal addresses, countries of residence and details of orders placed with the shop, while no passwords or bank data are involved. The company says it renewed the technical access between its shop and Yotpo, notified the CNIL and is filing a complaint; it has not said how many customers are concerned."
+    },
+    "fr": {
+      "title": "Passage du Désir : commandes de clients exposées lors de l’intrusion chez Yotpo",
+      "summary": "L’enseigne française de produits pour adultes Passage du Désir a informé ses clients par courriel, selon Cyberattaque.org le 18 décembre 2026, qu’un tiers non autorisé avait accédé à des informations hébergées dans les systèmes de Yotpo, le prestataire qui collecte et gère ses avis produits. D’après ce compte rendu, les données concernées comprennent noms, adresses e-mail, numéros de téléphone, adresses postales, pays de résidence et détails des commandes passées auprès de l’enseigne, sans mot de passe ni donnée bancaire. L’entreprise indique avoir renouvelé les accès techniques entre sa boutique et Yotpo, notifié la CNIL et porter plainte ; elle n’a pas dit combien de clients sont concernés."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:26.531Z",
+  "createdAt": "2026-12-20T05:51:26.531Z",
+  "updatedAt": "2026-12-20T05:51:26.531Z"
+}

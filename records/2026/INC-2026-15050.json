@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15050",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-sainsburys",
+    "hash": "8c34e507b57b4c78928ec46e090bc7284b8b4d77e3e842f33dc47019eddd15e3"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Sainsbury's"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50709",
+      "name": "Sainsbury's"
+    }
+  ],
+  "references": [
+    "https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos",
+    "https://www.irishnews.com/news/uk/sainsburys-reveals-food-to-order-customer-data-may-have-been-accessed-in-hack-AQZIGOIW4FM3RLURBPHG26XRTU/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sainsbury's: Food to Order customers' contact details accessed",
+      "summary": "UK supermarket chain Sainsbury's told customers on 15 December 2026 that a cyber incident on its Food to Order website, used for festive and party catering pre-orders, may have given access to their names, email addresses, home addresses and phone numbers, the PA news agency reported. Sainsbury's says passwords, Nectar loyalty details and payment card numbers were not affected, that its main grocery website and app, other online services and Argos were untouched, and that it has contained and resolved the incident without disrupting orders. The breach is understood to have occurred at the end of the previous week; the company has not said how many customers are concerned or how the attackers got in."
+    },
+    "fr": {
+      "title": "Sainsbury's : coordonnées de clients de Food to Order consultées",
+      "summary": "La chaîne de supermarchés britannique Sainsbury's a informé ses clients le 15 décembre 2026 qu'un incident informatique sur son site Food to Order, utilisé pour les précommandes de traiteur pour les fêtes et réceptions, avait pu donner accès à leurs noms, adresses électroniques, adresses postales et numéros de téléphone, selon l'agence PA. Sainsbury's affirme que les mots de passe, les données de fidélité Nectar et les numéros de carte bancaire ne sont pas concernés, que son site et son application d'épicerie, ses autres services en ligne et Argos n'ont pas été touchés, et qu'il a contenu et résolu l'incident sans perturber les commandes. L'intrusion aurait eu lieu à la fin de la semaine précédente ; l'entreprise n'a précisé ni le nombre de clients concernés ni la méthode des attaquants."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:25.128Z",
+  "createdAt": "2026-12-20T05:51:25.129Z",
+  "updatedAt": "2026-12-20T05:51:25.129Z"
+}

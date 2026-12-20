@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15104",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:primahakdoo",
+    "hash": "6409e396684b6997774fc727175d782d09b5e7f37086a67f6d3415bade98b102"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Prima Hak d.o.o"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50762",
+      "name": "Prima Hak d.o.o"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Prima Hak d.o.o."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Prima Hak d.o.o ransomware attack (Bavacai, 2026)",
+      "summary": "Prima Hak d.o.o was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Prima Hak d.o.o (Bavacai, 2026)",
+      "summary": "Prima Hak d.o.o a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:12.932Z",
+  "updatedAt": "2026-12-20T05:52:12.932Z"
+}

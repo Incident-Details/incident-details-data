@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15112",
+  "state": "published",
+  "source": {
+    "key": "rl:barracuda:industriallouvers",
+    "hash": "59508d063f8883908a990487b5dc941bf09815e5fb717cc8d29daf361a0c0340"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "barracuda"
+  ],
+  "victim": {
+    "name": "Industrial Louvers, Inc"
+  },
+  "actorNames": [
+    "Barracuda"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50769",
+      "name": "Industrial Louvers, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00268",
+      "name": "Barracuda",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "barracuda|Industrial Louvers, Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/barracuda"
+  ],
+  "texts": {
+    "en": {
+      "title": "Industrial Louvers, Inc ransomware attack (Barracuda, 2026)",
+      "summary": "Industrial Louvers, Inc was named on the Barracuda data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Industrial Louvers, Inc (Barracuda, 2026)",
+      "summary": "Industrial Louvers, Inc a été désigné sur le site de fuite (extorsion) du groupe Barracuda le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:13.476Z",
+  "updatedAt": "2026-12-20T05:52:13.476Z"
+}

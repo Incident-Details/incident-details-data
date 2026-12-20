@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15074",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:apexfootwear",
+    "hash": "0a4f56ca863701288800740665196ef46d91f10e1ebb8c2f44e56562fdac1ba4"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Apex Footwear Limited"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50732",
+      "name": "Apex Footwear Limited"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Apex Footwear Limited"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Apex Footwear Limited ransomware attack (Bavacai, 2026)",
+      "summary": "Apex Footwear Limited was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Apex Footwear Limited (Bavacai, 2026)",
+      "summary": "Apex Footwear Limited a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:10.759Z",
+  "updatedAt": "2026-12-20T05:52:10.759Z"
+}

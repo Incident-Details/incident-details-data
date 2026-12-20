@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15059",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-redis",
+    "hash": "3c6ff7122b3fd987add4f43f9b408f93e90f7ed1299debd41ac266fb6bf7150a"
+  },
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
+    "causes": [
+      "ICE-104"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Redis"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50719",
+      "name": "Redis"
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/hakerzy-uderzyli-w-dostawce-baz-danych-zagrozone-bezpieczenstwo-klientow",
+    "https://www.cert.at/de/tagesberichte/2026/12/tagesberichte-16122026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Redis: intruder takes data from 26 customer database backups",
+      "summary": "Database software company Redis said on 16 December 2026 that an attacker had got into its development and software release infrastructure about three days earlier, reaching a system used to manage software test results through the accounts of two employees, CyberDefence24 reported. On 14 December the attacker used stolen GitHub access tokens to push malicious code to public and internal repositories, and also sought a key used to sign Linux packages; Redis says 8.4 MB of data, including credentials, was taken from backups of 26 customer databases on a basic tier sold through third parties, and that their owners have been notified. Redis has replaced the signing key and re-signed its packages, says it has found no tampering with distributed packages or container images, and is still assessing the impact."
+    },
+    "fr": {
+      "title": "Redis : un intrus dérobe des données de 26 sauvegardes de bases clients",
+      "summary": "L'éditeur de logiciels de bases de données Redis a indiqué le 16 décembre 2026 qu'un attaquant avait pénétré environ trois jours plus tôt son infrastructure de développement et de publication logicielle, en atteignant un système de gestion des résultats de tests au moyen des comptes de deux salariés, selon CyberDefence24. Le 14 décembre, l'attaquant a utilisé des jetons d'accès GitHub volés pour pousser du code malveillant dans des dépôts publics et internes, et a cherché à obtenir une clé de signature de paquets Linux ; Redis affirme que 8,4 Mo de données, dont des identifiants, ont été pris dans les sauvegardes de 26 bases de clients d'une offre de base vendue par des tiers, et que leurs propriétaires ont été prévenus. Redis a remplacé la clé de signature et re-signé ses paquets, dit n'avoir constaté aucune altération des paquets ou images de conteneurs distribués et poursuit l'évaluation de l'impact."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:25.879Z",
+  "createdAt": "2026-12-20T05:51:25.880Z",
+  "updatedAt": "2026-12-20T05:51:25.880Z"
+}

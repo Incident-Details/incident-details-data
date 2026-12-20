@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15054",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-initia",
+    "hash": "c70c313f45f2d57e44698b1941505eb2f23aee183846c75ac47166adbe4842ca"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "vector": "vulnerability-exploit",
+    "motive": "financial",
+    "responseStatus": "ongoing",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "figures": {
+    "lossUsd": 3500000
+  },
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Initia"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50713",
+      "name": "Initia"
+    }
+  ],
+  "references": [
+    "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa1lCdHItVl83MjFqYy1PT29XdEU2THJUNE0wZk40dUJzVE9mM3JNUWRoLUN0ZXNpX2dHZE1RTldsTXJtVEFkMzhFZm03NnE5c3FyODFWdjVKQ1VjZDFnNV9jZHVuU0xyZFUwMnV5LVlnYnF4V014Sml2X2xJWWZVRFBTdGtnTG1XX1FLR2dBLXFoaTI2NHJwbVJBeWxmVHV5bm1XR0hyZzhMNkNyRlJPT0RMVVZLQWNTYmEzOVhrMzV0VlJYSXfSAcsBQVVfeXFMUHlXRDh1em83X1hUZUw1WkxZSEZPLUVLQktIX2ZCRk9UMlZkQlVHczhSOENzVGJCVUY2ZkJlcWdIdmtOOTE4ZVNNUEdMVHNhU01KQy0zVzhYUDZmREJmdGt1cTlJTHd2TFoxU2RQNHR4TS1UMzB3RS1PdFpjMVloeC12QUw2WllqaEg4VGJZMUZIN3NXdDAtVWd3RVlLVWVCWlJTZTN6UEVNdWktdWlodnZmcUpXRVZCYWI5SjBDOVJkWEhtRHhuRkJRNkE?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Initia blockchain loses about $3.5 million in third exploit in two months",
+      "summary": "The Initia blockchain project said on X on 16 December 2026 that an attacker had used a flaw in its MoveVM, code it said had been audited and unchanged since launch, to impersonate any on-chain address, including the governance address, lift rate limits on a USDC route and take about $3.5 million in USDC. Its main chain and several rollups were halted at 12:56 UTC that day, and the project said it was working with law enforcement, security teams, validators and exchanges; Upbit and Bithumb suspended INIT withdrawals. The Block reported it was Initia's third exploit since 23 October."
+    },
+    "fr": {
+      "title": "La blockchain Initia perd environ 3,5 millions de dollars, troisième attaque en deux mois",
+      "summary": "Le projet de blockchain Initia a indiqué sur X le 16 décembre 2026 qu'un attaquant avait exploité une faille de sa MoveVM, code présenté comme audité et inchangé depuis le lancement, pour se faire passer pour n'importe quelle adresse sur la chaîne, dont l'adresse de gouvernance, lever les limites de débit d'une passerelle USDC et prendre environ 3,5 millions de dollars en USDC. La chaîne principale et plusieurs rollups ont été arrêtés à 12 h 56 UTC ce jour-là, et le projet dit travailler avec les forces de l'ordre, des équipes de sécurité, les validateurs et les plateformes d'échange ; Upbit et Bithumb ont suspendu les retraits d'INIT. Selon The Block, il s'agit de la troisième attaque contre Initia depuis le 23 octobre."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:25.393Z",
+  "createdAt": "2026-12-20T05:51:25.394Z",
+  "updatedAt": "2026-12-20T05:51:25.394Z"
+}

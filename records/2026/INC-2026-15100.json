@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15100",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:savedirectuk",
+    "hash": "e8503a625ab64dbc9c018f3a2988d521ecddce2a1a10e747e95af88547ff8749"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Save Direct (UK) Limited"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50758",
+      "name": "Save Direct (UK) Limited"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Save Direct (UK) Limited"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Save Direct (UK) Limited ransomware attack (Bavacai, 2026)",
+      "summary": "Save Direct (UK) Limited was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Save Direct (UK) Limited (Bavacai, 2026)",
+      "summary": "Save Direct (UK) Limited a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:12.659Z",
+  "updatedAt": "2026-12-20T05:52:12.659Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15044",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-wantedly",
+    "hash": "74aaefb8b7ca2c68872045cb6ad79e55827d1219ff034630b5a37b2b164ed104"
+  },
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-12-13",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "ongoing",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Wantedly"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50704",
+      "name": "Wantedly"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261214596403.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Wantedly shuts all services after intrusion, personal data taken",
+      "summary": "Wantedly, the Japanese recruiting and business networking platform, said in a TDnet filing on 14 December 2026 that on 13 December an outsider exploited a flaw in one of its service functions to break into its servers and reach its cloud environment and data. The company said it confirmed that some information, including personal data, had been taken, stopped all its services and its production database the same day, revoked credentials and blocked the attacker. It said the scope was still being investigated, that it was emailing affected users, and that it planned to restart services within one to two weeks."
+    },
+    "fr": {
+      "title": "Wantedly coupe tous ses services après une intrusion",
+      "summary": "Wantedly, la plateforme japonaise de recrutement et de réseau professionnel, a indiqué dans un avis TDnet du 14 décembre 2026 que le 13 décembre un tiers avait exploité une faille d'une fonction de ses services pour pénétrer ses serveurs et atteindre son environnement en nuage et ses données. L'entreprise dit avoir constaté que des informations, dont des données personnelles, avaient été prises, et avoir arrêté le jour même tous ses services et sa base de production, révoqué des identifiants et bloqué l'attaquant. Elle précise que l'ampleur est encore à l'étude, qu'elle prévient par e-mail les utilisateurs concernés et qu'elle prévoit de relancer ses services d'ici une à deux semaines."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:24.708Z",
+  "createdAt": "2026-12-20T05:51:24.709Z",
+  "updatedAt": "2026-12-20T05:51:24.709Z"
+}

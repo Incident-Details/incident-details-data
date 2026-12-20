@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15033",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-goldwin",
+    "hash": "97a1bab01bd06b7b18cb9b60ee7a1aa72cd5fee63e4e74ef312951bae188e4b1"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "manufacturing",
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 7443198
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Goldwin"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50693",
+      "name": "Goldwin"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261217598515.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Goldwin: online store breach puts up to 7.44 million records at risk",
+      "summary": "Goldwin, the Japanese outdoor apparel company, disclosed on 11 December 2026 that its e-commerce system had been accessed without authorisation. In a TDnet filing on 17 December it said external investigators had traced the intrusion to a system used to exchange data between the store and outside systems, and that up to 7,443,198 records of past Goldwin Online Store buyers (including closed accounts) and delivery addresses may have leaked: names, addresses, phone numbers, email addresses, dates of birth, gender, member and login IDs, hashed passwords, order details and, for some customers, the last four card digits. Goldwin said full card numbers, expiry dates and security codes were not involved, that the count is of records rather than people, and that it reopened the store on 17 December."
+    },
+    "fr": {
+      "title": "Goldwin : jusqu'à 7,44 millions d'enregistrements exposés",
+      "summary": "Goldwin, l'entreprise japonaise de vêtements de plein air, a révélé le 11 décembre 2026 un accès non autorisé à son système de commerce en ligne. Dans un avis TDnet du 17 décembre, elle indique que les enquêteurs externes ont fait remonter l'intrusion à un système servant aux échanges de données entre la boutique et des systèmes extérieurs, et que jusqu'à 7 443 198 enregistrements d'anciens acheteurs du Goldwin Online Store (comptes fermés compris) et d'adresses de livraison ont pu fuiter : noms, adresses, téléphones, e-mails, dates de naissance, sexe, identifiants de membre et de connexion, mots de passe hachés, détails des commandes et, pour certains clients, les quatre derniers chiffres de la carte. Goldwin précise que les numéros de carte complets, dates d'expiration et codes de sécurité ne sont pas concernés, que le chiffre compte des enregistrements et non des personnes, et qu'elle a rouvert la boutique le 17 décembre."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:23.873Z",
+  "createdAt": "2026-12-20T05:51:23.873Z",
+  "updatedAt": "2026-12-20T05:51:23.873Z"
+}

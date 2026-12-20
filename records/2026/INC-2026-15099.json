@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15099",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:thermogroupca",
+    "hash": "f5e2351a52d79d92ae9d90bdef118848b2a5bd4a91d4f2bf62a872f9136517d5"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Thermo Group, C.A"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50757",
+      "name": "Thermo Group, C.A"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Thermo Group, C.A."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Thermo Group, C.A ransomware attack (Bavacai, 2026)",
+      "summary": "Thermo Group, C.A was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Thermo Group, C.A (Bavacai, 2026)",
+      "summary": "Thermo Group, C.A a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:12.586Z",
+  "updatedAt": "2026-12-20T05:52:12.586Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15064",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-yoji-katsudo-kenkyukai",
+    "hash": "1bf2d751d355cba98b8b6ac82da7128a34da30f6c88349fc84ffa668da9cdfcb"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "resolved",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Yoji Katsudo Kenkyukai"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50722",
+      "name": "Yoji Katsudo Kenkyukai"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261217598578.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Yoji Katsudo Kenkyukai: website pages defaced with spam ads",
+      "summary": "Yoji Katsudo Kenkyukai, a Japanese provider of physical education classes for young children, said in a TDnet filing on 17 December 2026 that on 14 December part of its website was altered to advertise unrelated outside sites, and that it took the site offline. Its investigation found that a malicious program had been planted through a weakness in the authentication of the news admin screen; the site was restored and reopened on 15 December. The company says it found no sign that personal data was viewed, but cannot rule out access to email addresses held in contact-form error logs, and that the case is separate from the network intrusion it reported on 20 October and 27 November."
+    },
+    "fr": {
+      "title": "Yoji Katsudo Kenkyukai : pages du site détournées par des publicités",
+      "summary": "Yoji Katsudo Kenkyukai, prestataire japonais de cours d'éducation physique pour jeunes enfants, a indiqué dans un avis TDnet du 17 décembre 2026 qu'une partie de son site web avait été modifiée le 14 décembre pour faire la promotion de sites extérieurs sans rapport, et qu'il avait mis le site hors ligne. Son enquête a établi qu'un programme malveillant avait été installé grâce à une faiblesse de l'authentification de l'interface d'administration des actualités ; le site a été restauré et remis en ligne le 15 décembre. L'entreprise dit n'avoir trouvé aucun signe de consultation de données personnelles, sans pouvoir exclure un accès aux adresses e-mail contenues dans les journaux d'erreurs du formulaire de contact, et précise que l'affaire est distincte de l'intrusion réseau signalée le 20 octobre et le 27 novembre."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:26.272Z",
+  "createdAt": "2026-12-20T05:51:26.272Z",
+  "updatedAt": "2026-12-20T05:51:26.272Z"
+}

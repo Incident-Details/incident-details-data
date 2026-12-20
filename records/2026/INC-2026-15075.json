@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15075",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:emmbrosautocomp",
+    "hash": "6e495758867cfe392c59b9da3519fbce8b04989ce76a874fa65bade83683e46a"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Emmbros Autocomp Ltd"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50733",
+      "name": "Emmbros Autocomp Ltd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Emmbros Autocomp Ltd"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Emmbros Autocomp Ltd ransomware attack (Bavacai, 2026)",
+      "summary": "Emmbros Autocomp Ltd was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Emmbros Autocomp Ltd (Bavacai, 2026)",
+      "summary": "Emmbros Autocomp Ltd a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:10.828Z",
+  "updatedAt": "2026-12-20T05:52:10.828Z"
+}

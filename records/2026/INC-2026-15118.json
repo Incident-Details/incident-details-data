@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15118",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:knightsplc",
+    "hash": "5f48f81662826baa33ff25b049773e2d627227ad07c6e9688493bfe9398b0e2e"
+  },
+  "disclosedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "knightsplc.com"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50775",
+      "name": "knightsplc.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|knightsplc.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "knightsplc.com ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "knightsplc.com was named on the 2027 Dataleaks data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre knightsplc.com (2027 Dataleaks, 2026)",
+      "summary": "knightsplc.com a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-20T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:13.982Z",
+  "updatedAt": "2026-12-20T05:52:13.982Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15048",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-mailbird",
+    "hash": "f790d107939b3adabe64ed8dd92222cdfb9d159c7889f3a97dbac6bf0e210a75"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-402"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Mailbird"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50708",
+      "name": "Mailbird"
+    }
+  ],
+  "references": [
+    "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+    "https://helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mailbird: official Windows installers and updates carried malware",
+      "summary": "Email client maker Mailbird said that some Windows x64 installers and in-app updates of Mailbird Next version 4.38.2 had been modified to include malware that could give attackers access to infected computers, Help Net Security reported on 15 December 2026. Chief executive Michael Bodekaer said the malware was general-purpose rather than aimed at Mailbird data, that the company cannot confirm whether that access was used on any computer, and that the tampered files were removed from public download links. Mailbird released version 4.39.1 to detect and remove the known malware components and recommends that users of affected machines change their passwords and reinstall Windows from trusted media; it has not said how the packages were altered or how many users were affected."
+    },
+    "fr": {
+      "title": "Mailbird : des installateurs et mises à jour Windows officiels piégés",
+      "summary": "L'éditeur du client de messagerie Mailbird a indiqué que certains installateurs Windows x64 et mises à jour intégrées de Mailbird Next 4.38.2 avaient été modifiés pour contenir un logiciel malveillant pouvant donner aux attaquants l'accès aux ordinateurs infectés, selon Help Net Security le 15 décembre 2026. Son directeur général Michael Bodekaer précise que ce logiciel était généraliste et ne visait pas les données de Mailbird, que l'entreprise ne peut confirmer si cet accès a été utilisé sur un ordinateur donné et que les fichiers piégés ont été retirés des liens de téléchargement publics. Mailbird a publié la version 4.39.1, qui détecte et supprime les composants malveillants connus, et recommande aux utilisateurs des machines touchées de changer leurs mots de passe et de réinstaller Windows depuis un support fiable ; elle n'a dit ni comment les paquets ont été modifiés ni combien d'utilisateurs sont concernés."
+    }
+  },
+  "publishedAt": "2026-12-20T05:51:24.987Z",
+  "createdAt": "2026-12-20T05:51:24.987Z",
+  "updatedAt": "2026-12-20T05:51:24.987Z"
+}

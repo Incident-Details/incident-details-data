@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15113",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:gojitsu",
+    "hash": "a3f5a80aa61694dbc9f7f2950e071564367e90b0e9cd62ef31b81b7ba3e37612"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "GoJitsu"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50770",
+      "name": "GoJitsu"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|GoJitsu"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "GoJitsu ransomware attack (Emperador, 2026)",
+      "summary": "GoJitsu was named on the Emperador data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre GoJitsu (Emperador, 2026)",
+      "summary": "GoJitsu a été désigné sur le site de fuite (extorsion) du groupe Emperador le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:13.543Z",
+  "updatedAt": "2026-12-20T05:52:13.543Z"
+}

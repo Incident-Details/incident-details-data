@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15072",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:studiodentisticosalaris",
+    "hash": "d43583a76038c727be2f46b64644475f86fdf56cf742c626b4c37cb945a3e3f7"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Studio Dentistico Salaris"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50730",
+      "name": "Studio Dentistico Salaris"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Studio Dentistico Salaris"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Studio Dentistico Salaris ransomware attack (Bavacai, 2026)",
+      "summary": "Studio Dentistico Salaris was named on the Bavacai data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Studio Dentistico Salaris (Bavacai, 2026)",
+      "summary": "Studio Dentistico Salaris a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-19T12:00:00.000Z",
+  "createdAt": "2026-12-20T05:52:10.619Z",
+  "updatedAt": "2026-12-20T05:52:10.619Z"
+}
