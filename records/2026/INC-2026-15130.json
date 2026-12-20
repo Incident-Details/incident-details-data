@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15130",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-icims",
+    "hash": "7e36886a2b11c2f13f97c97ae1ceef445c93fa54dd8421d0ec561c37af364323"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "iCIMS"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50787",
+      "name": "iCIMS"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-09513",
+      "name": "M. C. Dean"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50788",
+      "name": "Kombo"
+    }
+  ],
+  "references": [
+    "https://statuspage.icims.com/incidents/6v828xks4t72",
+    "https://statuspage.incident.io/kombo/incidents/dshmjev1",
+    "https://www.mcdean.com/temporary-icims-outage/",
+    "https://statusgator.com/services/checkr/icims"
+  ],
+  "texts": {
+    "en": {
+      "title": "iCIMS takes all products offline over a potential security incident",
+      "summary": "US recruiting-software company iCIMS took all its products offline from 11am ET on 17 December 2026, saying on its status page that it was investigating a potential security incident involving a third-party authentication service, which it did not name. The shutdown covers its applicant tracking system, career sites and other products; iCIMS later said its production and disaster recovery environments were both offline. Forensic investigators are working to establish whether there was unauthorized access, and as of 20 December iCIMS said it could not yet confirm whether any customer data had been accessed. It is resetting system credentials and expects to begin restoring access on 24-25 December. Employers recruiting through iCIMS, among them M.C. Dean, said their job application systems were offline, and integration providers Kombo and Checkr reported their iCIMS connections down."
+    },
+    "fr": {
+      "title": "iCIMS met tous ses produits hors ligne après un possible incident de sécurité",
+      "summary": "L'éditeur américain de logiciels de recrutement iCIMS a mis tous ses produits hors ligne à partir de 11 h (heure de l'Est) le 17 décembre 2026, indiquant sur sa page d'état enquêter sur un possible incident de sécurité impliquant un service d'authentification tiers, qu'il n'a pas nommé. L'arrêt concerne son logiciel de suivi des candidatures, ses sites carrières et ses autres produits ; iCIMS a ensuite précisé que ses environnements de production et de reprise après sinistre étaient tous deux hors ligne. Des enquêteurs spécialisés cherchent à établir s'il y a eu un accès non autorisé et, au 20 décembre, iCIMS disait ne pas pouvoir encore confirmer si des données de clients avaient été consultées. L'entreprise réinitialise les identifiants de ses systèmes et prévoit de commencer à rétablir l'accès les 24 et 25 décembre. Des employeurs qui recrutent via iCIMS, dont M.C. Dean, ont indiqué que leur système de candidature était hors ligne, et les fournisseurs d'intégrations Kombo et Checkr ont signalé l'interruption de leurs connexions iCIMS."
+    }
+  },
+  "publishedAt": "2026-12-20T20:47:41.737Z",
+  "createdAt": "2026-12-20T20:47:41.737Z",
+  "updatedAt": "2026-12-20T20:47:41.737Z"
+}
