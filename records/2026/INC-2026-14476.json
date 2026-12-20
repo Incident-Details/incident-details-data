@@ -10,7 +10,10 @@
   "confirmedOn": "2026-12-17",
   "classification": {
     "confidence": "confirmed",
-    "impact": "data-theft"
+    "impact": "data-theft",
+    "causes": [
+      "ICE-103"
+    ]
   },
   "sectors": [
     "finance"
@@ -36,19 +39,21 @@
     }
   ],
   "references": [
-    "https://www.boannews.com/news/articleView.html?idxno=148067"
+    "https://www.boannews.com/news/articleView.html?idxno=148067",
+    "https://www.koreancenter.or.kr/news/articleView.html?idxno=1455792",
+    "https://biz.sbs.co.kr/amp/article/20000353430"
   ],
   "texts": {
     "en": {
       "title": "Woori Bank: affiliate service application system hacked, 14,175 records leaked",
-      "summary": "Woori Bank said on 17 December 2026 that its internal system for applying to partner services had been hacked and that 14,175 records were leaked: 13,437 relating to bank employees and 738 to applicants, Boan News reported. Names, user IDs, phone numbers and email addresses were involved; the bank said resident registration numbers and financial information were not. It planned to email the people concerned and compensate any resulting harm; Boan News reported that the attack came from IP addresses in South America and Europe."
+      "summary": "Woori Bank said on 17 December 2026 that its internal system for applying to partner services had been hacked and that 14,175 records were leaked: 13,437 relating to bank employees and 738 to applicants, Boan News reported. Names, user IDs, phone numbers and email addresses were involved; the bank said resident registration numbers and financial information were not. In an email to staff the same day, chief executive Jeong Jin-wan said the attackers got around the system's existing two-step authentication using AI-assisted methods. The bank closed the system, reported the leak to the relevant authorities, planned to email the people concerned and compensate any resulting harm; Boan News reported that the attack came from IP addresses in South America and Europe."
     },
     "fr": {
       "title": "Woori Bank : système de demande de services partenaires piraté, 14 175 fiches",
-      "summary": "Woori Bank a annoncé le 17 décembre 2026 que son système interne de demande de services partenaires avait été piraté et que 14 175 enregistrements avaient fuité : 13 437 concernant des salariés de la banque et 738 des demandeurs, selon Boan News. Noms, identifiants, numéros de téléphone et adresses électroniques sont concernés ; la banque précise que les numéros d'enregistrement de résident et les informations financières ne le sont pas. Elle prévoyait d'écrire aux personnes concernées et d'indemniser tout préjudice ; Boan News indique que l'attaque provenait d'adresses IP situées en Amérique du Sud et en Europe."
+      "summary": "Woori Bank a annoncé le 17 décembre 2026 que son système interne de demande de services partenaires avait été piraté et que 14 175 enregistrements avaient fuité : 13 437 concernant des salariés de la banque et 738 des demandeurs, selon Boan News. Noms, identifiants, numéros de téléphone et adresses électroniques sont concernés ; la banque précise que les numéros d'enregistrement de résident et les informations financières ne le sont pas. Dans un courriel au personnel le même jour, le directeur général Jeong Jin-wan a indiqué que les attaquants avaient contourné l'authentification en deux étapes du système à l'aide de méthodes s'appuyant sur l'IA. La banque a fermé le système, signalé la fuite aux autorités compétentes et prévoyait d'écrire aux personnes concernées et d'indemniser tout préjudice ; Boan News indique que l'attaque provenait d'adresses IP situées en Amérique du Sud et en Europe."
     }
   },
   "publishedAt": "2026-12-19T05:48:24.481Z",
   "createdAt": "2026-12-19T05:48:24.482Z",
-  "updatedAt": "2026-12-19T05:48:24.482Z"
+  "updatedAt": "2026-12-20T05:37:50.000Z"
 }

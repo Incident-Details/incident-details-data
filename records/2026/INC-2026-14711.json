@@ -6,23 +6,34 @@
     "hash": "bc1c971915252608e259a0d9288eb7b905698261b862f783efb385a02a90bcc5"
   },
   "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-17",
   "claim": {
-    "claimedOn": "2026-12-16"
+    "claimedOn": "2026-12-16",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-17",
+    "responseSource": "https://www.insurancejournal.com/news/international/2026/12/17/896296.htm",
+    "checkedOn": "2026-12-20"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "finance"
+  ],
+  "countries": [
+    "FR"
   ],
   "tags": [
     "ransomware",
     "leak-site",
     "whitearmor"
   ],
+  "harm": {
+    "disrupted": true
+  },
   "victim": {
     "name": "Ardian"
   },
@@ -46,19 +57,25 @@
     "ransomlook": "whitearmor|Ardian"
   },
   "references": [
-    "https://www.ransomlook.io/group/whitearmor"
+    "https://www.ransomlook.io/group/whitearmor",
+    "https://www.insurancejournal.com/news/international/2026/12/17/896296.htm",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbkItZGZQOE1USzRqc2xfRTZzWEsxS19ESmxveEJid1gxVWs5cVFMMkdSTXVfV0ZlTUk3TktGYndrVU9ndUpuTU5oTTZTM0Nhamc0c0tfcThMLXh6MlYwQUpzeXU4Sk5UdHBWckcyVnE3dG5SUHphQm1IMmpEZ2REOWlCc2pfNjRlb1ZCcC1BMG14LXZXRHZYQWJLSGpBS1cxSGVTRTBycjd5MGxBb3ZnN3N2VFJmNFRoMm5XQjNsc3BtRFRuSHdaa0xEM3pDWEpiUHMybi0wa21tRy1KY2c?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ3RrSmRSRTNMNzkxbXVCOHlMVU4tMW1xZlBfX3ZNcVVEM1hVV3Z1RGEyanc4UmVkbUs1ZDB1SUxCUzU3bkVPYWhPQWFUelJQYUxlcnJBV0V4VU03U0hsbUV5ZFk3ckl3aGt5RTJodjh0TDFPMlZIWHlpRFM3dXFyMUJvaVdpb1dJMkVCdzhRVWxhTnRPeGNiRE5lNEIzM2tjWnNqN1QwSm9Uc29FRWd3QU9ldjFuQjJfSm9VS0xQQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOGpQbWtibGRMa3YtZTJDRUdxbk5zNTdtTTdPMjd3Rm5TY2w1bUxKX0hfN0c1aFRjaV9CYzJCUWJJNm9wald2bjRqUVAzNVdVZWMxN1NYWTJSaGFXaEdKVFM0NkdsWGNXTXZuUTdpNk1XUFU3Rk5TVGI2TEZra29SdDN2eGMxN1lPelhoZHFTaGJuUy00VnozRFdVeGNRWHcyaV9COW9YaFhfelJEOVdIaHhGbVdxYlhXNkwyVnBZMmpBb2xFcjhDb1ZJQ2lrMUY4Qjc5cTVnWk1tWDg5OUwtYmFtazVIVTE0?oc=5",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdTFvODY4TFZpZk4xRXdqRVpCb0VNVTJueUlHTTVRa2NxRldaT25Eb3N3bEJMdkZHUHo3blo4UmFFaWdCR255YUJUY19YMjJiNUJGdjZ3bEw3bjY4Zy1JcXZuX2NTWkVPamtYM2VpZ1pvSGkweGpHUVJXZGNSemU4My0yQXRqNXpMeHNnMG9lMVlodzlLamFCYUlUanJuOTJ1RjBoVzFIRXBYWmc0bkpJcGZzdFQzUEdYc1kxTDZ2R2JNblIwUTd6d054SERvcnNyTGtoTjF4Uks2SVR5Q3c?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ0t1d0N0c3ZoWWlqN1Y1SVN1Tzg4M0NYTm02RE91NTNwTHA1VkREQWhXdDlqQ1pGVEEtT1JLY3gwalZZUzFWbGRUYVJoYWw0RnRQRE45V3hSVDJPcV9BaWo2ZzRYUm9ZeDZ3WWFqNUVBQnBuV09rOERkUTdFOG5EQWk2WVhzRUFrN3o1dzBsRDE3Y2pHV2ZfSEFQMTdkbEM4cGFkbVVnNUJ4ODFoQVpFel9mUnRmVkxFemZFVGxNZFQ0SU5hbGlr0gHWAUFVX3lxTE04T184eGFyaHU1eHMtaVpzMkoxWl92czJNM0JWSFpaaEp1cURUVDRXWklBc0lYbF9mT0pwS21WeFJpTU40ZUMwN05oOXYtYTVIcGZsTkJGUC1lLWpIV04xWWV2dVUwWW1rNzZCanY5ekRpWXlBcW11ZlhEbXpyR0gyMlp3SHBSdElEUExNaHpnTUpUT21hNmJBeGZJcGFkZmNiTmJ1NDZqZ05iWVdnNkdyZlhaSTZNZ291eDA4ZDA3LVl4alZtaVBiRjhQdUlRcWRSMHl6SUE?oc=5"
   ],
   "texts": {
     "en": {
-      "title": "Ardian ransomware attack (WhiteArmor, 2026)",
-      "summary": "Ardian was named on the WhiteArmor data-leak (extortion) site on 16 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Ardian: major cyber incident, investor platform taken offline",
+      "summary": "Paris-based private investment firm Ardian confirmed on 17 December 2026 that it was responding to a major cybersecurity incident affecting some of its internal systems, that it had taken immediate steps and was in contact with the relevant authorities, and that its Trustview investor platform was unavailable until further notice; it warned clients to watch for fraudulent messages. The WhiteArmor group had listed Ardian on its leak site on 16 December, claiming to have stolen more than 500 GB of data, including over 200,000 emails and know-your-customer records, and demanding a ransom of 10 million dollars in cryptocurrency, Reuters reported; Reuters could not verify the claim and Ardian has not said what data, if any, was taken."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Ardian (WhiteArmor, 2026)",
-      "summary": "Ardian a été désigné sur le site de fuite (extorsion) du groupe WhiteArmor le 16 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Ardian : incident cyber majeur, plateforme investisseurs coupée",
+      "summary": "La société d’investissement privé parisienne Ardian a confirmé le 17 décembre 2026 gérer un incident de cybersécurité majeur touchant certains de ses systèmes internes, avoir pris des mesures immédiates et être en contact avec les autorités compétentes, et a indiqué que sa plateforme investisseurs Trustview était indisponible jusqu’à nouvel ordre ; elle a appelé ses clients à se méfier des messages frauduleux. Le groupe WhiteArmor avait inscrit Ardian sur son site de fuite le 16 décembre, affirmant avoir dérobé plus de 500 Go de données, dont plus de 200 000 courriels et des dossiers de connaissance client, et réclamant une rançon de 10 millions de dollars en cryptomonnaie, selon Reuters ; l’agence n’a pas pu vérifier ces affirmations et Ardian n’a pas dit quelles données auraient été prises."
     }
   },
   "publishedAt": "2026-12-16T12:00:00.000Z",
   "createdAt": "2026-12-19T05:48:51.967Z",
-  "updatedAt": "2026-12-19T05:48:51.967Z"
+  "updatedAt": "2026-12-20T05:50:00.000Z"
 }

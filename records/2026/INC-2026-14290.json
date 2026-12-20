@@ -3,7 +3,7 @@
   "state": "published",
   "source": {
     "key": "rl:azur-group:stateofalberta",
-    "hash": "35e756d606735229935206826213dea779bab6ded34f48f355ab51a02bf46b35"
+    "hash": "8bb9010bccf7ddc27e323dafe6208534d323cadb5f2c8b630b9f5139358c73d5"
   },
   "disclosedOn": "2026-12-12",
   "confirmedOn": "2026-12-16",
@@ -16,7 +16,7 @@
   },
   "classification": {
     "confidence": "confirmed",
-    "impact": "data-theft",
+    "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
@@ -28,6 +28,9 @@
     "leak-site",
     "azurgroup"
   ],
+  "figures": {
+    "peopleAffected": 350000
+  },
   "harm": {
     "data": "published",
     "sensitivity": "special"
@@ -52,7 +55,7 @@
     }
   ],
   "crosswalk": {
-    "ransomlook": "azur group|State of Alberta (Canada)"
+    "ransomlook": "azur group|State of Alberta [UPDATE]"
   },
   "references": [
     "https://www.ransomlook.io/group/azur%20group",
@@ -75,19 +78,25 @@
     "https://www.bnnbloomberg.ca/business/politics/2026/12/14/no-evidence-of-data-breach-alberta-minister-responds-to-government-data-theft-claims/",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYd1FncENvSm1wZGpzV0N4UGVDeE85dlZQWmVDSHhPY1BiQ0plOFMwc3IxUEtpWEtMOFoyd0J6U2JqeDN3OFZNZWRjNGYtb1BWcDdhb2ZiM08xZ0ItXzdlN0FBQ3dvZw?oc=5",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdDUzS2I4RlFZMXpDbXkyMXRzYkxfcUZBVldfdnVwSTlnMXhEUXRBWThmM2JwNHN3cmNCNTJtRVE5NTh1alhhWWhvc0lKUm5Pc0tGbW1USkpucVMyWmQwamlGeXFtcUhyR2psT0w0bThLWVFIVEZBdVlPODlGdU9zdFloS3o1OWRkUTZUN0tlbHJLZV9UZnI1dkhCZHNqUE91QzA4MllCcE9Hcm1HaVdtRGxrZ1pDdzdZemtPRm1aTTJHQQ?oc=5",
-    "https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/"
+    "https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/",
+    "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFNZbnZWSElXQWJWckUtNGp3MUlXd3FoNEJTQWJXSnNab0ZYOGs2Z2ZINnJkSGZIdHc3NjM4SVQ1cy1HbDRraWxyNlRjc2cyU1oyMWxyQWhiZHhKTEVfeVdQdzMwZE01OTZoWEpScElhRHdLMmt1NzJRbURHQmRzMEc5aWhmeTEyUUtFSmVySzBvbkw2Mmc?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQZEZ1NTgwa0ZfZU9NNkFyblIxcjFXbG82TlNValFpYlJfc3ltb3JtaXJla0RoT0NsSlZfLTRHNVZQNnBVb0JnQ1hVYnlZUVdkQTJxODhlMkxlbW9qYU85a2c4dl9scEd2TzlIeEw2Si1qX0YwMXRZVXpSQjhHUDJjVWpUZTdiUE5VUGFrZmtOeXNtX0FSOWJ1amJpWnA1dw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdTFkUHZwMVRqbExHR0FXV3A1YTdqZFREdWpiRDVqcUlzdDBEM3VudVN2MW83cTlZaGVQV2pIQ0x3eDhGYVNkWXJ0ZU0yZW9ZSnZrRzh5XzNVYzBOU0lDc1hVUHF0ZUJGdlM0ZnBhTVVoMEhTb0VnczlDT1NXLXJSdm5ta0tpUHRfMFUtT2MtcHZLUFk2R0V4R1NWQWJNTHF2d0E0Q0h3RVIwV00?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE5zdUF0Ri1YeV9WeTlDREQ2M0d0V3VnQjNTUE1QQzRUYTc3c1I5b0I0clczV2JMbUFNck1KbU5QUXBXVElwdmM1MndJcHZWdHZJYXFkNTlndHFVaDVTd2JTVDMxMjVpbHdKUFlaT01SdTgxZDV5Snp2YndzU08?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSEVpMGNBbWxzUHJzaWdQQVNtRHFOQ1ZkVjlaQnNLaUFvcWFWa2FxWUp0V3laMV80RUNOdDlMRHR6Y1JjeEpockFpa1F0eFdWa0RhWlR4MEhONnk2OGdjcGUzajlOSlh3MTBsMWU2aXV5SEVmU21aMmpRZUdEYzBUMW5mcDJvZmlRQ0Z5TXJoMGxsUXJMUVZud3BjQlFBOHUwemt1WllNWDN4ZVdjR3dwem9zblNaSHJoNmhlOFNGSkdTOXNucmFaXzhlV19Jdw?oc=5"
   ],
   "texts": {
     "en": {
-      "title": "Government of Alberta: Albertans' SINs and health numbers leaked",
-      "summary": "A group calling itself Azur listed the State of Alberta on its leak site on 12 December 2026. On 16 December Technology Minister Nate Glubish confirmed that some personal information of Albertans had been accessed, after his office had said it had no evidence of a breach. Deputy Minister Ron Anderson said on 17 December that 523 GB was taken from a government training system holding a mix of real and fabricated records, and that names, dates of birth, addresses, social insurance numbers and health care numbers are now online; the number of people affected is not known, no ransom was demanded, and police have been notified."
+      "title": "State of Alberta ransomware attack (Azur Group, 2026)",
+      "summary": "State of Alberta was named on the Azur Group data-leak (extortion) site on 15 December 2026. The record rests on the group's listing, as RansomLook recorded it."
     },
     "fr": {
-      "title": "Gouvernement de l’Alberta : NAS et numéros d’assurance maladie divulgués",
-      "summary": "Un groupe se présentant comme Azur a inscrit le State of Alberta sur son site de fuite le 12 décembre 2026. Le 16 décembre, le ministre de la Technologie Nate Glubish a confirmé que des renseignements personnels d’Albertains avaient été consultés, alors que son cabinet affirmait jusque-là n’avoir aucune preuve d’intrusion. Le sous-ministre Ron Anderson a précisé le 17 décembre que 523 Go avaient été emportés d’un système de formation du gouvernement mêlant données réelles et fictives, et que des noms, dates de naissance, adresses, numéros d’assurance sociale et numéros d’assurance maladie se trouvent désormais en ligne ; le nombre de personnes touchées n’est pas connu, aucune rançon n’a été demandée et la police a été avisée."
+      "title": "Attaque par rançongiciel contre State of Alberta (Azur Group, 2026)",
+      "summary": "State of Alberta a été désigné sur le site de fuite (extorsion) du groupe Azur Group le 15 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
     }
   },
   "publishedAt": "2026-12-12T12:00:00.000Z",
   "createdAt": "2026-12-13T05:49:11.756Z",
-  "updatedAt": "2026-12-19T05:46:15.000Z"
+  "updatedAt": "2026-12-20T05:51:37.203Z"
 }

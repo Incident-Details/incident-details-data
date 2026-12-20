@@ -6,23 +6,36 @@
     "hash": "eca0a8944a58568eeafed50f433ea064dbe5e81517d98f25b2eba4cc2d11b2b8"
   },
   "disclosedOn": "2026-11-18",
+  "occurredOn": "2026-11-15",
+  "confirmedOn": "2026-11-18",
   "claim": {
     "claimedOn": "2026-11-18"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "manufacturing"
+  ],
+  "countries": [
+    "JP"
   ],
   "tags": [
     "ransomware",
     "leak-site",
     "qilin"
   ],
+  "figures": {
+    "recordsAffected": 86565
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
   "victim": {
     "name": "Osaki"
   },
@@ -46,19 +59,21 @@
     "ransomlook": "qilin|Osaki"
   },
   "references": [
-    "https://www.ransomlook.io/group/qilin"
+    "https://www.ransomlook.io/group/qilin",
+    "https://www.release.tdnet.info/inbs/140120261218599553.pdf",
+    "https://www.sbbit.jp/article/st/188653"
   ],
   "texts": {
     "en": {
-      "title": "Osaki ransomware attack (Qilin, 2026)",
-      "summary": "Osaki was named on the Qilin data-leak (extortion) site on 18 November 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Osaki Electric: ransomware halts production, utility customer data at risk",
+      "summary": "Osaki Electric, the Japanese maker of smart meters, said an intruder entered its network through a VPN device on 15 November 2026 and encrypted server data on 17 November, stopping production, ordering and shipping; Qilin listed the company on its leak site, and SBBIT reported on 21 November that the post showed internal documents and apparent employee names. In a TDnet filing on 18 December the company said data had been sent from its systems to an external cloud storage service, that some of its own information had leaked, and that 86,565 customer records (customer numbers and names) of Chubu Electric Power Grid, supplied through Chubu Seiki, may have been taken, though they were not among the files posted online. It said production, shipping and new orders had largely returned to normal and that it had reported to the police and the authorities."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Osaki (Qilin, 2026)",
-      "summary": "Osaki a été désigné sur le site de fuite (extorsion) du groupe Qilin le 18 novembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Osaki Electric : un rançongiciel arrête la production, des données clients exposées",
+      "summary": "Osaki Electric, fabricant japonais de compteurs intelligents, a indiqué qu'un intrus était entré dans son réseau par un équipement VPN le 15 novembre 2026 et avait chiffré des données de serveurs le 17 novembre, arrêtant la production, les commandes et les expéditions ; Qilin a inscrit l'entreprise sur son site de fuite, et SBBIT a rapporté le 21 novembre que la publication montrait des documents internes et des noms qui semblent être ceux d'employés. Dans un avis TDnet du 18 décembre, l'entreprise a déclaré que des données avaient été envoyées de ses systèmes vers un service de stockage en nuage externe, qu'une partie de ses propres informations avait fuité et que 86 565 enregistrements clients (numéros et noms de clients) de Chubu Electric Power Grid, transmis par Chubu Seiki, avaient pu être dérobés, sans figurer parmi les fichiers mis en ligne. Elle a précisé que la production, les expéditions et les nouvelles commandes étaient pour l'essentiel revenues à la normale et qu'elle avait prévenu la police et les autorités."
     }
   },
   "publishedAt": "2026-11-18T12:00:00.000Z",
   "createdAt": "2026-12-01T13:38:54.762Z",
-  "updatedAt": "2026-12-01T13:38:54.762Z"
+  "updatedAt": "2026-12-20T08:00:00.000Z"
 }

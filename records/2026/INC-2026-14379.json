@@ -15,11 +15,12 @@
     "retail"
   ],
   "countries": [
-    "DE"
+    "DE",
+    "PL"
   ],
   "harm": {
     "data": "stolen",
-    "sensitivity": "basic"
+    "sensitivity": "credentials"
   },
   "victim": {
     "name": "Douglas"
@@ -32,19 +33,21 @@
     }
   ],
   "references": [
-    "https://borncity.com/blog/2026/12/12/sicherheits-news-zum-12-12-2026-douglas-fritz-berger-etc/"
+    "https://borncity.com/blog/2026/12/12/sicherheits-news-zum-12-12-2026-douglas-fritz-berger-etc/",
+    "https://bezprawnik.pl/douglas-wyciek-danych/",
+    "https://xyz.pl/dzieje-sie/duzy-wyciek-danych-klientow-perfumerii-douglas-ucierpieli-takze-polacy-1568"
   ],
   "texts": {
     "en": {
       "title": "Douglas: customer data taken from its customer data platform",
-      "summary": "Perfume and cosmetics retailer Douglas told customers, in a letter described by Borns IT-Blog on 12 December 2026, that its IT had detected unauthorised access to its customer data platform on 9 December and that customer data had been taken; names, contact details and other profile information may be affected, while payment data and passwords reportedly are not. The company reported the incident to the North Rhine-Westphalia criminal police office (LKA NRW) and the state data protection authority (LDI NRW), warned customers about phishing and is still investigating. No number of customers was given."
+      "summary": "Perfume and cosmetics retailer Douglas told customers, in a letter described by Borns IT-Blog on 12 December 2026, that its IT had detected unauthorised access to its customer data platform on 9 December and that customer data had been taken; the letter said names, contact details and other profile information may be affected, but not payment data or passwords. The company reported the incident to the North Rhine-Westphalia criminal police office (LKA NRW) and the state data protection authority (LDI NRW). In a statement to Polish media on 15 December, reported by Bezprawnik and XYZ citing PAP, Douglas's press office said the incident affects several countries where the group operates, including Poland, that the data includes names and contact details and in some cases password hashes, and that it has forced password changes on some accounts and is contacting those affected. No number of customers was given."
     },
     "fr": {
       "title": "Douglas : données clients dérobées sur sa plateforme de données clients",
-      "summary": "Le parfumeur Douglas a informé ses clients, dans un courrier décrit par le Borns IT-Blog le 12 décembre 2026, que son informatique avait détecté le 9 décembre un accès non autorisé à sa plateforme de données clients et que des données avaient été dérobées ; noms, coordonnées et autres informations de profil peuvent être concernés, mais pas, selon le courrier, les données de paiement ni les mots de passe. L’entreprise a signalé l’incident à l’office de police criminelle de Rhénanie-du-Nord-Westphalie (LKA NRW) et à l’autorité régionale de protection des données (LDI NRW), a mis en garde ses clients contre l’hameçonnage et poursuit son enquête. Aucun nombre de clients n’a été donné."
+      "summary": "Le parfumeur Douglas a informé ses clients, dans un courrier décrit par le Borns IT-Blog le 12 décembre 2026, que son informatique avait détecté le 9 décembre un accès non autorisé à sa plateforme de données clients et que des données avaient été dérobées ; selon ce courrier, noms, coordonnées et autres informations de profil peuvent être concernés, mais pas les données de paiement ni les mots de passe. L’entreprise a signalé l’incident à l’office de police criminelle de Rhénanie-du-Nord-Westphalie (LKA NRW) et à l’autorité régionale de protection des données (LDI NRW). Dans une déclaration à la presse polonaise le 15 décembre, rapportée par Bezprawnik et XYZ d’après PAP, le service de presse de Douglas a indiqué que l’incident touche plusieurs pays où le groupe est présent, dont la Pologne, que les données comprennent noms et coordonnées et, dans certains cas, des empreintes (hashes) de mots de passe, et qu’il a imposé un changement de mot de passe sur certains comptes et contacte les personnes concernées. Aucun nombre de clients n’a été donné."
     }
   },
   "publishedAt": "2026-12-13T20:56:08.514Z",
   "createdAt": "2026-12-13T20:56:08.514Z",
-  "updatedAt": "2026-12-13T20:56:08.514Z"
+  "updatedAt": "2026-12-20T05:41:08.000Z"
 }

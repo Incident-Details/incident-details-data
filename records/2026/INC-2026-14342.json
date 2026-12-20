@@ -8,8 +8,9 @@
   "eventKey": "chain:id-2026-10-30-accumedic-computer-systems",
   "disclosedOn": "2026-12-11",
   "occurredOn": "2026-04-08",
+  "confirmedOn": "2026-12-11",
   "classification": {
-    "confidence": "reported",
+    "confidence": "confirmed",
     "impact": "data-theft",
     "vector": "supply-chain",
     "causes": [
@@ -50,19 +51,20 @@
     }
   ],
   "references": [
-    "https://www.hipaajournal.com/accumedic-computer-systems-data-breach/"
+    "https://www.hipaajournal.com/accumedic-computer-systems-data-breach/",
+    "https://cdn.prod.website-files.com/642f23e5f54b794300ac12a6/6af2143468f4c47da996f83a_nPLo8MFNRTDBImzXs8OCwUyrUEkM_G-lue_uogWKaHM.pdf"
   ],
   "texts": {
     "en": {
       "title": "Center for Discovery billing records exposed in Accumedic breach",
-      "summary": "The Center for Discovery in New York is among the clients of Accumedic Computer Systems affected by the breach at that electronic health record vendor, with billing records exposed, The HIPAA Journal reported on 11 December 2026. The center sent its own notification letters; how many of its patients are affected is not known. An intruder entered Accumedic's network on 8 April 2026 and may have copied data between 4 and 8 June."
+      "summary": "The Center for Discovery in New York is among the clients of Accumedic Computer Systems affected by the breach at that billing and health record vendor, with billing records exposed, The HIPAA Journal reported on 11 December 2026. In its own notice to patients, the center says Accumedic told it on 25 August 2026 of a cyber incident that disrupted its services; Accumedic isolated the affected servers, notified law enforcement and found that an intruder first got in around 8 April 2026 and may have taken customer data between 4 and 8 June. The center offers credit monitoring and identity restoration; how many of its patients are affected is not known."
     },
     "fr": {
       "title": "Center for Discovery : des données de facturation exposées dans la fuite d'Accumedic",
-      "summary": "Le Center for Discovery, à New York, fait partie des clients d'Accumedic Computer Systems touchés par l'intrusion chez cet éditeur de dossiers médicaux électroniques, avec des données de facturation exposées, a rapporté The HIPAA Journal le 11 décembre 2026. Le centre a envoyé ses propres lettres de notification ; le nombre de patients concernés n'est pas connu. Un intrus est entré sur le réseau d'Accumedic le 8 avril 2026 et a pu copier des données entre le 4 et le 8 juin."
+      "summary": "Le Center for Discovery, à New York, fait partie des clients d'Accumedic Computer Systems touchés par l'intrusion chez ce prestataire de facturation et de dossiers médicaux, avec des données de facturation exposées, a rapporté The HIPAA Journal le 11 décembre 2026. Dans sa propre notification aux patients, le centre indique qu'Accumedic l'a informé le 25 août 2026 d'un incident informatique ayant perturbé ses services ; Accumedic a isolé les serveurs touchés, prévenu les forces de l'ordre et établi qu'un intrus était entré vers le 8 avril 2026 et avait pu prendre des données de clients entre le 4 et le 8 juin. Le centre propose une surveillance de crédit et une aide à la restauration d'identité ; le nombre de patients concernés n'est pas connu."
     }
   },
   "publishedAt": "2026-12-13T20:56:04.597Z",
   "createdAt": "2026-12-13T20:56:04.597Z",
-  "updatedAt": "2026-12-13T20:56:04.597Z"
+  "updatedAt": "2026-12-20T05:45:00.000Z"
 }
