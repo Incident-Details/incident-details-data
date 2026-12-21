@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15167",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-transa",
+    "hash": "56869765059a66d70ada942df570a8e3b5ed0b5505beb713039ff303c370f429"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Transa"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50826",
+      "name": "Transa"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/schweiz/digital/357588854-auch-transa-gehackt-moeglicherweise-sind-kundendaten-abgeflossen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Transa: outdoor retailer's customer data possibly accessed",
+      "summary": "Zurich outdoor and travel-equipment retailer Transa announced on its website on 18 December 2026 that it had suffered a cyberattack, presumably AI-assisted, in which customers' names, billing and delivery addresses, email addresses, phone numbers, dates of birth, customer numbers, membership status and order history, and possibly some gift-card codes, may have been accessed, watson reported. Transa says passwords and card data are not affected on current knowledge, that the unauthorised access was stopped and the gap closed, and that it reported the incident to the Federal Data Protection and Information Commissioner. It has not said how many customers are concerned."
+    },
+    "fr": {
+      "title": "Transa : données de clients du détaillant outdoor possiblement consultées",
+      "summary": "Le détaillant zurichois d’équipement de voyage et de plein air Transa a annoncé sur son site le 18 décembre 2026 avoir subi une cyberattaque, vraisemblablement assistée par l’IA, au cours de laquelle les noms, adresses de facturation et de livraison, adresses e-mail, numéros de téléphone, dates de naissance, numéros de client, statut de membre et historique de commandes de clients, et peut-être certains codes de cartes cadeaux, ont pu être consultés, selon watson. Transa affirme que mots de passe et données de carte ne sont pas concernés en l’état des connaissances, que l’accès non autorisé a été stoppé et la faille comblée, et qu’il a signalé l’incident au Préposé fédéral à la protection des données. Il n’a pas indiqué le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:26.097Z",
+  "createdAt": "2026-12-21T05:51:26.097Z",
+  "updatedAt": "2026-12-21T05:51:26.097Z"
+}

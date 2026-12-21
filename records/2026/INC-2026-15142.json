@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15142",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-feratel-media-technologies",
+    "hash": "9126f3ec41fb1c11e40b0fc00279965bf8ac3e5ac308b64f5340f7f2015eaf92"
+  },
+  "disclosedOn": "2026-12-14",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "AT"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "feratel media technologies"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50802",
+      "name": "feratel media technologies"
+    }
+  ],
+  "references": [
+    "https://www.feratel.at/sicherheitsvorfall/"
+  ],
+  "texts": {
+    "en": {
+      "title": "feratel: booking data presumed stolen via Microsoft IIS flaw",
+      "summary": "Austrian tourism software provider feratel media technologies said on 14 December 2026 that criminals had exploited a recently disclosed, widely exploited vulnerability in Microsoft's IIS web server to get into its own systems, after guests began receiving fraudulent WhatsApp messages about their bookings on 13 December; it took some services offline that evening and restored them after checks. In updates to 18 December, feratel says investigators found malware on servers, that booking data held in its Deskline system is presumed to have been taken although its scope is not known and logs may have been erased, and that card and bank data are not affected because it does not store them; it has reported the incident under Austria's NIS law. It has not said how many guests or tourism organisations are affected."
+    },
+    "fr": {
+      "title": "feratel : des données de réservation probablement volées via une faille IIS",
+      "summary": "Le fournisseur autrichien de logiciels touristiques feratel media technologies a indiqué le 14 décembre 2026 que des criminels avaient exploité une vulnérabilité récemment publiée et largement exploitée du serveur web IIS de Microsoft pour pénétrer ses propres systèmes, après que des clients eurent reçu à partir du 13 décembre de faux messages WhatsApp au sujet de leurs réservations ; il a mis certains services hors ligne ce soir-là avant de les rétablir après vérification. Dans ses mises à jour jusqu'au 18 décembre, feratel dit que les enquêteurs ont trouvé un logiciel malveillant sur des serveurs, que des données de réservation de son système Deskline ont probablement été dérobées sans que leur ampleur soit connue, les journaux ayant pu être effacés, et que les données de carte et bancaires ne sont pas concernées faute d'être stockées ; il a déclaré l'incident au titre de la loi autrichienne NIS. Il n'a pas précisé le nombre de clients ni d'organismes touristiques concernés."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:23.882Z",
+  "createdAt": "2026-12-21T05:51:23.882Z",
+  "updatedAt": "2026-12-21T05:51:23.882Z"
+}

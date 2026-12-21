@@ -1,0 +1,47 @@
+{
+  "id": "INC-2026-15140",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-13-popup-maker",
+    "hash": "0e2418b304274e130ad47591967f42521982c7e7c3b447d1cddcaf39a9ef4c15"
+  },
+  "disclosedOn": "2026-12-13",
+  "classification": {
+    "confidence": "reported",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Popup Maker"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50800",
+      "name": "Popup Maker"
+    }
+  ],
+  "references": [
+    "https://www.cert.at/de/tagesberichte/2026/12/tagesberichte-14122026",
+    "https://www.heise.de/news/WordPress-Plug-in-Popup-Maker-Hinweis-Feed-kompromittiert-Backdoor-verteilt-11559091.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Popup Maker: plugin notice feed poisoned to backdoor WordPress sites",
+      "summary": "Security firm Wordfence warned on 13 December 2026 that attackers had placed a malicious global notice in the remote notification feed of Popup Maker, a WordPress plugin with more than 600,000 installations, heise reported on 14 December. The notice loaded script from a look-alike domain that targets logged-in administrators: it tries to replace the plugin with an attacker-supplied package, send credentials and a passwordless login link to the attackers and plant hidden administrator accounts and files. Versions 1.17.1 to 1.24.0 of Popup Maker Core are affected and version 1.25.0 removes the feed; how the feed was taken over, how many sites were compromised and any statement by the vendor have not been reported."
+    },
+    "fr": {
+      "title": "Popup Maker : le flux de notifications de l'extension piégé pour pirater des sites WordPress",
+      "summary": "La société de sécurité Wordfence a averti le 13 décembre 2026 que des attaquants avaient placé une notification globale malveillante dans le flux de notifications à distance de Popup Maker, une extension WordPress installée plus de 600 000 fois, a rapporté heise le 14 décembre. Cette notification chargeait un script depuis un domaine imitant celui de l'éditeur, visant les administrateurs connectés : il tente de remplacer l'extension par un paquet fourni par l'attaquant, d'envoyer identifiants et lien de connexion sans mot de passe aux attaquants et d'installer des comptes administrateurs et des fichiers cachés. Les versions 1.17.1 à 1.24.0 de Popup Maker Core sont concernées et la version 1.25.0 supprime le flux ; on ignore comment le flux a été pris, combien de sites ont été compromis et si l'éditeur s'est exprimé."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:23.746Z",
+  "createdAt": "2026-12-21T05:51:23.747Z",
+  "updatedAt": "2026-12-21T05:51:23.747Z"
+}

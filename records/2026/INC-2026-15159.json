@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15159",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-nuxe",
+    "hash": "044dff281ea7460678fd206b8d7006f3fb892c2028a8f1553dd0fdc8fd66b897"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Nuxe"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50818",
+      "name": "Nuxe"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://bonjourlafuite.eu.org/#nuxe-2026-12-17",
+      "createdAt": "2026-12-21T05:51:25.552Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#nuxe-2026-12-17",
+    "https://bonjourlafuite.eu.org/img/nuxe.jpg"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nuxe: customer contact details taken in the Yotpo breach",
+      "summary": "French cosmetics brand Nuxe told customers by email, published by the tracker Bonjour la fuite on 17 December 2026, that an unauthorised third party had been able to access personal data held by Yotpo, the provider it uses for customer reviews and its loyalty programme, including data of Nuxe customers. According to the tracker, the data concerned are names, postal and email addresses and phone numbers; Nuxe says no bank or payment data and no passwords are involved. It has not said how many customers are concerned."
+    },
+    "fr": {
+      "title": "Nuxe : coordonnées de clients dérobées lors de l’intrusion chez Yotpo",
+      "summary": "La marque française de cosmétiques Nuxe a informé ses clients par courriel, publié par le site de suivi Bonjour la fuite le 17 décembre 2026, qu’un tiers non autorisé avait pu accéder à des données personnelles hébergées par Yotpo, le prestataire qu’elle utilise pour ses avis clients et son programme de fidélité, parmi lesquelles des données de clients Nuxe. Selon le site, sont concernés nom et prénom, adresses postale et e-mail et numéro de téléphone ; Nuxe précise qu’aucune donnée bancaire ou de paiement ni aucun mot de passe n’est en cause. Elle n’a pas indiqué combien de clients sont touchés."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:25.548Z",
+  "createdAt": "2026-12-21T05:51:25.548Z",
+  "updatedAt": "2026-12-21T05:51:25.548Z"
+}

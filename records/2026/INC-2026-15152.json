@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15152",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-hostelworld",
+    "hash": "295bf8537a4ac66f99484527c4e6a8329ba26c3f3406b774ca084ad42b4cede1"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "IE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Hostelworld"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50812",
+      "name": "Hostelworld"
+    }
+  ],
+  "references": [
+    "https://joshua.hu/hostelworld-confirms-hacked-data-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hostelworld: guests' booking and contact details accessed",
+      "summary": "Hostel booking platform Hostelworld told partner properties and affected guests, in letters made public on 16 December 2026, that on 10 December an unauthorised party had exploited a security weakness connected to guest bookings, and that it closed the gap within hours of finding it. The company says guests' names, email addresses, phone numbers, booking dates and booked properties were involved, but not passwords, profile data or payment and bank details; it has informed the Irish data protection authority. It has not said how many guests are affected."
+    },
+    "fr": {
+      "title": "Hostelworld : coordonnées et réservations de clients consultées",
+      "summary": "La plateforme de réservation d'auberges de jeunesse Hostelworld a informé ses établissements partenaires et les clients concernés, par des courriers rendus publics le 16 décembre 2026, qu'un tiers non autorisé avait exploité le 10 décembre une faiblesse de sécurité liée aux réservations, faille qu'elle dit avoir corrigée dans les heures suivant sa découverte. Selon l'entreprise, les noms, adresses e-mail, numéros de téléphone, dates de réservation et établissements réservés sont concernés, mais pas les mots de passe, les données de profil ni les données de paiement et bancaires ; elle a prévenu l'autorité irlandaise de protection des données. Elle n'a pas indiqué le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:24.945Z",
+  "createdAt": "2026-12-21T05:51:24.946Z",
+  "updatedAt": "2026-12-21T05:51:24.946Z"
+}

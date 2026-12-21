@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-15149",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-american-express",
+    "hash": "9183e941aaa36aa30d66e154f6676b6d4da8f8149198bf5ca7b4b5cab7dd8df2"
+  },
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "American Express"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49437",
+      "name": "American Express"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03373",
+      "name": "Ernst & Young"
+    }
+  ],
+  "references": [
+    "https://stadt-bremerhaven.de/american-express-informiert-kunden-ueber-datenleck/"
+  ],
+  "texts": {
+    "en": {
+      "title": "American Express: German cardholders' data taken at Ernst & Young",
+      "summary": "American Express has written to customers in Germany, in a letter dated 14 December 2026 and reported by Caschy's blog on 16 December, that an unauthorised party accessed information in the systems of its service provider Ernst & Young, including data used to update Amex customer records. According to the letter, names, contact details, date or place of birth and the last five digits of the card number are concerned so far; Amex says it learned of the incident in October, that its investigation is not finished, that it is working with the authorities and monitoring the affected card accounts, and it offers 24 months of dark-web monitoring. It has not said when the access occurred or how many customers are affected."
+    },
+    "fr": {
+      "title": "American Express : des données de clients allemands volées chez Ernst & Young",
+      "summary": "American Express a écrit à des clients en Allemagne, dans un courrier daté du 14 décembre 2026 et rapporté par le blog de Caschy le 16 décembre, qu'un tiers non autorisé avait accédé à des informations dans les systèmes de son prestataire Ernst & Young, notamment des données servant à mettre à jour les dossiers clients d'Amex. Selon le courrier, sont concernés à ce stade les noms, coordonnées, date ou lieu de naissance et les cinq derniers chiffres du numéro de carte ; Amex dit avoir eu connaissance de l'incident en octobre, que son enquête n'est pas terminée, qu'il coopère avec les autorités et surveille les comptes de carte concernés, et propose 24 mois de surveillance du dark web. Il n'a pas précisé quand l'accès a eu lieu ni combien de clients sont touchés."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:24.515Z",
+  "createdAt": "2026-12-21T05:51:24.515Z",
+  "updatedAt": "2026-12-21T05:51:24.515Z"
+}

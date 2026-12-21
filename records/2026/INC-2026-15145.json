@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15145",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-meitetsu-world-travel",
+    "hash": "32c3b095e09b9118bb49b2df6248b37c245b657f47fa1d7418c31f3114a151bd"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 4000000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Meitetsu World Travel"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50804",
+      "name": "Meitetsu World Travel"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/17/57081.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Meitetsu World Travel: up to 4m records with passport numbers at risk",
+      "summary": "Japanese travel agency Meitetsu World Travel said on 15 December 2026 that its web server, which runs the system customers use to book travel products, transport and accommodation, was accessed without authorisation on 10 December, and that up to about 4 million records may have leaked, including names, dates of birth, gender, addresses, contact details and passport numbers, ScanNetSecurity reported. The company stopped online bookings and changes, cut the network connection and called in an outside forensic firm; it reported to the Personal Information Protection Commission, the police and its supervising authority. It has found no misuse so far, has not described how the attacker got in and has set no date to resume online bookings."
+    },
+    "fr": {
+      "title": "Meitetsu World Travel : jusqu'à 4 millions de fiches avec passeports menacées",
+      "summary": "L'agence de voyages japonaise Meitetsu World Travel a indiqué le 15 décembre 2026 que son serveur web, qui héberge le système de réservation de voyages, de transports et d'hébergements de ses clients, avait fait l'objet d'un accès non autorisé le 10 décembre et que jusqu'à 4 millions de fiches environ avaient pu fuiter, dont noms, dates de naissance, sexe, adresses, coordonnées et numéros de passeport, selon ScanNetSecurity. L'entreprise a suspendu les réservations et modifications en ligne, coupé la connexion réseau et fait appel à un cabinet d'investigation externe ; elle a prévenu la Commission de protection des informations personnelles, la police et son autorité de tutelle. Elle n'a constaté aucun usage frauduleux à ce stade, n'a pas décrit le mode d'intrusion et n'a fixé aucune date de reprise des réservations en ligne."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:24.138Z",
+  "createdAt": "2026-12-21T05:51:24.139Z",
+  "updatedAt": "2026-12-21T05:51:24.139Z"
+}

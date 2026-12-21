@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15157",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-aleno",
+    "hash": "22aa0196eea7225c83a11618f7ce0a65b52afccf49d8c67c6f882114f0398a18"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CH",
+    "DE"
+  ],
+  "figures": {
+    "recordsAffected": 18700
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Aleno"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50816",
+      "name": "Aleno"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/digital/analyse/877245601-gefaehrliche-phishing-welle-betrifft-schweizer-gastrobetriebe-und-kunden"
+  ],
+  "texts": {
+    "en": {
+      "title": "Aleno: restaurant booking system breached, guest data used in phishing",
+      "summary": "Zurich-based restaurant reservation provider Aleno said on 17 December 2026 that attackers had accessed guest data of partner restaurants in what it called an AI-based cyberattack, taking reservation details and email addresses but, on current findings, no card data, watson reported. In an update on 18 December Aleno put the affected guest records at about 18,700, a preliminary figure; it said it had closed the security gap, called in outside forensic experts and informed the data-protection authorities and the Federal Office for Cybersecurity. Restaurants in Zurich, Zug and Munich had warned guests of fake booking confirmations by email and WhatsApp asking for card details or prepayment."
+    },
+    "fr": {
+      "title": "Aleno : système de réservation piraté, données de clients utilisées pour hameçonner",
+      "summary": "Le prestataire zurichois de réservation pour restaurants Aleno a indiqué le 17 décembre 2026 que des attaquants avaient accédé aux données de clients de restaurants partenaires lors de ce qu’il qualifie de cyberattaque fondée sur l’IA, emportant détails de réservation et adresses e-mail mais, selon les constatations actuelles, aucune donnée de carte, selon watson. Dans une mise à jour du 18 décembre, Aleno évalue provisoirement à environ 18 700 les fiches clients touchées ; il dit avoir comblé la faille, mandaté des experts forensiques externes et informé les autorités de protection des données et l’Office fédéral de la cybersécurité. Des restaurants de Zurich, Zoug et Munich avaient averti leurs clients de fausses confirmations de réservation par e-mail et WhatsApp réclamant des données de carte ou un prépaiement."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:25.350Z",
+  "createdAt": "2026-12-21T05:51:25.350Z",
+  "updatedAt": "2026-12-21T05:51:25.350Z"
+}

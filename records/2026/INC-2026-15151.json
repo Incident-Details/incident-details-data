@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-15151",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-gesbac",
+    "hash": "7b6c96f176b9561de6e494dc4c8792092e7e6ab8095c1767522c5275cb5fa65f"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "downstreamOrgs": 49
+  },
+  "victim": {
+    "name": "GESBAC"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50809",
+      "name": "GESBAC"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50810",
+      "name": "Interco Normandie Sud Eure"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50811",
+      "name": "Dieppe-Maritime"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/gesbac-cyberattaque-fuite-donnees-49-collectivites-mxs5uf7bxnsbaxvtps",
+    "https://www.normandiesudeure.fr/actualites/communique/"
+  ],
+  "texts": {
+    "en": {
+      "title": "GESBAC: waste-management software servers breached, 49 councils affected",
+      "summary": "The Interco Normandie Sud Eure said on 16 December 2026 that an intruder had accessed, on 10 and 11 December, servers of GESBAC, the company hosting the software its waste service uses, by exploiting a Microsoft software flaw made public in early December, and that 49 French local authorities using the software are concerned. It says no data theft has been found so far but access cannot be ruled out to residents' names, contact details, bin and collection records, recycling-centre access cards, visits and vehicle plates, billing data and signatures; bank details and health data are not held. GESBAC and the Interco notified the CNIL; GESBAC closed the access, fixed the flaw and plans to rebuild its servers by 12 January 2027."
+    },
+    "fr": {
+      "title": "GESBAC : serveurs du logiciel de gestion des déchets piratés, 49 collectivités touchées",
+      "summary": "L’Interco Normandie Sud Eure a indiqué le 16 décembre 2026 qu’un intrus avait accédé les 10 et 11 décembre aux serveurs de GESBAC, la société qui héberge le logiciel de son service Déchets, en exploitant une faille d’un logiciel Microsoft rendue publique début décembre, et que 49 collectivités françaises utilisatrices sont concernées. Aucun vol de données n’a été constaté à ce stade, mais un accès ne peut être exclu aux noms, coordonnées, données de collecte, cartes et passages en déchèterie, plaques d’immatriculation, données de facturation et signatures des usagers ; ni coordonnées bancaires ni données de santé ne figurent dans le logiciel. GESBAC et l’Interco ont notifié la CNIL ; GESBAC a coupé l’accès, corrigé la faille et prévoit de reconstruire ses serveurs d’ici le 12 janvier 2027."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:24.879Z",
+  "createdAt": "2026-12-21T05:51:24.879Z",
+  "updatedAt": "2026-12-21T05:51:24.879Z"
+}

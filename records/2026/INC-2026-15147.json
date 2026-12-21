@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-15147",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-policia-judiciaria-civil-de-mato-grosso",
+    "hash": "3b2b4859bca73797ec2e310b715b95f123155498cb264469018dc5ffe752ad9f"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-11-21",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "victim": {
+    "name": "Polícia Judiciária Civil de Mato Grosso"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50806",
+      "name": "Polícia Judiciária Civil de Mato Grosso"
+    }
+  ],
+  "references": [
+    "https://www.rdnews.com.br/policia/tres-sao-presos-em-goias-por-ataque-hacker-a-policia-civil-de-mt/253522",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYTJUZkRnZ09SOEJ6VUpvc3NxbUpNY25vQXVDaGlvdDg1SzZ6Z2dNZW54VkZGUEdlNE1laEo1S05GM2ZQVUlwSWRadVMwZlVJSWR5d0lxOTNTYWhBU0RXZ2paYzU0ZW54S3A2YkQxNkZ6MkZEMUVFc3BIY2ZUX2x6cEVscnV3T2Q0LWpKTjV4S1NhQzBjdmJjWkZ0N3gzRTZNaU96eWZDbTA?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHh4UjhhNmNqNlpfVVQycTd6SmZGWVltY250RDhOWUlVa21PTzB3ejFUdk1nX3gxaUljMl95WlNJUGZjcE5vdHlQd0RSS0xoSF85aG1ucFJoUkdhSmF3ejRlNm40Y1lyVnliTHJIN2xXcWR1Z2FQNmVpV0NPMzFDWHphZDVScDVTM0U2dmhUZU8wZktIY1NTY3gzSm1IYVF4MjF6VlcyN3VFdHY2YWtIelpsZHR5NVotT2JLODhKOUVTdnNU?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mato Grosso Civil Police: systems queried with leaked credentials",
+      "summary": "The Civil Police of the Brazilian state of Mato Grosso (PJC-MT) said on 15 December 2026, announcing an operation against the suspects, that intruders had used valid credentials obtained from an earlier data leak to access its corporate systems, domains and APIs from 21 November, running automated queries from a rented server in São Paulo in an attempt to extract data. Its security operations centre spotted the unusual traffic on 23 November and containment measures were applied; the police say no software flaw was exploited and its databases were not altered, and have not said what data, if any, was obtained. Three people were arrested and a teenager apprehended in Jataí (Goiás) and São Paulo."
+    },
+    "fr": {
+      "title": "Police civile du Mato Grosso : systèmes interrogés avec des identifiants divulgués",
+      "summary": "La police civile de l'État brésilien du Mato Grosso (PJC-MT) a indiqué le 15 décembre 2026, en annonçant une opération contre les suspects, que des intrus avaient utilisé des identifiants valides issus d'une fuite de données antérieure pour accéder à ses systèmes, domaines et API à partir du 21 novembre, en lançant des requêtes automatisées depuis un serveur loué à São Paulo afin d'extraire des données. Son centre des opérations de sécurité a repéré le trafic inhabituel le 23 novembre et des mesures de confinement ont été appliquées ; la police affirme qu'aucune faille logicielle n'a été exploitée et que ses bases de données n'ont pas été modifiées, sans préciser quelles données ont pu être obtenues. Trois personnes ont été arrêtées et un adolescent interpellé à Jataí (Goiás) et à São Paulo."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:24.271Z",
+  "createdAt": "2026-12-21T05:51:24.271Z",
+  "updatedAt": "2026-12-21T05:51:24.271Z"
+}

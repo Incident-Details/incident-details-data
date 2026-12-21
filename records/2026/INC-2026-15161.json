@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15161",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-ara-institute-of-canterbury",
+    "hash": "b46444db6a87d95c75c5098d6f6f771ebce75645dce1376ed53b475ea02620fa"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "NZ"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Ara Institute of Canterbury"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50820",
+      "name": "Ara Institute of Canterbury"
+    }
+  ],
+  "references": [
+    "https://www.rnz.co.nz/news/crime-and-justice/3269627/tertiary-education-provider-ara-institute-hit-in-latest-cyber-attack"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ara Institute of Canterbury: event registration database accessed",
+      "summary": "New Zealand tertiary education provider Ara Institute of Canterbury said, as reported by RNZ on 19 December 2026, that an unauthorised third party had accessed a standalone database of event registrations collected between 2021 and 2026, holding names, dates of birth, addresses, email addresses, phone numbers and in some cases other details given at registration. Ara says no financial information or learner records were involved, no core business systems were compromised and the vulnerability has been fixed; it has notified the Privacy Commissioner and the National Cyber Security Centre and is contacting those affected. It has not said how many people are concerned."
+    },
+    "fr": {
+      "title": "Ara Institute of Canterbury : une base d'inscriptions à des événements consultée",
+      "summary": "L'établissement néo-zélandais d'enseignement supérieur Ara Institute of Canterbury a indiqué, selon RNZ le 19 décembre 2026, qu'un tiers non autorisé avait accédé à une base de données isolée d'inscriptions à des événements recueillies entre 2021 et 2026, contenant noms, dates de naissance, adresses, adresses e-mail, numéros de téléphone et parfois d'autres informations fournies à l'inscription. Ara affirme qu'aucune donnée financière ni dossier d'étudiant n'est concerné, qu'aucun système central n'a été compromis et que la vulnérabilité a été corrigée ; il a prévenu le commissaire à la protection de la vie privée et le Centre national de cybersécurité et contacte les personnes concernées. Il n'a pas précisé leur nombre."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:25.695Z",
+  "createdAt": "2026-12-21T05:51:25.696Z",
+  "updatedAt": "2026-12-21T05:51:25.696Z"
+}

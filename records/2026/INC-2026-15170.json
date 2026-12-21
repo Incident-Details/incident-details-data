@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15170",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-19-red-es",
+    "hash": "f3523ed9b2b2ddaf8cd3c7d3e390cd72dc91adf8926c7856c0b3475fed5edc06"
+  },
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Red.es"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50829",
+      "name": "Red.es"
+    }
+  ],
+  "references": [
+    "https://www.red.es/es/actualidad/noticias/comunicado_institucional",
+    "https://www.eldiario.es/tecnologia/red-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales_1_13748805.html",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRkhBT01ycHJNN1h1Rjg3eXczN1l5dUNMMVR6bEN4dmlxZURzdmpEUm9nYTNZeUdpLWhEZ3RSN3VLdHVjbW5VRElPdXlWOVhUNmdPa3FUb3lBQnFfTjBHZlNMVk0zQVVlRm5TSDZnNXFWNXhNUkFxQjRDNGI5V2dIY3lNN0REekFaQ0dSQ09XaHpZY0VyNTdmZVNTWWZieXVVUnZZdlFvNjJGdXhKLVhB?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Red.es: outsider reaches internal systems, services being restored",
+      "summary": "Red.es, the Spanish public body that promotes digitalisation and manages the .es domain registry, said in a statement on 19 December 2026 that it had detected unauthorised access by an external party to some of its technology systems. It says it immediately activated its response and containment protocols, which stopped the access, that no leak of personal data has been detected so far, and that it is working to restore the affected services securely. It reported the incident to the National Police, the Spanish Data Protection Agency (AEPD) and CCN-CERT; it has not said which systems were reached or who was behind the attack."
+    },
+    "fr": {
+      "title": "Red.es : un tiers atteint des systèmes internes, services en cours de rétablissement",
+      "summary": "Red.es, l'organisme public espagnol chargé de la transformation numérique et du registre des noms de domaine en .es, a indiqué dans un communiqué du 19 décembre 2026 avoir détecté un accès non autorisé d'un acteur externe à certains de ses systèmes informatiques. Il dit avoir aussitôt activé ses protocoles de réponse et de confinement, qui ont stoppé l'accès, n'avoir détecté à ce stade aucune fuite de données personnelles et travailler au rétablissement sécurisé des services touchés. Il a signalé l'incident à la Police nationale, à l'Agence espagnole de protection des données (AEPD) et au CCN-CERT ; il n'a précisé ni les systèmes atteints ni l'auteur de l'attaque."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:26.452Z",
+  "createdAt": "2026-12-21T05:51:26.453Z",
+  "updatedAt": "2026-12-21T05:51:26.453Z"
+}

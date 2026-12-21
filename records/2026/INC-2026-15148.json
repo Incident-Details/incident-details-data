@@ -1,0 +1,75 @@
+{
+  "id": "INC-2026-15148",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-sncf",
+    "hash": "044dff6afe8b96fee241d4b5195e389daa50d157416729ad65526e159ad20fce"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "SNCF"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50791",
+      "name": "SNCF"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/medius-expense",
+      "name": "Medius Expense"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50790",
+      "name": "Medius"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15132",
+      "source": "https://www.cyberattaque.org/sncf-les-coordonnees-bancaires-des-cheminots-exposees-apres-le-piratage-de-leur-logiciel-de-notes-de-frais/",
+      "createdAt": "2026-12-21T06:04:49.816Z"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTU04Z3ZXWXRGU3N6Z2dSQ0I2QWJDd0h0ZlFac3B5UEtSbjV4SjZwUGdpenNuTjZPVTZSWFJVQjdPcEhzWDBCRWRfUWgwVDB1MmZ4RnNySzdFUmYxcGFOT2dRbVNsVlFoWEgxWFY3SmhPZ3c3N3ZTdHlzakxqZ1ZYRmE5em0wZ3paRFhDZ2ctbVlnTExhaDRGdGpOWE5wX3JKVVRfc3dkN21VdzdhdTQ0eGl0bDVydVZ1N2NHNnVkVFk0QV9zSG5HakVxTHpiemdJTXc?oc=5",
+    "https://www.cyberattaque.org/sncf-les-coordonnees-bancaires-des-cheminots-exposees-apres-le-piratage-de-leur-logiciel-de-notes-de-frais/",
+    "https://status.medius.com/"
+  ],
+  "texts": {
+    "en": {
+      "title": "SNCF: rail staff's bank details exposed at expense-software provider",
+      "summary": "French state railway group SNCF warned employees, in a notice from its subsidiary SNCF Optim'services obtained by Cyberattaque.org and reported on 15 December 2026, that an intrusion found on 1 December at Medius, the provider of its expense-claim application (formerly Expensya), may have given an attacker access to some staff members' personal contact details, staff numbers and bank details. SNCF says it filed a complaint and notified the CNIL; Medius took the application offline on 1 December and restored it the next day. The number of employees concerned has not been given."
+    },
+    "fr": {
+      "title": "SNCF : coordonnées bancaires de cheminots exposées chez un prestataire",
+      "summary": "Le groupe ferroviaire public SNCF a averti ses salariés, dans une notification de sa filiale SNCF Optim’services obtenue par Cyberattaque.org et rapportée le 15 décembre 2026, qu’une intrusion constatée le 1er décembre chez Medius, fournisseur de son application de notes de frais (ex-Expensya), avait pu permettre à un attaquant d’accéder aux coordonnées personnelles, aux matricules et aux coordonnées bancaires de certains agents. La SNCF indique avoir porté plainte et notifié la CNIL ; Medius a coupé l’application le 1er décembre et l’a rétablie le lendemain. Le nombre de salariés concernés n’a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:24.394Z",
+  "createdAt": "2026-12-21T05:51:24.394Z",
+  "updatedAt": "2026-12-21T06:04:49.839Z"
+}

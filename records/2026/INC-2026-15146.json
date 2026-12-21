@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15146",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-poder-judicial-del-estado-de-aguascalientes",
+    "hash": "65b963846e1ffb0b79498f2a42355a1c89a28ca218c57940bba43ed17b8100bd"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "MX"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Poder Judicial del Estado de Aguascalientes"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50805",
+      "name": "Poder Judicial del Estado de Aguascalientes"
+    }
+  ],
+  "references": [
+    "https://www.nmas.com.mx/aguascalientes/seguridad/poder-judicial-de-aguascalientes-suspende-plazos-por-intento-de-hackeo-video/",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXhCWHZteFBLVGJ0ODRpa2lnMXlwQzE4RGZEYWRFXzRhVzBwQUN4WDFGcVRLWC1FNGRjcnNGd2RpUjg1dWZJTXZGeG5Vd00xUmRYQWlIMWVIQTkwXzhCVmlSX3l1bDNla3JXNWRsZ24zbUtmVmplTEhCRHp5NVVNcDZ2LUhvRTU4QklFNURwTlJGRVVHckh6U21OQzlNaGVnOC00WVRxbW4yUGxBT3NxMzV1eFNzUmNodGxPR3BMVzhSSmxh?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Aguascalientes judiciary restricts online case access after hacking attempts",
+      "summary": "The judiciary of the Mexican state of Aguascalientes said on 15 December 2026 that it had detected attempts at unauthorised access to its servers and activated its security protocol, restricting outside access to its online system for consulting case files and lists of rulings, which kept working inside its internal network. It suspended procedural deadlines in family, civil, commercial and labour matters from 14 to 17 December, while courts stayed open. The judiciary said that so far there was no damage to the integrity of judicial information; local press reports its spokesman as describing an unprecedented volume of access attempts over a weekend, which he linked to AI tools."
+    },
+    "fr": {
+      "title": "Justice d'Aguascalientes : accès en ligne aux dossiers restreint après des tentatives d'intrusion",
+      "summary": "Le pouvoir judiciaire de l'État mexicain d'Aguascalientes a indiqué le 15 décembre 2026 avoir détecté des tentatives d'accès non autorisé à ses serveurs et activé son protocole de sécurité, en restreignant l'accès externe à son système en ligne de consultation des dossiers et des listes de décisions, qui continuait de fonctionner sur son réseau interne. Il a suspendu les délais de procédure en matière familiale, civile, commerciale et du travail du 14 au 17 décembre, les tribunaux restant ouverts. L'institution affirme qu'à ce stade l'intégrité des informations judiciaires n'a pas été atteinte ; selon la presse locale, son porte-parole a évoqué un volume de tentatives d'accès sans précédent sur un week-end, qu'il attribue à des outils d'IA."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:24.205Z",
+  "createdAt": "2026-12-21T05:51:24.205Z",
+  "updatedAt": "2026-12-21T05:51:24.205Z"
+}

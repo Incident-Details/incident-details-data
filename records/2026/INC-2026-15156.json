@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15156",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-transports-publics-de-la-region-lausannoise",
+    "hash": "ef7d3c870de7312bbbb87b108adf8a44df4d104d178c847b6ea98f0a7e584f3e"
+  },
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Transports publics de la région lausannoise"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50815",
+      "name": "Transports publics de la région lausannoise"
+    }
+  ],
+  "references": [
+    "https://www.netzwoche.ch/news/2026-12-18/cyberangriff-trifft-lausanner-verkehrsbetriebe",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdDRzQjdza01YVFVkVVN4TVN4VUJTcXFyY0c0MFRYMW90c0FrbWNGb3k0YWtkMm94QjhNbzhMY1pKalNiYkl1VEZMV2VCRm5MQUo2NDVzYjdEbEY1TmRUTldiTktOTGFyOFdaNmNCR09zelZ6RC1pbkRhRlgxMmtZSmdLR3g2WDRvLTl1bjdiWkNGNnBIdEdnZWY1S1d1ZWJWLUlmb21VV2ppRU9OWG1na1pYdw?oc=5",
+    "https://frenchbreaches.com/alertes/cyberattaque-transports-publics-lausanne-mxqtd8wqq83skod6uy",
+    "https://latele.ch/articles/cyberattaque-au-tl-des-donnees-clients-ont-ete-volees"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lausanne transport operator tl: customer data stolen in cyberattack",
+      "summary": "Lausanne's public transport operator tl confirmed a cyberattack that from the evening of 15 December 2026 knocked out its website, mobile app, customer service and real-time passenger information, while buses and metros kept running, Netzwoche reported on 18 December citing 20 Minuten. In a statement on 18 December reported by Keystone-ATS, tl said customers' identity details and subscription information, including postal and email addresses and phone numbers, had been stolen, but no bank details or passwords; it said it had isolated the affected systems with outside specialists and informed the data-protection and cybersecurity authorities. It has not said how many customers are concerned or how the attack happened."
+    },
+    "fr": {
+      "title": "Transports lausannois tl : données clients volées lors d’une cyberattaque",
+      "summary": "L’exploitant des transports publics lausannois tl a confirmé une cyberattaque qui, à partir du soir du 15 décembre 2026, a mis hors service son site web, son application, son service clients et l’information voyageurs en temps réel, bus et métros continuant de circuler, selon Netzwoche le 18 décembre citant 20 Minuten. Dans un communiqué du 18 décembre relayé par Keystone-ATS, les tl indiquent que des données d’identité de clients et des informations liées à leurs abonnements, dont adresses postales et e-mail et numéros de téléphone, ont été dérobées, sans coordonnées bancaires ni mots de passe ; ils disent avoir isolé les systèmes touchés avec des spécialistes externes et informé les autorités de protection des données et de cybersécurité. Ils n’ont précisé ni le nombre de clients concernés ni le mode d’attaque."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:25.282Z",
+  "createdAt": "2026-12-21T05:51:25.283Z",
+  "updatedAt": "2026-12-21T05:51:25.283Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15153",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-roller",
+    "hash": "7c94b279814328362e7192d1a4149adc91a77a9995b97d31999d5e167dd06053"
+  },
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Roller"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50813",
+      "name": "Roller"
+    }
+  ],
+  "references": [
+    "https://stadt-bremerhaven.de/datenleck-gibts-doch-gar-nicht-doch-bei-roller/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Roller: online-shop customers' order data accessed",
+      "summary": "German furniture retailer Roller told online-shop customers by email, as reported by Caschy's blog on 16 December 2026, that unauthorised parties had gained access to data on purchases made in its online shop through an IT security incident, and that the weakness used has been closed. The data may include names, billing and delivery addresses, order history, customer numbers, email addresses, phone numbers and the payment method chosen, such as Klarna or PayPal; Roller says passwords and payment data were not affected. The company describes the scope as limited without giving a number, says it has informed the authorities and filed a criminal complaint, and has not said when the access took place."
+    },
+    "fr": {
+      "title": "Roller : des données de commandes de clients en ligne consultées",
+      "summary": "Le distributeur allemand de meubles Roller a informé par e-mail les clients de sa boutique en ligne, selon le blog de Caschy le 16 décembre 2026, que des personnes non autorisées avaient eu accès, à la suite d'un incident de sécurité informatique, aux données d'achats effectués dans sa boutique en ligne, et que la faille utilisée a été corrigée. Les données peuvent comprendre noms, adresses de facturation et de livraison, historique de commandes, numéros de client, adresses e-mail, numéros de téléphone et moyen de paiement choisi, comme Klarna ou PayPal ; Roller affirme que les mots de passe et les données de paiement ne sont pas concernés. L'entreprise qualifie l'ampleur de limitée sans donner de chiffre, dit avoir informé les autorités et porté plainte, et n'a pas précisé quand l'accès a eu lieu."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:25.011Z",
+  "createdAt": "2026-12-21T05:51:25.011Z",
+  "updatedAt": "2026-12-21T05:51:25.011Z"
+}

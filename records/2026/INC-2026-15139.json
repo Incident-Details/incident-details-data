@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15139",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-ntt-west",
+    "hash": "7d55402f32ef033977433d8e0bd6f2cc32bd3185e41f6ba81ee3d4441eb0347f"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "NTT West"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50799",
+      "name": "NTT West"
+    }
+  ],
+  "references": [
+    "https://piyolog.hatenadiary.jp/entry/2026/12/15/074222",
+    "https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "NTT West halts university certificate service after intrusion",
+      "summary": "NTT West said on 11 December 2026 that it had judged it likely that a third party had gained unauthorised access to its Certificate Issuance Service, which lets students and graduates of universities and other schools order enrolment and graduation certificates online and print them at convenience stores, and that it had stopped the service on 10 December after finding suspicious access logs. Its investigation found that certificates of students at some institutions may have been downloaded without authorisation; it has not said which institutions, how many certificates or how the intruder got in. Several universities, among them Kindai and Nagoya, told students that NTT West had warned them their certificates might have leaked, according to the Japanese tracker piyolog; the service had not resumed as of 14 December."
+    },
+    "fr": {
+      "title": "NTT West suspend son service de certificats universitaires après une intrusion",
+      "summary": "NTT West a indiqué le 11 décembre 2026 avoir jugé probable qu'un tiers ait accédé sans autorisation à son service de délivrance de certificats, qui permet aux étudiants et diplômés d'universités et d'autres établissements de commander en ligne des certificats de scolarité ou de diplôme et de les imprimer en supérette, et avoir arrêté le service le 10 décembre après avoir repéré des journaux d'accès suspects. Son enquête a montré que des certificats d'étudiants de certains établissements ont pu être téléchargés de manière illicite ; elle n'a précisé ni les établissements, ni le nombre de certificats, ni le mode d'intrusion. Plusieurs universités, dont Kindai et Nagoya, ont informé leurs étudiants que NTT West les avait prévenues d'une possible fuite de leurs certificats, selon le site de suivi japonais piyolog ; le service n'avait pas repris au 14 décembre."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:23.679Z",
+  "createdAt": "2026-12-21T05:51:23.679Z",
+  "updatedAt": "2026-12-21T05:51:23.679Z"
+}

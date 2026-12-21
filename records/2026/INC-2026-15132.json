@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15132",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-01-medius",
+    "hash": "9fec531502e381a8d286d5edd7c424e99cbfb93a2f56bd0772700a10499478f7"
+  },
+  "disclosedOn": "2026-12-01",
+  "confirmedOn": "2026-12-01",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Medius"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50790",
+      "name": "Medius"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/medius-expense",
+      "name": "Medius Expense"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50791",
+      "name": "SNCF"
+    }
+  ],
+  "references": [
+    "https://status.medius.com/",
+    "https://stspg.io/mwnh7rn206l2",
+    "https://www.cyberattaque.org/sncf-les-coordonnees-bancaires-des-cheminots-exposees-apres-le-piratage-de-leur-logiciel-de-notes-de-frais/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Medius: expense app taken offline after unauthorised data access",
+      "summary": "Finance-automation software maker Medius said on its status page on 1 December 2026 that, after identifying a security incident, it had taken its Expense service (formerly Expensya) offline as a precaution, including the web and mobile apps and integrations; it said on 2 December that the platform had been secured and was working normally again. According to a notice SNCF sent to its staff, reported by Cyberattaque.org, Medius found on 1 December that an intruder had reached data belonging to several of its client companies, including SNCF, whose employees' contact details, staff numbers and bank details may have been accessed. Medius has not published the number of clients or people concerned or the cause."
+    },
+    "fr": {
+      "title": "Medius : l’application de notes de frais coupée après un accès non autorisé",
+      "summary": "L’éditeur de logiciels d’automatisation financière Medius a indiqué sur sa page d’état le 1er décembre 2026 qu’après avoir identifié un incident de sécurité, il avait mis hors ligne par précaution son service Expense (ex-Expensya), application web, application mobile et intégrations comprises ; il a annoncé le 2 décembre que la plateforme était sécurisée et de nouveau opérationnelle. Selon une notification adressée par la SNCF à ses salariés et rapportée par Cyberattaque.org, Medius a constaté le 1er décembre qu’un intrus avait accédé à des données de plusieurs entreprises clientes, dont la SNCF, dont les coordonnées, matricules et coordonnées bancaires de salariés ont pu être consultés. Medius n’a communiqué ni le nombre de clients ou de personnes concernés ni l’origine de l’incident."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:23.119Z",
+  "createdAt": "2026-12-21T05:51:23.120Z",
+  "updatedAt": "2026-12-21T05:51:23.120Z"
+}

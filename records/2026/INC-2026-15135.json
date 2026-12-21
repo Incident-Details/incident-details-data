@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-15135",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-universidad-tecnologica-nacional",
+    "hash": "398efff8abb7fd887e6b2278b6e489c52cbf8ea170c745dd48a3755c83c5b330"
+  },
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "vector": "malware",
+    "motive": "financial"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "AR"
+  ],
+  "harm": {
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Universidad Tecnológica Nacional"
+  },
+  "actorNames": [
+    "Deadlock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50795",
+      "name": "Universidad Tecnológica Nacional"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01424",
+      "name": "Deadlock",
+      "basis": "press-report",
+      "source": "https://www.brodersendarknews.com/p/la-utn-recupero-sistemas-del-rectorado-ransomware"
+    }
+  ],
+  "references": [
+    "https://www.brodersendarknews.com/p/la-utn-recupero-sistemas-del-rectorado-ransomware",
+    "https://frm.utn.edu.ar/la-utn-recupero-sistemas-del-rectorado-con-backups-en-cintas-magneticas-tras-un-ataque-de-ronsware/",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQVVxUnU2QzBacGZIelpIRHFSd3RRWkhBVXhWaGZpbm1scTg4TTg4akxxSzNuanJFX3ZHNTBKWG5wcGRMUGRwOXdrZXR1UTRkbWplSXZ5UF9FS3ZqRW8zZ0pNY2dBU2hseXVFUzVBbkRGUW9MalVUdmQzekZyWmZZekhDbkxNQUhVUGcwQndR?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR0pMcGxUcWQ1WEtNak9pdlVBRklLRnhZcnpxYS1vOFZmLWJ0c2ZNbjNiSUY5bW5PWnVuZ3RGVXpvNWJLZE9tOU1sUzFYQWNlbmRCenpKMVlVYlViWWtxd2VpSHJqSnRUeF9ubDRfS3MtSUN2ZTk5Nm5CeDZEM1pEQ2hUN0xXQ09RU0x1eDcwRU05c1BBQkpvV0xKVTdPVG5CZHpBM1ZibG9HbUZrX1BEMUpjR1BNWUFzUTFLcW9KMG5xUHRLYUFFTm1Gb1R1c0h3N3BTZVRYdEk2VDhlRUFZR0JB0gHnAUFVX3lxTE9LTGMweUx0MnVCVUZudzdqOHJqc2JfNWdYQ2NzR1g1SFdiWE1aOF92bDBXeEhFNnFXNlM1QVIwWDNJM1pOUzAxM2daQ3UwOE50YlV3b1F4LUY2Q2RCdUsxeXJ0VGYxLVVYZjNzOG5LeHdidG1lNFRwNlcxd3lPTkVGX2RaT0ZBZ1pKZ0gxd3ZhY2tTYjZWemNkZUtVVnBjYlhmTVJSM00zdklDZUFEUVFnQ1lLTkxERTMxWE9vUHhKWld5Y0hSYTdhM0NZSjNYMTNGdTlnNnAwd0JtX3BGbElSeGdmNHFZNA?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUFh3ZXdOdjMxU2t2QXdVSjRuWjNuem85dWNKeUw2d3dlMnhEX1RjU0F3Z3ZZMlJPQXB5SWVyUDZQY2hsTXlSaVduQWVnQWh6VnRuZUtHeEViM3YwN29RZkhQNlJOX2F0NXZvUS03RkFRMEFycEpZZ0w2UlRkQlRqNFlxTHpFNFNjWmNCdGxQYXdwTWhRY1I0eVJsT3lkWjJFX09kRTlEUGNVQTFjM3JybUFZdUUtQ1JKeTI0YmpUNFEtcDAyNUtlNTZMUEZJQdIBxwFBVV95cUxObWdjUThkZHNFMG0wNS1oZTVKbWFVU3JtaEtGVWtMNm1JM3kzYTFibllYby1YQ0tLay1tek9KSFA2d0l1anpPcDdkbHByWUhzNzdPbzFodGpIWGJGZllHdUtBdHMzcDlSbzlSaWE1bGdDTHlkdHVBTWFGSzQ4X0xNaUdEVGVGTlpmcXl1OUdnZHd0VlFLWENneGR4ZDEtdGVTSGN0VU8xdExUVkt1TkFELVNmemRlLVZvQ1doWFZ3Qy1aU3o1R3VV?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWU8zX2lMR3dRVjRlZ0pPNzNvOVNydEhrNURtSnhjeGl0V0EyM3lMa1UwMmFLUV9VZ1FpR1NRT1gxSzJiaW9vUlBQVUU4Znl2SWVaRGV2WGZnV3FmVzZhVVFKa1pPR05PUTdhR1RJeGNhQ3VFdkVuZFpzbklfZGZ5aEQ3M2taY1Z0V25lbldTeGt4aWVQNHdTcHpEZ2xVSC1JMTVhZ1VDWDZYdEVuZkluZ3lvdDdfS2dFY2t0cDBnN3FLTFU4QWfSAb8BQVVfeXFMT3pGd1pYYnhnV3N3c0F5SFR4RkJZMlZQX2VTd1JtQ2s3Z0lDdjlRRTM1UE84UzJyWkxnMUdleEFtTms2MWltNy03VUltMkYyTFJWYzF6aEVnbGlHbl9NVTV6aF9URnJRNk1jNi1VbWllcTRnb0s0bGR5T3FuNVhldVBpTTVsR1FHa1RQUkZrTllGNjV0SG5EYlp0MXdMX016NzJRZHNLWVhyOU1jOWhodXIwdGgzZFZBaHhIVVhjOGM?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Universidad Tecnológica Nacional: ransomware encrypts central systems",
+      "summary": "Argentina's Universidad Tecnológica Nacional (UTN) said in a statement on 8 December 2026 that an unauthorised party had reached the main servers of its central administration and then encrypted systems and databases; a 9 December update said it was still investigating whether data had been taken. According to Dark News, the attack was detected on the evening of 7 December and hit the SYSACAD academic records system, the SYSADMIN administration and HR tools, a shared file server and access-control systems, and also encrypted backups reachable over the network. Sources close to the recovery told Dark News the ransomware was DeadLock and that UTN chose not to contact the attackers; services were restored gradually from offline magnetic-tape backups from the week of 15 December."
+    },
+    "fr": {
+      "title": "Universidad Tecnológica Nacional : un rançongiciel chiffre ses systèmes centraux",
+      "summary": "L'Universidad Tecnológica Nacional (UTN), en Argentine, a indiqué dans un communiqué du 8 décembre 2026 qu'un tiers non autorisé avait atteint les principaux serveurs de son administration centrale avant de chiffrer systèmes et bases de données ; une mise à jour du 9 décembre précisait qu'elle cherchait encore à savoir si des données avaient été emportées. Selon Dark News, l'attaque a été détectée le soir du 7 décembre et a touché le système de dossiers académiques SYSACAD, les outils d'administration et de ressources humaines SYSADMIN, un serveur de fichiers partagé et les systèmes de contrôle d'accès, chiffrant aussi les sauvegardes accessibles par le réseau. Des sources proches de la remise en état ont indiqué à Dark News qu'il s'agissait du rançongiciel DeadLock et que l'UTN avait choisi de ne pas contacter les attaquants ; les services ont été rétablis progressivement à partir de sauvegardes sur bandes magnétiques hors ligne dès la semaine du 15 décembre."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:23.409Z",
+  "createdAt": "2026-12-21T05:51:23.410Z",
+  "updatedAt": "2026-12-21T05:51:23.410Z"
+}

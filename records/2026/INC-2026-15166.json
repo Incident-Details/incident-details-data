@@ -1,0 +1,49 @@
+{
+  "id": "INC-2026-15166",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-shelly-group",
+    "hash": "496d52337c0e5cdf3714bb42a56c09afcf7b86a1b185feeab0a9bd2ea8981e78"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Shelly Group"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50825",
+      "name": "Shelly Group"
+    }
+  ],
+  "references": [
+    "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html",
+    "https://borncity.com/blog/2026/12/19/sicherheitsvorfall-bei-shelly-das-muss-man-wissen/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Shelly: Shelly Cloud account database backups accessed",
+      "summary": "Bulgarian smart-home maker Shelly said in a notice on its community forum on 18 December 2026 that on 17 December it had detected an unauthorised third party in part of the infrastructure that runs Shelly Cloud, and that the intruder had accessed backup copies of the cloud account database holding users' email addresses, hashed passwords and the IP addresses of their devices. Shelly says it cut off the access, removed the intruder's accounts and tools, revoked exposed credentials, replaced security keys and paused firmware updates while it rebuilds the update system, and that it found no malicious firmware; it asks users to change their password in the app and re-link voice-assistant integrations. It has not said how many accounts are affected."
+    },
+    "fr": {
+      "title": "Shelly : des sauvegardes de la base de comptes Shelly Cloud consultées",
+      "summary": "Le fabricant bulgare d'objets domotiques Shelly a indiqué dans un avis publié sur son forum le 18 décembre 2026 avoir détecté le 17 décembre un tiers non autorisé dans une partie de l'infrastructure qui fait fonctionner Shelly Cloud, et que l'intrus avait accédé à des copies de sauvegarde de la base des comptes contenant les adresses e-mail des utilisateurs, leurs mots de passe hachés et les adresses IP de leurs appareils. Shelly dit avoir coupé l'accès, supprimé les comptes et outils de l'intrus, révoqué les identifiants exposés, remplacé les clés de sécurité et suspendu les mises à jour de firmware le temps de reconstruire le système de mise à jour, sans avoir trouvé de firmware malveillant ; il demande aux utilisateurs de changer leur mot de passe dans l'application et de reconnecter les assistants vocaux. Il n'a pas précisé le nombre de comptes concernés."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:26.029Z",
+  "createdAt": "2026-12-21T05:51:26.029Z",
+  "updatedAt": "2026-12-21T05:51:26.029Z"
+}

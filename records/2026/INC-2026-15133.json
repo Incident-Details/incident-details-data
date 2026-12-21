@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15133",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-01-perfect-pitch",
+    "hash": "c29e198a9e44b671776d594bb7a621b7fb6a2edb4f994934ad675065bfface67"
+  },
+  "disclosedOn": "2026-12-01",
+  "occurredOn": "2026-11-30",
+  "confirmedOn": "2026-12-01",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 2530
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Perfect Pitch"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50792",
+      "name": "Perfect Pitch"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/16/57071.html",
+    "https://freestyleonline.net/blog_article.php?ITEM_ID=348"
+  ],
+  "texts": {
+    "en": {
+      "title": "FreestyleOnline: record shop's customer database exported",
+      "summary": "Perfect Pitch, which runs the Japanese online record shop FreestyleOnline, said on 1 December 2026 that an intruder, active from about 00:48 to 05:00 on 30 November, exploited a flaw in a blog page to read member data and then a flaw in its newsletter program to plant a malicious program and export the database. About 2,310 registered and former members' names, addresses, phone numbers, emails, dates of birth, order histories and hashed passwords were taken, as were the contact details and orders of about 220 guest buyers; card numbers, handled by its payment provider, were not involved. Staff noticed the attack that morning and shut the site; the shop reported to the Personal Information Protection Commission and the police."
+    },
+    "fr": {
+      "title": "FreestyleOnline : la base clients d'un disquaire en ligne exportée",
+      "summary": "Perfect Pitch, qui exploite le disquaire en ligne japonais FreestyleOnline, a indiqué le 1er décembre 2026 qu'un intrus, actif le 30 novembre entre 0 h 48 et 5 h environ, a exploité une faille d'une page de blog pour lire les données des membres, puis une faille de son programme d'envoi de lettres d'information pour installer un programme malveillant et exporter la base de données. Les noms, adresses, téléphones, e-mails, dates de naissance, historiques de commandes et mots de passe hachés d'environ 2 310 membres actuels et anciens ont été emportés, ainsi que les coordonnées et commandes d'environ 220 acheteurs sans compte ; les numéros de carte, traités par son prestataire de paiement, ne sont pas en cause. Le personnel a repéré l'attaque le matin même et fermé le site ; la boutique a prévenu la Commission de protection des informations personnelles et la police."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:23.194Z",
+  "createdAt": "2026-12-21T05:51:23.195Z",
+  "updatedAt": "2026-12-21T05:51:23.195Z"
+}

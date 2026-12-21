@@ -1,0 +1,72 @@
+{
+  "id": "INC-2026-15150",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-bybit",
+    "hash": "b1a3ff6bf32875b3af2dd03ffdec2e28b4deadbff18ec47a3ae21f7d9a66b6f0"
+  },
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "AE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Bybit"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-01757",
+      "name": "Bybit"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50807",
+      "name": "Thredd"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50808",
+      "name": "Onlychain"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15154",
+      "source": "https://www.trendingtopics.eu/bybit-card-data-breach-thredd/",
+      "createdAt": "2026-12-21T06:04:50.137Z"
+    }
+  ],
+  "references": [
+    "https://www.trendingtopics.eu/bybit-card-data-breach-thredd/",
+    "https://www.criptonoticias.com/seguridad-bitcoin/bybit-alerta-filtracion-datos-personales-usuarios-sus-tarjetas/",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkxLenp1UE5lM0c0aDZjRnVhYy1tS2NBdC03SWZQUU5Ud0dvMnRzZTIwRUQzcWlVQ2phLXZmV0djT0hGS3BCMDBxWVE4VEJVc2NKQU1iOEwtN3VEWlNQTUJ1cEdhb2JJNjlhQzB6dy1uR25VQVdMR0hucXNhNGtQUnIxOFRoQWxHM0lMR3QwYWg5R05lQmRQSTZLTGVhZWFxVC1PcGROeWFFTlhUaWxWOTVB?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bybit: card holders' personal details exposed at processor Thredd",
+      "summary": "Cryptocurrency exchange Bybit notified current and former Bybit Card holders, as reported on 16 December 2026, that their personal details had been exposed in a breach at Thredd, the third-party processor of its card. Bybit says the data includes names, email addresses and the addresses where physical cards were sent, and for some users phone numbers, but not card numbers or CVC codes; it says Thredd never held passwords, user IDs, trading history or balances and that customers' funds are safe. Bybit has not said how many card holders are affected; it has tightened card transaction checks and warned of phishing."
+    },
+    "fr": {
+      "title": "Bybit : données de titulaires de carte exposées chez le processeur Thredd",
+      "summary": "La plateforme d'échange de cryptomonnaies Bybit a prévenu les titulaires actuels et anciens de la Bybit Card, selon des informations du 16 décembre 2026, que leurs données personnelles avaient été exposées lors d'une brèche chez Thredd, le processeur tiers de sa carte. Bybit indique que les données comprennent noms, adresses e-mail et adresses d'envoi des cartes physiques, ainsi que, pour certains utilisateurs, des numéros de téléphone, mais pas les numéros de carte ni les codes CVC ; elle précise que Thredd n'a jamais détenu de mots de passe, d'identifiants, d'historique de transactions ni de soldes et que les fonds des clients sont en sécurité. Bybit n'a pas indiqué le nombre de titulaires concernés ; elle a renforcé les contrôles des transactions par carte et met en garde contre l'hameçonnage."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:24.696Z",
+  "createdAt": "2026-12-21T05:51:24.696Z",
+  "updatedAt": "2026-12-21T06:04:50.164Z"
+}

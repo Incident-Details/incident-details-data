@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15160",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-the-dolder-grand",
+    "hash": "490b70de50c3199b51327bc1c2fadd7c8d7feeed6021c7619d7bc48c7e169cf1"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "The Dolder Grand"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50819",
+      "name": "The Dolder Grand"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/schweiz/digital/660328991-hackerangriff-auf-dolder-grand-in-zuerich-gaestedaten-gestohlen"
+  ],
+  "texts": {
+    "en": {
+      "title": "The Dolder Grand: hotel guests' data stolen at a software provider",
+      "summary": "Zurich luxury hotel The Dolder Grand confirmed to the magazine Bilanz, as watson reported on 17 December 2026, that cybercriminals had stolen guests' first and last names, email addresses, phone numbers and booking data by getting into the platform of an outside software provider the hotel uses; it said card data was not affected and that the provider has closed the gap. The hotel has written to affected guests and warned them of fraudulent booking messages, but has not named the provider or said how many guests are concerned."
+    },
+    "fr": {
+      "title": "The Dolder Grand : données de clients de l’hôtel volées chez un prestataire",
+      "summary": "Le palace zurichois The Dolder Grand a confirmé au magazine Bilanz, selon watson le 17 décembre 2026, que des cybercriminels avaient dérobé les nom et prénom, adresse e-mail, numéro de téléphone et données de réservation de clients en pénétrant la plateforme d’un éditeur de logiciels externe utilisé par l’hôtel ; il précise que les données de carte ne sont pas concernées et que le prestataire a corrigé la faille. L’hôtel a écrit aux clients touchés et les a mis en garde contre de faux messages de réservation, sans nommer le prestataire ni dire combien de clients sont concernés."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:25.628Z",
+  "createdAt": "2026-12-21T05:51:25.629Z",
+  "updatedAt": "2026-12-21T05:51:25.629Z"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "INC-2026-15144",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-colopl",
+    "hash": "3893683f945675aa833d52acc39b0e157a81870a05a7e88fac5c17a611d8361c"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 146
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Colopl"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50794",
+      "name": "Colopl"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50793",
+      "name": "Josys"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15134",
+      "source": "https://colopl.co.jp/news/other/2026121502.php",
+      "createdAt": "2026-12-21T06:04:49.575Z"
+    }
+  ],
+  "references": [
+    "https://colopl.co.jp/news/other/2026121502.php",
+    "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043"
+  ],
+  "texts": {
+    "en": {
+      "title": "Colopl: credentials stolen at Josys used to take data from work devices",
+      "summary": "Japanese game maker Colopl said on 15 December 2026 that credentials stolen in the unauthorised access to Josys, an outside service it uses, had been used to run a malicious program on some of its business devices and collect specific information, which it confirmed on 8 December. Part of the information left the company: partial names of internal files, 146 of them including employees' names; Colopl says the files' contents and data on users of its games were not leaked. It will contact the people concerned directly."
+    },
+    "fr": {
+      "title": "Colopl : des identifiants volés chez Josys utilisés sur ses postes de travail",
+      "summary": "L'éditeur japonais de jeux Colopl a indiqué le 15 décembre 2026 que des identifiants volés lors de l'accès non autorisé à Josys, un service externe qu'il utilise, avaient servi à exécuter un programme malveillant sur certains de ses terminaux professionnels pour recueillir des informations précises, ce qu'il a constaté le 8 décembre. Une partie de ces informations est sortie de l'entreprise : des noms partiels de fichiers internes, dont 146 comportant des noms d'employés ; Colopl affirme que le contenu des fichiers et les données des joueurs n'ont pas fuité. Il contactera directement les personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:24.073Z",
+  "createdAt": "2026-12-21T05:51:24.073Z",
+  "updatedAt": "2026-12-21T06:04:49.602Z"
+}

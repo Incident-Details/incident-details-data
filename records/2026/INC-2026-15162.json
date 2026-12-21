@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15162",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-fce",
+    "hash": "f54b37dbee82e0df238517d1f5e1d0c8690459f0b0f9f4d46594702d2a6a05d0"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 8202
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "FCE"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50821",
+      "name": "FCE"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261218599517.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "FCE: Prompt Gate users' names and emails exposed at its OEM supplier",
+      "summary": "Japanese training and software company FCE told the Tokyo Stock Exchange on 18 December 2026 that the unnamed OEM supplier behind its generative-AI platform FCE Prompt Gate informed it on 15 December of unauthorised access by a third party that may have exposed data of the service's registered users. Up to 8,202 users' names and email addresses are concerned, along with the account details of client companies and schools (names, representatives, addresses and phone numbers, including up to 383 representatives' names); passwords and saved prompts are not involved. The supplier says it has found no trace of the data being taken out but cannot rule out a leak; it closed the entry point and the service, briefly stopped for its 38 client companies and 48 schools, has been restored."
+    },
+    "fr": {
+      "title": "FCE : noms et e-mails d'utilisateurs de Prompt Gate exposés chez un fournisseur",
+      "summary": "La société japonaise de formation et de logiciels FCE a indiqué à la Bourse de Tokyo le 18 décembre 2026 que le fournisseur OEM, non nommé, de sa plateforme d'IA générative FCE Prompt Gate l'avait informée le 15 décembre d'un accès non autorisé par un tiers susceptible d'avoir exposé des données des utilisateurs inscrits. Sont concernés les noms et adresses e-mail de 8 202 utilisateurs au plus, ainsi que les informations de compte des entreprises et écoles clientes (nom, représentant, adresse, téléphone, dont les noms de 383 représentants au plus) ; ni mots de passe ni requêtes enregistrées ne sont en cause. Le fournisseur dit n'avoir trouvé aucune trace d'extraction des données mais ne pouvoir exclure une fuite ; il a fermé le point d'entrée et le service, brièvement interrompu pour ses 38 entreprises et 48 écoles clientes, a été rétabli."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:25.761Z",
+  "createdAt": "2026-12-21T05:51:25.762Z",
+  "updatedAt": "2026-12-21T05:51:25.762Z"
+}

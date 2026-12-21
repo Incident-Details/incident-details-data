@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15137",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-dhl-group",
+    "hash": "6af923f5d87a59936726a449c1bb3ef7384c9fc5593b288bd571eb892099b4c3"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "DHL Group"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50797",
+      "name": "DHL Group"
+    }
+  ],
+  "references": [
+    "https://www.cert.at/de/tagesberichte/2026/12/tagesberichte-14122026",
+    "https://www.mobiflip.de/dhl-bestaetigt-datenvorfall-mit-zugriff-auf-interne-konten/",
+    "https://www.cio.de/article/4259596/dhl-datenleck-angreifer-benutzen-zwei-mitarbeiterkonten.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "DHL Group: intruders download internal data through two staff accounts",
+      "summary": "Bonn-based logistics group DHL Group said in a statement on 10 December 2026 that unauthorised third parties had used two internal user accounts to view and download internal information. DHL says most of the material was of low sensitivity because almost every employee could see it, but that it also includes a limited amount of data on business customers and employees, including personal data; the categories and volume were still being established. The company says the access has been stopped, private customers are not affected according to current knowledge, operations were not disrupted and it has no sign the data was published; it will contact affected business customers directly where the investigation requires it."
+    },
+    "fr": {
+      "title": "DHL Group : des données internes téléchargées via deux comptes d'employés",
+      "summary": "Le groupe logistique DHL Group, basé à Bonn, a indiqué dans une déclaration du 10 décembre 2026 que des tiers non autorisés avaient utilisé deux comptes d'utilisateurs internes pour consulter et télécharger des informations internes. Selon DHL, l'essentiel de ce contenu était peu sensible, presque tous les salariés pouvant y accéder, mais il comprend aussi une quantité limitée de données de clients professionnels et de salariés, dont des données personnelles ; leur nature et leur volume restaient à déterminer. L'entreprise dit avoir mis fin à l'accès, que les clients particuliers ne sont pas concernés en l'état des connaissances, que l'activité n'a pas été perturbée et qu'elle n'a aucun signe de publication des données ; elle contactera directement les clients professionnels concernés si l'enquête l'exige."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:23.544Z",
+  "createdAt": "2026-12-21T05:51:23.544Z",
+  "updatedAt": "2026-12-21T05:51:23.544Z"
+}

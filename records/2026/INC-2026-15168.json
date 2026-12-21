@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15168",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-19-gls-spain",
+    "hash": "8ba1a54ea4a8ecb7d5fbac1f8f69469aa6d47fe574ab106d9bf14fc6fac86a4e"
+  },
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "GLS Spain"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50827",
+      "name": "GLS Spain"
+    }
+  ],
+  "references": [
+    "https://www.eldiario.es/economia/gls-denuncia-ciberataque-extraido-direcciones-numeros-telefono-nombres-destinatarios-envios_1_13748384.html",
+    "https://www.escudodigital.com/ciberseguridad/un-ciberataque-a-gls-expone-datos-personales-de-proveedores-y-destinatarios.html",
+    "https://expansion.mx/tecnologia/2026/12/19/nuevos-ciberataques-a-empresas-en-espana-afectan-a-renfe-y-a-gls",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNXYzYzA4eFZ3OHl3Rkhwd2dKTDMwY0s1MkFla3lpTWxTRkJnRDZiay1JaWU5WThVell0OW1kaEJZRHAyYVZ5LUw5bTR5UUg4cl9qb0RWMXNqX1RNSkNvaWQ4clBRbXhNTHZYV0ZQaTVRZWk1VUFfY3V3Um1fV3VRUnNmanFWd2lDaFRqTXp6RlZYTVBKNUNubFdEVkp2WHpiQTQ2NHpNdndOb0hzLTF1WUxIeWNWRnJ3c0ZQS0RraHVnOUZkV0VXb1NaUFlaZw?oc=5",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeW9fcE9rWnplelo1blcwdEEwaUZUS3lMR0VyMnRMcjZTUzNvek1BRWVuemJILVFnanphWGYya2x5V1dSRDZWM0p5bzh0SFpfVk4yMjNrd0V4bGdtUThHaEtTQklBeDVNTFRfN1dhN1VxdUFRZzZTUE1JS3FzTGM1dy16R0hzVVdoVjZiUnJubkRXaFY2LWI4TlBOakZOTWxlT2VKV2ttSndSUEljNkltb2M4TmlHR19jNGdVRzFyV3pTSWFweHBuUmQtZ1NXV0hYTVdBLTgwUG5yQdIB7gFBVV95cUxOYjlzZGo0TFBYYTFmWEhLbUY2SzEyMVZHYnJCanNxcHNOM3UzeVhuR1oxSmxMRVZWZUtEeTM0cnRmRDBYMnNsRS1EcWZaVmJESHhPUkRZTUhZT3VzcWtJdzBnTlkwWmxDd2VhTkRDZDZJUzJzWjhxeGlpVjd3U0RCeHlvQUg0X1lBeHp3LVdabUk3cXljQ19QMmpjcUlZeE8yRl9zbTBNZVhkbXM2ZVE4RXJBSDF2Yll0YWN6OXZ1a0x5WWREYkxOd2tJem5BazhTeDl0UzZXSHZvWUt4MGpHalc4dXAzS0lNYjlRMG5B?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "GLS Spain: suppliers' and parcel recipients' contact data taken",
+      "summary": "Parcel carrier GLS Spain told users by text message and in a notice on its website on 19 December 2026 that it had identified unauthorised access by a third party to its Extranet, the platform some business customers use to manage their shipments, and that part of the information stored there had been extracted. It says the data concerns some suppliers and shipment recipients and includes full names, postal addresses, email addresses and/or phone numbers. GLS Spain says it contained the incident with cybersecurity specialists, reinforced the platform, has seen no suspicious activity since and no fraudulent use of the data, and notified the Spanish Data Protection Agency (AEPD); it has not said how many people are affected and warned of impersonation attempts."
+    },
+    "fr": {
+      "title": "GLS Spain : données de contact de fournisseurs et de destinataires dérobées",
+      "summary": "Le transporteur de colis GLS Spain a informé ses utilisateurs par SMS et dans un avis sur son site, le 19 décembre 2026, avoir constaté un accès non autorisé d'un tiers à son Extranet, la plateforme qu'utilisent certaines entreprises clientes pour gérer leurs envois, et qu'une partie des informations qui s'y trouvaient avait été extraite. Les données concernent certains fournisseurs et destinataires d'envois et comprennent noms complets, adresses postales, adresses e-mail et/ou numéros de téléphone. GLS Spain dit avoir contenu l'incident avec des spécialistes en cybersécurité, renforcé la plateforme, n'avoir constaté depuis ni activité suspecte ni usage frauduleux des données, et avoir notifié l'Agence espagnole de protection des données (AEPD) ; elle n'a pas indiqué le nombre de personnes concernées et met en garde contre des tentatives d'usurpation."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:26.164Z",
+  "createdAt": "2026-12-21T05:51:26.165Z",
+  "updatedAt": "2026-12-21T05:51:26.165Z"
+}

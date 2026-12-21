@@ -1,0 +1,72 @@
+{
+  "id": "INC-2026-15169",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-19-patagonia",
+    "hash": "e2174eb04b007e7f7d566f832a06eb9f63da6c1ce0bf90fea768d4f6e569822c"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Patagonia"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50828",
+      "name": "Patagonia"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://frenchbreaches.com/blog/patagonia-cyberattaque-yotpo-fuite-donnees-clients",
+      "createdAt": "2026-12-21T05:51:26.375Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#patagonia-2026-12-19",
+    "https://www.cyberattaque.org/patagonia-les-achats-de-ses-clients-entre-les-mains-de-hackers/",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLUVCZ3dteVk0Y2k4U3JhbllDaHlwcThLN2F1OW1SUDk4VGZtb0Z6WFVBZWdHb2U3NDNiaW9hdlFZbkhfWmx2R1paUnRFT1VadUFUamdUMVh6Mm9TLUVTbElaWnhVVTRaa0pKcEYzVy0zdlo1RGc4R0hTXzFIS0J1TWNvWGd5ZTA0cUM5T3JWNW1paWJiUjNN?oc=5",
+    "https://frenchbreaches.com/blog/patagonia-cyberattaque-yotpo-fuite-donnees-clients"
+  ],
+  "texts": {
+    "en": {
+      "title": "Patagonia: customers' names and orders taken in the Yotpo breach",
+      "summary": "US outdoor clothing company Patagonia told customers, in a notice seen by FrenchBreaches and Bonjour la fuite on 19 December 2026, that it was affected by the security incident at Yotpo, the provider that manages reviews on its websites. According to that notice, the data concerned are customers' names, email addresses, countries, order numbers and items ordered, and Yotpo told Patagonia that no other personal data, such as passwords or payment card details, were involved. Patagonia has not said how many customers are concerned."
+    },
+    "fr": {
+      "title": "Patagonia : noms et commandes de clients dérobés lors de l’intrusion chez Yotpo",
+      "summary": "L’entreprise américaine de vêtements de plein air Patagonia a informé ses clients, dans une notification vue par FrenchBreaches et Bonjour la fuite le 19 décembre 2026, qu’elle était concernée par l’incident de sécurité survenu chez Yotpo, le prestataire qui gère les avis sur ses sites. Selon cette notification, les données concernées sont les noms, adresses e-mail, pays, numéros de commande et articles commandés des clients, et Yotpo a assuré à Patagonia qu’aucune autre donnée personnelle, comme les mots de passe ou les cartes de paiement, n’était en cause. Patagonia n’a pas précisé le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:26.370Z",
+  "createdAt": "2026-12-21T05:51:26.370Z",
+  "updatedAt": "2026-12-21T05:51:26.370Z"
+}

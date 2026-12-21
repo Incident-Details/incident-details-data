@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-15141",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-etherscan",
+    "hash": "f151089b6e2bced868172c49669498330c924f768a8bc5cf608a8ea26512fb6c"
+  },
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-12-09",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "victim": {
+    "name": "Etherscan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50801",
+      "name": "Etherscan"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-net-framework",
+      "name": "Microsoft .NET Framework",
+      "enriched": true
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-windows",
+      "name": "Microsoft Windows",
+      "enriched": true
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-142748"
+    },
+    {
+      "id": "CVE-2026-145705"
+    }
+  ],
+  "references": [
+    "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTkNORGxQeE1WUHJJQXJsMTh6Y2NTLTZpOHVIb1BBTTZRMTFDNndWVGhEamZTMTI3ZHJxSGJNTGRQZmJ5STluZFpQMkJBMFd2dU9YNUpWZWtyeHEtWl92YU9leE9SbU5UVWpjYXh5aVVfMVduS0RCdWhTdjF0bFB4MXVucGFkdFgzQkxr?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Etherscan: web servers breached through two Microsoft IIS flaws",
+      "summary": "Etherscan, the main block explorer for the Ethereum network, said on its status page on 14 December 2026 that some of its servers had been compromised through two recently patched Microsoft flaws, NemesIIS (CVE-2026-142748) in ASP.NET and IIS2Bleed (CVE-2026-145705) in the Windows HTTP.sys driver. In an update on 16 December it said an unauthorised party had access to some of its web servers between 9 and 11 December. Etherscan says it applied the patches, rotated credentials and keys, hardened its servers and saw no further activity; it has not said whether any user data was accessed or who was behind the intrusion, and it warned users against phishing."
+    },
+    "fr": {
+      "title": "Etherscan : serveurs web piratés via deux failles de Microsoft IIS",
+      "summary": "Etherscan, principal explorateur de blocs du réseau Ethereum, a indiqué sur sa page d'état le 14 décembre 2026 que certains de ses serveurs avaient été compromis via deux failles Microsoft récemment corrigées, NemesIIS (CVE-2026-142748) dans ASP.NET et IIS2Bleed (CVE-2026-145705) dans le pilote HTTP.sys de Windows. Dans une mise à jour du 16 décembre, il précise qu'un tiers non autorisé a eu accès à certains de ses serveurs web entre le 9 et le 11 décembre. Etherscan dit avoir appliqué les correctifs, renouvelé identifiants et clés, durci ses serveurs et ne plus observer d'activité ; il n'a pas indiqué si des données d'utilisateurs avaient été consultées ni qui était derrière l'intrusion, et met en garde ses utilisateurs contre l'hameçonnage."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:23.813Z",
+  "createdAt": "2026-12-21T05:51:23.814Z",
+  "updatedAt": "2026-12-21T05:51:23.814Z"
+}

@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15138",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-hatena",
+    "hash": "f6b913b7473a0a5541dfa34bca500352befd1427e3352fcc115ea74ad90740a4"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-06",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Hatena"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50798",
+      "name": "Hatena"
+    }
+  ],
+  "references": [
+    "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323",
+    "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hatena: blog platform flaw lets intruder hijack 128 accounts",
+      "summary": "Japanese web service company Hatena said on 11 December 2026 that, from about 23:33 on 6 December, an intruder abused the external-URL fetching feature of Hatena Blog to get past its block on internal connections, read traffic data (session information, IP addresses and URLs) from an internal server status page and used it to take over 128 user accounts and one employee account with access to an internal admin screen. Up to 18,835 users' traffic data may have been read, 92 users' registration details were viewed through the admin screen and draft posts of up to 2,170 users were read from a search database; some blog posts were altered or deleted, and passwords and card numbers were not included. Hatena fixed the flaw on 8 December, logged out 79,574 users as a precaution, consulted the police on 9 December and reported to the data-protection authority on 11 December."
+    },
+    "fr": {
+      "title": "Hatena : une faille de sa plateforme de blogs permet de pirater 128 comptes",
+      "summary": "La société japonaise de services web Hatena a indiqué le 11 décembre 2026 qu'à partir du 6 décembre vers 23 h 33, un intrus a détourné la fonction de récupération d'URL externes de Hatena Blog pour contourner le blocage des connexions internes, lire sur une page d'état d'un serveur interne des données de trafic (informations de session, adresses IP et URL) et s'en servir pour prendre le contrôle de 128 comptes d'utilisateurs et d'un compte d'employé donnant accès à une interface d'administration interne. Les données de trafic de 18 835 utilisateurs au plus ont pu être lues, les informations d'inscription de 92 utilisateurs ont été consultées via cette interface et des brouillons de 2 170 utilisateurs au plus ont été lus dans une base de recherche ; certains articles ont été modifiés ou supprimés, mais ni mots de passe ni numéros de carte ne sont en cause. Hatena a corrigé la faille le 8 décembre, déconnecté par précaution 79 574 utilisateurs, consulté la police le 9 décembre et prévenu l'autorité de protection des données le 11 décembre."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:23.612Z",
+  "createdAt": "2026-12-21T05:51:23.612Z",
+  "updatedAt": "2026-12-21T05:51:23.612Z"
+}

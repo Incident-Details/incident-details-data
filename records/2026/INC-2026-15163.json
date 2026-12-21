@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-15163",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-karoliniskiu-poliklinika",
+    "hash": "2399a0791bd9ec6929dd9e16ae570d2078e04f6ec663877e76b5dfce26864fc6"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-16",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "LT"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Karoliniškių poliklinika"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50822",
+      "name": "Karoliniškių poliklinika"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-net-framework",
+      "name": "Microsoft .NET Framework",
+      "enriched": true
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-142748"
+    }
+  ],
+  "references": [
+    "https://www.lrt.lt/naujienos/sveikata/682/3148368/per-kibernetini-incidenta-isilauzta-i-karoliniskiu-poliklinikos-serveri"
+  ],
+  "texts": {
+    "en": {
+      "title": "Karoliniškių poliklinika: server breached through the NemesIIS flaw",
+      "summary": "Vilnius outpatient clinic Karoliniškių poliklinika said on 18 December 2026, as reported by ELTA and LRT, that attackers had broken into one of its servers by exploiting the Microsoft IIS vulnerability CVE-2026-142748 (NemesIIS), and that two malicious remote-control modules were found on it after it noticed signs of an incident on 16 December. The clinic isolated the server, stopped the services that might be affected and called in outside specialists; it says the intrusion did not spread to other systems, no impact on patient data or leak has been found, and care continued with temporary disruption from the precautions. Lithuania's National Cyber Security Centre said the same day that it was handling 15 incidents at 15 organisations in the country."
+    },
+    "fr": {
+      "title": "Karoliniškių poliklinika : un serveur piraté via la faille NemesIIS",
+      "summary": "La polyclinique de Vilnius Karoliniškių poliklinika a indiqué le 18 décembre 2026, selon ELTA et LRT, que des attaquants avaient pénétré l'un de ses serveurs en exploitant la vulnérabilité CVE-2026-142748 (NemesIIS) du serveur IIS de Microsoft, et que deux modules malveillants de prise de contrôle à distance y avaient été trouvés après qu'elle eut remarqué des signes d'incident le 16 décembre. La clinique a isolé le serveur, arrêté les services susceptibles d'être touchés et fait appel à des spécialistes externes ; elle affirme que l'intrusion ne s'est pas propagée à d'autres systèmes, qu'aucune atteinte aux données des patients ni fuite n'a été constatée et que les soins se sont poursuivis malgré des perturbations temporaires dues aux mesures de précaution. Le Centre national de cybersécurité lituanien a fait état le même jour de 15 incidents dans 15 organisations du pays."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:25.830Z",
+  "createdAt": "2026-12-21T05:51:25.830Z",
+  "updatedAt": "2026-12-21T05:51:25.830Z"
+}

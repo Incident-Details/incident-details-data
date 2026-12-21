@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-15134",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-josys",
+    "hash": "15d7f361055bb48a953873307a0e01370d8a31e87b843689e85ac1bc55c27908"
+  },
+  "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-11-30",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Josys"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50793",
+      "name": "Josys"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50794",
+      "name": "Colopl"
+    }
+  ],
+  "references": [
+    "https://piyolog.hatenadiary.jp/entry/2026/12/16/091043",
+    "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+    "https://colopl.co.jp/news/other/2026121502.php"
+  ],
+  "texts": {
+    "en": {
+      "title": "Josys: client companies' app integration keys may have been stolen",
+      "summary": "Josys, a Japanese provider of a SaaS and identity management platform, said on 4 December 2026 that a third party had gained unauthorised access to its service from the early hours of 30 November until 11:00 on 3 December, and that access keys its client companies had registered to connect outside applications through APIs may have been stolen; it says OAuth and custom-script integrations and the employee logins it manages were not affected. It detected the activity on 2 December, blocked the route the next day, contacted the affected clients individually to have them revoke and reissue keys, suspended the whole service on the night of 4 December and resumed it with restrictions on 8 December. It has not said how the intruder got in or how many clients are concerned; game maker Colopl said on 15 December that credentials stolen in the Josys breach were used against its own devices."
+    },
+    "fr": {
+      "title": "Josys : des clés d'intégration d'applications de clients peut-être volées",
+      "summary": "Josys, éditeur japonais d'une plateforme de gestion des SaaS et des identités, a indiqué le 4 décembre 2026 qu'un tiers avait accédé sans autorisation à son service du 30 novembre au petit matin jusqu'au 3 décembre à 11 h, et que des clés d'accès enregistrées par ses entreprises clientes pour connecter des applications externes par API avaient pu être volées ; selon lui, les intégrations OAuth et par script ainsi que les identifiants d'employés qu'il gère ne sont pas touchés. Il a détecté l'activité le 2 décembre, bloqué la voie d'accès le lendemain, contacté individuellement les clients concernés pour qu'ils révoquent et régénèrent leurs clés, suspendu tout le service le soir du 4 décembre et l'a rouvert avec des restrictions le 8 décembre. Il n'a précisé ni le mode d'intrusion ni le nombre de clients concernés ; l'éditeur de jeux Colopl a indiqué le 15 décembre que des identifiants volés lors de l'intrusion chez Josys avaient servi contre ses propres terminaux."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:23.327Z",
+  "createdAt": "2026-12-21T05:51:23.328Z",
+  "updatedAt": "2026-12-21T06:04:49.588Z"
+}

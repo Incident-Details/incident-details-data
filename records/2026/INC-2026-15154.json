@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15154",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-thredd",
+    "hash": "77de15b68b2ce3f0c54a4353734a1c148565c31ab2387bc9d6b30eed6fe8ba2e"
+  },
+  "disclosedOn": "2026-12-16",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Thredd"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50807",
+      "name": "Thredd"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50808",
+      "name": "Onlychain"
+    }
+  ],
+  "references": [
+    "https://www.trendingtopics.eu/bybit-card-data-breach-thredd/",
+    "https://www.criptonoticias.com/seguridad-bitcoin/bybit-alerta-filtracion-datos-personales-usuarios-sus-tarjetas/",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkxLenp1UE5lM0c0aDZjRnVhYy1tS2NBdC03SWZQUU5Ud0dvMnRzZTIwRUQzcWlVQ2phLXZmV0djT0hGS3BCMDBxWVE4VEJVc2NKQU1iOEwtN3VEWlNQTUJ1cEdhb2JJNjlhQzB6dy1uR25VQVdMR0hucXNhNGtQUnIxOFRoQWxHM0lMR3QwYWg5R05lQmRQSTZLTGVhZWFxVC1PcGROeWFFTlhUaWxWOTVB?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Thredd: card processor breach exposes Bybit Card holders' details",
+      "summary": "London-based card payment processor Thredd suffered unauthorised access that exposed personal details of current and former Bybit Card holders, according to notices Bybit sent to customers and reported on 16 and 17 December 2026. Trending Topics reports that Thredd informed Onlychain, the card's issuing partner, of the access the previous week, and that Onlychain then informed Bybit; the exposed data includes names and, for some holders, email addresses, phone numbers and card delivery addresses. Bybit says card numbers and CVC codes were not compromised; Thredd has not made a public statement and no number of people affected has been given."
+    },
+    "fr": {
+      "title": "Thredd : une brèche chez le processeur expose des titulaires de la Bybit Card",
+      "summary": "Le processeur de paiements par carte londonien Thredd a subi un accès non autorisé qui a exposé des données personnelles de titulaires actuels et anciens de la Bybit Card, selon des avis que Bybit a envoyés à ses clients, rapportés les 16 et 17 décembre 2026. Trending Topics indique que Thredd a informé la semaine précédente Onlychain, partenaire émetteur de la carte, qui a ensuite prévenu Bybit ; les données exposées comprennent les noms et, pour certains titulaires, les adresses e-mail, numéros de téléphone et adresses de livraison des cartes. Bybit affirme que les numéros de carte et codes CVC n'ont pas été compromis ; Thredd ne s'est pas exprimé publiquement et aucun nombre de personnes concernées n'a été donné."
+    }
+  },
+  "publishedAt": "2026-12-21T05:51:25.146Z",
+  "createdAt": "2026-12-21T05:51:25.147Z",
+  "updatedAt": "2026-12-21T05:51:25.147Z"
+}
