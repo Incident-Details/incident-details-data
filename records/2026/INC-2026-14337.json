@@ -7,8 +7,10 @@
   },
   "eventKey": "chain:id-2026-12-11-apexx",
   "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-03",
+  "confirmedOn": "2026-12-14",
   "classification": {
-    "confidence": "reported",
+    "confidence": "confirmed",
     "impact": "data-theft"
   },
   "sectors": [
@@ -54,19 +56,20 @@
     "https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html",
     "https://www.insider.gr/epiheiriseis/436597/virgin-atlantic-peripoy-100-pelates-epireastikan-apo-diarroi-dedomenon-pliromon",
     "https://www.irishtimes.com/business/2026/12/11/personal-details-of-half-a-million-ryanair-passengers-compromised-in-data-breach/",
-    "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/"
+    "https://www.rte.ie/news/ireland/2026/1211/1602644-ryanair-data-breach-customers/",
+    "https://www.esecurityplanet.com/threats/news-ryanair-apexx-payment-provider-breach-uk-emea/"
   ],
   "texts": {
     "en": {
       "title": "APEXX: payment processor breach exposes airline passengers' data",
-      "summary": "London-based payment processor APEXX had data stolen from its systems, according to its airline clients: Ryanair said on 11 December 2026 that the breach occurred within APEXX's systems and affected about 500,000 of its passengers (names, contact details and booking references, no payment data), and Jet2 put its own toll at about 75,000 customers, 23 of whom had payment details accessed. Virgin Atlantic said on 12 December that about 100 of its customers were affected. Security Affairs reports unauthorised access to APEXX's database around 3 December; APEXX could not be reached for comment, and APEXX stopped processing Ryanair payments while the incident is investigated."
+      "summary": "London-based payment processor APEXX had data stolen from its systems, according to its airline clients: Ryanair said on 11 December 2026 that the breach occurred within APEXX's systems and affected about 500,000 of its passengers (names, contact details and booking references, no payment data), and Jet2 put its own toll at about 75,000 customers, 23 of whom had payment details accessed. Virgin Atlantic said on 12 December that about 100 of its customers were affected. Security Affairs reports unauthorised access to APEXX's database around 3 December; Ryanair suspended payment processing through APEXX while the incident is investigated. APEXX itself acknowledged the incident in a statement to BleepingComputer, reported on 14 December by eSecurity Planet, saying independent security specialists had confirmed it was contained and that its services were operating normally; it did not say how many people or clients were affected."
     },
     "fr": {
       "title": "APEXX : fuite chez un prestataire de paiement, données de passagers aériens",
-      "summary": "Le prestataire de paiement londonien APEXX s’est fait dérober des données dans ses systèmes, selon ses clients aériens : Ryanair a indiqué le 11 décembre 2026 que la fuite s’était produite dans les systèmes d’APEXX et concernait environ 500 000 de ses passagers (noms, coordonnées et références de réservation, sans données de paiement), et Jet2 a évalué à environ 75 000 le nombre de ses clients touchés, dont 23 dont les données de paiement ont été consultées. Virgin Atlantic a déclaré le 12 décembre qu’une centaine de ses clients étaient concernés. Selon Security Affairs, l’accès non autorisé à la base de données d’APEXX remonte à environ le 3 décembre ; APEXX n’a pas pu être joint, et il ne traite plus les paiements de Ryanair le temps de l’enquête."
+      "summary": "Le prestataire de paiement londonien APEXX s’est fait dérober des données dans ses systèmes, selon ses clients aériens : Ryanair a indiqué le 11 décembre 2026 que la fuite s’était produite dans les systèmes d’APEXX et concernait environ 500 000 de ses passagers (noms, coordonnées et références de réservation, sans données de paiement), et Jet2 a évalué à environ 75 000 le nombre de ses clients touchés, dont 23 dont les données de paiement ont été consultées. Virgin Atlantic a déclaré le 12 décembre qu’une centaine de ses clients étaient concernés. Selon Security Affairs, l’accès non autorisé à la base de données d’APEXX remonte à environ le 3 décembre ; Ryanair a suspendu le traitement de ses paiements par APEXX le temps de l’enquête. APEXX a reconnu l’incident dans une déclaration à BleepingComputer, relayée le 14 décembre par eSecurity Planet : des spécialistes indépendants ont confirmé qu’il était maîtrisé et ses services fonctionnent normalement ; il n’a pas précisé combien de personnes ou de clients étaient touchés."
     }
   },
   "publishedAt": "2026-12-13T20:56:04.084Z",
   "createdAt": "2026-12-13T20:56:04.084Z",
-  "updatedAt": "2026-12-13T20:56:23.590Z"
+  "updatedAt": "2026-12-21T07:00:00.000Z"
 }

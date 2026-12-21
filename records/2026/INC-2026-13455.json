@@ -6,11 +6,12 @@
     "hash": "e29321bf4269ac36c6deb2f60f1c0e6c0c32ffb47d90d3b799feba0e31a26e08"
   },
   "disclosedOn": "2026-11-28",
+  "confirmedOn": "2026-11-28",
   "claim": {
     "claimedOn": "2026-11-28"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "data-theft"
   },
   "sectors": [
@@ -35,19 +36,21 @@
   ],
   "references": [
     "https://fuitesinfos.fr/article/2026-11-28-bebe-9",
-    "https://frenchbreaches.com/alertes/bebe9-cyberattaque-fuite-donnees-clients-mx0wximnp2rfv3uf4l"
+    "https://frenchbreaches.com/alertes/bebe9-cyberattaque-fuite-donnees-clients-mx0wximnp2rfv3uf4l",
+    "https://bonjourlafuite.eu.org/#bebe9-2026-11-28",
+    "https://bonjourlafuite.eu.org/img/bebe9.png"
   ],
   "texts": {
     "en": {
       "title": "Bébé 9: childcare retailer's customer files offered for sale",
-      "summary": "On 28 November 2026 a seller on a cybercriminal forum offered what he presented as the customer base of Bébé 9, a French childcare-products chain with over a hundred shops and an online store, describing files totalling about 5 million lines with about 1.3 million email addresses and 600,000 phone numbers. The sample examined by Fuites Infos covers online orders, birth lists and the shops' loyalty programme, with names, contact details, purchase and loyalty histories, gift-card codes and, for some customers, children's dates of birth and expected delivery dates; its latest records date from 23 November 2026. The volumes are not verified and Bébé 9 has not confirmed the breach."
+      "summary": "On 28 November 2026 a seller on a cybercriminal forum offered what he presented as the customer base of Bébé 9, a French childcare-products chain with over a hundred shops and an online store, describing files totalling about 5 million lines with about 1.3 million email addresses and 600,000 phone numbers. In an email to customers published by Bonjour la fuite, Bébé 9 says it learned on 28 November that customer data was being offered for sale and that the data had been copied from one of its internal management tools: titles and names, postal and email addresses, phone numbers, children's dates of birth or expected births, and items bought on bebe9.com, from its loyalty programme and website. It says bank details, account passwords and in-store purchases are not included; it changed the PIN codes of the gift cards and loyalty vouchers concerned, informed the CNIL and filed a complaint. The seller's volumes are not verified and the company has not given a number of customers."
     },
     "fr": {
       "title": "Bébé 9 : des fichiers clients de l’enseigne de puériculture mis en vente",
-      "summary": "Le 28 novembre 2026, un vendeur a proposé sur un forum cybercriminel ce qu’il présente comme la base clients de Bébé 9, enseigne française de puériculture comptant plus d’une centaine de magasins et une boutique en ligne, en décrivant des fichiers d’environ 5 millions de lignes avec environ 1,3 million d’adresses e-mail et 600 000 numéros de téléphone. L’échantillon examiné par Fuites Infos porte sur les commandes en ligne, les listes de naissance et le programme de fidélité, avec noms, coordonnées, historiques d’achats et de fidélité, codes de cartes cadeau et, pour certains clients, dates de naissance des enfants et dates prévues d’accouchement ; ses enregistrements les plus récents datent du 23 novembre 2026. Les volumes ne sont pas vérifiés et Bébé 9 n’a pas confirmé le piratage."
+      "summary": "Le 28 novembre 2026, un vendeur a proposé sur un forum cybercriminel ce qu’il présente comme la base clients de Bébé 9, enseigne française de puériculture comptant plus d’une centaine de magasins et une boutique en ligne, en décrivant des fichiers d’environ 5 millions de lignes avec environ 1,3 million d’adresses e-mail et 600 000 numéros de téléphone. Dans un e-mail à ses clients publié par Bonjour la fuite, Bébé 9 indique avoir appris le 28 novembre que des données de clients étaient en vente et qu’elles avaient été copiées depuis l’un de ses outils internes de gestion : civilité et identité, adresses postales et électroniques, téléphones, dates de naissance des enfants nés ou à naître et articles achetés sur bebe9.com, issus du programme de fidélité et du site. Selon l’enseigne, ni coordonnées bancaires, ni mots de passe, ni achats en magasin ne sont concernés ; elle a changé les codes PIN des cartes cadeaux et bons de fidélité touchés, informé la CNIL et porté plainte. Les volumes du vendeur ne sont pas vérifiés et l’entreprise n’a pas donné de nombre de clients."
     }
   },
   "publishedAt": "2026-12-05T14:15:02.944Z",
   "createdAt": "2026-12-05T14:15:02.945Z",
-  "updatedAt": "2026-12-05T14:15:02.945Z"
+  "updatedAt": "2026-12-21T08:00:00.000Z"
 }

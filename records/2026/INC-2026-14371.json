@@ -6,8 +6,10 @@
     "hash": "7205665397fe127b61d3c082687f9b2f6a1bae84ad1544bca337f81294efbdb9"
   },
   "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-16",
   "classification": {
-    "confidence": "reported",
+    "confidence": "confirmed",
     "impact": "disruption"
   },
   "sectors": [
@@ -16,7 +18,11 @@
   "countries": [
     "US"
   ],
+  "figures": {
+    "peopleAffected": 63126
+  },
   "harm": {
+    "data": "exposed",
     "disrupted": true,
     "service": "halted",
     "reach": "national",
@@ -62,19 +68,21 @@
     "https://getcovered.illinois.gov/latest-news/release-1211202611.html",
     "https://oci.georgia.gov/press-releases/2026-12-11/georgia-access-announces-enrollment-extension-and-system-maintenance",
     "https://www.insurancejournal.com/news/east/2026/12/13/895642.htm?post_id=895642",
-    "https://beinsure.com/news/vimo-cyberattack-disrupts-health-insurance-marketplaces-in-9-us-states/"
+    "https://beinsure.com/news/vimo-cyberattack-disrupts-health-insurance-marketplaces-in-9-us-states/",
+    "https://chicago.suntimes.com/health/2026/12/17/more-than-63-000-get-covered-illinois-customers-affected-in-security-breach-enrollment-for-coverage-extended",
+    "https://ktar.com/national-news/customer-data-in-2-state-health-exchanges-was-exposed-after-cyberattack-hit-tech-vendor"
   ],
   "texts": {
     "en": {
       "title": "Vimo outage takes nine states' health insurance exchanges offline",
-      "summary": "Vimo, the Mountain View, California, maker of the GetInsured marketplace software, took exchange systems offline on 10 December 2026 after warning of a potential issue affecting several states, halting health insurance enrollment in nine states including Illinois, Georgia, Pennsylvania, New Jersey and New Mexico, DysruptionHub reported. Georgia's insurance office said it learned of unusual activity in some state technology systems, and The Wall Street Journal reported possible unauthorised access; a Vimo spokesperson would not say whether it was a cyberattack. States extended enrollment deadlines, and Illinois said no customer personal information was affected. Pennsylvania's exchange Pennie said its technology vendor had identified a cyber security incident, and New Mexico's marketplace told brokers it was investigating unauthorised access involving Vimo's web interface; Vimo spokesperson Heather Korbulic could not say whether it was a cyberattack (AP, 13 December)."
+      "summary": "Vimo, the Mountain View, California, maker of the GetInsured marketplace software, took exchange systems offline on 10 December 2026 after warning of a potential issue affecting several states, halting health insurance enrollment in nine states, including Illinois, Georgia, Pennsylvania, New Jersey and New Mexico; states extended their enrollment deadlines. Pennsylvania's exchange said its vendor had identified a cyber security incident, and New Mexico's spoke of unauthorised access involving Vimo's web interface. On 16 December Get Covered Illinois said an unauthorised party had accessed personal information of 63,126 of its customers on 10 December, that it was notifying them, and that Vimo had fixed the flaw before the site returned on 13 December. Vimo told the AP on 18 December that a limited subset of consumer data had been exposed in Illinois and Nevada, which gave no figure, and that data in its seven other state marketplaces appeared secure. The 63,126 count covers Illinois only. What data was involved and how the attacker got in have not been disclosed."
     },
     "fr": {
       "title": "Une panne de Vimo coupe les bourses d'assurance santé de neuf États",
-      "summary": "Vimo, éditeur à Mountain View (Californie) du logiciel de place de marché GetInsured, a mis hors ligne des systèmes le 10 décembre 2026 après avoir signalé un possible problème touchant plusieurs États, bloquant l'inscription à l'assurance santé dans neuf États dont l'Illinois, la Géorgie, la Pennsylvanie, le New Jersey et le Nouveau-Mexique, a rapporté DysruptionHub. Le régulateur géorgien des assurances dit avoir appris une activité inhabituelle dans certains systèmes, et le Wall Street Journal a fait état d'un possible accès non autorisé ; une porte-parole de Vimo n'a pas voulu dire s'il s'agissait d'une cyberattaque. Les États ont repoussé leurs dates limites, et l'Illinois affirme qu'aucune donnée personnelle de ses clients n'est touchée. La plateforme de Pennsylvanie, Pennie, a indiqué que son prestataire technique avait identifié un incident de cybersécurité, et celle du Nouveau-Mexique a dit aux courtiers enquêter sur un accès non autorisé lié à l'interface web de Vimo ; la porte-parole de Vimo, Heather Korbulic, n'a pas pu dire s'il s'agissait d'une cyberattaque (AP, 13 décembre)."
+      "summary": "Vimo, éditeur à Mountain View (Californie) du logiciel de place de marché GetInsured, a mis hors ligne des systèmes le 10 décembre 2026 après avoir signalé un possible problème touchant plusieurs États, bloquant l'inscription à l'assurance santé dans neuf États, dont l'Illinois, la Géorgie, la Pennsylvanie, le New Jersey et le Nouveau-Mexique ; les États ont repoussé leurs dates limites. La plateforme de Pennsylvanie a indiqué que son prestataire avait identifié un incident de cybersécurité, celle du Nouveau-Mexique a évoqué un accès non autorisé lié à l'interface web de Vimo. Le 16 décembre, Get Covered Illinois a annoncé qu'un tiers non autorisé avait consulté le 10 décembre les données personnelles de 63 126 de ses clients, qu'elle les prévenait, et que Vimo avait corrigé la faille avant la remise en ligne du site le 13 décembre. Vimo a déclaré à l'AP le 18 décembre qu'une partie limitée des données de consommateurs avait été exposée dans l'Illinois et au Nevada, qui n'a donné aucun chiffre, et que les données de ses sept autres places de marché semblaient intactes. Le chiffre de 63 126 ne concerne que l'Illinois. Données et mode d'intrusion non précisés."
     }
   },
   "publishedAt": "2026-12-13T20:56:07.770Z",
   "createdAt": "2026-12-13T20:56:07.770Z",
-  "updatedAt": "2026-12-19T05:46:15.000Z"
+  "updatedAt": "2026-12-21T07:00:00.000Z"
 }

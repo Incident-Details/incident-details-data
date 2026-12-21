@@ -7,12 +7,16 @@
     "hash": "5d36cd9ea72ce539d73051d333591234aacccd5936d4bb68557546f92a7c0f62"
   },
   "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-09",
   "claim": {
     "claimedOn": "2026-12-08"
   },
   "classification": {
-    "confidence": "claimed",
-    "impact": "data-theft"
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "causes": [
+      "ICE-203"
+    ]
   },
   "sectors": [
     "information"
@@ -46,19 +50,21 @@
   ],
   "references": [
     "https://www.cyberattaque.org/familywall-143-millions-de-parents-et-leurs-enfants-revendiques/",
-    "https://frenchbreaches.com/alertes/familywall-cyberattaque-fuite-donnees-14-millions-utilisateurs-mxf42zoppqhr61ujsk"
+    "https://frenchbreaches.com/alertes/familywall-cyberattaque-fuite-donnees-14-millions-utilisateurs-mxf42zoppqhr61ujsk",
+    "https://bonjourlafuite.eu.org/#family-wall-2026-12-09",
+    "https://bonjourlafuite.eu.org/img/family-wall.png"
   ],
   "texts": {
     "en": {
       "title": "FamilyWall: Kotik group claims data on 14.3 million app users",
-      "summary": "The Kotik group claimed on its website on 8 December 2026 to have taken data from FamilyWall, a French family-organisation app owned by the US group In Tandem, which it puts at 14,322,955 user records in about 8.2 GB. According to Cyberattaque.org and FrenchBreaches, the published samples hold names, email and postal addresses, phone numbers, dates of birth, sex, account and family-group identifiers and links to photos, and include minors' profiles; no bank data or passwords were seen. FamilyWall had not confirmed the claim, and the full data set has not been verified."
+      "summary": "The Kotik group claimed on its website on 8 December 2026 to have taken data from FamilyWall, a French family-organisation app owned by the US group In Tandem, which it puts at 14,322,955 user records in about 8.2 GB. According to Cyberattaque.org and FrenchBreaches, the published samples hold names, email and postal addresses, phone numbers, dates of birth, sex, account and family-group identifiers and links to photos, and include minors' profiles; no bank data or passwords were seen. In an email to users, published by Bonjour la fuite, FamilyWall says a software vulnerability in one of its systems let an unauthorised third party obtain users' names, email addresses, dates of birth and profile-photo links; it learned of the problem on 9 December, fixed it the same day, and reported the incident to the CNIL and the UK Information Commissioner's Office. It says accounts were not accessed directly and that passwords and account content were not exposed. FamilyWall did not mention Kotik or give a number of users; the group's count is unverified."
     },
     "fr": {
       "title": "FamilyWall : le groupe Kotik revendique les données de 14,3 millions d'utilisateurs",
-      "summary": "Le groupe Kotik a affirmé sur son site le 8 décembre 2026 avoir dérobé des données de FamilyWall, application française d'organisation familiale détenue par le groupe américain In Tandem, qu'il chiffre à 14 322 955 fiches d'utilisateurs pour environ 8,2 Go. Selon Cyberattaque.org et FrenchBreaches, les échantillons publiés contiennent des noms, adresses e-mail et postales, numéros de téléphone, dates de naissance, sexe, identifiants de compte et de groupe familial et des liens vers des photos, et comprennent des profils de mineurs ; aucune donnée bancaire ni mot de passe n'y a été relevé. FamilyWall n'avait pas confirmé la revendication et l'ensemble des données n'a pas été vérifié."
+      "summary": "Le groupe Kotik a affirmé sur son site le 8 décembre 2026 avoir dérobé des données de FamilyWall, application française d'organisation familiale détenue par le groupe américain In Tandem, qu'il chiffre à 14 322 955 fiches d'utilisateurs pour environ 8,2 Go. Selon Cyberattaque.org et FrenchBreaches, les échantillons publiés contiennent noms, adresses e-mail et postales, téléphones, dates de naissance, sexe, identifiants de compte et de groupe familial et liens vers des photos, dont des profils de mineurs ; aucune donnée bancaire ni mot de passe n'y a été relevé. Dans un e-mail aux utilisateurs publié par Bonjour la fuite, FamilyWall indique qu'une vulnérabilité logicielle dans l'un de ses systèmes a permis à un tiers non autorisé d'obtenir nom, adresse e-mail, date de naissance et lien vers la photo de profil ; l'entreprise dit l'avoir découverte le 9 décembre, corrigée le jour même et signalée à la CNIL et à l'ICO britannique. Selon elle, les comptes n'ont pas été consultés et ni les mots de passe ni leur contenu n'ont été exposés. FamilyWall ne cite pas Kotik et ne donne aucun nombre ; celui du groupe n'est pas vérifié."
     }
   },
   "publishedAt": "2026-12-09T05:44:43.919Z",
   "createdAt": "2026-12-09T05:44:43.919Z",
-  "updatedAt": "2026-12-09T05:44:43.919Z"
+  "updatedAt": "2026-12-21T08:00:00.000Z"
 }

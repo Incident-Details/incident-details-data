@@ -18,6 +18,9 @@
   "countries": [
     "KR"
   ],
+  "figures": {
+    "peopleAffected": 63
+  },
   "harm": {
     "data": "stolen",
     "sensitivity": "special",
@@ -35,19 +38,20 @@
   ],
   "references": [
     "https://www.boannews.com/news/articleView.html?idxno=147860",
-    "https://www.dailysecu.com/news/articleView.html?idxno=210112"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210112",
+    "https://news.mtn.co.kr/article/2026121112585221709"
   ],
   "texts": {
     "en": {
       "title": "Korea Securities Depository: registrar site hacked, addresses taken",
-      "summary": "The Korea Securities Depository said on 8 December 2026 that its securities registrar website, used by issuers and shareholders to look up dividend payments and heirs' financial holdings, had been hacked. It detected the intrusion at 11:17 that day, blocked three suspect IP addresses and cut all outside access at 12:07; early findings show that some individual shareholders' home addresses left the system. It reported to the financial authorities and the Personal Information Protection Commission and will notify the shareholders concerned; the number affected is not yet known. On 9 December, after further investigation, the depository said customers' names and, for some, their encrypted resident registration numbers had also leaked, and sent further notices, Daily Secu reported; it has still not given a count or said how the attacker got in."
+      "summary": "The Korea Securities Depository said on 8 December 2026 that its securities registrar website, used by issuers and shareholders to look up dividend payments and heirs' financial holdings, had been hacked. It detected the intrusion at 11:17 that day, blocked three suspect IP addresses and cut all outside access at 12:07, and reported to the financial authorities and the Personal Information Protection Commission. On 9 December it said names and, for some, encrypted resident registration numbers had leaked along with home addresses (Daily Secu). On 11 December it said the data of 63 shareholders had leaked (names, addresses with postal codes and encrypted real-name numbers), that they had been notified individually, and that no account numbers, dividend records or other financial transaction data were taken; it added that 16,888 records of individual shareholders registered before August 1993 hold no identifiable real-name number, so it cannot verify whether those holders exist. It planned to reopen the site early the following week after security fixes and to check 13 other business websites (MTN). It has not said how the attacker got in."
     },
     "fr": {
       "title": "Korea Securities Depository : site du teneur de registre piraté",
-      "summary": "Le dépositaire central sud-coréen, Korea Securities Depository, a annoncé le 8 décembre 2026 le piratage de son site de tenue de registre, où émetteurs et actionnaires consultent les dividendes et les avoirs financiers des successions. Il a détecté l’intrusion à 11 h 17 ce jour-là, bloqué trois adresses IP suspectes et coupé tout accès extérieur à 12 h 07 ; les premières constatations montrent que des adresses personnelles d’actionnaires sont sorties du système. Il a prévenu les autorités financières et la Commission de protection des informations personnelles et informera les actionnaires concernés ; leur nombre n’est pas encore connu. Le 9 décembre, après un examen plus poussé, le dépositaire a indiqué que les noms des clients et, pour certains, leur numéro d’enregistrement de résident chiffré avaient aussi fuité, et a envoyé de nouveaux avis, selon Daily Secu ; il n’a toujours donné ni nombre ni explication sur la manière dont l’attaquant est entré."
+      "summary": "Le dépositaire central sud-coréen, Korea Securities Depository, a annoncé le 8 décembre 2026 le piratage de son site de tenue de registre, où émetteurs et actionnaires consultent les dividendes et les avoirs financiers des successions. Il a détecté l’intrusion à 11 h 17, bloqué trois adresses IP suspectes, coupé tout accès extérieur à 12 h 07 et prévenu les autorités financières et la Commission de protection des informations personnelles. Le 9 décembre, il a indiqué que des noms et, pour certains, des numéros de résident chiffrés avaient fuité avec les adresses (Daily Secu). Le 11 décembre, il a précisé que les données de 63 actionnaires avaient fuité (nom, adresse avec code postal, numéro d’identité chiffré), qu’ils avaient été prévenus individuellement et qu’aucun numéro de compte, historique de dividendes ni autre donnée de transaction n’avait été pris ; il a ajouté que 16 888 fiches d’actionnaires inscrits avant août 1993 ne comportent pas de numéro d’identité exploitable, ce qui l’empêche de vérifier l’existence de ces porteurs. Il prévoyait de rouvrir le site en début de semaine suivante et de contrôler 13 autres sites (MTN). Il n’a pas dit comment l’attaquant est entré."
     }
   },
   "publishedAt": "2026-12-09T19:44:10.405Z",
   "createdAt": "2026-12-09T19:44:10.406Z",
-  "updatedAt": "2026-12-10T05:49:14.000Z"
+  "updatedAt": "2026-12-21T05:38:07.000Z"
 }
