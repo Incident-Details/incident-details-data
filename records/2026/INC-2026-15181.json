@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15181",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-13-oh-my-cream",
+    "hash": "b46faa50744ec779d64f26bd2fa2494239cfed59807e055122d66ce2b4492e47"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-13",
+  "confirmedOn": "2026-12-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Oh My Cream"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50840",
+      "name": "Oh My Cream"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://bonjourlafuite.eu.org/#oh-my-cream-2026-12-13",
+      "createdAt": "2026-12-22T06:05:03.091Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#oh-my-cream-2026-12-13",
+    "https://bonjourlafuite.eu.org/img/oh-my-cream.jpeg"
+  ],
+  "texts": {
+    "en": {
+      "title": "Oh My Cream: customer data taken in the Yotpo breach",
+      "summary": "French skincare retailer Oh My Cream told customers by email, published by the tracker Bonjour la fuite on 13 December 2026, that Yotpo, the provider running its customer reviews and loyalty programme, informed it that day that a third party had accessed one of its internal systems without authorisation and downloaded data, including data from Oh My Cream's online shop. Depending on the customer, the data may include email address, name, phone number, postal address, country and order details; Oh My Cream says passwords and bank details were not affected and that it changed its API keys. It has not said how many customers are concerned."
+    },
+    "fr": {
+      "title": "Oh My Cream : données clients dérobées lors de l’intrusion chez Yotpo",
+      "summary": "Le distributeur français de soins de la peau Oh My Cream a informé ses clients par courriel, publié par le site de suivi Bonjour la fuite le 13 décembre 2026, que Yotpo, le prestataire qui gère ses avis clients et son programme de fidélité, l’avait prévenu le jour même qu’un tiers avait accédé sans autorisation à l’un de ses systèmes internes et y avait téléchargé des données, dont celles de la boutique en ligne d’Oh My Cream. Selon les cas, adresse e-mail, nom, numéro de téléphone, adresse postale, pays et détail des commandes peuvent être concernés ; Oh My Cream précise que les mots de passe et données bancaires ne sont pas touchés et qu’il a changé ses clés d’API. Il n’a pas indiqué combien de clients sont concernés."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:03.084Z",
+  "createdAt": "2026-12-22T06:05:03.085Z",
+  "updatedAt": "2026-12-22T06:05:03.085Z"
+}

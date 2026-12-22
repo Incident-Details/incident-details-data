@@ -3,7 +3,7 @@
   "state": "published",
   "source": {
     "key": "rl:bavacai:ati",
-    "hash": "0cba68ff3ba91bcef25f8692abe0fb41a8b24a8669963740e81cdc97aaf8eda9"
+    "hash": "7fb853f7b2aec964403a1114a616be11cea0fd24c4afbae42b6d92e148f1a96c"
   },
   "disclosedOn": "2026-12-17",
   "claim": {
@@ -24,7 +24,7 @@
     "bavacai"
   ],
   "victim": {
-    "name": "ATI Limited"
+    "name": "Ati"
   },
   "actorNames": [
     "Bavacai"
@@ -32,8 +32,8 @@
   "parties": [
     {
       "role": "victim",
-      "ref": "ORG-50830",
-      "name": "ATI Limited"
+      "ref": "ORG-50488",
+      "name": "Ati"
     },
     {
       "role": "actor",
@@ -43,22 +43,22 @@
     }
   ],
   "crosswalk": {
-    "ransomlook": "bavacai|ATI Limited"
+    "ransomlook": "bavacai|Ati"
   },
   "references": [
     "https://www.ransomlook.io/group/bavacai"
   ],
   "texts": {
     "en": {
-      "title": "ATI Limited ransomware attack (Bavacai, 2026)",
-      "summary": "ATI Limited was named on the Bavacai data-leak (extortion) site on 18 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Ati ransomware attack (Bavacai, 2026)",
+      "summary": "Ati was named on the Bavacai data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre ATI Limited (Bavacai, 2026)",
-      "summary": "ATI Limited a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 18 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Attaque par rançongiciel contre Ati (Bavacai, 2026)",
+      "summary": "Ati a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
     }
   },
   "publishedAt": "2026-12-17T12:00:00.000Z",
   "createdAt": "2026-12-19T05:49:01.776Z",
-  "updatedAt": "2026-12-21T05:51:38.710Z"
+  "updatedAt": "2026-12-22T06:05:46.224Z"
 }

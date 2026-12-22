@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15206",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-hypersupers-tdah-france",
+    "hash": "6d9e274ebd66b1baa52265223a6639447dff06064ba257feca396057d7f26fe6"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "HyperSupers - TDAH France"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50863",
+      "name": "HyperSupers - TDAH France"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/tdah-france-hypersupers-piratage-fuite-donnees-mxt7whp2ipfpbrx41kh",
+    "https://bonjourlafuite.eu.org/#hypersupers-tdah-france-2026-12-21",
+    "https://bonjourlafuite.eu.org/img/tdah-france.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "HyperSupers - TDAH France: donors' tax receipts accessed",
+      "summary": "French ADHD association HyperSupers - TDAH France told members and donors, in an email published by the tracker Bonjour la fuite on 21 December 2026, that a security flaw on its website let attackers reach tax receipts issued from 2012 to 2026 on 17 and 18 December, exposing names, postal addresses, donation dates, amounts and payment methods and receipt numbers, but no bank details, emails or phone numbers. It says the flaw was fixed on 19 December, that it has approached the CNIL and will file a complaint. FrenchBreaches reported on 18 December that a forum user claimed some 55,800 records and later released about 60,000 documents, which it had not fully verified."
+    },
+    "fr": {
+      "title": "HyperSupers - TDAH France : reçus fiscaux de donateurs consultés",
+      "summary": "L'association HyperSupers - TDAH France a informé ses adhérents et donateurs, dans un courriel publié par le site de suivi Bonjour la fuite le 21 décembre 2026, qu'une faille de son site internet avait permis les 17 et 18 décembre d'accéder aux reçus fiscaux émis de 2012 à 2026, exposant noms, adresses postales, dates, montants et modalités des versements et numéros de reçus, mais ni coordonnées bancaires, ni e-mails, ni numéros de téléphone. Elle indique que la faille a été corrigée le 19 décembre, qu'elle a saisi la CNIL et va porter plainte. FrenchBreaches a rapporté le 18 décembre qu'un utilisateur de forum revendiquait environ 55 800 enregistrements puis avait diffusé quelque 60 000 documents, sans pouvoir tout vérifier."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:06.405Z",
+  "createdAt": "2026-12-22T06:05:06.406Z",
+  "updatedAt": "2026-12-22T06:05:06.406Z"
+}

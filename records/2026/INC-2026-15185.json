@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-15185",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-nasa",
+    "hash": "b5f1f51e3593d6db5281f14d5342405c825dd9a8bb7eef2519909a72be258eca"
+  },
+  "disclosedOn": "2026-12-14",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "NASA"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50843",
+      "name": "NASA"
+    }
+  ],
+  "references": [
+    "https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/",
+    "https://www.fox5dc.com/news/nasa-federal-agencies-cyberattack-campaign",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWJQdWRPUjA0NmsxWnJjamFodEd3TnFqcV9aMEhMQVFWbUNORXdxY2RRa3lOMGgtTUVhNWgtcDF4M21md1NTeHRybndNYlM4bTdlV0k3TkFLemhvTFR3QjZiSjBTZVlZUFV3c1hBSS05U05HZGRHRm5nSmVURjdzODVWaXNtUTNuc08yZWdPQjBJUFIwODJlQ0I3X0VMNngtOUNsLWZjbUs?oc=5",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSW9Cenc3WVRNbjFlRVc1aEt3UGVwQ21GQUJyR2Ytb3RrMzlYWTNDdmNZcXRGY0ZZX2RwaWt3WXN4STlFbnUyV3hoeWlzYlZJeVpoUzhnY3JCeUhIeVVxNlNXMmFqZ0Y4N0dMYlNhWTZ6UzlFZFhFN2MxNlhNNVNPTmZ4cUFSeWpoQnE3MGZRY3pqMGJneVBmbE51OUtGQVd2RmFZTHlUYzZlX1FFWFdMR3lxRk5FeWFsdGVydTl6UEo5Xy1kb3ZoTjc1RjQ2VEsxMHFxS2lwNA?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb3JwVjNiYWNLaXRJa3dzNHJ1UzdFQ3NoRjBpUExTeHpIdTU4OVA3c2E0MXAwbmJZQ3paWVZOeC1TQVhPcXg3aTZOVE04MEg3d1J0T2lPU1VXTERTaVMyY1FOWjR1a0IwRWlCbGNnV0tvTS1HTS1KeDE4Mm9QZVZsbUE2eDFIM2FqbC1zTm9xZHB6SjdVbThGVEpVRC1iZFF5SEwtNjg3alk?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE12TzdCSHRBc3hIb2xhXzlRc28tMnBUNTBlellKelJYbEVPVXd1Wkx1aTZUajRWTUR6WTR5YXk1Qlk5ZFJMdDdvZk9haUFCZDZwLTRzckJaS1lmekJQU2JnRGlKd2NZX2FjRG0w?oc=5",
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOblBDbmVJR0FVX3FBYWx0LWhnSmhZR1VEcHNOZUpLSkxyOThpQmx1R1pfY2pqMks5cFFmYWNRTGx4OElYUnB0ekpmZ0UycWpjZEdhNjQ1N0FiSGNINDRYYXd6ZHRiMU5lWUlESWJrVzhKZkREOG55TTQ3ZlRhOF9RVGhPaVhNejRNRHRqQjJ6SkFyNWFNeWxHWG5kaGk2LXM1ZnJlSDlJc1RpYUh6YXR6bzYyQ05ZTzNQV21SVFRIZFdUYW42ZWU1aTUwWTNjXzJtbDJVaWF5RWd3clU?oc=5",
+    "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
+    "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOVnVqZW1wellKZ3ZzUkNGeUw3NTltYXBUd2RWM05uZlZTOGtmRk5MNEFKYlhEX29UbExhWjhWVTFLYVRqWGl1dnZjZnZ4bXMzVFdDbS1hMzBMaHhFRmpnQ29MRFYwcWZlQmNQUE9SdUVtaUpXeWxSbFk5d2xBa2lPb1lpYWVGU2Y2Nk5hZnhES2VUMmMwbzBhTE9YWVQ4elRSSVlnOHN5XzIzSFdHOFBIQ05qemZobHVvZjlPc1M1clQ2bTcyTzY3Q01pR3BxTVU0NUluWmRhdjBSd0lTRngxWWlrSHBBVUc0M3pDUWJQOGtxakZZODBTOW03Tl9DVm9md0I3Xzc4dFpoVDQ?oc=5",
+    "https://vnexpress.net/gan-80-co-quan-chinh-phu-my-bi-hacker-dung-ai-tan-cong-5156136.html",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNjhKeHJpVmQ5RTZjMzd1N3VLSHQzbmtWckpWS1hfbTZ5cVU3M25MTXo0a0NWU2VXeWRJVWZRWVh2aTBKQmp2UjlJM2xFeTA5Y1RxOWNjc2l4MkUxTXVVWHhwZV9DN2RWcGx5dXM1VmlLdlVrME1IN3JqLVBFUE5rOHdOMWp3SEVPSThpQWNJdkVFRHJwVVIxSC1NNmM5VVY1UUdzVFQ5Ym5pdElWNFgwYjd2cw?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "NASA: credentials and mailbox files taken in AI-driven hacking wave",
+      "summary": "Reuters reported on 14 December 2026 that NASA was among some 80 US federal, state and local bodies listed in data that two hackers had inadvertently left exposed online, data that the security firms SOCRadar, Hudson Rock and Infrawatch found and Reuters reviewed. For NASA, the hackers' own records indicated that they had taken login credentials and mailbox files; the campaign, which the records show was largely automated with AI tools, exploited a recently disclosed flaw in Microsoft's IIS web server software. NASA said it did not generally comment on specific reports of potential vulnerabilities and has not confirmed a breach; Reuters said it could not determine how serious the intrusion was."
+    },
+    "fr": {
+      "title": "NASA : identifiants et fichiers de messagerie dérobés lors d'une vague de piratage par IA",
+      "summary": "Reuters a rapporté le 14 décembre 2026 que la NASA figurait parmi quelque 80 organismes publics américains, fédéraux, d'États et locaux, recensés dans des données que deux pirates avaient laissées exposées en ligne par erreur, données découvertes par les sociétés de sécurité SOCRadar, Hudson Rock et Infrawatch et examinées par Reuters. Pour la NASA, les propres relevés des pirates indiquent qu'ils ont récupéré des identifiants de connexion et des fichiers de messagerie ; la campagne, largement automatisée à l'aide d'outils d'IA selon ces relevés, exploitait une faille récemment divulguée du serveur web IIS de Microsoft. La NASA a déclaré ne pas commenter en général les signalements de vulnérabilités potentielles et n'a pas confirmé d'intrusion ; Reuters indique n'avoir pas pu établir la gravité de l'intrusion."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:03.560Z",
+  "createdAt": "2026-12-22T06:05:03.561Z",
+  "updatedAt": "2026-12-22T06:05:03.561Z"
+}

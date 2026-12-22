@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15199",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-alconbury-and-brampton-surgeries",
+    "hash": "75baf732fdb67c02bdbf34af6dd0c57595973dbef8d6e7fecafe9670143768fa"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-15",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration",
+    "causes": [
+      "ICE-503"
+    ]
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Alconbury and Brampton Surgeries"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50858",
+      "name": "Alconbury and Brampton Surgeries"
+    }
+  ],
+  "references": [
+    "https://databreaches.net/2026/12/17/uk-alconbury-and-brampton-surgeries-statement-after-data-breach/",
+    "https://www.cambstimes.co.uk/news/26826099.alconbury-brampton-surgeries-statement-data-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Alconbury and Brampton Surgeries: patient list sent in wrong attachment",
+      "summary": "Alconbury and Brampton Surgeries, a GP practice in Cambridgeshire, said that on 15 December 2026 a message sent to patients through the Accurx platform and the NHS App carried an incorrect attachment by human error, making patient details accessible, the Cambs Times reported on 17 December. The data concerned patients over 16 with online access and surnames from A to K: names, gender, age, date of birth, NHS number and phone number; the practice gave a figure of 3,973 and said Accurx logs show 881 people opened the information before the link was disabled. It referred the incident to the ICO and says NHS App passwords were not affected."
+    },
+    "fr": {
+      "title": "Alconbury and Brampton Surgeries : liste de patients envoyée par erreur",
+      "summary": "Le cabinet médical Alconbury and Brampton Surgeries, dans le Cambridgeshire, a indiqué que le 15 décembre 2026 un message envoyé aux patients via la plateforme Accurx et l'application NHS comportait par erreur humaine une mauvaise pièce jointe, rendant des données de patients accessibles, selon le Cambs Times du 17 décembre. Étaient concernés les patients de plus de 16 ans ayant un accès en ligne et dont le nom commence par A à K : nom, sexe, âge, date de naissance, numéro NHS et téléphone ; le cabinet a cité le chiffre de 3 973 et précisé que, selon les journaux d'Accurx, 881 personnes ont ouvert le document avant la désactivation du lien. Il a signalé l'incident à l'ICO et affirme que les mots de passe de l'application NHS ne sont pas concernés."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:05.465Z",
+  "createdAt": "2026-12-22T06:05:05.466Z",
+  "updatedAt": "2026-12-22T06:05:05.466Z"
+}

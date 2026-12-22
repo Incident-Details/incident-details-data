@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15197",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-resy",
+    "hash": "b47a4252a82ace79ab239238e930ae3b9e6c8cc683291f4daa71f8f03015d054"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Resy"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50856",
+      "name": "Resy"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/resy-reservation-outage-suspicious-activity/?utm_source=rss",
+    "https://www.nbcnewyork.com/news/national-international/resy-major-outage-computer-systems-suspicious-activity/6585654/",
+    "https://blog.resy.com/newsroom/resy-service-update/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Resy reservation service offline after suspicious activity",
+      "summary": "Restaurant booking platform Resy, owned by American Express, said on 16 December 2026 that it had detected suspicious activity on its systems early that day and taken steps to protect customers, leaving its app, website and ResyOS restaurant software unavailable, NBC News reported; its Tock service stayed online. Restaurants lost access to existing reservations and online bookings were blocked during the outage. In a notice dated 17 December Resy said its services had been restored; it has not said what the activity was or whether diner or restaurant data was accessed."
+    },
+    "fr": {
+      "title": "Le service de réservation Resy coupé après une activité suspecte",
+      "summary": "La plateforme de réservation de restaurants Resy, propriété d'American Express, a indiqué le 16 décembre 2026 avoir détecté tôt ce jour-là une activité suspecte sur ses systèmes et pris des mesures pour protéger ses clients, rendant indisponibles son application, son site et son logiciel ResyOS destiné aux restaurants, selon NBC News ; son service Tock est resté en ligne. Pendant la panne, les restaurants n'avaient plus accès aux réservations existantes et les réservations en ligne étaient bloquées. Dans un avis daté du 17 décembre, Resy a annoncé le rétablissement de ses services ; il n'a précisé ni la nature de l'activité ni si des données de clients ou de restaurants ont été consultées."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:05.136Z",
+  "createdAt": "2026-12-22T06:05:05.137Z",
+  "updatedAt": "2026-12-22T06:05:05.137Z"
+}

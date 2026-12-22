@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15230",
+  "state": "published",
+  "source": {
+    "key": "rl:whitearmor:clickbushospitalalberteinstein",
+    "hash": "0bfd4b9b635a7bebc6222b2fbecede30f6ae5d493618b691c6638d0fbd12bf1b"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "whitearmor"
+  ],
+  "victim": {
+    "name": "Clickbus & Hospital Albert Einstein"
+  },
+  "actorNames": [
+    "WhiteArmor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50887",
+      "name": "Clickbus & Hospital Albert Einstein"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00280",
+      "name": "WhiteArmor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "whitearmor|Clickbus & Hospital Albert Einstein"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/whitearmor"
+  ],
+  "texts": {
+    "en": {
+      "title": "Clickbus & Hospital Albert Einstein ransomware attack (WhiteArmor, 2026)",
+      "summary": "Clickbus & Hospital Albert Einstein was named on the WhiteArmor data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Clickbus & Hospital Albert Einstein (WhiteArmor, 2026)",
+      "summary": "Clickbus & Hospital Albert Einstein a été désigné sur le site de fuite (extorsion) du groupe WhiteArmor le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:09.592Z",
+  "updatedAt": "2026-12-22T06:06:09.592Z"
+}

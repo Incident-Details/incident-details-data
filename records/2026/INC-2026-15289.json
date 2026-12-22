@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15289",
+  "state": "published",
+  "source": {
+    "key": "rl:space-bears:athenacarehomesuk",
+    "hash": "65b5340b9cddee6feb678ba69cb33c019c50f8be3a8a78736686684a714164a3"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "spacebears"
+  ],
+  "victim": {
+    "name": "Athena Care Homes (UK) Limited"
+  },
+  "actorNames": [
+    "SpaceBears"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50944",
+      "name": "Athena Care Homes (UK) Limited"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00197",
+      "name": "SpaceBears",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "space bears|Athena Care Homes (UK) Limited"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/space%20bears"
+  ],
+  "texts": {
+    "en": {
+      "title": "Athena Care Homes (UK) Limited ransomware attack (SpaceBears, 2026)",
+      "summary": "Athena Care Homes (UK) Limited was named on the SpaceBears data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Athena Care Homes (UK) Limited (SpaceBears, 2026)",
+      "summary": "Athena Care Homes (UK) Limited a été désigné sur le site de fuite (extorsion) du groupe SpaceBears le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:14.678Z",
+  "updatedAt": "2026-12-22T06:06:14.678Z"
+}

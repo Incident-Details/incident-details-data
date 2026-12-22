@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-15205",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-grand-albigeois",
+    "hash": "e8d7e66b86e3558abc5ab1378d4f2fb381a49c30445781ce705cb2d38dce84e5"
+  },
+  "eventKey": "chain:id-2026-12-16-gesbac",
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Grand Albigeois"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50862",
+      "name": "Grand Albigeois"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50809",
+      "name": "GESBAC"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15151",
+      "source": "https://www.grand-albigeois.fr/actualite/information-concernant-la-securite-de-vos-donnees-personnelles/",
+      "createdAt": "2026-12-22T06:05:06.312Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/grand-albigeois-cyberattaque-gesbac-fuite-donnees-mxtsv0txh52u20mzvag",
+    "https://www.grand-albigeois.fr/actualite/information-concernant-la-securite-de-vos-donnees-personnelles/",
+    "https://frenchbreaches.com/alertes/gesbac-cyberattaque-fuite-donnees-49-collectivites-mxs5uf7bxnsbaxvtps"
+  ],
+  "texts": {
+    "en": {
+      "title": "Grand Albigeois: residents' data exposed at waste-software host GESBAC",
+      "summary": "The Grand Albigeois, the urban community around Albi, said on 18 December 2026 that GESBAC, which hosts its waste-collection management software, told it on 14 December of unauthorised access to two of its servers; it notified the CNIL on 16 December. Names, company names and SIRET/SIREN numbers, postal addresses and email addresses may have been exposed; the software holds no bank details. The authority says GESBAC found no extraction of user data and no abnormal outbound traffic, that the intruders mainly sought to install cryptocurrency miners and steal technical passwords, and that it has required GESBAC to carry out a full audit."
+    },
+    "fr": {
+      "title": "Grand Albigeois : données d'usagers exposées chez l'hébergeur GESBAC",
+      "summary": "La communauté d'agglomération du Grand Albigeois a indiqué le 18 décembre 2026 que GESBAC, qui héberge son logiciel de gestion de la collecte des déchets, l'avait informée le 14 décembre d'un accès non autorisé à deux de ses serveurs ; elle a notifié la CNIL le 16 décembre. Noms et prénoms, raisons sociales et numéros SIRET/SIREN, adresses postales et électroniques ont pu être exposés ; le logiciel ne contient aucune coordonnée bancaire. L'agglomération précise que GESBAC n'a constaté aucune extraction de données d'usagers ni de transfert sortant anormal, que les attaquants visaient surtout l'installation de logiciels de minage de cryptomonnaie et le vol de mots de passe techniques, et qu'elle a exigé de GESBAC un audit complet."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:06.303Z",
+  "createdAt": "2026-12-22T06:05:06.304Z",
+  "updatedAt": "2026-12-22T06:05:06.304Z"
+}

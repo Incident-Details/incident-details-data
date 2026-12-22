@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15215",
+  "state": "published",
+  "source": {
+    "key": "rl:eclipse:procurementprocessing",
+    "hash": "17d7b1723c8548f806b2a6766729c39161d4f1dd26e26e6d0fcf03775a530253"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "eclipse"
+  ],
+  "victim": {
+    "name": "Procurement Processing LLC"
+  },
+  "actorNames": [
+    "Eclipse"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50873",
+      "name": "Procurement Processing LLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01444",
+      "name": "Eclipse",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "eclipse|Procurement Processing LLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/eclipse"
+  ],
+  "texts": {
+    "en": {
+      "title": "Procurement Processing LLC ransomware attack (Eclipse, 2026)",
+      "summary": "Procurement Processing LLC was named on the Eclipse data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Procurement Processing LLC (Eclipse, 2026)",
+      "summary": "Procurement Processing LLC a été désigné sur le site de fuite (extorsion) du groupe Eclipse le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:08.339Z",
+  "updatedAt": "2026-12-22T06:06:08.339Z"
+}

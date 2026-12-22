@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15271",
+  "state": "published",
+  "source": {
+    "key": "rl:space-bears:huberrecht",
+    "hash": "3605c12cfe5bdef528f78eccdff0d156e2890f15bdef257f61bc2c8e9c3e4b21"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "spacebears"
+  ],
+  "victim": {
+    "name": "Huber-Recht"
+  },
+  "actorNames": [
+    "SpaceBears"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50928",
+      "name": "Huber-Recht"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00197",
+      "name": "SpaceBears",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "space bears|Huber-Recht"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/space%20bears"
+  ],
+  "texts": {
+    "en": {
+      "title": "Huber-Recht ransomware attack (SpaceBears, 2026)",
+      "summary": "Huber-Recht was named on the SpaceBears data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Huber-Recht (SpaceBears, 2026)",
+      "summary": "Huber-Recht a été désigné sur le site de fuite (extorsion) du groupe SpaceBears le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:13.136Z",
+  "updatedAt": "2026-12-22T06:06:13.136Z"
+}

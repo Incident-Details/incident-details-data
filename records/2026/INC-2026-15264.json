@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15264",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:thebartonpartnership",
+    "hash": "ee1cccbd7ac5ecaf6cf7b2a8510dab23ba92fdf87402c3b0e66fadf2b4945efd"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "thebartonpartnership.com"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50921",
+      "name": "thebartonpartnership.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|thebartonpartnership.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "thebartonpartnership.com ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "thebartonpartnership.com was named on the 2027 Dataleaks data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre thebartonpartnership.com (2027 Dataleaks, 2026)",
+      "summary": "thebartonpartnership.com a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:12.536Z",
+  "updatedAt": "2026-12-22T06:06:12.536Z"
+}

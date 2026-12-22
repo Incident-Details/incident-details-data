@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15237",
+  "state": "published",
+  "source": {
+    "key": "rl:money-message:punjabmilkfoods",
+    "hash": "af4231861e49203ddea56496e591850417f606348309d9d934e455ab4d7c96f6"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "moneymessage"
+  ],
+  "victim": {
+    "name": "Punjab Milk Foods"
+  },
+  "actorNames": [
+    "Moneymessage"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50894",
+      "name": "Punjab Milk Foods"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00207",
+      "name": "Moneymessage",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "money message|Punjab Milk Foods"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/money%20message"
+  ],
+  "texts": {
+    "en": {
+      "title": "Punjab Milk Foods ransomware attack (Moneymessage, 2026)",
+      "summary": "Punjab Milk Foods was named on the Moneymessage data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Punjab Milk Foods (Moneymessage, 2026)",
+      "summary": "Punjab Milk Foods a été désigné sur le site de fuite (extorsion) du groupe Moneymessage le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:10.181Z",
+  "updatedAt": "2026-12-22T06:06:10.181Z"
+}

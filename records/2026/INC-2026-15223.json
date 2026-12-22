@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15223",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:hotelcentral",
+    "hash": "2604c4d49de7f653ebd7edc1a39fd07d818c82698b414974171578b011099d42"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Hotel Central GmbH"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50880",
+      "name": "Hotel Central GmbH"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Hotel Central GmbH"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hotel Central GmbH ransomware attack (Rhysida, 2026)",
+      "summary": "Hotel Central GmbH was named on the Rhysida data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Hotel Central GmbH (Rhysida, 2026)",
+      "summary": "Hotel Central GmbH a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:09.010Z",
+  "updatedAt": "2026-12-22T06:06:09.010Z"
+}

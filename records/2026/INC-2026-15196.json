@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15196",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-nocodb",
+    "hash": "48e7fea0ebaa6889ea967f79a17c63fdf7eba95a7039d3ce800c0cac5e983e70"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "NocoDB"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50855",
+      "name": "NocoDB"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#nocodb-2026-12-16",
+    "https://bonjourlafuite.eu.org/img/nocodb.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "NocoDB: attacker reaches parts of NocoDB Cloud infrastructure",
+      "summary": "NocoDB, which publishes an open-source database platform, told users of its hosted service NocoDB Cloud by email, published by the tracker Bonjour la fuite, that on 16 December 2026 an attacker used an AI-driven attack chaining several weaknesses to gain unauthorised access to parts of the service's infrastructure. NocoDB says records in active customer workspaces were not accessed or modified and usable API tokens and account passwords were not taken, but two customers had an integration password exposed and a small number had configuration or account data exposed; it contacted them, replaced every credential that could have been exposed and closed the weaknesses used."
+    },
+    "fr": {
+      "title": "NocoDB : un attaquant pénètre une partie de l'infrastructure NocoDB Cloud",
+      "summary": "NocoDB, éditeur d'une plateforme de bases de données open source, a informé par courriel les utilisateurs de son service hébergé NocoDB Cloud, message publié par le site de suivi Bonjour la fuite, que le 16 décembre 2026 un attaquant avait mené une attaque pilotée par IA enchaînant plusieurs faiblesses pour accéder sans autorisation à une partie de l'infrastructure du service. NocoDB affirme que les enregistrements des espaces de travail clients actifs n'ont été ni consultés ni modifiés et qu'aucun jeton d'API ni mot de passe de compte utilisable n'a été dérobé, mais que deux clients ont vu un mot de passe d'intégration exposé et qu'un petit nombre d'autres ont eu des données de configuration ou de compte exposées ; il les a contactés, a remplacé tous les identifiants potentiellement exposés et corrigé les faiblesses exploitées."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:05.021Z",
+  "createdAt": "2026-12-22T06:05:05.022Z",
+  "updatedAt": "2026-12-22T06:05:05.022Z"
+}

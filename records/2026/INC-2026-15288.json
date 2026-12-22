@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15288",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:lplt",
+    "hash": "c305d31c646748a7576b0708e5047b5e6facff39ce2466f9fbb2fef3aaffe4dc"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "L & Co PLT"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50943",
+      "name": "L & Co PLT"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|L & Co PLT"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "L & Co PLT ransomware attack (Inc Ransom, 2026)",
+      "summary": "L & Co PLT was named on the Inc Ransom data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre L & Co PLT (Inc Ransom, 2026)",
+      "summary": "L & Co PLT a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:14.590Z",
+  "updatedAt": "2026-12-22T06:06:14.590Z"
+}

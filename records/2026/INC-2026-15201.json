@@ -1,0 +1,47 @@
+{
+  "id": "INC-2026-15201",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-gemeente-stichtse-vecht",
+    "hash": "ca1e3edfc06603222cf7625526d703faa6bea868e7658032d57b48b7463d0903"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "victim": {
+    "name": "Gemeente Stichtse Vecht"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50859",
+      "name": "Gemeente Stichtse Vecht"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/966296/Gemeente+Stichtse+Vecht+haalt+Microsoft-servers+wegens+cyberaanval+offline?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Gemeente Stichtse Vecht takes two Microsoft servers offline after attack",
+      "summary": "The Dutch municipality of Stichtse Vecht told its council, in an information letter reported by Security.NL on 17 December 2026, that Microsoft vulnerabilities exploited worldwide the week before had also affected its servers: one server was quarantined after its ICT administrator saw suspicious network traffic in the logs, and a second followed on the Saturday after further suspicious traffic. The municipality says both servers received several unauthorised login attempts, none of which succeeded according to the administrator. It made a preliminary report to the Dutch Data Protection Authority and notified the National Cyber Security Centre; it has not said which vulnerabilities were involved or whether any data was accessed."
+    },
+    "fr": {
+      "title": "Gemeente Stichtse Vecht coupe deux serveurs Microsoft après une attaque",
+      "summary": "La commune néerlandaise de Stichtse Vecht a indiqué à son conseil, dans une lettre d'information rapportée par Security.NL le 17 décembre 2026, que des vulnérabilités Microsoft exploitées dans le monde entier la semaine précédente avaient aussi touché ses serveurs : un premier serveur a été mis en quarantaine après que son administrateur informatique a repéré un trafic réseau suspect dans les journaux, et un second a suivi le samedi après un nouveau trafic suspect. Selon la commune, les deux serveurs ont fait l'objet de plusieurs tentatives de connexion non autorisées, dont aucune n'a abouti d'après l'administrateur. Elle a adressé une notification préliminaire à l'autorité néerlandaise de protection des données et informé le Centre national de cybersécurité ; elle n'a précisé ni les vulnérabilités en cause ni si des données ont été consultées."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:05.699Z",
+  "createdAt": "2026-12-22T06:05:05.700Z",
+  "updatedAt": "2026-12-22T06:05:05.700Z"
+}

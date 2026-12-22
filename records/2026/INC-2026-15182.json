@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15182",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-alltricks",
+    "hash": "90a3c141d0e458ace322ba10437b21167a978cc5d60c6702e8fcf2e4f8aab112"
+  },
+  "eventKey": "chain:rl-n0n-bazaarvoice",
+  "disclosedOn": "2026-12-14",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Alltricks"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-02657",
+      "name": "Alltricks"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48292",
+      "name": "Bazaarvoice"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13152",
+      "source": "https://bonjourlafuite.eu.org/#alltricks-2026-12-14",
+      "createdAt": "2026-12-22T06:05:03.251Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#alltricks-2026-12-14",
+    "https://bonjourlafuite.eu.org/img/alltricks.jpeg"
+  ],
+  "texts": {
+    "en": {
+      "title": "Alltricks: customers' order data exposed via Bazaarvoice",
+      "summary": "French cycling and outdoor sports retailer Alltricks told customers by email, published by the tracker Bonjour la fuite on 14 December 2026, that a security incident at Bazaarvoice, the provider collecting and managing its product reviews, led to unauthorised access to some of their personal data. Alltricks says only the data it passed to Bazaarvoice to collect reviews are concerned: email address, Alltricks customer reference, city, and products bought with order amount and date; bank details, postal address, phone number, password and customer accounts are not affected. It says it notified the competent authorities; it has not said how many customers are concerned."
+    },
+    "fr": {
+      "title": "Alltricks : données de commandes de clients exposées via Bazaarvoice",
+      "summary": "Le distributeur français d’articles de vélo et de sports outdoor Alltricks a informé ses clients par courriel, publié par le site de suivi Bonjour la fuite le 14 décembre 2026, qu’un incident de sécurité chez Bazaarvoice, le prestataire qui collecte et gère ses avis produits, avait entraîné un accès non autorisé à certaines de leurs données personnelles. Selon Alltricks, seules les données transmises à Bazaarvoice pour la collecte des avis sont concernées : adresse e-mail, référence client Alltricks, ville, ainsi que produits achetés, montant et date de commande ; les données bancaires, l’adresse postale, le téléphone, le mot de passe et les comptes clients ne sont pas touchés. Alltricks dit avoir notifié les autorités compétentes ; elle n’a pas indiqué combien de clients sont concernés."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:03.245Z",
+  "createdAt": "2026-12-22T06:05:03.245Z",
+  "updatedAt": "2026-12-22T06:05:03.245Z"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-15254",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:oceaniahealthcare",
+    "hash": "dd118763869e25553b4afc1b1e8b8cbcdda9d5ee460509086b49c3090d04422f"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "NZ"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "oceaniahealthcare.co.nz"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50911",
+      "name": "oceaniahealthcare.co.nz"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|oceaniahealthcare.co.nz"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "oceaniahealthcare.co.nz ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "oceaniahealthcare.co.nz was named on the 2027 Dataleaks data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre oceaniahealthcare.co.nz (2027 Dataleaks, 2026)",
+      "summary": "oceaniahealthcare.co.nz a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:11.603Z",
+  "updatedAt": "2026-12-22T06:06:39.221Z"
+}

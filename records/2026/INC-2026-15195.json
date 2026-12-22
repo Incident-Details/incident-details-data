@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15195",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-luminaire-fr",
+    "hash": "9bf75cd56d1759657cebb03e2700d2ddc361776a461e1fdaa5be9dd55a4dc5f2"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Luminaire.fr"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50854",
+      "name": "Luminaire.fr"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://bonjourlafuite.eu.org/#luminaire-fr-2026-12-16",
+      "createdAt": "2026-12-22T06:05:04.898Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#luminaire-fr-2026-12-16",
+    "https://bonjourlafuite.eu.org/img/luminaire.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Luminaire.fr: customer data stolen in the Yotpo breach",
+      "summary": "French online lighting shop Luminaire.fr told customers by email, published by the tracker Bonjour la fuite on 16 December 2026, that unauthorised people had accessed and stolen customer data stored in the systems of Yotpo, the provider managing product reviews on its shop, and that the recipient's data were among them. According to the shop, the data include name, email address, phone number, billing and delivery addresses and order and product information; payment data and customer account passwords are not concerned. It has not said how many customers are affected."
+    },
+    "fr": {
+      "title": "Luminaire.fr : données clients dérobées lors de l’intrusion chez Yotpo",
+      "summary": "La boutique française en ligne de luminaires Luminaire.fr a informé ses clients par courriel, publié par le site de suivi Bonjour la fuite le 16 décembre 2026, que des personnes non autorisées avaient accédé à des données clients stockées dans les systèmes de Yotpo, le prestataire qui gère les avis produits de sa boutique, et les avaient dérobées, y compris celles du destinataire. Selon la boutique, sont notamment concernés nom et prénom, adresse e-mail, numéro de téléphone, adresses de facturation et de livraison ainsi que les informations de commandes et de produits ; les données de paiement et les mots de passe des comptes clients ne sont pas touchés. Elle n’a pas indiqué combien de clients sont concernés."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:04.894Z",
+  "createdAt": "2026-12-22T06:05:04.894Z",
+  "updatedAt": "2026-12-22T06:05:04.894Z"
+}

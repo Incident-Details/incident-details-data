@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15198",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-teknosa",
+    "hash": "86248d8714d04d4754425d9411e51c75ab2a8eebfdfdaf3e861d17e57f850029"
+  },
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "TR"
+  ],
+  "figures": {
+    "peopleAffected": 28
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Teknosa"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50857",
+      "name": "Teknosa"
+    }
+  ],
+  "references": [
+    "https://www.kvkk.gov.tr/Icerik/9290/kamuoyu-duyurusu-veri-ihlali-bildirimi-teknosa-ic-ve-dis-ticaret-anonim-sirketi",
+    "https://www.webtekno.com/kvkk-teknosa-erikli-su-veri-ihlali-bildirimleri-h230818.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Teknosa: customers' order and delivery details taken via website flaw",
+      "summary": "Turkish electronics retailer Teknosa told the data protection authority KVKK, which published its breach notice on 16 December 2026, that a vulnerability in its website let unauthorised people reach delivery and order information entered at the basket and checkout stages; the flaw was found and closed on 7 December and the start date is not yet known. The data concerned are names, the phone numbers of buyers and recipients, delivery addresses, order numbers and order amounts. Teknosa says it has verified that 28 customers' records in a sample shared by the attacker are genuine; the attacker claims more than 40,000 records and says it is selling them, a figure the company has not confirmed."
+    },
+    "fr": {
+      "title": "Teknosa : données de commande et de livraison dérobées via une faille du site",
+      "summary": "Le distributeur turc d'électronique Teknosa a indiqué à l'autorité de protection des données KVKK, qui a publié sa notification le 16 décembre 2026, qu'une vulnérabilité de son site web avait permis à des personnes non autorisées d'accéder aux informations de livraison et de commande saisies lors des étapes du panier et du paiement ; la faille a été détectée et corrigée le 7 décembre, et la date de début n'est pas encore établie. Sont concernés les noms, les numéros de téléphone des acheteurs et des destinataires, les adresses de livraison, les numéros et montants de commande. Teknosa dit avoir vérifié que les données de 28 clients figurant dans un échantillon diffusé par l'attaquant sont authentiques ; celui-ci affirme détenir plus de 40 000 enregistrements et les vendre, un chiffre que l'entreprise n'a pas confirmé."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:05.351Z",
+  "createdAt": "2026-12-22T06:05:05.352Z",
+  "updatedAt": "2026-12-22T06:05:05.352Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15200",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-charles-schwab",
+    "hash": "08309a42c0b680dce3779829a1402b910c06f41ba0cfe28ca43e92bf9f2400f9"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-16",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Charles Schwab"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-04646",
+      "name": "Charles Schwab"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/thinkorswim",
+      "name": "thinkorswim"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/charles-schwab-thinkorswim-outage/?utm_source=rss",
+    "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Charles Schwab takes thinkorswim desktop offline over suspicious activity",
+      "summary": "Charles Schwab said on 17 December 2026 that routine security monitoring had flagged activity that warranted further review and that it had taken the desktop version of its thinkorswim trading platform offline as a precaution, CNBC reported; the outage began on 16 December and lasted two days. Clients could still trade through thinkorswim web and mobile, Schwab.com and the Schwab app, and Schwab said client assets were safe while it restored access in stages with added security measures. Schwab has not said what the activity was or whether any data was accessed."
+    },
+    "fr": {
+      "title": "Charles Schwab coupe thinkorswim sur ordinateur après une activité suspecte",
+      "summary": "Charles Schwab a indiqué le 17 décembre 2026 que sa surveillance de sécurité courante avait détecté une activité justifiant un examen approfondi et qu'il avait mis hors ligne par précaution la version de bureau de sa plateforme de courtage thinkorswim, selon CNBC ; la coupure a commencé le 16 décembre et a duré deux jours. Les clients pouvaient toujours passer des ordres via thinkorswim web et mobile, Schwab.com et l'application Schwab, et Schwab a affirmé que les avoirs de ses clients étaient en sécurité pendant le rétablissement progressif de l'accès, assorti de mesures de sécurité supplémentaires. Schwab n'a précisé ni la nature de l'activité ni si des données ont été consultées."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:05.581Z",
+  "createdAt": "2026-12-22T06:05:05.582Z",
+  "updatedAt": "2026-12-22T06:05:05.582Z"
+}

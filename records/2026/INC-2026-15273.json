@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15273",
+  "state": "published",
+  "source": {
+    "key": "rl:aoqin-leaks:ahcc",
+    "hash": "fa5549801cf0c77db7afb115bfa6f045fba3e0104b1a912b558491bfb0aefa83"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "aoqinleaks"
+  ],
+  "victim": {
+    "name": "AHCC"
+  },
+  "actorNames": [
+    "Aoqin Leaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50930",
+      "name": "AHCC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01468",
+      "name": "Aoqin Leaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "aoqin leaks|AHCC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/aoqin%20leaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "AHCC ransomware attack (Aoqin Leaks, 2026)",
+      "summary": "AHCC was named on the Aoqin Leaks data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre AHCC (Aoqin Leaks, 2026)",
+      "summary": "AHCC a été désigné sur le site de fuite (extorsion) du groupe Aoqin Leaks le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:13.307Z",
+  "updatedAt": "2026-12-22T06:06:13.307Z"
+}

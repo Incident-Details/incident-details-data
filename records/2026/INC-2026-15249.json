@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15249",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:aspect",
+    "hash": "9af844d563882bea4c13f6f6a467c30d6e17a74af233c0ad973e77b477865b7f"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "aspect"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50906",
+      "name": "aspect"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|aspect-studios.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "aspect ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "aspect was named on the 2027 Dataleaks data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre aspect (2027 Dataleaks, 2026)",
+      "summary": "aspect a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:11.176Z",
+  "updatedAt": "2026-12-22T06:06:11.176Z"
+}

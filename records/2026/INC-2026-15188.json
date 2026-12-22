@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15188",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-darjeeling",
+    "hash": "081956f6be7927826b52af86519dcd567f3aa0e8e23e9402929d74e20e7bda3f"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Darjeeling"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50846",
+      "name": "Darjeeling"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://bonjourlafuite.eu.org/#darjeeling-2026-12-15",
+      "createdAt": "2026-12-22T06:05:03.950Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#darjeeling-2026-12-15",
+    "https://bonjourlafuite.eu.org/img/darjeeling.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Darjeeling: customers' data exposed in the Yotpo breach",
+      "summary": "French lingerie brand Darjeeling told customers by email, published by the tracker Bonjour la fuite on 15 December 2026, that Yotpo, one of its providers collecting and managing customer product reviews, had said an unauthorised third party may have accessed some data in its systems. According to Darjeeling, this includes the customer's first name, email address, the first letter of the surname and details of purchases; no passwords or bank data are concerned. Darjeeling says Yotpo confirmed it has strengthened its security; no number of customers has been given."
+    },
+    "fr": {
+      "title": "Darjeeling : données de clientes exposées lors de l’intrusion chez Yotpo",
+      "summary": "La marque française de lingerie Darjeeling a informé ses clientes par courriel, publié par le site de suivi Bonjour la fuite le 15 décembre 2026, que Yotpo, l’un de ses prestataires qui recueille et gère les avis sur ses produits, lui avait indiqué qu’un tiers non autorisé avait pu accéder à certaines données de ses systèmes. Selon Darjeeling, cela comprend le prénom, l’adresse e-mail, la première lettre du nom de famille et le détail des achats ; aucun mot de passe ni aucune donnée bancaire ne sont concernés. Darjeeling indique que Yotpo a confirmé avoir renforcé sa sécurité ; aucun nombre de clientes n’a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:03.943Z",
+  "createdAt": "2026-12-22T06:05:03.943Z",
+  "updatedAt": "2026-12-22T06:05:03.943Z"
+}

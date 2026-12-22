@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15274",
+  "state": "published",
+  "source": {
+    "key": "rl:aoqin-leaks:springrungolfclub",
+    "hash": "12b462402ab34b08fc1cf770e8b830feabd29058e1d9fa531769a7cebeafb4cc"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "aoqinleaks"
+  ],
+  "victim": {
+    "name": "Spring Run Golf Club"
+  },
+  "actorNames": [
+    "Aoqin Leaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50931",
+      "name": "Spring Run Golf Club"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01468",
+      "name": "Aoqin Leaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "aoqin leaks|Spring Run Golf Club"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/aoqin%20leaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Spring Run Golf Club ransomware attack (Aoqin Leaks, 2026)",
+      "summary": "Spring Run Golf Club was named on the Aoqin Leaks data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Spring Run Golf Club (Aoqin Leaks, 2026)",
+      "summary": "Spring Run Golf Club a été désigné sur le site de fuite (extorsion) du groupe Aoqin Leaks le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:13.391Z",
+  "updatedAt": "2026-12-22T06:06:13.391Z"
+}

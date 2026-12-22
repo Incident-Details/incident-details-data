@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-15191",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-erikli",
+    "hash": "de4e0b42e0d9501573cc6494487fbbd0ecc6885c6eeeac66342a10912a4777d1"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-11-19",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "TR"
+  ],
+  "figures": {
+    "peopleAffected": 1972
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Erikli"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50849",
+      "name": "Erikli"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50850",
+      "name": "Nestlé Operational Services Worldwide"
+    }
+  ],
+  "references": [
+    "https://www.kvkk.gov.tr/Icerik/9293/kamuoyu-duyurusu-veri-ihlali-bildirimi-erikli-su-ve-mesrubat-sanayi-ve-ticaret-a-s",
+    "https://www.webtekno.com/kvkk-teknosa-erikli-su-veri-ihlali-bildirimleri-h230818.html",
+    "https://www.kvkk.gov.tr/Icerik/9295/kamuoyu-duyurusu-veri-ihlali-bildirimi-nestle-turkiye-gida-sanayi-a-s"
+  ],
+  "texts": {
+    "en": {
+      "title": "Erikli: employees' personnel files exposed in Nestlé services attack",
+      "summary": "Turkish bottled-water producer Erikli Su ve Meşrubat told the data protection authority KVKK, which published its notice on 16 December 2026, that a cyberattack on the information systems of Nestlé Operational Services Worldwide, a Nestlé Group company, gave unauthorised people access to its employees' data between 19 and 28 November 2026. The data include identity and contact details, personnel files, work experience and health information, as well as religion as recorded on old national identity cards kept in the files. Erikli estimates that 1,972 employees are concerned and is still checking for duplicate records."
+    },
+    "fr": {
+      "title": "Erikli : dossiers du personnel exposés lors d'une attaque contre Nestlé",
+      "summary": "Le producteur turc d'eau en bouteille Erikli Su ve Meşrubat a indiqué à l'autorité de protection des données KVKK, qui a publié sa notification le 16 décembre 2026, qu'une cyberattaque contre les systèmes d'information de Nestlé Operational Services Worldwide, société du groupe Nestlé, avait permis à des personnes non autorisées d'accéder aux données de ses salariés entre le 19 et le 28 novembre 2026. Sont concernées les données d'identité et de contact, les dossiers du personnel, l'expérience professionnelle et des informations de santé, ainsi que la religion telle qu'elle figurait sur d'anciennes cartes d'identité conservées dans les dossiers. Erikli estime à 1 972 le nombre de salariés concernés et vérifie encore l'existence de doublons."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:04.287Z",
+  "createdAt": "2026-12-22T06:05:04.287Z",
+  "updatedAt": "2026-12-22T06:05:04.287Z"
+}

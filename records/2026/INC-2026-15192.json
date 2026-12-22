@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-15192",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-gemeente-almelo",
+    "hash": "340d98b7ba3fc524d1a2ff3aa4651804de3544fed8e16bffc27d9a3613d79d89"
+  },
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Gemeente Almelo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50851",
+      "name": "Gemeente Almelo"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50852",
+      "name": "Kennispunt Twente"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/966172/Gemeente+Almelo+waarschuwt+voor+datalek+met+gegevens+inwoners?channel=rss",
+    "https://almelo.nl/datalek"
+  ],
+  "texts": {
+    "en": {
+      "title": "Gemeente Almelo: residents' household data exposed at research partner",
+      "summary": "The Dutch municipality of Almelo warned on 16 December 2026 that a file of its residents' data, which it had supplied to Kennispunt Twente for housing market research, had been openly viewable and downloadable for two months on an online charts-and-tables platform used by civil servants, after a human error and insufficient checks. According to the municipality, the file covers changes in residence and household composition from 2014 to 2025, with postcodes and house numbers, age, sex, dates of birth and death, marital status, property values, tenure and the population-register A-number, but no names, bank data or citizen service numbers. Almelo reported the leak to the Dutch Data Protection Authority, says it has seen no misuse and has not given a number of people concerned."
+    },
+    "fr": {
+      "title": "Gemeente Almelo : données de ménages exposées chez un partenaire d'études",
+      "summary": "La commune néerlandaise d'Almelo a averti le 16 décembre 2026 qu'un fichier de données sur ses habitants, fourni à Kennispunt Twente pour une étude du marché du logement, avait pu être librement consulté et téléchargé pendant deux mois sur une plateforme en ligne de graphiques et de tableaux utilisée par des fonctionnaires, à la suite d'une erreur humaine et de contrôles insuffisants. Selon la commune, le fichier retrace les changements de domicile et de composition des ménages de 2014 à 2025, avec codes postaux et numéros de logement, âge, sexe, dates de naissance et de décès, état civil, valeur des biens, mode d'occupation et numéro A du registre de la population, mais sans noms, données bancaires ni numéros BSN. Almelo a signalé la fuite à l'autorité néerlandaise de protection des données, dit n'avoir constaté aucun abus et n'a pas indiqué le nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:04.527Z",
+  "createdAt": "2026-12-22T06:05:04.528Z",
+  "updatedAt": "2026-12-22T06:05:04.528Z"
+}

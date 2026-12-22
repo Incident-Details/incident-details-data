@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15229",
+  "state": "published",
+  "source": {
+    "key": "rl:wallstreet:nanjennaturalgas",
+    "hash": "afac611093d437801c522ae3803ca8bf65a600b5c5a664cb62550a7009057a0d"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wallstreet"
+  ],
+  "victim": {
+    "name": "Nan Jen Natural Gas Co., Ltd"
+  },
+  "actorNames": [
+    "WallStreet"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50886",
+      "name": "Nan Jen Natural Gas Co., Ltd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00269",
+      "name": "WallStreet",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wallstreet|Nan Jen Natural Gas Co., Ltd"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wallstreet"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nan Jen Natural Gas Co., Ltd ransomware attack (WallStreet, 2026)",
+      "summary": "Nan Jen Natural Gas Co., Ltd was named on the WallStreet data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Nan Jen Natural Gas Co., Ltd (WallStreet, 2026)",
+      "summary": "Nan Jen Natural Gas Co., Ltd a été désigné sur le site de fuite (extorsion) du groupe WallStreet le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:09.509Z",
+  "updatedAt": "2026-12-22T06:06:09.509Z"
+}

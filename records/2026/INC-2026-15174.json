@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15174",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-creansmaerd",
+    "hash": "ed561f761109373f34e0e9d7bd8721dd8287a4dc5f5c8cbf406c16932a5b509b"
+  },
+  "disclosedOn": "2026-12-04",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Creansmaerd"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50834",
+      "name": "Creansmaerd"
+    }
+  ],
+  "references": [
+    "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf",
+    "https://scan.netsecurity.ne.jp/article/2026/12/17/57078.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Creansmaerd: gift-fulfilment system breached, client data leaked",
+      "summary": "M3 said in a notice dated 4 December 2026 that Creansmaerd, the Japanese contractor that sources and ships the goods offered in its m3.com Point Club rewards scheme, reported on 2 December that a third party had gained unauthorised access to a system it runs, leading to a leak of personal data it held for M3. According to M3, the contractor has cut the system off from outside networks, reports no further leak through it and is investigating with outside security specialists. Creansmaerd has not published its own statement, and neither company has said how the intruder got in or whether other clients are affected."
+    },
+    "fr": {
+      "title": "Creansmaerd : système d'expédition de cadeaux piraté, données de clients divulguées",
+      "summary": "M3 a indiqué dans un avis daté du 4 décembre 2026 que Creansmaerd, le prestataire japonais qui achète et expédie les articles proposés par son programme de points m3.com Point Club, lui avait signalé le 2 décembre qu'un tiers avait accédé sans autorisation à un système qu'il exploite, entraînant la fuite de données personnelles détenues pour le compte de M3. Selon M3, le prestataire a coupé ce système des réseaux extérieurs, ne constate pas de nouvelle fuite par ce biais et enquête avec des spécialistes externes. Creansmaerd n'a pas publié de communiqué, et aucune des deux entreprises n'a dit comment l'intrus est entré ni si d'autres clients sont touchés."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:02.058Z",
+  "createdAt": "2026-12-22T06:05:02.059Z",
+  "updatedAt": "2026-12-22T06:05:02.059Z"
+}

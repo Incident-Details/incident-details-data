@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15233",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:greateraugustautilitydistrict",
+    "hash": "7e81f1f7754b8d62d8322e1a5aaf8ce88e02feb74f86ee1351d1a7214f6ce009"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Greater Augusta Utility District"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50890",
+      "name": "Greater Augusta Utility District"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Greater Augusta Utility District"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Greater Augusta Utility District ransomware attack (Qilin, 2026)",
+      "summary": "Greater Augusta Utility District was named on the Qilin data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Greater Augusta Utility District (Qilin, 2026)",
+      "summary": "Greater Augusta Utility District a été désigné sur le site de fuite (extorsion) du groupe Qilin le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:09.848Z",
+  "updatedAt": "2026-12-22T06:06:09.848Z"
+}

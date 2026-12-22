@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15235",
+  "state": "published",
+  "source": {
+    "key": "rl:insomnia:stillmanlawoffice",
+    "hash": "20457866790c3ca1697cb79bac2299e3fd7c26408c187ba68bf868a81a218d06"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "insomnia"
+  ],
+  "victim": {
+    "name": "Stillman Law Office"
+  },
+  "actorNames": [
+    "Insomnia"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50892",
+      "name": "Stillman Law Office"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01396",
+      "name": "Insomnia",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "insomnia|Stillman Law Office"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/insomnia"
+  ],
+  "texts": {
+    "en": {
+      "title": "Stillman Law Office ransomware attack (Insomnia, 2026)",
+      "summary": "Stillman Law Office was named on the Insomnia data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Stillman Law Office (Insomnia, 2026)",
+      "summary": "Stillman Law Office a été désigné sur le site de fuite (extorsion) du groupe Insomnia le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:10.017Z",
+  "updatedAt": "2026-12-22T06:06:10.017Z"
+}

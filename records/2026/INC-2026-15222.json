@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15222",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:firstcommunitycreditunion",
+    "hash": "7299fe1b47561f583be9713b696b6af6443a85399ef9357684e07fc304b44027"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "First Community Credit Union"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-37580",
+      "name": "First Community Credit Union"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|First Community Credit Union"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "First Community Credit Union ransomware attack (Rhysida, 2026)",
+      "summary": "First Community Credit Union was named on the Rhysida data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre First Community Credit Union (Rhysida, 2026)",
+      "summary": "First Community Credit Union a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:08.927Z",
+  "updatedAt": "2026-12-22T06:06:08.927Z"
+}

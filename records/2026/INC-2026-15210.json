@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15210",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-direccion-general-de-trafico",
+    "hash": "664b62bc68d3b7d89e42b524cf8a6909febfc6e194ba33226ab2f68fa00a51da"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Dirección General de Tráfico"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50867",
+      "name": "Dirección General de Tráfico"
+    }
+  ],
+  "references": [
+    "https://www.eldiario.es/tecnologia/dgt-sufre-ciberataque-provoca-limitaciones-temporales-servicios_1_13751711.html",
+    "https://www.escudodigital.com/ciberseguridad/la-dgt-sufre-ciberataque-puede-afectar-servicios-durante-proximos-dias.html",
+    "https://www.secnews.gr/761070/ispania-dgt-kybernoepithesi-midgt/",
+    "https://www.insider.gr/eidiseis/437723/ispania-kybernoepithesi-se-ypiresies-tis-arhis-kykloforias-kai-odikis-asfaleias"
+  ],
+  "texts": {
+    "en": {
+      "title": "Spain's DGT traffic agency hit by cyberattack, services limited",
+      "summary": "Spain's Directorate-General for Traffic (DGT), part of the Interior Ministry, announced on 21 December 2026 a cybersecurity incident and said some of its services could face temporary limitations over the following days because of exceptional measures taken to protect its systems and citizens' information. DGT sources cited by Europa Press said the miDGT app and procedures on its electronic office were affected, and elDiario.es reported that the DGT website was not working. The agency said it was working with the National Cryptologic Centre (CCN) and the central government's cybersecurity operations centre, had informed the competent authorities and would restore services progressively; it has not said whether any data was accessed or who was behind the attack."
+    },
+    "fr": {
+      "title": "Espagne : la DGT visée par une cyberattaque, des services limités",
+      "summary": "La Direction générale de la circulation espagnole (DGT), qui dépend du ministère de l'Intérieur, a annoncé le 21 décembre 2026 un incident de cybersécurité et prévenu que certains de ses services pourraient connaître des limitations temporaires dans les jours suivants, en raison de mesures exceptionnelles prises pour protéger ses systèmes et les informations des citoyens. Selon des sources de la DGT citées par Europa Press, l'application miDGT et les démarches sur son guichet électronique sont touchées, et elDiario.es indique que le site de la DGT ne fonctionnait plus. L'organisme dit travailler avec le Centre cryptologique national (CCN) et le centre d'opérations de cybersécurité de l'administration de l'État, avoir informé les autorités compétentes et rétablir les services progressivement ; il n'a pas indiqué si des données avaient été consultées ni qui était derrière l'attaque."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:06.772Z",
+  "createdAt": "2026-12-22T06:05:06.773Z",
+  "updatedAt": "2026-12-22T06:05:06.773Z"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "INC-2026-15193",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-ingka-group",
+    "hash": "128ff911671a3d05ab659920d2e50fff1b7387ad401fdb99d795cf91b8074548"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "NO",
+    "FI",
+    "NL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Ingka Group"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50853",
+      "name": "Ingka Group"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/",
+      "createdAt": "2026-12-22T06:05:04.678Z"
+    }
+  ],
+  "references": [
+    "https://www.ingka.com/newsroom/corporate-statements/third-party-data-security-incident-yotpo/",
+    "https://cyberinsider.com/ikea-yotpo-data-breach/",
+    "https://www.cyberattaque.org/ikea-une-cyberattaque-mondiale-menace-les-donnees-de-ses-clients/",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQU05cGUtS1VFUVZuTTVvcXpJNm5JOTlBcWV2U3FjclB0Qm9uRGpmdm40ejBlQlJ3TFlCWWlQbW5YMDZnVEFqblZ0cTVDblFlb21SSEFaR0ptd0Q3TVFvN1hLR29NWFVBdE9fS1JKbmc4TFBpaXdaZFVRMjVSLVJwQ2ZtcFRYTy1BOXNVMi1qOTR5ZVJVcjJpYjJn?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE5HeGp2U3ZrTDE5U3F1UFV4NDFCV1BxRmQ0YnpUY3RuWWx5eDVsbzVBZDBZXzRKazVFTUZCWnZndWQzY2h3cURScUx6SDU3RHkxbUdnNnZrc054dFlDWkoyU3NaSHpqTi1PZ0hqbTB4MzhIUQ?oc=5",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/ryzyko-wycieku-danych-klientow-ikea",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZTY1RFhsb1dFUHRMMEFYMldmS0FmQWpJZ243c0M2TjQ3dHdLUTFneEtFOHE5NzZZVldfUTVWVTZ6dC1kbEZqcHZ0RmVuQVRFVlJ1ZEpPRnRNdWRmU3NUQ1lZMHE4WXpGWVZPekpnYXRsbmk3Q2pVM1V4TDBSV3dtY1NnYTlxaFprb0s1SFc5WG5ZbVpUZENVMTRJdTRPclRxUHhoeDZjVUxnbGViVVVF?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjZPenF4bDJaTFlEbjNVOGNGeGpTYm1iZTBRX1k1NThFVUg2cmE1bmVGcW9ISngwSk1aaGlxQTdQT2VIVlFaNUFtcGo1Z3owQnFRcDhQdms2b0F1V0RYV1owNHZPbzgtOXlVeWhLYUZ1cklUUXIwbzdEZU5yQnNxVkkwc3RfampYLXF0SzZMdlc?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSDc5NWVxUUcweGVfdXBsbWxIdl9CY0dIbVl4bkc0MEczUFZ6U0dKTFhMaFdTVVB6VnpSZkl1SmNJb3ltaE5wSV9GMkRNY0JwUk5SZGlIaFlGM081Q2tsbEFuOXJmVHNmWmc0R09OUS1nN01xUHRsb01FMlJXWTluX2R3Um1xUjBXMTZxdXF1YTFUdHpkNjZ4Uk1JOF9aZ2IxeWfSAacBQVVfeXFMUG5qTkdjLTFuSTJvUmhLZjdFME5LOHNpSjdPRlozdFE3WUd2X0tUaUtReGQzYTVBZ1hiSjFVXzZITURBODhsQzFVWGtwSmFmbkxzbHFRVFRxMEF1eVEwWXl2c2otNHZ1a3hwZTFqOHl3bXJnME1GTlMxVHZ4aTNOVzZCQkdyXzZ3SFd2dnpPMmlieURsR0dXcVZyTEoyRXV1NkUxcVhjcjA?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa3lPUFgwMndKT2NNT3VpaUplUVVaaURKejdZTk8wbWZIRnpaU1ZWbVJMekx1VlZKRU52ZGRzN2ptWFNYY2hKREY4Sjd0d0ZaRHZYRXFzU3luLTc1Zm9ULXZ0QmdUTlFXMm9zcXhfQWFMX2dZUGhBdjkyYndtV3llbUh0VmY2NW9wMmdyTDlQMEFPLWx0aWQ3Z1RETE91QnhsczBRU05zeE01UXAwa2JiMHBLRXHSAagBQVVfeXFMTndRWEljX3dBOG1jRkw0dmI4cUVnelJiNE9PN3ZiLVhmS1d0QmlvVkNVYi05azM1RmhNa0pVMm53OU5NQlA2Q3prc2FNTHRHYlZxbGNTYXFEUm5yYlJDUno3NGNUSG5FMVYtRzZBVE5mSndCYjB4QlNRZmdfcTZJVEpIeU9qcHliUjVHUmtPazRuT2huOXhyQ2hrUXRVQXpFN2xrc0RudS12?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFU0R1lwRWpheGc3NWZGamV0NEM2LWwyNXpreWN0aUo2S3gxaDdtU252M2JjamdIcWFJdkZUYk5ybDVDOGhlUkhJZ3RCRVpmM0pRUGhfd3ZNaW92ZzFRakptUVR3S0Y4ajdzT1hKQ2FtcDVmQlRmLW5TX3hRSDd0S2RtakpjMkZJbTQxVmtEckVRY1ZKbFZFdHRVZGtqdVBFd0YxMjNWNFdheFFJRjJwT1JNZ2U?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGRfZXVxTjNJUEw2anJHQmtOeXozWXVKWFNmM0pHMkxTZ2pTdW00eldfNDVWNVFfSEtiRzl0cHprVWE4SmNUdVBSaFdIQUgwbkFiTm93TThGT3pGNGoxTXhCZnFpWUp5bTNRTDB3dVdEX1QtRlp2OURpd0xmSmZDN2xRVVdGTjNTbWpMQ2NydlVPWlowOWVvbVY3QWtGbzlVM2o5WHA2dmNhQU9PV21oU29VVVJ3S0U?oc=5",
+    "https://www.computerworld.dk/art/298243/ikea-ramt-af-cyberangreb-kundedata-kan-vaere-laekket?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS",
+    "https://www.digi.no/sikkerhet/ikea-utsatt-for-global-datalekkasje-norske-kunder-rammet/7196619",
+    "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3151320/ikea-per-kibernetine-ataka-pries-partneri-nutekejo-klientu-duomenys",
+    "https://zive.aktuality.sk/clanok/0VzVLsJ/k-udajom-zakaznikov-svedskeho-retazca-ikea-ziskali-pristup-hackeri/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ingka Group: IKEA review data taken in the Yotpo breach",
+      "summary": "Ingka Group, the largest IKEA retailer, said on 16 December 2026 that it was investigating a data security incident at the external provider behind ratings and product reviews on IKEA.com, and confirmed on 17 December that a breach had occurred in that provider's systems; Yotpo had alerted it on 10 December. IKEA Norway told the NTB news agency that the incident is global, that the data at risk are the first name or nickname and email address of IKEA Family members who posted a review up to 31 August 2024, and that it reported the case to the Norwegian data protection authority; IKEA Finland warned customers on 19 December and IKEA in the Netherlands also warned customers, according to CyberInsider. Ingka has not said how many customers are affected."
+    },
+    "fr": {
+      "title": "Ingka Group : données d'avis IKEA dérobées lors de l'intrusion chez Yotpo",
+      "summary": "Ingka Group, principal distributeur IKEA, a annoncé le 16 décembre 2026 enquêter sur un incident de sécurité chez le prestataire externe qui gère les notes et avis produits sur IKEA.com, puis a confirmé le 17 décembre qu'une violation de données avait eu lieu dans les systèmes de ce prestataire ; Yotpo l'avait alerté le 10 décembre. IKEA Norvège a indiqué à l'agence NTB que l'incident est mondial, que les données menacées sont le prénom ou pseudonyme et l'adresse e-mail des membres IKEA Family ayant publié un avis jusqu'au 31 août 2024, et qu'il a saisi l'autorité norvégienne de protection des données ; IKEA Finlande a prévenu ses clients le 19 décembre et IKEA a aussi averti ses clients néerlandais, selon CyberInsider. Ingka n'a pas précisé combien de clients sont concernés."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:04.672Z",
+  "createdAt": "2026-12-22T06:05:04.672Z",
+  "updatedAt": "2026-12-22T06:05:04.672Z"
+}

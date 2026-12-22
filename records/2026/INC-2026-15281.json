@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15281",
+  "state": "published",
+  "source": {
+    "key": "rl:interlock:stillmanlawoffice",
+    "hash": "59ea88c3ce63a8bf3496671e5d6ad22d79971ef495ef048bb5bff6d7409a1285"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "interlock"
+  ],
+  "victim": {
+    "name": "Stillman Law Office"
+  },
+  "actorNames": [
+    "Interlock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50892",
+      "name": "Stillman Law Office"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01335",
+      "name": "Interlock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "interlock|Stillman Law Office"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/interlock"
+  ],
+  "texts": {
+    "en": {
+      "title": "Stillman Law Office ransomware attack (Interlock, 2026)",
+      "summary": "Stillman Law Office was named on the Interlock data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Stillman Law Office (Interlock, 2026)",
+      "summary": "Stillman Law Office a été désigné sur le site de fuite (extorsion) du groupe Interlock le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:13.979Z",
+  "updatedAt": "2026-12-22T06:06:13.979Z"
+}

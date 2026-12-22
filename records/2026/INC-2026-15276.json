@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15276",
+  "state": "published",
+  "source": {
+    "key": "rl:space-bears:interlab",
+    "hash": "d1b54b95ef21e1b407a5902d6f6a38e7dbbe49d516da49b47972b905dc3d533c"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "spacebears"
+  ],
+  "victim": {
+    "name": "INTERLAB S.A"
+  },
+  "actorNames": [
+    "SpaceBears"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50933",
+      "name": "INTERLAB S.A"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00197",
+      "name": "SpaceBears",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "space bears|INTERLAB S.A."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/space%20bears"
+  ],
+  "texts": {
+    "en": {
+      "title": "INTERLAB S.A ransomware attack (SpaceBears, 2026)",
+      "summary": "INTERLAB S.A was named on the SpaceBears data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre INTERLAB S.A (SpaceBears, 2026)",
+      "summary": "INTERLAB S.A a été désigné sur le site de fuite (extorsion) du groupe SpaceBears le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:13.562Z",
+  "updatedAt": "2026-12-22T06:06:13.562Z"
+}

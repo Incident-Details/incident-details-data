@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15171",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-05-supreme-court-of-arkansas",
+    "hash": "41eb65eee4e58b12bc1d5ca964041adc6a1a9d2daf11bb9f8ba5cb774ec39e73"
+  },
+  "disclosedOn": "2026-11-05",
+  "confirmedOn": "2026-11-05",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "destruction",
+    "vector": "insider",
+    "actorType": "insider",
+    "causes": [
+      "ICE-601"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "integrity": "destroyed"
+  },
+  "victim": {
+    "name": "Supreme Court of Arkansas"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50831",
+      "name": "Supreme Court of Arkansas"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/arkansas-supreme-court-bar-exam-records-deletion/?utm_source=rss",
+    "https://arcourts.gov/sites/default/files/2026-11/Joint%20Press%20Release%20%2811-05-2026%29.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Supreme Court of Arkansas: bar exam files deleted and scores altered",
+      "summary": "The Supreme Court of Arkansas said on 5 November 2026 that an internal review of its Office of Professional Programs, which runs the state bar examination, found that about 11,400 files, mostly examinee applications, profiles and score sheets it must keep for 25 years, had been deleted or made unavailable in early January 2026, and that scores had been altered across at least eight exam sittings between July 2020 and July 2025. The court referred the matter to the Arkansas State Police and the FBI, and a former official of that office has been criminally charged; the court says it is working to recover the missing data. DysruptionHub reports that a December court order found that some critical files remain unavailable and that suspensions of some attorneys take effect on 15 January 2027."
+    },
+    "fr": {
+      "title": "Cour suprême de l'Arkansas : dossiers du barreau effacés, notes modifiées",
+      "summary": "La Cour suprême de l'Arkansas a annoncé le 5 novembre 2026 qu'un examen interne de son Office of Professional Programs, qui organise l'examen du barreau de l'État, avait établi qu'environ 11 400 fichiers, surtout des dossiers de candidature, profils et feuilles de notes qu'elle doit conserver 25 ans, avaient été supprimés ou rendus inaccessibles début janvier 2026, et que des notes avaient été modifiées lors d'au moins huit sessions entre juillet 2020 et juillet 2025. La Cour a saisi la police de l'État et le FBI, et une ancienne responsable de ce service a été inculpée ; la Cour dit travailler à récupérer les données manquantes. Selon DysruptionHub, une décision de décembre constate que certains fichiers essentiels restent indisponibles et que la suspension de certains avocats prend effet le 15 janvier 2027."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:01.716Z",
+  "createdAt": "2026-12-22T06:05:01.718Z",
+  "updatedAt": "2026-12-22T06:05:01.718Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15189",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-primotexto",
+    "hash": "0ca1ed23309acea0fa00d19c5742c6c949001aa149ff3b55c831b709c1034632"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-12-14",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Primotexto"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50847",
+      "name": "Primotexto"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#primotexto-2026-12-15",
+    "https://bonjourlafuite.eu.org/img/primotexto.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Primotexto: SMS platform suspended after intrusion, API keys exposed",
+      "summary": "Primotexto, a French SMS messaging platform, told its customers in an email published by the tracker Bonjour la fuite that on 15 December 2026 it detected an unauthorised third party that had entered the platform on the evening of 14 December, and that it cut access to the service at 09:16 and suspended it while investigating, so scheduled campaigns would not be sent. Customers' login emails, hashed passwords and API keys may have been exposed; Primotexto says its logs show no access to accounts or use of the keys, that no bank data or contacts' personal data are concerned, and that it invalidated all API keys, passwords, sessions and system secrets."
+    },
+    "fr": {
+      "title": "Primotexto : plateforme SMS suspendue après une intrusion, clés API exposées",
+      "summary": "Primotexto, plateforme française d'envoi de SMS, a informé ses clients, dans un courriel publié par le site de suivi Bonjour la fuite, avoir détecté le 15 décembre 2026 qu'un tiers non autorisé s'était introduit dans la plateforme le soir du 14 décembre, puis avoir coupé l'accès au service à 9 h 16 et l'avoir suspendu le temps des investigations, les campagnes programmées n'étant pas envoyées. Les adresses e-mail de connexion, mots de passe hachés et clés API des clients ont pu être exposés ; Primotexto affirme que ses journaux ne montrent ni accès aux comptes ni usage des clés, qu'aucune donnée bancaire ni donnée personnelle des contacts n'est concernée, et qu'il a invalidé l'ensemble des clés API, mots de passe, sessions et secrets de ses systèmes."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:04.059Z",
+  "createdAt": "2026-12-22T06:05:04.059Z",
+  "updatedAt": "2026-12-22T06:05:04.059Z"
+}

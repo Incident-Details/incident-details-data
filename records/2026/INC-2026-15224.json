@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15224",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:runningcreekcasino",
+    "hash": "c449ec3d1e961f09184a4fe362f4c13aa622d60ba6024187dbaefcadc07a0655"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Running Creek Casino"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50881",
+      "name": "Running Creek Casino"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Running Creek Casino"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Running Creek Casino ransomware attack (Rhysida, 2026)",
+      "summary": "Running Creek Casino was named on the Rhysida data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Running Creek Casino (Rhysida, 2026)",
+      "summary": "Running Creek Casino a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:09.095Z",
+  "updatedAt": "2026-12-22T06:06:09.095Z"
+}

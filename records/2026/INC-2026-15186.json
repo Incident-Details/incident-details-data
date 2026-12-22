@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15186",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-cds-superstores",
+    "hash": "33cda1a0bb1ac2abac22e22b5575638329572a8a4f59d22140b519272ded79f1"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "CDS Superstores"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50844",
+      "name": "CDS Superstores"
+    }
+  ],
+  "references": [
+    "https://www.computerweekly.com/news/366655588/More-UK-retailers-swamped-by-wave-of-breaches",
+    "https://www.retailgazette.co.uk/blog/2026/12/the-range-wilko-and-homebase-customers-hit-by-cyber-attack/",
+    "https://itpro.com/cyber-resilience/cyber-attacks/the-uk-is-under-sustained-cyber-pressure-homebase-wilko-and-the-range-hit-by-cyber-attack-as-assault-on-uk-retailers-continues"
+  ],
+  "texts": {
+    "en": {
+      "title": "CDS Superstores: The Range, Wilko and Homebase shopper data accessed",
+      "summary": "CDS Superstores, the UK owner of The Range, Wilko, Homebase and Bathstore, told customers in mid-December 2026 that an unauthorised third party had temporarily accessed its systems and compromised information on online accounts and orders, Retail Gazette and ITPro reported. For The Range, names, contact and delivery details, cardholder names, card types, expiry dates and partly masked card numbers may have been reached, and encrypted passwords were stored, so customers were told to change them; for Wilko and Homebase, names, contact details, order numbers and delivery addresses. CDS says full card numbers, security codes and bank details were not affected, that it shut the affected systems and notified the ICO; it has not said how many customers are concerned or how the access occurred."
+    },
+    "fr": {
+      "title": "CDS Superstores : données de clients de The Range, Wilko et Homebase consultées",
+      "summary": "CDS Superstores, propriétaire britannique de The Range, Wilko, Homebase et Bathstore, a informé ses clients à la mi-décembre 2026 qu'un tiers non autorisé avait eu un accès temporaire à ses systèmes et compromis des informations sur les comptes et commandes en ligne, selon Retail Gazette et ITPro. Chez The Range, les noms, coordonnées et adresses de livraison, le nom du titulaire, le type, la date d'expiration et le numéro partiellement masqué de la carte ont pu être atteints, et des mots de passe chiffrés étaient stockés, d'où la consigne de les changer ; chez Wilko et Homebase, noms, coordonnées, numéros de commande et adresses de livraison. CDS affirme que les numéros complets de carte, les codes de sécurité et les coordonnées bancaires ne sont pas concernés, qu'il a coupé les systèmes touchés et prévenu l'ICO ; il n'a précisé ni le nombre de clients concernés ni l'origine de l'accès."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:03.661Z",
+  "createdAt": "2026-12-22T06:05:03.662Z",
+  "updatedAt": "2026-12-22T06:05:03.662Z"
+}

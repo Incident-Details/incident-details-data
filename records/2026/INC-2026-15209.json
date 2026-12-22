@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-15209",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-20-servico-regional-de-protecao-civil-e-bombeiros-dos-acores",
+    "hash": "212e8e375a1211eb3b465861608debac919b400dcfdc978110f714c13288cdc1"
+  },
+  "disclosedOn": "2026-12-20",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "PT"
+  ],
+  "harm": {
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Serviço Regional de Proteção Civil e Bombeiros dos Açores"
+  },
+  "actorNames": [
+    "Gothic Panda Enterprises"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50866",
+      "name": "Serviço Regional de Proteção Civil e Bombeiros dos Açores"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01614",
+      "name": "Gothic Panda Enterprises",
+      "basis": "self-claimed",
+      "source": "https://jornalacores9.pt/2026/12/20/protecao-civil-dos-acores-diz-que-nao-ha-evidencia-de-dados-pessoais-comprometidos-em-ciberataque/"
+    }
+  ],
+  "references": [
+    "https://jornalacores9.pt/2026/12/20/protecao-civil-dos-acores-diz-que-nao-ha-evidencia-de-dados-pessoais-comprometidos-em-ciberataque/",
+    "https://www.publico.pt/2026/12/20/enter/noticia/site-servico-proteccao-civil-acores-alvo-ataque-informatico-2198949",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX0FNNzdJTHB0UTVnbVFldDlyaklXMHAxSVYwYUwwM2FKUVVickRhWTNCamxwOTBNTktVRktGWVpEalpuVDFwanlpcGZjTzJla1BReUM2QXpCamlJNG8xN3lzb25RaUhtejY0R2hSdkoyMHJwQXNkT2dpQ0tlQXF2Zy0wclRDLUlpTUl2cHpfWDNMeXozVG9EZXQtZnJadXZuLVR3am53UnI3eHJHUXlQazdaNi1VR1ZmOGhIeGUybl80MHdRZEJta3dUNXFITFpPYVljWjM2bG1EckRMbXJjY3RwbG40ZDlT?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMC05bzIxcElzcUlKNkMwVlRnZlZlUUJraEN3Y2l0N1RxT0NWS0duOGlTN0FPX3h0ZXZfUnR3eXpoc1A0Z0VyU2lBWXQ1T0d5emxoX1lEdlBJeUtoLU1fSlZlYk81M2ZRSVB4NlM1NW1TWEgwb0JZeVhlSV82QmlVOUxuZVRsb1NNZ3pBd18xWVNGOFFfX1ZhTGIwN1hsYkYyX2YzN1h4ME5iWEMyNjdOMDM2eXF6cDllazhfMjl1OHRERlMteUFWSE9QQWEzQQ?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Azores Civil Protection Service website defaced in cyberattack",
+      "summary": "The Azores Regional Civil Protection and Fire Service (SRPCBA) confirmed that its public website was hit by a cyberattack early on 20 December 2026: around 08:00 local time the homepage read \"HACKED by GOTHIC PANDA ENTERPRISES\" and \"AZORES DOMINATION\", and visitors could not use the portal until it was restored at about 08:45, Lusa reported. The service said it had so far found no evidence that sensitive personal data was compromised, that the portal is hosted outside the regional government's network, and that its ability to warn and assist the public was not affected; at least one resident received emails overnight headed \"Arquipélago sob ataque do Gothic Panda\". The name is the same one that claimed the 7 December attack on Portugal's justice-sector portals."
+    },
+    "fr": {
+      "title": "Açores : le site de la protection civile défiguré par une cyberattaque",
+      "summary": "Le Service régional de protection civile et des pompiers des Açores (SRPCBA) a confirmé que son site public avait été visé par une cyberattaque tôt le 20 décembre 2026 : vers 8 h, heure locale, la page d'accueil affichait « HACKED by GOTHIC PANDA ENTERPRISES » et « AZORES DOMINATION », et le portail est resté inutilisable jusqu'à son rétablissement vers 8 h 45, selon l'agence Lusa. Le service affirme n'avoir trouvé à ce stade aucun indice de compromission de données personnelles sensibles, précise que le portail est hébergé hors du réseau du gouvernement régional et que sa capacité d'alerte et de secours n'a pas été touchée ; au moins un habitant a reçu dans la nuit des courriels intitulés « Arquipélago sob ataque do Gothic Panda ». Ce nom est celui qui avait revendiqué l'attaque du 7 décembre contre les portails de la justice portugaise."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:06.680Z",
+  "createdAt": "2026-12-22T06:05:06.680Z",
+  "updatedAt": "2026-12-22T06:05:06.680Z"
+}

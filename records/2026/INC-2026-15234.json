@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15234",
+  "state": "published",
+  "source": {
+    "key": "rl:ransomhouse:momentumtextileswallcovering",
+    "hash": "430ac46f3ff1855f55b243d32131a69986ccbb34c618df852b6063046c59e7e3"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ransomhouse"
+  ],
+  "victim": {
+    "name": "Momentum Textiles & Wallcovering"
+  },
+  "actorNames": [
+    "RansomHouse"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50891",
+      "name": "Momentum Textiles & Wallcovering"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00143",
+      "name": "RansomHouse",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ransomhouse|Momentum Textiles & Wallcovering"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ransomhouse"
+  ],
+  "texts": {
+    "en": {
+      "title": "Momentum Textiles & Wallcovering ransomware attack (RansomHouse, 2026)",
+      "summary": "Momentum Textiles & Wallcovering was named on the RansomHouse data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Momentum Textiles & Wallcovering (RansomHouse, 2026)",
+      "summary": "Momentum Textiles & Wallcovering a été désigné sur le site de fuite (extorsion) du groupe RansomHouse le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:09.933Z",
+  "updatedAt": "2026-12-22T06:06:09.933Z"
+}

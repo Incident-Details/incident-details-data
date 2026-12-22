@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15173",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-02-cbt-solutions",
+    "hash": "62a94afd43b6f16d7bf021fed9caee2bc7a304cd53f26c873d412ec566525c5e"
+  },
+  "disclosedOn": "2026-12-02",
+  "occurredOn": "2026-11-28",
+  "confirmedOn": "2026-12-02",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "CBT Solutions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50833",
+      "name": "CBT Solutions"
+    }
+  ],
+  "references": [
+    "https://cbt-s.com/examinee/news/detail/9474.html",
+    "https://scan.netsecurity.ne.jp/article/2026/12/17/57075.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "CBT Solutions: exam-system logins altered, test-takers' pages viewed",
+      "summary": "Japanese test operator CBT Solutions said on 2 December 2026 that a third party sent unauthorised requests to its exam application and testing system on 28 November and changed the login IDs and passwords of candidates of nine certification exams it runs for other bodies. For the News Jiji Proficiency Test (about 530,000 accounts) the altered credentials were then used to view candidates' My Page information; for the other eight exams (about 680,000 accounts) only the credentials were changed. The company says no card data or exam questions were viewed, restored the service around noon on 2 December and reported to the Personal Information Protection Commission and the police; it has not said how the requests got through."
+    },
+    "fr": {
+      "title": "CBT Solutions : identifiants modifiés, pages de candidats consultées",
+      "summary": "L'organisateur d'examens japonais CBT Solutions a annoncé le 2 décembre 2026 qu'un tiers avait envoyé le 28 novembre des requêtes non autorisées à son système d'inscription et de passage d'examens et modifié les identifiants et mots de passe des candidats de neuf certifications qu'il gère pour d'autres organismes. Pour le test de connaissance de l'actualité N-ken (environ 530 000 comptes), les identifiants modifiés ont ensuite servi à consulter l'espace personnel des candidats ; pour les huit autres examens (environ 680 000 comptes), seuls les identifiants ont été changés. L'entreprise affirme qu'aucune donnée de carte ni aucun sujet d'examen n'a été consulté, a rétabli le service vers midi le 2 décembre et a prévenu la Commission de protection des informations personnelles et la police ; elle n'a pas expliqué comment les requêtes ont abouti."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:01.969Z",
+  "createdAt": "2026-12-22T06:05:01.970Z",
+  "updatedAt": "2026-12-22T06:05:01.970Z"
+}

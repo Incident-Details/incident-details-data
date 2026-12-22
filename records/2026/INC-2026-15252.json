@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15252",
+  "state": "published",
+  "source": {
+    "key": "rl:osiris2026:lonsmithroofing",
+    "hash": "c19e726d1e2f7a5d88d66362f257cad32cf7d5dc18b0b8afa03d5a50e02621c0"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "construction"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "osiris2026"
+  ],
+  "victim": {
+    "name": "Lon Smith Roofing"
+  },
+  "actorNames": [
+    "Osiris"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50909",
+      "name": "Lon Smith Roofing"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01389",
+      "name": "Osiris",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "osiris2026|Lon Smith Roofing"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/osiris2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lon Smith Roofing ransomware attack (Osiris, 2026)",
+      "summary": "Lon Smith Roofing was named on the Osiris data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Lon Smith Roofing (Osiris, 2026)",
+      "summary": "Lon Smith Roofing a été désigné sur le site de fuite (extorsion) du groupe Osiris le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:11.426Z",
+  "updatedAt": "2026-12-22T06:06:11.426Z"
+}

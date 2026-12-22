@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-15179",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-intellistack",
+    "hash": "681f4ebc3370c5a0ff00512c312ff1c114b49ff7c8353b9e6ff012c16cd89cfb"
+  },
+  "disclosedOn": "2026-12-08",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Intellistack"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50838",
+      "name": "Intellistack"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/formstack-documents",
+      "name": "Formstack Documents"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/formstack-forms",
+      "name": "Formstack Forms"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/intellistack-streamline",
+      "name": "Intellistack Streamline"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/intellistack-salesforce-cyber-incident/?utm_source=rss",
+    "https://www.intellistackstatus.com/incidents/5wjbygz822d9"
+  ],
+  "texts": {
+    "en": {
+      "title": "Intellistack: Salesforce suspends its apps after a security incident",
+      "summary": "Software maker Intellistack said on its status page on 8 December 2026 that, following a recent security incident, Salesforce had suspended its connected apps, cutting the Salesforce integrations of Formstack Forms, Formstack for Salesforce, Formstack Documents and Intellistack Streamline. Intellistack says it submitted a security attestation prepared with independent forensic specialists and restored the integrations between 10 and 16 December, some requiring customers to update the package and reset OAuth tokens. It has not said what the incident was or whether customer data was accessed; DysruptionHub reports that Salesforce cited suspicious activity linked to Intellistack."
+    },
+    "fr": {
+      "title": "Intellistack : Salesforce suspend ses applications après un incident",
+      "summary": "L'éditeur de logiciels Intellistack a indiqué sur sa page d'état le 8 décembre 2026 qu'à la suite d'un récent incident de sécurité, Salesforce avait suspendu ses applications connectées, coupant les intégrations Salesforce de Formstack Forms, Formstack for Salesforce, Formstack Documents et Intellistack Streamline. Intellistack dit avoir remis une attestation de sécurité préparée avec des spécialistes indépendants en investigation et rétabli les intégrations entre le 10 et le 16 décembre, certaines exigeant que les clients mettent à jour le paquet et réinitialisent leurs jetons OAuth. Il n'a précisé ni la nature de l'incident ni si des données clients ont été consultées ; selon DysruptionHub, Salesforce a fait état d'une activité suspecte liée à Intellistack."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:02.730Z",
+  "createdAt": "2026-12-22T06:05:02.731Z",
+  "updatedAt": "2026-12-22T06:05:02.731Z"
+}

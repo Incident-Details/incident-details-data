@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15211",
+  "state": "published",
+  "source": {
+    "key": "rl:alduin:autocontrolesavoyard",
+    "hash": "37ce284b73d55667c19837403b4211a180512029c65c4e93785f2f378d1fd26f"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "alduin"
+  ],
+  "victim": {
+    "name": "Auto Contrôle Savoyard"
+  },
+  "actorNames": [
+    "Alduin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50869",
+      "name": "Auto Contrôle Savoyard"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01585",
+      "name": "Alduin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "alduin|Auto Contrôle Savoyard - 670K"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/alduin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Auto Contrôle Savoyard ransomware attack (Alduin, 2026)",
+      "summary": "Auto Contrôle Savoyard was named on the Alduin data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Auto Contrôle Savoyard (Alduin, 2026)",
+      "summary": "Auto Contrôle Savoyard a été désigné sur le site de fuite (extorsion) du groupe Alduin le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:07.991Z",
+  "updatedAt": "2026-12-22T06:06:07.991Z"
+}

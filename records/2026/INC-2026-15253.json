@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15253",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:advancedcommunicationsandelectronics",
+    "hash": "27dac450793ccc66148559a3f3427ee9ac6c8d2561c168f12d74b4c5ba0c7190"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Advanced Communications and Electronics"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50910",
+      "name": "Advanced Communications and Electronics"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Advanced Communications and Electronics"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Advanced Communications and Electronics ransomware attack (Qilin, 2026)",
+      "summary": "Advanced Communications and Electronics was named on the Qilin data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Advanced Communications and Electronics (Qilin, 2026)",
+      "summary": "Advanced Communications and Electronics a été désigné sur le site de fuite (extorsion) du groupe Qilin le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:11.516Z",
+  "updatedAt": "2026-12-22T06:06:11.516Z"
+}

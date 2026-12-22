@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15212",
+  "state": "published",
+  "source": {
+    "key": "rl:barracuda:bartonkramer",
+    "hash": "729b2aaa5643225376e549df2d1864318e89e5869be190086181a09d102d7390"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "barracuda"
+  ],
+  "victim": {
+    "name": "Barton Kramer Inc"
+  },
+  "actorNames": [
+    "Barracuda"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50870",
+      "name": "Barton Kramer Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00268",
+      "name": "Barracuda",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "barracuda|Barton Kramer Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/barracuda"
+  ],
+  "texts": {
+    "en": {
+      "title": "Barton Kramer Inc ransomware attack (Barracuda, 2026)",
+      "summary": "Barton Kramer Inc was named on the Barracuda data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Barton Kramer Inc (Barracuda, 2026)",
+      "summary": "Barton Kramer Inc a été désigné sur le site de fuite (extorsion) du groupe Barracuda le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:08.080Z",
+  "updatedAt": "2026-12-22T06:06:08.080Z"
+}

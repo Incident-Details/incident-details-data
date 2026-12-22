@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15236",
+  "state": "published",
+  "source": {
+    "key": "rl:money-message:m5marketingcommunications",
+    "hash": "df1cda7adec64eff70cbd3ba7054126ea8d4a67aa6a81162ceda9bec04b3d84b"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "moneymessage"
+  ],
+  "victim": {
+    "name": "m5 Marketing Communications"
+  },
+  "actorNames": [
+    "Moneymessage"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50893",
+      "name": "m5 Marketing Communications"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00207",
+      "name": "Moneymessage",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "money message|m5 Marketing Communications"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/money%20message"
+  ],
+  "texts": {
+    "en": {
+      "title": "m5 Marketing Communications ransomware attack (Moneymessage, 2026)",
+      "summary": "m5 Marketing Communications was named on the Moneymessage data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre m5 Marketing Communications (Moneymessage, 2026)",
+      "summary": "m5 Marketing Communications a été désigné sur le site de fuite (extorsion) du groupe Moneymessage le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:10.102Z",
+  "updatedAt": "2026-12-22T06:06:10.102Z"
+}

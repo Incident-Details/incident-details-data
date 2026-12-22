@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15175",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-flight-solutions",
+    "hash": "dc483e46ca00e63374e775a4acd004e6833e516c89fa72f87fd8d72535c9c280"
+  },
+  "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-11-27",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Flight Solutions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50835",
+      "name": "Flight Solutions"
+    }
+  ],
+  "references": [
+    "https://www.kanken.or.jp/topics/2026/120415933.html",
+    "https://scan.netsecurity.ne.jp/article/2026/12/18/57095.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Flight Solutions: management site flaw used to steal server credentials",
+      "summary": "Flight Solutions, the Japanese provider that runs the group book-ordering site of the Japan Kanji Aptitude Testing Foundation, was breached early on 27 November 2026, according to the foundation's notice of 4 December: an intruder exploited an unaddressed vulnerability in the provider's service management site and stole its server credentials, then used them to reach the foundation's servers. The foundation also cites weak handling of the keyphrase used to reset the management site's administrator password and loose limits on which sources could connect. Flight Solutions has not published its own statement or said whether other clients were affected."
+    },
+    "fr": {
+      "title": "Flight Solutions : faille d'un site de gestion, identifiants serveur volés",
+      "summary": "Flight Solutions, le prestataire japonais qui exploite le site de commande de livres pour les groupes de la Japan Kanji Aptitude Testing Foundation, a été victime d'une intrusion tôt le 27 novembre 2026, selon l'avis de la fondation du 4 décembre : un intrus a exploité une vulnérabilité non corrigée de son site de gestion de service et volé les identifiants de son serveur, puis s'en est servi pour atteindre les serveurs de la fondation. La fondation évoque aussi une gestion insuffisante de la phrase clé servant à réinitialiser le mot de passe administrateur et un filtrage trop large des connexions. Flight Solutions n'a pas publié de communiqué et n'a pas dit si d'autres clients sont touchés."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:02.143Z",
+  "createdAt": "2026-12-22T06:05:02.143Z",
+  "updatedAt": "2026-12-22T06:05:02.143Z"
+}

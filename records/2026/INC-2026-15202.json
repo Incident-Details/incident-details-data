@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-15202",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-ledger",
+    "hash": "d2ccf6f336a709d7a55fa6308d60f6a3bf0e932779bd66e9d1905a5bbf69a272"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Ledger"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00648",
+      "name": "Ledger"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://unchainedcrypto.com/ledger-says-yotpo-breach-reached-some-customer-order-records/",
+      "createdAt": "2026-12-22T06:05:05.915Z"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQdi1oNS11Mk1HWFR5R0RSWks0TE1Mbkt3S05kMWxwWmlybWxOSHp6SkxUNDdnY3U3QTkzRl9zejVuazY3c2VOZHhJdlJEcG5ramQzLUxDTE81SEM5S3B5OGNVQUxVTFhmUEx4SDZSNFcxX05KTDFQRWdJSzR1NHB6b21BQ1dJV2huZldfVXZYaFVXTVFUUy13YnFlR0ZWUQ?oc=5",
+    "https://unchainedcrypto.com/ledger-says-yotpo-breach-reached-some-customer-order-records/",
+    "https://www.lebigdata.fr/nouvelle-fuite-de-donnees-chez-ledger-vos-cryptos-sont-elles-en-danger"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ledger: customer order records copied in the Yotpo breach",
+      "summary": "Hardware-wallet maker Ledger told customers on 17 December 2026 that an intruder had breached a system of Yotpo, the provider running product reviews on its online store, and copied records Yotpo held for Ledger, Unchained and LeBigData reported. The records may include customers' names, email addresses, order dates and numbers and the products bought, but no payment data; Ledger says its devices, software, recovery phrases, website and own systems are not affected. It notified the CNIL, paused its Yotpo integration and changed the connection credentials; the number of customers concerned has not been given."
+    },
+    "fr": {
+      "title": "Ledger : des commandes de clients copiées lors de l'intrusion chez Yotpo",
+      "summary": "Le fabricant de portefeuilles matériels Ledger a informé ses clients le 17 décembre 2026 qu'un intrus avait pénétré un système de Yotpo, le prestataire des avis produits de sa boutique en ligne, et copié des enregistrements que Yotpo conservait pour Ledger, selon Unchained et LeBigData. Ils peuvent comprendre nom, adresse e-mail, dates et numéros de commande et produits achetés, mais aucune donnée de paiement ; Ledger affirme que ses appareils, logiciels, phrases de récupération, son site et ses propres systèmes ne sont pas touchés. L'entreprise a notifié la CNIL, suspendu son intégration Yotpo et changé les identifiants de connexion ; le nombre de clients concernés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:05.908Z",
+  "createdAt": "2026-12-22T06:05:05.909Z",
+  "updatedAt": "2026-12-22T06:05:05.909Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15283",
+  "state": "published",
+  "source": {
+    "key": "rl:dark-project:pioneerdrivebaptistchurch",
+    "hash": "df6fee18b63b4145bacac0294710bb91d6556b05167ee60c6d13d4e6677ec8c5"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "darkproject"
+  ],
+  "victim": {
+    "name": "Pioneer Drive Baptist Church"
+  },
+  "actorNames": [
+    "Dark Project"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50939",
+      "name": "Pioneer Drive Baptist Church"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01435",
+      "name": "Dark Project",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "dark project|Pioneer Drive Baptist Church"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/dark%20project"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pioneer Drive Baptist Church ransomware attack (Dark Project, 2026)",
+      "summary": "Pioneer Drive Baptist Church was named on the Dark Project data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Pioneer Drive Baptist Church (Dark Project, 2026)",
+      "summary": "Pioneer Drive Baptist Church a été désigné sur le site de fuite (extorsion) du groupe Dark Project le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:14.144Z",
+  "updatedAt": "2026-12-22T06:06:14.144Z"
+}

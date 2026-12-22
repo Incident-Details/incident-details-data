@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15282",
+  "state": "published",
+  "source": {
+    "key": "rl:dark-project:premiercaredentalmanagementdental365",
+    "hash": "c592960d7ccbacd255fe41ad2d112a0889925475c1c502c89933a03be4f5ed48"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "darkproject"
+  ],
+  "victim": {
+    "name": "Premier Care Dental Management & Dental 365"
+  },
+  "actorNames": [
+    "Dark Project"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50938",
+      "name": "Premier Care Dental Management & Dental 365"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01435",
+      "name": "Dark Project",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "dark project|Premier Care Dental Management & Dental 365"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/dark%20project"
+  ],
+  "texts": {
+    "en": {
+      "title": "Premier Care Dental Management & Dental 365 ransomware attack (Dark Project, 2026)",
+      "summary": "Premier Care Dental Management & Dental 365 was named on the Dark Project data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Premier Care Dental Management & Dental 365 (Dark Project, 2026)",
+      "summary": "Premier Care Dental Management & Dental 365 a été désigné sur le site de fuite (extorsion) du groupe Dark Project le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:14.061Z",
+  "updatedAt": "2026-12-22T06:06:14.061Z"
+}

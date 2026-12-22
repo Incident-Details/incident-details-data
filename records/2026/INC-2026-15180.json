@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-15180",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-13-bonsoirs",
+    "hash": "7f86aecceb819b21ad11019d5659a739977562599e37e28f5045b053395ede04"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-13",
+  "confirmedOn": "2026-12-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Bonsoirs"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50839",
+      "name": "Bonsoirs"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://bonjourlafuite.eu.org/#bonsoirs-2026-12-13",
+      "createdAt": "2026-12-22T06:05:02.916Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#bonsoirs-2026-12-13",
+    "https://bonjourlafuite.eu.org/img/bonsoirs.png",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSnR2NDlZckdrVzZwYmxZTUJPeEEyS29ObFlzUkxoWFhWWHEwMFhBNG9EakRlTHpjUTd4MW04WDFyQ3ZqaE5UdTFXYmliRktBMlZwUngydEE5anNYanVlM0FaN2dHbTJheU1zdFRFMnc2cGdHaDJlX3JjeXFSMDZ1MDNLaHZ6YmNJajV1SjZhODRrUVJWa3pvdFJScjhPeXBaMGlwWg?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bonsoirs: customer contact and order data taken in the Yotpo breach",
+      "summary": "French bedding brand Bonsoirs told customers by email, published by the tracker Bonjour la fuite on 13 December 2026, that Yotpo, the partner handling reviews on its website, informed it on 13 December that an unauthorised third party had accessed one of its internal systems and extracted data, including information Bonsoirs sends it to collect reviews. Depending on the customer, the data concerned are email address, name, phone number and details of some orders; Bonsoirs says it never stores bank details. It renewed its access keys to Yotpo and notified the CNIL; it has not said how many customers are concerned."
+    },
+    "fr": {
+      "title": "Bonsoirs : coordonnées et commandes de clients dérobées chez Yotpo",
+      "summary": "La marque française de linge de lit Bonsoirs a informé ses clients par courriel, publié par le site de suivi Bonjour la fuite le 13 décembre 2026, que Yotpo, le partenaire qui gère les avis sur son site, l’avait prévenue le 13 décembre qu’un tiers non autorisé avait accédé à l’un de ses systèmes internes et extrait des données, dont des informations transmises par Bonsoirs pour la collecte des avis. Selon les cas, sont concernés adresse e-mail, nom, numéro de téléphone et détail de certaines commandes ; Bonsoirs précise ne jamais enregistrer de coordonnées bancaires. Elle a renouvelé ses clés d’accès à Yotpo et notifié la CNIL ; elle n’a pas indiqué combien de clients sont concernés."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:02.911Z",
+  "createdAt": "2026-12-22T06:05:02.911Z",
+  "updatedAt": "2026-12-22T06:05:02.911Z"
+}

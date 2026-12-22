@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15227",
+  "state": "published",
+  "source": {
+    "key": "rl:syntax:bolttech",
+    "hash": "377eeaf75022fb71eee2f7ac7fadc459977937f5dbe5c69c8c4e9e9a07cb024c"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "syntax"
+  ],
+  "victim": {
+    "name": "Bolttech"
+  },
+  "actorNames": [
+    "Syntax"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50884",
+      "name": "Bolttech"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01623",
+      "name": "Syntax",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "syntax|Bolttech"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/syntax"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bolttech ransomware attack (Syntax, 2026)",
+      "summary": "Bolttech was named on the Syntax data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Bolttech (Syntax, 2026)",
+      "summary": "Bolttech a été désigné sur le site de fuite (extorsion) du groupe Syntax le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:09.342Z",
+  "updatedAt": "2026-12-22T06:06:09.342Z"
+}

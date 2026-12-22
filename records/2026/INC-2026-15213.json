@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15213",
+  "state": "published",
+  "source": {
+    "key": "rl:barracuda:standishsterlingcommunityschools",
+    "hash": "15477aadf5aac6d32dbcd54d50de45700cf882153e290ac99966efeebb8db46d"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "education"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "barracuda"
+  ],
+  "victim": {
+    "name": "Standish-Sterling Community Schools"
+  },
+  "actorNames": [
+    "Barracuda"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50871",
+      "name": "Standish-Sterling Community Schools"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00268",
+      "name": "Barracuda",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "barracuda|Standish-Sterling Community Schools"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/barracuda"
+  ],
+  "texts": {
+    "en": {
+      "title": "Standish-Sterling Community Schools ransomware attack (Barracuda, 2026)",
+      "summary": "Standish-Sterling Community Schools was named on the Barracuda data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Standish-Sterling Community Schools (Barracuda, 2026)",
+      "summary": "Standish-Sterling Community Schools a été désigné sur le site de fuite (extorsion) du groupe Barracuda le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:08.168Z",
+  "updatedAt": "2026-12-22T06:06:08.168Z"
+}

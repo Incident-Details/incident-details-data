@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15184",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-justsystems",
+    "hash": "5c54c014a2e40582a003a14975d9c25fbbe13cd480ccb26f72703b314de79d85"
+  },
+  "disclosedOn": "2026-12-14",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 1485216
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "JustSystems"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50842",
+      "name": "JustSystems"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194213",
+    "https://www.gamebusiness.jp/article/2026/12/16/29162.html",
+    "https://www.justmyshop.com/top/info/info_2026121401.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "JustSystems: up to 1.49m Just MyShop member records left viewable",
+      "summary": "Japanese software maker JustSystems announced on 14 December 2026 that its official online shop Just MyShop had been accessed by an outside party, which it detected on 8 December, and that up to 1,485,216 member records had been in a state where they could be viewed, Security NEXT and GameBusiness.jp reported. The records hold names, dates of birth, addresses, phone numbers, email addresses, member type and company names; the company says passwords and card data are not involved, that it has not confirmed the data were actually viewed and that they were never open to the public internet. It has not said how the access happened and will contact the members concerned."
+    },
+    "fr": {
+      "title": "JustSystems : jusqu'à 1,49 million de fiches Just MyShop consultables",
+      "summary": "L'éditeur de logiciels japonais JustSystems a annoncé le 14 décembre 2026 que sa boutique officielle en ligne Just MyShop avait fait l'objet d'un accès par un tiers, détecté le 8 décembre, et que jusqu'à 1 485 216 fiches de membres avaient été consultables, selon Security NEXT et GameBusiness.jp. Elles contiennent noms, dates de naissance, adresses, numéros de téléphone, adresses électroniques, type de membre et nom d'entreprise ; la société précise que les mots de passe et données de carte ne sont pas concernés, qu'elle n'a pas constaté de consultation effective et que ces données n'étaient pas accessibles publiquement sur internet. Elle n'a pas expliqué comment l'accès a eu lieu et contactera les membres concernés."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:03.454Z",
+  "createdAt": "2026-12-22T06:05:03.456Z",
+  "updatedAt": "2026-12-22T06:05:03.456Z"
+}

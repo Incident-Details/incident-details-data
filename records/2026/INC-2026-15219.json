@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15219",
+  "state": "published",
+  "source": {
+    "key": "rl:pear:zalutskypinski",
+    "hash": "a36c74fc83c44430c0f34050f321e7a46d6fab78fda7c1c7c163ed9dbbd83be2"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "pear"
+  ],
+  "victim": {
+    "name": "Zalutsky & Pinski, Ltd"
+  },
+  "actorNames": [
+    "PEAR"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50877",
+      "name": "Zalutsky & Pinski, Ltd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00252",
+      "name": "PEAR",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "pear|Zalutsky & Pinski, Ltd"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/pear"
+  ],
+  "texts": {
+    "en": {
+      "title": "Zalutsky & Pinski, Ltd ransomware attack (PEAR, 2026)",
+      "summary": "Zalutsky & Pinski, Ltd was named on the PEAR data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Zalutsky & Pinski, Ltd (PEAR, 2026)",
+      "summary": "Zalutsky & Pinski, Ltd a été désigné sur le site de fuite (extorsion) du groupe PEAR le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:08.678Z",
+  "updatedAt": "2026-12-22T06:06:08.678Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15194",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-kennispunt-twente",
+    "hash": "7a9c4b5d06cf868aed4e4846e83f07b46dce0d172f22428e377f061ba0a1df87"
+  },
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration",
+    "causes": [
+      "ICE-503"
+    ]
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Kennispunt Twente"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50852",
+      "name": "Kennispunt Twente"
+    }
+  ],
+  "references": [
+    "https://almelo.nl/datalek",
+    "https://www.security.nl/posting/966172/Gemeente+Almelo+waarschuwt+voor+datalek+met+gegevens+inwoners?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kennispunt Twente: Almelo housing research file left open online",
+      "summary": "The Dutch municipality of Almelo said on 16 December 2026 that a database file it had supplied to Kennispunt Twente for its housing market research, and which Kennispunt Twente processed, could be viewed and downloaded for two months on an online charts-and-tables platform used by municipal staff, because of a human error and insufficient checks. The file holds, for 2014 to 2025, households' postcodes and house numbers, age, sex, dates of birth and death, marital status, property tax values, owner or tenant status and the A-number used in the population register, but no names, bank details or citizen service numbers. The municipality reported the leak to the Dutch Data Protection Authority, says it has no evidence of misuse and has not said how many people are concerned."
+    },
+    "fr": {
+      "title": "Kennispunt Twente : un fichier d'étude du logement d'Almelo resté en ligne",
+      "summary": "La commune néerlandaise d'Almelo a annoncé le 16 décembre 2026 qu'un fichier de données qu'elle avait fourni à Kennispunt Twente pour son étude du marché du logement, et que Kennispunt Twente avait traité, a pu être consulté et téléchargé pendant deux mois sur une plateforme en ligne de graphiques et de tableaux utilisée par les agents municipaux, à la suite d'une erreur humaine et de contrôles insuffisants. Le fichier contient, pour 2014 à 2025, les codes postaux et numéros de logement des ménages, l'âge, le sexe, les dates de naissance et de décès, l'état civil, la valeur fiscale du bien, le statut de propriétaire ou de locataire et le numéro A du registre de la population, mais ni noms, ni coordonnées bancaires, ni numéros BSN. La commune a signalé la fuite à l'autorité néerlandaise de protection des données, dit n'avoir aucun indice d'utilisation abusive et n'a pas précisé le nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:04.756Z",
+  "createdAt": "2026-12-22T06:05:04.756Z",
+  "updatedAt": "2026-12-22T06:05:04.756Z"
+}

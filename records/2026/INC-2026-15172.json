@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15172",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-20-cos-mediterranee",
+    "hash": "a1555fa85ba82ac58b76b398ed9f3f5936fcf2e9dc10ada32782c5207e2e1629"
+  },
+  "disclosedOn": "2026-11-20",
+  "confirmedOn": "2026-11-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "COS Méditerranée"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50832",
+      "name": "COS Méditerranée"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#cos-mediterranee-2026-12-14",
+    "https://bonjourlafuite.eu.org/img/cos-mediterranee.jpg"
+  ],
+  "texts": {
+    "en": {
+      "title": "COS Méditerranée: cyberattack exposes former beneficiaries' data",
+      "summary": "COS Méditerranée, a Toulon-based body offering travel, leisure and other services to employees through their employers, told former beneficiaries in an email dated 20 November 2026, published by the tracker Bonjour la fuite on 14 December, that a cyberattack had led to unauthorised access to their personal data. Depending on the case, names, dates of birth, email addresses and COS Méditerranée account information may be concerned, and passwords created on its online space should be considered compromised; investigations were continuing to establish what was viewed or extracted. Its online services were unavailable while being secured, and the CNIL was informed; no number of people has been given."
+    },
+    "fr": {
+      "title": "COS Méditerranée : une cyberattaque expose des données d’anciens bénéficiaires",
+      "summary": "Le COS Méditerranée, organisme toulonnais proposant voyages, loisirs et autres services aux salariés par l’intermédiaire de leur employeur, a informé d’anciens bénéficiaires par un courriel daté du 20 novembre 2026, publié par le site de suivi Bonjour la fuite le 14 décembre, qu’une cyberattaque avait entraîné un accès non autorisé à leurs données personnelles. Selon les situations, noms, prénoms, dates de naissance, adresses e-mail et informations des comptes COS Méditerranée peuvent être concernés, et les mots de passe créés sur son espace en ligne doivent être considérés comme compromis ; les investigations se poursuivaient pour établir les données consultées ou extraites. Ses services en ligne étaient indisponibles le temps de leur sécurisation et la CNIL a été informée ; aucun nombre de personnes n’a été donné."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:01.882Z",
+  "createdAt": "2026-12-22T06:05:01.883Z",
+  "updatedAt": "2026-12-22T06:05:01.883Z"
+}

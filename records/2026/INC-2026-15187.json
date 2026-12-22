@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15187",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-cotral-lab",
+    "hash": "cdfe4b70115b129afbce465db8b12672923bc75aed13417dd2a903b64cea8065"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-12-14",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Cotral Lab"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50845",
+      "name": "Cotral Lab"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#cotral-lab-2026-12-15",
+    "https://bonjourlafuite.eu.org/img/cotral-lab.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cotral Lab: cyberattack forces customer extranet offline",
+      "summary": "French company Cotral Lab told customers in a message published by the tracker Bonjour la fuite on 15 December 2026 that it had faced a cyberattack from 3 pm on Monday 14 December, detected by its monitoring tools, and that its teams acted to stop and contain it. It says early investigations found no major impact, but it temporarily suspended access to its MyCotral customer extranet as a precaution and warned customers about messages asking for confidential information or changes to bank details. Bonjour la fuite lists names, postal and email addresses and phone numbers as concerned; the company's message itself does not describe any data taken."
+    },
+    "fr": {
+      "title": "Cotral Lab : une cyberattaque fait suspendre l’extranet clients",
+      "summary": "L’entreprise française Cotral Lab a informé ses clients, dans un message publié par le site de suivi Bonjour la fuite le 15 décembre 2026, qu’elle avait subi une cyberattaque à partir de 15 h le lundi 14 décembre, détectée par ses outils de surveillance, et que ses équipes étaient intervenues pour l’interrompre et la contenir. Elle indique que les premières investigations n’ont pas mis en évidence d’impact majeur, mais qu’elle a suspendu temporairement par précaution l’accès à son extranet client MyCotral, et met en garde contre les messages demandant des informations confidentielles ou un changement de coordonnées bancaires. Bonjour la fuite mentionne noms, adresses postale et e-mail et numéros de téléphone ; le message de l’entreprise ne décrit lui-même aucune donnée dérobée."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:03.749Z",
+  "createdAt": "2026-12-22T06:05:03.750Z",
+  "updatedAt": "2026-12-22T06:05:03.750Z"
+}

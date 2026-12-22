@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15232",
+  "state": "published",
+  "source": {
+    "key": "rl:eclipse:happyseedcayman",
+    "hash": "22ac907691a2eb0c1117972bea6d2951fd9a3382e9e5e96fe22b8bef4490e8bd"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "eclipse"
+  ],
+  "victim": {
+    "name": "Happy_seed (Cayman) Limited"
+  },
+  "actorNames": [
+    "Eclipse"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50889",
+      "name": "Happy_seed (Cayman) Limited"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01444",
+      "name": "Eclipse",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "eclipse|Happy_seed (Cayman) Limited"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/eclipse"
+  ],
+  "texts": {
+    "en": {
+      "title": "Happy_seed (Cayman) Limited ransomware attack (Eclipse, 2026)",
+      "summary": "Happy_seed (Cayman) Limited was named on the Eclipse data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Happy_seed (Cayman) Limited (Eclipse, 2026)",
+      "summary": "Happy_seed (Cayman) Limited a été désigné sur le site de fuite (extorsion) du groupe Eclipse le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:09.763Z",
+  "updatedAt": "2026-12-22T06:06:09.763Z"
+}

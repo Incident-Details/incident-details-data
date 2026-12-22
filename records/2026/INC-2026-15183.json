@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15183",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-connecticut-department-of-labor",
+    "hash": "61dee6eae91e1011d944879ebf5c95aec5637bb51548d76b41f6251c57b86bef"
+  },
+  "disclosedOn": "2026-12-14",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "disrupted": true,
+    "service": "halted",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Connecticut Department of Labor"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50841",
+      "name": "Connecticut Department of Labor"
+    }
+  ],
+  "references": [
+    "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
+    "https://www.wfsb.com/2026/12/14/connecticut-shuts-down-unemployment-system-after-suspicious-activity-some-claimant-data-may-be-exposed/",
+    "https://ctmirror.org/2026/12/17/reemployct-cyberattack-unemployment-ai/",
+    "https://beinsure.com/news/connecticut-unemployment-insurance-cyberattack-exposes-data-of-66k-claimants/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Connecticut shuts down its ReEmployCT unemployment system after cyberattack",
+      "summary": "The Connecticut Department of Labor shut down ReEmployCT, the state's unemployment insurance system, on 13 December 2026 to stop the theft of funds and claimant information during a cyberattack, halting new claims and weekly certifications. The department says most accounts are secure but some claimants' information was exposed; it estimated that about 66,000 current and former accounts, around 3% of the total, were compromised, is notifying those concerned and offering credit monitoring, and its commissioner said it was not aware of funds going to fraudulent actors. The state's chief information officer described the attack as AI-assisted; who was behind it and how access was gained have not been disclosed. The department set a preliminary relaunch date of 22 December."
+    },
+    "fr": {
+      "title": "Le Connecticut coupe son système d'assurance chômage ReEmployCT après une cyberattaque",
+      "summary": "Le département du Travail du Connecticut a fermé le 13 décembre 2026 ReEmployCT, le système d'assurance chômage de l'État, pour empêcher le vol de fonds et d'informations sur les demandeurs pendant une cyberattaque, suspendant les nouvelles demandes et les déclarations hebdomadaires. Le département indique que la plupart des comptes sont sécurisés mais que des informations de certains demandeurs ont été exposées ; il estime à environ 66 000 le nombre de comptes actuels et anciens compromis, soit près de 3 % du total, prévient les personnes concernées et leur propose une surveillance de crédit, et sa commissaire a déclaré n'avoir connaissance d'aucun versement à des fraudeurs. Le directeur des systèmes d'information de l'État a décrit une attaque assistée par l'IA ; ni ses auteurs ni la méthode d'accès n'ont été divulgués. Le département prévoit une remise en service le 22 décembre à titre provisoire."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:03.351Z",
+  "createdAt": "2026-12-22T06:05:03.351Z",
+  "updatedAt": "2026-12-22T06:05:03.351Z"
+}

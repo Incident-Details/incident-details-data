@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15218",
+  "state": "published",
+  "source": {
+    "key": "rl:panzer:mcrealestateinvestments",
+    "hash": "56e70af62a1a1df268713499ebd3aca7ff8e0762240d4a4eea4d3aaeb395d545"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "panzer"
+  ],
+  "victim": {
+    "name": "MC Real Estate Investments"
+  },
+  "actorNames": [
+    "Panzer"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50876",
+      "name": "MC Real Estate Investments"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01436",
+      "name": "Panzer",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "panzer|MC Real Estate Investments"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/panzer"
+  ],
+  "texts": {
+    "en": {
+      "title": "MC Real Estate Investments ransomware attack (Panzer, 2026)",
+      "summary": "MC Real Estate Investments was named on the Panzer data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre MC Real Estate Investments (Panzer, 2026)",
+      "summary": "MC Real Estate Investments a été désigné sur le site de fuite (extorsion) du groupe Panzer le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:08.595Z",
+  "updatedAt": "2026-12-22T06:06:08.595Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15177",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-m3",
+    "hash": "f0913db22b64f4067e7a824c6f6a267bbb7c1e330351a5c64ee248cf87e2cefb"
+  },
+  "disclosedOn": "2026-12-04",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 62509
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "M3"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50823",
+      "name": "M3"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50834",
+      "name": "Creansmaerd"
+    }
+  ],
+  "references": [
+    "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf",
+    "https://scan.netsecurity.ne.jp/article/2026/12/17/57078.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "M3: Point Club members' data leaked at its contractor",
+      "summary": "M3, operator of the m3.com site for medical professionals, said on 4 December 2026 that personal data registered by users of its Point Club rewards exchange had leaked after a third party broke into a system run by Creansmaerd, the contractor that ships the exchange goods. In an update on 18 December it put the number of people concerned at 62,509; the data are names, email addresses, postal addresses, phone numbers, order numbers and times and a member code, not m3.com passwords, and M3 holds no card numbers. M3 says its own systems were not accessed and it has stopped listing the contractor's goods since 3 December."
+    },
+    "fr": {
+      "title": "M3 : données de membres de Point Club divulguées chez un prestataire",
+      "summary": "M3, qui exploite le site m3.com destiné aux professionnels de santé, a annoncé le 4 décembre 2026 que des données personnelles enregistrées par les utilisateurs de son service d'échange de points Point Club avaient fuité après l'intrusion d'un tiers dans un système de Creansmaerd, le prestataire qui expédie les articles échangés. Dans une mise à jour du 18 décembre, elle chiffre à 62 509 le nombre de personnes concernées ; il s'agit de noms, adresses électroniques et postales, numéros de téléphone, numéros et horaires de commande et d'un code de membre, mais pas des mots de passe m3.com, et M3 ne détient pas de numéros de carte. M3 affirme que ses propres systèmes n'ont pas été touchés et a retiré les articles du prestataire de son catalogue depuis le 3 décembre."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:02.471Z",
+  "createdAt": "2026-12-22T06:05:02.472Z",
+  "updatedAt": "2026-12-22T06:05:02.472Z"
+}

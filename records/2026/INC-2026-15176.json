@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-15176",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-japan-kanji-aptitude-testing-foundation",
+    "hash": "e54da8196fd96fdf11aafe216bb1673312b2423d21f6f36d81482c08fadd44e9"
+  },
+  "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-11-27",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 206740
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Japan Kanji Aptitude Testing Foundation"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50836",
+      "name": "Japan Kanji Aptitude Testing Foundation"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50835",
+      "name": "Flight Solutions"
+    }
+  ],
+  "references": [
+    "https://www.kanken.or.jp/topics/2026/120415933.html",
+    "https://scan.netsecurity.ne.jp/article/2026/12/18/57095.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kanji Aptitude Testing Foundation: 206,740 venue records leaked",
+      "summary": "The Japan Kanji Aptitude Testing Foundation said on 4 December 2026 that early on 27 November an intruder exploited a flaw in the service management site of Flight Solutions, the provider of its web book-ordering site for groups, stole that provider's server credentials and used the link between the two systems to reach the foundation's servers. Contact details of 206,740 group test venues (venue names, postal addresses, phone and fax numbers) were leaked; the foundation says no candidate data has been found leaked and it held no card data. It suspended the ordering site and cut the link to the contractor on 1 December, delaying book shipments, and reported to the Personal Information Protection Commission and the police."
+    },
+    "fr": {
+      "title": "Fondation du test d'aptitude aux kanji : 206 740 fiches de sites divulguées",
+      "summary": "La Japan Kanji Aptitude Testing Foundation a annoncé le 4 décembre 2026 que, tôt le 27 novembre, un intrus avait exploité une faille du site de gestion de Flight Solutions, le prestataire de son site de commande de livres pour les groupes, volé les identifiants du serveur de ce prestataire et utilisé la liaison entre les deux systèmes pour atteindre les serveurs de la fondation. Les coordonnées de 206 740 centres d'examen collectifs (nom, adresse postale, numéros de téléphone et de fax) ont fuité ; la fondation indique n'avoir constaté aucune fuite de données de candidats et ne détenait pas de données de carte. Elle a suspendu le site de commande et coupé la liaison avec le prestataire le 1er décembre, ce qui a retardé les envois de livres, et a prévenu la Commission de protection des informations personnelles et la police."
+    }
+  },
+  "publishedAt": "2026-12-22T06:05:02.309Z",
+  "createdAt": "2026-12-22T06:05:02.310Z",
+  "updatedAt": "2026-12-22T06:05:02.310Z"
+}

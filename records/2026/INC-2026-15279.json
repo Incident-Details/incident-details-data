@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15279",
+  "state": "published",
+  "source": {
+    "key": "rl:global-secret-group:peace",
+    "hash": "efa4dd35d49700cf9d2a15d1634a504fac893ec43e69e0df0c6c1cd5dd3173fd"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "globalsecretgroup"
+  ],
+  "victim": {
+    "name": "PEACE, Inc"
+  },
+  "actorNames": [
+    "Global Secret Group"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50936",
+      "name": "PEACE, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01430",
+      "name": "Global Secret Group",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "global secret group|PEACE, Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/global%20secret%20group"
+  ],
+  "texts": {
+    "en": {
+      "title": "PEACE, Inc ransomware attack (Global Secret Group, 2026)",
+      "summary": "PEACE, Inc was named on the Global Secret Group data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre PEACE, Inc (Global Secret Group, 2026)",
+      "summary": "PEACE, Inc a été désigné sur le site de fuite (extorsion) du groupe Global Secret Group le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-22T06:06:13.814Z",
+  "updatedAt": "2026-12-22T06:06:13.814Z"
+}
