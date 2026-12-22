@@ -1,0 +1,83 @@
+{
+  "id": "INC-2026-15292",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-dgac-alphatango",
+    "hash": "e58c1565ac6ded1da6ece472da2116fbb783f3b176d506063a64ff05e555f339"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17",
+    "victimResponse": "confirmed",
+    "responseSource": "https://www.zataz.com/alphatango/",
+    "checkedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "tags": [
+    "drones",
+    "alphatango"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Direction générale de l'aviation civile"
+  },
+  "actorNames": [
+    "BoredBadKids"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-48370",
+      "name": "Direction générale de l'aviation civile"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01629",
+      "name": "BoredBadKids",
+      "basis": "self-claimed",
+      "source": "https://frenchbreaches.com/alertes/alphatango-dgac-cyberattaque-fuite-donnees-drones-mxrubt1lq6xxd4sfzd"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/alphatango",
+      "name": "AlphaTango"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/alphatango-dgac-cyberattaque-fuite-donnees-drones-mxrubt1lq6xxd4sfzd",
+    "https://www.zataz.com/alphatango/",
+    "https://bonjourlafuite.eu.org/#alphatango-direction-de-la-securite-de-l-aviation-civile-2026-12-21",
+    "https://alphatango.aviation-civile.gouv.fr/"
+  ],
+  "texts": {
+    "en": {
+      "title": "DGAC: AlphaTango drone registry breached, operator and flight data taken",
+      "summary": "France's civil aviation safety directorate (DSAC, part of the DGAC) told users of AlphaTango, its portal for registering drones and declaring flights, that the site had been attacked and personal data extracted, and that it had notified the CNIL. The notice lists operator identity and contact details (names, dates of birth, company and SIRET numbers, emails, phones, addresses), aircraft details (registration and serial numbers, maker, model, electronic identifier, camera) and declared flights with places, times and coordinates. Access to AlphaTango was cut as a precaution and the portal showed a maintenance page on 22 December. A group calling itself BoredBadKids had claimed the theft on a hacking forum on 17 December, putting it at about 1.7 million rows across four files and saying it used an access-control flaw; the DGAC has given no count and has not confirmed the method. This is a separate incident from the November breach of the DSAC's fee-payment site."
+    },
+    "fr": {
+      "title": "DGAC : le registre de drones AlphaTango piraté, données d'exploitants et de vols dérobées",
+      "summary": "La direction de la sécurité de l'aviation civile (DSAC, rattachée à la DGAC) a informé les utilisateurs d'AlphaTango, son portail d'enregistrement des drones et de déclaration des vols, que le site avait subi une cyberattaque et que des données personnelles avaient été extraites ; la CNIL a été notifiée. Sont concernées l'identité et les coordonnées des exploitants (nom, date de naissance, raison sociale et SIRET, courriel, téléphone, adresse), les données des aéronefs (numéros d'enregistrement et de série, constructeur, modèle, identifiant de signalement électronique, caméra) et les déclarations de vol avec lieux, horaires et coordonnées. L'accès à AlphaTango a été coupé à titre conservatoire et le portail affichait une page de maintenance le 22 décembre. Un groupe se présentant comme BoredBadKids avait revendiqué le vol sur un forum le 17 décembre, évoquant environ 1,7 million de lignes réparties en quatre fichiers et une faille de contrôle d'accès ; la DGAC n'a donné ni nombre ni confirmation de la méthode. Cet incident est distinct de l'attaque de novembre contre le site de paiement des redevances de la DSAC."
+    }
+  },
+  "publishedAt": "2026-12-22T09:23:06.717Z",
+  "createdAt": "2026-12-22T09:23:06.718Z",
+  "updatedAt": "2026-12-22T09:23:06.718Z"
+}
