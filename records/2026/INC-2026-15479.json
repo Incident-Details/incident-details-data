@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-15479",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-societe-des-3-vallees",
+    "hash": "68100850eb8e2864a522cf175ae9392983c4718a99e1dd04a2fb20ef05e05159"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-01",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Société des 3 Vallées"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51145",
+      "name": "Société des 3 Vallées"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51102",
+      "name": "e-Liberty",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15432",
+      "createdAt": "2026-12-22T13:10:54.864Z"
+    }
+  ],
+  "references": [
+    "https://www.iphonote.com/actu/391425/forfaits-ski-piratage-e-liberty-donnees"
+  ],
+  "texts": {
+    "en": {
+      "title": "Société des 3 Vallées: Courchevel and Méribel-Mottaret ski-pass customers' data at risk at e-Liberty",
+      "summary": "Customers of the Société des 3 Vallées, which runs the Courchevel and Méribel-Mottaret ski areas, received an email from the company on 22 December 2026 saying that e-Liberty, the provider that runs its online ski-pass shops skipasscourchevel.com and skipassmeribelmottaret.com, suffered a cyberattack on the night of 1 to 2 December 2026 that gave an unauthorised party access to some of its data. The company says it cannot yet tell whether its customers' data were affected; names, email and postal addresses, phone numbers, order histories and ski-pass numbers may have been compromised, while bank card data and photos are not involved. e-Liberty blocked the access, disabled the compromised credentials and filed a complaint, and the company informed the CNIL. The number of customers concerned is not known."
+    },
+    "fr": {
+      "title": "Société des 3 Vallées : les données des clients des forfaits de Courchevel et Méribel-Mottaret exposées chez e-Liberty",
+      "summary": "Les clients de la Société des 3 Vallées, gestionnaire des domaines skiables de Courchevel et de Méribel-Mottaret, ont reçu le 22 décembre 2026 un e-mail de l'entreprise indiquant qu'e-Liberty, le prestataire qui gère ses boutiques en ligne de forfaits skipasscourchevel.com et skipassmeribelmottaret.com, a subi une cyberattaque dans la nuit du 1er au 2 décembre 2026 ayant donné à un tiers non autorisé l'accès à une partie de ses données. L'entreprise dit ne pas pouvoir encore déterminer si les données de ses clients sont touchées ; noms, adresses e-mail et postales, téléphones, historiques de commandes et numéros de forfaits ont pu être compromis, les données de carte bancaire et les photos n'étant pas concernées. e-Liberty a bloqué les accès, désactivé les identifiants compromis et porté plainte, et l'entreprise a informé la CNIL. Le nombre de clients concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-22T13:06:06.253Z",
+  "createdAt": "2026-12-22T13:06:06.254Z",
+  "updatedAt": "2026-12-22T13:06:06.254Z"
+}
