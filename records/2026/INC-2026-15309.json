@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15309",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-13-fourth",
+    "hash": "0c8e657361cce50836c175732bff584ad7c8a48d71802f5d3a0f482b5e9dc505"
+  },
+  "disclosedOn": "2026-12-13",
+  "occurredOn": "2026-12-12",
+  "confirmedOn": "2026-12-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Fourth"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50968",
+      "name": "Fourth"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/hotschedules",
+      "name": "HotSchedules"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/fourth-hotschedules-restaurant-outage/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fourth: suspicious activity takes HotSchedules offline",
+      "summary": "Fourth, which runs the HotSchedules workforce platform, said it detected suspicious activity on 12 December 2026 and took potentially affected systems offline, cutting US restaurant workers' access to schedules and shift swaps on the website and mobile app, DysruptionHub reported on 19 December. On 18 December its status page still listed the US apps and three other tools as degraded, while payroll and tip-pooling worked. Fourth has not said whether data was accessed, told direct-login users to reset their passwords and said it would notify customers directly if their data was involved."
+    },
+    "fr": {
+      "title": "Fourth : une activité suspecte met HotSchedules hors ligne",
+      "summary": "Fourth, qui exploite la plateforme de gestion du personnel HotSchedules, a indiqué avoir détecté une activité suspecte le 12 décembre 2026 et mis hors ligne les systèmes potentiellement touchés, privant les employés de restaurants américains de leurs plannings et échanges de services sur le site et l'application, selon DysruptionHub le 19 décembre. Le 18 décembre, sa page d'état indiquait encore une dégradation des applications américaines et de trois autres outils, la paie et la répartition des pourboires fonctionnant. Fourth n'a pas dit si des données avaient été consultées, a demandé aux utilisateurs à connexion directe de changer leur mot de passe et promet de prévenir directement les clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:54.612Z",
+  "createdAt": "2026-12-22T09:43:54.612Z",
+  "updatedAt": "2026-12-22T09:43:54.612Z"
+}

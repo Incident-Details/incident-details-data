@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15338",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-coop-sverige",
+    "hash": "c81c2e06a2a1da22255d24bada6f4ed96dca84eaab001fbe2d6e1442074e7bc9"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "SE"
+  ],
+  "figures": {
+    "peopleAffected": 200000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Coop Sverige"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51003",
+      "name": "Coop Sverige"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51004",
+      "name": "PayEx",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15356",
+      "createdAt": "2026-12-22T09:46:03.767Z"
+    }
+  ],
+  "references": [
+    "https://computersweden.se/article/4262406/uppgifter-om-200-000-coop-kunder-kan-ha-lackt-ut.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Coop Sverige: Matkonto card holders' data taken at PayEx",
+      "summary": "Coop Sverige said customer data of more than 200,000 people who have or have had its Coop Matkonto card may have leaked in a breach at its subcontractor PayEx, Computer Sweden reported on 17 December 2026, citing comments to SVT. Names, email addresses, phone numbers and personal identity numbers are concerned; Coop says its own systems, checkouts and member register were not affected. The data could be used for phishing."
+    },
+    "fr": {
+      "title": "Coop Sverige : données des titulaires de la carte Matkonto prises chez PayEx",
+      "summary": "Coop Sverige a indiqué que les données de plus de 200 000 personnes détentrices, actuelles ou anciennes, de sa carte Coop Matkonto avaient pu fuiter lors d'une intrusion chez son sous-traitant PayEx, selon Computer Sweden le 17 décembre 2026, citant des propos à SVT. Noms, e-mails, téléphones et numéros d'identité personnels sont concernés ; Coop affirme que ses propres systèmes, caisses et fichier de membres ne sont pas touchés. Les données pourraient servir à du hameçonnage."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:57.474Z",
+  "createdAt": "2026-12-22T09:43:57.475Z",
+  "updatedAt": "2026-12-22T09:43:57.475Z"
+}

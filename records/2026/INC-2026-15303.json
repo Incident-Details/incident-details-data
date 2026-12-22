@@ -1,0 +1,48 @@
+{
+  "id": "INC-2026-15303",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-meet5",
+    "hash": "333d8139903c19ba65cd4a9a77c12864043ab8fb1bf07fd36419b357c0531733"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Meet5"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50960",
+      "name": "Meet5"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#meet5-2026-12-20",
+    "https://bonjourlafuite.eu.org/img/meet5.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Meet5: criminals bypassed security and viewed member profile data",
+      "summary": "Meet5, an app for meeting new people, says in a security notice that criminals got around its security measures and accessed Meet5 account data, and that it has been emailing all members concerned since 10 December 2026; Bonjour la fuite listed the notice on 20 December. The data viewed is information visible to other members on profiles (name, age, profile photos, premium status, profile text, interests and town), with a more precise location for members who allowed it; payment data is not involved. Meet5 says access has been blocked and the flaw fixed."
+    },
+    "fr": {
+      "title": "Meet5 : des criminels ont contourné la sécurité et consulté des profils",
+      "summary": "Meet5, application de rencontres amicales, indique dans un avis de sécurité que des criminels ont contourné ses dispositifs de sécurité et accédé à des données de comptes, et qu'elle informe par e-mail tous les membres concernés depuis le 10 décembre 2026 ; Bonjour la fuite a recensé l'avis le 20 décembre. Les données consultées sont celles visibles par les autres membres sur les profils (nom, âge, photos, statut premium, texte du profil, centres d'intérêt et ville), avec une localisation plus précise pour les membres l'ayant autorisée ; les données de paiement ne sont pas concernées. Meet5 dit avoir bloqué l'accès et corrigé la faille."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:53.926Z",
+  "createdAt": "2026-12-22T09:43:53.927Z",
+  "updatedAt": "2026-12-22T09:43:53.927Z"
+}

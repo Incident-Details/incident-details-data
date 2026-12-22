@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15363",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-asia-pacific-breweries-singapore",
+    "hash": "6033e1013eabaa358042c7793b09d9860cbd15bf5521018e278da641164b037e"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "figures": {
+    "peopleAffected": 38000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Asia Pacific Breweries Singapore"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51033",
+      "name": "Asia Pacific Breweries Singapore"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/drinkies-sg",
+      "name": "Drinkies.sg"
+    }
+  ],
+  "references": [
+    "https://www.straitstimes.com/singapore/personal-data-of-about-38000-drinkies-sg-customers-possibly-exposed-after-data-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "Asia Pacific Breweries Singapore: Drinkies.sg data of 38,000 exposed",
+      "summary": "Asia Pacific Breweries (Singapore), which runs the Drinkies.sg alcohol delivery platform, said on 18 December 2026 that a breach of a cloud storage environment, found on 4 December through an internal alert, may have exposed the personal data of about 38,000 customers, and that it could not rule out that some data had been downloaded. The data, which differ between customers, may include names, partial NRIC numbers, email and postal addresses, phone numbers, dates of birth, gender, membership IDs and transaction records such as invoices showing the last four digits of a card. The company said it had secured the environment, notified the Personal Data Protection Commission and contacted those potentially affected."
+    },
+    "fr": {
+      "title": "Asia Pacific Breweries Singapour : données de 38 000 clients Drinkies.sg exposées",
+      "summary": "Asia Pacific Breweries (Singapore), qui exploite la plateforme de livraison d’alcool Drinkies.sg, a indiqué le 18 décembre 2026 qu’une intrusion dans un environnement de stockage cloud, repérée le 4 décembre par une alerte interne, avait pu exposer les données personnelles d’environ 38 000 clients, sans pouvoir exclure que certaines aient été téléchargées. Ces données, qui varient selon les clients, peuvent comprendre noms, numéros NRIC partiels, adresses e-mail et postales, téléphones, dates de naissance, genre, identifiants de membre et données de transactions, comme des factures montrant les quatre derniers chiffres d’une carte. L’entreprise dit avoir sécurisé l’environnement, prévenu la Commission de protection des données personnelles et contacté les personnes potentiellement concernées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:59.979Z",
+  "createdAt": "2026-12-22T09:43:59.979Z",
+  "updatedAt": "2026-12-22T09:43:59.979Z"
+}

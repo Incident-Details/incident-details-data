@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15356",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-payex",
+    "hash": "cde2d0b52bd25ae2efd11db67decc0c0575eae0589415815926064bcc452190a"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "SE"
+  ],
+  "figures": {
+    "peopleAffected": 200000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "PayEx"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51004",
+      "name": "PayEx"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51003",
+      "name": "Coop Sverige"
+    }
+  ],
+  "references": [
+    "https://computersweden.se/article/4262406/uppgifter-om-200-000-coop-kunder-kan-ha-lackt-ut.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "PayEx: breach exposes data of 200,000 Coop card holders",
+      "summary": "Swedish payments company PayEx, which operates the Coop Matkonto card for Coop, suffered a large data breach in which names, email addresses, phone numbers and personal identity numbers of more than 200,000 current and former card holders may have been taken, Computer Sweden reported on 17 December 2026. PayEx temporarily blocked online purchases with the card, which still works in shops, and the incident was reported to the data protection authority IMY. How the attackers got in has not been disclosed."
+    },
+    "fr": {
+      "title": "PayEx : une fuite expose les données de 200 000 titulaires de carte Coop",
+      "summary": "La société suédoise de paiement PayEx, qui gère la carte Coop Matkonto pour Coop, a subi une importante fuite au cours de laquelle les noms, e-mails, téléphones et numéros d'identité personnels de plus de 200 000 titulaires actuels et anciens ont pu être dérobés, selon Computer Sweden le 17 décembre 2026. PayEx a suspendu temporairement les achats en ligne avec la carte, qui fonctionne toujours en magasin, et l'incident a été signalé à l'autorité IMY. Le mode d'intrusion n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:59.347Z",
+  "createdAt": "2026-12-22T09:43:59.348Z",
+  "updatedAt": "2026-12-22T09:43:59.348Z"
+}

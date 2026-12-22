@@ -1,0 +1,49 @@
+{
+  "id": "INC-2026-15414",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-carnegie-mellon-university",
+    "hash": "d1e067a74cad2cf7707f9ba3011d525089474f5583ccfced30dc0b698d0527d3"
+  },
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Carnegie Mellon University"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-11361",
+      "name": "Carnegie Mellon University"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/carnegie-mellon-university-cyberattack/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Carnegie Mellon University: cyberattack forces network shutdowns",
+      "summary": "Carnegie Mellon University in Pittsburgh told students and staff in a message on 19 December 2026, reported by WPXI, that a cyberattack that spread overnight had led it to shut parts of its network, disrupting VPN and departmental services; remote access to critical services was restored on 21 December, DysruptionHub reported. Officials believe the attacker was trying to obtain login information and suspect AI was used, citing new persistence mechanisms and the speed of the compromise. Whether data was taken is not yet known."
+    },
+    "fr": {
+      "title": "Université Carnegie Mellon : une cyberattaque impose des coupures réseau",
+      "summary": "L'université Carnegie Mellon (Pittsburgh) a informé étudiants et personnels dans un message du 19 décembre 2026, rapporté par WPXI, qu'une cyberattaque propagée pendant la nuit l'avait conduite à couper des parties de son réseau, perturbant le VPN et des services de départements ; l'accès à distance aux services essentiels a été rétabli le 21 décembre, selon DysruptionHub. Les responsables pensent que l'attaquant cherchait des identifiants et soupçonnent l'usage de l'IA, évoquant de nouveaux mécanismes de persistance et une compromission rapide. On ne sait pas encore si des données ont été dérobées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:04.549Z",
+  "createdAt": "2026-12-22T09:44:04.550Z",
+  "updatedAt": "2026-12-22T09:44:04.550Z"
+}

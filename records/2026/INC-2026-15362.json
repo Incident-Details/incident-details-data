@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-15362",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-amp-bank",
+    "hash": "92cda932c3bb64c71fbc0202c4f4c8245daabbbb06b90394d3a61462ac5157a7"
+  },
+  "eventKey": "chain:id-2026-12-18-simpology",
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "figures": {
+    "peopleAffected": 4950
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "AMP Bank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51031",
+      "name": "AMP Bank"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51032",
+      "name": "Simpology",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15400",
+      "createdAt": "2026-12-22T09:46:03.455Z"
+    }
+  ],
+  "references": [
+    "https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
+  ],
+  "texts": {
+    "en": {
+      "title": "AMP Bank: 4,950 home-loan applicants' data taken via Simpology",
+      "summary": "AMP Bank said a breach of Simpology, the third-party platform brokers use to submit its home-loan applications, gave an unauthorised party access to data on 4,950 applicants, iTnews reported on 18 December 2026. The bank said the data vary by customer and include identity document details such as driver's licences, passports and Medicare cards, names, contact details and mortgage application records. AMP said it was still establishing what was accessed for each customer and was working with Simpology to contact those affected."
+    },
+    "fr": {
+      "title": "AMP Bank : données de 4 950 demandeurs de prêt dérobées via Simpology",
+      "summary": "AMP Bank a indiqué qu’une intrusion chez Simpology, la plateforme tierce que les courtiers utilisent pour déposer ses demandes de prêt immobilier, avait permis à un tiers non autorisé d’accéder aux données de 4 950 demandeurs, selon iTnews le 18 décembre 2026. La banque précise que les données varient selon les clients et comprennent des informations de pièces d’identité (permis de conduire, passeports, cartes Medicare), des noms, des coordonnées et des dossiers de demande de prêt. AMP dit chercher encore à établir ce qui a été consulté pour chaque client et travailler avec Simpology pour contacter les personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:59.909Z",
+  "createdAt": "2026-12-22T09:43:59.909Z",
+  "updatedAt": "2026-12-22T09:43:59.909Z"
+}

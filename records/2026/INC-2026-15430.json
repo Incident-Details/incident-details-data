@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-15430",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-alut",
+    "hash": "b84e40d05b2c206c64d42843148485c662c78953d3e57e14d5d965be2c0cdd4c"
+  },
+  "disclosedOn": "2026-12-20",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "IL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "ALUT"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51100",
+      "name": "ALUT"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51098",
+      "name": "ActiveTrail",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15429",
+      "createdAt": "2026-12-22T09:46:03.826Z"
+    }
+  ],
+  "references": [
+    "https://www.ynet.co.il/digital/article/bkd4p9szqe"
+  ],
+  "texts": {
+    "en": {
+      "title": "ALUT: contact details leaked through ActiveTrail",
+      "summary": "ALUT, the Israeli non-profit for people on the autism spectrum, said a leak of names, phone numbers and email addresses stemmed from the breach at email marketing provider ActiveTrail, Ynet reported on 20 December 2026. No number of people concerned has been given."
+    },
+    "fr": {
+      "title": "ALUT : des coordonnées fuitées via ActiveTrail",
+      "summary": "ALUT, l'association israélienne pour les personnes autistes, a indiqué qu'une fuite de noms, téléphones et adresses e-mail provenait de l'intrusion chez le prestataire d'e-mailing ActiveTrail, selon Ynet le 20 décembre 2026. Aucun nombre de personnes concernées n'a été donné."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:06.111Z",
+  "createdAt": "2026-12-22T09:44:06.112Z",
+  "updatedAt": "2026-12-22T09:44:06.112Z"
+}

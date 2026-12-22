@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15405",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-vast-data",
+    "hash": "7a79e1f918557c9263909a5c6717b151f9bd7b99b4f7910654451194e4d927da"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "IL"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Vast Data"
+  },
+  "actorNames": [
+    "Handsome Boy Hacking Club"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51075",
+      "name": "Vast Data"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01323",
+      "name": "Handsome Boy Hacking Club",
+      "basis": "self-claimed",
+      "source": "https://www.calcalistech.com/ctechnews/article/ozrcmahci"
+    }
+  ],
+  "references": [
+    "https://www.calcalistech.com/ctechnews/article/ozrcmahci"
+  ],
+  "texts": {
+    "en": {
+      "title": "Vast Data: Handsome Boy Hacking Club claims leak of 300,000 records",
+      "summary": "The Handsome Boy Hacking Club listed Israeli AI storage company Vast Data on its leak site on 18 December 2026 and claims to have breached its systems and leaked a database of hundreds of thousands of personal records, which ransomware trackers put at about 317,000 and DarkWebInformer at more than 300,000 from Vast Data's Salesforce, Calcalist reported on 20 December. There is no independent confirmation that the data comes from Vast Data, and the company had issued no statement."
+    },
+    "fr": {
+      "title": "Vast Data : Handsome Boy Hacking Club revendique la fuite de 300 000 fiches",
+      "summary": "Le Handsome Boy Hacking Club a inscrit l'entreprise israélienne de stockage pour l'IA Vast Data sur son site de fuite le 18 décembre 2026 et affirme avoir pénétré ses systèmes et publié une base de centaines de milliers de fiches personnelles, que des sites de suivi évaluent à environ 317 000 et DarkWebInformer à plus de 300 000 issues du Salesforce de Vast Data, selon Calcalist le 20 décembre. Rien ne confirme de façon indépendante que les données proviennent de Vast Data, qui n'avait fait aucune déclaration."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:03.911Z",
+  "createdAt": "2026-12-22T09:44:03.911Z",
+  "updatedAt": "2026-12-22T09:44:03.911Z"
+}

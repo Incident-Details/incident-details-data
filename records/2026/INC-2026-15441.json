@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-15441",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-national-library-of-israel",
+    "hash": "83d54421ed9e3267d191f093978bccebe662912ef61c9107a4f4435b8cd8e8a0"
+  },
+  "disclosedOn": "2026-12-20",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "IL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "National Library of Israel"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51099",
+      "name": "National Library of Israel"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51098",
+      "name": "ActiveTrail",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15429",
+      "createdAt": "2026-12-22T09:46:03.888Z"
+    }
+  ],
+  "references": [
+    "https://www.ynet.co.il/digital/article/bkd4p9szqe"
+  ],
+  "texts": {
+    "en": {
+      "title": "National Library of Israel: subscribers' details leaked at ActiveTrail",
+      "summary": "The National Library of Israel notified subscribers on 20 December 2026 that their names, email addresses and, in some cases, phone numbers, cities and addresses had apparently leaked in a security incident at its email marketing provider ActiveTrail, Ynet reported. The library said its own systems were not breached and that no card or other financial data was involved; the number of subscribers concerned is not known."
+    },
+    "fr": {
+      "title": "Bibliothèque nationale d'Israël : données d'abonnés fuitées chez ActiveTrail",
+      "summary": "La Bibliothèque nationale d'Israël a informé ses abonnés le 20 décembre 2026 que leurs noms, adresses e-mail et, dans certains cas, téléphones, villes et adresses avaient apparemment fuité lors d'un incident de sécurité chez son prestataire d'e-mailing ActiveTrail, selon Ynet. La bibliothèque affirme que ses propres systèmes n'ont pas été piratés et qu'aucune donnée de carte ou financière n'est en cause ; le nombre d'abonnés concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:06.984Z",
+  "createdAt": "2026-12-22T09:44:06.984Z",
+  "updatedAt": "2026-12-22T09:44:06.984Z"
+}

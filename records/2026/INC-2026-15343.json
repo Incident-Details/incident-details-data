@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15343",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-fanbox",
+    "hash": "1ea691983b9d716b47fff6e772e2479c9da8b3a6bc46d1f70c89652507b08a62"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-03",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information",
+    "retail"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Fanbox"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51014",
+      "name": "Fanbox"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210378",
+    "https://fanbox.kr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fanbox: creator-fan platform breached, all earlier members affected",
+      "summary": "Fanbox, a Korean platform where creators talk to fans and sell goods, said on its website on 17 December 2026 that an attacker had exploited a flaw in its mobile product search on 3 December and, using a hijacked administrator account, viewed or downloaded member, order, settlement and seller data, DailySecu reported. Every member who joined before 3 December is affected, as are some non-member order recipients; the company gave no count. The data includes IDs, names, phones, emails, addresses and purchase totals, some encrypted passwords, order and delivery details from 11 November to 3 December, partly masked seller business and bank account numbers, and administrator accounts whose passwords were stored unencrypted; no resident numbers or card data. It reported to KISA on 4 December."
+    },
+    "fr": {
+      "title": "Fanbox : la plateforme créateurs-fans piratée, tous les anciens membres touchés",
+      "summary": "Fanbox, plateforme coréenne où les créateurs échangent avec leurs fans et vendent des produits, a annoncé sur son site le 17 décembre 2026 qu'un attaquant avait exploité le 3 décembre une faille de sa recherche de produits mobile puis, au moyen d'un compte administrateur détourné, consulté ou téléchargé les données des membres, des commandes, des règlements et des vendeurs, selon DailySecu. Tous les membres inscrits avant le 3 décembre sont concernés, ainsi que certains destinataires de commandes non membres ; aucun chiffre n'a été donné. Sont en cause identifiants, noms, téléphones, e-mails, adresses et montants d'achat, certains mots de passe chiffrés, les commandes et livraisons du 11 novembre au 3 décembre, les numéros d'entreprise et de compte bancaire des vendeurs partiellement masqués, et des comptes administrateurs dont les mots de passe étaient stockés en clair ; ni numéros d'identité ni cartes. L'incident a été signalé à la KISA le 4 décembre."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:58.378Z",
+  "createdAt": "2026-12-22T09:43:58.378Z",
+  "updatedAt": "2026-12-22T09:43:58.378Z"
+}

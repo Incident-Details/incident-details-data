@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15420",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-kamera-express",
+    "hash": "39fcc9f11fee8e1f3904e54dbfebd62605cabd4d96cd34455d6c9a38700e3ae6"
+  },
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Kamera Express"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51088",
+      "name": "Kamera Express"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://www.ghacks.net/nl/2026/12/19/datalek-yotpo-ikea-kamera-express/",
+      "createdAt": "2026-12-22T09:44:05.050Z"
+    }
+  ],
+  "references": [
+    "https://www.ghacks.net/nl/2026/12/19/datalek-yotpo-ikea-kamera-express/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kamera Express: customer order data taken in the Yotpo breach",
+      "summary": "Kamera Express told customers that data it had passed to Yotpo, the provider that collects its product reviews, was accessed by an unauthorised party in the breach of Yotpo's systems. According to gHacks on 19 December 2026, citing Draadbreuk, the Dutch camera retailer emailed customers that names, email addresses, phone numbers and order details were viewed at an outside review service, which Hart van Nederland identifies as Yotpo (the email itself does not name it). The retailer reported the leak to the Dutch data protection authority. Passwords and payment details are not involved, according to the notice; no number of people affected has been given."
+    },
+    "fr": {
+      "title": "Kamera Express : des données de commandes clients dérobées lors de la fuite chez Yotpo",
+      "summary": "Kamera Express a informé ses clients que des données transmises à Yotpo, le prestataire qui recueille ses avis produits, ont été consultées par un tiers non autorisé lors de l'intrusion dans les systèmes de Yotpo. Selon gHacks le 19 décembre 2026, citant Draadbreuk, le distributeur néerlandais d'appareils photo a informé ses clients par e-mail que des noms, adresses e-mail, numéros de téléphone et données de commande ont été consultés chez un service d'avis externe, que Hart van Nederland identifie comme Yotpo (l'e-mail ne le nomme pas). Le distributeur a signalé la fuite à l'Autorité néerlandaise de protection des données. Selon la notification, ni les mots de passe ni les données de paiement ne sont concernés ; aucun nombre de personnes touchées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:05.047Z",
+  "createdAt": "2026-12-22T09:44:05.047Z",
+  "updatedAt": "2026-12-22T09:44:05.047Z"
+}

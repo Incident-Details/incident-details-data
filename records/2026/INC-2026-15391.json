@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15391",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-otterbox",
+    "hash": "26e3ee5dc927b048cb4cd62619b2200bebc54e3f3a2fc0e143c99d46561bf4a9"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Otter Products"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51061",
+      "name": "Otter Products"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://techbuzzireland.com/2026/12/18/otterbox-suffers-data-breach-at-yotpo/",
+      "createdAt": "2026-12-22T09:44:02.724Z"
+    }
+  ],
+  "references": [
+    "https://techbuzzireland.com/2026/12/18/otterbox-suffers-data-breach-at-yotpo/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Otter Products: customer order data taken in the Yotpo breach",
+      "summary": "Otter Products told customers that data it had passed to Yotpo, the provider that collects its product reviews, was accessed by an unauthorised party in the breach of Yotpo's systems. Its customer email, reproduced by techbuzzireland.com on 18 December 2026, says the phone-case maker learned on 14 December that customer data had been accessed, after Yotpo found on 10 December that a third party had entered its internal systems; order and product details such as order IDs and product names may have been accessed. Passwords and payment details are not involved, according to the notice; no number of people affected has been given."
+    },
+    "fr": {
+      "title": "Otter Products : des données de commandes clients dérobées lors de la fuite chez Yotpo",
+      "summary": "Otter Products a informé ses clients que des données transmises à Yotpo, le prestataire qui recueille ses avis produits, ont été consultées par un tiers non autorisé lors de l'intrusion dans les systèmes de Yotpo. Son e-mail aux clients, reproduit par techbuzzireland.com le 18 décembre 2026, indique que le fabricant de coques a appris le 14 décembre que des données clients avaient été consultées, après que Yotpo eut constaté le 10 décembre l'intrusion d'un tiers dans ses systèmes internes ; les détails de commandes et de produits, comme les numéros de commande et noms de produits, ont pu être consultés. Selon la notification, ni les mots de passe ni les données de paiement ne sont concernés ; aucun nombre de personnes touchées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:02.721Z",
+  "createdAt": "2026-12-22T09:44:02.721Z",
+  "updatedAt": "2026-12-22T09:44:02.721Z"
+}

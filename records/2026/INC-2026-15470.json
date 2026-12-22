@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-15470",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-simone-perele",
+    "hash": "b0dab4974dd0476a3f326e6b94f54e52814d3794227cc4af16b8fbbcca7f9a47"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Simone Pérèle"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51135",
+      "name": "Simone Pérèle"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://bonjourlafuite.eu.org/img/simone-perele.png",
+      "createdAt": "2026-12-22T09:44:09.487Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#simone-perele-2026-12-21",
+    "https://bonjourlafuite.eu.org/img/simone-perele.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Simone Pérèle: customer order data taken in the Yotpo breach",
+      "summary": "Simone Pérèle told customers that data it had passed to Yotpo, the provider that collects its product reviews, was accessed by an unauthorised party in the breach of Yotpo's systems. The notice, published by the tracker Bonjour la fuite on 21 December 2026, says Yotpo employees were caught by a fraudulent message and their credentials used to download files holding names, email addresses, phone numbers where given, and order numbers, dates and items. The lingerie brand says postal addresses were not included and that it has renewed the technical keys linking its tools to Yotpo. Passwords and payment details are not involved, according to the notice; no number of people affected has been given."
+    },
+    "fr": {
+      "title": "Simone Pérèle : des données de commandes clients dérobées lors de la fuite chez Yotpo",
+      "summary": "Simone Pérèle a informé ses clients que des données transmises à Yotpo, le prestataire qui recueille ses avis produits, ont été consultées par un tiers non autorisé lors de l'intrusion dans les systèmes de Yotpo. La notification, publiée par le site Bonjour la fuite le 21 décembre 2026, indique que des salariés de Yotpo ont été piégés par un message frauduleux et que leurs identifiants ont servi à télécharger des fichiers contenant les noms, adresses e-mail, numéros de téléphone s'ils étaient renseignés, ainsi que le numéro, la date et le détail des commandes. La marque de lingerie précise que les adresses postales ne figurent pas dans ces fichiers et qu'elle a renouvelé les clés d'accès techniques entre ses outils et Yotpo. Selon la notification, ni les mots de passe ni les données de paiement ne sont concernés ; aucun nombre de personnes touchées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:09.484Z",
+  "createdAt": "2026-12-22T09:44:09.484Z",
+  "updatedAt": "2026-12-22T09:44:09.484Z"
+}

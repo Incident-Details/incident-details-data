@@ -1,0 +1,83 @@
+{
+  "id": "INC-2026-15340",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-csg-forte",
+    "hash": "c7c8689b04ffc6590b5598d2bf82d6b0d468f46cc3c719a0f4544d66440053aa"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "FORTÉ"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-47474",
+      "name": "FORTÉ"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51006",
+      "name": "Rentvine"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51007",
+      "name": "Buildium"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51008",
+      "name": "Mecklenburg County"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51009",
+      "name": "Buncombe County"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51010",
+      "name": "Town of Southold"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51011",
+      "name": "CivicPlus"
+    }
+  ],
+  "references": [
+    "https://status.forte.net/incidents/wzjdg4q11kvh",
+    "https://dysruptionhub.com/csg-forte-cyber-government-payments/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "CSG Forte: security incident halts payment processing",
+      "summary": "Payment processor Forte, part of CSG, reported degraded service on its status page late on 16 December 2026 (Pacific time) and from 17 December described an ongoing security incident handled with outside cybersecurity firms, with online bill payment, card terminals, ACH, reporting and settlement affected. On 21 December it said services were being restored in phases and that transactions would be declined until that was done. DysruptionHub reported that property-management platforms Rentvine and Buildium, Mecklenburg and Buncombe counties in North Carolina, the Town of Southold in New York and CivicPlus customers lost card or online payments; Forte has not said whether data was taken."
+    },
+    "fr": {
+      "title": "CSG Forte : un incident de sécurité bloque le traitement des paiements",
+      "summary": "Le prestataire de paiement Forte, filiale de CSG, a signalé une dégradation de service sur sa page d'état le 16 décembre 2026 au soir (heure du Pacifique), puis à partir du 17 décembre un incident de sécurité en cours, traité avec des sociétés de cybersécurité externes, touchant le paiement de factures en ligne, les terminaux de carte, l'ACH, les rapports et le règlement. Le 21 décembre, il indiquait rétablir les services par étapes, les transactions étant refusées jusque-là. Selon DysruptionHub, les plateformes de gestion locative Rentvine et Buildium, les comtés de Mecklenburg et Buncombe (Caroline du Nord), la ville de Southold (New York) et des clients de CivicPlus ont perdu les paiements par carte ou en ligne ; Forte n'a pas dit si des données ont été prises."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:58.014Z",
+  "createdAt": "2026-12-22T09:43:58.015Z",
+  "updatedAt": "2026-12-22T09:43:58.015Z"
+}

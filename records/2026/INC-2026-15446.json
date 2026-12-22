@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15446",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-unis-cite",
+    "hash": "449ebe3a8bcbe9e36ca77e77fc500ddbe21b21377c3564bd379c622b0a2279c6"
+  },
+  "disclosedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Unis Cité"
+  },
+  "actorNames": [
+    "camillelellouche"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-02949",
+      "name": "Unis Cité"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01632",
+      "name": "camillelellouche",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/unis-cite-un-hacker-diffuse-plus-de-21-000-documents-confidentiels/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/unis-cite-un-hacker-diffuse-plus-de-21-000-documents-confidentiels/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Unis-Cité: forum user posts archive of 21,664 documents",
+      "summary": "On 20 December 2026 a forum user calling himself camillelellouche posted an archive of about 260 MB that he says holds 21,664 PDF documents from Unis-Cité, the French civic-service association. As proof he released an invoice from its Pays de la Loire branch dated 17 December 2026, showing participants' names and attendance dates, the billed organisation, amounts and the branch's bank details; Cyberattaque.org found its administrative details consistent with the Nantes office. The rest of the archive has not been verified and the association has made no public statement; this is separate from the leak claimed in February 2026."
+    },
+    "fr": {
+      "title": "Unis-Cité : une archive de 21 664 documents publiée sur un forum",
+      "summary": "Le 20 décembre 2026, un utilisateur de forum se présentant comme camillelellouche a mis en ligne une archive d'environ 260 Mo qu'il dit contenir 21 664 documents PDF d'Unis-Cité, l'association pionnière du service civique. En preuve, il a publié une facture de l'antenne Pays de la Loire datée du 17 décembre 2026 mentionnant des noms de participants et leurs dates de présence, la structure facturée, les montants et les coordonnées bancaires de l'antenne ; Cyberattaque.org a constaté la cohérence des mentions administratives avec l'établissement nantais. Le reste de l'archive n'a pas été vérifié et l'association ne s'est pas exprimée ; cette affaire est distincte de la fuite revendiquée en février 2026."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:07.366Z",
+  "createdAt": "2026-12-22T09:44:07.366Z",
+  "updatedAt": "2026-12-22T09:44:07.366Z"
+}

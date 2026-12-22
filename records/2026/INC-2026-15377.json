@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15377",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-joe-bonus-club",
+    "hash": "f5dce78aeb0d9c5127a2a770d05dbd760dc32c48f1d7b21acc7c641e5ac0b529"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "AT"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "jö Bonus Club"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51045",
+      "name": "jö Bonus Club"
+    }
+  ],
+  "references": [
+    "https://www.news.at/wirtschaft/it-panne-bei-jo-app",
+    "https://www.leadersnet.at/news/106863,billa-entschaedigt-kunden-nach-joe-app-panne.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "jö Bonus Club: app fault shows members other people's details",
+      "summary": "During a technical fault in the jö Bonus Club app that began on 17 December 2026, some members saw other members' names, addresses and phone numbers, the Rewe-owned loyalty programme told APA on 18 December, calling them temporary individual cases and saying there was no sign of a cyberattack or systematic data extraction, News.at reported. Several app functions were switched off and members were asked to log out; a report was filed with the Austrian data protection authority, according to profil as cited by Leadersnet. The app was back on 21 December; the programme has about 4.7 million members and no number of affected people has been given."
+    },
+    "fr": {
+      "title": "jö Bonus Club : une panne de l'appli affiche les données d'autres membres",
+      "summary": "Lors d'une panne de l'application jö Bonus Club commencée le 17 décembre 2026, des membres ont vu les noms, adresses et téléphones d'autres membres, a indiqué le 18 décembre à l'APA le programme de fidélité du groupe Rewe, qui parle de cas isolés temporaires et dit n'avoir aucun signe de cyberattaque ni d'extraction systématique, selon News.at. Plusieurs fonctions ont été coupées et les membres invités à se déconnecter ; une notification a été adressée à l'autorité autrichienne de protection des données, selon profil cité par Leadersnet. L'application est revenue le 21 décembre ; le programme compte environ 4,7 millions de membres et aucun nombre de personnes touchées n'a été donné."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:01.195Z",
+  "createdAt": "2026-12-22T09:44:01.195Z",
+  "updatedAt": "2026-12-22T09:44:01.195Z"
+}

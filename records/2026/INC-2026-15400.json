@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15400",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-simpology",
+    "hash": "7ed4ac5e8d83069a5cafd17e7d08969013f3a5197b27e806c2b72a6c5724f87d"
+  },
+  "eventKey": "chain:id-2026-12-18-simpology",
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "downstreamOrgs": 1
+  },
+  "victim": {
+    "name": "Simpology"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51032",
+      "name": "Simpology"
+    }
+  ],
+  "references": [
+    "https://www.itnews.com.au/news/amp-bank-home-loan-customers-caught-in-data-breach-631200?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
+  ],
+  "texts": {
+    "en": {
+      "title": "Simpology: home-loan platform breached, one lender's data taken",
+      "summary": "Australian mortgage technology firm Simpology, whose engine underpins a home-loan application and lodgement platform used by brokers, confirmed that an attacker retrieved data relating to one of its lender customers and said it was working directly with that customer, iTnews reported on 18 December 2026. The lender, AMP Bank, said 4,950 home-loan applicants were affected, with identity document details, contact details and mortgage application records involved. Simpology has not said how the attacker got in."
+    },
+    "fr": {
+      "title": "Simpology : plateforme de prêts immobiliers piratée, données d’un prêteur dérobées",
+      "summary": "L’éditeur australien Simpology, dont le moteur sert de base à une plateforme de dépôt de demandes de prêt immobilier utilisée par les courtiers, a confirmé qu’un attaquant avait récupéré des données liées à l’un de ses clients prêteurs et dit travailler directement avec ce client, selon iTnews le 18 décembre 2026. Le prêteur, AMP Bank, indique que 4 950 demandeurs de prêt sont touchés, avec des informations de pièces d’identité, des coordonnées et des dossiers de demande de prêt. Simpology n’a pas indiqué comment l’attaquant s’est introduit."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:03.405Z",
+  "createdAt": "2026-12-22T09:44:03.405Z",
+  "updatedAt": "2026-12-22T09:46:04.191Z"
+}

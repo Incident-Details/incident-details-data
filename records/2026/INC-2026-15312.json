@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15312",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-14-hanmi-pharmaceutical",
+    "hash": "0c11801a9feb988d7976dd4ead91fd93dbaac4b1c7eb03ed39065d7366299572"
+  },
+  "eventKey": "hanmi-group-2026-12-10",
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Hanmi Pharmaceutical"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50970",
+      "name": "Hanmi Pharmaceutical"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148151",
+    "https://www.mt.co.kr/en/thebio/2026/12/14/2026121420155430982"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hanmi Pharmaceutical: customer documents taken in cyberattack",
+      "summary": "Hanmi Pharmaceutical said in a notice on 14 December 2026 that an unauthorised outsider had made abnormal system calls at about 3 a.m. on 10 December and taken out documents holding personal data, which it found on 11 December, Boan News and MoneyToday reported; its holding company Hanmi Science and affiliate OnlinePharm posted similar notices. Items possibly exposed include names, phones, emails, dates of birth, gender, addresses, bank account and resident registration numbers, licence numbers, shareholdings, health and medical information, workplaces and job titles; the scale is not known. Security researchers later saw traces of exploitation of the NemesIIS server flaw at Hanmi Pharmaceutical and Hanmi Science, but Boan News says no link to this leak has been shown."
+    },
+    "fr": {
+      "title": "Hanmi Pharmaceutical : documents clients dérobés lors d'une cyberattaque",
+      "summary": "Hanmi Pharmaceutical a indiqué dans un avis du 14 décembre 2026 qu'un tiers non autorisé avait effectué des appels système anormaux le 10 décembre vers 3 h et emporté des documents contenant des données personnelles, ce qu'il a découvert le 11 décembre, selon Boan News et MoneyToday ; sa holding Hanmi Science et sa filiale OnlinePharm ont publié des avis semblables. Pourraient être concernés noms, téléphones, e-mails, dates de naissance, sexe, adresses, numéros de compte bancaire et d'enregistrement de résident, numéros de licence, actions détenues, informations de santé, employeurs et fonctions ; l'ampleur n'est pas connue. Des chercheurs ont ensuite relevé des traces d'exploitation de la faille serveur NemesIIS chez Hanmi Pharmaceutical et Hanmi Science, mais selon Boan News aucun lien avec cette fuite n'est établi."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:54.886Z",
+  "createdAt": "2026-12-22T09:43:54.887Z",
+  "updatedAt": "2026-12-22T09:43:54.887Z"
+}

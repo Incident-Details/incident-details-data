@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15408",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-wellsky",
+    "hash": "884f34d2d0939a7b679bfae8e6148278d9971d8e4507a60db071565db9a55347"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "WellSky"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51078",
+      "name": "WellSky"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/wellsky-home-care-cybersecurity-outage/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "WellSky takes home care platforms offline after suspicious activity",
+      "summary": "WellSky, an Overland Park, Kansas, health software company, shut down its home health, hospice and personal care software on 17 December 2026 and said the next day that it had detected suspicious activity, DysruptionHub reported on 20 December. The platforms were still offline on 20 December while WellSky tested security changes with outside experts, leaving agencies without electronic scheduling, visit documentation and electronic visit verification. WellSky has not said whether patient or customer data was compromised or how many agencies lost access."
+    },
+    "fr": {
+      "title": "WellSky coupe ses plateformes de soins à domicile après une activité suspecte",
+      "summary": "WellSky, éditeur de logiciels de santé basé à Overland Park (Kansas), a arrêté le 17 décembre 2026 ses logiciels de soins à domicile, de soins palliatifs et d'aide à la personne, puis indiqué le lendemain avoir détecté une activité suspecte, selon DysruptionHub le 20 décembre. Les plateformes étaient toujours coupées le 20 décembre, WellSky testant des mesures de sécurité avec des experts externes, privant les agences de planification, de dossiers de visite et de vérification électronique des visites. WellSky n'a pas dit si des données de patients ou de clients avaient été compromises, ni combien d'agences étaient privées d'accès."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:04.113Z",
+  "createdAt": "2026-12-22T09:44:04.113Z",
+  "updatedAt": "2026-12-22T09:44:04.113Z"
+}

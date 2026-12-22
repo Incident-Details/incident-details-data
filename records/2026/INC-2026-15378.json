@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15378",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-ked-global",
+    "hash": "e1cddaa88a40e58564cb3bf8a340427874d8da41b0fba35bca60c16e95bf6791"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-07",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "malware"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 48992
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "KED Global"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51047",
+      "name": "KED Global"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210373",
+    "https://www.kedglobal.com"
+  ],
+  "texts": {
+    "en": {
+      "title": "KED Global: data of 4,699 members and 44,293 newsletter readers taken",
+      "summary": "KED Global, the English-language news platform of the Korea Economic Daily, said in an apology notice on 18 December 2026 that an attacker had taken personal data of 4,699 members and 44,293 newsletter subscribers, DailySecu reported; it has not said whether the two groups overlap. According to the notice, malware was planted on the cloud server it uses from about 4 a.m. on 7 December and data was sent out on 15 and 16 December; the company noticed on the evening of the 16th. Members' names, emails, countries, subscription and login details and, for some, employer, job title and asset-class interests were taken, newsletter readers' names, emails and countries; encrypted passwords and card data were not. It reported to KISA and the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "KED Global : données de 4 699 membres et 44 293 abonnés dérobées",
+      "summary": "KED Global, la plateforme d'information en anglais du Korea Economic Daily, a indiqué dans un avis d'excuses du 18 décembre 2026 qu'un attaquant avait dérobé les données personnelles de 4 699 membres et de 44 293 abonnés à sa lettre d'information, selon DailySecu ; elle ne précise pas si les deux groupes se recoupent. D'après l'avis, un logiciel malveillant a été installé sur le serveur cloud qu'elle utilise à partir du 7 décembre vers 4 h, et les données ont été exfiltrées les 15 et 16 décembre ; l'entreprise s'en est aperçue le 16 au soir. Ont été pris les noms, e-mails, pays, informations d'abonnement et de connexion des membres et, pour certains, leur employeur, leur poste et leurs classes d'actifs suivies, ainsi que les noms, e-mails et pays des abonnés ; ni mots de passe chiffrés ni données de carte. Elle a prévenu la KISA et la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:01.313Z",
+  "createdAt": "2026-12-22T09:44:01.313Z",
+  "updatedAt": "2026-12-22T09:44:01.313Z"
+}

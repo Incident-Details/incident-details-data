@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15301",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-jetro",
+    "hash": "348ffcdc7114e1b22e97ce2094a4c2038272a9ba9594782de8b02f692d42969c"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-11-15",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 16215
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Japan External Trade Organization"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50958",
+      "name": "Japan External Trade Organization"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/22/57123.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "JETRO: customer-details page breached, 16,215 people's data viewed",
+      "summary": "The Japan External Trade Organization (JETRO) announced on 10 December 2026 that a third party had accessed the page its customers use to register, check and change their details on 15 November, and that it found traces of personal data being viewed, according to ScanNetSecurity. The data of 16,215 people was viewed: names, email addresses, company names and addresses, branches, departments and titles, office and mobile phone numbers. JETRO suspended the page after detecting the suspicious access and keeps it closed while it investigates with security experts."
+    },
+    "fr": {
+      "title": "JETRO : page de gestion des clients piratée, 16 215 personnes concernées",
+      "summary": "L'Organisation japonaise du commerce extérieur (JETRO) a annoncé le 10 décembre 2026 qu'un tiers avait accédé le 15 novembre à la page permettant à ses clients d'enregistrer, consulter et modifier leurs informations, et qu'elle avait relevé des traces de consultation de données personnelles, selon ScanNetSecurity. Les données de 16 215 personnes ont été consultées : nom, e-mail, nom et adresse de l'entreprise, agence, service et fonction, téléphones professionnel et mobile. La JETRO a suspendu la page dès la détection de l'accès suspect et la maintient fermée pendant l'enquête menée avec des experts en sécurité."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:53.774Z",
+  "createdAt": "2026-12-22T09:43:53.774Z",
+  "updatedAt": "2026-12-22T09:43:53.774Z"
+}

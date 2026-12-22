@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-15460",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-l-express",
+    "hash": "c26d97db50d6cdbd1f5669ce0f56b1e87ac24d28e6ac046b58442b688ad53ceb"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "L'Express"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51058",
+      "name": "L'Express"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51035",
+      "name": "Opper",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15390",
+      "createdAt": "2026-12-22T09:46:03.221Z"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/"
+  ],
+  "texts": {
+    "en": {
+      "title": "L'Express: subscriber data hit in the Opper attack",
+      "summary": "According to Cyberattaque.org on 21 December 2026, L'Express told readers of unauthorised access to the IT environment of its subscription-management provider and temporarily suspended access to the accounts concerned. The newspaper's subscription software is supplied by Opper, whose platform was attacked on 18 and 19 December 2026 in an incident touching more than a hundred titles; no number of affected readers has been given."
+    },
+    "fr": {
+      "title": "L'Express : des données d'abonnés touchées par l'attaque contre Opper",
+      "summary": "Selon Cyberattaque.org le 21 décembre 2026, L'Express a informé ses lecteurs d'un accès non autorisé à l'environnement informatique de son prestataire de gestion des abonnements et a suspendu temporairement l'accès aux comptes concernés. Le logiciel d'abonnement du titre est fourni par Opper, dont la plateforme a été attaquée les 18 et 19 décembre 2026 dans un incident touchant plus d'une centaine de titres ; aucun nombre de lecteurs concernés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:08.625Z",
+  "createdAt": "2026-12-22T09:44:08.626Z",
+  "updatedAt": "2026-12-22T09:44:08.626Z"
+}

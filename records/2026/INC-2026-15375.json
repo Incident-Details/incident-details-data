@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-15375",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-icp-texinfine",
+    "hash": "701b3c15e6e963bddc12e80278bd37a9d00c2b3435eee143d69f89f681a7f467"
+  },
+  "disclosedOn": "2026-12-18",
+  "claim": {
+    "claimedOn": "2026-12-18"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "ICP-Texinfine"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51043",
+      "name": "ICP-Texinfine"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/laboratoires-texinfine-pres-de-28-000-comptes-clients-en-fuite-apres-une-cyberattaque/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/laboratoires-texinfine-pres-de-28-000-comptes-clients-en-fuite-apres-une-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "ICP-Texinfine: customer database published by Chimera",
+      "summary": "On 18 December 2026 the forum user Chimera published an archive of 282 CSV files attributed to ICP-Texinfine, a Lyon laboratory selling plant-based food supplements and cosmetics. Cyberattaque.org analysed the whole archive and found 27,591 user accounts with names, emails, phones, postal addresses, over 13,600 birth dates and 32-character password hashes (possibly MD5), invoices from September 2019 to October 2026, customer-service messages and data on practitioners linked to customer files. The latest activity in several tables dates from 29-30 October 2026; the company has made no public statement."
+    },
+    "fr": {
+      "title": "ICP-Texinfine : la base clients diffusée par Chimera",
+      "summary": "Le 18 décembre 2026, l'utilisateur de forum Chimera a diffusé une archive de 282 fichiers CSV attribuée à ICP-Texinfine, laboratoire lyonnais de compléments alimentaires et de cosmétiques d'origine végétale. Cyberattaque.org a analysé l'archive complète et y a trouvé 27 591 comptes utilisateurs avec noms, e-mails, téléphones, adresses postales, plus de 13 600 dates de naissance et empreintes de mots de passe de 32 caractères (possiblement MD5), des factures de septembre 2019 à octobre 2026, des échanges avec le service client et des informations sur des praticiens liés aux fiches clients. Les dernières activités de plusieurs tables datent des 29 et 30 octobre 2026 ; l'entreprise ne s'est pas exprimée publiquement."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:01.009Z",
+  "createdAt": "2026-12-22T09:44:01.010Z",
+  "updatedAt": "2026-12-22T09:44:01.010Z"
+}

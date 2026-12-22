@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15317",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-15-kansas-department-of-labor",
+    "hash": "c7fc851593d9592b7c11726b87adc09f651377ac69b303dfa15088479c7b1a31"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-12-07",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true,
+    "service": "halted",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Kansas Department of Labor"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50975",
+      "name": "Kansas Department of Labor"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/kansas-labor-cyberattack-disaster-declaration/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kansas Department of Labor: unemployment system attacked, claimant data taken",
+      "summary": "The Kansas Department of Labor detected suspicious activity on 7 December 2026 in its unemployment insurance system, which an outside vendor manages, cut public access the next day and in an update on 15 December said an AI agent had obtained personal information from the system, DysruptionHub reported. Anyone who filed a claim between 1 July 2018 and 9 December 2026 may be affected; names, birth dates, contact details, Social Security numbers and bank details may be involved, and no altered or fraudulent claims were found. Governor Laura Kelly declared a disaster emergency on 21 December as new claims remained blocked; the number of people affected has not been given."
+    },
+    "fr": {
+      "title": "Département du Travail du Kansas : système d'assurance chômage attaqué, données volées",
+      "summary": "Le département du Travail du Kansas a détecté le 7 décembre 2026 une activité suspecte dans son système d'assurance chômage, géré par un prestataire, a coupé l'accès public le lendemain et indiqué le 15 décembre qu'un agent d'IA avait obtenu des informations personnelles du système, selon DysruptionHub. Toute personne ayant déposé une demande entre le 1er juillet 2018 et le 9 décembre 2026 peut être concernée ; noms, dates de naissance, coordonnées, numéros de sécurité sociale et données bancaires peuvent être en cause, et aucune demande modifiée ou frauduleuse n'a été constatée. La gouverneure Laura Kelly a déclaré l'état de catastrophe le 21 décembre, les nouvelles demandes restant bloquées ; le nombre de personnes touchées n'a pas été donné."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:55.323Z",
+  "createdAt": "2026-12-22T09:43:55.323Z",
+  "updatedAt": "2026-12-22T09:43:55.323Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15476",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-22-juno-hair",
+    "hash": "02e1cef08656822d1f561bfbffad343dcbc61203a054664dccad54119e4a3e7b"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-16",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Juno Hair"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51142",
+      "name": "Juno Hair"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210428",
+    "https://www.junohair.com"
+  ],
+  "texts": {
+    "en": {
+      "title": "Juno Hair: website breach exposes customers, orders and inquiries",
+      "summary": "Juno Beauty, the company behind the Korean salon chain Juno Hair, said in a notice on its official website, reported by DailySecu on 22 December 2026, that unlawful outside access to the site around 16 December had led to a leak of customer data. Website members' names, login IDs, phones, emails, dates of birth and gender were taken, along with order data (recipients' names, phones and addresses, items, payment method, tracking numbers, preferred salon and stylist, delivery notes) and customer inquiries; resident registration numbers and card data were not. The company blocked the access path, moved to a temporary site and said its Juno app was not affected; it has not given a count."
+    },
+    "fr": {
+      "title": "Juno Hair : le site piraté, clients, commandes et demandes exposés",
+      "summary": "Juno Beauty, la société qui exploite la chaîne coréenne de salons Juno Hair, a indiqué dans un avis publié sur son site officiel, rapporté par DailySecu le 22 décembre 2026, qu'un accès extérieur illicite au site vers le 16 décembre avait entraîné une fuite de données clients. Ont été pris les noms, identifiants, téléphones, e-mails, dates de naissance et sexe des membres du site, ainsi que les données de commande (nom, téléphone et adresse des destinataires, articles, moyen de paiement, numéros de suivi, salon et coiffeur choisis, consignes de livraison) et les demandes adressées au service client ; ni numéros d'identité ni cartes. L'entreprise a bloqué l'accès, basculé vers un site provisoire et précise que son application Juno n'est pas touchée ; elle n'a donné aucun chiffre."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:09.929Z",
+  "createdAt": "2026-12-22T09:44:09.929Z",
+  "updatedAt": "2026-12-22T09:44:09.929Z"
+}

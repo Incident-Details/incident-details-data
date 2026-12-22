@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15456",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-euroguitar",
+    "hash": "3506f35364ffd46d34eca10ac61d89a9d1e1b761f9978f26dfd6121651b51fb8"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Euroguitar"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51122",
+      "name": "Euroguitar"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#euroguitar-2026-12-21",
+    "https://bonjourlafuite.eu.org/img/euroguitar.jpg"
+  ],
+  "texts": {
+    "en": {
+      "title": "Euroguitar: customer emails, phones and encrypted passwords copied",
+      "summary": "Online music shop Euroguitar told customers, in a notice listed by Bonjour la fuite on 21 December 2026, that its IT system was intruded upon in early December 2026 and that some personal data was copied: email addresses, mobile numbers where given, and passwords in encrypted form. Bank details are not involved, as the shop does not store them. No number of people affected has been given."
+    },
+    "fr": {
+      "title": "Euroguitar : e-mails, téléphones et mots de passe chiffrés de clients copiés",
+      "summary": "La boutique de musique en ligne Euroguitar a informé ses clients, dans un message recensé par Bonjour la fuite le 21 décembre 2026, que son système informatique avait subi une intrusion début décembre 2026 et que des données personnelles avaient été copiées : adresses e-mail, numéros de mobile s'ils étaient fournis et mots de passe sous forme chiffrée. Les données bancaires ne sont pas concernées, la boutique ne les conservant pas. Aucun nombre de personnes touchées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:08.198Z",
+  "createdAt": "2026-12-22T09:44:08.199Z",
+  "updatedAt": "2026-12-22T09:44:08.199Z"
+}

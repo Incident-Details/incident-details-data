@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15304",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-michigan-department-of-education",
+    "hash": "4a8884043bc2f29e48b09cb6cd694ebaa61d4062abaec102829588448216d2e3"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Michigan Department of Education"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50961",
+      "name": "Michigan Department of Education"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/michigan-education-cyber-incident-testing/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Michigan Department of Education: systems offline after suspicious activity",
+      "summary": "The Michigan Department of Education acknowledged an outage of several systems in a 10 December 2026 notice and said in its 17 December newsletter that it had taken them offline on 8 December as a precaution after suspicious activity, DysruptionHub reported. The portal schools use to set up WIDA English-proficiency tests, the grant-monitoring system and parts of the Michigan Student Data System were affected, and deadlines were moved into January. The department has not said whether anyone gained access to data."
+    },
+    "fr": {
+      "title": "Département de l'Éducation du Michigan : systèmes coupés après une activité suspecte",
+      "summary": "Le département de l'Éducation du Michigan a reconnu une panne de plusieurs systèmes dans un avis du 10 décembre 2026, puis précisé dans sa lettre du 17 décembre qu'il les avait mis hors ligne le 8 décembre par précaution après une activité suspecte, selon DysruptionHub. Le portail utilisé par les écoles pour organiser les tests d'anglais WIDA, le système de suivi des subventions et une partie du système de données des élèves ont été touchés, et des échéances ont été repoussées à janvier. Le département n'a pas dit si quelqu'un avait accédé à des données."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:53.991Z",
+  "createdAt": "2026-12-22T09:43:53.991Z",
+  "updatedAt": "2026-12-22T09:43:53.991Z"
+}

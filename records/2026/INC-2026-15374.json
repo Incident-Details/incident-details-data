@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15374",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-heelys",
+    "hash": "2d998ec7760c27324e2f4dc395dcb1a3f510b498eebee241b4ddd89bde7807c4"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Heelys"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51042",
+      "name": "Heelys"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://bonjourlafuite.eu.org/img/heelys.png",
+      "createdAt": "2026-12-22T09:44:00.942Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#heelys-2026-12-18",
+    "https://bonjourlafuite.eu.org/img/heelys.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Heelys: customer order data taken in the Yotpo breach",
+      "summary": "Heelys told customers that data it had passed to Yotpo, the provider that collects its product reviews, was accessed by an unauthorised party in the breach of Yotpo's systems. The email, listed by Bonjour la fuite on 18 December 2026, says the information may include names, email addresses and phone numbers. Passwords and payment details are not involved, according to the notice; no number of people affected has been given."
+    },
+    "fr": {
+      "title": "Heelys : des données de commandes clients dérobées lors de la fuite chez Yotpo",
+      "summary": "Heelys a informé ses clients que des données transmises à Yotpo, le prestataire qui recueille ses avis produits, ont été consultées par un tiers non autorisé lors de l'intrusion dans les systèmes de Yotpo. L'e-mail, recensé par Bonjour la fuite le 18 décembre 2026, indique que les informations concernées peuvent comprendre les noms, adresses e-mail et numéros de téléphone. Selon la notification, ni les mots de passe ni les données de paiement ne sont concernés ; aucun nombre de personnes touchées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:00.938Z",
+  "createdAt": "2026-12-22T09:44:00.939Z",
+  "updatedAt": "2026-12-22T09:44:00.939Z"
+}

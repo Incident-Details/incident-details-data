@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-15379",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-knvb",
+    "hash": "8f120fa67ec4dff2f83251215123cdd1a7b5bbde9166eb3612c3534b9c3859d8"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "KNVB"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50992",
+      "name": "KNVB"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50991",
+      "name": "Sportlink",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15332",
+      "createdAt": "2026-12-22T09:46:03.959Z"
+    }
+  ],
+  "references": [
+    "https://www.dutchitchannel.nl/news/767901/knvb-getroffen-door-datalek-na-cyberincidenten"
+  ],
+  "texts": {
+    "en": {
+      "title": "KNVB: data leak after incidents at Sportlink and its website manager",
+      "summary": "The Royal Dutch Football Association (KNVB) said on 18 December 2026 that it had suffered a data leak caused by cyber incidents at two outside parties: its IT supplier Sportlink and the supplier that manages its websites, Dutch IT Channel reported. The KNVB reported the website incident to the Dutch data protection authority, ordered an independent technical investigation and is informing people whose data leaked through the websites personally; Sportlink handles its own incident and has invalidated all existing passwords. It has not said what data or how many people are concerned."
+    },
+    "fr": {
+      "title": "KNVB : fuite de données après des incidents chez Sportlink et son gestionnaire de sites",
+      "summary": "La Fédération néerlandaise de football (KNVB) a annoncé le 18 décembre 2026 avoir subi une fuite de données due à des cyberincidents chez deux prestataires : son fournisseur informatique Sportlink et le prestataire qui gère ses sites web, a rapporté Dutch IT Channel. La KNVB a signalé l'incident des sites à l'autorité néerlandaise de protection des données, commandé une enquête technique indépendante et informe personnellement les personnes dont les données ont fuité via les sites ; Sportlink gère son propre incident et a invalidé tous les mots de passe existants. La fédération n'a précisé ni les données ni le nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:01.431Z",
+  "createdAt": "2026-12-22T09:44:01.432Z",
+  "updatedAt": "2026-12-22T09:44:01.432Z"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-15310",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-14-alpine-hearing-protection",
+    "hash": "de5e7d422d97ffd91c18863ef59ff526ce4a4f5120969ab4f82d2286daa4fe31"
+  },
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-10-30",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "NL",
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Alpine Hearing Protection"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50969",
+      "name": "Alpine Hearing Protection"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49154",
+      "name": "Triple Whale"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13688",
+      "source": "https://bonjourlafuite.eu.org/img/alpine.png",
+      "createdAt": "2026-12-22T09:43:54.735Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#alpine-2026-12-14",
+    "https://bonjourlafuite.eu.org/img/alpine.png",
+    "https://www.cyberattaque.org/alpine-les-donnees-des-clients-de-sa-boutique-en-ligne-derobees-lors-dune-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Alpine Hearing Protection: webshop customer data stolen via Triple Whale",
+      "summary": "Dutch earplug maker Alpine Hearing Protection told customers on 14 December 2026 that criminals who broke into Triple Whale, the analytics provider it had given access to its webshop sales data, downloaded customer data between 30 October and 1 November. Everyone with a profile on its online shop on 30 October is concerned, including newsletter subscribers: names, email addresses, phone numbers, postal addresses and total purchase amounts. Passwords, bank and card details and order contents were not involved; Triple Whale confirmed on 9 December that Alpine's data was included and Alpine reported the incident to the Dutch data protection authority on 11 December."
+    },
+    "fr": {
+      "title": "Alpine Hearing Protection : les données des clients de sa boutique volées via Triple Whale",
+      "summary": "Le fabricant néerlandais de bouchons d'oreilles Alpine Hearing Protection a informé ses clients le 14 décembre 2026 que des cybercriminels introduits chez Triple Whale, le prestataire d'analyse auquel il avait donné accès à ses données de vente, avaient téléchargé des données clients entre le 30 octobre et le 1er novembre. Toutes les personnes ayant un profil sur sa boutique en ligne au 30 octobre sont concernées, y compris les abonnés à la newsletter : noms, adresses e-mail, téléphones, adresses postales et montant total des achats. Mots de passe, données bancaires et de carte et détail des commandes ne sont pas touchés ; Triple Whale a confirmé le 9 décembre que les données d'Alpine en faisaient partie et Alpine a signalé l'incident à l'autorité néerlandaise de protection des données le 11 décembre."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:54.731Z",
+  "createdAt": "2026-12-22T09:43:54.731Z",
+  "updatedAt": "2026-12-22T09:43:54.731Z"
+}

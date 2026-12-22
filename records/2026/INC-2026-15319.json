@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15319",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-15-lexington-fayette-urban-county-government",
+    "hash": "aa6c4d98ad99153b415c3d3101b944382bdb4460f6a5092cc823cc2eee724c0e"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Lexington-Fayette Urban County Government"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50977",
+      "name": "Lexington-Fayette Urban County Government"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/lexington-kentucky-possible-cyberattack/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "City of Lexington: network disruption hits police reporting",
+      "summary": "The city of Lexington, Kentucky, took some systems offline as a precaution and brought in outside specialists after network problems that began on 14 December 2026 stopped police from issuing report numbers or uploading evidence and cut public-safety email, WKYT and LEX18 reported, as relayed by DysruptionHub on 17 December. Emergency response continued. The city said it was examining an unverified claim by an unidentified party that municipal data had been taken; it has not confirmed the cause."
+    },
+    "fr": {
+      "title": "Ville de Lexington : une panne réseau perturbe les procès-verbaux de police",
+      "summary": "La ville de Lexington (Kentucky) a mis certains systèmes hors ligne par précaution et fait appel à des spécialistes externes après des problèmes réseau apparus le 14 décembre 2026, qui empêchaient la police d'attribuer des numéros de procès-verbal ou de verser des preuves et coupaient la messagerie des services de secours, selon WKYT et LEX18 repris par DysruptionHub le 17 décembre. Les interventions d'urgence ont continué. La ville a dit examiner une revendication non vérifiée d'un tiers non identifié selon laquelle des données municipales auraient été prises ; elle n'a pas confirmé la cause."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:55.453Z",
+  "createdAt": "2026-12-22T09:43:55.453Z",
+  "updatedAt": "2026-12-22T09:43:55.453Z"
+}

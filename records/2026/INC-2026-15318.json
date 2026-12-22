@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-15318",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-15-kose",
+    "hash": "defcb5c7aad856bd7683bf927e4026136294eba3378f5f3c69b1822c3ff20dfe"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 5752
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Kosé"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50976",
+      "name": "Kosé"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/decorte-personal-beauty-concierge",
+      "name": "DECORTÉ Personal Beauty Concierge"
+    }
+  ],
+  "references": [
+    "https://www.ithome.com.tw/news/181470",
+    "https://koseholdings.co.jp/ja/kose/news/10379/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kosé: Decorté beauty-counselling service breached, skin images taken",
+      "summary": "Cosmetics maker Kosé said on 15 December 2026 that an outsider had broken into the system behind DECORTÉ Personal Beauty Concierge, its online counselling and skin-analysis service, on the night of 8 December; it found administrator-only operations performed from outside on 9 December and shut the service. The company confirmed the leak of 5,752 email addresses used as KOSE IDs, 5,727 sets of registration details (name, address, date of birth, gender, phone), 3,644 skin-analysis images of 2,958 people and 3,662 analysis results, with overlap between the categories; passwords and card data were not involved. The leaked addresses were then used to trigger password-reset emails on 10 and 11 December; Kosé attributes the breach to a flaw in authentication controls, has reported it to the Personal Information Protection Commission and the police, and the service remains suspended."
+    },
+    "fr": {
+      "title": "Kosé : le service de conseil beauté Decorté piraté, photos de peau dérobées",
+      "summary": "Le fabricant de cosmétiques Kosé a annoncé le 15 décembre 2026 qu'un tiers s'était introduit dans la nuit du 8 décembre dans le système de DECORTÉ Personal Beauty Concierge, son service de conseil et d'analyse de peau en ligne ; il a constaté le 9 décembre des opérations réservées aux administrateurs effectuées de l'extérieur et a arrêté le service. L'entreprise confirme la fuite de 5 752 adresses e-mail servant d'identifiant KOSE ID, de 5 727 fiches d'inscription (nom, adresse, date de naissance, sexe, téléphone), de 3 644 images d'analyse de peau de 2 958 personnes et de 3 662 résultats d'analyse, les catégories se recoupant ; ni mots de passe ni données de carte ne sont concernés. Les adresses volées ont ensuite servi à déclencher des e-mails de réinitialisation de mot de passe les 10 et 11 décembre ; Kosé attribue l'intrusion à un défaut de contrôle d'authentification, a prévenu la Commission de protection des informations personnelles et la police, et le service reste suspendu."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:55.389Z",
+  "createdAt": "2026-12-22T09:43:55.389Z",
+  "updatedAt": "2026-12-22T09:43:55.389Z"
+}

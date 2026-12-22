@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15333",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-16-terre-des-hommes",
+    "hash": "da138bdf2be89aad14c13b492a0b046c1cd6b8efe480655d3b60351f0e618027"
+  },
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Terre des hommes"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50997",
+      "name": "Terre des hommes"
+    }
+  ],
+  "references": [
+    "https://www.bluewin.ch/en/digital/hackers-don-t-even-spare-donor-data-li.3713403"
+  ],
+  "texts": {
+    "en": {
+      "title": "Terre des hommes: donors' details stolen via a provider's subcontractor",
+      "summary": "The Lausanne-based children's charity Terre des hommes says on an information page that unknown people obtained personal data of its supporters in early December 2026, not from its own systems but through a subcontractor of one of its service providers, blue News reported on 16 December. All those affected had their names, postal addresses and Tdh donor numbers taken, just over half their dates of birth and just under half their landline numbers; bank and card details and passwords were not among the data. The charity has not said how many donors are concerned and warns of fake donation letters."
+    },
+    "fr": {
+      "title": "Terre des hommes : des données de donateurs volées via le sous-traitant d'un prestataire",
+      "summary": "La fondation lausannoise d'aide à l'enfance Terre des hommes indique sur une page d'information que des inconnus ont obtenu début décembre 2026 des données personnelles de ses soutiens, non pas dans ses propres systèmes mais via un sous-traitant de l'un de ses prestataires, a rapporté blue News le 16 décembre. Pour toutes les personnes touchées, noms, adresses postales et numéros de donateur Tdh ont été dérobés, pour un peu plus de la moitié la date de naissance et pour un peu moins de la moitié le numéro de téléphone fixe ; coordonnées bancaires, cartes et mots de passe n'en font pas partie. La fondation n'a pas indiqué le nombre de donateurs concernés et met en garde contre de faux appels aux dons par courrier."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:56.844Z",
+  "createdAt": "2026-12-22T09:43:56.844Z",
+  "updatedAt": "2026-12-22T09:43:56.844Z"
+}

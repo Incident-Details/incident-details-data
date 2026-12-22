@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-15410",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-aldi-australia",
+    "hash": "ae4e34a8f78f3e7518893c17c2f47f3a47dd0d3833363ce6c11a72007d65bf02"
+  },
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Aldi Australia"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51080",
+      "name": "Aldi Australia"
+    }
+  ],
+  "references": [
+    "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+    "https://www.insider.gr/epiheiriseis/437507/kybernoepitheseis-stis-alysides-kmart-kai-aldi-stin-aystralia"
+  ],
+  "texts": {
+    "en": {
+      "title": "Aldi Australia: security incident hits internal applications",
+      "summary": "Aldi's Australian business disclosed a security incident affecting some internal applications and supplier systems, Reuters reported on 19 December 2026. A spokesperson said no customer data was affected, that its teams were working to restore access as soon as possible and that its supply chains were not disrupted. Aldi has not said what caused the incident or when it began."
+    },
+    "fr": {
+      "title": "Aldi Australie : un incident de sécurité touche des applications internes",
+      "summary": "La filiale australienne d’Aldi a fait état d’un incident de sécurité touchant certaines applications internes et des systèmes de fournisseurs, a rapporté Reuters le 19 décembre 2026. Un porte-parole a indiqué qu’aucune donnée client n’était concernée, que ses équipes travaillaient à rétablir les accès au plus vite et que ses chaînes d’approvisionnement n’étaient pas perturbées. Aldi n’a précisé ni la cause de l’incident ni sa date de début."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:04.241Z",
+  "createdAt": "2026-12-22T09:44:04.241Z",
+  "updatedAt": "2026-12-22T09:44:04.241Z"
+}

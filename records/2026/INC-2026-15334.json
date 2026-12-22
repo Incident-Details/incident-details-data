@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15334",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-amplifin",
+    "hash": "7e1ce1941aec08c7b54ee8ab620039b9ebe93e0d45d69bc77de82694cad963fc"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-06",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Amplifin"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50998",
+      "name": "Amplifin"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50999",
+      "name": "Curro"
+    }
+  ],
+  "references": [
+    "https://www.itweb.co.za/article/curro-parents-banking-details-exposed-in-amplifin-cyber-attack/xA9POvNEBYZqo4J8"
+  ],
+  "texts": {
+    "en": {
+      "title": "Amplifin: debit-order collector breached through a software flaw",
+      "summary": "Amplifin, the South African service provider that collects debit orders for private school group Curro and other clients, was breached between 6 and 10 December 2026 by an unidentified attacker who exploited a vulnerability in third-party software on its web servers, according to a Curro statement of 17 December reported by ITWeb. Names, ID numbers, phone numbers, email addresses and bank account details of payers may have been copied, and Curro said the breach covers Amplifin's whole client base; Amplifin cannot say which records were taken. It removed the software, changed keys and passwords, and reported the incident to the Information Regulator and the police."
+    },
+    "fr": {
+      "title": "Amplifin : le collecteur de prélèvements piraté via une faille logicielle",
+      "summary": "Amplifin, prestataire sud-africain qui encaisse les prélèvements pour le groupe d'écoles privées Curro et d'autres clients, a été piraté entre le 6 et le 10 décembre 2026 par un attaquant non identifié exploitant une vulnérabilité d'un logiciel tiers sur ses serveurs web, selon un communiqué de Curro du 17 décembre rapporté par ITWeb. Noms, numéros d'identité, téléphones, e-mails et coordonnées bancaires des payeurs ont pu être copiés, et Curro indique que toute la clientèle d'Amplifin est concernée ; Amplifin ne peut pas dire quels enregistrements ont été pris. Il a retiré le logiciel, changé clés et mots de passe et signalé l'incident à l'Information Regulator et à la police."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:56.971Z",
+  "createdAt": "2026-12-22T09:43:56.971Z",
+  "updatedAt": "2026-12-22T09:43:56.971Z"
+}

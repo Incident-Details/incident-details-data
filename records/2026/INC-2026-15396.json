@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-15396",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-pour-la-science",
+    "hash": "93d89eb2f60045f347cc9a9458e3c8d5547f92cbf5e0e10f600e5632b9016d3e"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Pour la Science"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51060",
+      "name": "Pour la Science"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51035",
+      "name": "Opper",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15390",
+      "createdAt": "2026-12-22T09:46:03.099Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#pour-la-science-2026-12-18",
+    "https://bonjourlafuite.eu.org/img/pour-la-science.png",
+    "https://www.cyberattaque.org/le-magazine-pour-la-science-contraint-de-reinitialiser-tous-les-mots-de-passe-apres-une-cyberattaque/",
+    "https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pour la Science: subscriber data hit in the Opper attack",
+      "summary": "Pour la Science told readers that its subscription provider was hit by a cyberattack on 18 and 19 December 2026 and that all passwords were reset as a precaution; it has not said whether readers' data was accessed or taken. Cyberattaque.org reports that the group names Opper Services as its subscription manager. The newspaper's subscription software is supplied by Opper, whose platform was attacked on 18 and 19 December 2026 in an incident touching more than a hundred titles; no number of affected readers has been given."
+    },
+    "fr": {
+      "title": "Pour la Science : des données d'abonnés touchées par l'attaque contre Opper",
+      "summary": "Pour la Science a informé ses lecteurs que son prestataire d'abonnements avait subi une cyberattaque les 18 et 19 décembre 2026 et que tous les mots de passe avaient été réinitialisés par précaution ; il n'a pas indiqué si des données de lecteurs avaient été consultées ou dérobées. Selon Cyberattaque.org, le groupe désigne Opper Services comme gestionnaire de ses abonnements. Le logiciel d'abonnement du titre est fourni par Opper, dont la plateforme a été attaquée les 18 et 19 décembre 2026 dans un incident touchant plus d'une centaine de titres ; aucun nombre de lecteurs concernés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:03.153Z",
+  "createdAt": "2026-12-22T09:44:03.153Z",
+  "updatedAt": "2026-12-22T09:44:03.153Z"
+}

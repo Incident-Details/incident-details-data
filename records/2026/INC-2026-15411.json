@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15411",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-babaground",
+    "hash": "5cd2f287552199b1a7a782ba28a965d6f380aff875b1d5facf2f5aa812bef0d4"
+  },
+  "disclosedOn": "2026-12-19",
+  "occurredOn": "2026-12-16",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Babaground"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51081",
+      "name": "Babaground"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/noneunbub",
+      "name": "Noneunbub"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210409",
+    "https://apps.apple.com/sk/app/%EB%85%B8%EB%8A%94%EB%B2%95-%EB%A1%9C%EC%BB%AC%EC%97%AC%ED%96%89%EC%9D%98-%EB%AA%A8%EB%93%A0-%EA%B2%83/id1631271449?l=sk"
+  ],
+  "texts": {
+    "en": {
+      "title": "Babaground: travel app breach exposes ID numbers and refund accounts",
+      "summary": "Babaground, which runs the Korean local-travel service Noneunbub, said on 19 December 2026 that an attacker had taken over an administrator account on an internet-facing system between the afternoon of 16 December and midday on the 17th, entered its operations server and looked up customer data, DailySecu reported. Emails, names, phones, dates of birth, gender, addresses, identity-verification codes (CI/DI), social-login data, bookings, payments, inquiries and some refund bank accounts were taken, as were resident registration numbers collected for travel insurance on some bookings from April to September 2025; passwords and card numbers were not, it said. It revoked admin rights, rotated keys, logged all members out and reported to the PIPC and KISA; no count was given."
+    },
+    "fr": {
+      "title": "Babaground : numéros d'identité et comptes de remboursement exposés",
+      "summary": "Babaground, qui exploite le service coréen de voyages locaux Noneunbub, a annoncé le 19 décembre 2026 qu'un attaquant avait pris le contrôle d'un compte administrateur d'un système exposé à internet entre l'après-midi du 16 décembre et la mi-journée du 17, pénétré son serveur d'exploitation et consulté des données clients, selon DailySecu. Ont été pris e-mails, noms, téléphones, dates de naissance, sexe, adresses, codes de vérification d'identité (CI/DI), données de connexion sociale, réservations, paiements, demandes et certains comptes bancaires de remboursement, ainsi que les numéros d'enregistrement de résident recueillis pour l'assurance voyage sur certaines réservations d'avril à septembre 2025 ; ni mots de passe ni numéros de carte, selon l'entreprise. Elle a retiré les droits d'administration, changé ses clés, déconnecté tous les membres et prévenu la PIPC et la KISA ; aucun chiffre n'a été donné."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:04.304Z",
+  "createdAt": "2026-12-22T09:44:04.305Z",
+  "updatedAt": "2026-12-22T09:44:04.305Z"
+}

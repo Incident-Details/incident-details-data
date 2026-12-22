@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15435",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-human-resources-development-service-of-korea",
+    "hash": "6da1544dea5195c1cb803adbba67e82457ca5706d88b8ce36cff50b0c8d09ddf"
+  },
+  "disclosedOn": "2026-12-20",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 80839
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Human Resources Development Service of Korea"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51105",
+      "name": "Human Resources Development Service of Korea"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210385",
+    "https://www.hrdkorea.or.kr/ENG"
+  ],
+  "texts": {
+    "en": {
+      "title": "HRD Korea: personal data of 80,839 users leaked",
+      "summary": "The Human Resources Development Service of Korea, a public agency under the labour ministry, told 80,839 users by text and email on 20 December 2026 that their personal data had leaked after an outside attacker reached it without going through normal authentication, DailySecu reported. The agency spotted the access at 9:42 a.m. on 18 December on its National Competency Standards (NCS) and competency-bank websites. Between three and nine items per person were taken: ID, name, gender, date of birth, email, address, phone and mobile numbers and job title; no sensitive data or resident registration numbers. It blocked the attacker's IP and set up an emergency response team."
+    },
+    "fr": {
+      "title": "HRD Korea : fuite des données personnelles de 80 839 usagers",
+      "summary": "Le Human Resources Development Service of Korea, organisme public rattaché au ministère du Travail, a informé le 20 décembre 2026 par SMS et e-mail 80 839 usagers que leurs données personnelles avaient fuité après qu'un attaquant extérieur y avait accédé sans passer par l'authentification normale, selon DailySecu. L'organisme a repéré l'accès le 18 décembre à 9 h 42 sur ses sites des normes nationales de compétences (NCS) et de la banque de compétences. Entre trois et neuf éléments par personne ont été pris : identifiant, nom, sexe, date de naissance, e-mail, adresse, téléphones et fonction ; ni données sensibles ni numéros d'identité. Il a bloqué l'adresse IP de l'attaquant et mis en place une cellule de crise."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:06.492Z",
+  "createdAt": "2026-12-22T09:44:06.492Z",
+  "updatedAt": "2026-12-22T09:44:06.492Z"
+}

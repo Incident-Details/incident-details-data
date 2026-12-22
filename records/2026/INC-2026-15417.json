@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-15417",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-duke-university",
+    "hash": "a9bf87db3f060c1379b349bbd714d66a6fa799e4ab4490c89094aae3b9885aea"
+  },
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Duke University"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51086",
+      "name": "Duke University"
+    }
+  ],
+  "references": [
+    "https://today.duke.edu/2026/12/access-duke-online-resources-restricted-due-cybersecurity-incident",
+    "https://dysruptionhub.com/duke-university-cybersecurity-incident/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Duke University restricts online services after a cybersecurity incident",
+      "summary": "Duke University's IT office reported on 19 December 2026 that store websites were down, and a university notice of 20 December said a cybersecurity incident over the weekend had made the Duke Stores site inaccessible and led it to restrict websites and services hosted by the Fuqua School of Business to users on the Duke network or VPN. Duke said its IT security teams were working on the incident and would restore access when safe. It has not said whether any data was accessed."
+    },
+    "fr": {
+      "title": "L'université Duke restreint ses services en ligne après un incident de cybersécurité",
+      "summary": "Le service informatique de l'université Duke a signalé le 19 décembre 2026 la panne des sites de ses boutiques, et un avis de l'université du 20 décembre a indiqué qu'un incident de cybersécurité survenu le week-end avait rendu le site Duke Stores inaccessible et conduit à réserver les sites et services de la Fuqua School of Business aux utilisateurs du réseau Duke ou du VPN. Duke dit que ses équipes de sécurité traitent l'incident et rétabliront l'accès lorsque ce sera sûr. L'université n'a pas dit si des données avaient été consultées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:04.803Z",
+  "createdAt": "2026-12-22T09:44:04.803Z",
+  "updatedAt": "2026-12-22T09:44:04.803Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15395",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-posco-e-and-c",
+    "hash": "f3ee2dd7bce0d875073e42550ef9fe15050edbcb042d8c713a27d7d4cfd14386"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "construction"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "POSCO E&C"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51066",
+      "name": "POSCO E&C"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148090"
+  ],
+  "texts": {
+    "en": {
+      "title": "POSCO E&C: data of The Sharp apartment-site members leaked",
+      "summary": "POSCO E&C reported a personal data leak from the website of The Sharp, its apartment brand, to the Personal Information Protection Commission and KISA, and posted a notice on the site on 18 December 2026, according to Boan News. The leaked data includes user IDs, names, dates of birth, mobile numbers and encrypted passwords. The website was unavailable for a system check; the company apologised and said it was investigating the cause and scope with the authorities and outside specialists."
+    },
+    "fr": {
+      "title": "POSCO E&C : fuite des données des membres du site The Sharp",
+      "summary": "POSCO E&C a signalé une fuite de données personnelles depuis le site de The Sharp, sa marque d’appartements, à la Commission de protection des informations personnelles et à la KISA, et a publié un avis sur le site le 18 décembre 2026, selon Boan News. Les données divulguées comprennent identifiants, noms, dates de naissance, numéros de mobile et mots de passe chiffrés. Le site était inaccessible pour maintenance ; l’entreprise s’est excusée et dit enquêter sur la cause et l’étendue avec les autorités et des spécialistes externes."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:03.034Z",
+  "createdAt": "2026-12-22T09:44:03.035Z",
+  "updatedAt": "2026-12-22T09:44:03.035Z"
+}

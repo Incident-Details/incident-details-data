@@ -1,0 +1,49 @@
+{
+  "id": "INC-2026-15437",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-itch-io",
+    "hash": "759eee45e5d26af21131891ea45585def491dcc9b7997ba5ca0b6d2e4fb32410"
+  },
+  "disclosedOn": "2026-12-20",
+  "occurredOn": "2026-12-15",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "itch.io"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51107",
+      "name": "itch.io"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#itch-io-2026-12-20",
+    "https://bonjourlafuite.eu.org/img/itch.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "itch.io: 2015 database copy and old source code stolen from a server",
+      "summary": "Indie games marketplace itch.io notified users, in a notice listed by Bonjour la fuite on 20 December 2026, that on 15 December an attacker broke into one of its older servers and stole an 11-year-old copy of its database from April 2015 and a 2013 staging copy of its website source code. The copy holds usernames, email addresses and bcrypt password hashes of accounts existing then, purchase history and emails of buyers without accounts, and may include IP addresses, names, addresses and partial card numbers, and sellers' payout records and partial bank details. itch.io says there is no evidence its current infrastructure was accessed, but still-active API keys in the old data were used to reach some current accounts; it urges users from that period to change reused passwords."
+    },
+    "fr": {
+      "title": "itch.io : une copie de la base de 2015 et un ancien code source volés",
+      "summary": "La plateforme de jeux indépendants itch.io a informé ses utilisateurs, dans un message recensé par Bonjour la fuite le 20 décembre 2026, qu'un attaquant s'était introduit le 15 décembre dans l'un de ses anciens serveurs et avait volé une copie de sa base de données datant d'avril 2015 ainsi qu'une copie de préproduction de 2013 du code source du site. Cette copie contient noms d'utilisateur, e-mails et empreintes bcrypt des mots de passe des comptes de l'époque, l'historique d'achat et l'e-mail d'acheteurs sans compte, et peut inclure adresses IP, noms, adresses et numéros de carte partiels, ainsi que des relevés de paiement et données bancaires partielles de vendeurs. itch.io dit n'avoir aucune preuve d'accès à son infrastructure actuelle, mais des clés d'API encore actives présentes dans ces anciennes données ont servi à accéder à certains comptes actuels ; il invite les utilisateurs de cette période à changer leurs mots de passe réutilisés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:06.619Z",
+  "createdAt": "2026-12-22T09:44:06.619Z",
+  "updatedAt": "2026-12-22T09:44:06.619Z"
+}

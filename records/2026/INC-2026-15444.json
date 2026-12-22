@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15444",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-state-of-wyoming",
+    "hash": "160df31dbdb4850e216a820d51baf481cc4f3482b63204d0f0c012dd430d4a4e"
+  },
+  "disclosedOn": "2026-12-20",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "State of Wyoming"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51112",
+      "name": "State of Wyoming"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/wyoming-state-government-cyberattack/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "State of Wyoming shuts web servers after a cyberattack",
+      "summary": "Wyoming Governor Mark Gordon said on 20 December 2026 that security teams had detected unauthorised activity on state web servers early that Sunday and shut the affected servers, taking down the governor's website and several online services of the Secretary of State's office, County 10 reported as relayed by DysruptionHub. He warned that more agency sites could go offline during the response and said there was no indication that personal information was taken. He did not say whether the incident was linked to an earlier attack on the state's web servers that month or to the attack on payroll vendor CGI."
+    },
+    "fr": {
+      "title": "État du Wyoming : serveurs web coupés après une cyberattaque",
+      "summary": "Le gouverneur du Wyoming, Mark Gordon, a annoncé le 20 décembre 2026 que les équipes de sécurité avaient détecté une activité non autorisée sur des serveurs web de l'État tôt ce dimanche et les avaient arrêtés, rendant indisponibles le site du gouverneur et plusieurs services en ligne du secrétariat d'État, selon County 10 relayé par DysruptionHub. Il a prévenu que d'autres sites pourraient être coupés et indiqué que rien ne montrait un vol de données personnelles. Il n'a pas dit si l'incident était lié à une attaque antérieure contre les serveurs web de l'État ce mois-ci ou à celle contre le prestataire de paie CGI."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:07.236Z",
+  "createdAt": "2026-12-22T09:44:07.236Z",
+  "updatedAt": "2026-12-22T09:44:07.236Z"
+}

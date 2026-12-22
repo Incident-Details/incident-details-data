@@ -40,16 +40,17 @@
   "references": [
     "https://sekurak.pl/wlamanie-do-pepper-pl-wyciekly-hasla-w-formie-hashy/",
     "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-z-pepperpl",
-    "https://www.mydealz.de/diskussion/wichtiger-sicherheitshinweis-unbefugter-zugriff-auf-mydealz-nutzerdaten-2897843"
+    "https://www.mydealz.de/diskussion/wichtiger-sicherheitshinweis-unbefugter-zugriff-auf-mydealz-nutzerdaten-2897843",
+    "https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html"
   ],
   "texts": {
     "en": {
       "title": "Pepper: user database copied through a vendor's tool",
-      "summary": "Deal-sharing community Pepper told users of pepper.pl on 18 December 2026 that a routine security audit on 16 December had found that an unauthorised third party had gained access to parts of its systems from the night of 3 to 4 December, entering through an external vendor's tool it uses internally, Sekurak and CyberDefence24 reported. The intruder could copy usernames, email addresses, internal user IDs, password hashes and in some cases registration dates from the user database. The German deal site mydealz posted a security notice the same week about unauthorised access to its user data. Pepper has not said how many users are affected."
+      "summary": "Deal-sharing community Pepper told users of pepper.pl on 18 December 2026 that a routine security audit on 16 December had found that an unauthorised third party had gained access to parts of its systems from the night of 3 to 4 December, entering through an external vendor's tool it uses internally, Sekurak and CyberDefence24 reported. The intruder could copy usernames, email addresses, internal user IDs, password hashes and in some cases registration dates from the user database. mydealz, the group's German deal site, told its users of the same intrusion, with the same dates and the same vendor tool, heise reported on 21 December; the tool was shut down, passwords and keys were changed and the data protection authority was informed. Pepper has not said how many users are affected."
     },
     "fr": {
       "title": "Pepper : la base d'utilisateurs copiée via l'outil d'un prestataire",
-      "summary": "La communauté de bons plans Pepper a informé le 18 décembre 2026 les utilisateurs de pepper.pl qu'un audit de sécurité de routine avait révélé le 16 décembre qu'un tiers non autorisé avait accédé à une partie de ses systèmes depuis la nuit du 3 au 4 décembre, en passant par l'outil d'un prestataire externe utilisé en interne, ont rapporté Sekurak et CyberDefence24. L'intrus a pu copier dans la base d'utilisateurs les noms d'utilisateur, adresses e-mail, identifiants internes, empreintes de mots de passe et parfois les dates d'inscription. Le site allemand de bons plans mydealz a publié la même semaine un avis de sécurité sur un accès non autorisé aux données de ses utilisateurs. Pepper n'a pas indiqué le nombre d'utilisateurs concernés."
+      "summary": "La communauté de bons plans Pepper a informé le 18 décembre 2026 les utilisateurs de pepper.pl qu'un audit de sécurité de routine avait révélé le 16 décembre qu'un tiers non autorisé avait accédé à une partie de ses systèmes depuis la nuit du 3 au 4 décembre, en passant par l'outil d'un prestataire externe utilisé en interne, ont rapporté Sekurak et CyberDefence24. L'intrus a pu copier dans la base d'utilisateurs les noms d'utilisateur, adresses e-mail, identifiants internes, empreintes de mots de passe et parfois les dates d'inscription. mydealz, le site allemand de bons plans du groupe, a informé ses utilisateurs de la même intrusion, aux mêmes dates et par le même outil de prestataire, a rapporté heise le 21 décembre ; l'outil a été arrêté, les mots de passe et clés changés et l'autorité de protection des données informée. Pepper n'a pas indiqué le nombre d'utilisateurs concernés."
     }
   },
   "publishedAt": "2026-12-21T05:51:25.963Z",

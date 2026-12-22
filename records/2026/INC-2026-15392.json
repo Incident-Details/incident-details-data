@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15392",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-pan-pacific-international-financial-service",
+    "hash": "1b438002eed079647779bb50a2f8c35479ca73f19dadc429ac1283f0483854ef"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-16",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 748515
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Pan Pacific International Financial Service"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51062",
+      "name": "Pan Pacific International Financial Service"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/majica",
+      "name": "majica"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210379",
+    "https://unwire.hk/2026/12/20/don-quijote-majica-customer-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=don-quijote-majica-customer-data-breach",
+    "https://www.majica-net.com/info_management_pdf/20261218183514_notice.pdf",
+    "https://ppih.co.jp/en/corp/group/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pan Pacific International Financial Service: majica servers breached",
+      "summary": "Pan Pacific International Holdings, owner of the Don Quijote stores, and its subsidiary Pan Pacific International Financial Service, which runs the majica e-money service, said on 18 December 2026 that an intruder had used a vulnerability to break into majica servers, detected on 16 December, and reached several databases. Store and call-centre enquiry records covering 748,515 customers leaked, with overlapping fields: 566,967 phone numbers, 261,457 names, 256,815 majica numbers, 124,181 email addresses, 26,654 addresses, 24,894 dates of birth, 1,212 Visa prepaid numbers, 582 bank account numbers, 547 card numbers (without codes or expiry dates) and 169 passport numbers; contact details of staff at 645 business partners and 36 majica numbers from a campaign system were also taken. The servers were shut on 16 December and no misuse had been reported by 18 December."
+    },
+    "fr": {
+      "title": "Pan Pacific International Financial Service : serveurs majica piratés",
+      "summary": "Pan Pacific International Holdings, propriétaire des magasins Don Quijote, et sa filiale Pan Pacific International Financial Service, qui exploite le porte-monnaie électronique majica, ont annoncé le 18 décembre 2026 qu'un intrus avait exploité une vulnérabilité pour pénétrer les serveurs de majica, intrusion détectée le 16 décembre, et atteint plusieurs bases de données. Des historiques de demandes en magasin et au centre d'appels concernant 748 515 clients ont fuité, avec des champs qui se recoupent : 566 967 téléphones, 261 457 noms, 256 815 numéros majica, 124 181 e-mails, 26 654 adresses, 24 894 dates de naissance, 1 212 numéros de cartes prépayées Visa, 582 numéros de comptes bancaires, 547 numéros de cartes (sans code ni date d'expiration) et 169 numéros de passeport ; les coordonnées d'interlocuteurs de 645 partenaires et 36 numéros majica d'un système de campagnes ont aussi été dérobés. Les serveurs ont été arrêtés le 16 décembre et aucun usage frauduleux n'était signalé au 18 décembre."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:02.790Z",
+  "createdAt": "2026-12-22T09:44:02.790Z",
+  "updatedAt": "2026-12-22T09:44:02.790Z"
+}

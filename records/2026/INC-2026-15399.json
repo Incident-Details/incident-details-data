@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15399",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-seedly",
+    "hash": "f044425f9dab2d142b069b529940c8af88898994be226743a542b3157d8f74a8"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Seedly"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51069",
+      "name": "Seedly"
+    }
+  ],
+  "references": [
+    "https://www.straitstimes.com/singapore/seedly-hit-by-data-breach-some-users-financial-account-details-personal-information-exposed",
+    "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886"
+  ],
+  "texts": {
+    "en": {
+      "title": "Seedly: users' contact and linked bank account data accessed",
+      "summary": "Singapore personal finance platform Seedly said in a statement on its website on 18 December 2026 that it found unauthorised access to user data on 15 December and contained it the same day. Names, email addresses and phone numbers were involved, and for some users of its former expense-tracking feature, which linked bank and insurer accounts and ended on 31 December 2025, account names, types, balances, transaction records, account numbers, masked card numbers and expiry dates may also have been accessed. Seedly said it found no evidence that passwords were accessed, disabled the bank and insurer connections, notified the Personal Data Protection Commission and is contacting affected users; it has not given a count."
+    },
+    "fr": {
+      "title": "Seedly : coordonnées et données bancaires liées d’utilisateurs consultées",
+      "summary": "La plateforme singapourienne de finances personnelles Seedly a indiqué dans un communiqué publié sur son site le 18 décembre 2026 avoir découvert le 15 décembre un accès non autorisé aux données de ses utilisateurs, circonscrit le jour même. Les noms, adresses e-mail et numéros de téléphone sont concernés et, pour certains utilisateurs de son ancienne fonction de suivi des dépenses, qui reliait des comptes bancaires et d’assurance et a pris fin le 31 décembre 2025, les intitulés, types et soldes de comptes, l’historique des transactions, les numéros de compte, numéros de carte masqués et dates d’expiration ont pu être consultés. Seedly dit n’avoir trouvé aucun indice d’accès aux mots de passe, avoir coupé les connexions aux banques et assureurs, prévenu la Commission de protection des données personnelles et contacter les utilisateurs touchés ; elle n’a pas donné de nombre."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:03.344Z",
+  "createdAt": "2026-12-22T09:44:03.344Z",
+  "updatedAt": "2026-12-22T09:44:03.344Z"
+}

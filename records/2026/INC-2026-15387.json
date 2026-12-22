@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15387",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-myrepublic",
+    "hash": "11b0b7fb83dcd4b7e1546fa39f85d34905ef49e21eddf5b74d6d233de418ed4a"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-14",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "MyRepublic"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51055",
+      "name": "MyRepublic"
+    }
+  ],
+  "references": [
+    "https://www.straitstimes.com/singapore/personal-info-of-some-myrepublic-customers-accessed-in-security-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "MyRepublic: customer support system breached, ID numbers exposed",
+      "summary": "Singapore telco MyRepublic said on 18 December 2026 that unauthorised access to its customer support system, which it identified at 10am on 14 December and contained the same day, exposed names, NRIC/FIN numbers, phone numbers and email addresses of past and present customers, and that fewer than 20 customers had uploaded documents leaked. It said no payment card, banking or password data were compromised, and that it informed the Personal Data Protection Commission on 17 December. The commission told The Straits Times it was investigating, and the Cyber Security Agency said it had given the telco remediation advice; MyRepublic has not said how many customers are affected."
+    },
+    "fr": {
+      "title": "MyRepublic : système de support client piraté, numéros d’identité exposés",
+      "summary": "L’opérateur singapourien MyRepublic a indiqué le 18 décembre 2026 qu’un accès non autorisé à son système de support client, détecté le 14 décembre à 10 h et circonscrit le jour même, avait exposé les noms, numéros NRIC/FIN, numéros de téléphone et adresses e-mail de clients actuels et anciens, et que moins de 20 clients avaient vu fuiter des documents qu’ils avaient téléversés. Il affirme qu’aucune donnée de carte, bancaire ni mot de passe n’a été compromis et qu’il a prévenu la Commission de protection des données personnelles le 17 décembre. La commission a indiqué au Straits Times enquêter, et l’Agence de cybersécurité dit avoir conseillé l’opérateur ; MyRepublic n’a pas précisé le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:02.077Z",
+  "createdAt": "2026-12-22T09:44:02.077Z",
+  "updatedAt": "2026-12-22T09:44:02.077Z"
+}

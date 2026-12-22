@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-15330",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-16-golfzon-county-golfzon-cloud",
+    "hash": "af4bd1c12234445cbbe9aa501b6825e45e99d0c01f67c6a1c82cd7e35cf72c91"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-03",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Golfzon County"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49022",
+      "name": "Golfzon County"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50974",
+      "name": "Golfzon Cloud",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15316",
+      "createdAt": "2026-12-22T09:46:03.649Z"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210350",
+    "https://www.boannews.com/news/articleView.html?idxno=148102"
+  ],
+  "texts": {
+    "en": {
+      "title": "Golfzon County: golfers' round data exposed at Golfzon Cloud",
+      "summary": "Golfzon County updated its breach notice on 16 December 2026 to say that customer data had also been exposed outside its own systems: Golfzon Cloud, which supplies its round-control service, told it on 15 December that an attacker had reached a Golfzon Cloud server on 3 December. The items at risk are names, mobile numbers, membership and check-in numbers, sex, scores and round dates, according to DailySecu. This is separate from the intrusion into Golfzon County's own server on 1 December, already on record."
+    },
+    "fr": {
+      "title": "Golfzon County : données de parties exposées chez Golfzon Cloud",
+      "summary": "Golfzon County a mis à jour son avis de fuite le 16 décembre 2026 pour indiquer que des données de clients avaient aussi été exposées hors de ses propres systèmes : Golfzon Cloud, qui lui fournit son service de gestion des parties, l’a prévenue le 15 décembre qu’un attaquant avait accédé à un de ses serveurs le 3 décembre. Sont concernés noms, numéros de mobile, numéros de membre et d’enregistrement, sexe, scores et dates de partie, selon DailySecu. Cet incident est distinct de l’intrusion du 1er décembre dans le serveur de Golfzon County, déjà recensée."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:56.298Z",
+  "createdAt": "2026-12-22T09:43:56.298Z",
+  "updatedAt": "2026-12-22T09:43:56.298Z"
+}

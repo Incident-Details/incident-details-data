@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-15436",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-impuls",
+    "hash": "b6fc38a4c6176ee52baec2b507ce91b0392f6ebccef600db13e1da4dddfd36c5"
+  },
+  "disclosedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "UA"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Impuls"
+  },
+  "actorNames": [
+    "Black Seam"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51106",
+      "name": "Impuls"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01631",
+      "name": "Black Seam",
+      "basis": "self-claimed",
+      "source": "https://dev.ua/news/rosiiski-khakery-polamaly-sait-impuls-1797751344"
+    }
+  ],
+  "references": [
+    "https://dev.ua/news/rosiiski-khakery-polamaly-sait-impuls-1797751344"
+  ],
+  "texts": {
+    "en": {
+      "title": "Impuls: Ukrainian control-systems maker's website defaced",
+      "summary": "The website of Ukrainian company Impuls (Sievierodonetsk research and production association), which makes electronic control, metering and security systems, was defaced with a message claiming capture by the Russian group Black Seam alongside pro-Russian slogans, dev.ua reported on 20 December 2026. It is not known whether the attackers reached internal data or servers, and the company had made no statement."
+    },
+    "fr": {
+      "title": "Impuls : le site d'un fabricant ukrainien de systèmes de contrôle défiguré",
+      "summary": "Le site de l'entreprise ukrainienne Impuls (association scientifique et de production de Sievierodonetsk), qui fabrique des systèmes électroniques de contrôle, de comptage et de sécurité, a été défiguré par un message revendiquant sa prise par le groupe russe Black Seam, accompagné de slogans prorusses, selon dev.ua le 20 décembre 2026. On ignore si les attaquants ont atteint des données ou serveurs internes, et l'entreprise ne s'est pas exprimée."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:06.557Z",
+  "createdAt": "2026-12-22T09:44:06.558Z",
+  "updatedAt": "2026-12-22T09:44:06.558Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15345",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-flaconi",
+    "hash": "4cec5d03d98b0d09117e6480f7dc3afe420763a467905117208d093ca77716b4"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Flaconi"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51016",
+      "name": "Flaconi"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "createdAt": "2026-12-22T09:43:58.566Z"
+    }
+  ],
+  "references": [
+    "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Flaconi: customers' order details taken in the Yotpo breach",
+      "summary": "Berlin online perfume retailer Flaconi told customers, in an email seen by heise and reported on 17 December 2026, that an unauthorised third party had downloaded data from an internal system of Yotpo, its provider for reviews and customer retention. Email addresses, names, shop country and order and product details are concerned; Flaconi said payment data and passwords were not, and that its own shop systems were not affected. It informed the data protection authority and secured its Yotpo connections; no customer count has been given."
+    },
+    "fr": {
+      "title": "Flaconi : détails de commandes de clients pris dans la fuite Yotpo",
+      "summary": "Le parfumeur en ligne berlinois Flaconi a écrit à ses clients, dans un e-mail consulté par heise et rapporté le 17 décembre 2026, qu'un tiers non autorisé avait téléchargé des données d'un système interne de Yotpo, son prestataire d'avis et de fidélisation. Adresses e-mail, noms, pays de la boutique et détails des commandes et produits sont concernés ; Flaconi affirme que ni les données de paiement ni les mots de passe ne le sont, et que ses propres systèmes ne sont pas touchés. Il a informé l'autorité de protection des données et sécurisé ses connexions à Yotpo ; aucun nombre de clients n'a été donné."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:58.563Z",
+  "createdAt": "2026-12-22T09:43:58.564Z",
+  "updatedAt": "2026-12-22T09:43:58.564Z"
+}

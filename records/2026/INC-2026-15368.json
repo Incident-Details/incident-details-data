@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15368",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-dong-sung-bio-pharm",
+    "hash": "edacf39c71cc4163e2f477a59f18393dc76becd0d1ac3aa08a1603a1b1853932"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-04-21",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Dong Sung Bio Pharm"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51037",
+      "name": "Dong Sung Bio Pharm"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148110"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dong Sung Bio Pharm: ransomware probe uncovers earlier customer data theft",
+      "summary": "Dong Sung Bio Pharm (Dongsung Pharmaceutical), a Korean maker of medicines, hair dyes and cosmetics, told affected customers on 18 December 2026 that their data had leaked. After finding ransomware on an internal file server on 14 December, it saw in the logs that an outsider had accessed that server without authorisation around 21 April and downloaded files with customer names, phone and safe-call numbers, emails and addresses, according to Boan News. The company isolated the server, checked its office PCs and reported to KISA and the Personal Information Protection Commission; it has not said how many customers were affected."
+    },
+    "fr": {
+      "title": "Dong Sung Bio Pharm : l’enquête sur un rançongiciel révèle un vol de données antérieur",
+      "summary": "Dong Sung Bio Pharm (Dongsung Pharmaceutical), fabricant coréen de médicaments, colorations et cosmétiques, a informé le 18 décembre 2026 les clients concernés d’une fuite de leurs données. Après avoir découvert un rançongiciel sur un serveur de fichiers interne le 14 décembre, l’entreprise a constaté dans les journaux qu’un tiers y avait accédé sans autorisation vers le 21 avril et téléchargé des fichiers contenant noms, numéros de téléphone et numéros d’appel masqués, e-mails et adresses des clients, selon Boan News. Elle a isolé le serveur, vérifié ses postes et alerté la KISA et la Commission de protection des informations personnelles ; elle n’a pas donné le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:00.492Z",
+  "createdAt": "2026-12-22T09:44:00.492Z",
+  "updatedAt": "2026-12-22T09:44:00.492Z"
+}

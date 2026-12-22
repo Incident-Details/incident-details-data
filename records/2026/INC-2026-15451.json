@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-15451",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-aspial-lifestyle",
+    "hash": "90fccd70a8c3485edf1bdd1ab8cecf5db454a17ed1b04dd14b6f9c0bfb09af78"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-12",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Aspial Lifestyle"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51117",
+      "name": "Aspial Lifestyle"
+    }
+  ],
+  "references": [
+    "https://www.straitstimes.com/singapore/singapores-aspial-lifestyle-says-app-user-data-exposed-in-cyber-incident"
+  ],
+  "texts": {
+    "en": {
+      "title": "Aspial Lifestyle: app user data extracted in cyber incident",
+      "summary": "Singapore consumer lifestyle company Aspial Lifestyle said on 21 December 2026 that it had detected irregularities pointing to possible unauthorised access to some of its IT systems, in an incident that occurred on or around 12 December, Reuters reported. It said preliminary findings confirmed that some data, including app-related information and app user information, had been extracted, and that it was still investigating whether customers' personal data were included. The company has engaged outside cybersecurity specialists for containment, investigation and remediation."
+    },
+    "fr": {
+      "title": "Aspial Lifestyle : données d’utilisateurs de l’application extraites",
+      "summary": "La société singapourienne Aspial Lifestyle a indiqué le 21 décembre 2026 avoir détecté des anomalies laissant penser à un possible accès non autorisé à certains de ses systèmes informatiques, lors d’un incident survenu vers le 12 décembre, selon Reuters. Elle précise que ses premières constatations confirment l’extraction de certaines données, dont des informations liées à son application et aux utilisateurs de celle-ci, et qu’elle cherche encore à établir si des données personnelles de clients en font partie. L’entreprise a fait appel à des spécialistes externes de la cybersécurité pour l’endiguement, l’enquête et la remédiation."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:07.790Z",
+  "createdAt": "2026-12-22T09:44:07.790Z",
+  "updatedAt": "2026-12-22T09:44:07.790Z"
+}

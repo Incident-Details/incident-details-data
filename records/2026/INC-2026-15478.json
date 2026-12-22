@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15478",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-22-read-and-talk",
+    "hash": "dd267121153a341341cafaf4f1e8387ec57fd7dcc5a3f7901c06b4ba65572d54"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-11-25",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Read&Talk"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51144",
+      "name": "Read&Talk"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210416",
+    "https://www.readandtalk.co.kr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Read&Talk: English-learning platform's server breached",
+      "summary": "Korean English-education provider Read&Talk said in a notice, reported by DailySecu on 22 December 2026, that unlawful outside access had breached its server on 25 November and that it only found out on 17 December. The member data concerned is IDs, membership level, names, emails, mobile numbers and encrypted passwords; the company has not said how many members are affected or whether data was actually taken out. It asked members to change their passwords by 24 December, after which unchanged accounts lose access to its learning programmes."
+    },
+    "fr": {
+      "title": "Read&Talk : le serveur de la plateforme d'anglais piraté",
+      "summary": "Le prestataire coréen d'enseignement de l'anglais Read&Talk a indiqué dans un avis, rapporté par DailySecu le 22 décembre 2026, qu'un accès extérieur illicite avait compromis son serveur le 25 novembre et qu'il ne s'en était rendu compte que le 17 décembre. Les données de membres concernées sont les identifiants, le niveau d'abonnement, les noms, e-mails, numéros de mobile et mots de passe chiffrés ; l'entreprise n'a précisé ni le nombre de membres touchés ni si des données ont réellement été extraites. Elle demande aux membres de changer leur mot de passe avant le 24 décembre, faute de quoi leur accès aux programmes sera bloqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:10.055Z",
+  "createdAt": "2026-12-22T09:44:10.055Z",
+  "updatedAt": "2026-12-22T09:44:10.055Z"
+}

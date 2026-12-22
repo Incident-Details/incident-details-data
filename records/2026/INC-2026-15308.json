@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15308",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-13-aimbelab",
+    "hash": "252155ab78a9afe93fb55d4160b3c70c6c8c76ca83a72494b5b0d45d114da423"
+  },
+  "disclosedOn": "2026-12-13",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-13",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "AimbeLab"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50967",
+      "name": "AimbeLab"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210317"
+  ],
+  "texts": {
+    "en": {
+      "title": "AimbeLab: MyFeed livestock-feed platform users' data viewed",
+      "summary": "AimbeLab, which runs the smart livestock-feed platform MyFeed, posted a notice on 13 December 2026 saying that on 10 December, for about two hours and 45 minutes, automated tools from abroad had used lookup functions of the service to view data of members and pre-registered users, and had logged into some accounts. Names, mobile numbers, addresses, emails and service IDs were exposed; the company said no ID numbers, sensitive data or passwords were affected. It suspended the service for checks, tightened access controls and reported to KISA and the Personal Information Protection Commission, without giving the number of people affected."
+    },
+    "fr": {
+      "title": "AimbeLab : données des utilisateurs de la plateforme MyFeed consultées",
+      "summary": "AimbeLab, qui exploite MyFeed, plateforme de gestion intelligente des aliments pour l’élevage, a publié le 13 décembre 2026 un avis indiquant que le 10 décembre, pendant environ deux heures et 45 minutes, des outils automatisés opérant depuis l’étranger avaient utilisé des fonctions de recherche du service pour consulter des données de membres et de préinscrits, et s’étaient connectés à certains comptes. Noms, numéros de mobile, adresses, e-mails et identifiants ont été exposés ; selon l’entreprise, ni numéros d’identité, ni données sensibles, ni mots de passe ne sont concernés. Elle a suspendu le service pour vérification, renforcé les contrôles d’accès et alerté la KISA et la Commission de protection des informations personnelles, sans donner le nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:54.547Z",
+  "createdAt": "2026-12-22T09:43:54.548Z",
+  "updatedAt": "2026-12-22T09:43:54.548Z"
+}

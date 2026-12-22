@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15438",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-korea-hydro-nuclear-power",
+    "hash": "59adf621de5944fd24b999aca0eaebd15f664d3b2d9bd1f6e51cf0c13df0e1ed"
+  },
+  "disclosedOn": "2026-12-20",
+  "occurredOn": "2026-12-12",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 16993
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Korea Hydro & Nuclear Power"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51108",
+      "name": "Korea Hydro & Nuclear Power"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210385",
+    "https://www.boannews.com/news/articleView.html?idxno=148117",
+    "https://www.khnp.co.kr/eng/index.do",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wykradziono-dane-tysiecy-pracownikow-elektrownii-jadrowych"
+  ],
+  "texts": {
+    "en": {
+      "title": "KHNP: data of 16,993 current and former staff taken",
+      "summary": "Korea Hydro & Nuclear Power said on 20 December 2026 that an attacker had exploited an authentication flaw in an internet-facing web system for its qualified-supplier and procurement work on 12 December and looked up the names, employee numbers, departments and old extension numbers of 16,993 current and former employees, DailySecu and Boan News reported. It found the leak on 17 December during an emergency security check requested by the government. The company said supplier data, resident registration numbers, addresses and key nuclear technology were not leaked and that reactor control networks, physically separated from the internet, were not affected; it blocked the IP range, shut the service and notified staff and the authorities."
+    },
+    "fr": {
+      "title": "KHNP : données de 16 993 salariés et anciens salariés dérobées",
+      "summary": "Korea Hydro & Nuclear Power a annoncé le 20 décembre 2026 qu'un attaquant avait exploité le 12 décembre une faille d'authentification d'un système web exposé à internet, utilisé pour la gestion des fournisseurs qualifiés et les achats, et consulté les noms, matricules, services et anciens numéros de poste de 16 993 salariés actuels et anciens, selon DailySecu et Boan News. La fuite a été découverte le 17 décembre lors d'un contrôle de sécurité d'urgence demandé par le gouvernement. L'entreprise affirme que ni les données des fournisseurs, ni les numéros d'identité, ni les adresses, ni les technologies nucléaires clés n'ont fuité, et que les réseaux de contrôle des centrales, physiquement séparés d'internet, n'ont pas été touchés ; elle a bloqué la plage d'adresses IP, fermé le service et prévenu le personnel et les autorités."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:06.681Z",
+  "createdAt": "2026-12-22T09:44:06.682Z",
+  "updatedAt": "2026-12-22T09:44:06.682Z"
+}

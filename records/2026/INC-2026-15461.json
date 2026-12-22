@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15461",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-lacoste-japan",
+    "hash": "bbdbff5cacc510a3c6c113c033a3acda45cad2f261a9d085ed39ad4693be457f"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 26701
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Lacoste Japan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51127",
+      "name": "Lacoste Japan"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194208",
+    "https://www.lacoste.jp/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lacoste Japan: online-store data of 26,701 buyers taken",
+      "summary": "Lacoste Japan said, as reported by Security NEXT on 21 December 2026, that a third party accessing its official online store on 8 December had taken personal data of 26,701 customers who bought there between May 2011 and November 2026: names, addresses, phone numbers, dates of birth, gender, emails, member IDs and items bought. For 19,612 of them the last four card digits, card brand and cardholder name were also taken, and for eight orders from 2025 and 2026 the security code as well; the company said about 99% of the data concerns orders from 2011 to 2013. It blocked the source, disabled the attacked function, informed the Personal Information Protection Commission and its payment processor, and is emailing the customers."
+    },
+    "fr": {
+      "title": "Lacoste Japan : données de 26 701 acheteurs en ligne dérobées",
+      "summary": "Lacoste Japan a indiqué, selon Security NEXT le 21 décembre 2026, qu'un tiers ayant accédé le 8 décembre à sa boutique en ligne officielle avait dérobé les données de 26 701 clients y ayant acheté entre mai 2011 et novembre 2026 : nom, adresse, téléphone, date de naissance, sexe, e-mail, identifiant de membre et articles achetés. Pour 19 612 d'entre eux, les quatre derniers chiffres de la carte, la marque et le nom du titulaire ont aussi été pris, et pour huit commandes de 2025 et 2026, le code de sécurité également ; l'entreprise précise qu'environ 99 % des données concernent des commandes de 2011 à 2013. Elle a bloqué la source, désactivé la fonction attaquée, prévenu la Commission de protection des informations personnelles et son prestataire de paiement, et informe les clients par e-mail."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:08.687Z",
+  "createdAt": "2026-12-22T09:44:08.688Z",
+  "updatedAt": "2026-12-22T09:44:08.688Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15325",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-16-aea-dr-gueldener",
+    "hash": "08e171e7ca08ea47cacf8814d0baf0096955cdadece14b14c043c159492b70f8"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "AÄA Apotheken- und Ärzte-Abrechnungszentrum Dr. Güldener"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50984",
+      "name": "AÄA Apotheken- und Ärzte-Abrechnungszentrum Dr. Güldener"
+    }
+  ],
+  "references": [
+    "https://borncity.com/blog/2026/12/21/cyberangriff-auf-apotheken-und-aerzte-abrechnungszentrum-dr-gueldener-aaea/"
+  ],
+  "texts": {
+    "en": {
+      "title": "AÄA Dr. Güldener: patient billing data taken through a practice portal",
+      "summary": "Unauthorised parties got in through the practice portal shared by companies of the Stuttgart-based Dr. Güldener group and took patient and billing data, according to a letter from group company ABZ and the group's FAQ, as summarised by Borns IT- und Windows-Blog on 21 December 2026 after a first mention on 16 December; the incident dates from 10 December. Customers of the AÄA, DZR and ABZ billing centres are affected; names, dates of birth, addresses, insurance status, billed services and diagnoses, and practice contact details are concerned, but not bank data. Heise and KZV Nordrhein reported about 730,000 invoices and about 6,600 practices; the company has brought in outside experts and informed the authorities."
+    },
+    "fr": {
+      "title": "AÄA Dr. Güldener : données de facturation de patients dérobées via un portail",
+      "summary": "Des tiers non autorisés sont entrés par le portail des cabinets partagé par les sociétés du groupe Dr. Güldener, basé à Stuttgart, et ont pris des données de patients et de facturation, selon une lettre de la société ABZ et la FAQ du groupe, résumées par le blog Borns IT- und Windows-Blog le 21 décembre 2026 après une première mention le 16 décembre ; l'incident remonte au 10 décembre. Les clients des centres de facturation AÄA, DZR et ABZ sont concernés ; noms, dates de naissance, adresses, statut d'assurance, actes facturés et diagnostics ainsi que coordonnées des cabinets sont en cause, mais pas les données bancaires. Heise et la KZV Nordrhein évoquent environ 730 000 factures et environ 6 600 cabinets ; l'entreprise a fait appel à des experts et informé les autorités."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:55.923Z",
+  "createdAt": "2026-12-22T09:43:55.923Z",
+  "updatedAt": "2026-12-22T09:43:55.923Z"
+}

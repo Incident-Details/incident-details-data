@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-15457",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-fancl",
+    "hash": "fe77e7aa19602720753a20f473e562d7ddf960388fcea51963a3d81cb3e845b4"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-15",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 670712
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Fancl"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51123",
+      "name": "Fancl"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/fancl-online",
+      "name": "Fancl Online"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261221500380.pdf",
+    "https://www.fancl.jp/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fancl: personal data of 670,712 online-shop members viewed",
+      "summary": "Kirin Holdings said on 21 December 2026 that a third party had accessed Fancl Online, the e-commerce site of its subsidiary Fancl, and viewed members' personal data between 15 and 16 December; Fancl found out on 17 December. The data of 670,712 members was viewed: names, addresses, phone numbers, email addresses, dates of birth, gender and customer numbers, but no payment information. Fancl blocked the access, reported to the Personal Information Protection Commission and the police, and is contacting the members; no misuse had been found."
+    },
+    "fr": {
+      "title": "Fancl : données de 670 712 membres de la boutique en ligne consultées",
+      "summary": "Kirin Holdings a annoncé le 21 décembre 2026 qu'un tiers avait accédé à Fancl Online, le site marchand de sa filiale Fancl, et consulté des données personnelles de membres les 15 et 16 décembre ; Fancl l'a découvert le 17 décembre. Les données de 670 712 membres ont été consultées : nom, adresse, téléphone, e-mail, date de naissance, sexe et numéro client, sans données de paiement. Fancl a bloqué l'accès, prévenu la Commission de protection des informations personnelles et la police, et contacte les membres ; aucun usage frauduleux n'a été constaté."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:08.264Z",
+  "createdAt": "2026-12-22T09:44:08.264Z",
+  "updatedAt": "2026-12-22T09:44:08.264Z"
+}

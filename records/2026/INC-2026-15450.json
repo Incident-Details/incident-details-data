@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15450",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-argenta",
+    "hash": "81dfb9b7afa45d1f09073fcff06bd7f35c94be90caa06413c1e2753000ee344b"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Argenta"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51116",
+      "name": "Argenta"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/966786/Belgische+bank+Argenta+haalt+website+offline+wegens+cyberaanval?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Argenta: website offline, contact-form data taken",
+      "summary": "Belgian bank Argenta took its public website offline as a precaution after a cyberattack it noticed on 18 December 2026, Security.NL reported on 21 December citing De Morgen. According to De Morgen, attackers accessed information from about 3,000 contact forms submitted through the site; Argenta said no data from its internal systems, internet banking or app was viewed or stolen, and that the limited data taken could be used for targeted phishing. Internet banking kept working; the method has not been disclosed."
+    },
+    "fr": {
+      "title": "Argenta : site web coupé, données de formulaires de contact dérobées",
+      "summary": "La banque belge Argenta a mis son site public hors ligne par précaution après une cyberattaque repérée le 18 décembre 2026, selon Security.NL le 21 décembre citant De Morgen. D'après De Morgen, les attaquants ont eu accès aux informations d'environ 3 000 formulaires de contact envoyés via le site ; Argenta affirme qu'aucune donnée de ses systèmes internes, de la banque en ligne ou de l'application n'a été consultée ou volée, et que les données limitées dérobées pourraient servir à de l'hameçonnage ciblé. La banque en ligne a continué de fonctionner ; la méthode n'a pas été dévoilée."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:07.728Z",
+  "createdAt": "2026-12-22T09:44:07.728Z",
+  "updatedAt": "2026-12-22T09:44:07.728Z"
+}

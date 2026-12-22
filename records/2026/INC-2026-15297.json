@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-15297",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-08-niigata-prefecture",
+    "hash": "71f0e5f586b7a079e1caaf5a8481c6e328c520e376d37bdae4065f5d42d0e183"
+  },
+  "disclosedOn": "2026-12-08",
+  "occurredOn": "2026-12-07",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 6529
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Niigata Prefecture"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50951",
+      "name": "Niigata Prefecture"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/heart-match-niigata",
+      "name": "Heart Match Niigata"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50952",
+      "name": "Ehime Densan"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/22/57120.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Niigata Prefecture: matchmaking system breached, 6,529 member records",
+      "summary": "Niigata Prefecture announced on 8 December 2026 that the server of Heart Match Niigata, the matchmaking system it runs, had been accessed without authorisation; its maintenance contractor Ehime Densan detected the access around 18:30 on 7 December and reported it the next morning, according to ScanNetSecurity. The leaked data covers 6,529 member records, including former members, with names, dates of birth, gender, addresses, emails, phone numbers, height, education, occupation, family make-up, marital history, employer and income. The contractor suspended the service and is investigating the cause; the prefecture has asked it for a detailed report."
+    },
+    "fr": {
+      "title": "Préfecture de Niigata : système de rencontres piraté, 6 529 fiches",
+      "summary": "La préfecture de Niigata a annoncé le 8 décembre 2026 que le serveur de Heart Match Niigata, le système de rencontres matrimoniales qu'elle exploite, avait subi un accès non autorisé ; son prestataire de maintenance Ehime Densan l'a détecté vers 18 h 30 le 7 décembre et l'a signalé le lendemain matin, selon ScanNetSecurity. Les données divulguées portent sur 6 529 fiches de membres, anciens membres compris, avec nom, date de naissance, sexe, adresse, e-mail, téléphone, taille, niveau d'études, profession, composition familiale, situation matrimoniale passée, employeur et revenus. Le prestataire a suspendu le service et recherche la cause ; la préfecture lui a demandé un rapport détaillé."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:53.375Z",
+  "createdAt": "2026-12-22T09:43:53.375Z",
+  "updatedAt": "2026-12-22T09:43:53.375Z"
+}

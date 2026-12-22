@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15466",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-olympus-insurance",
+    "hash": "b1fe9f1b0baf8dd513a112704c2edb7fd755465400d668fba7d74d58c31f305c"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Olympus Insurance"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51131",
+      "name": "Olympus Insurance"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/olympus-insurance-cyberattack-florida/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Olympus Insurance: cyberattack blocks payments and renewals",
+      "summary": "Jacksonville, Florida, property insurer Olympus Insurance told agents in a bulletin reported on 21 December 2026 by Insurance Journal that a security incident involving unauthorised access to some of its systems had stopped premium payments, renewals and reinstatements, DysruptionHub relayed. Olympus said its systems had been restored, that it would honour payments and reinstatements missed between 4 and 19 December, and that it had found no agent, policyholder or claims data involved. It has not confirmed reports of possible ransomware."
+    },
+    "fr": {
+      "title": "Olympus Insurance : une cyberattaque bloque paiements et renouvellements",
+      "summary": "L'assureur habitation Olympus Insurance, de Jacksonville (Floride), a informé ses agents dans un bulletin rapporté le 21 décembre 2026 par Insurance Journal qu'un incident de sécurité impliquant un accès non autorisé à certains systèmes avait bloqué paiements de primes, renouvellements et remises en vigueur, selon DysruptionHub. Olympus dit avoir rétabli ses systèmes, s'engage à accepter les paiements et remises en vigueur manqués entre le 4 et le 19 décembre et n'avoir trouvé aucune donnée d'agent, d'assuré ou de sinistre en cause. Il n'a pas confirmé les informations évoquant un rançongiciel."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:09.118Z",
+  "createdAt": "2026-12-22T09:44:09.118Z",
+  "updatedAt": "2026-12-22T09:44:09.118Z"
+}

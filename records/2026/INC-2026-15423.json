@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-15423",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-kyobo-book-centre",
+    "hash": "8c254f0aaa88c3edb62e2c1b39ad7b7bfc8cd83807f7345a457358f65981bde0"
+  },
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Kyobo Book Centre"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51091",
+      "name": "Kyobo Book Centre"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210366"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kyobo Book Centre: academic-society website service hacked",
+      "summary": "Kyobo Book Centre posted notices on 19 December 2026, through the websites of academic societies such as the Korean Archaeological Society, that the society-website system of its scholarly paper service had been breached. It spotted unauthorised access on 9 December and was told by a security firm on 16 December that personal data had leaked; it reported to KISA on 17 December and to the Personal Information Protection Commission on 18 December. The 11 leaked items include member numbers, IDs, encrypted and in some cases plaintext passwords, names in Korean and English, emails, dates of birth, phone numbers, positions and departments; the number of societies and members affected has not been given."
+    },
+    "fr": {
+      "title": "Kyobo Book Centre : piratage du service de sites de sociétés savantes",
+      "summary": "Kyobo Book Centre a publié le 19 décembre 2026, via les sites de sociétés savantes comme la Korean Archaeological Society, un avis indiquant que le système d’hébergement des sites de sociétés de son service d’articles scientifiques avait été piraté. L’entreprise a repéré un accès non autorisé le 9 décembre, puis un cabinet de sécurité lui a confirmé une fuite de données le 16 décembre ; elle a alerté la KISA le 17 et la Commission de protection des informations personnelles le 18 décembre. Les 11 éléments divulgués comprennent numéros de membre, identifiants, mots de passe chiffrés et parfois en clair, noms en coréen et en anglais, e-mails, dates de naissance, téléphones, fonctions et services ; le nombre de sociétés et de membres touchés n’est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:05.412Z",
+  "createdAt": "2026-12-22T09:44:05.412Z",
+  "updatedAt": "2026-12-22T09:46:04.201Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15383",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-le-jules-verne",
+    "hash": "0b18c42a483d0de2f1cab398557d60ac1acbe4655385671ae5e5da4d8ed2bd9f"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Le Jules Verne"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51051",
+      "name": "Le Jules Verne"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#jules-verne-2026-12-18",
+    "https://bonjourlafuite.eu.org/img/jules-verne.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Le Jules Verne: diners' booking data misused after a provider's breach",
+      "summary": "Umanis, the restaurateur operating Le Jules Verne in the Eiffel Tower, told guests in a notice listed by Bonjour la fuite on 18 December 2026 that a security incident affecting its IT provider's booking tool exposed personal data they gave when reserving. The data was viewed without authorisation and used for fraud: some guests received SMS, email or WhatsApp messages demanding payment for their booking under threat of cancellation. Civility, names, email addresses, phone numbers, country of residence, billing address where given and booking comments are concerned; the provider is not named."
+    },
+    "fr": {
+      "title": "Le Jules Verne : des données de réservation détournées après une intrusion chez un prestataire",
+      "summary": "Umanis, restaurateur exploitant Le Jules Verne à la tour Eiffel, a informé ses clients, dans un message recensé par Bonjour la fuite le 18 décembre 2026, qu'un incident de sécurité touchant l'outil de réservation de son prestataire informatique a concerné des données fournies lors de leur réservation. Ces données ont été consultées sans autorisation et utilisées à des fins frauduleuses : des clients ont reçu par SMS, e-mail ou WhatsApp des demandes de paiement sous peine d'annulation. Sont concernés civilité, nom, e-mail, téléphone, pays de résidence, adresse de facturation le cas échéant et commentaires de réservation ; le prestataire n'est pas nommé."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:01.741Z",
+  "createdAt": "2026-12-22T09:44:01.742Z",
+  "updatedAt": "2026-12-22T09:44:01.742Z"
+}

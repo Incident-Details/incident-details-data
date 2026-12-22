@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15432",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-e-liberty",
+    "hash": "10f0db3c29e02b7a50e8b77bf5bb2e39aa26b4a4b14f4fde47d8c4c5bfda2fa9"
+  },
+  "disclosedOn": "2026-12-20",
+  "occurredOn": "2026-12-01",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "e-Liberty"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51102",
+      "name": "e-Liberty"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51103",
+      "name": "Remontées mécaniques de La Clusaz"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/la-clusaz-les-donnees-des-skieurs-exposees-apres-une-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "e-Liberty: ski-pass sales provider's customer database accessed",
+      "summary": "e-Liberty, a Swiss-founded provider of online and kiosk ski-pass sales used by many European ski areas, was hit by a cyberattack on the night of 1 to 2 December 2026 in which an unauthorised person reached a customer database, according to a notice sent by the La Clusaz ski lifts and reported by Cyberattaque.org on 20 December 2026. The data that may have been viewed and copied are names, email addresses, phone numbers, postal addresses, order histories and ski-pass numbers; no bank data was stored there. Cyberattaque.org reports that several French and foreign resorts are concerned; their number and the number of skiers affected are not known."
+    },
+    "fr": {
+      "title": "e-Liberty : la base clients du prestataire de vente de forfaits de ski consultée",
+      "summary": "e-Liberty, prestataire fondé en Suisse de vente en ligne et en borne de forfaits de ski utilisé par de nombreux domaines européens, a subi une cyberattaque dans la nuit du 1er au 2 décembre 2026 au cours de laquelle une personne non autorisée a accédé à une base de données clients, selon une notification des remontées mécaniques de La Clusaz rapportée par Cyberattaque.org le 20 décembre 2026. Les données susceptibles d'avoir été consultées et copiées sont les noms, e-mails, téléphones, adresses postales, historiques de commandes et numéros de forfaits ; aucune donnée bancaire n'y était stockée. Selon Cyberattaque.org, plusieurs stations françaises et étrangères sont concernées ; leur nombre et celui des skieurs touchés ne sont pas connus."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:06.299Z",
+  "createdAt": "2026-12-22T09:44:06.299Z",
+  "updatedAt": "2026-12-22T09:44:06.299Z"
+}

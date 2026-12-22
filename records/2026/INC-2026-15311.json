@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15311",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-14-domifa",
+    "hash": "8d08ba66d50c0af7289e23915e606c320489fdc4f96b614d4e9074a1e0263cff"
+  },
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-12-06",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Direction générale de la cohésion sociale"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50158",
+      "name": "Direction générale de la cohésion sociale"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/domifa",
+      "name": "DomiFa"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/cyberattaque-des-ministeres-sociaux-les-donnees-des-francais-les-plus-precaires-compromises-sur-domifa/",
+    "https://bonjourlafuite.eu.org/#domifa-2026-12-17",
+    "https://bonjourlafuite.eu.org/img/domifa.png",
+    "https://mon-domifa.social.gouv.fr/securite"
+  ],
+  "texts": {
+    "en": {
+      "title": "DomiFa: data of homeless people's postal domiciliation files exposed",
+      "summary": "DomiFa, the French state service carried by the Directorate General for Social Cohesion that more than 2,000 social bodies use to manage postal domiciliation for people without a stable home, discovered a security problem on 6 December 2026 that let people view or take personal information, according to a notice to user organisations reported by Cyberattaque.org on 14 December and its public page. Data of agents and of people domiciled, even after their domiciliation ended, are concerned: civility, name, town of birth, phone and email, documents supplied for the file, professional, housing and family situation and social support, and names and birth dates of relatives. The number of people concerned is not known; the discovery date matches the cyberattack on a hosting platform of the health and labour ministries, a link not officially confirmed."
+    },
+    "fr": {
+      "title": "DomiFa : des données de personnes domiciliées sans domicile stable exposées",
+      "summary": "DomiFa, service public numérique porté par la Direction générale de la cohésion sociale et utilisé par plus de 2 000 structures sociales pour gérer la domiciliation des personnes sans domicile stable, a découvert le 6 décembre 2026 un problème de sécurité ayant permis de voir ou de prendre des informations personnelles, selon une notification aux structures rapportée par Cyberattaque.org le 14 décembre et sa page publique. Sont concernées les données des agents et des personnes domiciliées, même après la fin de leur domiciliation : civilité, nom, ville de naissance, téléphone et e-mail, pièces du dossier, situation professionnelle, résidentielle et familiale et accompagnement social, ainsi que noms et dates de naissance des proches. Le nombre de personnes concernées n'est pas connu ; la date de découverte coïncide avec la cyberattaque contre une plateforme d'hébergement des ministères de la Santé et du Travail, lien non confirmé officiellement."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:54.801Z",
+  "createdAt": "2026-12-22T09:43:54.801Z",
+  "updatedAt": "2026-12-22T09:43:54.801Z"
+}

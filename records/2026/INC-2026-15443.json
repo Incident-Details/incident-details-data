@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-15443",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-remontees-mecaniques-la-clusaz",
+    "hash": "52039d4fed2edd5b142dee6a5f6a2926005606ee84b3162c7c4a2799335d78c9"
+  },
+  "disclosedOn": "2026-12-20",
+  "occurredOn": "2026-12-01",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Remontées mécaniques de La Clusaz"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51103",
+      "name": "Remontées mécaniques de La Clusaz"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51102",
+      "name": "e-Liberty",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15432",
+      "createdAt": "2026-12-22T09:46:03.338Z"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/la-clusaz-les-donnees-des-skieurs-exposees-apres-une-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "La Clusaz ski lifts: skiers' data exposed at e-Liberty",
+      "summary": "The ski-lift operator of La Clusaz, in Haute-Savoie, emailed customers that e-Liberty, the provider running its online ski-pass shop and sales kiosks, suffered a cyberattack on the night of 1 to 2 December 2026 in which a customer database was accessed, Cyberattaque.org reported on 20 December 2026. Names, email addresses, phone numbers, postal addresses, order histories and ski-pass numbers may have been viewed and copied; no bank data is involved. The number of skiers concerned is not known."
+    },
+    "fr": {
+      "title": "Remontées mécaniques de La Clusaz : des données de skieurs exposées chez e-Liberty",
+      "summary": "Les remontées mécaniques de La Clusaz, en Haute-Savoie, ont informé leurs clients par e-mail qu'e-Liberty, prestataire de leur boutique en ligne de forfaits et de leurs bornes de vente, avait subi une cyberattaque dans la nuit du 1er au 2 décembre 2026 avec un accès à une base de données clients, a rapporté Cyberattaque.org le 20 décembre 2026. Noms, e-mails, téléphones, adresses postales, historiques de commandes et numéros de forfaits ont pu être consultés et copiés ; aucune donnée bancaire n'est concernée. Le nombre de skieurs touchés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:07.173Z",
+  "createdAt": "2026-12-22T09:44:07.174Z",
+  "updatedAt": "2026-12-22T09:44:07.174Z"
+}

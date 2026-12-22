@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15471",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-sumitomo-mitsui-trust-bank",
+    "hash": "0b3f6761d89ac09b7cf3abf055620fd94051bf96e7a4a9396d9279c0f834a4be"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Sumitomo Mitsui Trust Bank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51136",
+      "name": "Sumitomo Mitsui Trust Bank"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/sumitomo-mitsui-trust-life-guide",
+      "name": "Sumitomo Mitsui Trust Life Guide"
+    }
+  ],
+  "references": [
+    "https://piyolog.hatenadiary.jp/entry/2026/12/22/110631",
+    "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261221.pdf",
+    "https://www.smtb.jp/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sumitomo Mitsui Trust Bank: Life Guide pension portal breached",
+      "summary": "Sumitomo Mitsui Trust Bank said on 21 December 2026 that Sumitomo Mitsui Trust Life Guide, its online service for defined-contribution pension members and savings-plan applicants, and related systems had been accessed by a third party, and that part of the data they hold may have leaked. The systems hold the names, dates of birth and basic pension numbers of about 3.6 million pension members, plus benefit amounts and payment accounts for about 210,000 recipients, and the details of about 170,000 savings-plan applicants, 850 of whom may have had their cash-card PIN viewed; the bank has not said how much of this left. It detected the intrusion on 18 December, found traces of data being viewed on 19 December, isolated and suspended the service, and is protecting the accounts of the 850 customers; no losses had been found."
+    },
+    "fr": {
+      "title": "Sumitomo Mitsui Trust Bank : le portail retraite Life Guide piraté",
+      "summary": "Sumitomo Mitsui Trust Bank a annoncé le 21 décembre 2026 que Sumitomo Mitsui Trust Life Guide, son service en ligne pour les adhérents de plans de retraite à cotisations définies et les souscripteurs d'épargne, ainsi que des systèmes liés, avaient subi un accès par un tiers et qu'une partie des données qu'ils contiennent avait pu fuiter. Ces systèmes contiennent nom, date de naissance et numéro de pension de base d'environ 3,6 millions d'adhérents, le montant des prestations et le compte de versement d'environ 210 000 bénéficiaires, et les informations d'environ 170 000 souscripteurs d'épargne, dont 850 ont pu voir le code de leur carte bancaire consulté ; la banque n'a pas précisé quelle part a fuité. Elle a détecté l'intrusion le 18 décembre, constaté des traces de consultation le 19, isolé et suspendu le service, et protège les comptes des 850 clients ; aucune perte n'a été constatée."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:09.555Z",
+  "createdAt": "2026-12-22T09:44:09.556Z",
+  "updatedAt": "2026-12-22T09:44:09.556Z"
+}

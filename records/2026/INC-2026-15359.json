@@ -1,0 +1,48 @@
+{
+  "id": "INC-2026-15359",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-us-department-of-state",
+    "hash": "3dcd025b625b12654f6f5ba462e252400d6b64d37c4ca71e034b9233326b4fa0"
+  },
+  "disclosedOn": "2026-12-17",
+  "classification": {
+    "confidence": "reported",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "US Department of State"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49254",
+      "name": "US Department of State"
+    }
+  ],
+  "references": [
+    "https://cyprus-mail.com/2026/12/18/us-state-department-takes-systems-offline-over-suspected-cyberattack"
+  ],
+  "texts": {
+    "en": {
+      "title": "US State Department takes some systems offline over a possible breach",
+      "summary": "An internal State Department memo seen by Reuters on 17 December 2026 said some systems had been taken offline after a potential security incident and would stay down while its Cyber Incident Response Team investigated and remediated. The department did not directly confirm a hack; a spokesman said it was taking steps to protect its systems and linked its patching to the Microsoft IIS flaw disclosed on 9 December. Reuters could not establish the cause or impact; this is separate from the earlier breach of the department's embassy payment system."
+    },
+    "fr": {
+      "title": "Le département d'État américain coupe des systèmes après une possible intrusion",
+      "summary": "Une note interne du département d'État consultée par Reuters le 17 décembre 2026 indiquait que certains systèmes avaient été mis hors ligne après un possible incident de sécurité et le resteraient pendant l'enquête et la remédiation de son équipe de réponse aux incidents. Le département n'a pas confirmé de piratage ; un porte-parole a dit qu'il prenait des mesures pour protéger ses systèmes et a lié ses correctifs à la faille Microsoft IIS divulguée le 9 décembre. Reuters n'a pu établir ni la cause ni l'impact ; l'incident est distinct de la compromission antérieure du système de paiement des ambassades."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:59.656Z",
+  "createdAt": "2026-12-22T09:43:59.657Z",
+  "updatedAt": "2026-12-22T09:43:59.657Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15367",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-dlt-partners",
+    "hash": "6ff2ccb314600d960b9eabf866043f6cfa19b925c95ceb036c83bab09abc7927"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-15",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "DLT Partners"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51036",
+      "name": "DLT Partners"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/between",
+      "name": "Between"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210410",
+    "https://between.us"
+  ],
+  "texts": {
+    "en": {
+      "title": "DLT Partners: couples app Between hit by data-store breach",
+      "summary": "DLT Partners, which runs the couples app Between, said in a notice on 18 December 2026 that an outside attacker had accessed one of its data stores without authorisation between about 1 p.m. and 5 p.m. on 15 December and taken user data, DailySecu reported. The items it has listed are account status and service-use and purchase information; it has not said whether chats or photos were involved, nor how many users are affected or how the attacker got in. The company noticed at 2:24 p.m. that day, blocked the attacker and outside access to the store, reported to KISA on 16 December and emailed the users concerned."
+    },
+    "fr": {
+      "title": "DLT Partners : intrusion dans un stockage de l'appli pour couples Between",
+      "summary": "DLT Partners, éditeur de l'application pour couples Between, a indiqué dans un avis du 18 décembre 2026 qu'un attaquant extérieur avait accédé sans autorisation à l'un de ses espaces de stockage le 15 décembre entre 13 h et 17 h environ et dérobé des données d'utilisateurs, selon DailySecu. Les éléments cités sont l'état des comptes et des informations d'usage et d'achat ; l'entreprise n'a précisé ni si des conversations ou des photos sont concernées, ni le nombre d'utilisateurs touchés, ni le mode d'intrusion. Elle s'en est aperçue à 14 h 24 le même jour, a bloqué l'attaquant et l'accès extérieur au stockage, prévenu la KISA le 16 décembre et écrit aux utilisateurs concernés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:00.429Z",
+  "createdAt": "2026-12-22T09:44:00.430Z",
+  "updatedAt": "2026-12-22T09:44:00.430Z"
+}

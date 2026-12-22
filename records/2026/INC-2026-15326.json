@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15326",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-16-cadomaestro",
+    "hash": "580af216c467fe37478b76d6dcc758d9c02e075e7c587017cde042e17d7a7618"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "CadoMaestro"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50986",
+      "name": "CadoMaestro"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/cyberattaque-le-specialiste-des-cadeaux-cadomaestro-alerte-ses-clients/"
+  ],
+  "texts": {
+    "en": {
+      "title": "CadoMaestro: unauthorised access to customer account data",
+      "summary": "French online gift retailer CadoMaestro told customers, in an email reported by Cyberattaque.org on 16 December 2026, that it detected unauthorised access to some customer data on 8 December. Names, email addresses and, where given, dates of birth from customer accounts may have been copied; no bank data is held. The company says it blocked the access, called in experts and strengthened its security; no number of people affected has been given."
+    },
+    "fr": {
+      "title": "CadoMaestro : accès non autorisé à des données de comptes clients",
+      "summary": "Le site français de cadeaux CadoMaestro a informé ses clients, dans un e-mail rapporté par Cyberattaque.org le 16 décembre 2026, avoir détecté le 8 décembre un accès non autorisé à certaines données clients. Les noms, e-mails et, s'ils étaient renseignés, dates de naissance des comptes clients ont pu être copiés ; aucune donnée bancaire n'est conservée. L'entreprise dit avoir bloqué l'accès, mobilisé des experts et renforcé sa sécurité ; aucun nombre de personnes concernées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:56.045Z",
+  "createdAt": "2026-12-22T09:43:56.045Z",
+  "updatedAt": "2026-12-22T09:43:56.045Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-15415",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-challenge-diffusion",
+    "hash": "3bb215ee740957e5ed28cec623a761c4008f1fedea77cef64a4e247375c662b5"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Challenge Diffusion"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51084",
+      "name": "Challenge Diffusion"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/challenge-diffusion-plus-de-78-000-adresses-email-en-fuite-apres-une-cyberattaque/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/challenge-diffusion-plus-de-78-000-adresses-email-en-fuite-apres-une-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Challenge Diffusion: customer database published by Chimera",
+      "summary": "On 19 December 2026 Chimera published 283 CSV files he said came from challengediffusion.fr, the site of an Antibes wholesaler of kitchen accessories and gifts. Cyberattaque.org analysed all 2,256,913 rows and found 78,102 distinct email addresses, 60,883 phone numbers, a users table of 60,730 records with names, addresses, some birth dates, password hashes, company names and SIRET/VAT numbers, and 67,538 invoices from July 2008 to October 2026. The company has made no public statement."
+    },
+    "fr": {
+      "title": "Challenge Diffusion : la base clients diffusée par Chimera",
+      "summary": "Le 19 décembre 2026, Chimera a diffusé 283 fichiers CSV présentés comme issus de challengediffusion.fr, site d'un grossiste d'Antibes en accessoires de cuisine et cadeaux. Cyberattaque.org a analysé les 2 256 913 lignes et y a trouvé 78 102 adresses e-mail distinctes, 60 883 numéros de téléphone, une table de 60 730 utilisateurs avec noms, adresses, certaines dates de naissance, empreintes de mots de passe, raisons sociales et numéros SIRET/TVA, ainsi que 67 538 factures de juillet 2008 à octobre 2026. L'entreprise ne s'est pas exprimée publiquement."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:04.615Z",
+  "createdAt": "2026-12-22T09:44:04.615Z",
+  "updatedAt": "2026-12-22T09:44:04.615Z"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-15376",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-ikea-singapore",
+    "hash": "e8e819359c62d6d38cfd7c3896558729e05e9c1e607f375ac98cef0051fe06e2"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "IKEA Singapore"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51044",
+      "name": "IKEA Singapore"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696",
+      "createdAt": "2026-12-22T09:44:01.132Z"
+    }
+  ],
+  "references": [
+    "https://www.straitstimes.com/singapore/ikea-customer-info-exposed-after-data-breach-at-third-party-vendor-yotpo",
+    "https://www.channelnewsasia.com/singapore/ikea-singapore-customer-data-exposed-data-breach-yotpo-6727826"
+  ],
+  "texts": {
+    "en": {
+      "title": "IKEA Singapore: product-review data taken in the Yotpo breach",
+      "summary": "IKEA Singapore said on 20 December 2026 that it had been told on 14 December that Yotpo, which manages product reviews and ratings on its website and app, had been breached and that an unauthorised party had downloaded some customer data: first names and the initial of last names, email addresses, country, reviews and ratings, and IKEA order numbers and dates. It said there was no sign that passwords or payment details were affected, that it had reported the incident to the authorities and was contacting affected customers. A customer had posted IKEA Singapore's notification email on the HardwareZone forum on 18 December, The Straits Times reported; this record concerns the Singapore IKEA business, not the Ingka Group markets on record separately."
+    },
+    "fr": {
+      "title": "IKEA Singapour : données d’avis produits dérobées lors de l’intrusion chez Yotpo",
+      "summary": "IKEA Singapour a déclaré le 20 décembre 2026 avoir appris le 14 décembre que Yotpo, qui gère les avis et notes produits sur son site et son application, avait été piraté et qu’un tiers non autorisé avait téléchargé des données clients : prénom et initiale du nom, adresse e-mail, pays, avis et notes, ainsi que numéros et dates de commandes IKEA. L’enseigne dit qu’aucun indice ne montre que des mots de passe ou des données de paiement aient été touchés, qu’elle a signalé l’incident aux autorités et contacte les clients concernés. Un client avait publié l’e-mail de notification d’IKEA Singapour sur le forum HardwareZone le 18 décembre, selon The Straits Times ; cette fiche concerne l’activité IKEA de Singapour, distincte des marchés d’Ingka Group déjà recensés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:01.129Z",
+  "createdAt": "2026-12-22T09:44:01.129Z",
+  "updatedAt": "2026-12-22T09:44:01.129Z"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-15403",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-unigift",
+    "hash": "6fd610b4b6ad00498e8acbd5f300f6a4a4f45742ed0c5e1da4b9feadc2ff2717"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Unigift"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51073",
+      "name": "Unigift"
+    }
+  ],
+  "references": [
+    "https://www.vrt.be/vrtnws/p.Yb5l5K1nD"
+  ],
+  "texts": {
+    "en": {
+      "title": "Unigift: city gift-voucher issuer hacked, customer data at risk",
+      "summary": "Unigift, the Kortrijk company that issues city gift vouchers for Aalst, Antwerp, Bruges, Ghent, Kortrijk, the coast, Leuven and Ostend, told affected customers by email that an unauthorised third party had temporarily accessed its systems during the previous week, VRT NWS reported on 19 December 2026. Names, email and postal addresses, phone numbers and order details may have been accessed, but no payment data, the company said; it closed the access, called in an outside security firm and filed a police complaint. It will not say how many people are affected."
+    },
+    "fr": {
+      "title": "Unigift : l'émetteur de chèques-cadeaux de villes piraté, données de clients menacées",
+      "summary": "Unigift, société courtraisienne qui émet les chèques-cadeaux de villes comme Alost, Anvers, Bruges, Gand, Courtrai, la Côte, Louvain et Ostende, a informé par e-mail ses clients concernés qu'un tiers non autorisé avait eu un accès temporaire à ses systèmes la semaine précédente, selon VRT NWS le 19 décembre 2026. Noms, adresses e-mail et postales, téléphones et détails de commande ont pu être consultés, mais aucune donnée de paiement selon l'entreprise ; elle a fermé l'accès, fait appel à une société de sécurité et porté plainte. Elle ne dit pas combien de personnes sont concernées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:03.781Z",
+  "createdAt": "2026-12-22T09:44:03.782Z",
+  "updatedAt": "2026-12-22T09:44:03.782Z"
+}

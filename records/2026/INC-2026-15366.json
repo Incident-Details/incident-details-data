@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15366",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-coinbase",
+    "hash": "b4deeaacfd4dab0a786253177c7b5087b02899921f90c9d0f00d93cb9f4c344f"
+  },
+  "eventKey": "chain:id-2026-11-25-au10tix",
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Coinbase"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-08104",
+      "name": "Coinbase"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49968",
+      "name": "AU10TIX"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14311",
+      "createdAt": "2026-12-22T09:44:00.362Z"
+    }
+  ],
+  "references": [
+    "https://crypto.news/coinbase-au10tix-customer-data-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Coinbase: customers' ID verification records taken at AU10TIX",
+      "summary": "Cryptocurrency exchange Coinbase said on 18 December 2026 that it had notified a small group of customers that their identity-verification records held by its former provider AU10TIX were reached in the intrusion AU10TIX detected on 25 November, crypto.news reported. Coinbase said its own systems and customer funds were not affected and that no Social Security numbers, payment or bank details or login credentials were accessed; it moved verification to another provider and stopped sending data to AU10TIX. It has not said how many customers are concerned."
+    },
+    "fr": {
+      "title": "Coinbase : des dossiers de vérification d'identité de clients pris chez AU10TIX",
+      "summary": "La plateforme de cryptomonnaies Coinbase a annoncé le 18 décembre 2026 avoir prévenu un petit groupe de clients que leurs dossiers de vérification d'identité détenus par son ancien prestataire AU10TIX avaient été atteints lors de l'intrusion détectée par AU10TIX le 25 novembre, selon crypto.news. Coinbase affirme que ses propres systèmes et les fonds des clients ne sont pas touchés et qu'aucun numéro de sécurité sociale, aucune donnée bancaire ou de paiement ni aucun identifiant n'a été consulté ; elle a confié la vérification à un autre prestataire et cessé d'envoyer des données à AU10TIX. Elle n'a pas indiqué le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:00.358Z",
+  "createdAt": "2026-12-22T09:44:00.359Z",
+  "updatedAt": "2026-12-22T09:44:00.359Z"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-15341",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-curro",
+    "hash": "c5836df3d85386ecab38fb3f201ec0b18e820797b18e645e95d26445c8bb1064"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-06",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Curro"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50999",
+      "name": "Curro"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50998",
+      "name": "Amplifin",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15334",
+      "createdAt": "2026-12-22T09:46:03.710Z"
+    }
+  ],
+  "references": [
+    "https://www.itweb.co.za/article/curro-parents-banking-details-exposed-in-amplifin-cyber-attack/xA9POvNEBYZqo4J8"
+  ],
+  "texts": {
+    "en": {
+      "title": "Curro: parents' banking details exposed at debit-order provider Amplifin",
+      "summary": "South African private school group Curro said on 17 December 2026 that Amplifin, which collects its school-fee debit orders, had been breached between 6 and 10 December and told it on 14 December, ITWeb reported. Names, ID numbers, phone numbers, email addresses and bank account details of current and former parents and guardians paying by debit order may have been accessed, along with debit amounts and references; learners' data is not involved. Curro is notifying the Information Regulator; no number of affected families has been given."
+    },
+    "fr": {
+      "title": "Curro : coordonnées bancaires de parents exposées chez le prestataire Amplifin",
+      "summary": "Le groupe sud-africain d'écoles privées Curro a annoncé le 17 décembre 2026 qu'Amplifin, qui encaisse ses frais de scolarité par prélèvement, avait été piraté entre le 6 et le 10 décembre et l'en avait informé le 14 décembre, selon ITWeb. Noms, numéros d'identité, téléphones, e-mails et coordonnées bancaires des parents et tuteurs, actuels et anciens, payant par prélèvement ont pu être consultés, ainsi que montants et références des prélèvements ; les données des élèves ne sont pas concernées. Curro notifie l'Information Regulator ; aucun nombre de familles touchées n'a été donné."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:58.190Z",
+  "createdAt": "2026-12-22T09:43:58.190Z",
+  "updatedAt": "2026-12-22T09:43:58.190Z"
+}

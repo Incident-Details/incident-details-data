@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15447",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-alternatives-economiques",
+    "hash": "d2273e5949e4493b2d422c936ceef978bd828053555ae013fe52fcc71457ae2f"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Alternatives Économiques"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51059",
+      "name": "Alternatives Économiques"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51035",
+      "name": "Opper",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15390",
+      "createdAt": "2026-12-22T09:46:03.159Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#alternatives-economiques-2026-12-21",
+    "https://bonjourlafuite.eu.org/img/alternatives-economiques.png",
+    "https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Alternatives Économiques: subscriber data hit in the Opper attack",
+      "summary": "Alternatives Économiques told readers, in a notice listed by Bonjour la fuite on 21 December 2026, that since 18 December its subscription-management provider had suffered a cyberattack in which subscription and billing data were copied; the provider invalidated old passwords, the incident was reported to the CNIL and its digital services were disrupted. The newspaper's subscription software is supplied by Opper, whose platform was attacked on 18 and 19 December 2026 in an incident touching more than a hundred titles; no number of affected readers has been given."
+    },
+    "fr": {
+      "title": "Alternatives Économiques : des données d'abonnés touchées par l'attaque contre Opper",
+      "summary": "Alternatives Économiques a informé ses lecteurs, dans un message recensé par Bonjour la fuite le 21 décembre 2026, que son prestataire de gestion des abonnements subissait depuis le 18 décembre une cyberattaque au cours de laquelle des données d'abonnement et de facturation ont été copiées ; le prestataire a invalidé les anciens mots de passe, la CNIL a été notifiée et ses services numériques ont été perturbés. Le logiciel d'abonnement du titre est fourni par Opper, dont la plateforme a été attaquée les 18 et 19 décembre 2026 dans un incident touchant plus d'une centaine de titres ; aucun nombre de lecteurs concernés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:07.482Z",
+  "createdAt": "2026-12-22T09:44:07.482Z",
+  "updatedAt": "2026-12-22T09:44:07.482Z"
+}

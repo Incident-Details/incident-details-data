@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15295",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-20-nagashima-ohno-tsunematsu",
+    "hash": "a770508b74d66a3dbf762923585f201d31b23ddf7b3709f67d21205b71f9938a"
+  },
+  "disclosedOn": "2026-11-20",
+  "occurredOn": "2026-11-09",
+  "confirmedOn": "2026-11-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Nagashima Ohno & Tsunematsu"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50949",
+      "name": "Nagashima Ohno & Tsunematsu"
+    }
+  ],
+  "references": [
+    "https://www.nagashima.com/topics/topic20261120/",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210381"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nagashima Ohno & Tsunematsu: member sites and mailing system breached",
+      "summary": "Japanese law firm Nagashima Ohno & Tsunematsu said on 20 November 2026 that four web applications built on a common platform from an outside vendor (newsletter and seminar member sites, an alumni site, its lawyer-recruitment site and a bulk-mailing system) had been broken into through a vulnerability during the night of 9 to 10 November; it found the intrusion on the morning of 10 November and shut the systems. Leaked data includes names, employers, titles, email addresses, addresses, phone numbers, dates of birth, recruitment candidates' education and exam details, and password hashes, depending on the site; the firm said the systems it uses for client matters were not affected, although six matters had used the bulk-mailing system. Tokyo Electric Power Company Holdings later said survey data it had entrusted to the firm was among the leaked information."
+    },
+    "fr": {
+      "title": "Nagashima Ohno & Tsunematsu : sites membres et outil d'envoi piratés",
+      "summary": "Le cabinet d'avocats japonais Nagashima Ohno & Tsunematsu a annoncé le 20 novembre 2026 que quatre applications web reposant sur une plateforme commune d'un prestataire (sites membres pour lettres d'information et séminaires, site des anciens, site de recrutement d'avocats et outil d'envoi d'e-mails en masse) avaient été piratées via une vulnérabilité dans la nuit du 9 au 10 novembre ; il a découvert l'intrusion le 10 au matin et arrêté les systèmes. Les données divulguées comprennent, selon les sites, nom, employeur, fonction, e-mail, adresse, téléphone, date de naissance, parcours et examens des candidats, et empreintes de mots de passe ; le cabinet précise que les systèmes servant aux dossiers clients n'ont pas été touchés, bien que six dossiers aient utilisé l'outil d'envoi en masse. Tokyo Electric Power Company Holdings a ensuite indiqué que des données d'enquête confiées au cabinet figuraient parmi les informations divulguées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:53.053Z",
+  "createdAt": "2026-12-22T09:43:53.054Z",
+  "updatedAt": "2026-12-22T09:46:04.196Z"
+}

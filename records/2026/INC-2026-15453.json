@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15453",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-carrefour-belgique",
+    "hash": "1c99484a1351f3940bccf48e13e338b3071bebe69bc3d6a67751910b8335ac82"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Carrefour Belgique"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51119",
+      "name": "Carrefour Belgique"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/apres-e-leclerc-les-cartes-de-fidelite-de-carrefour-belgique-visees-par-une-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Carrefour Belgique: Bonus Card loyalty data may have been copied",
+      "summary": "Carrefour Belgique said on its website, as Cyberattaque.org reported on 21 December 2026, that unauthorised access to data linked to its Carrefour Bonus Card loyalty programme occurred on 20 December and that some customer data may have been copied. Names, postal addresses, dates of birth, phone numbers, email addresses, preferred language and Bonus card numbers are concerned; passwords and bank and payment data are not. Points are preserved, no password change is required and no number of affected customers has been given."
+    },
+    "fr": {
+      "title": "Carrefour Belgique : des données du programme Bonus Card possiblement copiées",
+      "summary": "Carrefour Belgique a indiqué sur son site, comme l'a rapporté Cyberattaque.org le 21 décembre 2026, qu'un accès non autorisé à des données de son programme de fidélité Carrefour Bonus Card a eu lieu le 20 décembre et que certaines données clients ont pu être copiées. Sont concernés les noms, adresses postales, dates de naissance, téléphones, e-mails, langue de préférence et numéros de carte Bonus ; mots de passe et données bancaires et de paiement ne le sont pas. Les points sont préservés, aucun changement de mot de passe n'est demandé et aucun nombre de clients touchés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:07.919Z",
+  "createdAt": "2026-12-22T09:44:07.920Z",
+  "updatedAt": "2026-12-22T09:44:07.920Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15331",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-16-presbyterian-university-and-theological-seminary",
+    "hash": "0d1c0fd4aabd02a395564e22a21add9e7d39c99907360ba043fdd7749ca965d1"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-11-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Presbyterian University and Theological Seminary"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50989",
+      "name": "Presbyterian University and Theological Seminary"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50990",
+      "name": "Xinics"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210354"
+  ],
+  "texts": {
+    "en": {
+      "title": "Presbyterian University and Theological Seminary: e-class CMS database copied",
+      "summary": "Presbyterian University and Theological Seminary (PUTS) said on 16 December 2026 that an attacker had exploited a software flaw in the content management system of its e-class service, supplied by Xinics, between 16 November and 2 December and copied its database. Names, user IDs and email addresses leaked; the university said the system held no passwords and is separate from its academic and learning management systems. Xinics revoked the attacker's access by 12 December; the number of people affected has not been given."
+    },
+    "fr": {
+      "title": "Presbyterian University and Theological Seminary : base du CMS e-learning copiée",
+      "summary": "La Presbyterian University and Theological Seminary (PUTS) a annoncé le 16 décembre 2026 qu’un attaquant avait exploité une faille logicielle du système de gestion de contenus de sa plateforme de cours en ligne, fourni par Xinics, entre le 16 novembre et le 2 décembre, et copié sa base de données. Noms, identifiants et adresses e-mail ont fuité ; l’université précise que le système ne contenait pas de mots de passe et est séparé de ses systèmes de scolarité et d’apprentissage. Xinics a retiré l’accès de l’attaquant au 12 décembre ; le nombre de personnes touchées n’a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:56.418Z",
+  "createdAt": "2026-12-22T09:43:56.419Z",
+  "updatedAt": "2026-12-22T09:43:56.419Z"
+}

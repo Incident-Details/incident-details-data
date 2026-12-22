@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-15426",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-numeripharm",
+    "hash": "a13d6dce7c2676ab211ad003d75e0798848bb9109623a49d957cd6a3c4ad2690"
+  },
+  "disclosedOn": "2026-12-19",
+  "claim": {
+    "claimedOn": "2026-12-19"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "NumeriPharm"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51095",
+      "name": "NumeriPharm"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/numeripharm-les-traitements-et-antecedents-medicaux-de-ses-clients-en-fuite/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/numeripharm-les-traitements-et-antecedents-medicaux-de-ses-clients-en-fuite/"
+  ],
+  "texts": {
+    "en": {
+      "title": "NumeriPharm: customer database published by Chimera",
+      "summary": "On 19 December 2026 Chimera published an archive of 263 files from NumeriPharm, the online pharmacy run by Pharmacie Druon in Phalempin (Nord). Cyberattaque.org analysed it and found 3,103 customer accounts (plus 47 deleted ones) with names, birth dates, email and postal addresses, phones and password hashes, and health fields: weight, medicines taken, medical history and pregnancy answers. Most of the 6.3 million rows are technical logs; the pharmacy has made no public statement."
+    },
+    "fr": {
+      "title": "NumeriPharm : la base clients diffusée par Chimera",
+      "summary": "Le 19 décembre 2026, Chimera a diffusé une archive de 263 fichiers provenant de NumeriPharm, pharmacie en ligne exploitée par la pharmacie Druon à Phalempin (Nord). Cyberattaque.org l'a analysée et y a trouvé 3 103 comptes clients (et 47 comptes supprimés) avec noms, dates de naissance, adresses e-mail et postales, téléphones et empreintes de mots de passe, ainsi que des champs de santé : poids, traitements, antécédents médicaux et réponses sur une grossesse. La plupart des 6,3 millions de lignes sont des journaux techniques ; la pharmacie ne s'est pas exprimée publiquement."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:05.664Z",
+  "createdAt": "2026-12-22T09:44:05.664Z",
+  "updatedAt": "2026-12-22T09:44:05.664Z"
+}

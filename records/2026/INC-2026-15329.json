@@ -1,0 +1,45 @@
+{
+  "id": "INC-2026-15329",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-16-ggd-sti-testing-system",
+    "hash": "afeb3b924a4822cf9af93bee09044a9348b0bba0baac4dc7f5d4da188b0f17cb"
+  },
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "GGD STI testing system",
+    "kind": "unnamed"
+  },
+  "references": [
+    "https://www.security.nl/posting/966058/GGD%27en+voeren+wegens+mogelijke+hack+voorlopig+geen+soa-tests+uit?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dutch GGDs halt STI testing after a possible hack of their shared system",
+      "summary": "Several Dutch municipal health services (GGDs) stopped STI testing and switched off the computer system they share for booking STI appointments and processing results, after KPN reported that someone may have gained unauthorised access to part of it, Security.NL reported on 16 December 2026. GGD Gelderland-Zuid called it a cyberattack; GGD Fryslân did not yet know whether personal data was reached, while GGD Gelderland-Midden and Gelderland-Zuid said they had no sign that personal or medical data was stolen. The operator of the system has not been named."
+    },
+    "fr": {
+      "title": "Les GGD néerlandaises suspendent les tests IST après un possible piratage de leur système commun",
+      "summary": "Plusieurs services de santé municipaux néerlandais (GGD) ont suspendu les dépistages d'IST et coupé le système informatique commun servant à la prise de rendez-vous et au traitement des résultats, après que KPN a signalé un possible accès non autorisé à une partie de celui-ci, selon Security.NL le 16 décembre 2026. La GGD Gelderland-Zuid parle d'une cyberattaque ; la GGD Fryslân ne savait pas encore si des données personnelles avaient été atteintes, tandis que les GGD Gelderland-Midden et Gelderland-Zuid disent n'avoir aucun signe de vol de données personnelles ou médicales. L'exploitant du système n'a pas été nommé."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:56.177Z",
+  "createdAt": "2026-12-22T09:43:56.178Z",
+  "updatedAt": "2026-12-22T09:43:56.178Z"
+}

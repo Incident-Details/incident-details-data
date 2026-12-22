@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-15449",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-apple",
+    "hash": "2acacdf62889ad8c14ede9a36f2b918a3503fe47030ffef0cf7ade1523ee9966"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Apple"
+  },
+  "actorNames": [
+    "SafePay"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03639",
+      "name": "Apple"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00202",
+      "name": "SafePay",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/cyberattaque-apple-ransomware-safepay/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/cyberattaque-apple-ransomware-safepay/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Apple: SafePay claims theft of confidential product documents",
+      "summary": "The SafePay group posted a claim against Apple on 21 December 2026, saying it obtained unauthorised access to confidential documents including technical plans, specifications, component bills of materials, engineers' correspondence and data from internal tools. Cyberattaque.org examined the 14 previews released, several marked Apple Confidential or NDA Required and covering recent products such as the HomeView display and Apple Watch Series 12, and judged the claim credible but could not tell whether Apple's own systems or a partner's were breached. Apple has made no statement."
+    },
+    "fr": {
+      "title": "Apple : SafePay revendique le vol de documents confidentiels sur ses produits",
+      "summary": "Le groupe SafePay a publié le 21 décembre 2026 une revendication visant Apple, affirmant avoir obtenu un accès non autorisé à des documents confidentiels comprenant plans techniques, spécifications, nomenclatures de composants, échanges d'ingénieurs et informations d'outils internes. Cyberattaque.org a examiné les 14 aperçus diffusés, dont plusieurs portent les mentions Apple Confidential ou NDA Required et concernent des produits récents comme l'écran HomeView et l'Apple Watch Series 12, et juge la revendication crédible sans pouvoir dire si les systèmes d'Apple ou ceux d'un partenaire ont été compromis. Apple ne s'est pas exprimé."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:07.665Z",
+  "createdAt": "2026-12-22T09:44:07.665Z",
+  "updatedAt": "2026-12-22T09:44:07.665Z"
+}

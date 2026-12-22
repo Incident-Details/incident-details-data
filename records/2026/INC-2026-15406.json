@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15406",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-vilniaus-centro-poliklinika",
+    "hash": "eeff7ce16a85a4aebd246742d68934f94ee1558fbb14afc2c3822516b12927f5"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "LT"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Vilniaus centro poliklinika"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51076",
+      "name": "Vilniaus centro poliklinika"
+    }
+  ],
+  "references": [
+    "https://www.lrt.lt/naujienos/sveikata/682/3151325/per-kibernetine-ataka-galejo-nuteketi-per-120-tukst-centro-poliklinikos-pacientu-duomenu"
+  ],
+  "texts": {
+    "en": {
+      "title": "Vilnius Centro poliklinika: patients' contact data may have leaked",
+      "summary": "Vilnius outpatient clinic Centro poliklinika was among the organisations most affected by the cyber incidents Lithuania's National Cyber Security Centre reported on 18 December 2026, and the clinic said the incident was contained with help from ENISA experts, LRT reported on 21 December. Preliminary findings suggest names, personal codes, phone numbers, email addresses and home addresses of patients may have leaked, while health data stayed safe; the portal 15min put the patients concerned at more than 120,000, roughly the clinic's whole register, a figure the clinic has not confirmed."
+    },
+    "fr": {
+      "title": "Vilniaus centro poliklinika : les coordonnées de patients ont pu fuiter",
+      "summary": "La polyclinique Centro de Vilnius figurait parmi les organisations les plus touchées par les incidents signalés le 18 décembre 2026 par le Centre national de cybersécurité lituanien, et l'établissement a indiqué que l'incident avait été contenu avec l'aide d'experts de l'ENISA, selon LRT le 21 décembre. D'après les premières constatations, noms, codes personnels, téléphones, e-mails et adresses de patients ont pu fuiter, les données de santé restant protégées ; le portail 15min évoque plus de 120 000 patients, soit à peu près tout le fichier de la polyclinique, un chiffre que celle-ci n'a pas confirmé."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:03.977Z",
+  "createdAt": "2026-12-22T09:44:03.977Z",
+  "updatedAt": "2026-12-22T09:44:03.977Z"
+}

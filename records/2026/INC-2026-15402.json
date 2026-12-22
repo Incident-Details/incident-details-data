@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-15402",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-tokyo-electric-power-company-holdings",
+    "hash": "ff02b7772547e692052d05ad35c8cd5c0afc65912abda79d3b0d5df0c81b487d"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Tokyo Electric Power Company Holdings"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51072",
+      "name": "Tokyo Electric Power Company Holdings"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50949",
+      "name": "Nagashima Ohno & Tsunematsu",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15295",
+      "createdAt": "2026-12-22T09:46:03.526Z"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210381",
+    "https://www.nagashima.com/topics/topic20261120/"
+  ],
+  "texts": {
+    "en": {
+      "title": "TEPCO: survey respondents' data leaked in its law firm's breach",
+      "summary": "Tokyo Electric Power Company Holdings said on 18 December 2026, as reported by Dailysecu, that names and email addresses of current and former employees and others surveyed in July and August 2021 by its independent review committee on nuclear-material protection had leaked in the breach of the law firm Nagashima Ohno & Tsunematsu, to which it had entrusted the work. The survey answers were not found to be leaked and no count was given. The firm had announced on 20 November that four web systems on a vendor platform were broken into through a vulnerability on 9 and 10 November; TEPCO is notifying the people concerned and asking the firm to prevent a recurrence."
+    },
+    "fr": {
+      "title": "TEPCO : données de personnes sondées divulguées via son cabinet d'avocats",
+      "summary": "Tokyo Electric Power Company Holdings a indiqué le 18 décembre 2026, selon Dailysecu, que les noms et adresses e-mail de salariés, d'anciens salariés et d'autres personnes interrogées en juillet et août 2021 par son comité indépendant sur la protection des matières nucléaires avaient fuité lors du piratage du cabinet d'avocats Nagashima Ohno & Tsunematsu, à qui ce travail avait été confié. Les réponses à l'enquête ne semblent pas avoir fuité et aucun nombre n'a été donné. Le cabinet avait annoncé le 20 novembre que quatre systèmes web d'un prestataire avaient été piratés via une vulnérabilité les 9 et 10 novembre ; TEPCO prévient les personnes concernées et demande au cabinet d'éviter toute récidive."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:03.718Z",
+  "createdAt": "2026-12-22T09:44:03.718Z",
+  "updatedAt": "2026-12-22T09:44:03.718Z"
+}

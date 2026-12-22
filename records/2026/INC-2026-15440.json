@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-15440",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-maison-thiriet",
+    "hash": "69f6a02428b4ab398546ed616a053ba1835456eeb9f8b52ff395497f367e346d"
+  },
+  "disclosedOn": "2026-12-20",
+  "occurredOn": "2026-11-15",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Maison Thiriet"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51110",
+      "name": "Maison Thiriet"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48838",
+      "name": "Flatchr"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13416",
+      "source": "https://www.cyberattaque.org/maison-thiriet-des-donnees-rh-exposees-apres-une-cyberattaque/",
+      "createdAt": "2026-12-22T09:44:06.863Z"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/maison-thiriet-des-donnees-rh-exposees-apres-une-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Maison Thiriet: job applicants' data exposed at Flatchr",
+      "summary": "Frozen-food maker Maison Thiriet told former job applicants, as reported by Cyberattaque.org on 20 December 2026, that its recruitment-software provider Flatchr informed it that an unauthorised third party had accessed candidate records on the night of 15 to 16 November 2026. The investigation could not establish which records were viewed, so all recipients are treated as concerned: names, email addresses, phone numbers, work history, training and skills, links to online profiles, the position sought and recruitment stage, and cover-letter text typed into forms. Postal addresses, CV files, attachments, photos, passwords and bank details were not involved."
+    },
+    "fr": {
+      "title": "Maison Thiriet : des données de candidats exposées chez Flatchr",
+      "summary": "Le fabricant de surgelés Maison Thiriet a informé d'anciens candidats, comme l'a rapporté Cyberattaque.org le 20 décembre 2026, que son prestataire de recrutement Flatchr lui avait signalé l'accès d'un tiers non autorisé à des fiches de candidats dans la nuit du 15 au 16 novembre 2026. L'enquête n'a pas permis d'établir quelles fiches ont été consultées, si bien que tous les destinataires sont considérés comme concernés : noms, e-mails, téléphones, parcours professionnel, formations et compétences, liens vers des profils en ligne, poste visé et étape du recrutement, et texte de lettre de motivation saisi en ligne. Adresses postales, fichiers de CV, pièces jointes, photos, mots de passe et données bancaires ne sont pas concernés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:06.860Z",
+  "createdAt": "2026-12-22T09:44:06.860Z",
+  "updatedAt": "2026-12-22T09:44:06.860Z"
+}

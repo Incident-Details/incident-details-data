@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15349",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-k-water",
+    "hash": "4ec0b4c21145bf05981cb0adeb360fb6e60c6c7277eecb43362d5583b825b9b3"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-14",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 15602
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "K-water"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51020",
+      "name": "K-water"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210364",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210365",
+    "https://www.boannews.com/news/articleView.html?idxno=148136"
+  ],
+  "texts": {
+    "en": {
+      "title": "K-water: data of 15,602 staff and procurement users leaked",
+      "summary": "Korea's state water company K-water said in a notice on 17 December 2026 that unlawful outside access on 14 December to an online HR service for staff on leave or secondment had leaked employee data, Boan News reported. On 18 December it put the confirmed toll at 8,429 people in its HR system and 7,173 in its e-procurement system, 85 of them with resident registration numbers, plus signs that 1,000 local water-supply customers' names, customer numbers, phones and addresses were taken; it blocked the outside IPs, fixed a flaw in an internet service and is investigating with the National Intelligence Service. On 19 December an account called Noiem, which KEPCO had acknowledged was behind its November breach, claimed on a hacking forum to hold about 200,000 K-water procurement and design files; DailySecu found no proof the files are genuine or linked."
+    },
+    "fr": {
+      "title": "K-water : fuite de données de 15 602 agents et utilisateurs des achats",
+      "summary": "La compagnie publique coréenne de l'eau K-water a indiqué dans un avis du 17 décembre 2026 qu'un accès extérieur illicite, le 14 décembre, à un service RH en ligne destiné aux agents en congé ou détachés avait entraîné une fuite de données du personnel, selon Boan News. Le 18 décembre, elle a confirmé 8 429 personnes touchées dans son système RH et 7 173 dans son système d'achats électroniques, dont 85 avec leur numéro d'enregistrement de résident, ainsi que des indices de vol des noms, numéros d'abonné, téléphones et adresses de 1 000 clients de réseaux d'eau locaux ; elle a bloqué les adresses IP en cause, corrigé une faille d'un service internet et enquête avec le Service national de renseignement. Le 19 décembre, un compte nommé Noiem, que KEPCO avait reconnu comme l'auteur de sa fuite de novembre, a affirmé sur un forum de piratage détenir environ 200 000 fichiers d'achats et de plans de K-water ; DailySecu n'a trouvé aucune preuve de leur authenticité ni d'un lien avec l'incident."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:58.827Z",
+  "createdAt": "2026-12-22T09:43:58.827Z",
+  "updatedAt": "2026-12-22T09:43:58.827Z"
+}

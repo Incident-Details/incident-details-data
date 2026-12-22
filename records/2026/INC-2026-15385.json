@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15385",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-mobirix",
+    "hash": "822e30789ef15bfca7f4bd5b657dcd4f08a38249d728dc894d28215ce7b9b2eb"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Mobirix"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51053",
+      "name": "Mobirix"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210334"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mobirix: game publisher's staff and player data leaked",
+      "summary": "Mobirix, a KOSDAQ-listed mobile game developer and publisher, posted a notice on its website saying that an outsider had accessed its systems without authorisation around 8 December 2026, leaking data and possibly more, according to DailySecu on 18 December. The items named are employees' names and company email addresses and game users' identifiers. The company stopped the affected system and the leaked access key and reported to the authorities; it has not given the number of people or games affected."
+    },
+    "fr": {
+      "title": "Mobirix : fuite de données d’employés et de joueurs",
+      "summary": "Mobirix, éditeur de jeux mobiles coté au KOSDAQ, a publié sur son site un avis indiquant qu’un tiers avait accédé sans autorisation à ses systèmes vers le 8 décembre 2026, provoquant une fuite de données, peut-être plus large, selon DailySecu le 18 décembre. Sont cités les noms et adresses e-mail professionnelles des employés et les identifiants des joueurs. L’entreprise a arrêté le système concerné et la clé d’accès divulguée et alerté les autorités ; elle n’a précisé ni le nombre de personnes ni les jeux touchés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:01.939Z",
+  "createdAt": "2026-12-22T09:44:01.939Z",
+  "updatedAt": "2026-12-22T09:44:01.939Z"
+}

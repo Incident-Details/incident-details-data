@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15428",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-teps-council",
+    "hash": "d2b7339cc4445c5a14732abdf7a8168d84ce0034264ebb03a0305e23e7f46509"
+  },
+  "disclosedOn": "2026-12-19",
+  "occurredOn": "2026-12-14",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "TEPS Council"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51097",
+      "name": "TEPS Council"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210361",
+    "https://www.boannews.com/news/articleView.html?idxno=148111",
+    "https://www.teps.or.kr/"
+  ],
+  "texts": {
+    "en": {
+      "title": "TEPS Council: English-test website hacked, member data leaked",
+      "summary": "The TEPS Council, which runs registration for the TEPS English proficiency test developed by Seoul National University, said on 19 December 2026 that outside attacks on its website between 14 and 16 December had leaked member data: user IDs, names, dates of birth, mobile numbers, sign-up dates and an internal management number. It noticed the intrusion on 17 December, cut access to the web service, reported to KISA and other authorities and took the site offline, extending registration for the January 2027 test to 27 December. It has not said how many members were affected or how the attackers got in."
+    },
+    "fr": {
+      "title": "TEPS Council : site du test d’anglais piraté, données de membres divulguées",
+      "summary": "Le TEPS Council, qui gère les inscriptions au test d’anglais TEPS conçu par l’université nationale de Séoul, a annoncé le 19 décembre 2026 que des attaques extérieures contre son site entre le 14 et le 16 décembre avaient entraîné la fuite de données de membres : identifiants, noms, dates de naissance, numéros de mobile, dates d’inscription et un numéro de gestion interne. Il a détecté l’intrusion le 17 décembre, coupé l’accès au service web, alerté la KISA et d’autres autorités et fermé le site, prolongeant au 27 décembre les inscriptions à la session de janvier 2027. Il n’a précisé ni le nombre de membres touchés ni la voie d’entrée des attaquants."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:05.787Z",
+  "createdAt": "2026-12-22T09:44:05.788Z",
+  "updatedAt": "2026-12-22T09:44:05.788Z"
+}

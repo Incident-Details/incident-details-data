@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15398",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-sangsanginplus-savings-bank",
+    "hash": "086c53cf3ba549bfcafe3c07b04cf1f955337fe369926bb0dfafd1c2a355770a"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Sangsanginplus Savings Bank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51068",
+      "name": "Sangsanginplus Savings Bank"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148100",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210349",
+    "https://www.digitaltoday.co.kr/en/view/141373/sangsanginplus-savings-bank-also-hit-by-hacking-account-numbers-passbook-passwords-leaked"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sangsanginplus Savings Bank: account numbers and PINs leaked",
+      "summary": "Sangsanginplus Savings Bank told customers by text message on 18 December 2026 that their personal credit data had leaked in an outside attack it confirmed on 16 December: names, user IDs, account numbers and four-digit passbook passwords. The bank urged customers to change those passwords, said simple app passwords were not affected and no financial loss had been found, and said it had blocked the intrusion route and replaced server credentials. It has not given the number of customers; DailySecu notes the bank had said after a hacking incident at the end of November that no account passwords were involved."
+    },
+    "fr": {
+      "title": "Sangsanginplus Savings Bank : numéros de compte et codes divulgués",
+      "summary": "Sangsanginplus Savings Bank a informé ses clients par SMS le 18 décembre 2026 que leurs données de crédit personnelles avaient fuité lors d’une attaque extérieure constatée le 16 décembre : noms, identifiants, numéros de compte et codes de livret à quatre chiffres. La banque a demandé de changer ces codes, précisé que les mots de passe simplifiés de l’application n’étaient pas concernés et qu’aucune perte financière n’avait été constatée, et indiqué avoir bloqué la voie d’intrusion et remplacé les identifiants des serveurs. Elle n’a pas donné de nombre de clients ; DailySecu rappelle qu’après un piratage fin novembre, la banque avait affirmé qu’aucun mot de passe de compte n’était en cause."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:03.282Z",
+  "createdAt": "2026-12-22T09:44:03.282Z",
+  "updatedAt": "2026-12-22T09:44:03.282Z"
+}

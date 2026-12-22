@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15350",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-konami-digital-entertainment",
+    "hash": "16555d497462e6b26fead840cac33eec1b6d4bba36c3000ee5c7dfd11de23362"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 2240000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Konami Digital Entertainment"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51021",
+      "name": "Konami Digital Entertainment"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/konami-style",
+      "name": "Konami Style"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194414",
+    "https://unwire.hk/2026/12/20/konami-style-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=konami-style-data-breach",
+    "https://www.ithome.com.tw/news/181530"
+  ],
+  "texts": {
+    "en": {
+      "title": "Konami Digital Entertainment: Konami Style shop breached, 2.24M records",
+      "summary": "Konami Digital Entertainment said on 17 December 2026 that an unknown third party had gained unauthorised access to Konami Style, its online shop for Japan, on 16 December, and that the details of customers who registered between July 2003 and December 2026 may have leaked: up to about 2.24 million registration records holding names, addresses, phone numbers, dates of birth, email addresses, purchase history and login IDs. Up to about 6 million delivery records (recipient names, addresses and phone numbers), which may overlap with the registrations, and some digital game and DLC codes already sold may also have been accessed; the company said passwords and card details were not involved. It cut the outside access, took the shop offline for emergency maintenance and reported the incident to the Personal Information Protection Commission on 17 December."
+    },
+    "fr": {
+      "title": "Konami Digital Entertainment : la boutique Konami Style piratée, 2,24 M de fiches",
+      "summary": "Konami Digital Entertainment a annoncé le 17 décembre 2026 qu'un tiers non identifié avait accédé sans autorisation, le 16 décembre, à Konami Style, sa boutique en ligne pour le Japon, et que les données des clients inscrits entre juillet 2003 et décembre 2026 avaient pu fuiter : jusqu'à environ 2,24 millions de fiches d'inscription contenant nom, adresse, téléphone, date de naissance, e-mail, historique d'achat et identifiant de connexion. Jusqu'à environ 6 millions d'adresses de livraison (nom, adresse et téléphone du destinataire), qui peuvent recouper les inscriptions, ainsi que certains codes de jeux et de contenus téléchargeables déjà vendus ont aussi pu être consultés ; l'entreprise précise que ni les mots de passe ni les données de carte ne sont concernés. Elle a coupé l'accès externe, mis la boutique en maintenance d'urgence et signalé l'incident à la Commission de protection des informations personnelles le 17 décembre."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:58.892Z",
+  "createdAt": "2026-12-22T09:43:58.892Z",
+  "updatedAt": "2026-12-22T09:43:58.892Z"
+}

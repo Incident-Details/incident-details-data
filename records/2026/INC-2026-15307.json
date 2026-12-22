@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-15307",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-12-tpc-likey",
+    "hash": "27be01fe096d9d5ad09d92877c98ebb72a364b5540c11e57c25004118778740f"
+  },
+  "disclosedOn": "2026-12-12",
+  "occurredOn": "2026-11-26",
+  "confirmedOn": "2026-12-12",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 60
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "TPC"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50966",
+      "name": "TPC"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03665",
+      "name": "Mixpanel"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13616",
+      "source": "https://www.dailysecu.com/news/articleView.html?idxno=210335",
+      "createdAt": "2026-12-22T09:43:54.481Z"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210335"
+  ],
+  "texts": {
+    "en": {
+      "title": "TPC: 60 Likey users' profiles taken in Mixpanel breach",
+      "summary": "TPC, which runs the creator-fan platform Likey, said in a notice on 12 December 2026 that profile data of 60 Likey users had been taken from Mixpanel, the analytics provider it uses. An attacker exploited a flaw in software used by Mixpanel from 26 November and exported the records on 1 December: member number, nickname, sex, country, adult status, sign-up method, ad source, estimated location and time zone, last login and interest tags. Names, emails, phone numbers, passwords and payment data were not affected; TPC received Mixpanel's report on 10 December and notified users by email."
+    },
+    "fr": {
+      "title": "TPC : profils de 60 utilisateurs de Likey dérobés chez Mixpanel",
+      "summary": "TPC, qui exploite la plateforme créateurs-fans Likey, a indiqué le 12 décembre 2026 que les données de profil de 60 utilisateurs de Likey avaient été dérobées chez Mixpanel, son prestataire d’analyse. Un attaquant a exploité une faille d’un logiciel utilisé par Mixpanel à partir du 26 novembre et exporté les données le 1er décembre : numéro de membre, pseudo, sexe, pays, majorité, mode d’inscription, source publicitaire, localisation et fuseau estimés, dernière connexion et centres d’intérêt. Noms, e-mails, téléphones, mots de passe et données de paiement ne sont pas concernés ; TPC a reçu le rapport de Mixpanel le 10 décembre et prévenu les utilisateurs par e-mail."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:54.478Z",
+  "createdAt": "2026-12-22T09:43:54.478Z",
+  "updatedAt": "2026-12-22T09:43:54.478Z"
+}

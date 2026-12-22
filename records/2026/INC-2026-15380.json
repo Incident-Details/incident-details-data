@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15380",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-korea-federation-of-savings-banks",
+    "hash": "c9529832a2704dc6b9d59fc42e6809ac6a821a75662d85886a8ceef4d24963b1"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-11-28",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Korea Federation of Savings Banks"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51048",
+      "name": "Korea Federation of Savings Banks"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210356"
+  ],
+  "texts": {
+    "en": {
+      "title": "Korea Federation of Savings Banks: ad-review system hacked",
+      "summary": "The Korea Federation of Savings Banks told its member banks on 18 December 2026 that an attacker had taken over user accounts and logged into its advertising review system on 28 November, a system maintained by an outside contractor. Data of member banks' staff was leaked: bank name, name, department, job title, user ID, email, office and mobile phone numbers; passwords were not affected, according to DailySecu. The federation blocked the suspect accounts and foreign IP addresses, reported to the financial authorities and KISA, and is still establishing how many people were affected."
+    },
+    "fr": {
+      "title": "Fédération coréenne des caisses d’épargne : système de contrôle publicitaire piraté",
+      "summary": "La Korea Federation of Savings Banks a informé ses banques membres le 18 décembre 2026 qu’un attaquant avait pris le contrôle de comptes utilisateurs et s’était connecté le 28 novembre à son système de contrôle des publicités, maintenu par un prestataire externe. Des données d’employés des banques membres ont fuité : nom de la banque, nom, service, fonction, identifiant, e-mail, téléphones fixe et mobile ; les mots de passe ne sont pas concernés, selon DailySecu. La fédération a bloqué les comptes suspects et les adresses IP étrangères, alerté les autorités financières et la KISA, et cherche encore à établir le nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:01.496Z",
+  "createdAt": "2026-12-22T09:44:01.496Z",
+  "updatedAt": "2026-12-22T09:44:01.496Z"
+}

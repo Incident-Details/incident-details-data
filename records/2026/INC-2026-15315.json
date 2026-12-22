@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-15315",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-14-remarkable",
+    "hash": "5a4cb6e3de774be212bdc4948f5712696967894050388dfce705bfb37d866f78"
+  },
+  "disclosedOn": "2026-12-14",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "NO"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "reMarkable"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50973",
+      "name": "reMarkable"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://bonjourlafuite.eu.org/img/remarkable.png",
+      "createdAt": "2026-12-22T09:43:55.195Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#remarkable-2026-12-14",
+    "https://bonjourlafuite.eu.org/img/remarkable.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "reMarkable: customer order data taken in the Yotpo breach",
+      "summary": "reMarkable told customers that data it had passed to Yotpo, the provider that collects its product reviews, was accessed by an unauthorised party in the breach of Yotpo's systems. The tablet maker's email, listed by Bonjour la fuite on 14 December 2026, says Yotpo told it that day that names, email addresses and order details (order number, date and product) of some customers were accessed. reMarkable says its own systems, customer accounts, devices and notes were not affected. Passwords and payment details are not involved, according to the notice; no number of people affected has been given."
+    },
+    "fr": {
+      "title": "reMarkable : des données de commandes clients dérobées lors de la fuite chez Yotpo",
+      "summary": "reMarkable a informé ses clients que des données transmises à Yotpo, le prestataire qui recueille ses avis produits, ont été consultées par un tiers non autorisé lors de l'intrusion dans les systèmes de Yotpo. L'e-mail du fabricant de tablettes, recensé par Bonjour la fuite le 14 décembre 2026, indique que Yotpo l'a prévenu ce jour-là que les noms, adresses e-mail et détails de commande (numéro, date et produit) de certains clients avaient été consultés. reMarkable précise que ses propres systèmes, les comptes clients, les appareils et les notes ne sont pas touchés. Selon la notification, ni les mots de passe ni les données de paiement ne sont concernés ; aucun nombre de personnes touchées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:55.191Z",
+  "createdAt": "2026-12-22T09:43:55.192Z",
+  "updatedAt": "2026-12-22T09:43:55.192Z"
+}

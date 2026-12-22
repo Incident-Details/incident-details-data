@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15351",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-mathpresso",
+    "hash": "3bf412baf43602f391512a4111985e4b1674b2ce0770c8304b11014dc96b2f0e"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-05",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 9490
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Mathpresso"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51022",
+      "name": "Mathpresso"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210314"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mathpresso: 9,490 QANDA users' data and AI tutor chats exposed",
+      "summary": "Mathpresso, which runs the AI learning app QANDA, said on 17 December 2026 that an attacker had exploited several flaws between 5 and 14 December to view data of 9,490 members, and that there are signs of further leaks whose victims it has not yet identified. The flaws included missing access checks, an internal tool reachable from outside, an unprotected test server and a login function that skipped identity checks, used to log into 37 accounts. Exposed data includes names, emails, student and guardian phone numbers, schools and grades, exam papers, AI tutor conversations, tutoring records and login tokens; passwords, card and account numbers and resident registration numbers were not affected, and the company reported to KISA and the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "Mathpresso : données de 9 490 utilisateurs de QANDA et échanges avec l’IA exposés",
+      "summary": "Mathpresso, qui exploite l’application d’apprentissage par IA QANDA, a annoncé le 17 décembre 2026 qu’un attaquant avait exploité plusieurs failles entre le 5 et le 14 décembre pour consulter les données de 9 490 membres, et que d’autres fuites dont les victimes ne sont pas encore identifiées sont probables. Parmi les failles : contrôles d’accès absents, outil interne accessible depuis l’extérieur, serveur de test non protégé et fonction de connexion sans vérification d’identité, utilisée pour entrer dans 37 comptes. Les données exposées comprennent noms, e-mails, téléphones des élèves et des parents, écoles et niveaux, sujets d’examen, conversations avec le tuteur IA, comptes rendus de cours et jetons de connexion ; mots de passe, numéros de carte et de compte et numéros d’identité ne sont pas concernés, et l’entreprise a alerté la KISA et la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:58.956Z",
+  "createdAt": "2026-12-22T09:43:58.957Z",
+  "updatedAt": "2026-12-22T09:43:58.957Z"
+}

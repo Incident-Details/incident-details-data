@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15313",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-14-hanmi-science",
+    "hash": "91cf9799a3f22c95952686c2b860db40f73173ffebef50c8bf367018eb2a70ca"
+  },
+  "eventKey": "hanmi-group-2026-12-10",
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "management"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Hanmi Science"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50971",
+      "name": "Hanmi Science"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148151",
+    "https://www.mt.co.kr/en/thebio/2026/12/14/2026121420155430982"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hanmi Science: shareholders' personal data taken in group cyberattack",
+      "summary": "Hanmi Science, the holding company of the Hanmi Pharmaceutical group, said in a notice on 14 December 2026 that documents with personal data had been taken out by an unauthorised outsider in the cyberattack of about 3 a.m. on 10 December that also hit Hanmi Pharmaceutical and OnlinePharm, Boan News and MoneyToday reported. It told shareholders that their names, emails, addresses, resident registration numbers and shareholdings may have been exposed; the number of people is not known. The companies found the attack on 11 December, blocked the attacking IPs and reported to the authorities."
+    },
+    "fr": {
+      "title": "Hanmi Science : données d'actionnaires dérobées lors de l'attaque du groupe",
+      "summary": "Hanmi Science, holding du groupe Hanmi Pharmaceutical, a indiqué dans un avis du 14 décembre 2026 que des documents contenant des données personnelles avaient été emportés par un tiers non autorisé lors de la cyberattaque du 10 décembre vers 3 h, qui a aussi touché Hanmi Pharmaceutical et OnlinePharm, selon Boan News et MoneyToday. Elle a prévenu ses actionnaires que leurs noms, e-mails, adresses, numéros d'enregistrement de résident et nombres d'actions avaient pu être exposés ; le nombre de personnes n'est pas connu. Les sociétés ont découvert l'attaque le 11 décembre, bloqué les adresses IP en cause et prévenu les autorités."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:55.007Z",
+  "createdAt": "2026-12-22T09:43:55.007Z",
+  "updatedAt": "2026-12-22T09:43:55.007Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15293",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-16-skladon",
+    "hash": "49128ea129577165fc8eae310d8ea93d6661202591433caea1b0306fe61b42bb"
+  },
+  "disclosedOn": "2026-11-16",
+  "occurredOn": "2026-11-07",
+  "confirmedOn": "2026-11-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Skladon"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50947",
+      "name": "Skladon"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50948",
+      "name": "Trezor"
+    }
+  ],
+  "references": [
+    "https://trezor.io/blog/news/data-breach-at-trezor-shipping-partner-skladon",
+    "https://www.cyberattaque.org/trezor-les-commandes-de-2021-refont-surface-dans-une-fuite-qui-touche-114-133-clients/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Skladon: shipping partner's systems breached, Trezor order data exported",
+      "summary": "Skladon, a shipping partner of hardware-wallet maker Trezor, suffered a data breach on 7 November 2026 and told Trezor on 15 November of unauthorised access to systems holding its customers' shipping data, according to Trezor's notice of 16 November. The attacker exported data for about 27,000 orders; Skladon confirmed on 9 and 13 December that two further sets were exposed, which Trezor says concern 114,133 customers, including 103,964 mostly 2021 orders Skladon had not anonymised. Skladon's investigation is ongoing."
+    },
+    "fr": {
+      "title": "Skladon : les systèmes du logisticien piratés, des commandes Trezor exportées",
+      "summary": "Skladon, partenaire logistique du fabricant de portefeuilles matériels Trezor, a subi une fuite de données le 7 novembre 2026 et a signalé le 15 novembre à Trezor un accès non autorisé aux systèmes contenant les données d'expédition de ses clients, selon l'avis de Trezor du 16 novembre. L'attaquant a exporté les données d'environ 27 000 commandes ; Skladon a confirmé les 9 et 13 décembre l'exposition de deux autres ensembles qui, selon Trezor, concernent 114 133 clients, dont 103 964 commandes datant surtout de 2021 que Skladon n'avait pas anonymisées. L'enquête de Skladon se poursuit."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:52.836Z",
+  "createdAt": "2026-12-22T09:43:52.836Z",
+  "updatedAt": "2026-12-22T09:46:04.186Z"
+}

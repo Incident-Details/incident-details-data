@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15469",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-secretariat-general-enseignement-catholique",
+    "hash": "3e413ce36849bd94b97c94175d223137c25776759864d61cc32e9c94c6eb373a"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-10-30",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Secrétariat général de l'Enseignement catholique"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51133",
+      "name": "Secrétariat général de l'Enseignement catholique"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/jedeviensenseignant-fr",
+      "name": "jedeviensenseignant.fr"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51134",
+      "name": "Institut Supérieur de Formation de l'Enseignement catholique (ISFEC)"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#institut-superieur-de-formation-de-l-enseignement-catholique-ifsec-2026-12-21",
+    "https://bonjourlafuite.eu.org/img/ifsec.png",
+    "https://www.cyberattaque.org/enseignement-catholique-des-milliers-de-cv-et-diplomes-en-fuite/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Enseignement catholique: teacher-applicant portal breached, CVs and IDs reached",
+      "summary": "Applicants who used the jedeviensenseignant.fr portal to apply to the General Secretariat of Catholic Education or to one of its teacher-training institutes (ISFEC) were told, in a notice listed by Bonjour la fuite on 21 December 2026, that the portal was attacked between 30 October and 2 November 2026 by intruders who used a hijacked user account. They could reach personal data in documents sent by candidates: diplomas, ID photos, cover letters and supporting documents, CVs and copies of identity documents; no bank, tax or financial data or passwords were compromised. Access was suspended, a criminal complaint filed and the CNIL notified; on 17 December a forum user had claimed a 363,159-record set of Catholic-education application files, which Cyberattaque.org found to hold CV, diploma and cover-letter extracts, without the link being confirmed."
+    },
+    "fr": {
+      "title": "Enseignement catholique : le portail des candidats enseignants piraté, CV et pièces d'identité atteints",
+      "summary": "Les candidats ayant utilisé le portail jedeviensenseignant.fr pour postuler auprès du Secrétariat général de l'Enseignement catholique ou d'un Institut supérieur de formation (ISFEC) ont été informés, dans un message recensé par Bonjour la fuite le 21 décembre 2026, que le portail avait été attaqué entre le 30 octobre et le 2 novembre 2026 par des intrus ayant usurpé un compte utilisateur. Ils ont pu accéder aux données des documents transmis : diplômes, photos d'identité, lettres de motivation et justificatifs, CV et copies de titres d'identité ; aucune donnée bancaire, fiscale ou financière ni aucun mot de passe n'a été compromis. Les accès ont été suspendus, une plainte déposée et la CNIL notifiée ; le 17 décembre, un utilisateur d'un forum avait revendiqué 363 159 enregistrements de dossiers de candidature attribués à l'Enseignement catholique, contenant selon Cyberattaque.org des extraits de CV, diplômes et lettres, sans que le lien soit confirmé."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:09.361Z",
+  "createdAt": "2026-12-22T09:44:09.362Z",
+  "updatedAt": "2026-12-22T09:44:09.362Z"
+}

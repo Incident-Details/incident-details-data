@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15413",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-bpost",
+    "hash": "1a15112518d1bde8c869138f34264718c8edb08c97fc29b288c8a15ef38762ff"
+  },
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "bpost"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-22472",
+      "name": "bpost"
+    }
+  ],
+  "references": [
+    "https://www.parismatch.be/actualites/societe/2026/12/19/bpost-touche-par-une-cyberattaque-les-services-en-ligne-perturbes-et-une-potentielle-fuite-de-donnees-YOXGD4LAKRC3VBQUQZHZQIOB6M/"
+  ],
+  "texts": {
+    "en": {
+      "title": "bpost: cyberattack disrupts Shipping Manager and online shop",
+      "summary": "Belgian postal operator bpost said on 19 December 2026 that unauthorised people had accessed its platforms in a cyberattack that put several online services out of action, Paris Match Belgique reported. Many web shops could no longer create parcel labels through its Shipping Manager service, and bpost's own online shop and postcard platform were down; post offices, parcels already in the network and Bbox lockers were not affected. bpost said it was too early to say whether personal data had leaked and that it would inform people if so."
+    },
+    "fr": {
+      "title": "bpost : une cyberattaque perturbe le Shipping Manager et la boutique en ligne",
+      "summary": "L'opérateur postal belge bpost a indiqué le 19 décembre 2026 que des personnes non autorisées avaient accédé à ses plateformes lors d'une cyberattaque ayant mis plusieurs services en ligne hors service, a rapporté Paris Match Belgique. De nombreuses boutiques en ligne ne pouvaient plus créer d'étiquettes de colis via son service Shipping Manager, et la boutique en ligne de bpost ainsi que sa plateforme de cartes postales étaient à l'arrêt ; les bureaux de poste, les colis déjà acheminés et les distributeurs Bbox n'étaient pas touchés. bpost estimait trop tôt pour dire si des données personnelles avaient fuité et promettait d'informer les personnes le cas échéant."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:04.487Z",
+  "createdAt": "2026-12-22T09:44:04.488Z",
+  "updatedAt": "2026-12-22T09:44:04.488Z"
+}

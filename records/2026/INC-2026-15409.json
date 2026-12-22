@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15409",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-white-county-sheriffs-office",
+    "hash": "7874cc249ff8a23cc421d5a97d25ee51b89f7c6b34a04312f167c203534e7218"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "White County Sheriff's Office"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51079",
+      "name": "White County Sheriff's Office"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/white-county-illinois-cyber-incident/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "White County Sheriff's Office: cyber incident cuts email and victim alerts",
+      "summary": "Sheriff Jordan Weiss of White County, Illinois, said a cybersecurity incident had disrupted his office's email and the automated notifications that tell crime victims about offenders' custody and court dates, WEHT reported and DysruptionHub relayed on 18 December 2026. The sheriff said 911 service was not affected. No data loss, attacker or restoration date has been disclosed, and there was no sign that the notification vendor itself was compromised."
+    },
+    "fr": {
+      "title": "Bureau du shérif du comté de White : un incident coupe e-mails et alertes aux victimes",
+      "summary": "Le shérif du comté de White (Illinois), Jordan Weiss, a indiqué qu'un incident de cybersécurité avait perturbé la messagerie de son bureau et les notifications automatiques qui informent les victimes de la détention des auteurs et des dates d'audience, selon WEHT, repris par DysruptionHub le 18 décembre 2026. Le 911 n'a pas été touché selon le shérif. Aucune perte de données, aucun attaquant ni aucune date de rétablissement n'ont été communiqués, et rien n'indique que le prestataire des notifications ait lui-même été compromis."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:04.178Z",
+  "createdAt": "2026-12-22T09:44:04.179Z",
+  "updatedAt": "2026-12-22T09:44:04.179Z"
+}

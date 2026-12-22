@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15354",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-nimblebites",
+    "hash": "0c0ad834718565819d6b790a4b37eec70b2d077a89a6ead71aba811ee0adb16e"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-12",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Nimblebites"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51025",
+      "name": "Nimblebites"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/super-b",
+      "name": "Super-B"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210376"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nimblebites: Super-B game server breached, player data taken",
+      "summary": "Korean game developer Nimblebites said on 17 December 2026 that personal data stored on the server of its game Super-B had been taken out between the afternoon of 12 December and 16 December, when it found and blocked the attack, DailySecu reported; on the 18th it widened the notice to every player who created an account up to 16 December. The data covers Steam or Epic Games account IDs and display names, nicknames, country and language settings and connection IPs and times, and for players who used those features crypto-wallet addresses, in-game chat and purchase records. The company said it holds no passwords, card or bank details; it gave no count and reported to KISA on 17 December."
+    },
+    "fr": {
+      "title": "Nimblebites : le serveur du jeu Super-B piraté, données de joueurs dérobées",
+      "summary": "Le studio coréen Nimblebites a annoncé le 17 décembre 2026 que des données personnelles stockées sur le serveur de son jeu Super-B avaient été exfiltrées entre l'après-midi du 12 décembre et le 16 décembre, date à laquelle il a détecté et bloqué l'attaque, selon DailySecu ; le 18, il a étendu l'avis à tous les joueurs ayant créé un compte jusqu'au 16 décembre. Sont concernés les identifiants et noms affichés Steam ou Epic Games, les pseudonymes, les réglages de pays et de langue, les adresses IP et heures de connexion et, pour ceux qui ont utilisé ces fonctions, les adresses de portefeuilles de cryptomonnaies, les discussions en jeu et les achats. L'entreprise dit ne conserver ni mots de passe, ni cartes, ni comptes bancaires ; elle n'a donné aucun chiffre et a prévenu la KISA le 17 décembre."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:59.153Z",
+  "createdAt": "2026-12-22T09:43:59.154Z",
+  "updatedAt": "2026-12-22T09:43:59.154Z"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-15464",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-migration-research-and-training-centre",
+    "hash": "85fc4a3dd5ad241b048771b2a734664b0d22243349004815e9550e90c299d11b"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-06-04",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Migration Research and Training Centre"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51129",
+      "name": "Migration Research and Training Centre"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/bizbox-alpha",
+      "name": "Bizbox Alpha"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48936",
+      "name": "Douzone Bizon"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13504",
+      "source": "https://www.dailysecu.com/news/articleView.html?idxno=210418",
+      "createdAt": "2026-12-22T09:44:08.992Z"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210418",
+    "https://www.mrtc.re.kr/eng/main/main.php"
+  ],
+  "texts": {
+    "en": {
+      "title": "MRTC: former groupware users' data possibly exposed via Douzone",
+      "summary": "Korea's Migration Research and Training Centre posted a notice on 21 December 2026 saying Douzone Bizon had told it that data of past users of its former Bizbox Alpha groupware, including staff who have left, may have leaked, DailySecu reported. According to the notice, an unidentified attacker targeting Douzone's Bizbox Alpha on 4 June 2026 received the centre's data in return; the items are login and mail IDs, names, phones, rank and title, encrypted passwords, department, company and employee numbers. No count was given. Douzone Bizon reported the attack to KISA on 15 August and disclosed a breach of its servers in October."
+    },
+    "fr": {
+      "title": "MRTC : données d'anciens utilisateurs du groupware exposées via Douzone",
+      "summary": "Le Migration Research and Training Centre coréen a publié le 21 décembre 2026 un avis indiquant que Douzone Bizon l'avait informé d'une possible fuite des données des anciens utilisateurs de son ancien groupware Bizbox Alpha, dont des agents partis, selon DailySecu. D'après l'avis, un attaquant non identifié qui visait le Bizbox Alpha de Douzone le 4 juin 2026 a obtenu en réponse des données du centre : identifiants de connexion et de messagerie, noms, téléphones, grade et fonction, mots de passe chiffrés, service, société et matricule. Aucun chiffre n'a été donné. Douzone Bizon a signalé l'attaque à la KISA le 15 août et annoncé en octobre une intrusion sur ses serveurs."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:08.988Z",
+  "createdAt": "2026-12-22T09:44:08.989Z",
+  "updatedAt": "2026-12-22T09:44:08.989Z"
+}

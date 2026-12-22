@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-15372",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-grist-labs",
+    "hash": "01937a4341ed4271556d8f6b179839fb0634e7c621ddbb257221e71470b24702"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Grist Labs"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51040",
+      "name": "Grist Labs"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#grist-2026-12-17",
+    "https://bonjourlafuite.eu.org/img/grist.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Grist Labs: staging server breached, customer lists accessed",
+      "summary": "Grist Labs, maker of the Grist spreadsheet-database tool, emailed users on 18 December 2026 that an unauthorised party got into a staging server on 17 December and, in the five hours before it was shut down, accessed internal working documents such as customer lists and account records. Depending on use, names, email addresses, company names, team names and membership, and for some self-hosters the host name were included; document contents, passwords, API keys and payment details were not accessed. Grist says the attacker exploited a vulnerability in a dependency of an experimental extension never released, in a bot-assisted attack, and found no sign its live service was compromised."
+    },
+    "fr": {
+      "title": "Grist Labs : un serveur de test piraté, des listes de clients consultées",
+      "summary": "Grist Labs, éditeur de l'outil de tableur-base de données Grist, a informé ses utilisateurs le 18 décembre 2026 qu'un tiers non autorisé s'était introduit le 17 décembre dans un serveur de préproduction et avait consulté, durant les cinq heures précédant son arrêt, des documents de travail internes comme des listes de clients et des fiches de comptes. Selon l'usage, noms, e-mails, noms d'entreprise, noms et membres d'équipes et, pour certains auto-hébergeurs, le nom d'hôte étaient concernés ; contenus des documents, mots de passe, clés d'API et données de paiement n'ont pas été consultés. Grist indique que l'attaquant a exploité une vulnérabilité d'une dépendance d'une extension expérimentale jamais publiée, lors d'une attaque assistée par des robots, et n'a trouvé aucun signe de compromission du service en production."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:00.739Z",
+  "createdAt": "2026-12-22T09:44:00.739Z",
+  "updatedAt": "2026-12-22T09:44:00.739Z"
+}

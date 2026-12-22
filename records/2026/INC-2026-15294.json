@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15294",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-16-trezor",
+    "hash": "77e12dbdfb4f8038242de31ec85bc3b21d16b09f68b5bf32906e7271c4d41218"
+  },
+  "disclosedOn": "2026-11-16",
+  "occurredOn": "2026-11-07",
+  "confirmedOn": "2026-11-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "figures": {
+    "peopleAffected": 114133
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "safety": "risk"
+  },
+  "victim": {
+    "name": "Trezor"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50948",
+      "name": "Trezor"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50947",
+      "name": "Skladon",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15293",
+      "createdAt": "2026-12-22T09:46:03.396Z"
+    }
+  ],
+  "references": [
+    "https://trezor.io/blog/news/data-breach-at-trezor-shipping-partner-skladon",
+    "https://www.cyberattaque.org/trezor-les-commandes-de-2021-refont-surface-dans-une-fuite-qui-touche-114-133-clients/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Trezor: order data of over 114,000 customers leaked at shipper Skladon",
+      "summary": "Hardware-wallet maker Trezor said on 16 November 2026 that its shipping partner Skladon had been breached on 7 November and that data for about 27,000 orders placed between 9 August and 7 November had been exported. In an update of 14 December it said Skladon had confirmed two further leaked sets concerning 114,133 customers: 10,169 who ordered between 8 November and 4 December, and 103,964 older orders, mostly from 2021, that Skladon should have deleted or anonymised; names, phone numbers, delivery and email addresses and order details are involved. Trezor's own systems were not compromised, but it warns customers of scams and risks to their physical security, and says some have received fraudulent texts; the figure above leaves out the first 27,000 orders, as Trezor gave no unique total."
+    },
+    "fr": {
+      "title": "Trezor : les commandes de plus de 114 000 clients exposées chez le logisticien Skladon",
+      "summary": "Le fabricant de portefeuilles matériels Trezor a annoncé le 16 novembre 2026 que son partenaire logistique Skladon avait été piraté le 7 novembre et que les données d'environ 27 000 commandes passées entre le 9 août et le 7 novembre avaient été exportées. Dans une mise à jour du 14 décembre, il indique que Skladon a confirmé deux autres fuites concernant 114 133 clients : 10 169 ayant commandé entre le 8 novembre et le 4 décembre, et 103 964 commandes plus anciennes, surtout de 2021, que Skladon aurait dû supprimer ou anonymiser ; sont concernés noms, téléphones, adresses de livraison et e-mail et détails de commande. Les systèmes de Trezor n'ont pas été compromis, mais il met en garde contre les arnaques et les risques pour la sécurité physique et signale des SMS frauduleux ; le chiffre retenu exclut les 27 000 premières commandes, Trezor n'ayant pas donné de total dédoublonné."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:52.984Z",
+  "createdAt": "2026-12-22T09:43:52.984Z",
+  "updatedAt": "2026-12-22T09:43:52.984Z"
+}

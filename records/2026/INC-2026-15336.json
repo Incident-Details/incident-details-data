@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15336",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-bundesaerztekammer",
+    "hash": "dcbf46b07f6e5a99f9afa17b133978a3fe28e259790b7abc632a9809526105eb"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-10-24",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Bundesärztekammer"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51001",
+      "name": "Bundesärztekammer"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/elogbuch",
+      "name": "eLogbuch"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48265",
+      "name": "IONOS"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-12843",
+      "source": "https://www.heise.de/news/Nach-Ionos-Angriff-Betroffene-Aerzte-fuerchten-Identitaetsmissbrauch-11559846.html",
+      "createdAt": "2026-12-22T09:43:57.220Z"
+    }
+  ],
+  "references": [
+    "https://www.heise.de/news/Nach-Ionos-Angriff-Betroffene-Aerzte-fuerchten-Identitaetsmissbrauch-11559846.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bundesärztekammer: eLogbuch data of doctors exposed in the IONOS attack",
+      "summary": "The German Medical Association (Bundesärztekammer) said that, following the attack on IONOS, criminals downloaded on 24 October 2026 administrator credentials for a test environment of its eLogbuch, which records doctors' specialist training, and could use them for about five weeks until they were revoked on 28 and 29 November, heise reported on 17 December. The test environment also held personal data from live operation, and backups were reachable: names, titles, emails, chamber membership and numbers, logbook contents and uploaded certificates, and possibly passwords typed into the username field, of a service with about 210,000 users. The association said it could not prove or rule out that data was viewed or copied; it was told by IONOS on 4 December."
+    },
+    "fr": {
+      "title": "Bundesärztekammer : données eLogbuch de médecins exposées lors de l'attaque contre IONOS",
+      "summary": "L'Ordre fédéral des médecins allemands (Bundesärztekammer) a indiqué qu'à la suite de l'attaque contre IONOS, des criminels avaient téléchargé le 24 octobre 2026 des identifiants d'administration d'un environnement de test de son eLogbuch, qui suit la formation des médecins spécialistes, et pu s'en servir pendant environ cinq semaines jusqu'à leur révocation les 28 et 29 novembre, selon heise le 17 décembre. L'environnement de test contenait aussi des données réelles et des sauvegardes étaient accessibles : noms, titres, e-mails, appartenance et numéro d'ordre, contenu des carnets et certificats déposés, voire des mots de passe saisis par erreur dans le champ identifiant, pour un service d'environ 210 000 utilisateurs. L'Ordre dit ne pouvoir ni prouver ni exclure une consultation ou copie ; IONOS l'avait prévenu le 4 décembre."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:57.216Z",
+  "createdAt": "2026-12-22T09:43:57.217Z",
+  "updatedAt": "2026-12-22T09:43:57.217Z"
+}

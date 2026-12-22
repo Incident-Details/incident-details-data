@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15344",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-fastview",
+    "hash": "2426045566af7eb9b5c1f76e5d51da766f3a179eb6c82846685dbedb41c3da63"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-08",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Fastview"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51015",
+      "name": "Fastview"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210318"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fastview: ViewUs partner admin accounts' data viewed",
+      "summary": "Fastview, which runs the content distribution platform ViewUs, said in a notice seen by DailySecu on 17 December 2026 that during 36 minutes on 8 December an outside party had viewed member data in its content-provider admin system. The exposed items are email addresses, member numbers, account type, rights and status, withdrawal status, login expiry and partner and channel names. The company said contact names, phone numbers, business and settlement account details and passwords were not viewed or changed, settlement payments were unaffected, and it reported to KISA and the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "Fastview : données des comptes partenaires de ViewUs consultées",
+      "summary": "Fastview, qui exploite la plateforme de distribution de contenus ViewUs, a indiqué dans un avis consulté par DailySecu le 17 décembre 2026 qu’un tiers avait consulté pendant 36 minutes, le 8 décembre, des données de membres de son interface d’administration pour fournisseurs de contenus. Sont exposés adresses e-mail, numéros de membre, type, droits et statut des comptes, désinscription, expiration de session et noms des partenaires et chaînes. L’entreprise affirme que noms de contacts, téléphones, données d’entreprise et comptes de versement ainsi que mots de passe n’ont été ni consultés ni modifiés, que les versements ne sont pas affectés, et a alerté la KISA et la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:58.443Z",
+  "createdAt": "2026-12-22T09:43:58.443Z",
+  "updatedAt": "2026-12-22T09:43:58.443Z"
+}

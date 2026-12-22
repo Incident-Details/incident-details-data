@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15361",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-advancedmd",
+    "hash": "5661f83e2f47c5a56baf60285492b074a81ad42b20709cc257f95e34eda6c47a"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "AdvancedMD"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51030",
+      "name": "AdvancedMD"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/advancedmd-health-care-software-outage/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "AdvancedMD takes its health care software offline over a security concern",
+      "summary": "AdvancedMD, a South Jordan, Utah, provider of cloud software for medical practices, took its platform offline on 17 December 2026 and paused sign-ins while it investigated a security concern, its status notices said, according to DysruptionHub on 18 December. Electronic health records, e-prescribing, telehealth, the patient portal, scheduling, billing and claims, and links with clearinghouses such as Availity, Optum Change Healthcare and Waystar were unavailable. The company has not said what triggered the investigation or whether patient data was accessed."
+    },
+    "fr": {
+      "title": "AdvancedMD coupe son logiciel de santé en raison d'un problème de sécurité",
+      "summary": "AdvancedMD, éditeur de logiciels en ligne pour cabinets médicaux basé à South Jordan (Utah), a mis sa plateforme hors ligne le 17 décembre 2026 et suspendu les connexions le temps d'enquêter sur un problème de sécurité, selon ses avis d'état relayés par DysruptionHub le 18 décembre. Dossiers médicaux, e-prescription, téléconsultation, portail patient, prise de rendez-vous, facturation et télétransmission, ainsi que les liaisons avec Availity, Optum Change Healthcare et Waystar, étaient indisponibles. L'entreprise n'a pas dit ce qui a déclenché l'enquête ni si des données de patients ont été consultées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:59.781Z",
+  "createdAt": "2026-12-22T09:43:59.781Z",
+  "updatedAt": "2026-12-22T09:43:59.781Z"
+}

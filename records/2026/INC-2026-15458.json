@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15458",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-fnac-darty",
+    "hash": "9d2af6f2deefc164fb6e96b25aa13297524b479c456c4bae978058a4f34111dd"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Fnac Darty"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-48701",
+      "name": "Fnac Darty"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#darty-2026-12-21",
+    "https://bonjourlafuite.eu.org/img/darty-2.png",
+    "https://www.cyberattaque.org/fnac-darty-confirme-une-cyberattaque/",
+    "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fnac Darty: customers' contact data extracted through an application flaw",
+      "summary": "Darty emailed customers on 21 December 2026 that an outside attacker had compromised a Fnac Darty server and, by exploiting an application vulnerability, extracted data from a database holding names, email addresses and postal addresses. No bank data or passwords are involved; the group isolated and secured the servers, added monitoring and notified the CNIL, and says the incident is contained and resolved. It has not said how many customers are concerned, when the intrusion happened or whether Fnac customers are affected."
+    },
+    "fr": {
+      "title": "Fnac Darty : des coordonnées de clients extraites via une faille applicative",
+      "summary": "Darty a informé ses clients par e-mail le 21 décembre 2026 qu'un attaquant externe avait compromis un serveur de Fnac Darty et, en exploitant une faille applicative, extrait d'une base de données des noms, adresses e-mail et adresses postales. Aucune donnée bancaire ni aucun mot de passe ne sont concernés ; le groupe a isolé et sécurisé les serveurs, renforcé la supervision et notifié la CNIL, et dit l'incident contenu et résolu. Il n'a précisé ni le nombre de clients concernés, ni la date de l'intrusion, ni si des clients de la Fnac sont touchés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:08.382Z",
+  "createdAt": "2026-12-22T09:44:08.382Z",
+  "updatedAt": "2026-12-22T09:44:08.382Z"
+}

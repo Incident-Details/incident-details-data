@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15401",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-sportsmans-warehouse",
+    "hash": "793eec1f90b798f93eaf6ee7787534c740b1c97b9b4aed30087a6e638c5ea012"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Sportsmans Warehouse"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51070",
+      "name": "Sportsmans Warehouse"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://techcentral.co.za/sportsmans-warehouse-yotpo-data-breach/289733/",
+      "createdAt": "2026-12-22T09:44:03.526Z"
+    }
+  ],
+  "references": [
+    "https://techcentral.co.za/sportsmans-warehouse-yotpo-data-breach/289733/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sportsmans Warehouse: customer order data taken in the Yotpo breach",
+      "summary": "Sportsmans Warehouse told customers that data it had passed to Yotpo, the provider that collects its product reviews, was accessed by an unauthorised party in the breach of Yotpo's systems. In an email reported by TechCentral on 18 December 2026, the CEO of owner Holdsport Group said Yotpo told the South African retailer on 13 December that order data of several of its client stores had been downloaded, including names, email addresses, phone numbers, delivery addresses, country and order details. The retailer stopped sending data to Yotpo and reported the incident to the Information Regulator. Passwords and payment details are not involved, according to the notice; no number of people affected has been given."
+    },
+    "fr": {
+      "title": "Sportsmans Warehouse : des données de commandes clients dérobées lors de la fuite chez Yotpo",
+      "summary": "Sportsmans Warehouse a informé ses clients que des données transmises à Yotpo, le prestataire qui recueille ses avis produits, ont été consultées par un tiers non autorisé lors de l'intrusion dans les systèmes de Yotpo. Dans un e-mail rapporté par TechCentral le 18 décembre 2026, le directeur général du propriétaire Holdsport Group indique que Yotpo a prévenu le distributeur sud-africain le 13 décembre du téléchargement de données de commandes de plusieurs boutiques clientes, dont les noms, adresses e-mail, téléphones, adresses de livraison, pays et détails des commandes. Le distributeur a cessé de transmettre des données à Yotpo et a signalé l'incident à l'Information Regulator. Selon la notification, ni les mots de passe ni les données de paiement ne sont concernés ; aucun nombre de personnes touchées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:03.522Z",
+  "createdAt": "2026-12-22T09:44:03.523Z",
+  "updatedAt": "2026-12-22T09:44:03.523Z"
+}

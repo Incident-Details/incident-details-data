@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-15357",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-robinsons",
+    "hash": "e227ca7786a01c653a70791b37ba91a16e74b15b809ff6238843503c188abe09"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Robinsons"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-26813",
+      "name": "Robinsons"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696",
+      "createdAt": "2026-12-22T09:43:59.472Z"
+    }
+  ],
+  "references": [
+    "https://www.straitstimes.com/singapore/data-breach-at-robinsons-loyalty-vendor-yotpo-hits-customer-details-no-payment-data-affected",
+    "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696"
+  ],
+  "texts": {
+    "en": {
+      "title": "Robinsons: loyalty customers' details taken in the Yotpo breach",
+      "summary": "Singapore department store Robinsons emailed customers on 17 December 2026 that Yotpo, which runs its loyalty programme, had warned it on 11 December of possible unauthorised access to customer data and confirmed the breach on 13 December, The Straits Times reported. Full names, email addresses, mobile numbers and order and product details may be involved; Robinsons said neither it nor Yotpo holds payment data, that its own website and systems were not touched, and that it had seen no misuse as of 17 December. The retailer is keeping the Personal Data Protection Commission informed, and the commission said it was seeking more information."
+    },
+    "fr": {
+      "title": "Robinsons : données de clients fidélité dérobées lors de l’intrusion chez Yotpo",
+      "summary": "Le grand magasin singapourien Robinsons a informé ses clients par e-mail le 17 décembre 2026 que Yotpo, qui gère son programme de fidélité, l’avait averti le 11 décembre d’un possible accès non autorisé à des données clients, puis avait confirmé l’intrusion le 13 décembre, selon The Straits Times. Les noms complets, adresses e-mail, numéros de mobile et détails de commandes et de produits peuvent être concernés ; Robinsons précise que ni lui ni Yotpo ne conservent de données de paiement, que son site et ses systèmes n’ont pas été touchés et qu’aucun usage abusif n’avait été constaté au 17 décembre. Le distributeur tient informée la Commission de protection des données personnelles, qui dit avoir demandé des précisions."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:59.468Z",
+  "createdAt": "2026-12-22T09:43:59.469Z",
+  "updatedAt": "2026-12-22T09:43:59.469Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15348",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-jacquie-et-michel",
+    "hash": "3cd537ca1a71e887e837bccbb1d75250916a20034b46dda3f231d5fa6e442cd8"
+  },
+  "disclosedOn": "2026-12-17",
+  "claim": {
+    "claimedOn": "2026-12-17"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Jacquie et Michel"
+  },
+  "actorNames": [
+    "normitek58"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51019",
+      "name": "Jacquie et Michel"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01630",
+      "name": "normitek58",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/jacquie-et-michel-plus-de-110-000-profils-de-son-site-de-rencontres-coquines-en-fuite/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/jacquie-et-michel-plus-de-110-000-profils-de-son-site-de-rencontres-coquines-en-fuite/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Jacquie et Michel: member and dating-site databases leaked on a forum",
+      "summary": "On 17 December 2026 a forum user calling himself normitek58 published two databases he attributed to the French adult-content brand Jacquie et Michel: one said to hold 66,000 members of its site and, two hours later, one said to hold more than 110,000 profiles from its adult dating platform, with a file of staff email addresses. Cyberattaque.org obtained data from both and found user IDs, phone numbers, localities, pseudonyms, profile photos and GPS coordinates. The counts are the poster's; it is not established whether the two sets overlap or come from one incident, and the company has made no public statement."
+    },
+    "fr": {
+      "title": "Jacquie et Michel : des bases de membres et du site de rencontres diffusées sur un forum",
+      "summary": "Le 17 décembre 2026, un utilisateur de forum se présentant comme normitek58 a publié deux bases qu'il attribue à la marque française de contenus pour adultes Jacquie et Michel : l'une présentée comme contenant 66 000 membres du site et, deux heures plus tard, une autre de plus de 110 000 profils de sa plateforme de rencontres, avec un fichier d'adresses e-mail du personnel. Cyberattaque.org a obtenu des données des deux publications et y a relevé identifiants, numéros de téléphone, localités, pseudonymes, photos de profil et coordonnées GPS. Les volumes sont ceux annoncés par l'auteur ; on ignore si les deux bases se recoupent ou proviennent d'un même incident, et l'entreprise ne s'est pas exprimée publiquement."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:58.763Z",
+  "createdAt": "2026-12-22T09:43:58.764Z",
+  "updatedAt": "2026-12-22T09:43:58.764Z"
+}

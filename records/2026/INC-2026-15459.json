@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15459",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-helios",
+    "hash": "bc569e4ab8dacfaf7cc92b5e011e0160167e9d4dc1696d622bb4fa3b7c4142a7"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded"
+  },
+  "victim": {
+    "name": "Helios"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51125",
+      "name": "Helios"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/helios-la-filiale-de-younited-coupe-lacces-aux-comptes-apres-une-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Helios: account access suspended after unusual login attempts",
+      "summary": "French fintech Helios, owned by Younited, told customers in a message obtained by Cyberattaque.org on 21 December 2026 that it had detected unusual login attempts on its services and had suspended access to accounts while strengthening protection. Customers could not view or manage their payment accounts in the app or web space, though cards kept working for payments and withdrawals. Helios gave no date for restoring access and did not say how many accounts were targeted or whether data was taken."
+    },
+    "fr": {
+      "title": "Helios : l'accès aux comptes suspendu après des tentatives de connexion inhabituelles",
+      "summary": "La fintech française Helios, propriété de Younited, a indiqué à ses clients, dans un message obtenu par Cyberattaque.org le 21 décembre 2026, avoir détecté des tentatives de connexion inhabituelles à ses services et suspendu l'accès aux comptes le temps de renforcer ses protections. Les clients ne pouvaient plus consulter ni gérer leur compte de paiement dans l'application ou l'espace web, les cartes restant utilisables pour les paiements et retraits. Helios n'a donné ni date de rétablissement, ni nombre de comptes visés, ni indication sur un éventuel vol de données."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:08.447Z",
+  "createdAt": "2026-12-22T09:44:08.447Z",
+  "updatedAt": "2026-12-22T09:44:08.447Z"
+}

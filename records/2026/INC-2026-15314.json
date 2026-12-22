@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15314",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-14-onlinepharm",
+    "hash": "9e1eb3b465ba3b545ce7a9e5da5d1fbe4084585c43f54561986e006818d1d445"
+  },
+  "eventKey": "hanmi-group-2026-12-10",
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "OnlinePharm"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50972",
+      "name": "OnlinePharm"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/hmp-mall",
+      "name": "HMP Mall"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148151",
+    "https://www.mt.co.kr/en/thebio/2026/12/14/2026121420155430982",
+    "https://www.hmpmall.co.kr"
+  ],
+  "texts": {
+    "en": {
+      "title": "OnlinePharm: pharmacy customers' data taken in Hanmi group attack",
+      "summary": "OnlinePharm, the drug-distribution affiliate of the Hanmi Pharmaceutical group, said in a notice on 14 December 2026 that customer data had been taken out in the cyberattack of about 3 a.m. on 10 December that also hit Hanmi Pharmaceutical and Hanmi Science, Boan News and MoneyToday reported. The data possibly exposed is customers' names, mobile numbers, invoicing emails, dates of birth, gender, business addresses and bank account numbers; the number of customers is not known. The group found the attack on 11 December, blocked the attacking IPs and unauthorised logins and reported to the authorities."
+    },
+    "fr": {
+      "title": "OnlinePharm : données de clients dérobées lors de l'attaque du groupe Hanmi",
+      "summary": "OnlinePharm, filiale de distribution pharmaceutique du groupe Hanmi Pharmaceutical, a indiqué dans un avis du 14 décembre 2026 que des données clients avaient été emportées lors de la cyberattaque du 10 décembre vers 3 h, qui a aussi touché Hanmi Pharmaceutical et Hanmi Science, selon Boan News et MoneyToday. Pourraient être exposés les noms, numéros de mobile, e-mails de facturation, dates de naissance, sexe, adresses professionnelles et numéros de compte bancaire des clients ; leur nombre n'est pas connu. Le groupe a découvert l'attaque le 11 décembre, bloqué les adresses IP et connexions illégitimes et prévenu les autorités."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:55.072Z",
+  "createdAt": "2026-12-22T09:43:55.072Z",
+  "updatedAt": "2026-12-22T09:43:55.072Z"
+}

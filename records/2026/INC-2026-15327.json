@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15327",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-16-cyberfolks",
+    "hash": "25eb04007ff8a564cfeea69f641d89d55a59d7a92d9b325c6edbd1551a3efb83"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-12",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "cyberFolks"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50987",
+      "name": "cyberFolks"
+    }
+  ],
+  "references": [
+    "https://sekurak.pl/incydent-wyciek-w-cyberfolks-atak-z-wykorzystaniem-ai/"
+  ],
+  "texts": {
+    "en": {
+      "title": "cyberFolks: intruder takes over a hosting server with AI tools",
+      "summary": "Polish hosting provider cyberFolks said that in the night of 12 to 13 December 2026 an unauthorised person gained access to one of its hosting servers by exploiting a flaw in a customer's open-source software, then planted malware to escalate privileges, Sekurak reported on 17 December, quoting the company's notice. Access to customer accounts could have allowed operations on stored files and data, and the company found attempts to copy data in several cases; it gave no number of affected customers. cyberFolks said its preliminary findings show the attacker used offensive AI tools."
+    },
+    "fr": {
+      "title": "cyberFolks : un intrus prend le contrôle d'un serveur d'hébergement avec des outils d'IA",
+      "summary": "L'hébergeur polonais cyberFolks a indiqué que dans la nuit du 12 au 13 décembre 2026 une personne non autorisée avait accédé à l'un de ses serveurs d'hébergement en exploitant une faille d'un logiciel libre d'un client, puis implanté un logiciel malveillant pour élever ses privilèges, selon Sekurak le 17 décembre citant le communiqué de l'entreprise. L'accès aux comptes clients aurait permis d'agir sur les fichiers et données stockés, et des tentatives de copie de données ont été constatées dans plusieurs cas ; aucun nombre de clients touchés n'a été donné. cyberFolks dit que ses premières constatations montrent l'usage d'outils d'IA offensifs."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:56.107Z",
+  "createdAt": "2026-12-22T09:43:56.107Z",
+  "updatedAt": "2026-12-22T09:43:56.107Z"
+}

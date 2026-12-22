@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15302",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-kakaku-com",
+    "hash": "8c8b9c4858c3fbac9843d6eedeb113a9a660ce6ceff2d7cff232fb9728873bea"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Kakaku.com"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50959",
+      "name": "Kakaku.com"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/tabelog",
+      "name": "Tabelog"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/22/57122.html",
+    "https://corporate.kakaku.com/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kakaku.com: Tabelog development environments breached",
+      "summary": "Kakaku.com announced on 10 December 2026 that the in-house development and test environments it uses for its Tabelog restaurant service had been broken into, and that part of the data in the development database was taken and data in the test database viewed or possibly viewed, according to ScanNetSecurity. About 85,000 records hold an internal ID, name, email address or phone number (about 61,000 user, 9,000 restaurant and 15,000 employee records, some of them altered test data), alongside about 330,000 records with public profile data and 880,000 holding only internal IDs. The company found the possible intrusion on 15 October and isolated the servers; it says the attacker bypassed the IP restriction on a gateway opened for an outside development partner and planted a malicious program, and that no other servers were reached."
+    },
+    "fr": {
+      "title": "Kakaku.com : environnements de développement de Tabelog piratés",
+      "summary": "Kakaku.com a annoncé le 10 décembre 2026 que les environnements internes de développement et de test de son service de restaurants Tabelog avaient été piratés, qu'une partie des données de la base de développement avait été dérobée et que des données de la base de test avaient été ou avaient pu être consultées, selon ScanNetSecurity. Environ 85 000 enregistrements contiennent un identifiant interne, un nom, un e-mail ou un téléphone (environ 61 000 d'utilisateurs, 9 000 de restaurants et 15 000 de salariés, certains étant des données de test modifiées), auxquels s'ajoutent environ 330 000 enregistrements de profils publics et 880 000 ne contenant qu'un identifiant interne. L'entreprise a repéré l'intrusion possible le 15 octobre et isolé les serveurs ; elle explique que l'attaquant a contourné la restriction d'adresses IP d'une passerelle ouverte pour un partenaire de développement externe et installé un programme malveillant, sans atteindre d'autres serveurs."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:53.843Z",
+  "createdAt": "2026-12-22T09:43:53.843Z",
+  "updatedAt": "2026-12-22T09:43:53.843Z"
+}

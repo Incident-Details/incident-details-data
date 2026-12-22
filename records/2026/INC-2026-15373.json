@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15373",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-health-bureau",
+    "hash": "7bd4824157166259c1acac04f279021ff0be093f59e01fbc5ed30c0ea76fe531"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-02",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "HK"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Health Bureau"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51041",
+      "name": "Health Bureau"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/research-project-management-system",
+      "name": "Research project management system"
+    }
+  ],
+  "references": [
+    "https://unwire.hk/2026/12/18/hong-kong-health-research-fund-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-health-research-fund-data-breach",
+    "https://www.thestandard.com.hk/news/article/351807/Health-Bureau-data-breach-affects-5000-accounts-exposes-1000-bank-numbers"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hong Kong Health Bureau: research-fund system breached",
+      "summary": "Hong Kong's Health Bureau announced on 18 December 2026 that the research project management system of its Research Fund Secretariat, run by an outsourced contractor for Health and Medical Research Fund grants, had been accessed without authorisation. After suspicious logins were detected on 2 December the system was cut off from the internet; logs first showed five accounts, four of them administrators, but an outside consultant's report on 17 December found the personal data of about 5,000 accounts involved (names, office contact details and some mobile numbers, no identity card numbers) and the payment details of about 2,600 overseas reviewers viewed, about 1,000 records holding bank account numbers. Vulnerabilities were patched and service resumed on 14 December; the police and the privacy commissioner were informed and the other 27,000 users will be alerted."
+    },
+    "fr": {
+      "title": "Bureau de la santé de Hong Kong : système des fonds de recherche piraté",
+      "summary": "Le Bureau de la santé de Hong Kong a annoncé le 18 décembre 2026 que le système de gestion des projets de recherche de son secrétariat des fonds de recherche, exploité par un prestataire pour les subventions du Health and Medical Research Fund, avait subi un accès non autorisé. Après des connexions suspectes détectées le 2 décembre, le système a été coupé d'internet ; les journaux ne montraient d'abord que cinq comptes, dont quatre d'administrateurs, mais le rapport d'un consultant externe du 17 décembre a établi que les données personnelles d'environ 5 000 comptes étaient concernées (nom, coordonnées professionnelles et certains numéros de mobile, sans numéro de carte d'identité) et que les informations de paiement d'environ 2 600 évaluateurs étrangers avaient été consultées, dont environ 1 000 avec numéro de compte bancaire. Les vulnérabilités ont été corrigées et le service a repris le 14 décembre ; la police et le commissaire à la vie privée ont été informés, et les 27 000 autres utilisateurs seront prévenus."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:00.814Z",
+  "createdAt": "2026-12-22T09:44:00.815Z",
+  "updatedAt": "2026-12-22T09:44:00.815Z"
+}

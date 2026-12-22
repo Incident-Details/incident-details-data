@@ -1,0 +1,49 @@
+{
+  "id": "INC-2026-15442",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-priority-hospitality",
+    "hash": "d7c470ac2eec3ffddd16cd1ed8864522d57ecc72f280e473ab1465eceb00ca77"
+  },
+  "disclosedOn": "2026-12-20",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "IL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Priority Hospitality"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51111",
+      "name": "Priority Hospitality"
+    }
+  ],
+  "references": [
+    "https://www.ynet.co.il/digital/article/bkd4p9szqe"
+  ],
+  "texts": {
+    "en": {
+      "title": "Priority Hospitality (Silverbyte): hotel guest data used in phishing",
+      "summary": "Ynet reported on 20 December 2026 a breach at Priority Hospitality (Silverbyte), which supplies hotel management and reservation systems in Israel, with guest and reservation details now used in phishing messages that try to obtain payment details. The Fattal, Dan and Atlas hotel chains were reportedly affected. No statement from the company or the chains, and no count, was reported."
+    },
+    "fr": {
+      "title": "Priority Hospitality (Silverbyte) : données de clients d'hôtels utilisées pour de l'hameçonnage",
+      "summary": "Ynet a fait état le 20 décembre 2026 d'une intrusion chez Priority Hospitality (Silverbyte), fournisseur de systèmes de gestion hôtelière et de réservation en Israël, les données des clients et des réservations servant désormais à des messages d'hameçonnage visant à obtenir des coordonnées de paiement. Les chaînes Fattal, Dan et Atlas seraient touchées. Aucune déclaration de l'entreprise ou des chaînes ni aucun chiffre n'ont été rapportés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:07.050Z",
+  "createdAt": "2026-12-22T09:44:07.050Z",
+  "updatedAt": "2026-12-22T09:44:07.050Z"
+}

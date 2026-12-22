@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-15296",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-07-elecom",
+    "hash": "f6dbd7f2a449c1582c3d894927bccab87c9d10b3e671e14c649ff009c3cb122f"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-11-13",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 112053
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Elecom"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50950",
+      "name": "Elecom"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49092",
+      "name": "Chatplus"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13783",
+      "source": "https://scan.netsecurity.ne.jp/article/2026/12/21/57106.html",
+      "createdAt": "2026-12-22T09:43:53.222Z"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/21/57106.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Elecom: up to 112,053 customers exposed in ChatPlus breach",
+      "summary": "Electronics-accessory maker Elecom said on 7 December 2026 that the breach of Chatplus, whose ChatPlus chat service it used to take product-exchange requests and refund pickup details on its support site, may have exposed the data of up to 112,053 customers who used those forms between August 2021 and 17 November 2026, according to ScanNetSecurity. A third party accessed Chatplus's web server on 13 November; Chatplus found the traces and isolated the server on 17 November. The data includes names, postal addresses, company names where given and phone numbers; Elecom switched the forms to another system on 2 December and is tightening how it vets contractors and how long it keeps data."
+    },
+    "fr": {
+      "title": "Elecom : jusqu'à 112 053 clients exposés par le piratage de ChatPlus",
+      "summary": "Le fabricant d'accessoires électroniques Elecom a annoncé le 7 décembre 2026 que le piratage de Chatplus, dont il utilisait le service de discussion ChatPlus pour recevoir les demandes d'échange de produits et les adresses d'enlèvement en cas de remboursement sur son site d'assistance, avait pu exposer les données de jusqu'à 112 053 clients ayant utilisé ces formulaires entre août 2021 et le 17 novembre 2026, selon ScanNetSecurity. Un tiers a accédé au serveur web de Chatplus le 13 novembre ; Chatplus a repéré les traces et isolé le serveur le 17 novembre. Les données comprennent nom, adresse postale, nom de société le cas échéant et téléphone ; Elecom a basculé les formulaires sur un autre système le 2 décembre et renforce le contrôle de ses sous-traitants et la durée de conservation des données."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:53.218Z",
+  "createdAt": "2026-12-22T09:43:53.219Z",
+  "updatedAt": "2026-12-22T09:43:53.219Z"
+}

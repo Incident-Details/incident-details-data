@@ -1,0 +1,49 @@
+{
+  "id": "INC-2026-15474",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-yodeck",
+    "hash": "d74bd3eb8dfc7c75646aee26ca57b1750bdd1e226663fd5a7ee18027310073b2"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-19",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "exposed",
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Yodeck"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51139",
+      "name": "Yodeck"
+    }
+  ],
+  "references": [
+    "https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Yodeck: intruders push code to digital-signage players",
+      "summary": "Digital-signage cloud service Yodeck said unauthorised parties accessed its cloud infrastructure on 19 December 2026 and sent additional code to Yodeck players, so screens may have gone blank or behaved unexpectedly, heise reported on 21 December. Content and data in Yodeck accounts may have been accessed, though not financial information; most players were back online according to its status page. Yodeck advised customers to change passwords, access tokens and dashboard or embed links for connected services and to revoke its access in Google and Microsoft Entra."
+    },
+    "fr": {
+      "title": "Yodeck : des intrus envoient du code aux lecteurs d'affichage dynamique",
+      "summary": "Le service d'affichage dynamique en ligne Yodeck a indiqué que des tiers non autorisés avaient accédé à son infrastructure cloud le 19 décembre 2026 et envoyé du code supplémentaire aux lecteurs Yodeck, si bien que des écrans ont pu rester noirs ou se comporter de façon anormale, selon heise le 21 décembre. Le contenu et les données des comptes ont pu être consultés, mais pas les informations financières ; la plupart des lecteurs étaient de nouveau en ligne selon sa page d'état. Yodeck recommande de changer mots de passe, jetons d'accès et liens de tableau de bord ou d'intégration des services connectés, et de révoquer ses accès dans Google et Microsoft Entra."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:09.748Z",
+  "createdAt": "2026-12-22T09:44:09.748Z",
+  "updatedAt": "2026-12-22T09:44:09.748Z"
+}

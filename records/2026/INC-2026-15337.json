@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15337",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-casper",
+    "hash": "adf8243df7aba213178f53ae0a2fec5f4d855ea3c3cf3acb05282631f28433d5"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Casper"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51002",
+      "name": "Casper"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "createdAt": "2026-12-22T09:43:57.349Z"
+    }
+  ],
+  "references": [
+    "https://mobilesyrup.com/2026/12/18/casper-endy-indigo-latest-hit-by-data-breaches/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Casper: Canadian customers' order data taken in the Yotpo breach",
+      "summary": "Mattress maker Casper emailed Canadian customers on 17 December 2026 that their names, email addresses and past order history may have been accessed in the security incident at Yotpo, one of its website service providers, Daily Hive reported, as republished by MobileSyrup on 18 December. The company said passwords and card details were not compromised. No customer count has been given."
+    },
+    "fr": {
+      "title": "Casper : données de commandes de clients canadiens prises dans la fuite Yotpo",
+      "summary": "Le fabricant de matelas Casper a écrit le 17 décembre 2026 à ses clients canadiens que leurs noms, adresses e-mail et historique de commandes avaient pu être consultés lors de l'incident de sécurité chez Yotpo, l'un de ses prestataires web, selon Daily Hive, repris par MobileSyrup le 18 décembre. L'entreprise indique que les mots de passe et données de carte ne sont pas compromis. Aucun nombre de clients n'a été donné."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:57.346Z",
+  "createdAt": "2026-12-22T09:43:57.346Z",
+  "updatedAt": "2026-12-22T09:43:57.346Z"
+}

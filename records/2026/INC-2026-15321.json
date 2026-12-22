@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15321",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-15-scalingo",
+    "hash": "b477391281b5b19ecde66cb10bd743f7525a641386ff55c82bf800a9ac8a3372"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-11-29",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "peopleAffected": 1500
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Scalingo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50979",
+      "name": "Scalingo"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/cyberattaque-chez-scalingo-les-cles-dacces-aux-services-de-ses-clients-derobees/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Scalingo: clients' API keys and tokens stolen from its cloud platform",
+      "summary": "French cloud host Scalingo said in a security bulletin published on 15 December 2026 that its French production environment osc-fr1 was accessed fraudulently from 30 November, after first traces on 29 November, and that API keys, access tokens and data from one client's databases were stolen, as Cyberattaque.org reported. It confirmed the compromise on 11 December after clients noticed fraudulent use of their API keys; the attacker showed particular interest in credentials for AI services, and about 1,500 people are affected by a personal-data breach. Scalingo says it fixed the vulnerabilities and called in an incident-response firm; this follows an earlier attack four months before."
+    },
+    "fr": {
+      "title": "Scalingo : des clés d'API et jetons de clients volés sur sa plateforme cloud",
+      "summary": "L'hébergeur cloud français Scalingo a indiqué dans un bulletin de sécurité publié le 15 décembre 2026 que son environnement de production français osc-fr1 avait fait l'objet d'un accès frauduleux à partir du 30 novembre, après de premières traces le 29, et que des clés d'API, des jetons d'accès et des données des bases d'un client avaient été volés, a rapporté Cyberattaque.org. Il a confirmé la compromission le 11 décembre après que des clients eurent constaté une utilisation frauduleuse de leurs clés ; l'attaquant s'intéressait particulièrement aux identifiants de services d'intelligence artificielle, et environ 1 500 personnes sont concernées par une violation de données personnelles. Scalingo dit avoir corrigé les vulnérabilités et fait appel à un prestataire de réponse à incident ; il s'agit de sa deuxième attaque en quatre mois."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:55.584Z",
+  "createdAt": "2026-12-22T09:43:55.585Z",
+  "updatedAt": "2026-12-22T09:43:55.585Z"
+}

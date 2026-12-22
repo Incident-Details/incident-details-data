@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15454",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-ccijp",
+    "hash": "f84fd4713d834acda4b5c884b1b9f0d62d4bf2f22e09a8d5e8139a8b8b1d998f"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 156242
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Commission de la carte d'identité des journalistes professionnels"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51121",
+      "name": "Commission de la carte d'identité des journalistes professionnels"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/ccijp-fuite-de-donnees-des-journalistes-francais-cyberattaque/",
+    "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/"
+  ],
+  "texts": {
+    "en": {
+      "title": "CCIJP: press-card holders' records leaked on a forum",
+      "summary": "A forum user calling himself hanot1 published on 21 December 2026 a database he said came from the private journalists' area of the CCIJP, the body that issues French press cards, claiming 87,378 email addresses and 103,461 photos. Cyberattaque.org analysed the file and counted 156,242 distinct records, 138,769 with a press-card number, along with names, dates and places of birth, nationality, home addresses, phone numbers, emails and photos; ZATAZ found genuine, partly old, data in it and says the poster claims to have scraped it. The Paris prosecutor's office announced an investigation; the CCIJP had made no public statement at the time."
+    },
+    "fr": {
+      "title": "CCIJP : les fiches des titulaires de la carte de presse diffusées sur un forum",
+      "summary": "Un utilisateur de forum se présentant comme hanot1 a publié le 21 décembre 2026 une base qu'il dit issue de l'espace privé des journalistes de la CCIJP, l'organisme qui délivre la carte de presse, en revendiquant 87 378 adresses e-mail et 103 461 photos. Cyberattaque.org a analysé le fichier et compté 156 242 fiches distinctes, dont 138 769 avec un numéro de carte de presse, ainsi que noms, dates et lieux de naissance, nationalité, adresses personnelles, téléphones, e-mails et photos ; ZATAZ y a retrouvé des données authentiques, en partie anciennes, et indique que l'auteur affirme les avoir obtenues par aspiration automatisée. Le parquet de Paris a annoncé ouvrir une enquête ; la CCIJP ne s'était pas exprimée publiquement à ce moment-là."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:08.043Z",
+  "createdAt": "2026-12-22T09:44:08.044Z",
+  "updatedAt": "2026-12-22T09:44:08.044Z"
+}

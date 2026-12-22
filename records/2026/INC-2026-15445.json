@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15445",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-trivago",
+    "hash": "c84884c789839b0ceae27dbf900149f7162fb43da6ce8431794d4ff40f1e5fda"
+  },
+  "disclosedOn": "2026-12-20",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "trivago"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51113",
+      "name": "trivago"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/trivago-deals",
+      "name": "Trivago Deals"
+    }
+  ],
+  "references": [
+    "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "trivago: booking data of Trivago Deals customers accessed",
+      "summary": "trivago confirmed to heise on 20 December 2026 that unauthorised outsiders had accessed one of its systems and obtained booking information of customers of its booking platform Trivago Deals, after recipients of phishing messages using real booking details had raised the alarm. According to its email to affected customers, names, phone numbers, email addresses, booked hotels and stay dates are concerned, but no payment information or passwords. trivago said it blocked the access, is investigating with outside experts, is working to take down fraudulent websites and is informing the authorities; it has not given a number of customers."
+    },
+    "fr": {
+      "title": "trivago : données de réservation de clients de Trivago Deals consultées",
+      "summary": "trivago a confirmé à heise le 20 décembre 2026 que des tiers non autorisés avaient accédé à l'un de ses systèmes et obtenu des informations de réservation de clients de sa plateforme Trivago Deals, après le signalement de messages d'hameçonnage reprenant de vraies réservations. Selon son e-mail aux clients concernés, noms, téléphones, e-mails, hôtels réservés et dates de séjour sont en cause, mais ni données de paiement ni mots de passe. trivago dit avoir bloqué l'accès, enquêter avec des experts externes, œuvrer à fermer les faux sites et informer les autorités ; il n'a pas donné le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:07.301Z",
+  "createdAt": "2026-12-22T09:44:07.301Z",
+  "updatedAt": "2026-12-22T09:44:07.301Z"
+}

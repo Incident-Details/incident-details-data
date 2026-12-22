@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15299",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-09-sono-station",
+    "hash": "fdae8e382a73c2ba020d9f4ca64192e814e183e7d8bc3cc852777dc2cd0fd3bf"
+  },
+  "disclosedOn": "2026-12-09",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Sono Station"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50955",
+      "name": "Sono Station"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210430",
+    "https://www.sonotrinity.com"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sono Station: partner and member data taken from its systems",
+      "summary": "Sono Station, the funeral-plan and lifestyle-services company of the Sono Trinity group, first warned on 9 December 2026 of a possible leak after finding outside access it believed dated from 14 November, DailySecu reported. A second notice on 11 December said data of partner companies and their staff had been taken (business registration numbers, representatives, contacts, delivery addresses and partner user accounts), and an updated notice seen on 22 December said some members' data had leaked too: IDs, one-way-hashed passwords, member numbers, names, dates of birth, gender, emails, phones, addresses and connecting-information (CI) identifiers. The company said it detected unauthorised access on 3 December, shut the admin service of its I'm Ready Mall and reported to the PIPC and KISA; it gave no count."
+    },
+    "fr": {
+      "title": "Sono Station : données de partenaires et de membres dérobées",
+      "summary": "Sono Station, société de contrats obsèques et de services de vie du groupe Sono Trinity, a signalé pour la première fois le 9 décembre 2026 une fuite possible après avoir relevé un accès extérieur qu'elle fait remonter au 14 novembre, selon DailySecu. Un deuxième avis, le 11 décembre, faisait état du vol de données d'entreprises partenaires et de leurs salariés (numéros d'immatriculation, représentants, contacts, adresses de livraison, comptes utilisateurs des partenaires), et un avis mis à jour consulté le 22 décembre indique que des données de membres ont aussi fuité : identifiants, mots de passe hachés, numéros de membre, noms, dates de naissance, sexe, e-mails, téléphones, adresses et identifiants de liaison (CI). L'entreprise dit avoir détecté l'accès non autorisé le 3 décembre, arrêté l'administration de sa boutique I'm Ready Mall et prévenu la PIPC et la KISA ; elle n'a donné aucun chiffre."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:53.569Z",
+  "createdAt": "2026-12-22T09:43:53.570Z",
+  "updatedAt": "2026-12-22T09:43:53.570Z"
+}

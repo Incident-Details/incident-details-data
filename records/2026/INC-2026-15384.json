@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-15384",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-lecyclo",
+    "hash": "ff95bd1d697db6359ae66fd61467d99f89c1ebd0161c936af39fae0c25592df4"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Lecyclo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51052",
+      "name": "Lecyclo"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://bonjourlafuite.eu.org/img/le-cyclo.png",
+      "createdAt": "2026-12-22T09:44:01.864Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#le-cyclo-2026-12-19",
+    "https://bonjourlafuite.eu.org/img/le-cyclo.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lecyclo: customer order data taken in the Yotpo breach",
+      "summary": "Lecyclo told customers that data it had passed to Yotpo, the provider that collects its product reviews, was accessed by an unauthorised party in the breach of Yotpo's systems. Its email of 18 December 2026, published by Bonjour la fuite, lists email addresses, phone numbers, Lecyclo customer references and the products, amounts and dates of orders. The online cycling retailer says it has made the required notifications to the authorities. Passwords and payment details are not involved, according to the notice; no number of people affected has been given."
+    },
+    "fr": {
+      "title": "Lecyclo : des données de commandes clients dérobées lors de la fuite chez Yotpo",
+      "summary": "Lecyclo a informé ses clients que des données transmises à Yotpo, le prestataire qui recueille ses avis produits, ont été consultées par un tiers non autorisé lors de l'intrusion dans les systèmes de Yotpo. Son e-mail du 18 décembre 2026, publié par Bonjour la fuite, mentionne les adresses e-mail, les numéros de téléphone, les références clients Lecyclo ainsi que les produits, montants et dates des commandes. Le site de vente en ligne pour cyclistes dit avoir effectué les notifications requises auprès des autorités. Selon la notification, ni les mots de passe ni les données de paiement ne sont concernés ; aucun nombre de personnes touchées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:01.861Z",
+  "createdAt": "2026-12-22T09:44:01.862Z",
+  "updatedAt": "2026-12-22T09:44:01.862Z"
+}

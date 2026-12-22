@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15320",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-15-raccourci-agency",
+    "hash": "9c457aa3407675ddb0810ce8f9290dc102a177f33dd10e51aa318997fc60685b"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-12-05",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Raccourci Agency"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50978",
+      "name": "Raccourci Agency"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/nurtik",
+      "name": "Nurtik"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/cyberattaque-chez-nurtik-pres-de-300-destinations-touristiques-menacees/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Raccourci Agency: Nurtik tourism CRM breached, offices' contacts phished",
+      "summary": "Nurtik, the contact-management and mailing platform that La Rochelle-based Raccourci Agency supplies to more than 300 French tourist destinations, was compromised between 5 and 7 December 2026, Cyberattaque.org reported on 15 December 2026. Tourist offices including Bénodet, Pays Bigouden and Belledonne-Chartreuse have told contacts their personal data were affected, and one notice says the attackers used an office's sender name to send fraudulent messages to its contacts. The number of organisations and people affected is not known."
+    },
+    "fr": {
+      "title": "Raccourci Agency : la plateforme touristique Nurtik piratée, des contacts d'offices hameçonnés",
+      "summary": "Nurtik, plateforme de gestion de contacts et d'envoi de messages fournie par Raccourci Agency (La Rochelle) à plus de 300 destinations touristiques françaises, a été compromise entre le 5 et le 7 décembre 2026, a rapporté Cyberattaque.org le 15 décembre 2026. Des offices de tourisme dont ceux de Bénodet, du Pays Bigouden et de Belledonne-Chartreuse ont informé leurs contacts que leurs données personnelles étaient concernées, et une notification indique que les attaquants ont utilisé le nom d'expéditeur d'un office pour envoyer des messages frauduleux à ses contacts. Le nombre d'organismes et de personnes touchés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:55.520Z",
+  "createdAt": "2026-12-22T09:43:55.520Z",
+  "updatedAt": "2026-12-22T09:43:55.520Z"
+}

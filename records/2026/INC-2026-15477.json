@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15477",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-22-megazone",
+    "hash": "da826d545f8e0f83ca72f240a453047b2e73b63043c406a247087e274ce929e0"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Megazone"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51143",
+      "name": "Megazone"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/hostingkr",
+      "name": "HostingKR"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210411",
+    "https://www.hosting.kr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Megazone: HostingKR domain customers' details leaked",
+      "summary": "Megazone said on the website of its domain and hosting service HostingKR, as DailySecu reported on 22 December 2026, that an unlawful access attempt on 17 December had leaked the names, emails and domain names of some customers who had applied to change a domain's owner or administrator. The company said it collects no other data in that process, so phones, bank accounts and passwords were not involved. It blocked the access path, applied an emergency patch, reported to the PIPC and KISA and is emailing those affected; it has not said how many customers or domains are concerned."
+    },
+    "fr": {
+      "title": "Megazone : coordonnées de clients du service de domaines HostingKR divulguées",
+      "summary": "Megazone a indiqué sur le site de son service de noms de domaine et d'hébergement HostingKR, selon DailySecu le 22 décembre 2026, qu'une tentative d'accès illicite le 17 décembre avait entraîné la fuite des noms, e-mails et noms de domaine de certains clients ayant demandé un changement de titulaire ou d'administrateur de domaine. L'entreprise précise ne collecter aucune autre donnée dans cette démarche : ni téléphones, ni comptes bancaires, ni mots de passe. Elle a bloqué l'accès, appliqué un correctif d'urgence, prévenu la PIPC et la KISA et informe les clients concernés par e-mail ; elle n'a précisé ni le nombre de clients ni celui de domaines."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:09.992Z",
+  "createdAt": "2026-12-22T09:44:09.992Z",
+  "updatedAt": "2026-12-22T09:44:09.992Z"
+}

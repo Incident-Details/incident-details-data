@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15473",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-voffice",
+    "hash": "377c83cf165355135dc52e061756d52fabee58ec0754649d8272826248dc7347"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-16",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "vOffice"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51138",
+      "name": "vOffice"
+    }
+  ],
+  "references": [
+    "https://borncity.com/blog/2026/12/21/reisebuchungen-sicherheitsvorfaelle-bei-amadeus-euro-star-voffice-trivago/"
+  ],
+  "texts": {
+    "en": {
+      "title": "vOffice: holiday-rental booking data read from its database",
+      "summary": "vOffice, a Neustadt in Holstein provider of property-management software for holiday rentals, told its agency customers that an unknown attacker used crafted requests against a vulnerability to read data from its database between about noon on 16 December and 7:30 on 17 December 2026, according to notices quoted by Borns IT- und Windows-Blog on 21 December. Booking details, guest notes and agency details were exposed, plus guest names, countries, emails and phone numbers for arrivals from 17 December; the company found the attack on 18 December, closed the path that evening and blocked interface keys whose passwords had been read. Guests have received fraudulent WhatsApp payment requests quoting real bookings since 18 December."
+    },
+    "fr": {
+      "title": "vOffice : données de réservation de locations de vacances lues dans sa base",
+      "summary": "vOffice, éditeur de logiciels de gestion de locations de vacances basé à Neustadt in Holstein, a informé ses agences clientes qu'un attaquant inconnu avait exploité une vulnérabilité par des requêtes forgées pour lire des données de sa base entre environ midi le 16 décembre et 7 h 30 le 17 décembre 2026, selon des avis cités par le blog Borns IT- und Windows-Blog le 21 décembre. Détails des réservations, notes des clients et données des agences ont été exposés, ainsi que noms, pays, e-mails et téléphones des voyageurs arrivant à partir du 17 décembre ; l'attaque a été découverte le 18 décembre, la voie d'accès fermée le soir même et les clés d'interface dont les mots de passe avaient été lus bloquées. Des voyageurs reçoivent depuis le 18 décembre de fausses demandes de paiement par WhatsApp citant leurs vraies réservations."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:09.686Z",
+  "createdAt": "2026-12-22T09:44:09.686Z",
+  "updatedAt": "2026-12-22T09:44:09.686Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15448",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-aoki",
+    "hash": "84fd6a30eb5ab8492542795278e12e0a8353058dfc447d8da122ea483c3d5df7"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-05",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "AOKI"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51114",
+      "name": "AOKI"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/aoki-and-orihica-online-shops",
+      "name": "AOKI and ORIHICA online shops"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261217598739.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "AOKI: online-shop system abused, in-store order data taken",
+      "summary": "AOKI Holdings said on 21 December 2026 that its subsidiary AOKI had suffered two further intrusions into the system, provided by the contractor running the AOKI and ORIHICA online shops, separate from a breach at a sub-contractor it announced on 2 December. Between 5 and 7 December a third party logged into store accounts and took the names, addresses, phone numbers, emails and order details of customers who used the in-store web-order delivery service; on 6 and 7 December another intrusion reached admin-account data with names and emails of some AOKI and partner staff. The contractor told AOKI on 9 December; no card data or passwords were taken, the Personal Information Protection Commission was informed, and no count was given."
+    },
+    "fr": {
+      "title": "AOKI : système de la boutique en ligne détourné, commandes en magasin volées",
+      "summary": "AOKI Holdings a annoncé le 21 décembre 2026 que sa filiale AOKI avait subi deux nouvelles intrusions dans le système, fourni par le prestataire qui gère les boutiques en ligne AOKI et ORIHICA, distinctes de l'incident chez un sous-traitant annoncé le 2 décembre. Du 5 au 7 décembre, un tiers s'est connecté à des comptes de magasins et a pris les noms, adresses, téléphones, e-mails et détails de commande des clients ayant utilisé le service de livraison commandé en magasin ; les 6 et 7 décembre, une autre intrusion a atteint des données de comptes d'administration contenant noms et e-mails de salariés d'AOKI et de partenaires. Le prestataire a prévenu AOKI le 9 décembre ; aucune donnée de carte ni mot de passe n'a été pris, la Commission de protection des informations personnelles a été informée et aucun nombre n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:07.545Z",
+  "createdAt": "2026-12-22T09:44:07.545Z",
+  "updatedAt": "2026-12-22T09:44:07.545Z"
+}

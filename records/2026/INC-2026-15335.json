@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15335",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-anthem-blue-cross-and-blue-shield-missouri",
+    "hash": "a16cada44e164d064bf031559314115acf10223ffec10b5e5cc8f2446711cf51"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Anthem Blue Cross and Blue Shield Missouri"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51000",
+      "name": "Anthem Blue Cross and Blue Shield Missouri"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-07956",
+      "name": "Rockwood School District"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/rockwood-anthem-account-breach-missouri/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Anthem in Missouri: Rockwood staff health savings accounts drained",
+      "summary": "Unknown people got into Anthem Blue Cross and Blue Shield health savings and wellness-reward accounts of Rockwood School District employees in Missouri using the employees' own details and took money from them, with losses from hundreds to over 10,000 dollars per account, the teachers' union said, according to the St. Louis Post-Dispatch and FOX 2 as relayed by DysruptionHub on 17 December 2026. Anthem said it notified Missouri regulators and federal law enforcement, and the Missouri attorney general's office confirmed it received a breach notice; some accounts were locked pending investigation. Neither Anthem nor the district has said how many accounts were affected."
+    },
+    "fr": {
+      "title": "Anthem au Missouri : les comptes santé du personnel de Rockwood vidés",
+      "summary": "Des inconnus ont accédé, à l'aide des informations des employés eux-mêmes, aux comptes d'épargne santé et de récompenses bien-être Anthem Blue Cross and Blue Shield de salariés du district scolaire de Rockwood (Missouri) et en ont retiré de l'argent, avec des pertes allant de quelques centaines à plus de 10 000 dollars par compte selon le syndicat enseignant, d'après le St. Louis Post-Dispatch et FOX 2 relayés par DysruptionHub le 17 décembre 2026. Anthem dit avoir prévenu les régulateurs du Missouri et les forces de l'ordre fédérales, et le bureau du procureur général du Missouri a confirmé avoir reçu une notification de violation ; certains comptes sont bloqués pendant l'enquête. Ni Anthem ni le district n'ont donné le nombre de comptes touchés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:57.093Z",
+  "createdAt": "2026-12-22T09:43:57.093Z",
+  "updatedAt": "2026-12-22T09:43:57.093Z"
+}

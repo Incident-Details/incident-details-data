@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-15394",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-polismyndigheten",
+    "hash": "33f2aab79d7b655ef463d7ceb39a41aa981d85e3db34537261fba333c943b8ac"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "SE"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Polismyndigheten"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51065",
+      "name": "Polismyndigheten"
+    }
+  ],
+  "references": [
+    "https://www.svt.se/nyheter/inrikes/cyberattack-mot-polisen-jaktregistret-kan-ha-lackt"
+  ],
+  "texts": {
+    "en": {
+      "title": "Swedish Police: search-hunter register hit by suspected ransomware at a supplier",
+      "summary": "A supplier to the Swedish Police Authority that runs the IT system for the national register of search hunters, who track wounded game, found encrypted files after shutting a server over a vulnerability and suspects ransomware, according to the police's notification to the data protection authority IMY reported by SVT on 18 December 2026. The register holds hunters' addresses and firearm holdings, training records and some data on police employees; the system was restored from backup and it is not known whether data reached outsiders. The hunters' association says the register may cover about 4,000 current and former search hunters; the supplier has not been named."
+    },
+    "fr": {
+      "title": "Police suédoise : le registre des chasseurs de recherche touché par un probable rançongiciel chez un prestataire",
+      "summary": "Un prestataire de la police suédoise qui gère le système informatique du registre national des chasseurs de recherche, chargés de retrouver le gibier blessé, a découvert des fichiers chiffrés après avoir arrêté un serveur pour une vulnérabilité et soupçonne un rançongiciel, selon la notification de la police à l'autorité de protection des données IMY rapportée par SVT le 18 décembre 2026. Le registre contient les adresses et les armes détenues par les chasseurs, des données de formation et certaines données sur des policiers ; le système a été restauré depuis une sauvegarde et on ignore si des données sont parvenues à des tiers. L'association des chasseurs estime que le registre concerne environ 4 000 chasseurs actuels et anciens ; le prestataire n'est pas nommé."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:02.972Z",
+  "createdAt": "2026-12-22T09:44:02.972Z",
+  "updatedAt": "2026-12-22T09:44:02.972Z"
+}

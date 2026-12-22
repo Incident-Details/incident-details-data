@@ -1,0 +1,49 @@
+{
+  "id": "INC-2026-15424",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-le-journal-du-dimanche",
+    "hash": "123871f28340b1bfd059860c33b146dce6f79ec9fe13b12118b51f82b5bdb3d0"
+  },
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Le Journal du Dimanche"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51092",
+      "name": "Le Journal du Dimanche"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/le-journal-du-dimanche-confirme-avoir-ete-victime-dune-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Le Journal du Dimanche: website disrupted by a cyberattack",
+      "summary": "French weekly Le Journal du Dimanche, owned by Lagardère News, confirmed on 19 December 2026 that it had been the victim of a cyberattack that badly disrupted its website for several days and readers' access to articles, Cyberattaque.org reported. The paper said its technical teams were restoring the site and suggested it may have been targeted for its editorial positions, without evidence. It has given no technical details and has not said whether subscriber or internal data was affected."
+    },
+    "fr": {
+      "title": "Le Journal du Dimanche : son site perturbé par une cyberattaque",
+      "summary": "L'hebdomadaire Le Journal du Dimanche, propriété de Lagardère News, a confirmé le 19 décembre 2026 avoir été victime d'une cyberattaque qui a fortement perturbé son site et l'accès des lecteurs aux articles pendant plusieurs jours, a rapporté Cyberattaque.org. Le journal indique que ses équipes techniques rétablissent le site et laisse entendre qu'il a pu être visé pour ses positions éditoriales, sans élément à l'appui. Il n'a donné aucun détail technique et n'a pas dit si des données d'abonnés ou internes étaient touchées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:05.477Z",
+  "createdAt": "2026-12-22T09:44:05.477Z",
+  "updatedAt": "2026-12-22T09:44:05.477Z"
+}

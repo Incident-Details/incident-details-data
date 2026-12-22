@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-15404",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-universitat-basel",
+    "hash": "4224ead43b07e935d0d5663e26ad7fd29f92484f83227495d0f4f34ac18c4928"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "figures": {
+    "recordsAffected": 54000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Universität Basel"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51074",
+      "name": "Universität Basel"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/universe",
+      "name": "Universe"
+    }
+  ],
+  "references": [
+    "https://rsi.ch/s/4329535",
+    "https://frontaliereticino.ch/en/basel-articles/basel-university-cyberattack-data/"
+  ],
+  "texts": {
+    "en": {
+      "title": "University of Basel: about 54,000 records stolen from research portal",
+      "summary": "The University of Basel announced on the evening of 18 December 2026 that about 54,000 sets of personal data were stolen in a cyberattack detected at 23:42 on 17 December, RSI reported. Only its Universe research portal was affected; private phone numbers and email addresses are among the data taken. The university blocked the portal, opened an investigation and informed the Federal Office for Cybersecurity and the cantonal data protection authority; the attackers are not known."
+    },
+    "fr": {
+      "title": "Université de Bâle : environ 54 000 jeux de données volés sur un portail de recherche",
+      "summary": "L'Université de Bâle a annoncé le 18 décembre 2026 au soir qu'environ 54 000 jeux de données personnelles avaient été volés lors d'une cyberattaque détectée le 17 décembre à 23 h 42, a rapporté la RSI. Seul son portail de recherche Universe est touché ; des numéros de téléphone privés et des adresses e-mail figurent parmi les données dérobées. L'université a bloqué le portail, ouvert une enquête et informé l'Office fédéral de la cybersécurité et l'autorité cantonale de protection des données ; les auteurs ne sont pas connus."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:03.845Z",
+  "createdAt": "2026-12-22T09:44:03.845Z",
+  "updatedAt": "2026-12-22T09:44:03.845Z"
+}

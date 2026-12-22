@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15323",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-15-tohan",
+    "hash": "ec4b46aefcec8d83daf2e22dd1c5cdf4c0ee11db1d1bd579f72cc80f6c5e287c"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-12-14",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 3000000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Tohan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50982",
+      "name": "Tohan"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/e-hon",
+      "name": "e-hon"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210382",
+    "https://www.tohan.jp/news/20261215_20085/",
+    "https://www.tohan.jp/news/20261218_20093/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tohan: e-hon bookshop site breached, data of 3 million members at risk",
+      "summary": "Book distributor Tohan said on 15 December 2026 that e-hon, the online shop it runs for Japan's bookshop network, may have been accessed without authorisation and took the site offline. In a second notice on 18 December it said a third party had broken into its server between 10:08 and 12:16 on 14 December and that traces showed member data had been written out: the names, addresses, phone numbers, dates of birth, genders, email addresses and login passwords of about 3 million members may have leaked. Tohan holds no card numbers; it is emailing members, urging them to change reused passwords, and keeps the site suspended while it investigates."
+    },
+    "fr": {
+      "title": "Tohan : le site de librairie e-hon piraté, 3 millions de membres exposés",
+      "summary": "Le distributeur de livres Tohan a annoncé le 15 décembre 2026 qu'e-hon, la boutique en ligne qu'il exploite pour le réseau des librairies japonaises, avait peut-être subi un accès non autorisé, et a fermé le site. Dans un second avis le 18 décembre, il a indiqué qu'un tiers s'était introduit dans son serveur le 14 décembre entre 10 h 08 et 12 h 16 et que des traces montraient l'extraction de données de membres : nom, adresse, téléphone, date de naissance, sexe, e-mail et mot de passe d'environ 3 millions de membres ont pu fuiter. Tohan ne conserve pas de numéros de carte ; il prévient les membres par e-mail, leur demande de changer les mots de passe réutilisés et maintient le site fermé pendant l'enquête."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:55.786Z",
+  "createdAt": "2026-12-22T09:43:55.786Z",
+  "updatedAt": "2026-12-22T09:43:55.786Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15463",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-lydia-solutions",
+    "hash": "720720d4be23d02aada953b13f5865258736363d247e68b81ce8e4c1c4ea60b8"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Lydia Solutions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51128",
+      "name": "Lydia Solutions"
+    }
+  ],
+  "references": [
+    "https://informations.sumeria.eu/article/jejzf8e5n9-perturbations-des-services-21-12-fr",
+    "https://bonjourlafuite.eu.org/#sumeria-2026-12-21",
+    "https://bonjourlafuite.eu.org/img/sumeria-2.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lydia Solutions: Sumeria services disrupted by a cyberattack",
+      "summary": "Lydia Solutions, which runs the Sumeria banking app, said on 21 December 2026 that several of its services had been targeted by a cyberattack over the previous hours and that it was suspending some services in turn as a precaution, causing disruption and unexpected logouts in its apps. It said customers' money was safe and Sumeria cards still worked for in-store payments; by late afternoon it reported services restored, with some secondary features still intermittent. It has not said whether any data was taken."
+    },
+    "fr": {
+      "title": "Lydia Solutions : les services de Sumeria perturbés par une cyberattaque",
+      "summary": "Lydia Solutions, qui exploite l'application bancaire Sumeria, a indiqué le 21 décembre 2026 que plusieurs de ses services avaient été la cible d'une cyberattaque au cours des heures précédentes et qu'elle suspendait par précaution certains services à tour de rôle, entraînant des perturbations et des déconnexions dans ses applications. Elle assure que l'argent des clients est en sécurité et que les cartes Sumeria restent utilisables en magasin ; en fin d'après-midi, elle annonçait les services rétablis, certaines fonctions secondaires restant intermittentes. Elle n'a pas dit si des données avaient été dérobées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:08.866Z",
+  "createdAt": "2026-12-22T09:44:08.866Z",
+  "updatedAt": "2026-12-22T09:44:08.866Z"
+}

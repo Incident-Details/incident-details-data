@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15360",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-willful",
+    "hash": "09223f721e9574937ee8807a020c8dfc3a20e256b58afb82465a9d5179876dd5"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-04",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Willful"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51029",
+      "name": "Willful"
+    }
+  ],
+  "references": [
+    "https://journalarta.com/en/2026/12/17/willful-data-breach-pet-names-executors/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Willful: customer details exposed at an email design vendor",
+      "summary": "Toronto online estate-planning service Willful warned customers on 17 December 2026 that a breach on 4 December at an unnamed third-party email design provider may have exposed their email addresses, birth years, number of children, pet names and the first names of executors and beneficiaries named in their plans. Willful said its core databases, account details and estate documents were not affected, that it cut the provider's access, ended the relationship and found no sign the data had been posted or misused. It has not said how many customers are concerned."
+    },
+    "fr": {
+      "title": "Willful : données de clients exposées chez un prestataire d'e-mails",
+      "summary": "Le service torontois de planification successorale en ligne Willful a averti ses clients le 17 décembre 2026 qu'une intrusion survenue le 4 décembre chez un prestataire non nommé de conception d'e-mails avait pu exposer leurs adresses e-mail, années de naissance, nombre d'enfants, noms d'animaux et prénoms des exécuteurs et bénéficiaires inscrits dans leurs plans. Willful affirme que ses bases principales, les comptes et les documents successoraux ne sont pas touchés, qu'il a coupé l'accès du prestataire, mis fin à la relation et n'a trouvé aucun signe de publication ou d'utilisation des données. Il n'a pas indiqué le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:59.719Z",
+  "createdAt": "2026-12-22T09:43:59.719Z",
+  "updatedAt": "2026-12-22T09:43:59.719Z"
+}

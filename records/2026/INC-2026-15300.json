@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15300",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-for-it",
+    "hash": "78051a9c2eb92ea305c2dbc50ebd0fcb7dc7c73c27a5f039e92218b7413de3c9"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-05",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "For it"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50957",
+      "name": "For it"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/afb",
+      "name": "afb"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/22/57121.html",
+    "https://www.afi-b.com/"
+  ],
+  "texts": {
+    "en": {
+      "title": "For it: afb affiliate network database breached",
+      "summary": "For it, which runs the afb affiliate-marketing service, announced on 10 December 2026 that a third party had exploited a vulnerability in afb to access its database on 5 and 6 December, detected by its monitoring on 7 December, and that it found traces of data being downloaded, according to ScanNetSecurity. Data that may have leaked covers up to about 480,000 partner (affiliate) records with names, addresses, phone numbers, emails, dates of birth, login IDs, hashed passwords, bank account details and payout data, and up to about 10,000 advertiser records with contact and billing data; a follow-up on 17 December said no download was seen for some fields such as dates of birth and passwords. The company closed the vulnerable function and says tracking and reporting were not affected."
+    },
+    "fr": {
+      "title": "For it : la base de données du réseau d'affiliation afb piratée",
+      "summary": "For it, qui exploite le service d'affiliation afb, a annoncé le 10 décembre 2026 qu'un tiers avait exploité une vulnérabilité d'afb pour accéder à sa base de données les 5 et 6 décembre, accès détecté par sa surveillance le 7 décembre, et qu'il avait relevé des traces de téléchargement, selon ScanNetSecurity. Les données susceptibles d'avoir fuité concernent jusqu'à environ 480 000 partenaires (affiliés) avec nom, adresse, téléphone, e-mail, date de naissance, identifiant, mot de passe haché, coordonnées bancaires et données de paiement, et jusqu'à environ 10 000 annonceurs avec coordonnées et facturation ; un suivi du 17 décembre indique qu'aucun téléchargement n'a été constaté pour certains champs comme la date de naissance et le mot de passe. L'entreprise a fermé la fonction vulnérable et affirme que le suivi et la mesure des résultats n'ont pas été touchés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:53.698Z",
+  "createdAt": "2026-12-22T09:43:53.698Z",
+  "updatedAt": "2026-12-22T09:43:53.698Z"
+}

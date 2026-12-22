@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15316",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-15-golfzon-cloud",
+    "hash": "036106dfab0fdd13db6128f6bb1f9b67b1e126d07fa84ffcbd6d460eb47dbc9c"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-12-03",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Golfzon Cloud"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50974",
+      "name": "Golfzon Cloud"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148102",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210350"
+  ],
+  "texts": {
+    "en": {
+      "title": "Golfzon Cloud: golf-course software server breached",
+      "summary": "Golfzon Cloud, a Golfzon group company that supplies booking, round-control and scoring software to more than 200 Korean golf courses, said on 15 December 2026 that an unknown party had reached one of its servers abnormally on 3 December and may have viewed customer data. It noticed the access on 14 December; golfers' names or nicknames, mobile numbers, course, tee times, playing partners and scores may be affected. The company blocked the access route, patched the flaw and reported to the Personal Information Protection Commission and KISA; Golfzon County said its own customers were among those affected."
+    },
+    "fr": {
+      "title": "Golfzon Cloud : serveur du logiciel pour golfs piraté",
+      "summary": "Golfzon Cloud, société du groupe Golfzon qui fournit à plus de 200 golfs coréens des logiciels de réservation, de gestion des parties et de scores, a annoncé le 15 décembre 2026 qu’un tiers inconnu avait accédé anormalement à l’un de ses serveurs le 3 décembre et pu consulter des données de clients. L’accès a été repéré le 14 décembre ; noms ou pseudos, numéros de mobile, parcours, horaires, partenaires de jeu et scores des golfeurs peuvent être concernés. L’entreprise a bloqué la voie d’accès, corrigé la faille et alerté la Commission de protection des informations personnelles et la KISA ; Golfzon County a indiqué que ses propres clients figuraient parmi les personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:55.260Z",
+  "createdAt": "2026-12-22T09:43:55.261Z",
+  "updatedAt": "2026-12-22T09:46:04.207Z"
+}

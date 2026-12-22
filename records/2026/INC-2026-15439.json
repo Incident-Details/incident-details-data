@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15439",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-libyan-telecom-and-technology",
+    "hash": "28cb6f6fe161a1b449499bd2741ea56c7c5953d82495c54c57e9589e5f12f345"
+  },
+  "disclosedOn": "2026-12-20",
+  "occurredOn": "2026-12-19",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "LY"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Libyan Telecom and Technology"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51109",
+      "name": "Libyan Telecom and Technology"
+    }
+  ],
+  "references": [
+    "https://fr.apanews.net/security/libye-une-cyberattaque-perturbe-les-sites-gouvernementaux/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Libyan Telecom and Technology: hosting servers attacked, state sites disrupted",
+      "summary": "A cyberattack on 19 December 2026 hit the hosting servers of state-owned Libyan Telecom and Technology (LTT) and partly disrupted access to several government websites, according to a joint statement by the national information security authority NISSA, LY-CERT and LTT reported by APA News on 20 December. The incident response plan was triggered and the teams worked to contain the attack, analyse its source and restore full service. The number of sites affected and the attackers are not known."
+    },
+    "fr": {
+      "title": "Libyan Telecom and Technology : ses serveurs d'hébergement attaqués, des sites publics perturbés",
+      "summary": "Une cyberattaque a visé le 19 décembre 2026 les serveurs d'hébergement de l'opérateur public Libyan Telecom and Technology (LTT) et perturbé partiellement l'accès à plusieurs sites gouvernementaux, selon un communiqué conjoint de l'autorité nationale de sécurité de l'information NISSA, du LY-CERT et de LTT rapporté par APA News le 20 décembre. Le plan de réponse aux incidents a été déclenché et les équipes ont travaillé à contenir l'attaque, en analyser l'origine et rétablir le service. Le nombre de sites touchés et les auteurs ne sont pas connus."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:06.743Z",
+  "createdAt": "2026-12-22T09:44:06.744Z",
+  "updatedAt": "2026-12-22T09:44:06.744Z"
+}

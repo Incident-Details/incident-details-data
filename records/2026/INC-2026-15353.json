@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15353",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-natural-cycles",
+    "hash": "28ba54c7db2c63e28de8311a610659e0431e161dd2842e070db068c07ce5d918"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-11-26",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "SE"
+  ],
+  "figures": {
+    "peopleAffected": 553
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Natural Cycles"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51024",
+      "name": "Natural Cycles"
+    }
+  ],
+  "references": [
+    "https://www.svt.se/nyheter/inrikes/uppgifter-om-gravida-lackta-drabbade-informeras-inte"
+  ],
+  "texts": {
+    "en": {
+      "title": "Natural Cycles: pregnancy data of 553 users taken at a supplier",
+      "summary": "Swedish fertility app maker Natural Cycles said an unauthorised party obtained, between 26 November and 1 December 2026, pseudonymised data on 553 EU and EEA users through an external supplier, including pregnancy status, hormonal contraception use and whether they wanted to avoid or achieve pregnancy, in some cases linked to location and older IP addresses, SVT reported on 17 December. The company reported the incident to IMY but judged the risk low and will not inform the users. It said its own systems were not breached; in a separate supplier incident in September names, addresses and order details of just over 10,000 people were taken."
+    },
+    "fr": {
+      "title": "Natural Cycles : données de grossesse de 553 utilisatrices prises chez un prestataire",
+      "summary": "Le fabricant suédois de l'application de fertilité Natural Cycles a indiqué qu'un tiers non autorisé avait obtenu, entre le 26 novembre et le 1er décembre 2026, via un prestataire externe, des données pseudonymisées de 553 utilisatrices de l'UE et de l'EEE, dont l'état de grossesse, l'usage d'une contraception hormonale et le souhait d'éviter ou d'obtenir une grossesse, liées dans certains cas à une localisation et à d'anciennes adresses IP, selon SVT le 17 décembre. L'entreprise a notifié l'IMY mais, jugeant le risque faible, n'informera pas les personnes. Elle affirme que ses propres systèmes n'ont pas été piratés ; lors d'un autre incident chez un prestataire en septembre, noms, adresses et commandes d'un peu plus de 10 000 personnes avaient été pris."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:59.089Z",
+  "createdAt": "2026-12-22T09:43:59.089Z",
+  "updatedAt": "2026-12-22T09:43:59.089Z"
+}

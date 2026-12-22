@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15418",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-e-leclerc",
+    "hash": "1a7ec190421b77a788c8eaf8eca1b2369c69cc1d624480be8559c551c631f068"
+  },
+  "disclosedOn": "2026-12-19",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "E.Leclerc"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-01374",
+      "name": "E.Leclerc"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/e-leclerc-les-cartes-de-fidelite-au-coeur-dune-nouvelle-fuite-de-donnees/",
+    "https://bonjourlafuite.eu.org/#leclerc-2026-12-19",
+    "https://bonjourlafuite.eu.org/img/leclerc.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "E.Leclerc: loyalty-card holders' data accessed in a database breach",
+      "summary": "French retailer E.Leclerc emailed customers, as Cyberattaque.org reported on 19 December 2026, that it identified on 18 December unauthorised access to a database holding personal data linked to its loyalty card. Names, dates of birth, postal addresses, phone numbers, email addresses and loyalty-card numbers are concerned; card PIN codes, bank data and account passwords are not. Access was blocked immediately, the incident is described as under control and CNIL formalities are under way; no number of people affected has been given."
+    },
+    "fr": {
+      "title": "E.Leclerc : les données des titulaires de la carte de fidélité consultées",
+      "summary": "L'enseigne E.Leclerc a informé ses clients par e-mail, comme l'a rapporté Cyberattaque.org le 19 décembre 2026, avoir identifié le 18 décembre un accès non autorisé à une base de données contenant des données personnelles liées à sa carte de fidélité. Sont concernés les noms, dates de naissance, adresses postales, téléphones, e-mails et numéros de carte de fidélité ; ni le code secret, ni les données bancaires, ni les mots de passe ne le sont. Les accès ont été bloqués immédiatement, l'incident est dit maîtrisé et les formalités auprès de la CNIL sont en cours ; aucun nombre de personnes concernées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:04.865Z",
+  "createdAt": "2026-12-22T09:44:04.865Z",
+  "updatedAt": "2026-12-22T09:44:04.865Z"
+}

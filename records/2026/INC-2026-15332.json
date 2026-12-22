@@ -1,0 +1,77 @@
+{
+  "id": "INC-2026-15332",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-16-sportlink",
+    "hash": "0f5c4ee29a3aa5b4400e0513a4d538bbd35a11bc5d88511d0ddf051ae76e15a8"
+  },
+  "disclosedOn": "2026-12-16",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "NL",
+    "BE"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Sportlink"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50991",
+      "name": "Sportlink"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50992",
+      "name": "KNVB"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50993",
+      "name": "KNKV"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50994",
+      "name": "Nederlands Handbal Verbond"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50995",
+      "name": "KNZB"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50996",
+      "name": "Koninklijke Belgische Hockey Bond"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/966830/Kamervragen+over+cyberincident+bij+platform+voor+sportverenigingen?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sportlink: attack on sports-club platform takes its applications offline",
+      "summary": "Sportlink, which provides club and federation software to Dutch and Belgian sport, said attackers tried to access personal data of a small number of clubs and took its applications offline as a precaution, affecting tools used by the KNVB, the Dutch korfball, handball and water polo federations and the Belgian hockey federation, Security.NL reported on 21 December 2026; the KNKV said the incident had been reported since 16 December. Most applications are back and two-factor authentication is now mandatory for Sportlink Club. No data loss has been confirmed; members of parliament have asked whether data of hundreds of thousands of amateur athletes was taken."
+    },
+    "fr": {
+      "title": "Sportlink : une attaque contre la plateforme des clubs sportifs coupe ses applications",
+      "summary": "Sportlink, éditeur de logiciels pour les clubs et fédérations sportives néerlandais et belges, a indiqué que des attaquants avaient tenté d'accéder aux données personnelles d'un petit nombre de clubs et a coupé ses applications par précaution, touchant les outils de la KNVB, des fédérations néerlandaises de korfball, de handball et de water-polo et de la fédération belge de hockey, selon Security.NL le 21 décembre 2026 ; la KNKV indique que l'incident est signalé depuis le 16 décembre. La plupart des applications sont revenues et l'authentification à deux facteurs est désormais obligatoire pour Sportlink Club. Aucune perte de données n'est confirmée ; des députés demandent si des données de centaines de milliers de sportifs amateurs ont été prises."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:56.777Z",
+  "createdAt": "2026-12-22T09:43:56.777Z",
+  "updatedAt": "2026-12-22T09:43:56.777Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15407",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-webzen",
+    "hash": "231b048478048461e5d880706fdf07b99cd705aa3b676273bf72b5ac8358e450"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "victim": {
+    "name": "Webzen"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51077",
+      "name": "Webzen"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/mu-monarch",
+      "name": "MU Monarch"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210367",
+    "https://www.webzen.co.kr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Webzen: MU Monarch operations server possibly breached",
+      "summary": "Game publisher Webzen said on the MU Monarch website on the evening of 18 December 2026 that it had found signs of unauthorised outside access on 17 December to an operations server for the mobile game, run by an outside contractor it did not name, and that player data might have been exposed, DailySecu reported. Data that may be involved includes internal account numbers, server, character names and levels, combat power, connection logs, point changes and purchase history; Webzen said payment methods, phone numbers and emails were not involved. It reported to KISA, cut outside access and stopped the server, and says whether data actually left and how many players are concerned are still under investigation."
+    },
+    "fr": {
+      "title": "Webzen : possible intrusion sur un serveur d'exploitation de MU Monarch",
+      "summary": "L'éditeur de jeux Webzen a indiqué le 18 décembre 2026 au soir, sur le site de MU Monarch, avoir relevé le 17 décembre des signes d'accès extérieur non autorisé à un serveur d'exploitation de ce jeu mobile, géré par un sous-traitant qu'il ne nomme pas, et que des données de joueurs avaient pu être exposées, selon DailySecu. Pourraient être concernés les numéros de compte internes, serveurs, noms et niveaux de personnages, puissance de combat, journaux de connexion, mouvements de points et historique d'achats ; Webzen précise que ni moyens de paiement, ni téléphones, ni e-mails ne sont en cause. L'entreprise a prévenu la KISA, coupé l'accès extérieur et arrêté le serveur ; elle dit enquêter encore pour savoir si des données sont réellement sorties et combien de joueurs sont touchés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:04.045Z",
+  "createdAt": "2026-12-22T09:44:04.045Z",
+  "updatedAt": "2026-12-22T09:44:04.045Z"
+}

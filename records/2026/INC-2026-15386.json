@@ -1,0 +1,46 @@
+{
+  "id": "INC-2026-15386",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-moneymax",
+    "hash": "03744822397765fd50a8d53524dcc879ddb6a247eab6f7750cb40585774496ac"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "victim": {
+    "name": "MoneyMax"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51054",
+      "name": "MoneyMax"
+    }
+  ],
+  "references": [
+    "https://www.straitstimes.com/singapore/moneymax-hit-by-cybersecurity-breach-containment-measures-activated",
+    "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696"
+  ],
+  "texts": {
+    "en": {
+      "title": "MoneyMax: intruder reaches some of the pawnbroker's servers",
+      "summary": "Singapore-listed pawnbroking and luxury-goods group MoneyMax told the Singapore Exchange on 18 December 2026 that it had become aware on 16 December of unauthorised access to some of its servers. It said it isolated the servers, tightened access controls, changed access codes and brought in an incident response consultant and digital forensic specialists, and that it was still working out whether any personal data stored on them had been accessed. Based on its preliminary assessment, the group said the incident had not had a material impact on its business and operations."
+    },
+    "fr": {
+      "title": "MoneyMax : un intrus accède à des serveurs du prêteur sur gages",
+      "summary": "Le groupe singapourien coté MoneyMax, spécialiste du prêt sur gages et de la revente d’articles de luxe, a indiqué à la Bourse de Singapour le 18 décembre 2026 avoir eu connaissance le 16 décembre d’un accès non autorisé à certains de ses serveurs. Il dit avoir isolé ces serveurs, renforcé les contrôles d’accès, changé les codes d’accès et fait appel à un consultant en réponse à incident et à des spécialistes de l’investigation numérique, et cherche encore à établir si des données personnelles stockées sur ces serveurs ont été consultées. Selon son évaluation préliminaire, l’incident n’a pas eu d’effet significatif sur ses activités."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:02.011Z",
+  "createdAt": "2026-12-22T09:44:02.011Z",
+  "updatedAt": "2026-12-22T09:44:02.011Z"
+}

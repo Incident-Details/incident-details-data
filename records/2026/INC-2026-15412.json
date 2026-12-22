@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15412",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-bank-of-maharashtra",
+    "hash": "5e919f9a24513c1a3e73ffc3bc23f15da00212c4a7b19753bc18463970c708bc"
+  },
+  "disclosedOn": "2026-12-19",
+  "occurredOn": "2026-12-14",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "victim": {
+    "name": "Bank of Maharashtra"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51082",
+      "name": "Bank of Maharashtra"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/mahapay",
+      "name": "MahaPay"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51083",
+      "name": "Board of Control for Cricket in India"
+    }
+  ],
+  "references": [
+    "https://www.medianama.com/2026/12/223-bank-of-maharashtra-cyberattack/",
+    "https://www.ithome.com.tw/news/181543"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bank of Maharashtra: Rs 92.5 crore moved out through corporate payments",
+      "summary": "State-owned Bank of Maharashtra disclosed a cyber security incident to the National Stock Exchange on 19 December 2026, saying it expected no material impact on its operations, without giving the amount or method. Pune police, as reported by the Indian Express and others, said attackers defeated the OTP checks of MahaPay, the bank's corporate payment platform, and tampered with maker-checker roles to push about Rs 92.5 crore out in 1,113 transactions to accounts at 57 banks between 14 and 17 December. The Board of Control for Cricket in India said Rs 3.92 crore had been taken from its account and fully reversed by the bank; according to the Financial Express, the bank said the whole sum had been returned to the affected accounts, and the Reserve Bank of India asked it for details."
+    },
+    "fr": {
+      "title": "Bank of Maharashtra : 92,5 crores de roupies détournées via les paiements entreprises",
+      "summary": "La banque publique indienne Bank of Maharashtra a déclaré un incident de cybersécurité à la Bourse nationale (NSE) le 19 décembre 2026, en estimant qu’il n’aurait pas d’effet significatif sur ses activités, sans préciser ni montant ni méthode. Selon la police de Pune, citée notamment par l’Indian Express, les attaquants ont contourné les contrôles par OTP de MahaPay, la plateforme de paiement pour entreprises de la banque, et modifié les rôles de saisie et de validation pour faire sortir environ 92,5 crores de roupies en 1 113 opérations vers des comptes dans 57 banques entre le 14 et le 17 décembre. Le Board of Control for Cricket in India indique que 3,92 crores de roupies ont été prélevées sur son compte puis intégralement restituées par la banque ; selon le Financial Express, la banque affirme que la totalité des sommes a été reversée aux comptes concernés, et la Banque centrale indienne lui a demandé des explications."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:04.425Z",
+  "createdAt": "2026-12-22T09:44:04.425Z",
+  "updatedAt": "2026-12-22T09:44:04.425Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15425",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-les-jours",
+    "hash": "303972fef1c348af9be0afdd5005e94b81b019938c99729712254edc43700ff2"
+  },
+  "disclosedOn": "2026-12-19",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Les Jours"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51094",
+      "name": "Les Jours"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#les-jours-2026-12-19",
+    "https://bonjourlafuite.eu.org/img/les-jours.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Les Jours: readers' data and encrypted passwords possibly copied",
+      "summary": "French online news outlet Les Jours told readers, in a notice listed by Bonjour la fuite on 19 December 2026, that its site was hit by a cyberattack on 18 December. Names, email addresses, postal addresses where given, reading-progress data and passwords in encrypted form may have been viewed or copied; bank details were not compromised. The investigation is continuing."
+    },
+    "fr": {
+      "title": "Les Jours : données de lecteurs et mots de passe chiffrés possiblement copiés",
+      "summary": "Le média en ligne Les Jours a informé ses lecteurs, dans un message recensé par Bonjour la fuite le 19 décembre 2026, que son site avait subi une cyberattaque le 18 décembre. Noms, adresses e-mail, adresses postales si elles avaient été fournies, données de reprise de lecture et mots de passe sous forme chiffrée ont pu être consultés ou copiés ; les coordonnées bancaires n'ont pas été compromises. L'enquête se poursuit."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:05.599Z",
+  "createdAt": "2026-12-22T09:44:05.600Z",
+  "updatedAt": "2026-12-22T09:44:05.600Z"
+}

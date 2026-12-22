@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15347",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-hung-sing-securities",
+    "hash": "82e74e225678b3884fb224187a340b2a4cf691b8ab6853490c0a566c257d969f"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "HK"
+  ],
+  "harm": {
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Hung Sing Securities"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51018",
+      "name": "Hung Sing Securities"
+    }
+  ],
+  "references": [
+    "https://unwire.hk/2026/12/18/first-shanghai-hong-shing-securities-cyber-incidents/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=first-shanghai-hong-shing-securities-cyber-incidents",
+    "https://www.dimsumdaily.hk/hong-kong-brokerages-hit-by-coordinated-cyberattacks-hung-sing-urges-account-freezes-before-monday/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hung Sing Securities: trading system breached, unauthorised trades placed",
+      "summary": "Hong Kong broker Hung Sing Securities disclosed on 17 December 2026 that an unauthorised third party had broken into its trading system; it suspended its online platform and app, left clients able to trade only by phone, and HKEX confirmed the firm's voluntary suspension of exchange trading from 18 December. A spokesperson told Sing Tao, as reported by Dimsum Daily, that the intruder bypassed authorisation codes to place illicit trades in a short window, which it described as a premeditated operation and possible market manipulation, and that over half of Hong Kong brokerages use the same third-party trading-system provider. The firm notified the Securities and Futures Commission, HKEX and the police; market sources linked the incident to abnormal trading in one GEM-listed stock, which the firm declined to discuss."
+    },
+    "fr": {
+      "title": "Hung Sing Securities : système de négociation piraté, ordres frauduleux",
+      "summary": "Le courtier hongkongais Hung Sing Securities a annoncé le 17 décembre 2026 qu'un tiers non autorisé s'était introduit dans son système de négociation ; il a suspendu sa plateforme en ligne et son application, ne laissant à ses clients que les ordres par téléphone, et HKEX a confirmé la suspension volontaire de ses opérations en bourse à partir du 18 décembre. Un porte-parole a déclaré à Sing Tao, selon Dimsum Daily, que l'intrus avait contourné les codes d'autorisation pour passer des ordres illicites en peu de temps, ce qu'il qualifie d'opération préméditée et de possible manipulation de marché, et que plus de la moitié des courtiers de Hong Kong utilisent le même fournisseur de système de négociation. La société a prévenu la Securities and Futures Commission, HKEX et la police ; des sources de marché relient l'incident à des échanges anormaux sur un titre du GEM, que la société n'a pas voulu commenter."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:58.695Z",
+  "createdAt": "2026-12-22T09:43:58.695Z",
+  "updatedAt": "2026-12-22T09:43:58.695Z"
+}

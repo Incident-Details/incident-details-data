@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15358",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-sc-first-bank",
+    "hash": "262e219ebbbdaff582a585588f080456dff5802fbdb541d99cdc1d2532ab7ef1"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-13",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 236
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "SC First Bank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51027",
+      "name": "SC First Bank"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148068"
+  ],
+  "texts": {
+    "en": {
+      "title": "SC First Bank: 236 customers' account numbers leaked",
+      "summary": "SC First Bank, Standard Chartered's Korean bank, said in a notice on 17 December 2026 that abnormal lookups had hit an add-on service of its internet banking on the evening of 13 December. It learned of it on 14 December and confirmed that internet banking user numbers and deposit account numbers of 236 customers had leaked. The bank notified those customers, suspended the service, blocked suspect IP addresses and reviewed its other systems."
+    },
+    "fr": {
+      "title": "SC First Bank : numéros de compte de 236 clients divulgués",
+      "summary": "SC First Bank, la banque coréenne de Standard Chartered, a indiqué dans un avis du 17 décembre 2026 que des requêtes anormales avaient visé un service annexe de sa banque en ligne le soir du 13 décembre. Elle l’a appris le 14 décembre et a confirmé la fuite des numéros d’utilisateur et des numéros de compte courant de 236 clients. La banque a prévenu ces clients, suspendu le service, bloqué les adresses IP suspectes et vérifié ses autres systèmes."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:59.539Z",
+  "createdAt": "2026-12-22T09:43:59.540Z",
+  "updatedAt": "2026-12-22T09:43:59.540Z"
+}

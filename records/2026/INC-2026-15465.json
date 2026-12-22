@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15465",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-mobilis",
+    "hash": "b2df81bd6e5b6d88ba635adf83e218d649f73cdf1193452b44bfc50345ec98b0"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Mobilis"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51130",
+      "name": "Mobilis"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#fulli-2026-12-21",
+    "https://bonjourlafuite.eu.org/img/fulli.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mobilis: attack on Fulli toll-tag customer database",
+      "summary": "Fulli told its electronic-toll customers, in a notice listed by Bonjour la fuite on 21 December 2026, that it detected an attack on a database of their personal data held by Mobilis, which manages Fulli's services. According to the notice the attacker was stopped before exploiting names, email and postal addresses and bank details (IBAN/RIB), but customers are informed as a precaution; passwords are not involved. The company is working with its payment provider Slimpay to limit the consequences; no number of customers has been given."
+    },
+    "fr": {
+      "title": "Mobilis : attaque contre la base clients du badge de télépéage Fulli",
+      "summary": "Fulli a informé ses clients de télépéage, dans un message recensé par Bonjour la fuite le 21 décembre 2026, avoir détecté une attaque contre une base de données personnelles détenue par Mobilis, gestionnaire de ses services. Selon la notification, l'attaquant a été stoppé avant l'exploitation des noms, adresses e-mail et postales et coordonnées bancaires (IBAN/RIB), mais les clients sont prévenus par précaution ; les mots de passe ne sont pas concernés. L'entreprise travaille avec son prestataire de paiement Slimpay pour limiter les conséquences ; aucun nombre de clients n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:09.057Z",
+  "createdAt": "2026-12-22T09:44:09.057Z",
+  "updatedAt": "2026-12-22T09:44:09.057Z"
+}

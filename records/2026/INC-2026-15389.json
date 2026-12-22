@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15389",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-nojima",
+    "hash": "4c6c93a567788c1a12167161248122cb7aebe9041f1dc471d82a1306d3431843"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-16",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 18480000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Nojima"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51057",
+      "name": "Nojima"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210380",
+    "https://www.nojima.co.jp/wp-content/uploads/2026/12/f18edc97d7e138b81e170d5d83077e63.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nojima: data-analysis system breached, up to 18.48M customer records",
+      "summary": "Electronics retailer Nojima said on 18 December 2026 that a third party had accessed part of an internal data-analysis system on 16 December, when it detected and cut the access, and that it confirmed on 17 December the leak of up to about 18.48 million Nojima Mobile member records and data on 398 employees. Customer records hold email addresses, dates of birth, gender, postcodes with town-level addresses and point-card numbers, but no names, phone numbers, full addresses, card data or passwords; staff records hold names, sales codes, stores, work emails and encrypted passwords. The company said member services and the app were not affected and that it is reporting to the police and the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "Nojima : système d'analyse piraté, jusqu'à 18,48 M de fiches clients",
+      "summary": "Le distributeur d'électronique Nojima a annoncé le 18 décembre 2026 qu'un tiers avait accédé le 16 décembre à une partie d'un système interne d'analyse de données, accès qu'il a détecté et coupé, et qu'il avait confirmé le 17 décembre la fuite de jusqu'à environ 18,48 millions de fiches de membres Nojima Mobile et de données de 398 salariés. Les fiches clients contiennent e-mail, date de naissance, sexe, code postal et adresse au niveau du quartier, numéro de carte de fidélité, mais ni nom, ni téléphone, ni adresse complète, ni carte bancaire, ni mot de passe ; celles des salariés comprennent nom, code vendeur, magasin, e-mail professionnel et mot de passe chiffré. L'entreprise précise que les services et l'application des membres ne sont pas touchés et qu'elle fait les signalements à la police et à la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:02.205Z",
+  "createdAt": "2026-12-22T09:44:02.205Z",
+  "updatedAt": "2026-12-22T09:44:02.205Z"
+}

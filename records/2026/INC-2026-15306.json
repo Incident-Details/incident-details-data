@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-15306",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-taling",
+    "hash": "05cfd4bf75493c9bf6ca3fd0fa3c4e01b3414718287a41f6f2477204bca17fd5"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-11-27",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 101
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Taling"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50965",
+      "name": "Taling"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03665",
+      "name": "Mixpanel"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13616",
+      "source": "https://www.dailysecu.com/news/articleView.html?idxno=210375",
+      "createdAt": "2026-12-22T09:43:54.353Z"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210375"
+  ],
+  "texts": {
+    "en": {
+      "title": "Taling: 101 members' data taken in the Mixpanel breach",
+      "summary": "Korean online class platform Taling said on 10 December 2026 that personal data of its members had been taken through the breach at its analytics provider Mixpanel, and on the 11th raised the count from 85 to 101 people, DailySecu reported. The unauthorised access ran from 27 to 30 November and covered names, emails, phone numbers, dates of birth, gender, employer, member numbers, location, operating system and last login. Taling reported to the Personal Information Protection Commission and informed the members concerned."
+    },
+    "fr": {
+      "title": "Taling : données de 101 membres dérobées lors de la brèche Mixpanel",
+      "summary": "La plateforme coréenne de cours en ligne Taling a annoncé le 10 décembre 2026 que des données de ses membres avaient été dérobées lors de l'intrusion chez son prestataire d'analyse Mixpanel, puis a porté le 11 le nombre de personnes concernées de 85 à 101, selon DailySecu. L'accès non autorisé a eu lieu du 27 au 30 novembre et porte sur les noms, e-mails, téléphones, dates de naissance, sexe, employeur, numéros de membre, région de connexion, système d'exploitation et dernière connexion. Taling a prévenu la Commission de protection des informations personnelles et informé les membres concernés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:54.349Z",
+  "createdAt": "2026-12-22T09:43:54.349Z",
+  "updatedAt": "2026-12-22T09:43:54.349Z"
+}

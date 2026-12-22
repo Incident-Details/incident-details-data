@@ -1,0 +1,72 @@
+{
+  "id": "INC-2026-15365",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-charlie-hebdo",
+    "hash": "e1f0e26deb2593a163efdabbda112c68ab5031252a6e18d4e2b65177336fc692"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Charlie Hebdo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-33648",
+      "name": "Charlie Hebdo"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51035",
+      "name": "Opper",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15390",
+      "createdAt": "2026-12-22T09:46:02.982Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#charlie-hebdo-2026-12-18",
+    "https://bonjourlafuite.eu.org/img/charlie-hebdo.png",
+    "https://www.cyberattaque.org/charlie-hebdo-confirme-une-fuite-de-donnees/",
+    "https://www.watson.ch/digital/international/903581328-hacker-stehlen-abodaten-von-charlie-hebdo",
+    "https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Charlie Hebdo: subscriber data hit in the Opper attack",
+      "summary": "Charlie Hebdo told subscribers that the provider of its subscription software informed it on the evening of 18 December 2026 of a cyberattack, and that unauthorised people were able to access and steal names, email and postal addresses, phone numbers, passwords and, only where a SEPA direct debit had been rejected, BIC/IBAN details. Account access was reset and subscribers must create new passwords. The newspaper's subscription software is supplied by Opper, whose platform was attacked on 18 and 19 December 2026 in an incident touching more than a hundred titles; no number of affected readers has been given."
+    },
+    "fr": {
+      "title": "Charlie Hebdo : des données d'abonnés touchées par l'attaque contre Opper",
+      "summary": "Charlie Hebdo a informé ses abonnés que le prestataire de son logiciel d'abonnements l'avait prévenu le 18 décembre 2026 au soir d'une cyberattaque et que des personnes non autorisées avaient pu accéder à des noms, adresses e-mail et postales, numéros de téléphone, mots de passe et, uniquement en cas de rejet de prélèvement SEPA, aux BIC/IBAN, et les dérober. Les accès aux comptes ont été réinitialisés et les abonnés doivent recréer un mot de passe. Le logiciel d'abonnement du titre est fourni par Opper, dont la plateforme a été attaquée les 18 et 19 décembre 2026 dans un incident touchant plus d'une centaine de titres ; aucun nombre de lecteurs concernés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:00.241Z",
+  "createdAt": "2026-12-22T09:44:00.242Z",
+  "updatedAt": "2026-12-22T09:44:00.242Z"
+}

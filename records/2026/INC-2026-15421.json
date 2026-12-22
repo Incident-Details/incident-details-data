@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15421",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-kmart-australia",
+    "hash": "d9f5124dda8ce2110edd94137e1b21d4f2c9b46b1cff6ee3e5311a8f30f4b397"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Kmart Australia"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51089",
+      "name": "Kmart Australia"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+      "createdAt": "2026-12-22T09:44:05.173Z"
+    }
+  ],
+  "references": [
+    "https://www.itnews.com.au/news/kmart-and-aldi-australia-disclose-cyberattacks-631219?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+",
+    "https://www.insider.gr/epiheiriseis/437507/kybernoepitheseis-stis-alysides-kmart-kai-aldi-stin-aystralia",
+    "https://www.cnbcindonesia.com/tech/20261221120848-37-795951/petaka-sudah-sampai-di-dekat-ri-makin-banyak-korban-tumbang"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kmart Australia: customer order data taken in the Yotpo breach",
+      "summary": "Kmart Australia, owned by Wesfarmers, apologised to customers after an unauthorised third party accessed customer information held on the website of e-commerce marketing platform Yotpo, Reuters reported on 19 December 2026. A Kmart spokesperson said names, email addresses, order numbers and products ordered were affected, and that Yotpo had confirmed that no phone numbers, addresses, passwords, payment details or Kmart account information were accessed and that the incident was contained. Yotpo said it learned of third-party claims of access to its data on 10 December and that the access was contained as of 14 December."
+    },
+    "fr": {
+      "title": "Kmart Australia : données de commandes dérobées lors de l’intrusion chez Yotpo",
+      "summary": "Kmart Australia, filiale de Wesfarmers, a présenté ses excuses à ses clients après qu’un tiers non autorisé a accédé à des informations clients hébergées par la plateforme de marketing e-commerce Yotpo, a rapporté Reuters le 19 décembre 2026. Un porte-parole de Kmart a indiqué que les noms, adresses e-mail, numéros de commande et produits commandés étaient concernés, et que Yotpo avait confirmé qu’aucun numéro de téléphone, adresse, mot de passe, donnée de paiement ni information de compte Kmart n’avait été consulté et que l’incident était circonscrit. Yotpo dit avoir appris le 10 décembre que des tiers affirmaient avoir eu accès à ses données, et que l’accès était circonscrit depuis le 14 décembre."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:05.170Z",
+  "createdAt": "2026-12-22T09:44:05.170Z",
+  "updatedAt": "2026-12-22T09:44:05.170Z"
+}

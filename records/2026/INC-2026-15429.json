@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-15429",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-activetrail",
+    "hash": "1dc3dade5bbce53316e0ddfb8f6dec5515e01107d26dfc5dda8607d32e1723e0"
+  },
+  "disclosedOn": "2026-12-20",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "IL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "ActiveTrail"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51098",
+      "name": "ActiveTrail"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51099",
+      "name": "National Library of Israel"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51100",
+      "name": "ALUT"
+    }
+  ],
+  "references": [
+    "https://www.ynet.co.il/digital/article/bkd4p9szqe"
+  ],
+  "texts": {
+    "en": {
+      "title": "ActiveTrail: email marketing provider leaks client mailing lists",
+      "summary": "Israeli email marketing provider ActiveTrail told the National Library of Israel on 17 December 2026 that data had leaked from its systems, and on 20 December that the library's subscribers were apparently among those exposed, Ynet reported; the autism non-profit ALUT also attributed a leak of names, phone numbers and emails to the ActiveTrail breach. The extent of the leak and the number of client organisations and people affected are not yet known."
+    },
+    "fr": {
+      "title": "ActiveTrail : le prestataire d'e-mailing laisse fuiter des listes de clients",
+      "summary": "Le prestataire israélien d'e-mailing ActiveTrail a informé la Bibliothèque nationale d'Israël le 17 décembre 2026 d'une fuite de données de ses systèmes, puis le 20 décembre que les abonnés de la bibliothèque en faisaient apparemment partie, selon Ynet ; l'association ALUT, consacrée à l'autisme, attribue elle aussi à la fuite d'ActiveTrail l'exposition de noms, téléphones et e-mails. L'ampleur de la fuite et le nombre d'organisations clientes et de personnes concernées ne sont pas encore connus."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:05.982Z",
+  "createdAt": "2026-12-22T09:44:05.982Z",
+  "updatedAt": "2026-12-22T09:44:05.982Z"
+}

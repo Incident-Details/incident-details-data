@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15298",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-09-hokuriku-electric-power-transmission-distribution",
+    "hash": "c9739b4e146ab63c1073c6a0cfff2dcc8c281216102f98352152dc78926580b2"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-12-03",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 339
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Hokuriku Electric Power Transmission & Distribution"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50953",
+      "name": "Hokuriku Electric Power Transmission & Distribution"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194020",
+    "https://www.rikuden.co.jp/nw/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hokuriku Electric Power T&D: ID document copies taken from sign-up system",
+      "summary": "Hokuriku Electric Power Transmission & Distribution, the grid subsidiary of Hokuriku Electric Power, announced on 9 December 2026 that the system customers use to apply for its electricity-meter data service had been accessed without authorisation. After a fraudulent application on 3 December it stopped the system on 4 December, and log analysis showed on 8 December that personal data had been taken. According to Security NEXT, the copies of driving licences or My Number cards of 339 customers who applied since 1 July 2025 leaked; the company is still investigating the scope."
+    },
+    "fr": {
+      "title": "Hokuriku Electric Power T&D : copies de pièces d'identité dérobées",
+      "summary": "Hokuriku Electric Power Transmission & Distribution, filiale réseau de Hokuriku Electric Power, a annoncé le 9 décembre 2026 un accès non autorisé au système de souscription de son service de données des compteurs électriques. Après une demande frauduleuse le 3 décembre, elle a arrêté le système le 4 décembre, et l'analyse des journaux a montré le 8 décembre que des données personnelles avaient été dérobées. Selon Security NEXT, les copies de permis de conduire ou de cartes My Number de 339 clients inscrits depuis le 1er juillet 2025 ont fuité ; l'entreprise poursuit l'évaluation de l'étendue de l'incident."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:53.445Z",
+  "createdAt": "2026-12-22T09:43:53.445Z",
+  "updatedAt": "2026-12-22T09:43:53.445Z"
+}

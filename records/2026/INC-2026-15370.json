@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-15370",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-fod-financien",
+    "hash": "1348f2adc5dd34ba4a5c8750f0e15827d1c0f9a5d77ff26990390ec93d2cdab4"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "FPS Finance"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50159",
+      "name": "FPS Finance"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/966817/Criminelen+stelen+bij+Belgische+belastingdienst+gegevens+600_000+mensen?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Belgian finance ministry: data of about 600,000 people stolen",
+      "summary": "Criminals stole personal data from FOD Financiën, Belgium's federal finance and tax administration, in a cyberattack whose details have not been given, Security.NL reported on 21 December 2026, citing VRT NWS reporting from 18 December that put the number of people concerned at about 600,000. For most files the attackers obtained the name and postal code linked to a national register number or name they already had; for a smaller number of files from before mid-2020, an address and bank account number were also taken. The administration said the data alone cannot unlock bank or itsme accounts or be used to misuse an ID card, warned of targeted phishing and said it will inform everyone affected."
+    },
+    "fr": {
+      "title": "SPF Finances belge : les données d'environ 600 000 personnes volées",
+      "summary": "Des criminels ont volé des données personnelles au SPF Finances (FOD Financiën), l'administration fédérale belge des finances et des impôts, lors d'une cyberattaque dont les détails n'ont pas été donnés, selon Security.NL le 21 décembre 2026, citant VRT NWS qui évoquait le 18 décembre environ 600 000 personnes concernées. Pour la plupart des dossiers, les attaquants ont obtenu le nom et le code postal associés à un numéro de registre national ou à un nom qu'ils détenaient déjà ; pour un plus petit nombre de dossiers antérieurs à mi-2020, une adresse et un numéro de compte bancaire ont aussi été pris. L'administration affirme que ces données ne suffisent pas à accéder à un compte bancaire ou itsme ni à usurper une carte d'identité, met en garde contre l'hameçonnage ciblé et informera chaque personne concernée."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:00.615Z",
+  "createdAt": "2026-12-22T09:44:00.615Z",
+  "updatedAt": "2026-12-22T09:44:00.615Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15322",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-15-swatch-group-us",
+    "hash": "9a85bde70cc72eaf88f14fd7c48302f00158932773e44b588bc0b68cd60c7eea"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-11-27",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Swatch Group US"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50980",
+      "name": "Swatch Group US"
+    }
+  ],
+  "references": [
+    "https://www.ithome.com.tw/news/181469",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210330"
+  ],
+  "texts": {
+    "en": {
+      "title": "Omega's US online store: flaw exploited, 2017-2021 buyers' data taken",
+      "summary": "The US arm of the Swatch Group, Omega's parent, told customers in a notice dated 14 December 2026 and filed with the California Attorney General on 15 December that an attacker had exploited a flaw in the module linking the Omega online store to its payment provider between 27 and 29 November 2026. The attacker reached the names, email addresses, phone numbers and purchase amounts of customers who ordered online between 2017 and 2021; card data, bank details and passwords were not affected, according to the notice as reported by iThome and Dailysecu. The company took the store offline, fixed the module and added safeguards; it has given no count of people affected."
+    },
+    "fr": {
+      "title": "Boutique en ligne américaine d'Omega : faille exploitée, clients 2017-2021",
+      "summary": "La filiale américaine du Swatch Group, maison mère d'Omega, a indiqué à ses clients, dans un avis daté du 14 décembre 2026 et déposé le 15 décembre auprès du procureur général de Californie, qu'un attaquant avait exploité entre le 27 et le 29 novembre 2026 une faille du module reliant la boutique en ligne Omega à son prestataire de paiement. Il a eu accès aux noms, e-mails, téléphones et montants d'achat des clients ayant commandé en ligne entre 2017 et 2021 ; les données de carte, les coordonnées bancaires et les mots de passe ne sont pas touchés, selon l'avis rapporté par iThome et Dailysecu. L'entreprise a fermé la boutique, corrigé le module et renforcé ses protections ; elle n'a donné aucun nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:55.647Z",
+  "createdAt": "2026-12-22T09:43:55.647Z",
+  "updatedAt": "2026-12-22T09:43:55.647Z"
+}

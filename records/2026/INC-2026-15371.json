@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15371",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-freshbooks",
+    "hash": "56b907c79672a6b30725197a189438f42e481c7c6514cfe32b08c35c480642d3"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "resolved"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "global"
+  },
+  "victim": {
+    "name": "FreshBooks"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51039",
+      "name": "FreshBooks"
+    }
+  ],
+  "references": [
+    "https://status.freshbooks.com/incidents/dt5v35rvyq3f",
+    "https://dysruptionhub.com/freshbooks-cyber-threat-payroll-outage/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "FreshBooks takes its accounting platform offline over a security threat",
+      "summary": "Accounting software provider FreshBooks isolated its systems on 17 December 2026 after identifying a security threat targeting them, first describing the outage as emergency maintenance, its status page says. Accounting, invoicing, payments, US payroll and the mobile apps were unavailable until core services returned on 20 December, when the incident was marked resolved. FreshBooks said it had no indication that information in customer accounts was affected and advised customers to change their passwords."
+    },
+    "fr": {
+      "title": "FreshBooks coupe sa plateforme comptable face à une menace de sécurité",
+      "summary": "L'éditeur de logiciels comptables FreshBooks a isolé ses systèmes le 17 décembre 2026 après avoir repéré une menace de sécurité les visant, présentant d'abord la panne comme une maintenance d'urgence, selon sa page d'état. Comptabilité, facturation, paiements, paie américaine et applications mobiles ont été indisponibles jusqu'au retour des services principaux le 20 décembre, date à laquelle l'incident a été déclaré résolu. FreshBooks dit n'avoir aucun signe que les informations des comptes clients aient été touchées et recommande de changer de mot de passe."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:00.677Z",
+  "createdAt": "2026-12-22T09:44:00.677Z",
+  "updatedAt": "2026-12-22T09:44:00.677Z"
+}

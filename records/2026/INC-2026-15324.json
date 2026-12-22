@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15324",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-15-unas-online",
+    "hash": "1eace65d751601f1b3b7cb992c75e5831471ae05ad55b4a40ca24414f39337d4"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-12-14",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "HU"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Unas Online"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50983",
+      "name": "Unas Online"
+    }
+  ],
+  "references": [
+    "https://telex.hu/techtud/2026/12/17/feltortek-az-unas-hu-webaruhaz-szolgaltatot-hekkerek"
+  ],
+  "texts": {
+    "en": {
+      "title": "Unas: webshop platform breached, shopper data at risk",
+      "summary": "Hungarian webshop platform Unas Online confirmed that an unknown party exploited a vulnerability to break into its system on 14 December 2026 and notified customers the next day, Telex reported on 17 December. Names, email addresses, phone numbers, billing and shipping addresses, ordered products, timestamps, IP addresses and hashed passwords may be affected; Unas does not store card or bank data. It said it closed the flaw within hours, found no sign that data was viewed or copied but cannot rule it out, and reported the incident to the authority NAIH."
+    },
+    "fr": {
+      "title": "Unas : la plateforme de boutiques en ligne piratée, données d'acheteurs menacées",
+      "summary": "La plateforme hongroise de boutiques en ligne Unas Online a confirmé qu'un inconnu avait exploité une vulnérabilité pour s'introduire dans son système le 14 décembre 2026, et a prévenu ses clients le lendemain, selon Telex le 17 décembre. Noms, e-mails, téléphones, adresses de facturation et de livraison, produits commandés, horodatages, adresses IP et mots de passe hachés peuvent être concernés ; Unas ne conserve pas de données de carte ou bancaires. Elle dit avoir comblé la faille en quelques heures et n'avoir vu aucun signe de consultation ou de copie, sans pouvoir l'exclure, et a notifié l'autorité NAIH."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:55.856Z",
+  "createdAt": "2026-12-22T09:43:55.856Z",
+  "updatedAt": "2026-12-22T09:43:55.856Z"
+}

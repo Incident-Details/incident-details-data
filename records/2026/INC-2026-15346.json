@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15346",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-fotocommunity",
+    "hash": "7a3680fd446695042c0e3cb5bdf7c88e69b832ba617bd0e79d88e283bc1334d6"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-15",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "fotocommunity"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51017",
+      "name": "fotocommunity"
+    }
+  ],
+  "references": [
+    "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "fotocommunity: targeted attack on its member system",
+      "summary": "Photo platform fotocommunity said on its information page that a targeted attack hit its customer and membership system in the night of 15 to 16 December 2026, heise reported on 17 December. The operator assumes names, usernames, emails, addresses, membership details and password hashes were visible, and IBANs for a few members paying by direct debit, though it has not confirmed that data was taken; card and PayPal data, photos and private messages were not affected. It took the platform offline temporarily, replaced security tokens, reset all member passwords and removed Facebook and Google login."
+    },
+    "fr": {
+      "title": "fotocommunity : attaque ciblée contre son système de membres",
+      "summary": "La plateforme photo fotocommunity a indiqué sur sa page d'information qu'une attaque ciblée avait touché son système clients et adhérents dans la nuit du 15 au 16 décembre 2026, selon heise le 17 décembre. L'exploitant suppose que noms, pseudonymes, e-mails, adresses, données d'adhésion et mots de passe hachés étaient visibles, ainsi que l'IBAN de quelques membres payant par prélèvement, sans avoir confirmé de vol ; cartes, PayPal, photos et messages privés ne sont pas touchés. La plateforme a été coupée temporairement, les jetons de sécurité remplacés, tous les mots de passe réinitialisés et la connexion par Facebook et Google supprimée."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:58.632Z",
+  "createdAt": "2026-12-22T09:43:58.632Z",
+  "updatedAt": "2026-12-22T09:43:58.632Z"
+}

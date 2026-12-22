@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15419",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-faktura-pl",
+    "hash": "5acae2d39d5a494af9f0b25dc386c3856e6c5c70acd6f7e12a474a80c038faa9"
+  },
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "faktura.pl"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51087",
+      "name": "faktura.pl"
+    }
+  ],
+  "references": [
+    "https://sekurak.pl/duzy-wyciek-danych-finansowych-ksiegowych-z-faktura-pl-dane-z-kilkunastu-lat/",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/powazny-wyciek-danych-z-fakturapl-pobrano-dokumenty-firm-z-kilkunastu-lat"
+  ],
+  "texts": {
+    "en": {
+      "title": "faktura.pl: bug lets an outsider download years of invoices",
+      "summary": "Polish online invoicing service faktura.pl announced a serious security incident on 19 December 2026: on 17 December it found and fixed a bug that had let an unauthorised person download part of the documents stored by its users, Sekurak and CyberDefence24 reported. The company said 94% of the downloaded files dated from 2008 to 2022 and that 2026 invoices, passwords, payment card data and KSeF certificates were not affected. It has not said how many documents or users are concerned."
+    },
+    "fr": {
+      "title": "faktura.pl : une faille permet de télécharger des années de factures",
+      "summary": "Le service polonais de facturation en ligne faktura.pl a annoncé le 19 décembre 2026 un grave incident de sécurité : le 17 décembre, il a détecté et corrigé un bogue qui avait permis à une personne non autorisée de télécharger une partie des documents stockés par ses utilisateurs, selon Sekurak et CyberDefence24. L'entreprise précise que 94 % des fichiers téléchargés datent de 2008 à 2022 et que les factures de 2026, les mots de passe, les données de carte et les certificats KSeF ne sont pas touchés. Elle n'a indiqué ni le nombre de documents ni celui des utilisateurs concernés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:04.928Z",
+  "createdAt": "2026-12-22T09:44:04.928Z",
+  "updatedAt": "2026-12-22T09:44:04.928Z"
+}

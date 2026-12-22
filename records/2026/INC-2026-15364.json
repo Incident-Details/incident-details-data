@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-15364",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-beyond-the-vines",
+    "hash": "1d11b5704b200fb573dd0e46aab88c96d407781ded812890092eb10401d4a4a2"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Beyond The Vines"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51034",
+      "name": "Beyond The Vines"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696",
+      "createdAt": "2026-12-22T09:44:00.113Z"
+    }
+  ],
+  "references": [
+    "https://www.channelnewsasia.com/singapore/moneymax-beyond-vines-angra-wines-spirits-cybersecurity-6726696"
+  ],
+  "texts": {
+    "en": {
+      "title": "Beyond The Vines: customer data taken in the Yotpo breach",
+      "summary": "Singapore fashion brand Beyond The Vines emailed customers on 18 December 2026 that Yotpo, the outside provider running its loyalty programme, had alerted it on 11 December to a security incident, CNA reported. The data involved are customers' email addresses and, where held, names, phone numbers and order details; the brand said it found no sign that its own website, stores or internal systems were compromised. Yotpo told CNA that a third party had gained access to some of its internal systems and downloaded data, and that the access was contained on 14 December."
+    },
+    "fr": {
+      "title": "Beyond The Vines : données clients dérobées lors de l’intrusion chez Yotpo",
+      "summary": "La marque de mode singapourienne Beyond The Vines a informé ses clients par e-mail le 18 décembre 2026 que Yotpo, le prestataire externe qui gère son programme de fidélité, l’avait alertée le 11 décembre d’un incident de sécurité, selon CNA. Sont concernées les adresses e-mail des clients et, lorsqu’ils étaient enregistrés, leurs noms, numéros de téléphone et détails de commande ; la marque dit n’avoir trouvé aucun signe de compromission de son propre site, de ses boutiques ou de ses systèmes internes. Yotpo a indiqué à CNA qu’un tiers avait accédé à certains de ses systèmes internes et téléchargé des données, et que l’accès avait été circonscrit le 14 décembre."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:00.110Z",
+  "createdAt": "2026-12-22T09:44:00.110Z",
+  "updatedAt": "2026-12-22T09:44:00.110Z"
+}

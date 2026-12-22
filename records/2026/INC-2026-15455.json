@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15455",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-cyberfolks-crm",
+    "hash": "0d5b12d70f971562bf6f5ac40fd684288c50a5b4b0a1bb64e6f4f514df91b33f"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "cyberFolks"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50987",
+      "name": "cyberFolks"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberfolks-informuje-o-kolejnym-ataku-z-uzyciem-ai-zagrozone-dane-klientow"
+  ],
+  "texts": {
+    "en": {
+      "title": "cyberFolks: second intrusion reaches its CRM and customer list",
+      "summary": "cyberFolks disclosed on 21 December 2026 a second incident within a week: an attacker gained access to its CRM system, could read the customer list and appeared mainly after hosting-account logins in order to infect customer websites built on one popular open-source technology, CyberDefence24 reported. The company said it could not fully rule out that account-owner details and service lists were copied, ruled out copying from customer databases in its other environments, and said the attacker had not completed hostile actions on the sites; one server was briefly disconnected. It is reporting the incident to CSIRT NASK and the data protection office UODO; traces point to an offensive AI system."
+    },
+    "fr": {
+      "title": "cyberFolks : une deuxième intrusion atteint son CRM et la liste des clients",
+      "summary": "cyberFolks a annoncé le 21 décembre 2026 un deuxième incident en une semaine : un attaquant a accédé à son système CRM, a pu lire la liste des clients et visait surtout les identifiants des comptes d'hébergement pour infecter les sites des clients construits sur une technologie libre répandue, selon CyberDefence24. L'entreprise ne peut exclure totalement la copie des données des titulaires de comptes et des listes de services, exclut la copie depuis les bases de données clients de ses autres environnements et affirme que l'attaquant n'a pas mené d'actions hostiles sur les sites ; un serveur a été brièvement déconnecté. L'incident est signalé au CSIRT NASK et à l'UODO ; les traces renvoient à un système d'IA offensif."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:08.133Z",
+  "createdAt": "2026-12-22T09:44:08.133Z",
+  "updatedAt": "2026-12-22T09:44:08.133Z"
+}

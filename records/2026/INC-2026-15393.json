@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15393",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-playbac-presse",
+    "hash": "2984c140c9a136be0551ca67dadad5a3d89e0a653ee8d801aa27fa0010e26775"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Playbac Presse"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51064",
+      "name": "Playbac Presse"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#playbac-presse-2026-12-18",
+    "https://bonjourlafuite.eu.org/img/playbac.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Playbac Presse: subscriber database accessed without authorisation",
+      "summary": "Children's newspaper publisher Playbac Presse told current and former subscribers, in a notice listed by Bonjour la fuite on 18 December 2026, that it identified unauthorised access to its database that day. Customer numbers, names, company details (SIRET, APE code, job title), postal addresses, email addresses, phone numbers, login IDs with encrypted passwords and subscription details may have been exposed; only the last four digits of cards are stored. Access was blocked, the incident is described as under control and all subscriber passwords were expired on 19 December."
+    },
+    "fr": {
+      "title": "Playbac Presse : accès non autorisé à la base des abonnés",
+      "summary": "L'éditeur de presse jeunesse Playbac Presse a informé ses abonnés actuels et anciens, dans un message recensé par Bonjour la fuite le 18 décembre 2026, avoir identifié ce jour-là un accès non autorisé à sa base de données. Numéros clients, noms, informations sur les sociétés (SIRET, code APE, fonction), adresses postales, e-mails, téléphones, identifiants avec mots de passe chiffrés et données d'abonnement ont pu être exposés ; seuls les quatre derniers chiffres des cartes sont conservés. Les accès ont été bloqués, l'incident est dit maîtrisé et tous les mots de passe des abonnés ont expiré le 19 décembre."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:02.910Z",
+  "createdAt": "2026-12-22T09:44:02.910Z",
+  "updatedAt": "2026-12-22T09:44:02.910Z"
+}

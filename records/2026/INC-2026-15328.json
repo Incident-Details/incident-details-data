@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15328",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-16-getsmart",
+    "hash": "c326a16ad28ce263095dfdccf409de7e640cdaea1e68c331c0c25e88ae2a23d0"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-13",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "GetSmart"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50988",
+      "name": "GetSmart"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148072"
+  ],
+  "texts": {
+    "en": {
+      "title": "GetSmart: corporate-training platform breached with leaked cloud key",
+      "summary": "GetSmart, which runs a corporate learning management and HR development platform, posted a notice on 16 December 2026 saying that an attacker had accessed admin areas of its platform from 23:17 on 13 December to 10:11 on 14 December and that personal data had leaked. It said the attacker used a cloud access key leaked on 6 December in a security incident at an outside cloud management service it used. It reported to the Personal Information Protection Commission and KISA and notified affected users; Gabia said the part linked to its Hiworks corporate training service was a development environment holding only test data."
+    },
+    "fr": {
+      "title": "GetSmart : plateforme de formation piratée avec une clé cloud volée",
+      "summary": "GetSmart, qui exploite une plateforme de gestion de la formation en entreprise, a publié le 16 décembre 2026 un avis indiquant qu’un attaquant avait accédé aux espaces d’administration de la plateforme du 13 décembre à 23 h 17 au 14 décembre à 10 h 11 et que des données personnelles avaient fuité. Selon l’entreprise, l’attaquant a utilisé une clé d’accès cloud divulguée le 6 décembre lors d’un incident chez un service externe de gestion cloud qu’elle utilisait. Elle a alerté la Commission de protection des informations personnelles et la KISA et prévenu les utilisateurs ; Gabia précise que la partie liée à son service Hiworks était un environnement de développement ne contenant que des données de test."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:56.171Z",
+  "createdAt": "2026-12-22T09:43:56.172Z",
+  "updatedAt": "2026-12-22T09:43:56.172Z"
+}

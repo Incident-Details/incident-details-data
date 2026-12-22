@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-15305",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-10-parchment",
+    "hash": "da6dcc36d8cf8e35dabcd6c8f830bd9b17d84726c28b1058ae4943275b709c1f"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "misconfiguration",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Parchment"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50962",
+      "name": "Parchment"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50963",
+      "name": "Boise School District"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-50964",
+      "name": "Meridian Technical Charter High School"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/parchment-transcript-services-cyberattack/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Parchment: intruder reaches school transcripts through an SSO flaw",
+      "summary": "Instructure said its transcript service Parchment found on 7 December 2026 a weakness in its single sign-on configuration, which an intruder had used with a compromised credential to reach institutional data; the flaw was closed on 9 December and the Award and Course Sharing platforms were shut from 11 to 14 December, DysruptionHub reported. Notices filed with the Idaho attorney general say transcripts were accessed: 85 for Boise School District and three for Meridian Technical Charter High School. Instructure has not given a total and is offering credit monitoring to people affected."
+    },
+    "fr": {
+      "title": "Parchment : un intrus accède à des relevés de notes via une faille SSO",
+      "summary": "Instructure a indiqué que son service de relevés de notes Parchment avait découvert le 7 décembre 2026 une faiblesse dans la configuration de son authentification unique, utilisée par un intrus avec un identifiant compromis pour atteindre des données d'établissements ; la faille a été corrigée le 9 décembre et les plateformes Award et Course Sharing fermées du 11 au 14 décembre, selon DysruptionHub. Des notifications déposées auprès du procureur général de l'Idaho font état de relevés consultés : 85 pour le district scolaire de Boise et trois pour le lycée Meridian Technical Charter. Instructure n'a donné aucun total et propose une surveillance de crédit aux personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:54.169Z",
+  "createdAt": "2026-12-22T09:43:54.169Z",
+  "updatedAt": "2026-12-22T09:43:54.169Z"
+}

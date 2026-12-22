@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15369",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-first-shanghai-securities",
+    "hash": "403a4361c0334df67515797a42f2e2a28eeabd030e3d07c892cc59311aeb5393"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "HK"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "First Shanghai Securities"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51038",
+      "name": "First Shanghai Securities"
+    }
+  ],
+  "references": [
+    "https://unwire.hk/2026/12/18/first-shanghai-hong-shing-securities-cyber-incidents/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=first-shanghai-hong-shing-securities-cyber-incidents",
+    "https://www.dimsumdaily.hk/hong-kong-brokerages-hit-by-coordinated-cyberattacks-hung-sing-urges-account-freezes-before-monday/"
+  ],
+  "texts": {
+    "en": {
+      "title": "First Shanghai Securities: client accounts possibly accessed",
+      "summary": "Hong Kong broker First Shanghai Securities disclosed on 18 December 2026 that it had found on 12 December that unauthorised people may have accessed client accounts through its computerised securities-trading system, according to Unwire and Dimsum Daily. Personal data possibly involved includes names, phone numbers, email addresses and postal addresses. The firm suspended the affected functions, asked its system supplier to investigate, notified regulators and urged clients to change their passwords; regular trading continued."
+    },
+    "fr": {
+      "title": "First Shanghai Securities : comptes clients peut-être consultés",
+      "summary": "Le courtier hongkongais First Shanghai Securities a annoncé le 18 décembre 2026 avoir découvert le 12 décembre que des personnes non autorisées avaient pu accéder à des comptes clients via son système informatisé de négociation de titres, selon Unwire et Dimsum Daily. Les données personnelles potentiellement concernées comprennent nom, téléphone, e-mail et adresse postale. La société a suspendu les fonctions touchées, demandé à son fournisseur de système d'enquêter, prévenu les régulateurs et invité ses clients à changer leur mot de passe ; les opérations courantes se poursuivent."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:00.554Z",
+  "createdAt": "2026-12-22T09:44:00.554Z",
+  "updatedAt": "2026-12-22T09:44:00.554Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15381",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-kyung-hee-university",
+    "hash": "f4d163794284021763a10d4b8b028e4688a0d37f875e64ab2c22986424d95edb"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-11",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Kyung Hee University"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51049",
+      "name": "Kyung Hee University"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210355"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kyung Hee University: portal breach leaks ID numbers of members",
+      "summary": "Kyung Hee University posted a notice saying that an unauthorised outsider had accessed its portal and Info21 systems on 11 December 2026 between 17:00 and about 23:56, which it detected on 15 December, according to DailySecu on 18 December. Leaked items vary by person and include names, user IDs, encrypted passwords, contact details, status and affiliation, recent login IPs and resident or alien registration numbers. The university blocked the route, reported to the education ministry, its cyber safety centre and the Personal Information Protection Commission, and asked the police cyber unit to investigate; it has not said how many people are affected."
+    },
+    "fr": {
+      "title": "Université Kyung Hee : numéros d’identité divulgués après une intrusion",
+      "summary": "L’université Kyung Hee a publié un avis indiquant qu’un tiers non autorisé avait accédé à son portail et à ses systèmes Info21 le 11 décembre 2026 entre 17 h et environ 23 h 56, ce qu’elle a détecté le 15 décembre, selon DailySecu le 18 décembre. Les données divulguées varient selon les personnes : noms, identifiants, mots de passe chiffrés, coordonnées, statut et rattachement, adresses IP de connexion et numéros d’enregistrement de résident ou d’étranger. L’université a bloqué la voie d’accès, alerté le ministère de l’Éducation, son centre de cybersécurité et la Commission de protection des informations personnelles, et saisi la police ; elle n’a pas donné le nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:01.561Z",
+  "createdAt": "2026-12-22T09:44:01.562Z",
+  "updatedAt": "2026-12-22T09:44:01.562Z"
+}

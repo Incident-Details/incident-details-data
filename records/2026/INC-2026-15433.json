@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15433",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-eurostar",
+    "hash": "0606ee1c48e55a3b219a8565d24adb111c8a467707db93295bcb26eaf919822a"
+  },
+  "disclosedOn": "2026-12-20",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "FR",
+    "GB",
+    "BE",
+    "NL",
+    "DE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Eurostar"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51104",
+      "name": "Eurostar"
+    }
+  ],
+  "references": [
+    "https://www.dhnet.be/dernieres-depeches/2026/12/20/eurostar-cible-dune-cyberattaque-via-lapplication-dun-fournisseur-BAGOKO5GLNCQNPI463V2ZNH4FM/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Eurostar: passengers' booking data exposed at a supplier",
+      "summary": "Eurostar told AFP on 20 December 2026 that it was aware of a data security incident on 17 December affecting the IT application of one of its suppliers, and its message to customers says names, email addresses, phone numbers, dates of birth, travel dates and routes, booking references, seat numbers and assistance requests may have been compromised. No payment data, passport information or passwords were compromised, according to the company. Eurostar says it contained the incident, opened an investigation and informed all affected customers, but did not give their number or name the supplier."
+    },
+    "fr": {
+      "title": "Eurostar : des données de réservation de voyageurs exposées chez un fournisseur",
+      "summary": "Eurostar a indiqué à l'AFP le 20 décembre 2026 avoir connaissance d'un incident de sécurité survenu le 17 décembre sur l'application informatique de l'un de ses fournisseurs, et son message aux clients précise que noms, e-mails, téléphones, dates de naissance, dates et trajets, références de réservation, numéros de siège et demandes d'assistance ont pu être compromis. Selon la compagnie, aucune donnée de paiement, de passeport ni aucun mot de passe n'a été compromis. Eurostar dit avoir contenu l'incident, ouvert une enquête et informé toute la clientèle concernée, sans en donner le nombre ni nommer le fournisseur."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:06.363Z",
+  "createdAt": "2026-12-22T09:44:06.363Z",
+  "updatedAt": "2026-12-22T09:44:06.363Z"
+}

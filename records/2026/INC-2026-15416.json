@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-15416",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-cycletyres",
+    "hash": "5d95dc9a46afcfd8627d9016297215c60d40752da5e97dcec0d42b180d354e66"
+  },
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Cycletyres"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51085",
+      "name": "Cycletyres"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://bonjourlafuite.eu.org/img/cycle-tyres.png",
+      "createdAt": "2026-12-22T09:44:04.738Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#cycle-tyres-2026-12-19",
+    "https://bonjourlafuite.eu.org/img/cycle-tyres.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cycletyres: customer order data taken in the Yotpo breach",
+      "summary": "Cycletyres told customers that data it had passed to Yotpo, the provider that collects its product reviews, was accessed by an unauthorised party in the breach of Yotpo's systems. The email, listed by Bonjour la fuite on 19 December 2026, says the data concerned are email addresses, Cycletyres customer references, towns and details of orders (products bought, amounts and dates). The online cycling retailer says it has made the required notifications to the authorities. Passwords and payment details are not involved, according to the notice; no number of people affected has been given."
+    },
+    "fr": {
+      "title": "Cycletyres : des données de commandes clients dérobées lors de la fuite chez Yotpo",
+      "summary": "Cycletyres a informé ses clients que des données transmises à Yotpo, le prestataire qui recueille ses avis produits, ont été consultées par un tiers non autorisé lors de l'intrusion dans les systèmes de Yotpo. L'e-mail, recensé par Bonjour la fuite le 19 décembre 2026, indique que sont concernés les adresses e-mail, les références clients Cycletyres, la ville et le détail des commandes (produits achetés, montants et dates). Le site de vente en ligne pour cyclistes dit avoir effectué les notifications requises auprès des autorités. Selon la notification, ni les mots de passe ni les données de paiement ne sont concernés ; aucun nombre de personnes touchées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:04.735Z",
+  "createdAt": "2026-12-22T09:44:04.735Z",
+  "updatedAt": "2026-12-22T09:44:04.735Z"
+}

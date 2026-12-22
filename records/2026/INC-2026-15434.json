@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15434",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-hugendubel",
+    "hash": "bf6ca16ec1402b62e4b4a48f5500ba1fcc9bbf4d95a1663e98b9871837491828"
+  },
+  "disclosedOn": "2026-12-20",
+  "occurredOn": "2026-12-19",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Hugendubel"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-48954",
+      "name": "Hugendubel"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/ebook-de",
+      "name": "ebook.de"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/tolino",
+      "name": "Tolino"
+    }
+  ],
+  "references": [
+    "https://www.heise.de/news/Hugendubel-und-ebook-de-erneut-von-Cyberangriff-betroffen-11567198.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hugendubel and ebook.de hit by a second cyberattack",
+      "summary": "German bookseller Hugendubel shut down its online systems as a precaution after a cyberattack in the night to 19 December 2026 hit hugendubel.de and the e-book portal ebook.de, heise reported on 20 December; the web shop, app, e-book downloads and the Tolino cloud were unavailable, while shops appeared unaffected. Hugendubel said it was investigating urgently and apologised on Instagram, without saying which systems were hit or whether customer data was compromised. It is a new attack, a month after the November incident that took the same sites down."
+    },
+    "fr": {
+      "title": "Hugendubel et ebook.de touchés par une deuxième cyberattaque",
+      "summary": "Le libraire allemand Hugendubel a coupé ses systèmes en ligne par précaution après une cyberattaque survenue dans la nuit du 18 au 19 décembre 2026 contre hugendubel.de et le portail de livres numériques ebook.de, selon heise le 20 décembre ; boutique en ligne, application, téléchargements de livres numériques et cloud Tolino étaient indisponibles, les librairies ne semblant pas touchées. Hugendubel dit enquêter activement et s'est excusé sur Instagram, sans préciser les systèmes touchés ni si des données de clients ont été compromises. Il s'agit d'une nouvelle attaque, un mois après l'incident de novembre qui avait mis les mêmes sites hors ligne."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:06.428Z",
+  "createdAt": "2026-12-22T09:44:06.428Z",
+  "updatedAt": "2026-12-22T09:44:06.428Z"
+}

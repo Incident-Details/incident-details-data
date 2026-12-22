@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15475",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-22-cocos-japan",
+    "hash": "b6f928289ae75793520b04b4567da9ac5dcbfa640780d49c3f0bce886b06cd37"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 1149405
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Cocos Japan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51140",
+      "name": "Cocos Japan"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261218599592.pdf",
+    "https://www.cocos-jpn.co.jp/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cocos Japan: takeout customer file accessed, 1.15M records",
+      "summary": "Zensho Holdings said on 22 December 2026 that a temporary file used by its subsidiary Cocos Japan to pass takeout-order customer data from its Coco's takeout website to other systems was accessed by a third party on the morning of 17 December; the access was detected at 10:51 and cut off at 11:30, and the site reopened on 18 December. The company treats the access as a leak of 1,149,405 records: 864,127 hashed email addresses and phone numbers, and 285,278 records with names in kana and phone numbers, of which 65,869 also held an email address and a partial card number (first six and last two digits, with no expiry date or security code). It found no sign of publication or misuse and is contacting the people in the second group."
+    },
+    "fr": {
+      "title": "Cocos Japan : fichier de clients à emporter consulté, 1,15 M de fiches",
+      "summary": "Zensho Holdings a annoncé le 22 décembre 2026 qu'un fichier temporaire, utilisé par sa filiale Cocos Japan pour transférer les données des clients de son site de vente à emporter Coco's vers d'autres systèmes, avait été consulté par un tiers le matin du 17 décembre ; l'accès a été détecté à 10 h 51 et coupé à 11 h 30, et le site a rouvert le 18 décembre. L'entreprise considère qu'il y a eu fuite de 1 149 405 fiches : 864 127 e-mails et téléphones hachés, et 285 278 fiches avec nom en kana et téléphone, dont 65 869 comportaient aussi un e-mail et un numéro de carte partiel (six premiers et deux derniers chiffres, sans date d'expiration ni code). Elle n'a constaté ni publication ni usage frauduleux et contacte les personnes du second groupe."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:09.809Z",
+  "createdAt": "2026-12-22T09:44:09.809Z",
+  "updatedAt": "2026-12-22T09:44:09.809Z"
+}

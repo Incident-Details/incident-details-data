@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-15422",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-korean-archaeological-society",
+    "hash": "715a89c97601965a54d67167fd2df694da3523493fa115e3590e8da06b3fc30e"
+  },
+  "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "The Korean Archaeological Society"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51090",
+      "name": "The Korean Archaeological Society"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51091",
+      "name": "Kyobo Book Centre",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15423",
+      "createdAt": "2026-12-22T09:46:03.587Z"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210366"
+  ],
+  "texts": {
+    "en": {
+      "title": "Korean Archaeological Society: members' data leaked at Kyobo Book Centre",
+      "summary": "The Korean Archaeological Society's website carried a notice on 19 December 2026 from Kyobo Book Centre, whose scholarly paper service hosts the society's website, saying that members' personal data had leaked in a breach of that service. The items include member numbers, IDs, encrypted and some plaintext passwords, names, emails, dates of birth, phone numbers, positions and departments, according to DailySecu. Kyobo said it detected the intrusion on 9 December and has not said how many members were affected."
+    },
+    "fr": {
+      "title": "Korean Archaeological Society : données de membres divulguées chez Kyobo",
+      "summary": "Le site de la Korean Archaeological Society a publié le 19 décembre 2026 un avis de Kyobo Book Centre, dont le service d’articles scientifiques héberge le site de la société, indiquant que des données personnelles de membres avaient fuité lors d’un piratage de ce service. Sont concernés numéros de membre, identifiants, mots de passe chiffrés et parfois en clair, noms, e-mails, dates de naissance, téléphones, fonctions et services, selon DailySecu. Kyobo indique avoir détecté l’intrusion le 9 décembre et n’a pas donné le nombre de membres touchés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:05.349Z",
+  "createdAt": "2026-12-22T09:44:05.349Z",
+  "updatedAt": "2026-12-22T09:44:05.349Z"
+}

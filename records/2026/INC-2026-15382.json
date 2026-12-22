@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15382",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-l-humanite",
+    "hash": "1ea247d0c3eb42d260f784af3a8c3788951c7af040ecbf5ac562ff2b9aceb078"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "L'Humanité"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51050",
+      "name": "L'Humanité"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51035",
+      "name": "Opper",
+      "enriched": true
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15390",
+      "createdAt": "2026-12-22T09:46:03.040Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#l-humanite-2026-12-18",
+    "https://bonjourlafuite.eu.org/img/humanite.png",
+    "https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/"
+  ],
+  "texts": {
+    "en": {
+      "title": "L'Humanité: subscriber data hit in the Opper attack",
+      "summary": "L'Humanité told readers that Opper, which manages its subscriptions and reader accounts, had been attacked since 18 December 2026 and that the provider said subscription-management and billing data, including identity and payment-related information, had been copied without authorisation; the attack also caused login problems on its website and app. The newspaper's subscription software is supplied by Opper, whose platform was attacked on 18 and 19 December 2026 in an incident touching more than a hundred titles; no number of affected readers has been given."
+    },
+    "fr": {
+      "title": "L'Humanité : des données d'abonnés touchées par l'attaque contre Opper",
+      "summary": "L'Humanité a informé ses lecteurs qu'Opper, qui gère ses abonnements et comptes lecteurs, subissait depuis le 18 décembre 2026 une cyberattaque et que, selon le prestataire, des données de gestion des abonnements et de facturation, dont des informations d'identité et de règlement, avaient été copiées sans autorisation ; l'attaque a aussi provoqué des difficultés de connexion sur son site et son application. Le logiciel d'abonnement du titre est fourni par Opper, dont la plateforme a été attaquée les 18 et 19 décembre 2026 dans un incident touchant plus d'une centaine de titres ; aucun nombre de lecteurs concernés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:01.679Z",
+  "createdAt": "2026-12-22T09:44:01.679Z",
+  "updatedAt": "2026-12-22T09:44:01.679Z"
+}

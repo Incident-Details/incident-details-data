@@ -1,0 +1,91 @@
+{
+  "id": "INC-2026-15390",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-opper",
+    "hash": "5d443b1569d97645389c38aa2c501e9778ec3faf8cd45abc407a454f55c53bca"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true,
+    "downstreamOrgs": 6
+  },
+  "victim": {
+    "name": "Opper"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51035",
+      "name": "Opper"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/mahalo",
+      "name": "Mahalo"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-01109",
+      "name": "Le Point"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-33648",
+      "name": "Charlie Hebdo"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51050",
+      "name": "L'Humanité"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51058",
+      "name": "L'Express"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51059",
+      "name": "Alternatives Économiques"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51060",
+      "name": "Pour la Science"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/",
+    "https://www.cyberattaque.org/charlie-hebdo-confirme-une-fuite-de-donnees/",
+    "https://bonjourlafuite.eu.org/#l-humanite-2026-12-18",
+    "https://bonjourlafuite.eu.org/img/humanite.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Opper: subscription platform hacked, data of 100+ newspapers' readers taken",
+      "summary": "Opper, the French publisher of subscription-management software for the press (formerly TBS Group), told its client publishers that its Mahalo environment was attacked on 18 and 19 December 2026, according to messages obtained by Cyberattaque.org. Clients including Charlie Hebdo, L'Humanité, L'Express, Le Point, Alternatives Économiques and Pour la Science have told readers that subscriber and billing data were copied; Charlie Hebdo says more than a hundred titles are affected. Opper reset the passwords of all publishers' staff and subscribers, said some stored connection settings to payment providers may have been viewed and asked clients to renew them, and later said the attacker was still trying to get in; the number of people concerned is not known."
+    },
+    "fr": {
+      "title": "Opper : sa plateforme d'abonnements piratée, des données de lecteurs de plus de 100 journaux dérobées",
+      "summary": "Opper, éditeur français de logiciels de gestion des abonnements pour la presse (anciennement TBS Group), a indiqué à ses clients éditeurs que son environnement Mahalo avait été attaqué les 18 et 19 décembre 2026, selon des messages obtenus par Cyberattaque.org. Des clients comme Charlie Hebdo, L'Humanité, L'Express, Le Point, Alternatives Économiques et Pour la Science ont informé leurs lecteurs de la copie de données d'abonnés et de facturation ; Charlie Hebdo évoque plus d'une centaine de titres touchés. Opper a réinitialisé les mots de passe des collaborateurs et des abonnés de tous les éditeurs, signalé que certains paramètres de connexion aux prestataires de paiement avaient pu être consultés en demandant leur renouvellement, puis indiqué que l'attaquant tentait toujours d'entrer ; le nombre de personnes concernées n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:02.602Z",
+  "createdAt": "2026-12-22T09:44:02.602Z",
+  "updatedAt": "2026-12-22T09:46:04.175Z"
+}

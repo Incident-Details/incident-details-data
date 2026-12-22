@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15472",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-tidesquare",
+    "hash": "2df0d3c4c3ac788f66edf0cbb1f9a13abaa743bd9d9ca4d9647c47e8095f4db2"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Tidesquare"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51137",
+      "name": "Tidesquare"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/tourvis",
+      "name": "Tourvis"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148132",
+    "https://www.tourvis.com"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tidesquare: Tourvis travel customers' data taken via login bypass",
+      "summary": "Tidesquare, which runs the Korean travel platform Tourvis, emailed customers on 21 December 2026 that an attacker had used a security flaw to get around its login check and view customer data for about six and a half hours from 11 p.m. on 17 December, Boan News reported. Names, IDs, member numbers, phone numbers, emails and account status were taken; the company said payment and card data were not. It noticed the attack at 0:41 on 18 December, briefly shut the server, revoked the logins issued during the attack and reported to the Personal Information Protection Commission and KISA; it has not said how many customers are affected."
+    },
+    "fr": {
+      "title": "Tidesquare : données de clients de Tourvis volées par contournement de connexion",
+      "summary": "Tidesquare, qui exploite la plateforme de voyages coréenne Tourvis, a écrit à ses clients le 21 décembre 2026 qu'un attaquant avait exploité une faille pour contourner sa vérification de connexion et consulter des données clients pendant environ six heures et demie à partir du 17 décembre à 23 h, selon Boan News. Noms, identifiants, numéros de membre, téléphones, e-mails et statut de compte ont été dérobés ; l'entreprise affirme que les données de paiement et de carte ne sont pas concernées. Elle a repéré l'attaque le 18 décembre à 0 h 41, arrêté brièvement le serveur, annulé les sessions ouvertes pendant l'attaque et prévenu la Commission de protection des informations personnelles et la KISA ; elle n'a pas indiqué combien de clients sont touchés."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:09.623Z",
+  "createdAt": "2026-12-22T09:44:09.623Z",
+  "updatedAt": "2026-12-22T09:44:09.623Z"
+}

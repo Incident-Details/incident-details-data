@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-15352",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-mri-software",
+    "hash": "b6e6a2a174fd58e5b031fdf1a4c6f5617178f145b43782c562cada84f3b0978d"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "MRI Software"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51023",
+      "name": "MRI Software"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/ctm-econtracts",
+      "name": "CTM eContracts"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/housingone",
+      "name": "HousingOne"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/insurent",
+      "name": "Insurent"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/securesign",
+      "name": "SecureSign"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/ctm-econtracts-colorado-closing-delays/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "MRI Software: suspicious activity takes CTM eContracts and Insurent offline",
+      "summary": "MRI Software said it found suspicious activity on servers behind CTM eContracts, the contract tool used by Colorado real-estate agents, while installing Microsoft security updates, isolated them and called in forensic specialists; it later quarantined servers for its Insurent lease-guaranty service and reported suspicious activity affecting SecureSign and HousingOne, DysruptionHub reported on 17 December 2026. CTM eContracts was restored on 17 December while Insurent was still down on 18 December. MRI said it had found no ransomware and no evidence that client data was accessed or taken."
+    },
+    "fr": {
+      "title": "MRI Software : une activité suspecte coupe CTM eContracts et Insurent",
+      "summary": "MRI Software a indiqué avoir repéré une activité suspecte sur les serveurs de CTM eContracts, l'outil de contrats utilisé par les agents immobiliers du Colorado, en installant des mises à jour de sécurité Microsoft, les avoir isolés et avoir fait appel à des experts en criminalistique ; il a ensuite mis en quarantaine les serveurs de son service de garantie locative Insurent et signalé une activité suspecte touchant SecureSign et HousingOne, selon DysruptionHub le 17 décembre 2026. CTM eContracts a été rétabli le 17 décembre, Insurent restait coupé le 18. MRI dit n'avoir trouvé ni rançongiciel ni preuve d'accès ou de vol de données de clients."
+    }
+  },
+  "publishedAt": "2026-12-22T09:43:59.026Z",
+  "createdAt": "2026-12-22T09:43:59.026Z",
+  "updatedAt": "2026-12-22T09:43:59.026Z"
+}

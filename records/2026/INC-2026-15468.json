@@ -1,0 +1,49 @@
+{
+  "id": "INC-2026-15468",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-pse",
+    "hash": "04d9f58fb52eafe978ae32f07ba7d8acbabbeb65971840383370d3dbb0b4a83c"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Polskie Sieci Elektroenergetyczne"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51132",
+      "name": "Polskie Sieci Elektroenergetyczne"
+    }
+  ],
+  "references": [
+    "https://www.lrt.lt/naujienos/verslas/4/3151485/po-kibernetines-atakos-sustabdyta-lenkijos-elektros-operatores-interneto-svetaines-veikla"
+  ],
+  "texts": {
+    "en": {
+      "title": "PSE: Polish grid operator takes its website down after a cyberattack",
+      "summary": "Poland's electricity transmission system operator PSE temporarily took its website pse.pl offline after one of the cyberattacks aimed at Polish energy companies, it told the PAP news agency on 21 December 2026, LRT reported citing ELTA. PSE said the attack did not affect the national grid or its internal systems and that no systems used for grid control or market data exchange were breached; the site stays offline until it is sure no security gaps remain."
+    },
+    "fr": {
+      "title": "PSE : le gestionnaire du réseau électrique polonais coupe son site après une cyberattaque",
+      "summary": "Le gestionnaire polonais du réseau de transport d'électricité PSE a temporairement mis hors ligne son site pse.pl après l'une des cyberattaques visant les entreprises énergétiques polonaises, a-t-il indiqué le 21 décembre 2026 à l'agence PAP, selon LRT citant ELTA. PSE affirme que l'attaque n'a touché ni le réseau national ni ses systèmes internes et qu'aucun système de conduite du réseau ou d'échange de données de marché n'a été compromis ; le site restera coupé tant que l'absence de failles n'est pas confirmée."
+    }
+  },
+  "publishedAt": "2026-12-22T09:44:09.241Z",
+  "createdAt": "2026-12-22T09:44:09.242Z",
+  "updatedAt": "2026-12-22T09:44:09.242Z"
+}
