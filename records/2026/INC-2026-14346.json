@@ -18,6 +18,9 @@
   "countries": [
     "US"
   ],
+  "figures": {
+    "peopleAffected": 389450
+  },
   "harm": {
     "data": "exposed",
     "sensitivity": "financial"
@@ -34,19 +37,22 @@
   ],
   "references": [
     "https://oag.ca.gov/system/files/Sample%20Consumer%20Notice%201_Redacted.pdf",
-    "https://frenchbreaches.com/blog/deloitte-cyberattaque-fuite-donnees-salarie"
+    "https://frenchbreaches.com/blog/deloitte-cyberattaque-fuite-donnees-salarie",
+    "https://breachnews.com/breaches/deloitte-payroll-data-breach-390000-employees/",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMngzTUtnLWVGQzNJUjhNS1J4ZnlmZ25MZ3BLcjc1eXkwNHFEa0VqRlY5S3NFNXhrTjhCTnRWdHZqTm5qRzJGWkxyWXJJQ1MtREpTb1VuU3NwMHdFYi1UT012dGRzSlFpd01sZS1pU0ZOWmdCWFFyci1CTC1TUlkwMjM1YURfYXQ0YXRXcXo5U19iOExobkFvZXhZLW5VZEJwdkRFQVpDTUh0WFJxOEhKWWhROEh4X216NVRBamJqWlF1M1JsQ3NvWW9jTEIwZVRuRXg5R2E0cFp0ZmVpdXfSAfgBQVVfeXFMT0R0d19WR2duS0NpRkVKaHdQaER2R3VuSTRjR2xwalNrSEdnWEhCUUh3MUhILV9fY1o3cFJOamtqbXVyWHdEd3FfeThQclhqUE1IVC1GZER2ZEJ4cjREbXJvZ05LNDZ4N0NKdjV0dzJKYnlUM3d2NG83WGxCTF83ZkdRamZmWkJOY1YyZ1d2LVc0Yktid2ppS3NWRTNUUUNvRFlCQU1mZWFZU1BONEdROGZwUktLQ09oXzVnaFltVkx1YVNpNzNWN3JCc1RJUXo4MEJhUjlpaHZPeExndF9UTzlYRGNXM2NsbHAzYy1XMF9uamkwRWM4d0E?oc=5",
+    "https://thenextweb.com/news/deloitte-breach-payroll-data-389450-people"
   ],
   "texts": {
     "en": {
-      "title": "Deloitte LLP: personnel payroll files accessed by intruder",
-      "summary": "Deloitte LLP said in a notice to affected people dated 11 December 2026, filed with the California Attorney General, that on 21 September 2026 it identified an unauthorised third party who had gained access that day to internal data relating to personnel payroll records. It blocked the access, investigated with outside experts, informed law enforcement and determined on 12 November that personal information was in the affected files: names, Social Security numbers, dates of birth, bank account and routing numbers, corporate card numbers and compensation information. Deloitte says it has no evidence the data was published or misused and offers 24 months of identity protection; it gave no number of people. FrenchBreaches notes that a ransomware group listed Deloitte on 9 October 2026, without any established link."
+      "title": "Deloitte LLP: payroll data of 389,450 people accessed by intruder",
+      "summary": "Deloitte LLP said in a notice to affected people dated 11 December 2026, filed with the California Attorney General, that on 21 September 2026 it identified an unauthorised third party who had gained access that day to internal payroll data. It blocked the access, investigated with outside experts, informed law enforcement and determined on 12 November that the affected files held names, Social Security numbers, dates of birth, bank account and routing numbers, corporate card numbers and compensation information. Deloitte says it has no evidence the data was published or misused and offers 24 months of identity protection. In a filing with the Texas Attorney General on 15 December it put the total at 389,450 people nationwide, 37,296 of them in Texas; it also reported 12,556 Massachusetts and 150 Vermont residents. Managing director Jonathan Gandal told BleepingComputer, as TNW reported, that only internal payroll records of Deloitte's US arm were affected and no clients or client systems. FrenchBreaches notes that a ransomware group listed Deloitte on 9 October 2026, without any established link."
     },
     "fr": {
-      "title": "Deloitte LLP : des fichiers de paie du personnel consultés par un intrus",
-      "summary": "Deloitte LLP a indiqué dans une notification aux personnes concernées datée du 11 décembre 2026, déposée auprès du procureur général de Californie, avoir repéré le 21 septembre 2026 un tiers non autorisé qui avait accédé ce jour-là à des données internes relatives à la paie du personnel. Il a bloqué l'accès, enquêté avec des experts externes, prévenu les forces de l'ordre et établi le 12 novembre que les fichiers touchés contenaient des données personnelles : noms, numéros de sécurité sociale américains, dates de naissance, numéros de comptes bancaires et codes d'acheminement, numéros de cartes d'entreprise et informations de rémunération. Deloitte dit n'avoir aucune preuve de publication ou d'usage frauduleux et offre 24 mois de protection d'identité ; aucun nombre de personnes n'a été donné. FrenchBreaches relève qu'un groupe de rançongiciel a revendiqué Deloitte le 9 octobre 2026, sans lien établi."
+      "title": "Deloitte LLP : données de paie de 389 450 personnes consultées par un intrus",
+      "summary": "Deloitte LLP a indiqué dans une notification datée du 11 décembre 2026, déposée auprès du procureur général de Californie, avoir repéré le 21 septembre 2026 un tiers non autorisé qui avait accédé ce jour-là à des données internes de paie. Il a bloqué l'accès, enquêté avec des experts externes, prévenu les forces de l'ordre et établi le 12 novembre que les fichiers touchés contenaient noms, numéros de sécurité sociale, dates de naissance, numéros de comptes bancaires et codes d'acheminement, numéros de cartes d'entreprise et informations de rémunération. Deloitte dit n'avoir aucune preuve de publication ou d'usage frauduleux et offre 24 mois de protection d'identité. Dans une déclaration au procureur général du Texas le 15 décembre, il a chiffré le total à 389 450 personnes aux États-Unis, dont 37 296 au Texas ; il a aussi déclaré 12 556 résidents du Massachusetts et 150 du Vermont. Son directeur Jonathan Gandal a déclaré à BleepingComputer, selon TNW, que seuls des dossiers de paie internes de la branche américaine étaient touchés, et aucun client ni système client. FrenchBreaches relève qu'un groupe de rançongiciel a revendiqué Deloitte le 9 octobre 2026, sans lien établi."
     }
   },
   "publishedAt": "2026-12-13T20:56:04.966Z",
   "createdAt": "2026-12-13T20:56:04.966Z",
-  "updatedAt": "2026-12-13T20:56:04.966Z"
+  "updatedAt": "2026-12-22T06:00:00.000Z"
 }

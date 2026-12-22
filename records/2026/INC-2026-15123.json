@@ -18,11 +18,18 @@
   "sectors": [
     "unknown"
   ],
+  "countries": [
+    "CH"
+  ],
   "tags": [
     "ransomware",
     "leak-site",
     "ven0m"
   ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
   "victim": {
     "name": "Kimai Valais"
   },
@@ -46,19 +53,20 @@
     "ransomlook": "ven0m|Kimai Valais"
   },
   "references": [
-    "https://www.ransomlook.io/group/ven0m"
+    "https://www.ransomlook.io/group/ven0m",
+    "https://frenchbreaches.com/alertes/valais-kimai-fuite-donnees-salaries-communes-mxuyw7aa1un3lguxk7"
   ],
   "texts": {
     "en": {
-      "title": "Kimai Valais ransomware attack (Ven0m, 2026)",
-      "summary": "Kimai Valais was named on the Ven0m data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Kimai Valais: Ven0m claims time-tracking data of Valais employers",
+      "summary": "Ven0m listed \"Kimai Valais\" on its leak site on 20 December 2026, as RansomLook recorded. According to FrenchBreaches (19 December), the listing concerns instances of the Kimai time-tracking software hosted by a Swiss IT provider for several clients, which it says may include two municipal administrations, the Grand-Saint-Bernard tunnel and two construction firms. FrenchBreaches reviewed six database files holding 446 distinct email addresses, 445 bcrypt password hashes and tens of thousands of work-time records from January 2020 to July 2026; the group also claims hourly rates, billing data, absence reasons such as sickness, accident or military service, and expense claims. FrenchBreaches rates the claim credible but unconfirmed, sees no sign that the Kimai software itself was compromised, and found no statement from the organisations concerned."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Kimai Valais (Ven0m, 2026)",
-      "summary": "Kimai Valais a été désigné sur le site de fuite (extorsion) du groupe Ven0m le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Kimai Valais : Ven0m revendique des données de suivi du temps de travail d’employeurs valaisans",
+      "summary": "Ven0m a inscrit « Kimai Valais » sur son site de fuite le 20 décembre 2026, selon le relevé de RansomLook. Selon FrenchBreaches (19 décembre), il s’agit d’instances du logiciel de suivi du temps Kimai hébergées par un prestataire informatique suisse pour plusieurs clients, parmi lesquels pourraient figurer deux administrations communales, le tunnel du Grand-Saint-Bernard et deux entreprises de construction. FrenchBreaches a examiné six fichiers de base de données contenant 446 adresses électroniques distinctes, 445 empreintes de mots de passe bcrypt et plusieurs dizaines de milliers de relevés d’heures de janvier 2020 à juillet 2026 ; le groupe revendique aussi des taux horaires, des données de facturation, des motifs d’absence (maladie, accident, service militaire) et des notes de frais. FrenchBreaches juge la revendication crédible mais non confirmée, ne voit aucun indice d’une compromission du logiciel Kimai lui-même et n’a trouvé aucune déclaration des organisations concernées."
     }
   },
   "publishedAt": "2026-12-20T12:00:00.000Z",
   "createdAt": "2026-12-20T05:52:14.321Z",
-  "updatedAt": "2026-12-20T05:52:14.321Z"
+  "updatedAt": "2026-12-22T06:00:00.000Z"
 }

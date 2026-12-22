@@ -6,11 +6,16 @@
     "hash": "7e998e5334acd61434929589c5b30a8cd2dfe76415aff0410cdaab7c0587de78"
   },
   "disclosedOn": "2026-12-20",
+  "occurredOn": "2026-12-09",
+  "confirmedOn": "2026-12-16",
   "claim": {
-    "claimedOn": "2026-12-20"
+    "claimedOn": "2026-12-20",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-16",
+    "responseSource": "https://www.fmep.ch/information-concernant-un-incident-de-cybersecurite/"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
@@ -18,11 +23,18 @@
   "sectors": [
     "other-services"
   ],
+  "countries": [
+    "CH"
+  ],
   "tags": [
     "ransomware",
     "leak-site",
     "ven0m"
   ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "special"
+  },
   "victim": {
     "name": "Valais State Employee Union"
   },
@@ -46,19 +58,27 @@
     "ransomlook": "ven0m|Valais State Employee Union"
   },
   "references": [
-    "https://www.ransomlook.io/group/ven0m"
+    "https://www.ransomlook.io/group/ven0m",
+    "https://frenchbreaches.com/alertes/fmep-valais-fuite-donnees-magistrats-enseignants-policiers-mxuyp6adbr3r46eou3u",
+    "https://www.cyberattaque.org/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaque/",
+    "https://www.delfi.lv/46713439/arzemes/120147234/kiberuzbrukuma-sveice-nozagti-policistu-tiesnesu-un-ierednu-dati",
+    "https://www.insider.gr/eidiseis/437567/kybernoepithesi-stin-elbetia-dierreysan-ta-dedomena-hiliadon-dimosion-ypallilon",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/hakerzy-wiedza-gdzie-mieszkaja-policjanci-i-sedziowie-powazny-wyciek-danych",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY0hoeDJnQS1OdzNsSlBMSGlaU2wwTmoyT3pQWmt4NC1PZXlnMmxoTjRfQVRjV296THBPTF8yaXJ2NDNQUjdnWEdKRmZTT0RqYVJHNUQteV9PWkp4a3Z6akhBSWFMdVduaUpFZVBuSW9sY04weXhia1RkSk85clNjR01lVndSTDRsMHhxTzBmOFJhUEl6VUxMV0xGM2FGRUxSR0ZZQXo0czlCellEWmtSWFJMczNWckhxaDVWREJINFNTUk5SZmI4d0NTNG1qb0pNbjcxdHZnVUo?oc=5",
+    "https://www.fmep.ch/information-concernant-un-incident-de-cybersecurite/",
+    "https://de.headtopics.com/news/hacker-stehlen-daten-von-polizei-und-justiz-in-der-schweiz-90907893"
   ],
   "texts": {
     "en": {
-      "title": "Valais State Employee Union ransomware attack (Ven0m, 2026)",
-      "summary": "Valais State Employee Union was named on the Ven0m data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Valais state staff federation FMEP confirms member data taken through its IT provider",
+      "summary": "Ven0m listed a \"Valais State Employee Union\" on its leak site on 20 December 2026; the name refers to the FMEP, the federation of magistrates, teachers and state staff of the canton of Valais, Switzerland. In a statement dated 16 December, the FMEP said a cyberattack on 9 December hit the IT provider that manages its member database, starting in another client's environment and reaching several organisations; it learned of it on 14 December. Names, dates of birth, private addresses, email addresses and, for some members, profession, function and department may have been extracted; it believes bank details and passwords were not. It filed a complaint and informed the cantonal data-protection officer and cybercrime service; police are investigating. Ven0m released an archive on 19 December in which Cyberattaque.org found a 27-table member database covering employers, dues payments and union activity, and the application's source code. Ven0m's figure of about 20,000 email addresses, over 10,000 at Valais public bodies, and its claim to hold password hashes are its own; the number of people affected is not known."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Valais State Employee Union (Ven0m, 2026)",
-      "summary": "Valais State Employee Union a été désigné sur le site de fuite (extorsion) du groupe Ven0m le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "La FMEP, fédération du personnel de l’État du Valais, confirme une fuite de données de membres via son prestataire",
+      "summary": "Ven0m a inscrit une « Valais State Employee Union » sur son site de fuite le 20 décembre 2026 ; il s’agit de la FMEP, Fédération des magistrats, des enseignants et du personnel de l’État du Valais (Suisse). Dans un communiqué daté du 16 décembre, la FMEP indique qu’une cyberattaque a frappé le 9 décembre le prestataire informatique qui gère sa base de membres, depuis l’environnement d’un autre client, touchant plusieurs organisations ; elle en a été informée le 14 décembre. Noms, dates de naissance, adresses privées, adresses électroniques et, pour certains, profession, fonction et service ont pu être extraits ; coordonnées bancaires et mots de passe ne seraient pas concernés. Elle a porté plainte et informé le préposé cantonal à la protection des données et le service de cybercriminalité ; la police enquête. Ven0m a diffusé le 19 décembre une archive où Cyberattaque.org a trouvé une base de membres de 27 tables (employeurs, cotisations, activité syndicale) et le code source de l’application. Les 20 000 adresses électroniques, dont plus de 10 000 d’organismes publics, et les empreintes de mots de passe sont des affirmations de Ven0m ; le nombre de personnes touchées est inconnu."
     }
   },
   "publishedAt": "2026-12-20T12:00:00.000Z",
   "createdAt": "2026-12-20T05:52:14.391Z",
-  "updatedAt": "2026-12-20T05:52:14.391Z"
+  "updatedAt": "2026-12-22T06:00:00.000Z"
 }

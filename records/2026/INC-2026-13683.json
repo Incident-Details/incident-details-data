@@ -20,7 +20,8 @@
     "manufacturing"
   ],
   "countries": [
-    "CH"
+    "CH",
+    "KR"
   ],
   "tags": [
     "ransomware",
@@ -58,19 +59,22 @@
     "https://www.kathimerini.gr/world/564638389/pithani-kyvernoepithesi-sti-nestle-chaker-apeilisan-na-dimosiopoiisoyn-esoterika-dedomena-tis/",
     "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
     "https://interestingengineering.com/culture/microsoft-iis-flaw-nestle-data-breach",
-    "https://www.watson.ch/wirtschaft/schweiz/517482702-cyberangriff-auf-nestle-3-erpresserbanden-drohten-dann-eskalierte-es"
+    "https://www.watson.ch/wirtschaft/schweiz/517482702-cyberangriff-auf-nestle-3-erpresserbanden-drohten-dann-eskalierte-es",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210427",
+    "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+    "https://haveibeenpwned.com/Breach/Nestle"
   ],
   "texts": {
     "en": {
       "title": "Nestlé confirms data access after Emperador extortion claim",
-      "summary": "The Emperador extortion group listed Nestlé on its leak site on 6 December 2026, saying it held several hundred thousand internal files and demanding 80 million US dollars; on 8 December a second group, The Cabal, posted an archive it says holds about 987,400 records from Nestlé's Entra ID directory, and BleepingComputer found matching directory entries in both groups' samples. These figures are the groups' own. Nestlé first said it was investigating with outside experts and that operations continued normally. In an update reported on 10 December by Interesting Engineering, it confirmed that unauthorised parties had accessed company data, including employee information and some consumer and partner data, said the incident was contained and that it was informing the authorities and, where appropriate, the people concerned. It has not said how many people are affected or how the intruders got in. Watson reported on 12 December that Emperador had published an archive of about 17 GB on 11 December; Nestlé declined to comment on it and has not confirmed the ransom demand."
+      "summary": "The Emperador extortion group listed Nestlé on its leak site on 6 December 2026, saying it held several hundred thousand internal files and demanding 80 million US dollars; on 8 December a second group, The Cabal, posted a copy of Nestlé's Entra ID directory. According to Interesting Engineering (10 December), Nestlé confirmed unauthorised access to company data, including employee information and some consumer and partner data, and said the incident was contained. Watson reported that Emperador published about 17 GB on 11 December; Nestlé has not confirmed the ransom demand. In a notice of 12 December, Nestlé Korea said the attack on Nestlé's global systems exposed data held for Korea, with access from about 19 to 28 November, confirmed around 9 December: names, dates of birth, contact details, addresses and job-application data (Daily Secu). Have I Been Pwned, which loaded the directory on 20 December, counts over 1 million unique email addresses from nearly 1 million employee and guest accounts, with names, phone numbers, job titles, employers and locations. Nestlé has given no count."
     },
     "fr": {
       "title": "Nestlé confirme un accès à ses données après la revendication d'Emperador",
-      "summary": "Le groupe d'extorsion Emperador a inscrit Nestlé sur son site de fuite le 6 décembre 2026, disant détenir plusieurs centaines de milliers de fichiers internes et réclamant 80 millions de dollars ; le 8 décembre, un second groupe, The Cabal, a publié une archive d'environ 987 400 entrées de l'annuaire Entra ID de Nestlé selon lui, et BleepingComputer a trouvé des entrées concordantes dans les échantillons des deux groupes. Ces chiffres sont ceux des groupes. Nestlé a d'abord dit enquêter avec des experts externes, ses activités se poursuivant normalement. Dans une mise à jour rapportée le 10 décembre par Interesting Engineering, l'entreprise a confirmé que des tiers non autorisés avaient accédé à des données, dont des informations sur ses salariés et certaines données de consommateurs et de partenaires, a dit l'incident maîtrisé et informer les autorités et, le cas échéant, les personnes concernées. Elle n'a précisé ni le nombre de personnes touchées ni le mode d'intrusion. Selon watson, le 12 décembre, Emperador a publié le 11 décembre une archive d'environ 17 Go ; Nestlé n'a pas souhaité la commenter et n'a pas confirmé la rançon réclamée."
+      "summary": "Le groupe d'extorsion Emperador a inscrit Nestlé sur son site de fuite le 6 décembre 2026, disant détenir plusieurs centaines de milliers de fichiers internes et réclamant 80 millions de dollars ; le 8 décembre, un second groupe, The Cabal, a publié une copie de l'annuaire Entra ID de Nestlé. Selon Interesting Engineering (10 décembre), Nestlé a confirmé un accès non autorisé à des données, dont des informations sur ses salariés et certaines données de consommateurs et de partenaires, et a dit l'incident maîtrisé. Selon watson, Emperador a publié environ 17 Go le 11 décembre ; Nestlé n'a pas confirmé la rançon. Dans un avis du 12 décembre, Nestlé Corée indique que l'attaque contre les systèmes mondiaux du groupe a exposé des données détenues pour la Corée, avec un accès du 19 au 28 novembre environ, constaté vers le 9 décembre : noms, dates de naissance, coordonnées, adresses et données de candidature (Daily Secu). Have I Been Pwned, qui a chargé l'annuaire le 20 décembre, y compte plus d'un million d'adresses uniques issues de près d'un million de comptes de salariés et d'invités, avec noms, téléphones, fonctions, employeurs et lieux. Nestlé n'a donné aucun chiffre."
     }
   },
   "publishedAt": "2026-12-06T12:00:00.000Z",
   "createdAt": "2026-12-07T05:50:04.756Z",
-  "updatedAt": "2026-12-14T05:46:16.471Z"
+  "updatedAt": "2026-12-22T06:00:00.000Z"
 }

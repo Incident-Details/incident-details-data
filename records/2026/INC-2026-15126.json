@@ -18,11 +18,19 @@
   "sectors": [
     "unknown"
   ],
+  "countries": [
+    "CH",
+    "IT"
+  ],
   "tags": [
     "ransomware",
     "leak-site",
     "ven0m"
   ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "credentials"
+  },
   "victim": {
     "name": "letunnel.com"
   },
@@ -46,19 +54,21 @@
     "ransomlook": "ven0m|Letunnel.com"
   },
   "references": [
-    "https://www.ransomlook.io/group/ven0m"
+    "https://www.ransomlook.io/group/ven0m",
+    "https://www.cyberattaque.org/tunnel-du-grand-saint-bernard-les-donnees-sensibles-de-la-salle-de-commande-exposees-apres-une-cyberattaque/",
+    "https://www.letunnel.com/"
   ],
   "texts": {
     "en": {
-      "title": "letunnel.com ransomware attack (Ven0m, 2026)",
-      "summary": "letunnel.com was named on the Ven0m data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Grand-Saint-Bernard road tunnel: Ven0m releases maintenance software and staff data",
+      "summary": "Ven0m listed letunnel.com, the website of the Grand-Saint-Bernard road tunnel between Switzerland and Italy, on its leak site on 20 December 2026, as RansomLook recorded. Cyberattaque.org reported on 19 December that the group had released a 30.9 MB archive of 3,241 files, in which it found the source code of the tunnel's maintenance-management software, private keys and certificates, and a 33-table database holding staff data and bcrypt password hashes. Ven0m also claims to hold credentials for the tunnel's control room, which has not been verified, and says the data came from its compromise of a Swiss IT provider since 13 December. Cyberattaque.org found no sign that the tunnel's installations were taken over or its operation disrupted, and no statement from the operator has been reported."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre letunnel.com (Ven0m, 2026)",
-      "summary": "letunnel.com a été désigné sur le site de fuite (extorsion) du groupe Ven0m le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Tunnel routier du Grand-Saint-Bernard : Ven0m diffuse un logiciel de maintenance et des données du personnel",
+      "summary": "Ven0m a inscrit letunnel.com, site du tunnel routier du Grand-Saint-Bernard entre la Suisse et l’Italie, sur son site de fuite le 20 décembre 2026, selon le relevé de RansomLook. Cyberattaque.org a rapporté le 19 décembre que le groupe avait diffusé une archive de 30,9 Mo et 3 241 fichiers, dans laquelle il a trouvé le code source du logiciel de gestion de la maintenance du tunnel, des clés privées et des certificats, ainsi qu’une base de données de 33 tables contenant des données du personnel et des empreintes de mots de passe bcrypt. Ven0m affirme aussi détenir des identifiants de la salle de commande, ce qui n’a pas été vérifié, et dit avoir obtenu ces données en compromettant depuis le 13 décembre un prestataire informatique suisse. Cyberattaque.org n’a relevé aucun signe de prise de contrôle des installations ni de perturbation de l’exploitation, et aucune déclaration de l’exploitant n’a été rapportée."
     }
   },
   "publishedAt": "2026-12-20T12:00:00.000Z",
   "createdAt": "2026-12-20T05:52:14.529Z",
-  "updatedAt": "2026-12-20T05:52:14.529Z"
+  "updatedAt": "2026-12-22T06:00:00.000Z"
 }

@@ -19,6 +19,8 @@
     "CH"
   ],
   "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
     "disrupted": true
   },
   "victim": {
@@ -33,19 +35,20 @@
   ],
   "references": [
     "https://www.watson.ch/schweiz/digital/444510092-cyberangriff-auf-softwareanbieter-abacus",
-    "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff"
+    "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff",
+    "https://www.leaderdigital.ch/news/hacker-erbeuten-e-mails-und-kontaktdaten-17102.html"
   ],
   "texts": {
     "en": {
       "title": "Abacus Research hit by ongoing cyberattack, EDI services down",
-      "summary": "Swiss business-software vendor Abacus Research said on the evening of 9 December 2026 that it was the target of an ongoing cyberattack which it described as AI-assisted, and that it was fighting it with outside specialists. Several internal servers were taken off the network and one server was isolated, leaving its customers' E-Business and EDI (electronic document exchange) services unavailable; the company says its Abacus ERP software is not affected and that customer impact is limited to those services. It has informed the Federal Office for Cybersecurity and the Federal Data Protection Commissioner and is preparing a police complaint; it has not said whether data was taken or who is behind the attack."
+      "summary": "Swiss business-software vendor Abacus Research said on the evening of 9 December 2026 that it was the target of an ongoing cyberattack which it described as AI-assisted, and that it was fighting it with outside specialists. Several internal servers were taken off the network and one server was isolated, leaving its customers' E-Business and EDI (electronic document exchange) services unavailable; the company says its Abacus ERP software is not affected. It informed the Federal Office for Cybersecurity and the Federal Data Protection Commissioner and is preparing a police complaint. On 14 December its management said the attackers had taken emails and contact details of employees and sales partners, only a few emails having left the targeted mail server thanks to monitoring, without saying how much; it said it had no sign that customer data, invoices or orders left its systems. Automated document exchange was available again, while the document portal and new user accounts remained restricted, LEADER Digital reported. No attacker has been named."
     },
     "fr": {
       "title": "Abacus Research visé par une cyberattaque en cours, services EDI coupés",
-      "summary": "L’éditeur suisse de logiciels de gestion Abacus Research a annoncé le 9 décembre 2026 au soir être la cible d’une cyberattaque toujours en cours, qu’il dit assistée par l’intelligence artificielle, et la combattre avec des spécialistes externes. Plusieurs serveurs internes ont été déconnectés du réseau et un serveur isolé, ce qui rend indisponibles les services E-Business et EDI (échange électronique de documents) de ses clients ; l’entreprise affirme que son logiciel ERP Abacus n’est pas touché et que l’impact pour les clients se limite à ces services. Elle a informé l’Office fédéral de la cybersécurité et le Préposé fédéral à la protection des données et prépare une plainte pénale ; elle n’a pas dit si des données ont été dérobées ni qui est derrière l’attaque."
+      "summary": "L’éditeur suisse de logiciels de gestion Abacus Research a annoncé le 9 décembre 2026 au soir être la cible d’une cyberattaque en cours, qu’il dit assistée par l’intelligence artificielle, et la combattre avec des spécialistes externes. Plusieurs serveurs internes ont été déconnectés et un serveur isolé, ce qui a rendu indisponibles les services E-Business et EDI (échange électronique de documents) de ses clients ; l’entreprise affirme que son ERP Abacus n’est pas touché. Elle a informé l’Office fédéral de la cybersécurité et le Préposé fédéral à la protection des données et prépare une plainte pénale. Le 14 décembre, la direction a indiqué que les attaquants avaient dérobé des e-mails et des coordonnées de salariés et de partenaires commerciaux, la surveillance n’ayant laissé sortir que quelques e-mails du serveur de messagerie visé, sans en préciser l’ampleur ; elle dit n’avoir aucun indice que des données clients, factures ou commandes soient sorties. L’échange automatisé de documents fonctionnait de nouveau, le portail de documents et la création de comptes restant limités, selon LEADER Digital. Aucun attaquant n’a été nommé."
     }
   },
   "publishedAt": "2026-12-10T06:01:15.640Z",
   "createdAt": "2026-12-10T06:01:15.641Z",
-  "updatedAt": "2026-12-10T06:01:15.641Z"
+  "updatedAt": "2026-12-22T07:00:00.000Z"
 }

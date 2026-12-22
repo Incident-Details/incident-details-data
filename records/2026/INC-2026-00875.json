@@ -8,7 +8,13 @@
   "disclosedOn": "2026-11-06",
   "occurredOn": "2026-03-26",
   "classification": {
-    "confidence": "confirmed"
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "insider",
+    "actorType": "insider",
+    "causes": [
+      "ICE-601"
+    ]
   },
   "sectors": [
     "healthcare"
@@ -18,6 +24,10 @@
   ],
   "figures": {
     "peopleAffected": 2760238
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
   },
   "victim": {
     "name": "Premise Health"
@@ -31,19 +41,20 @@
   ],
   "references": [
     "https://oag.ca.gov/privacy/databreach/list",
-    "https://justice.oregon.gov/consumer/databreach/"
+    "https://justice.oregon.gov/consumer/databreach/",
+    "https://www.hipaajournal.com/premise-health-telecare-corp-enara-health-data-breaches/"
   ],
   "texts": {
     "en": {
-      "title": "Premise Health: breach affecting 2,760,238 people, filed with 2 US state regulators",
-      "summary": "Premise Health Holding Corp notified the California Attorney General and the Oregon Department of Justice of a breach affecting 2,760,238 people, which the filings date to 26 March 2026. The first filing on record is dated 6 November 2026. This record is built from the regulators' registers alone and says nothing they do not."
+      "title": "Premise Health: former employee copied data of 2.76 million patients",
+      "summary": "Premise Health Holding Corp of Brentwood, Tennessee, notified the California Attorney General and the Oregon Department of Justice of a breach affecting 2,760,238 people, first filed on 6 November 2026. According to its notice, as reported by The HIPAA Journal on 21 December, a former employee began copying company data without authorisation on 26 March 2026; Premise identified the insider theft on 18 September and had preliminary results of its review of the data on 14 October. It revoked the employee's credentials, terminated the employee, notified law enforcement and mailed letters to the people affected. The data include names, addresses, dates of birth, Social Security and other government ID numbers, health insurance information and diagnosis and treatment information. The HHS breach portal lists 2,760,000 people affected; Premise says it has not identified any misuse of the data."
     },
     "fr": {
-      "title": "Premise Health : violation touchant 2 760 238 personnes, déclarée à 2 autorités d’États américains",
-      "summary": "Premise Health Holding Corp a déclaré au procureur général de Californie et au ministère de la Justice de l’Oregon une violation touchant 2 760 238 personnes, que les déclarations datent du 26 mars 2026. La première déclaration recensée est datée du 6 novembre 2026. Cette fiche repose sur les seuls registres des autorités et ne dit rien de plus qu’eux."
+      "title": "Premise Health : un ancien salarié a copié les données de 2,76 millions de patients",
+      "summary": "Premise Health Holding Corp, basée à Brentwood (Tennessee), a déclaré au procureur général de Californie et au ministère de la Justice de l’Oregon une violation touchant 2 760 238 personnes, la première déclaration datant du 6 novembre 2026. Selon sa notification, rapportée par The HIPAA Journal le 21 décembre, un ancien salarié a commencé à copier des données de l’entreprise sans autorisation le 26 mars 2026 ; Premise a découvert ce vol interne le 18 septembre et obtenu les premiers résultats de l’analyse des données le 14 octobre. Elle a révoqué les accès du salarié, l’a licencié, a prévenu les forces de l’ordre et envoyé des lettres aux personnes concernées. Les données comprennent noms, adresses, dates de naissance, numéros de sécurité sociale et autres numéros d’identité officiels, informations d’assurance santé et informations de diagnostic et de traitement. Le portail du HHS recense 2 760 000 personnes touchées ; Premise dit n’avoir relevé aucun usage abusif des données."
     }
   },
   "publishedAt": "2026-11-28T11:16:11.715Z",
   "createdAt": "2026-11-28T11:16:11.717Z",
-  "updatedAt": "2026-11-28T21:33:22.391Z"
+  "updatedAt": "2026-12-22T06:00:00.000Z"
 }

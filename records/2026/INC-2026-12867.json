@@ -7,6 +7,7 @@
     "hash": "af73c9bd2d33676f7da2512e3718bd1762f894abae7174d5ee9792fada5fb8f3"
   },
   "disclosedOn": "2026-12-02",
+  "occurredOn": "2026-11-15",
   "confirmedOn": "2026-12-02",
   "classification": {
     "confidence": "confirmed",
@@ -37,19 +38,23 @@
     }
   ],
   "references": [
-    "https://www.cyberattaque.org/yazio-une-cyberattaque-expose-le-poids-et-les-objectifs-alimentaires-de-ses-utilisateurs/"
+    "https://www.cyberattaque.org/yazio-une-cyberattaque-expose-le-poids-et-les-objectifs-alimentaires-de-ses-utilisateurs/",
+    "https://www.secnews.gr/761107/yazio-diarroi-dedomenon-265-ekatommyrion-christon/",
+    "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+    "https://oag.ca.gov/ecrime/databreach/reports/sb24-634656",
+    "https://openclassactions.com/news/data-breaches/yazio-data-breach-2026.php"
   ],
   "texts": {
     "en": {
       "title": "Yazio: intruder accesses users' weight, height and dietary goals",
-      "summary": "Yazio, the German calorie-tracking app published by YAZIO GmbH in Erfurt, began notifying users by email on 2 December 2026 that an intruder had accessed an environment used for data analysis in mid-November, using compromised technical credentials, according to the notification as reported by Cyberattaque.org. Depending on the user, the data concerned includes email addresses, names, dates of birth, weight and height, dietary goals, some physical-activity information, billing and subscription information and data from connected services such as Polar. Yazio said passwords and bank details were not compromised and no account data was altered or deleted, that it had blocked the access and replaced the compromised credentials and keys, and it gave no number of users affected."
+      "summary": "Yazio, the German calorie-tracking app published by YAZIO GmbH in Erfurt, began notifying users by email on 2 December 2026 that an intruder had accessed an environment used for data analysis in mid-November, using compromised technical credentials, according to the notification as reported by Cyberattaque.org. Depending on the user, the data concerned includes email addresses, names, dates of birth, weight and height, dietary goals, some physical-activity information, billing and subscription information and data from connected services such as Polar. Yazio said passwords and bank details were not compromised and no account data was altered or deleted, that it had blocked the access and replaced the compromised credentials and keys. Its filing with the California Attorney General, listed on 17 December, gives 15 and 16 November 2026 as the dates of the breach; neither the filing nor the notice gives a number of users affected."
     },
     "fr": {
       "title": "Yazio : un intrus accède au poids, à la taille et aux objectifs alimentaires d’utilisateurs",
-      "summary": "Yazio, l’application allemande de suivi des calories éditée par YAZIO GmbH à Erfurt, a commencé le 2 décembre 2026 à prévenir des utilisateurs par e-mail qu’un intrus avait accédé mi-novembre à un environnement destiné à l’analyse de données, à l’aide d’identifiants techniques compromis, selon la notification rapportée par Cyberattaque.org. Selon les utilisateurs, les données concernées comprennent adresses électroniques, noms, dates de naissance, poids et taille, objectifs alimentaires, certaines informations d’activité physique, informations de facturation et d’abonnement et données issues de services connectés comme Polar. Yazio affirme que les mots de passe et les coordonnées bancaires n’ont pas été compromis et qu’aucune donnée de compte n’a été modifiée ou supprimée, dit avoir bloqué l’accès et remplacé les identifiants et clés compromis, et ne donne aucun nombre d’utilisateurs touchés."
+      "summary": "Yazio, l’application allemande de suivi des calories éditée par YAZIO GmbH à Erfurt, a commencé le 2 décembre 2026 à prévenir des utilisateurs par e-mail qu’un intrus avait accédé mi-novembre à un environnement destiné à l’analyse de données, à l’aide d’identifiants techniques compromis, selon la notification rapportée par Cyberattaque.org. Selon les utilisateurs, les données concernées comprennent adresses électroniques, noms, dates de naissance, poids et taille, objectifs alimentaires, certaines informations d’activité physique, informations de facturation et d’abonnement et données issues de services connectés comme Polar. Yazio affirme que les mots de passe et les coordonnées bancaires n’ont pas été compromis et qu’aucune donnée de compte n’a été modifiée ou supprimée, et dit avoir bloqué l’accès et remplacé les identifiants et clés compromis. Sa déclaration au procureur général de Californie, enregistrée le 17 décembre, situe l’intrusion les 15 et 16 novembre 2026 ; ni cette déclaration ni la notification ne donnent de nombre d’utilisateurs touchés."
     }
   },
   "publishedAt": "2026-12-05T03:04:25.216Z",
   "createdAt": "2026-12-05T03:04:25.217Z",
-  "updatedAt": "2026-12-05T03:04:25.217Z"
+  "updatedAt": "2026-12-22T06:00:00.000Z"
 }

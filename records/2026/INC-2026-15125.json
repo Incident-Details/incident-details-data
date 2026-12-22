@@ -6,11 +6,15 @@
     "hash": "e880178358b1d548d1dae8662014322c976c437bae7423de086835460d5f1fdd"
   },
   "disclosedOn": "2026-12-20",
+  "confirmedOn": "2026-12-20",
   "claim": {
-    "claimedOn": "2026-12-20"
+    "claimedOn": "2026-12-20",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-20",
+    "responseSource": "https://frenchbreaches.com/alertes/commune-liddes-cyberattaque-fuite-donnees-habitants-valais-mxwelsvuficywcvc8u"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
@@ -18,11 +22,19 @@
   "sectors": [
     "public-administration"
   ],
+  "countries": [
+    "CH"
+  ],
   "tags": [
     "ransomware",
     "leak-site",
     "ven0m"
   ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": false
+  },
   "victim": {
     "name": "City of Liddes"
   },
@@ -46,19 +58,22 @@
     "ransomlook": "ven0m|City of Liddes"
   },
   "references": [
-    "https://www.ransomlook.io/group/ven0m"
+    "https://www.ransomlook.io/group/ven0m",
+    "https://frenchbreaches.com/alertes/commune-liddes-cyberattaque-fuite-donnees-habitants-valais-mxwelsvuficywcvc8u",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc2RVSWZTSXZhVFhUbHAwWWNpQ3lyMlNZV0JkOFVpaGhvNWNtV1VZVk1jNDNvWjdvODE0c3NxUWNzRWdvR2ZnQk44RktfY3k0SGpKd3Q2eHdNaWZhM2wzNnJsOHBiY3RkYnRfVjlTVHRDRFVoTWJOejh2TmFOOFdjMVFUMUJfUjB6a2pSNmwtWWZxcktQYVlaOGw3RXJZSFBqNlFtcVl0R01rUlgzZWU0MXNB?oc=5",
+    "https://www.cyberattaque.org/valais-les-donnees-des-employes-de-letat-en-fuite-apres-une-cyberattaque/"
   ],
   "texts": {
     "en": {
-      "title": "City of Liddes ransomware attack (Ven0m, 2026)",
-      "summary": "City of Liddes was named on the Ven0m data-leak (extortion) site on 20 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Liddes municipality confirms theft of personal data after Ven0m claim",
+      "summary": "The Ven0m extortion group listed \"City of Liddes\" on its leak site on 20 December 2026, as RansomLook recorded; the name refers to the commune of Liddes in the Entremont district of Valais, Switzerland. According to FrenchBreaches, mayor Tiziana Lattion told the Keystone-ATS news agency on 20 December that personal data had been stolen, data she does not consider sensitive, that a complaint had been filed and that municipal services were not disrupted. Ven0m says it holds an archive of about 2.8 GB with a register of 4,566 residents and landowners and 635 organisations, 1,436 citizen-portal accounts, 6,670 staff time records, 475 documents and data linking minors to their guardians; Cyberattaque.org and FrenchBreaches say these contents have not been independently checked and that the number of people affected is not established. Ven0m links the theft to its compromise of a Swiss IT provider used by the commune, which the commune has not commented on."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre City of Liddes (Ven0m, 2026)",
-      "summary": "City of Liddes a été désigné sur le site de fuite (extorsion) du groupe Ven0m le 20 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "La commune de Liddes confirme un vol de données personnelles après la revendication de Ven0m",
+      "summary": "Le groupe d’extorsion Ven0m a inscrit « City of Liddes » sur son site de fuite le 20 décembre 2026, selon le relevé de RansomLook ; il s’agit de la commune de Liddes, dans le district d’Entremont (Valais, Suisse). Selon FrenchBreaches, la présidente de la commune, Tiziana Lattion, a déclaré le 20 décembre à l’agence Keystone-ATS que des données personnelles avaient été dérobées, des données qu’elle juge non sensibles, qu’une plainte avait été déposée et que les services communaux n’étaient pas perturbés. Ven0m dit détenir une archive d’environ 2,8 Go comprenant un registre de 4 566 habitants et propriétaires et de 635 organisations, 1 436 comptes du guichet en ligne, 6 670 relevés d’heures du personnel, 475 documents et des données reliant des mineurs à leurs représentants légaux ; Cyberattaque.org et FrenchBreaches précisent que ce contenu n’a pas été vérifié de manière indépendante et que le nombre de personnes touchées n’est pas établi. Ven0m relie ce vol à la compromission d’un prestataire informatique suisse de la commune, sur laquelle celle-ci ne s’est pas exprimée."
     }
   },
   "publishedAt": "2026-12-20T12:00:00.000Z",
   "createdAt": "2026-12-20T05:52:14.460Z",
-  "updatedAt": "2026-12-20T05:52:14.460Z"
+  "updatedAt": "2026-12-22T06:00:00.000Z"
 }

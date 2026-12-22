@@ -24,6 +24,9 @@
   "countries": [
     "KR"
   ],
+  "figures": {
+    "peopleAffected": 668
+  },
   "harm": {
     "data": "stolen",
     "sensitivity": "credentials"
@@ -39,19 +42,20 @@
     }
   ],
   "references": [
-    "https://www.boannews.com/news/articleView.html?idxno=147887"
+    "https://www.boannews.com/news/articleView.html?idxno=147887",
+    "https://m.ceoscoredaily.com/page/view/2026120916334846688"
   ],
   "texts": {
     "en": {
       "title": "SOOP: SQL injection in its store exposes member data and tokens",
-      "summary": "South Korean streaming platform SOOP said in a notice reported by Boan News on 9 December 2026 that an unauthorised attacker used an SQL injection flaw in the partner-management function of its SOOP Store commerce service on 6 December to reach its database and take some members' data. According to the company's review of web logs, the data included user IDs, points and activity records, store member and order details, global account transfer records, and access and refresh tokens used by partner apps, linked external services and global account transfers. SOOP says it fixed the flaw, blocked the attacker's IP, revoked the leaked tokens, replaced its partner authentication secret and reported the incident to KISA in the early hours of 7 December; it has not said how many members are affected."
+      "summary": "South Korean streaming platform SOOP said in a notice reported by Boan News on 9 December 2026 that an unauthorised attacker used an SQL injection flaw in the partner-management function of its SOOP Store commerce service on 6 December to reach its database and take some members' data: user IDs, points and activity records, store member and order details, global account transfer records, and access and refresh tokens used by partner apps, linked external services and global account transfers. SOOP says it fixed the flaw, blocked the attacker's IP, revoked the leaked tokens, replaced its partner authentication secret and reported the incident to KISA in the early hours of 7 December. Its notice put the number of affected users at 668 after removing duplicates, dated the attack to around 8 am on 6 December, confirmed by its monitoring around 3 pm, and said no secondary harm had been reported, CEO Score Daily said."
     },
     "fr": {
       "title": "SOOP : une injection SQL dans sa boutique expose données et jetons",
-      "summary": "La plateforme sud-coréenne de diffusion en direct SOOP a indiqué dans un avis, rapporté par Boan News le 9 décembre 2026, qu’un attaquant non autorisé avait exploité le 6 décembre une faille d’injection SQL dans la fonction de gestion des partenaires de son service marchand SOOP Store pour atteindre sa base de données et en extraire des données de certains membres. D’après l’analyse des journaux web par l’entreprise, il s’agit des identifiants, des points et historiques d’activité, des informations de membres et de commandes de la boutique, des historiques de transfert de comptes internationaux, ainsi que des jetons d’accès et de rafraîchissement utilisés par les applications partenaires, les services externes liés et les transferts de comptes. SOOP dit avoir corrigé la faille, bloqué l’adresse IP de l’attaquant, révoqué les jetons divulgués, remplacé son secret d’authentification des partenaires et signalé l’incident à la KISA dans la nuit du 7 décembre ; elle n’a pas précisé le nombre de membres touchés."
+      "summary": "La plateforme sud-coréenne de diffusion en direct SOOP a indiqué dans un avis, rapporté par Boan News le 9 décembre 2026, qu’un attaquant non autorisé avait exploité le 6 décembre une faille d’injection SQL dans la fonction de gestion des partenaires de sa boutique SOOP Store pour atteindre sa base de données et en extraire des données de membres : identifiants, points et historiques d’activité, informations de membres et de commandes, historiques de transfert de comptes internationaux, ainsi que jetons d’accès et de rafraîchissement utilisés par les applications partenaires et les services liés. SOOP dit avoir corrigé la faille, bloqué l’adresse IP de l’attaquant, révoqué les jetons, remplacé son secret d’authentification des partenaires et signalé l’incident à la KISA dans la nuit du 7 décembre. Son avis chiffre à 668 les utilisateurs touchés, doublons exclus, situe l’attaque vers 8 h le 6 décembre et sa confirmation par sa surveillance vers 15 h, et ne fait état d’aucun préjudice secondaire, selon CEO Score Daily."
     }
   },
   "publishedAt": "2026-12-10T06:01:16.373Z",
   "createdAt": "2026-12-10T06:01:16.374Z",
-  "updatedAt": "2026-12-10T06:01:16.374Z"
+  "updatedAt": "2026-12-22T07:00:00.000Z"
 }

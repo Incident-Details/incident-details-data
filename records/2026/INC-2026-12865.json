@@ -11,7 +11,12 @@
   "classification": {
     "confidence": "confirmed",
     "impact": "data-theft",
-    "responseStatus": "ongoing"
+    "vector": "supply-chain",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-401",
+      "ICE-201"
+    ]
   },
   "sectors": [
     "transportation"
@@ -34,19 +39,21 @@
     }
   ],
   "references": [
-    "https://www.portofrotterdam.com/en/news-and-press-releases/port-rotterdam-authority-investigates-cyber-incident"
+    "https://www.portofrotterdam.com/en/news-and-press-releases/port-rotterdam-authority-investigates-cyber-incident",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcVB0UU1adDhBcHM1clEySFFpd21TWGJ2eTJPenVfM0FhUGpWdzNBUGEyNU5JNlZ1LUhySXpjU1JnWF9xV09QSk14bWtmc09GdkRrRUdjM1RmUTZTU3ZodGkwWjBrQ3BYenZFYVJEbW1FSU5TT1R4Qlc1RDgwSTV4U3NSOTRFa2JwVkxZN2o1WkdOazdkVkdhdGhOTXpJX210a1AxNnNPaGptLXdzSm9xbGo0ekdkckpHTXppNlAtTTAzUzY2WDVsUXNNOA?oc=5",
+    "https://www.portofrotterdam.com/en/news-and-press-releases/investigation-cyber-incident-port-rotterdam-authority-completed"
   ],
   "texts": {
     "en": {
-      "title": "Port of Rotterdam Authority: employees' business contact details accessed",
-      "summary": "The Port of Rotterdam Authority said on 30 November 2026 that it was investigating a cyber incident in which personal data of its employees was accessed: names, job titles, business telephone numbers and email addresses. It said it had taken immediate measures to protect its internal systems, informed its staff and brought in external specialists. According to the port authority, the handling of shipping traffic is not affected, and nothing indicates that other parties in the port area were hit or that customer or supplier data was accessed; it has not said how the incident happened, when, or how many employees are concerned."
+      "title": "Port of Rotterdam Authority: employee data accessed through a supplier's unpatched platform",
+      "summary": "The Port of Rotterdam Authority said on 30 November 2026 that it was investigating a cyber incident in which personal data of its employees was accessed: names, job titles, business telephone numbers and email addresses; it said the handling of shipping traffic was not affected. On 18 December it announced that its investigation was complete: the intruder had entered parts of its digital environment through a vulnerability in a digital platform managed by one of its service providers, because a necessary security update had not been applied in time. Personal data and business information relating to employees were affected; it found no indication that data of clients, suppliers or other business contacts was compromised and no evidence of misuse. It has informed the relevant authorities and the people concerned, tightened access rights and seen no further suspicious activity; who carried out the attack is not yet known."
     },
     "fr": {
-      "title": "Autorité portuaire de Rotterdam : des coordonnées professionnelles d’employés consultées",
-      "summary": "L’Autorité portuaire de Rotterdam a indiqué le 30 novembre 2026 enquêter sur un incident de cybersécurité au cours duquel des données personnelles de ses employés ont été consultées : noms, fonctions, numéros de téléphone professionnels et adresses électroniques. Elle dit avoir pris des mesures immédiates pour protéger ses systèmes internes, informé son personnel et fait appel à des spécialistes externes. Selon l’autorité portuaire, la gestion du trafic maritime n’est pas affectée et rien n’indique que d’autres acteurs de la zone portuaire aient été touchés ni que des données de clients ou de fournisseurs aient été consultées ; elle n’a précisé ni l’origine de l’incident, ni sa date, ni le nombre d’employés concernés."
+      "title": "Autorité portuaire de Rotterdam : données d'employés consultées via la plateforme non corrigée d'un prestataire",
+      "summary": "L’Autorité portuaire de Rotterdam a indiqué le 30 novembre 2026 enquêter sur un incident de cybersécurité au cours duquel des données personnelles de ses employés ont été consultées : noms, fonctions, numéros de téléphone professionnels et adresses électroniques ; selon elle, la gestion du trafic maritime n’était pas affectée. Le 18 décembre, elle a annoncé la fin de son enquête : l’intrus a pénétré dans une partie de son environnement numérique par une vulnérabilité d’une plateforme gérée par l’un de ses prestataires, une mise à jour de sécurité nécessaire n’ayant pas été appliquée à temps. Des données personnelles et des informations professionnelles relatives aux employés ont été touchées ; rien n’indique que des données de clients, de fournisseurs ou d’autres relations d’affaires aient été compromises, ni qu’il y ait eu un usage abusif. Elle a informé les autorités compétentes et les personnes concernées, renforcé les droits d’accès et n’a plus constaté d’activité suspecte ; l’auteur de l’attaque n’est pas encore identifié."
     }
   },
   "publishedAt": "2026-12-05T03:04:25.081Z",
   "createdAt": "2026-12-05T03:04:25.082Z",
-  "updatedAt": "2026-12-05T03:04:25.082Z"
+  "updatedAt": "2026-12-22T06:00:00.000Z"
 }

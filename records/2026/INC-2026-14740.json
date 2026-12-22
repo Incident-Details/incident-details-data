@@ -6,17 +6,24 @@
     "hash": "2dd77e9848775d1f057288b7ffbb26bec3f138e491c161e84286626246ad0a55"
   },
   "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
   "claim": {
-    "claimedOn": "2026-12-17"
+    "claimedOn": "2026-12-17",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-17",
+    "responseSource": "https://en.ara.cat/economy/wave-of-cyberattacks-affects-companies-and-institutions_1_5948647.html"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
     "unknown"
+  ],
+  "countries": [
+    "ES"
   ],
   "tags": [
     "ransomware",
@@ -46,19 +53,21 @@
     "ransomlook": "vortex|Grifols"
   },
   "references": [
-    "https://www.ransomlook.io/group/vortex"
+    "https://www.ransomlook.io/group/vortex",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE1RcERrS3NMdEsxMHhFRjhKeHNFa1Q1LVJ6ckNVeTUwWGdvTE9tMnl6Z3RCU21UQU1sd3NpR0lGUVEzenhKTzFROG52eWliX0hqWS1fVnNFMG1qUVJvWVMtRTBVZmF2VDI5NHp4bzVBZ1dCdnVr?oc=5",
+    "https://en.ara.cat/economy/wave-of-cyberattacks-affects-companies-and-institutions_1_5948647.html"
   ],
   "texts": {
     "en": {
-      "title": "Grifols ransomware attack (Vortex, 2026)",
-      "summary": "Grifols was named on the Vortex data-leak (extortion) site on 17 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Grifols confirms a cybersecurity incident after Vortex listing",
+      "summary": "The Vortex extortion group listed Grifols on its leak site on 17 December 2026, as RansomLook recorded. In a statement issued on Thursday 17 December and reported by Ara, Grifols said it had identified a cybersecurity incident and was continuing to analyse its exact scope in order to notify those affected and keep all interested parties informed. Grifols did not mention the group, and has not said whether data was taken or how many people are concerned."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Grifols (Vortex, 2026)",
-      "summary": "Grifols a été désigné sur le site de fuite (extorsion) du groupe Vortex le 17 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Grifols confirme un incident de cybersécurité après sa mise en cause par Vortex",
+      "summary": "Le groupe d’extorsion Vortex a inscrit Grifols sur son site de fuite le 17 décembre 2026, selon le relevé de RansomLook. Dans un communiqué publié le jeudi 17 décembre et rapporté par Ara, Grifols a indiqué avoir détecté un incident de cybersécurité et poursuivre l’analyse de sa portée exacte afin d’informer les personnes concernées et de tenir informées toutes les parties intéressées. Grifols n’a pas mentionné le groupe et n’a pas dit si des données avaient été emportées ni combien de personnes étaient concernées."
     }
   },
   "publishedAt": "2026-12-17T12:00:00.000Z",
   "createdAt": "2026-12-19T05:48:54.457Z",
-  "updatedAt": "2026-12-19T05:48:54.457Z"
+  "updatedAt": "2026-12-22T06:00:00.000Z"
 }

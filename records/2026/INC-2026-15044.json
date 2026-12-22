@@ -26,6 +26,7 @@
   ],
   "harm": {
     "data": "stolen",
+    "sensitivity": "basic",
     "disrupted": true
   },
   "victim": {
@@ -39,19 +40,20 @@
     }
   ],
   "references": [
-    "https://www.release.tdnet.info/inbs/140120261214596403.pdf"
+    "https://www.release.tdnet.info/inbs/140120261214596403.pdf",
+    "https://wantedlyinc.com/notice/4.html"
   ],
   "texts": {
     "en": {
       "title": "Wantedly shuts all services after intrusion, personal data taken",
-      "summary": "Wantedly, the Japanese recruiting and business networking platform, said in a TDnet filing on 14 December 2026 that on 13 December an outsider exploited a flaw in one of its service functions to break into its servers and reach its cloud environment and data. The company said it confirmed that some information, including personal data, had been taken, stopped all its services and its production database the same day, revoked credentials and blocked the attacker. It said the scope was still being investigated, that it was emailing affected users, and that it planned to restart services within one to two weeks."
+      "summary": "Wantedly, the Japanese recruiting and business networking platform, said in a TDnet filing on 14 December 2026 that on 13 December an outsider exploited a flaw in one of its service functions to break into its servers and reach its cloud environment and data; it stopped all its services the same day. In a fourth notice on 15 December it said the intruder took system credentials and used them that afternoon to reach its GitHub by another route. Data confirmed as taken includes names and emails of 5,469 Wantedly People users, birth dates and profile details of 876 Wantedly users, and internal IDs of 3,540 Wantedly Hire client staff, 2,395 with emails and 129 with phone numbers; no card numbers. Wantedly said it had filed a preliminary report with the Kanto Telecommunications Bureau, was emailing those affected, and planned to restart Wantedly Hire on 18-21 December and the Wantedly website on 20-22 December, other services undated."
     },
     "fr": {
       "title": "Wantedly coupe tous ses services après une intrusion",
-      "summary": "Wantedly, la plateforme japonaise de recrutement et de réseau professionnel, a indiqué dans un avis TDnet du 14 décembre 2026 que le 13 décembre un tiers avait exploité une faille d'une fonction de ses services pour pénétrer ses serveurs et atteindre son environnement en nuage et ses données. L'entreprise dit avoir constaté que des informations, dont des données personnelles, avaient été prises, et avoir arrêté le jour même tous ses services et sa base de production, révoqué des identifiants et bloqué l'attaquant. Elle précise que l'ampleur est encore à l'étude, qu'elle prévient par e-mail les utilisateurs concernés et qu'elle prévoit de relancer ses services d'ici une à deux semaines."
+      "summary": "Wantedly, la plateforme japonaise de recrutement et de réseau professionnel, a indiqué dans un avis TDnet du 14 décembre 2026 que le 13 décembre un tiers avait exploité une faille d'une fonction de ses services pour pénétrer ses serveurs et atteindre son environnement en nuage et ses données ; elle a arrêté tous ses services le jour même. Dans un quatrième avis, le 15 décembre, elle précise que l'intrus a pris des identifiants système et s'en est servi l'après-midi même pour accéder par une autre voie à son GitHub. Le vol est confirmé pour les noms et e-mails de 5 469 utilisateurs de Wantedly People, les dates de naissance et profils de 876 utilisateurs de Wantedly et les identifiants internes de 3 540 employés de clients de Wantedly Hire, dont 2 395 avec e-mail et 129 avec téléphone ; aucun numéro de carte. Wantedly dit avoir remis un rapport préliminaire au bureau des télécommunications du Kanto, prévenir les personnes touchées par e-mail et prévoir de relancer Wantedly Hire du 18 au 21 décembre et le site Wantedly du 20 au 22, sans date pour les autres services."
     }
   },
   "publishedAt": "2026-12-20T05:51:24.708Z",
   "createdAt": "2026-12-20T05:51:24.709Z",
-  "updatedAt": "2026-12-20T05:51:24.709Z"
+  "updatedAt": "2026-12-22T07:00:00.000Z"
 }
