@@ -1,0 +1,84 @@
+{
+  "id": "INC-2026-15635",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-isoskele-client-desjardins",
+    "hash": "a22729391dd9b6653dded5fa0e35cff464c15b9de1ba428d353d915f4a6573eb"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22",
+    "victimResponse": "none-found",
+    "checkedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "motive": "financial",
+    "actorType": "criminal",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Desjardins"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51305",
+      "name": "Desjardins"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed",
+      "source": "https://www.ransomlook.io/group/brain%20cipher"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51304",
+      "name": "Isoskèle"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15603",
+      "createdAt": "2026-12-23T19:30:37.869Z"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/isoskele-filiale-de-la-poste-visee-par-une-cyberattaque-500-go-de-donnees-revendiques/",
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "Desjardins: password database claimed in the Isoskèle breach",
+      "summary": "The Brain Cipher group, which listed La Poste's data-marketing subsidiary Isoskèle on its leak site on 22 December 2026, names Desjardins among the large client companies whose password databases it says it took. Desjardins has not commented, its own systems are not said to have been breached, and Cyberattaque.org notes that the nature of these credentials, staff, technical or customer accounts, is unknown and that the claim was not verified."
+    },
+    "fr": {
+      "title": "Desjardins : une base de mots de passe revendiquée dans la fuite d'Isoskèle",
+      "summary": "Le groupe Brain Cipher, qui a inscrit le 22 décembre 2026 sur son site de fuite Isoskèle, filiale data marketing de La Poste, cite Desjardins parmi les grandes entreprises clientes dont il affirme détenir des bases de mots de passe. Desjardins ne s'est pas exprimé, ses propres systèmes ne sont pas dits compromis, et Cyberattaque.org relève que la nature de ces identifiants (comptes de collaborateurs, techniques ou de clients) est inconnue et que la revendication n'a pas été vérifiée."
+    }
+  },
+  "publishedAt": "2026-12-23T19:30:37.861Z",
+  "createdAt": "2026-12-23T19:30:37.861Z",
+  "updatedAt": "2026-12-23T19:30:37.861Z"
+}

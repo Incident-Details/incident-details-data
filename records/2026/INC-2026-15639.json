@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-15639",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-seine-saint-denis",
+    "hash": "a4cc377fbc5a9f09c20c67c0a8c84b47c995737134e18e471abdf351242880c8"
+  },
+  "disclosedOn": "2026-12-23",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Département de la Seine-Saint-Denis"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51306",
+      "name": "Département de la Seine-Saint-Denis"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51304",
+      "name": "Isoskèle"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15603",
+      "createdAt": "2026-12-23T19:30:38.794Z"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/isoskele-filiale-de-la-poste-visee-par-une-cyberattaque-500-go-de-donnees-revendiques/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Seine-Saint-Denis department: social-aid recipients' data stolen at Isoskèle",
+      "summary": "Cyberattaque.org reported on 23 December 2026 that the Seine-Saint-Denis department was alerted on 16 December by its provider Isoskèle, a La Poste subsidiary claimed by the Brain Cipher group, that data on elderly and disabled people receiving its social aid had been stolen: identity, postal, phone and email details and the benefits they receive. According to the same report, the department filed a complaint and notified the CNIL. The number of people concerned is not known."
+    },
+    "fr": {
+      "title": "Seine-Saint-Denis : les données de bénéficiaires d'aides sociales volées chez Isoskèle",
+      "summary": "Selon Cyberattaque.org le 23 décembre 2026, le département de la Seine-Saint-Denis aurait été alerté le 16 décembre par son prestataire Isoskèle, filiale de La Poste revendiquée par le groupe Brain Cipher, du vol de données de personnes âgées et handicapées bénéficiaires de ses aides sociales : identité, coordonnées postales, téléphoniques et électroniques et prestations perçues. Le département aurait porté plainte et signalé l'incident à la CNIL. Le nombre de personnes concernées n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-23T19:30:38.788Z",
+  "createdAt": "2026-12-23T19:30:38.789Z",
+  "updatedAt": "2026-12-23T19:30:38.789Z"
+}

@@ -1,0 +1,84 @@
+{
+  "id": "INC-2026-15638",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-isoskele-client-la-poste",
+    "hash": "be15ce753ec5d9b58dbec604bf6350d0a78bb37b3e0f2ff59ab1239345021fc9"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22",
+    "victimResponse": "none-found",
+    "checkedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "motive": "financial",
+    "actorType": "criminal",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "La Poste"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-01929",
+      "name": "La Poste"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed",
+      "source": "https://www.ransomlook.io/group/brain%20cipher"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51304",
+      "name": "Isoskèle"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15603",
+      "createdAt": "2026-12-23T19:30:38.318Z"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/isoskele-filiale-de-la-poste-visee-par-une-cyberattaque-500-go-de-donnees-revendiques/",
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "La Poste: password database claimed in the Isoskèle breach",
+      "summary": "The Brain Cipher group, which listed La Poste's data-marketing subsidiary Isoskèle on its leak site on 22 December 2026, names La Poste among the large client companies whose password databases it says it took. La Poste has not commented, its own systems are not said to have been breached, and Cyberattaque.org notes that the nature of these credentials, staff, technical or customer accounts, is unknown and that the claim was not verified."
+    },
+    "fr": {
+      "title": "La Poste : une base de mots de passe revendiquée dans la fuite d'Isoskèle",
+      "summary": "Le groupe Brain Cipher, qui a inscrit le 22 décembre 2026 sur son site de fuite Isoskèle, filiale data marketing de La Poste, cite La Poste parmi les grandes entreprises clientes dont il affirme détenir des bases de mots de passe. La Poste ne s'est pas exprimé, ses propres systèmes ne sont pas dits compromis, et Cyberattaque.org relève que la nature de ces identifiants (comptes de collaborateurs, techniques ou de clients) est inconnue et que la revendication n'a pas été vérifiée."
+    }
+  },
+  "publishedAt": "2026-12-23T19:30:38.312Z",
+  "createdAt": "2026-12-23T19:30:38.312Z",
+  "updatedAt": "2026-12-23T19:30:38.312Z"
+}
