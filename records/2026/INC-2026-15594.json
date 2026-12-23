@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15594",
+  "state": "published",
+  "source": {
+    "key": "rl:play:oralhome",
+    "hash": "8d60012ab7d5bb994fbd10a2e012fda561fd16e13d476bac258a07e4c419bd9f"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "Oralhome"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51264",
+      "name": "Oralhome"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|Oralhome"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "Oralhome ransomware attack (Play, 2026)",
+      "summary": "Oralhome was named on the Play data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Oralhome (Play, 2026)",
+      "summary": "Oralhome a été désigné sur le site de fuite (extorsion) du groupe Play le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:00.767Z",
+  "updatedAt": "2026-12-23T05:52:00.767Z"
+}

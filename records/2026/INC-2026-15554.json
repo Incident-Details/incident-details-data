@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15554",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:glamera",
+    "hash": "14b64d468048c2752b5c7c81f4501246376e2956cad040261a47b1c55daf0731"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Glamera"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51226",
+      "name": "Glamera"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Glamera"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Glamera ransomware attack (TheGentlemen, 2026)",
+      "summary": "Glamera was named on the TheGentlemen data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Glamera (TheGentlemen, 2026)",
+      "summary": "Glamera a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:51:57.888Z",
+  "updatedAt": "2026-12-23T05:51:57.888Z"
+}

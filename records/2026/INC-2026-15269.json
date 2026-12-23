@@ -2,29 +2,37 @@
   "id": "INC-2026-15269",
   "state": "published",
   "source": {
-    "key": "rl:2027-dataleaks:pacificradiology",
-    "hash": "d8029e5dd83db080e58d9d9992f5d8068ded5fa248ae4da87bce4cc12a5107d9"
+    "key": "id:2026-12-21-rhcnz-medical-imaging",
+    "hash": "e369043151b2b657fb947a796d418c7e8fa0f23c62d02270ffd57dea39a2bb90"
   },
   "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-22",
   "claim": {
     "claimedOn": "2026-12-21"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "healthcare"
+  ],
+  "countries": [
+    "NZ"
   ],
   "tags": [
     "ransomware",
     "leak-site",
     "2027dataleaks"
   ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
   "victim": {
-    "name": "pacificradiology.com"
+    "name": "RHCNZ Medical Imaging"
   },
   "actorNames": [
     "2027 Dataleaks"
@@ -32,33 +40,35 @@
   "parties": [
     {
       "role": "victim",
-      "ref": "ORG-50926",
-      "name": "pacificradiology.com"
+      "ref": "ORG-51169",
+      "name": "RHCNZ Medical Imaging"
     },
     {
       "role": "actor",
       "ref": "ACT-01612",
       "name": "2027 Dataleaks",
-      "basis": "self-claimed"
+      "basis": "self-claimed",
+      "source": "https://www.ransomlook.io/group/2027%20dataleaks"
     }
   ],
   "crosswalk": {
     "ransomlook": "2027 dataleaks|pacificradiology.com"
   },
   "references": [
-    "https://www.ransomlook.io/group/2027%20dataleaks"
+    "https://www.ransomlook.io/group/2027%20dataleaks",
+    "https://www.rnz.co.nz/news/crime-and-justice/3318287/radiology-group-aged-care-hit-by-cyber-attacks"
   ],
   "texts": {
     "en": {
-      "title": "pacificradiology.com ransomware attack (2027 Dataleaks, 2026)",
-      "summary": "pacificradiology.com was named on the 2027 Dataleaks data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "RHCNZ Medical Imaging: patients' details accessed in SharePoint",
+      "summary": "pacificradiology.com was named on the 2027 Dataleaks extortion site on 21 December 2026, as RansomLook recorded. On 22 December RHCNZ Medical Imaging, which runs Auckland, Bay and Pacific Radiology, emailed patients that a cyber incident had given access to a very small percentage of files in a SharePoint system, exposing names, contact details, addresses, NHI numbers, scan types and body parts to be scanned, but not images, clinical reports or card details, RNZ reported. The group notified the Privacy Commissioner and engaged outside specialists; it has not commented on the group's claim or given a number of patients."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre pacificradiology.com (2027 Dataleaks, 2026)",
-      "summary": "pacificradiology.com a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "RHCNZ Medical Imaging : données de patients consultées dans SharePoint",
+      "summary": "pacificradiology.com a été désigné sur le site d'extorsion du groupe 2027 Dataleaks le 21 décembre 2026, selon le relevé de RansomLook. Le 22 décembre, RHCNZ Medical Imaging, qui exploite Auckland, Bay et Pacific Radiology, a informé ses patients par e-mail qu'un incident avait permis d'accéder à une très faible part des fichiers d'un système SharePoint, exposant noms, coordonnées, adresses, numéros NHI, types d'examen et zones à examiner, mais pas les images, comptes rendus ni données de carte, selon RNZ. Le groupe a prévenu le commissaire à la protection de la vie privée et fait appel à des spécialistes ; il ne s'est pas exprimé sur la revendication et n'a pas donné de nombre de patients."
     }
   },
   "publishedAt": "2026-12-21T12:00:00.000Z",
   "createdAt": "2026-12-22T06:06:12.964Z",
-  "updatedAt": "2026-12-22T06:06:12.964Z"
+  "updatedAt": "2026-12-23T05:50:52.507Z"
 }

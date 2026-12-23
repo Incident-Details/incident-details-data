@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15524",
+  "state": "published",
+  "source": {
+    "key": "rl:run-some-wares:andersonindustrialengines",
+    "hash": "ee83157192dcd5426c000c6901b7b3ce7b8d1eabb408df50de34c5c265b26e0e"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "runsomewares"
+  ],
+  "victim": {
+    "name": "Anderson Industrial Engines Co., Inc"
+  },
+  "actorNames": [
+    "Run Some Wares"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51199",
+      "name": "Anderson Industrial Engines Co., Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01364",
+      "name": "Run Some Wares",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "run some wares|Anderson Industrial Engines Co., Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/run%20some%20wares"
+  ],
+  "texts": {
+    "en": {
+      "title": "Anderson Industrial Engines Co., Inc ransomware attack (Run Some Wares, 2026)",
+      "summary": "Anderson Industrial Engines Co., Inc was named on the Run Some Wares data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Anderson Industrial Engines Co., Inc (Run Some Wares, 2026)",
+      "summary": "Anderson Industrial Engines Co., Inc a été désigné sur le site de fuite (extorsion) du groupe Run Some Wares le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:51:54.870Z",
+  "updatedAt": "2026-12-23T05:51:54.870Z"
+}

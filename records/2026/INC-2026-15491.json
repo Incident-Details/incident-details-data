@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15491",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-diputacion-de-badajoz",
+    "hash": "0ff9e3c98c7f1ce66cdcfb6848d89f751b1229067ab70c7a4c1ba85d89e7e80c"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Diputación de Badajoz"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51161",
+      "name": "Diputación de Badajoz"
+    }
+  ],
+  "references": [
+    "https://www.cope.es/emisoras/extremadura/noticias/diputacion-badajoz-sufre-ciberataque-suspende-servicios-ayuntamientos-20261221_3498178.html",
+    "https://www.escudodigital.com/ciberseguridad/ciberataque-diputacion-badajoz-servicios-informaticos-ayuntamientos.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Diputación de Badajoz: cyberattack halts IT services to municipalities",
+      "summary": "The Diputación de Badajoz, the provincial council of Badajoz in Extremadura, said on 21 December 2026 that it had suffered a cyberattack detected by its technical services, which were assessing its scope and impact. As a precaution it temporarily suspended all the IT services it provides to the province's municipalities and their associated bodies, saying no service had been directly affected so far and that services would return gradually once secure operation was verified. It has not said what kind of attack it was, whether data was accessed or who was behind it."
+    },
+    "fr": {
+      "title": "Diputación de Badajoz : une cyberattaque coupe les services informatiques des communes",
+      "summary": "La Diputación de Badajoz, conseil provincial de Badajoz en Estrémadure, a annoncé le 21 décembre 2026 avoir subi une cyberattaque détectée par ses services techniques, qui en évaluaient la portée et l'impact. Par précaution, elle a suspendu temporairement l'ensemble des services informatiques qu'elle fournit aux communes de la province et à leurs organismes rattachés, en précisant qu'aucun service n'avait été directement touché jusque-là et que les services reviendraient progressivement une fois leur fonctionnement sûr vérifié. Elle n'a précisé ni la nature de l'attaque, ni si des données ont été consultées, ni qui en est l'auteur."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:51.615Z",
+  "createdAt": "2026-12-23T05:50:51.615Z",
+  "updatedAt": "2026-12-23T05:50:51.615Z"
+}

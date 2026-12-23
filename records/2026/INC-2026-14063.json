@@ -6,23 +6,35 @@
     "hash": "a83dc1240966cf3ac864583a3331faad8033c8481870c386250dbfe2693a5794"
   },
   "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-21",
   "claim": {
-    "claimedOn": "2026-12-10"
+    "claimedOn": "2026-12-10",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-21",
+    "responseSource": "https://www.otempo.com.br/economia/2026/12/22/empresa-que-vende-passagens-de-onibus-clickbus-e-alvo-de-ataque-cibernetico",
+    "checkedOn": "2026-12-23"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "transportation"
+  ],
+  "countries": [
+    "BR"
   ],
   "tags": [
     "ransomware",
     "leak-site",
     "whitearmor"
   ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
   "victim": {
     "name": "Clickbus"
   },
@@ -46,19 +58,32 @@
     "ransomlook": "whitearmor|Clickbus"
   },
   "references": [
-    "https://www.ransomlook.io/group/whitearmor"
+    "https://www.ransomlook.io/group/whitearmor",
+    "https://www.otempo.com.br/economia/2026/12/22/empresa-que-vende-passagens-de-onibus-clickbus-e-alvo-de-ataque-cibernetico",
+    "https://www.em.com.br/economia/2026/12/7558321-clickbus-e-alvo-de-ataque-hacker-veja-o-que-fazer-para-evitar-golpes.html",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlpRamVnMWEwQlZxMW9KV0dRTkY3ek5YTXFvbEhVcEtQcno4ekV5UVZ5NHhiX1luY0J5TUhucGEyUW1qemMzM3hLTVQ4TWI2OXBSV2cwMlVubW1ldldNMVdCQ2ppY0JUYjdPeDhXR0hQRVlXTkszbHZWZ1BpS05QRjBwdEdHVzlsWFhCczgzWVp4eXJRbzdOUUM2RHZuaFBLc3ZrakkwRV9wbUpwcDZkMDA5VFVRcmM?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUHd1a0pLZHozN1NTLU54WUlpQkFoTDVhbmtqWTZMaUVvZ2R2eTlfNmZiT1dSQngxVWx2N0FHTUFnVUd1MkRHOU9vUlFkaG0yRGlGZXZvVXdYUHZLMGQxQlR6UGgzS0ZKUlJ1clFVZ0t4RnlZTWhzdFoyamRXR1h2QUo1ZEVsUWkyQ1VJWkxFbnFNSEZRcWc0Y0tqUkRnZnFwOHFLbnNNV2dtSjNaRDNxNXZDR2FTUTDSAbwBQVVfeXFMTTFabWJPOEVEYlh4OS1RV3FOUFVWUG1rQklNUHQ5alhObXdqVmJ5dGo3OWdzMGNHZ0xMNk1GRVBsZFpNU3FKSThoVzk2MFJnNHVmUUxJRUZab0hCcXZYNU5kNkQzOTJvWXZZZ2RmU1YtZ1E0V0hJeDExTmtqSTdKUU16MUVpUU5QUzBKb2ZnakVpY1FSbnhqeUdZYV9qODNXT0VmeDUzNUJrazFFdzQwYWpTcGc4MlQxUXZ3YnI?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZXdzaHVlemxEMGZwQ0FDRThQTnU2NUdnM2I1WUctQ3M3SFdJQ2MxMnNYaFM3V25vSWlZelZMdGNtbURRT2JWdk1WdXRUdElaNTNJaE16Y3RCRnBqd0RlVmsyZGNuZ0g1SVFlTzhUVndKaGRxTzFIUHVTenpHeDdsVFhtcERVZC1wNlpEZV8tSm9mdDJCc3F3ZkNqM3BlRE9lZ2pfRmNYRXlDUXA5T2V1aWNXSl8ybkJFdjF3ctIBwgFBVV95cUxOMDdhUFhNZGhPYkVFcmZNaVZpTnhjMmRZYVNPNWRPcmM5MW5VQ0tTTmxWdG5mMk00aWg3NjB2eTZtNWdsQ0dTdVdnd1Q3Smh2RklfX09RNGEwUWNlOVJEZk5QVXp0ZDJwS2dwSFJRSUlzRm9FVTNOcDF6c2JyNUNhR1dTVldXZkUzTjhRUHY1S1g4TGF6NWRENDJ1ZWdtUUl4ZkpzdXNOYzZUZG9NSGNlVEFpSW1rcFg3VERfc3VJQU1RZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbGJNU0NPbDZiamg4YUlvWW9WaHZGSGpnZlRqdUs3bS03T1VYTEV5VUxGY3BoYUhzeUdMUzRMeW8zMnFKMjF3M1I1VVV0WkFyTmxOSkhYTlB6NWJnZXBKaXFNQnFXM3JDUXRPRDV0aGpYRk5CeUY3eEllcDBNS0lOb2VEWUIybF9TM2RPcFFlcWJlX25aaFJqUmZrcVBTMXNWYVFFWEJyUGNnM3pMdUlDTWZhcW1rcWk4SWZtaFV2dGdMQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZl9EYjNBLWc2NGtXSmZxemxuTGUwYVF2WWFEWUdFZEI0SGdzTnRtM0JseVRNODI4SVp2YTJUZDlnQWVSOURsVEtMeVdCU01QZTAxb2t5Q0VmdkhOMnBQcy1sWjlfUmpCT0F6eHkwenVNb0R5eGFGQ2VRbENqczM1dkY3R0xSaHRMZG1IX1NLajdaZ3NsZFN6MVdkalo1ZzhLYVN5dHROMFhXRm5qMGR1WTl2cXhTTE5lbzNmUF9kMy1QVnBTSnQw?oc=5",
+    "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMnJadkZHcW1kMVFKZkdSV2lEaExGckhHYnVmdFVWbkdsLUVnSEQ3WHIzRnRTN0w4ekw3SVkzelJxYmdyOHE1a1J5VnNJaE05WWtjWWtOUXdJVUZ2WEVpb2x4YnRLRzB2ZW9aemZHQlFhdTZmVllJU2Y4Z25iRWllWHFMdGMzdFE5cWkwdjRZMGNkMTZ2RzlwNnk1R3U1NVNwbGVUbENTTTJhbHg5Um9BcmFXWFY5WWZTd2RiTnA4QTFYR2kzc3AwSTZuM1VXTVV1REYtMVVrVDVRNEJMVFl2LVhNSlByaWpUWm5oLUdXVzE0bHRXbGtpalFDYV9KN29DQzhJaVRzR3dLQnllSEYzYk94eFXSAZoCQVVfeXFMT05QRUZlbFZFd2kyR253V0hHUTNRaHB3cXROdXh1UjR6QXVuSXR4blRSY3FteXR3VEdnejU0dzRMRlJHX1lBZmNyS2tnUkJvYWlqaFFkZmZjMXFMZWc1QVNRYnhQNXRtMXhoNGRRVFZNa1ZiUW1FSTJNaFU5OEMxQWt2czlqbjhKSmFkTERMb19MSmZEOWM1a21WalpfcEZpb0o2cVlLcklaTXdBZ1EzTHo0cEhPRkZ3NHVJRjlGbVRJZWRHdVloUmlxTTJMeWdURzR3WEE3eTI3V1p5WHhFTmFSN1RBbHY1QkozSjFKbXNJZEtJd1JiclNEbVdJNGNpSXNXTi16Q2VXV3NNaWpCWXpoczRVN1htVk93?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGFsNURiYlF6QlZ4OFVQXzF0V3pLRmtrdWx5QUZRdW1sZmtGRDJiRHluMU9YVkRoZm5VQThqXy1KeVBHSVlUdWtFTjRIaml6LVhzcjQtOFJBYXhCdF92OXhnSFppbkpkVGxVOFYtX0ZkbHREYlhnaVZ4NWZrd2dTaDRIaHdCa3RDWmQwQlpYemR0RE5CX005QjBTbFE1cVNieGRMM2t6ekFVcWd1aXJNNGJkalBTR1U?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUlhoaVJ6cWJVb281YmtIR2UxbllsS2xGMk1WRXZJMlcyTTAxa1poQ2UtVy05d2RORjFHUzVzX1BoejFWYWkxTFZJVlJncEJqSlNPSEd0NkZIeWhvNmRTMmZmc0dVVkY3NHZ6dDJPRHQ1dDIxbFdyeTMybzdMWE5wcU5ObVQzdVNubkxQZzIwdGZqNjNNRkx5a3M4c1dzYmpDS1JVenM5Ymt3eFVZeHFGTXhQcDBNaGdOaVJkTzdn?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZzhvY3RpS3hBMWwtR0ZhU3E0MUc2b282OTJOejRpRGlGOEpqbFpIcUstR1BQTTlqcWE3aE5uNGo2dVpnVjYyMGUtWXZaa2Myck1ZOXpJNkM5dktTLW4yTjNOZnZUSWZPWlVNbE93dVlLRWFpNVVROU4xd1BRd2hJc3BaMDhuMWhDbGREZlJmZXVCeXhwb1lKblQ0UzJGaFZoU3hqaU9B?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSzZseWNlOE1hckZFLUdPeU14YUphZ0Zua0I5MU9qNVJlNVd5RFNjRmZoUnp2ZXJTZ1pOZnJqelc1M040cy1mYlY1Vlo2Tnl3N1oxMEo0REpjSVBZQnI2NGRBSkNvVWZLSE02Rkt1X1VuXzNQNkpjck55TWw1QnZvRzN4WGNPM19KU2JENVcwYUpfaDVLMk9nbk9xUkRsVzJjR3M5cGp4SDdZTzRDazVkS1V1aktJZnp2bFh5ZXh3?oc=5",
+    "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYVh3b28tSW92Y0pBRU1ybHF4RkxwTm5RQWF2UzQ1Y3c2ZUFrcmFRSkFqWGxGc2hoVnFLUDdfY3o5a3JYWjkxN2d1R25TMHZNclZhOEtYY3M4RWlpLW5hSHFMbFVRX0ZSRW9nTmlTVTNXQVlBX2Z3NTNaalNzZW1qVktqQUdNQUVodXg1WmticzM4bDZzRWkxVDZUTWlYbE9pNTZYOWlxX245Q0syeHExeXV0amFRWDZrdzAwUU14aEl1M2xadVlKRmFKUWYwRWlVZGZUMExIUFI5MUJjM1h4a3dzc180LXo4bzBVbDZWOWxORWZGSWtjQ3lyUTBTemRHNTJuZUdn?oc=5"
   ],
   "texts": {
     "en": {
-      "title": "Clickbus ransomware attack (WhiteArmor, 2026)",
-      "summary": "Clickbus was named on the WhiteArmor data-leak (extortion) site on 10 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "ClickBus: customers' names and email addresses exposed in a cyberattack",
+      "summary": "The WhiteArmor extortion group listed Clickbus, the Brazilian online bus-ticket marketplace, on its leak site on 10 December 2026, as RansomLook recorded it. In a notice sent to customers on 21 December, ClickBus said it had identified on 10 December a security incident involving unauthorised access to part of its customer database, exposing names and email addresses, Folhapress reported; it did not give a number of people affected or name the attacker. The company advised customers to change their passwords and beware of phishing, said tickets already bought remained valid, and said the police and the data protection authority ANPD were investigating."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Clickbus (WhiteArmor, 2026)",
-      "summary": "Clickbus a été désigné sur le site de fuite (extorsion) du groupe WhiteArmor le 10 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "ClickBus : noms et adresses e-mail de clients exposés lors d'une cyberattaque",
+      "summary": "Le groupe d'extorsion WhiteArmor a inscrit Clickbus, la plateforme brésilienne de vente de billets de bus en ligne, sur son site de fuite le 10 décembre 2026, selon le relevé de RansomLook. Dans un avis envoyé à ses clients le 21 décembre, ClickBus a indiqué avoir identifié le 10 décembre un incident de sécurité portant sur un accès non autorisé à une partie de sa base de clients, exposant noms et adresses e-mail, selon Folhapress ; l'entreprise n'a donné ni nombre de personnes concernées ni nom d'attaquant. Elle a conseillé à ses clients de changer leur mot de passe et de se méfier de l'hameçonnage, précisé que les billets déjà achetés restaient valables, et indiqué que la police et l'autorité de protection des données ANPD enquêtaient."
     }
   },
   "publishedAt": "2026-12-10T12:00:00.000Z",
   "createdAt": "2026-12-10T06:01:59.518Z",
-  "updatedAt": "2026-12-10T06:01:59.518Z"
+  "updatedAt": "2026-12-23T07:00:00.000Z"
 }

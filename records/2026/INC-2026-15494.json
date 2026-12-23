@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15494",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-hyundai-motor-securities",
+    "hash": "e6020bfb0f16bd58fde889a26598311da0cca4f99401d5abde46286c666b0880"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 19225
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Hyundai Motor Securities"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51166",
+      "name": "Hyundai Motor Securities"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210439"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hyundai Motor Securities: data of 19,225 customers leaked in hack",
+      "summary": "Hyundai Motor Securities disclosed on 21 December 2026 that an outside attacker had taken personal data of 19,225 customers, according to Daily Secu. Repeated abnormal requests to a no-login inquiry service on its mobile website began around 11 pm on 18 December; the firm blocked the source IP about 30 minutes later and confirmed the leak on 19 December. The data included IDs, securities account numbers, names, dates of birth, phone numbers, addresses, emails and encrypted resident registration numbers and account passwords; the firm said no financial loss had been found, took its website offline on 20 December for a security check and reported the incident to the Financial Supervisory Service."
+    },
+    "fr": {
+      "title": "Hyundai Motor Securities : données de 19 225 clients dérobées",
+      "summary": "Hyundai Motor Securities a annoncé le 21 décembre 2026 qu'un attaquant extérieur avait obtenu des données personnelles de 19 225 clients, selon Daily Secu. Des requêtes anormales répétées visant un service de demande sans connexion de son site mobile ont commencé vers 23 h le 18 décembre ; la société a bloqué l'adresse IP en cause une trentaine de minutes plus tard et confirmé la fuite le 19 décembre. Sont concernés identifiants, numéros de compte-titres, noms, dates de naissance, téléphones, adresses, e-mails ainsi que numéros d'enregistrement de résident et mots de passe de compte chiffrés ; la société dit n'avoir constaté aucune perte financière, a fermé son site le 20 décembre pour un contrôle de sécurité et a signalé l'incident au Financial Supervisory Service."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:52.086Z",
+  "createdAt": "2026-12-23T05:50:52.087Z",
+  "updatedAt": "2026-12-23T05:50:52.087Z"
+}

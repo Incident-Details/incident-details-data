@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15584",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:lackas",
+    "hash": "d2611f3b3c7749d5b25fe6020baa6d4e83d8932597b4f9f1c6683d5615545002"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Lackas"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51254",
+      "name": "Lackas"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Lackas"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lackas ransomware attack (TheGentlemen, 2026)",
+      "summary": "Lackas was named on the TheGentlemen data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Lackas (TheGentlemen, 2026)",
+      "summary": "Lackas a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:00.101Z",
+  "updatedAt": "2026-12-23T05:52:00.101Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15631",
+  "state": "published",
+  "source": {
+    "key": "rl:spirals:mdflowsystems",
+    "hash": "1b52bf7aa688fe3e3ec4a319847947ed88849dd3501785453969b678be348897"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "spirals"
+  ],
+  "victim": {
+    "name": "MDFlow Systems"
+  },
+  "actorNames": [
+    "Spirals"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51301",
+      "name": "MDFlow Systems"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01451",
+      "name": "Spirals",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "spirals|MDFlow Systems"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/spirals"
+  ],
+  "texts": {
+    "en": {
+      "title": "MDFlow Systems ransomware attack (Spirals, 2026)",
+      "summary": "MDFlow Systems was named on the Spirals data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre MDFlow Systems (Spirals, 2026)",
+      "summary": "MDFlow Systems a été désigné sur le site de fuite (extorsion) du groupe Spirals le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:04.292Z",
+  "updatedAt": "2026-12-23T05:52:04.292Z"
+}

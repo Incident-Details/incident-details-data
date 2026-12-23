@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-15514",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-queensland-health",
+    "hash": "8081d5b6f6ac78c5f746463a9e50283819179542496ad33d0c1d4839f2558df8"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-07",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "public-administration",
+    "healthcare"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "figures": {
+    "peopleAffected": 28965
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Queensland Health"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51190",
+      "name": "Queensland Health"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/maple",
+      "name": "MAPLE"
+    }
+  ],
+  "references": [
+    "https://www.intelligentciso.com/2026/12/22/queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/",
+    "https://www.ipcrime.com/2026/12/22/australia-queensland-health-maple-licensing-provider-data-incident-december-2026",
+    "https://databreaches.net/2026/12/22/au-queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Queensland Health: licensing platform breach exposes 28,965 people",
+      "summary": "Queensland Health confirmed on 22 December 2026 that an unauthorised user accessed MAPLE, a third-party platform it uses for licensing and regulatory compliance in areas such as radiation safety, tobacco, medicines and food safety, between 7 and 10 December. Preliminary findings put those affected at 28,965 individuals and 6,841 businesses, whose names, dates of birth, addresses, phone numbers, email addresses and licence details may have been accessed; notifications began on 22 December. A spokesperson said there was no evidence the department's own network was breached and no patient or clinical records were accessed; the department, which first rated the incident low-risk, has not named the provider or the attacker."
+    },
+    "fr": {
+      "title": "Queensland Health : 28 965 personnes exposées via une plateforme de licences",
+      "summary": "Queensland Health a confirmé le 22 décembre 2026 qu'un utilisateur non autorisé avait accédé, entre le 7 et le 10 décembre, à MAPLE, une plateforme tierce qu'il utilise pour les licences et la conformité réglementaire dans des domaines comme la radioprotection, le tabac, les médicaments et la sécurité alimentaire. Selon les premières constatations, 28 965 personnes et 6 841 entreprises sont concernées ; leurs noms, dates de naissance, adresses, numéros de téléphone, adresses e-mail et détails de licence ont pu être consultés, et les notifications ont commencé le 22 décembre. Un porte-parole a déclaré que rien n'indiquait une intrusion dans le réseau du ministère et qu'aucun dossier de patient ou dossier clinique n'avait été consulté ; le ministère, qui avait d'abord jugé l'incident peu grave, n'a nommé ni le prestataire ni l'attaquant."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:54.510Z",
+  "createdAt": "2026-12-23T05:50:54.511Z",
+  "updatedAt": "2026-12-23T05:50:54.511Z"
+}

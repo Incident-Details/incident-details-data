@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15626",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:neurologiepsychiatrie",
+    "hash": "3e751b3d9627a614a34e5e0f656499bca117adedbb0406ad120d2f41dfcf2b11"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Neurologie Psychiatrie"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51296",
+      "name": "Neurologie Psychiatrie"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Neurologie Psychiatrie"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Neurologie Psychiatrie ransomware attack (TheGentlemen, 2026)",
+      "summary": "Neurologie Psychiatrie was named on the TheGentlemen data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Neurologie Psychiatrie (TheGentlemen, 2026)",
+      "summary": "Neurologie Psychiatrie a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:03.591Z",
+  "updatedAt": "2026-12-23T05:52:03.591Z"
+}

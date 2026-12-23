@@ -2,21 +2,22 @@
   "id": "INC-2026-15243",
   "state": "published",
   "source": {
-    "key": "rl:2027-dataleaks:fmg",
-    "hash": "350c15fac13f789c4f16e5a54483794e2185b07e1e214e6caedf0858d3f7f14f"
+    "key": "id:2026-12-21-fmg",
+    "hash": "4e001acc2e4cb3c740ad95cb1e1744c37a73cfe1efecfb6a4535bc23babc8c35"
   },
   "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-22",
   "claim": {
     "claimedOn": "2026-12-21"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "finance"
   ],
   "countries": [
     "NZ"
@@ -26,8 +27,11 @@
     "leak-site",
     "2027dataleaks"
   ],
+  "harm": {
+    "data": "exposed"
+  },
   "victim": {
-    "name": "fmg.co.nz"
+    "name": "FMG"
   },
   "actorNames": [
     "2027 Dataleaks"
@@ -35,33 +39,35 @@
   "parties": [
     {
       "role": "victim",
-      "ref": "ORG-50900",
-      "name": "fmg.co.nz"
+      "ref": "ORG-51165",
+      "name": "FMG"
     },
     {
       "role": "actor",
       "ref": "ACT-01612",
       "name": "2027 Dataleaks",
-      "basis": "self-claimed"
+      "basis": "self-claimed",
+      "source": "https://www.ransomlook.io/group/2027%20dataleaks"
     }
   ],
   "crosswalk": {
     "ransomlook": "2027 dataleaks|fmg.co.nz"
   },
   "references": [
-    "https://www.ransomlook.io/group/2027%20dataleaks"
+    "https://www.ransomlook.io/group/2027%20dataleaks",
+    "https://www.rnz.co.nz/news/business/3318894/rural-insurer-fmg-hit-by-cyber-attack"
   ],
   "texts": {
     "en": {
-      "title": "fmg.co.nz ransomware attack (2027 Dataleaks, 2026)",
-      "summary": "fmg.co.nz was named on the 2027 Dataleaks data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "FMG: rural insurer hit by cyberattack, client files compromised",
+      "summary": "New Zealand rural insurer FMG was named on the 2027 Dataleaks extortion site on 21 December 2026, as RansomLook recorded. FMG then confirmed a cyberattack in which more than 13,000 files, including some client information, were compromised, RNZ reported; chief executive Adam Heath said it was contained, that core insurance, banking and card systems were not accessed and that affected clients would be contacted. FMG temporarily deactivated its online platform; it has not commented on the group's claim."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre fmg.co.nz (2027 Dataleaks, 2026)",
-      "summary": "fmg.co.nz a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "FMG : l'assureur rural victime d'une cyberattaque, des dossiers clients touchés",
+      "summary": "L'assureur rural néo-zélandais FMG a été désigné sur le site d'extorsion du groupe 2027 Dataleaks le 21 décembre 2026, selon le relevé de RansomLook. FMG a ensuite confirmé une cyberattaque au cours de laquelle plus de 13 000 fichiers, dont certaines informations de clients, ont été compromis, a rapporté RNZ ; son directeur général Adam Heath a déclaré l'incident maîtrisé, précisé que les systèmes d'assurance, bancaires et de cartes n'avaient pas été atteints et que les clients concernés seraient contactés. FMG a désactivé temporairement sa plateforme en ligne ; il ne s'est pas exprimé sur la revendication du groupe."
     }
   },
   "publishedAt": "2026-12-21T12:00:00.000Z",
   "createdAt": "2026-12-22T06:06:10.669Z",
-  "updatedAt": "2026-12-22T06:06:39.212Z"
+  "updatedAt": "2026-12-23T05:50:52.007Z"
 }

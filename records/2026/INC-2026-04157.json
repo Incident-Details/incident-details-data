@@ -6,23 +6,35 @@
     "hash": "707a6239ba39451534b9b8b05c67936056aa2654be2502efe9e7e3619bf13422"
   },
   "disclosedOn": "2026-02-17",
+  "confirmedOn": "2026-12-22",
   "claim": {
     "claimedOn": "2026-02-17"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "construction"
+  ],
+  "countries": [
+    "DK"
   ],
   "tags": [
     "ransomware",
     "leak-site",
     "thegentlemen"
   ],
+  "figures": {
+    "ransomPaidUsd": 0
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
   "victim": {
     "name": "Sejlstrup"
   },
@@ -46,19 +58,20 @@
     "ransomlook": "the gentlemen|Sejlstrup"
   },
   "references": [
-    "https://www.ransomlook.io/group/the%20gentlemen"
+    "https://www.ransomlook.io/group/the%20gentlemen",
+    "https://www.computerworld.dk/art/298256/dansk-entreprenoer-ramt-i-russisk-hackerangreb-saa-meget-loed-loesesummen-paa?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS"
   ],
   "texts": {
     "en": {
-      "title": "Sejlstrup ransomware attack (TheGentlemen, 2026)",
-      "summary": "Sejlstrup was named on the TheGentlemen data-leak (extortion) site on 17 February 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Sejlstrup: Danish contractor refuses DKK 2.5 million ransom demand",
+      "summary": "Sejlstrup was named on the TheGentlemen data-leak (extortion) site on 17 February 2026, as RansomLook recorded it. On 22 December 2026 Computerworld, citing an interview with DR, reported that Sejlstrup Entreprenørforretning, a North Jutland contractor with 160 employees, was hit in February 2026 by a hacker group presumed to be Russian that reached its shared drive holding payroll information, financial statements and customer quotes, and left a note demanding DKK 2.5 million to restore access. Co-owner Anders Jensen said the company refused to pay, regained full access to its files after five weeks and that the recovery cost more than the ransom demanded."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Sejlstrup (TheGentlemen, 2026)",
-      "summary": "Sejlstrup a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 17 février 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Sejlstrup : une entreprise danoise de BTP refuse une rançon de 2,5 millions de couronnes",
+      "summary": "Sejlstrup a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 17 février 2026, tel que RansomLook l’a relevé. Le 22 décembre 2026, Computerworld, citant un entretien accordé à DR, a rapporté que Sejlstrup Entreprenørforretning, entreprise de travaux du Jutland du Nord comptant 160 salariés, avait été attaquée en février 2026 par un groupe de pirates présumé russe, qui a atteint son lecteur partagé contenant des données de paie, des états financiers et des devis clients, et laissé un message réclamant 2,5 millions de couronnes danoises pour rétablir l’accès. Le copropriétaire Anders Jensen a déclaré que l’entreprise avait refusé de payer, qu’elle avait retrouvé le plein accès à ses fichiers au bout de cinq semaines et que la remise en état avait coûté davantage que la rançon demandée."
     }
   },
   "publishedAt": "2026-02-17T12:00:00.000Z",
   "createdAt": "2026-12-01T13:32:17.977Z",
-  "updatedAt": "2026-12-01T13:32:17.977Z"
+  "updatedAt": "2026-12-23T07:00:00.000Z"
 }

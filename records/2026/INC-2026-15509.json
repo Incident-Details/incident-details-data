@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15509",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-midinero",
+    "hash": "2d96a7806721f4dc52213f4db939dfa0b987629cfdb699e04e68776604094214"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "UY"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "MiDinero"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51184",
+      "name": "MiDinero"
+    }
+  ],
+  "references": [
+    "https://www.subrayado.com.uy/midinero-informo-que-sufrio-un-ciberataque-y-aclaro-que-saldos-cuentas-no-sufrieron-ningun-tipo-afectacion-n1026695",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV0ZSMHR5U2VlYThBdG0yclRPdVpoRnhOZ1Uzc1NHajJGb0ZEMC1pcjlyeXhXczhPblV5MWN5MW8zam5zQ2JXVmlILXktQXhzb2t1WjdUeHItVERVQWRJR0pOSE9ZMXVVWVFvYW8zaFo4b3ZEYTFNcXU5eEkzMWxRTHg2U1lpRnJseTJIWHZnbW1YWnUxMzZSZElBbzPSAbcBQVVfeXFMT1FNTFdGT0xGSEJTeGtiZjRDcFlweEl6aV9wN3NnR21Va2JYTDRxX055NllKVDBZQnJuMHVJeWl3MDRLVDZLYXRyTm5rWHZmSE4yeWhKeHpnRkZ5cEVQM3AxSEZvaXFjUF9SRjhrdXBPSjVObWRhclVwLTlUSlZKRTl6d3BxQUNWYmtYSjExc0h6bVNJWmNhdXd4TzVNY1VGemwzZXZkMEFnemNycTlTbjRBcVh6RE1N?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkNSRUhOZ0dVV0kwWjZoUEFDZnVYWC0zUm5sVkFoRHN1WmRMRmhRRDZuSUxrZ05hN1hSYVJ6d2lnNkVQLUlIRW0zcThQRHJ0MlJLVXBucEtYVjUxa212NTc2ek5xTXNYSktBNW5aWDJzT2hhV2daTm4zQWtHQjI2aTVGM1RFdG1IWmxpXzVoSFVENGxtTzVmejNUTTQzdHhqaXc?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "MiDinero: cyberattack takes payment app offline in Uruguay",
+      "summary": "Uruguayan payment provider MiDinero said on 22 December 2026 that a cyberattack had affected the availability of some of its services, including its app, and that account balances were not affected in any way. The Central Bank of Uruguay said MiDinero's IT systems had been affected since 20 December, that the company's platform had been cut off from the rest of the financial system as a precaution and that it was monitoring the situation (Subrayado). Card purchases, cash withdrawals and balance checks at Redpagos and Banred ATMs kept working; neither said whether data was accessed or who was behind the attack."
+    },
+    "fr": {
+      "title": "MiDinero : une cyberattaque met hors ligne une appli de paiement en Uruguay",
+      "summary": "Le prestataire de paiement uruguayen MiDinero a indiqué le 22 décembre 2026 qu'une cyberattaque avait affecté la disponibilité de certains de ses services, dont son application, et que les soldes des comptes n'avaient été touchés d'aucune façon. La Banque centrale de l'Uruguay a précisé que les systèmes informatiques de MiDinero étaient affectés depuis le 20 décembre, que sa plateforme avait été coupée du reste du système financier par précaution et qu'elle suivait la situation (Subrayado). Les achats par carte, les retraits et la consultation des soldes aux guichets Redpagos et Banred continuaient de fonctionner ; ni l'une ni l'autre n'a dit si des données avaient été consultées ni qui était l'auteur de l'attaque."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:53.988Z",
+  "createdAt": "2026-12-23T05:50:53.989Z",
+  "updatedAt": "2026-12-23T05:50:53.989Z"
+}

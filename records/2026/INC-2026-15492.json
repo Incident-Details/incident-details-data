@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15492",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-emcali",
+    "hash": "0c5bb00c12d15eb78e95fc5b9eea8decdcc7e402418414df454afa18bfc7fd6c"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CO"
+  ],
+  "figures": {
+    "peopleAffected": 10000
+  },
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Emcali"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51162",
+      "name": "Emcali"
+    }
+  ],
+  "references": [
+    "https://cwmas.com.co/suroccidente/cali/2026/12/21/internet-emcali-compensacion-usuarios/",
+    "https://www.elpais.com.co/cali/ataques-informaticos-afectaron-el-internet-de-10000-usuarios-en-cali-emcali-anuncia-compensaciones-2145.html",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbDV2ZVdJZi01RGZZdVJ2eEduZjVPVTlPTHJtdmJBRy1UeHFybmNnSy03X3ZEdDRIU1ljYTVMdG1taUJyT1lOd21KdGY3bmpUeXg2TE5lV002MEI0LVJLektma0drQUt1WkQ0MGprNXJvSjZieDdTem9Xc1RuZHVWXzlSMVNIU2xnVFhHcjBPNzllR1Fw?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Emcali: cyberattacks on fibre equipment disrupt Cali internet service",
+      "summary": "Emcali, the municipal utility of Cali, Colombia, said on 21 December 2026 that intermittent internet service had been caused by cyberattacks aimed at internet-connected devices, mainly the ONT units that link its fibre-optic network to homes, which saturated the network. Its telecommunications management said about 10,000 of its roughly 90,000 internet customers had been affected, that teams had worked on the problem since 17 December and that the network was again fully stable. Emcali said residential customers would be compensated automatically and business customers under their service-level agreements; no attacker was named."
+    },
+    "fr": {
+      "title": "Emcali : des cyberattaques contre ses équipements fibre perturbent internet à Cali",
+      "summary": "Emcali, l'entreprise municipale de services de Cali (Colombie), a indiqué le 21 décembre 2026 que les coupures intermittentes d'internet étaient dues à des cyberattaques visant des appareils connectés, surtout les boîtiers ONT qui relient son réseau de fibre optique aux foyers, ce qui a saturé le réseau. Sa direction des télécommunications a précisé qu'environ 10 000 de ses quelque 90 000 clients internet avaient été touchés, que ses équipes travaillaient sur le problème depuis le 17 décembre et que le réseau était de nouveau pleinement stable. Emcali a annoncé une indemnisation automatique des clients résidentiels et, pour les entreprises, selon leurs contrats de niveau de service ; aucun attaquant n'a été nommé."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:51.701Z",
+  "createdAt": "2026-12-23T05:50:51.701Z",
+  "updatedAt": "2026-12-23T05:50:51.701Z"
+}

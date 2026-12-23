@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15483",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-cainz",
+    "hash": "c2e872e5086f1b339467337112956cb1a89eb6eed238001c3dc145f4fea6bfd9"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-06",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 1758036
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Cainz"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51150",
+      "name": "Cainz"
+    }
+  ],
+  "references": [
+    "https://www.cainz.co.jp/news/19400/",
+    "https://scan.netsecurity.ne.jp/article/2026/12/23/57141.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cainz: up to 1.76M member records may have leaked in intrusion",
+      "summary": "Home-improvement chain Cainz first reported on 10 December 2026 that its CAINZ Reform consultation site (17,127 records) had been accessed without authorisation. In a third notice on 21 December it said that access between 6 and 8 December, probably by the same attacker targeting system vulnerabilities from Japan and abroad, may have leaked up to 1,758,036 Cainz member records, including 132,244 of people who left since May 2025, with names, addresses, phone numbers, emails, birth month, gender and occupation, plus up to 17,344 records of mainly non-member online shoppers. Cainz said card data and passwords were not involved and no misuse had been found; it cut the access route on 8 December."
+    },
+    "fr": {
+      "title": "Cainz : jusqu'à 1,76 M de fiches de membres ont pu fuiter",
+      "summary": "L'enseigne de bricolage Cainz a d'abord signalé le 10 décembre 2026 un accès non autorisé à son site de conseil CAINZ Reform (17 127 enregistrements). Dans un troisième communiqué du 21 décembre, elle indique que des accès entre le 6 et le 8 décembre, probablement du même attaquant visant des vulnérabilités depuis le Japon et l'étranger, ont pu exposer jusqu'à 1 758 036 fiches de membres, dont 132 244 de personnes parties depuis mai 2025, avec nom, adresse, téléphone, e-mail, mois de naissance, sexe et profession, ainsi que jusqu'à 17 344 fiches de clients en ligne surtout non membres. Aucune donnée de carte ni mot de passe n'est concerné et aucun usage frauduleux n'a été constaté ; l'accès a été coupé le 8 décembre."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:50.422Z",
+  "createdAt": "2026-12-23T05:50:50.423Z",
+  "updatedAt": "2026-12-23T05:50:50.423Z"
+}

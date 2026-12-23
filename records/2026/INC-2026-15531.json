@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15531",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:advantech",
+    "hash": "3250f2a52520beca8600944642e133d2e3809e4fea8d16d585e2d34697e196d6"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Advantech"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51204",
+      "name": "Advantech"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Advantech"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Advantech ransomware attack (TheGentlemen, 2026)",
+      "summary": "Advantech was named on the TheGentlemen data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Advantech (TheGentlemen, 2026)",
+      "summary": "Advantech a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:51:55.842Z",
+  "updatedAt": "2026-12-23T05:51:55.842Z"
+}

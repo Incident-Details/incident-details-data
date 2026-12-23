@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15503",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-guitar-center",
+    "hash": "0f6d2f68485f8ed8d73813cc4fd02aa8472ed821702773e78ca62dad422ca7f4"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-11-27",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
+    "causes": [
+      "ICE-104"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 4372397
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Guitar Center"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51177",
+      "name": "Guitar Center"
+    }
+  ],
+  "references": [
+    "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "Guitar Center: payment cards of 4.3 million online customers stolen",
+      "summary": "Guitar Center said in breach notices filed in Iowa, Massachusetts, Vermont and Oregon that attackers hit its e-commerce system on 27 November 2026 and took data on every online order from 2015 onward, including card numbers with the key to decrypt them, expiry dates, names, postal and email addresses and phone numbers, but not security codes, The Record reported on 22 December. Oregon officials put the number of people affected at 4,372,397. The company said the attackers used an API key embedded in a legacy cloud application to reach an internal search component, then exploited a flaw in a publicly reachable legacy server to reach the transaction database; it notified the FBI and the card brands, and no group has claimed the attack."
+    },
+    "fr": {
+      "title": "Guitar Center : les cartes bancaires de 4,3 millions de clients en ligne volées",
+      "summary": "Guitar Center a indiqué, dans des notifications de violation déposées dans l'Iowa, le Massachusetts, le Vermont et l'Oregon, que des attaquants ont visé son système de commerce en ligne le 27 novembre 2026 et emporté les données de toutes les commandes en ligne depuis 2015 : numéros de carte avec la clé permettant de les déchiffrer, dates d'expiration, noms, adresses postales et électroniques et numéros de téléphone, mais pas les cryptogrammes, a rapporté The Record le 22 décembre. Les autorités de l'Oregon chiffrent à 4 372 397 le nombre de personnes concernées. Selon l'entreprise, les attaquants ont utilisé une clé d'API intégrée à une ancienne application cloud pour atteindre un composant de recherche interne, puis exploité une faille d'un ancien serveur accessible depuis Internet pour atteindre la base des transactions ; elle a prévenu le FBI et les réseaux de cartes, et aucun groupe n'a revendiqué l'attaque."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:53.367Z",
+  "createdAt": "2026-12-23T05:50:53.368Z",
+  "updatedAt": "2026-12-23T05:50:53.368Z"
+}

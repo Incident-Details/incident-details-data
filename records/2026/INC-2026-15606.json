@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15606",
+  "state": "published",
+  "source": {
+    "key": "rl:netrunner:ushafire",
+    "hash": "39cac0f4d2d16a6cb7a8e9e3503b2d02b54a5d942b9330b8b62a5fbf5ce97e94"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "netrunner"
+  ],
+  "victim": {
+    "name": "Usha Fire"
+  },
+  "actorNames": [
+    "Netrunner"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51276",
+      "name": "Usha Fire"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01409",
+      "name": "Netrunner",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "netrunner|Usha Fire"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/netrunner"
+  ],
+  "texts": {
+    "en": {
+      "title": "Usha Fire ransomware attack (Netrunner, 2026)",
+      "summary": "Usha Fire was named on the Netrunner data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Usha Fire (Netrunner, 2026)",
+      "summary": "Usha Fire a été désigné sur le site de fuite (extorsion) du groupe Netrunner le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:01.573Z",
+  "updatedAt": "2026-12-23T05:52:01.573Z"
+}

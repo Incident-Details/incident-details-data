@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15515",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-regal-hotels-international",
+    "hash": "f725d9b40de8b80ec8b3a7d55011e4a4879855f2f6180cdec8f82d0d728eb860"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "HK"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Regal Hotels International"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51191",
+      "name": "Regal Hotels International"
+    }
+  ],
+  "references": [
+    "https://unwire.hk/2026/12/23/regal-hotels-booking-system-breach-scam-warning/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=regal-hotels-booking-system-breach-scam-warning"
+  ],
+  "texts": {
+    "en": {
+      "title": "Regal Hotels: booking system accessed, guests' contact data exposed",
+      "summary": "Regal Hotels International said in a notice dated 22 December 2026 that unusual activity was seen in its hotel booking system on 12 December and that an investigation confirmed access by an unidentified third party. Guests' names, phone numbers and email addresses may have been accessed, and for a small number of records passport or identity card numbers; it said passwords, bank details and card data were not affected, and has not given the number of guests concerned. Regal isolated the system, reset credentials, engaged outside experts and notified the Privacy Commissioner for Personal Data; it found no misuse so far."
+    },
+    "fr": {
+      "title": "Regal Hotels : système de réservation consulté, coordonnées de clients exposées",
+      "summary": "Regal Hotels International a indiqué dans un avis daté du 22 décembre 2026 qu'une activité inhabituelle avait été repérée le 12 décembre dans son système de réservation hôtelière et que l'enquête avait confirmé l'accès d'un tiers non identifié. Noms, téléphones et e-mails des clients ont pu être consultés, ainsi que, pour un petit nombre d'enregistrements, des numéros de passeport ou de carte d'identité ; le groupe affirme que mots de passe, coordonnées bancaires et données de carte ne sont pas concernés et n'a pas donné le nombre de clients touchés. Regal a isolé le système, réinitialisé les identifiants, fait appel à des experts externes et informé le commissaire à la protection des données personnelles ; aucun usage abusif n'a été constaté à ce stade."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:54.605Z",
+  "createdAt": "2026-12-23T05:50:54.605Z",
+  "updatedAt": "2026-12-23T05:50:54.605Z"
+}

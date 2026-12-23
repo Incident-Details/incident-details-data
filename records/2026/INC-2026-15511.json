@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15511",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-neon-pagamentos",
+    "hash": "b33552dde1fa16cc3c2070ee4f3894ae8aa91a7e6c5e33ed44ad59d17555c36b"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-08-01",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "figures": {
+    "recordsAffected": 471843
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Neon Pagamentos"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51187",
+      "name": "Neon Pagamentos"
+    }
+  ],
+  "references": [
+    "https://www.metropoles.com/brasil/bc-comunica-vazamento-de-dados-de-471-mil-chaves-pix-da-neon",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZk5lS01TWmptaVc1Yy1hQzZQSFphQlZPZEZnWGYyaTVVWEQxXzhPOFpoOTdxeTI4U0k2Y2NMNldRMjhuZWc1cjMtNEFlcXAwOEYyMHl1eU5NWlhYcXBwU0RTMmE2eFZoSEJ6bzZNWUp3WUpxR3dhajRtTndrZW9kbUhOLWY2VGxKaWQtQjQ2SFhjOXlSbWNjdHVPLU9KTV9XcEY1bEZWeGY?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS2p3YXI4MEE2NF9zNkJHVEFYRGItUjRLZkJuT2h0ekdIYlc5NF91aGx0YlJGcV9WblpYc1BfU3JRZnZjMmNQN1BhaUdWaHFPMWxzZl93MGdYeUJRSDhYbzVvWFRVQ0puMmt2czRSQTE0UEh2dkZUM2ViM3RqWDltNWp3Q0xKbi1nT0Z4bDVzZ3RCc3lHUEtsLWpWLThUNGU1cHhiUnBkdnhUemNYUXlQU2s0cEJkdw?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWVhCVXduVmR4b3QyZEhzbnZnSkdKcmVmbEIyXzNDcEdQODI2UHlqbnVGQnA3NFBHTW5TaG9uME0yOVpfQmVzRzh6V29QZkJCNmNhU244d1JSdl9xSklPOHl6OU1ublFRbmZIVVlmMkc2cWR5dDRWUXRJdGgyaUoyRENqa1FSR2lodWY3cXd3Zzd1UUFGYmdUREU4aC1RV01wcGJYb0o2Q29ZejhDZDlOLUZKVUExb1R2SlpvamVhTmVOZUpyQXNOcV9DUjRsUdIB3AFBVV95cUxQRzRXUW9QVldsNTRKSGdYM3FvUWxoSHhVUVJGejlzcWFXS3d6R1pDY0h2bWxoTkJzczhkdTVXNmpJbFRpNUFxWnJBMW9vTXBUcnQxNzdaRDZXSEJSUTdiVVJva1dxemlva1BEazRpb3lfd01JaW9EQ1VkSVR4dHJmV3pfR0VKNUNZRTlJcG1Xa1IwcGhETjg2OFMxa0pDTHBJOEdfM3k4ZVVhRjZzTTJDbjhQVEROYmpoRDNzeW1tZ1VvMEh0SXNSOWJ3QW91eW02VlE2MTdpdFJtUGNM?oc=5",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeXZSaDZub1B4LVhlZ3VWc1FQcFo4MWxpRkxuQ1UtcTdvUklKdVlDZjRhcUVXUlVsRl9abVBIUW16QTNHR2hBa3RUajFMNHZ3LWI5Z01sM3lfTkxYVlc5d0tqY0taNTdWYVZhY0ZnSEYxZWI5Y0ctaEpvOUdQazdiV1hSdzJtZjl3cUlnVFNUUE1IQTI3QW14cDdUMGQ0eTcyWXdEaDZEZlJvNGpYMkN1ODhZOEFnVU40WjN6emlEdTVoZmZYck1WYWtscnVWYjJGVHczSTc5YW0yQVJ3anVJ0gHuAUFVX3lxTE1famE4Wk9CcTdSU3ZBQmtDMjZqVUYtbWJLemVfamZGQlA3S1FMN3RYT3cyRldOTkd0dFNjSnd5a2VmVGQ3UUlKdWVnVXVaWlcxRzlPTEhhYnU4UVQ2R1JlQXVtVkhXTzFaU3dkU0pINUYwSlBRanZETEFnTElMcFo4OWtTeE1FVkM3VXhrWHdmbEZIVzZWLWxnYzBOcGNPOGVISjZxWFhjWG8tVjBLZ1JvUWw0bzUtMFFrbEJXSVNtZzl2TXQ1T0tTSFcxZjRWd1ZyaFQwZmQxejM4RmdhR0NWWWdLdENmSkFua1Z0T2c?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRjlVRTZ2TV9STUhpZ09LMElORjQwTGlTeHVOQ1ZEblh3R0EybGNnYjNyYzBXMU5FaHVQMGxEQy1kTXA4cEU5MjdNUkdhLW5VR0V3WjUxeXFnamR6REdtTlpQOU12a0tUc0xfOE9EcXp0Z0M0TW1Ra3BZajRLUVl6ZnpSOGdpSGM3aUZCT3VoQmFhM3FtUk5ZOFNR?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWZSbWRwb0xvc0ZJZHktY1R1cWhYNExUY0xEZjMtYURBdExPWFJqLUNPYm44dG1kYUdiblJRU2VuSnJBTW5IVVFZVW9BNlAxNFRWemNKZ1BVeDFrNGs2QXhEeVFoUkJnVmlxZHltWjdvZHZMdHJnNkpvQ3l2Zk00SDFDbV9MVmZVcE5obm5mdGJ5QdIBlwFBVV95cUxPZnI5czJZQkl0MEN0dEZycC1SOTFQcWo5WTFQbTNFWXVreWZLQmpxLTFaSnVyQ2owNzdGb2dkSGJSY1N4ajQ3bG9DS1NvZlZBcEN2cy1oVXJackp5SUI1UTEzVktDbU1JUHdIeVJIY0s1SVhOYVdSZDZGelQ5dmNKUnJZUFNjWERjZmVUWHQ4MVAwRVR4TEo0?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZS15U0FLTlhEbVpQT3hHd3pLTUNrQlVZeGRUazNGNHR2eV95ZXpzRDd0Zkl6dmhTc2xkZXQtVFhjRHByemU5aXVMQTlMNkdBU3hnMFQ0SHR3V01IWlp6bjFTS19UbGZYQzAzRXRwOGZobnhNRkFWM0FZRXR2cE5yNEpWeS1idG1uUWhSSU54UUlnSEc5ZXdZWGZlVHE3ZEdERHppWDlEMThlR1JfNlHSAbYBQVVfeXFMTTZUcWowcVhBRkpnajlCV005Z2l0NktxOENjcS1ZWmw0MzFKR0tWRGJCd1R2aWVySWg4T19WM2JCWDNVWEFJck9EX0NjWlFHekdCOUFkVG1ycnpydHBtSkozMGUxNzlRbkZwcGtZOEpKYTdMbmNTeWotemRaa2NXZTJiTEdDcnRjbmdHV2llN0w4b3pOYUx6WnFDN2dTamczVldHWGNocUxVTEZQSlAyZWtOX0ZmV0E?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Neon Pagamentos: data linked to 471,843 Pix keys exposed",
+      "summary": "Brazil's central bank said on 22 December 2026 that registration data linked to 471,843 Pix keys of customers of the payment institution Neon Pagamentos had been exposed between 1 August and 27 November 2026 because of isolated failures in Neon's systems. According to the central bank, the data included names, CPF tax numbers, the account-holding institution, branch, account number and type, the keys themselves and customers' fraud statistics, but no passwords, balances, transactions or data covered by banking secrecy; it said it is investigating and that sanctions may follow, and that customers will be notified only through the app or internet banking. Neon said it had identified an unusual pattern of Pix key queries but no leak of protected data, and that it was taking corrective measures (Metrópoles)."
+    },
+    "fr": {
+      "title": "Neon Pagamentos : données liées à 471 843 clés Pix exposées",
+      "summary": "La banque centrale du Brésil a indiqué le 22 décembre 2026 que des données d'identification liées à 471 843 clés Pix de clients de l'établissement de paiement Neon Pagamentos avaient été exposées entre le 1er août et le 27 novembre 2026, en raison de défaillances ponctuelles des systèmes de Neon. Selon la banque centrale, il s'agit des noms, numéros fiscaux CPF, établissement teneur du compte, agence, numéro et type de compte, des clés elles-mêmes et de statistiques de fraude des clients, mais pas des mots de passe, soldes, transactions ni données couvertes par le secret bancaire ; elle enquête, des sanctions sont possibles, et les clients ne seront prévenus que par l'application ou la banque en ligne. Neon dit avoir repéré un schéma inhabituel de consultations de clés Pix mais aucune fuite de données protégées, et prendre des mesures correctives (Metrópoles)."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:54.251Z",
+  "createdAt": "2026-12-23T05:50:54.251Z",
+  "updatedAt": "2026-12-23T05:50:54.251Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15551",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:parksidemanagementservices",
+    "hash": "06b4ee56012887559e94469da998b94502092da1303f878bf08d28dfb4bd288f"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Parkside Management Services"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51223",
+      "name": "Parkside Management Services"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Parkside Management Services"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Parkside Management Services ransomware attack (TheGentlemen, 2026)",
+      "summary": "Parkside Management Services was named on the TheGentlemen data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Parkside Management Services (TheGentlemen, 2026)",
+      "summary": "Parkside Management Services a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:51:57.625Z",
+  "updatedAt": "2026-12-23T05:51:57.625Z"
+}

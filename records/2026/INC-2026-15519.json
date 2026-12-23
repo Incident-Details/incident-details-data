@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15519",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-wp-syntex",
+    "hash": "e9ed29ab152e1b8bc0a609ee0debdcb6bff692944a7f9e795bee2d3ac908dc70"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "WP Syntex"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51197",
+      "name": "WP Syntex"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/polylang",
+      "name": "Polylang"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/wordpress-polylang-leader-des-extensions-multilingues-victime-dune-cyberattaque/",
+    "https://polylang.pro/privacy-policy/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Polylang: plugin customers' accounts and licence keys exposed",
+      "summary": "WP Syntex, the French publisher of the Polylang multilingual plugin for WordPress, told customers it detected an intrusion into its systems on 17 December 2026, according to a notice obtained by Cyberattaque.org and reported on 22 December. Names, email addresses, billing details, IP addresses, hashed account passwords, licence keys and the domains where licences are active may have been accessed; payment details are not stored on its systems. It reset all customer passwords and regenerated every licence key, and says customers' WordPress sites and the plugin's code were not compromised; it has not said how many customers are affected."
+    },
+    "fr": {
+      "title": "Polylang : comptes clients et clés de licence exposés",
+      "summary": "WP Syntex, l'éditeur français de l'extension multilingue Polylang pour WordPress, a informé ses clients avoir détecté une intrusion dans ses systèmes le 17 décembre 2026, selon une notification obtenue par Cyberattaque.org et rapportée le 22 décembre. Noms, adresses e-mail, informations de facturation, adresses IP, mots de passe hachés des comptes, clés de licence et domaines où les licences sont activées ont pu être consultés ; les données de paiement ne sont pas stockées sur ses systèmes. L'éditeur a réinitialisé tous les mots de passe et régénéré toutes les clés de licence, et affirme que les sites WordPress des clients et le code de l'extension n'ont pas été compromis ; il n'a pas indiqué le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:55.379Z",
+  "createdAt": "2026-12-23T05:50:55.379Z",
+  "updatedAt": "2026-12-23T05:50:55.379Z"
+}

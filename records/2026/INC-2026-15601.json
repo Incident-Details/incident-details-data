@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15601",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:dcwater",
+    "hash": "77b622d2a3de0648df6e642090700ca4751b3e1dbf87569944dce5bbbaf7fad7"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "dcwater.com"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51271",
+      "name": "dcwater.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|dcwater.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "dcwater.com ransomware attack (Brain Cipher, 2026)",
+      "summary": "dcwater.com was named on the Brain Cipher data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre dcwater.com (Brain Cipher, 2026)",
+      "summary": "dcwater.com a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:01.239Z",
+  "updatedAt": "2026-12-23T05:52:01.239Z"
+}

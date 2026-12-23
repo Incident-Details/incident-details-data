@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15499",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-capitaland-capitastar",
+    "hash": "2f6c736edd7324176fa67a0e484b4b1ad7b4136c929632a79666ea75515ed1c3"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft"
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "CapitaLand"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51173",
+      "name": "CapitaLand"
+    }
+  ],
+  "references": [
+    "https://www.asiaone.com/singapore/capitastar-app-data-breach-cybersecurity-incident",
+    "https://www.straitstimes.com/singapore/capitastar-rewards-app-back-up-after-data-breach-some-unauthorised-voucher-redemptions-made",
+    "https://www.channelnewsasia.com/singapore/capitaland-capitastar-app-cybersecurity-incident-6733361"
+  ],
+  "texts": {
+    "en": {
+      "title": "CapitaLand: CapitaStar rewards app breached, e-vouchers redeemed",
+      "summary": "CapitaStar, the shopping rewards app run by real estate group CapitaLand, said it discovered a cybersecurity incident on 20 December 2026 in which some members' personal data was accessed without authorisation and eCapitaVouchers were redeemed from certain accounts without the holders' consent. The app was taken offline on 21 December for the investigation and has since been restored; the company said card details and account credentials were not compromised, and it has not said how many members are affected. It notified the Personal Data Protection Commission on 22 December, lodged a police report, engaged Ensign InfoSecurity and is restoring affected members' balances."
+    },
+    "fr": {
+      "title": "CapitaLand : l'appli de fidélité CapitaStar piratée, des bons utilisés",
+      "summary": "CapitaStar, l'application de fidélité des centres commerciaux du groupe immobilier CapitaLand, a indiqué avoir découvert le 20 décembre 2026 un incident de cybersécurité au cours duquel des données personnelles de certains membres ont été consultées sans autorisation et des bons d'achat eCapitaVoucher utilisés depuis certains comptes à l'insu de leurs titulaires. L'application a été mise hors ligne le 21 décembre pour l'enquête, puis rétablie ; l'entreprise affirme que les données de carte et les identifiants de compte n'ont pas été compromis et n'a pas donné le nombre de membres touchés. Elle a informé la Personal Data Protection Commission le 22 décembre, porté plainte auprès de la police, fait appel à Ensign InfoSecurity et rétablit les soldes des membres concernés."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:52.846Z",
+  "createdAt": "2026-12-23T05:50:52.846Z",
+  "updatedAt": "2026-12-23T05:50:52.846Z"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15489",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-daad",
+    "hash": "3aa92f856d4e04e23136e58bdd21376a5a78702612e901b7afdfeca22586896f"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "DAAD"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51159",
+      "name": "DAAD"
+    }
+  ],
+  "references": [
+    "https://www.forschung-und-lehre.de/management/cyberangriff-auf-systeme-des-daad-8086",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNzlVdXhzcFBHTVpsOS02amREOXlSTjY2Qk1nZXoxLTNjbzVxeFoxdmRRRW5HX2pUZFFsUXZ6X1lCUFBWS2hDMmNiSFI1S2RfdVpDUzNxSnBHLVQzWHVMWVMtY1ZQd3MzQlpqVEFZMU1sQ3JFQzlhbXl3Y1hjdjdCdkV4aXRZS2RiXzJQb1BGSHNkdF9fcEZSem4xYm4zZjE3WEcyUjl5ZlZ4blZVZ0pxdjY1THdHN3huLTN30gHAAUFVX3lxTE0yTFFLVVZKOWQzd2R6NllrMGNnbEpCcEUwRi02Q2IxelJKRVFod0dQWW1sNjFucURZY012djd4TG1uUFBDal9JSDRjVDc0cTQwYXVabjJpeVpKOVJpSW1ORVFiUFZZd3V5RktOdnI4b1NwME5qU0V2X3J5YVZQRDFUbGhPZFUwejdkTkZTWUtSRVZYU1NzZXVZRXFSRmRnTkJYRjdhOTNhanB0U3VHam5tMXlRM2dVOV9ic1B2ZW1VOA?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHYwMlRpU3NLa3FMcDQtd0F4ZmF5RG1ROFYxU0I4cS1uV2tRUjRBb2F1QW54MHJYQTQ4U3pMckctS0NaNnlUMURqa2RKTDdhT3FQMGJsSHpXaVNyUk51WXc3UHNsS2NhWmdTUmNyem5Cclg2YUJld0JIai02bExWM3JFd3ZDOTVrM0h1R2V5eDZPaVI4aUFhTHlMcDJLNjNmaW9ZVkVWTnRxS0VQWktiX1JaWVd5Zw?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "DAAD: user data taken in attack on its IT systems",
+      "summary": "The German Academic Exchange Service (DAAD) announced on the evening of 21 December 2026 that unauthorised parties had accessed its IT systems on 17 December and taken user data, including email addresses and learning-platform content, from a monitoring tool, a teaching and learning platform and its identity management system; it could not yet say whether passwords were affected. The DAAD took the affected systems off the network, put its website offline as a precaution, suspended scholarship and project funding applications and extended deadlines ending on 10 January; a spokesperson said restrictions would likely last into the new year. It is working with security authorities and has not named an attacker."
+    },
+    "fr": {
+      "title": "DAAD : données d'utilisateurs dérobées lors d'une attaque informatique",
+      "summary": "L'Office allemand d'échanges universitaires (DAAD) a annoncé le 21 décembre 2026 au soir que des personnes non autorisées avaient accédé le 17 décembre à ses systèmes informatiques et emporté des données d'utilisateurs, dont des adresses e-mail et des contenus d'une plateforme d'apprentissage, à partir d'un outil de supervision, d'une plateforme d'enseignement et de son système de gestion des identités ; il ne pouvait pas encore dire si des mots de passe étaient concernés. Le DAAD a déconnecté les systèmes touchés, mis son site hors ligne par précaution, suspendu les candidatures aux bourses et aux financements de projets et prolongé les délais expirant le 10 janvier ; un porte-parole a indiqué que les restrictions dureraient sans doute jusqu'à l'an prochain. Il travaille avec les autorités de sécurité et n'a désigné aucun attaquant."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:51.440Z",
+  "createdAt": "2026-12-23T05:50:51.441Z",
+  "updatedAt": "2026-12-23T05:50:51.441Z"
+}

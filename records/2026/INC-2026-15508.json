@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15508",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-lithuanian-ministry-of-national-defence",
+    "hash": "0ce78d7cd873b7bc846425eb6435b01ff625cdf958608d6f18ef14a0c19bc74a"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "LT"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Lithuanian Ministry of National Defence"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51183",
+      "name": "Lithuanian Ministry of National Defence"
+    }
+  ],
+  "references": [
+    "https://www.lrt.lt/naujienos/lietuvoje/2/3152455/kaunas-patvirtino-programisiai-isilauze-i-kam-ir-lietuvos-kariuomenes-serverius"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lithuanian defence ministry and army: email servers breached",
+      "summary": "Lithuania's Minister of National Defence Robertas Kaunas confirmed in a TV3 interview on 22 December 2026 that hackers had broken into the email servers of the Ministry of National Defence (KAM) and the Lithuanian Armed Forces the previous week, LRT reported. He said the attackers reached employees' internal work correspondence and unclassified documents sent by email, that no classified information leaked, that the data is not sensitive and that the incident was stopped in time; the investigation into what was taken continues. No attacker has been named."
+    },
+    "fr": {
+      "title": "Ministère lituanien de la Défense et armée : serveurs de messagerie piratés",
+      "summary": "Le ministre lituanien de la Défense nationale, Robertas Kaunas, a confirmé lors d'un entretien à TV3 le 22 décembre 2026 que des pirates s'étaient introduits la semaine précédente dans les serveurs de messagerie du ministère de la Défense nationale (KAM) et des forces armées lituaniennes, selon LRT. Il a indiqué que les attaquants avaient eu accès à la correspondance professionnelle interne des agents et à des documents non classifiés envoyés par courriel, qu'aucune information classifiée n'avait fuité, que les données n'étaient pas sensibles et que l'incident avait été stoppé à temps ; l'enquête sur ce qui a été emporté se poursuit. Aucun attaquant n'a été nommé."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:53.882Z",
+  "createdAt": "2026-12-23T05:50:53.883Z",
+  "updatedAt": "2026-12-23T05:50:53.883Z"
+}

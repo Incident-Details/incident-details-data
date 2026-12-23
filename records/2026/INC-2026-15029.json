@@ -2,21 +2,29 @@
   "id": "INC-2026-15029",
   "state": "published",
   "source": {
-    "key": "rl:the-cabal:uspssamplepack",
-    "hash": "55555f2cb6d92f503ad1f73a8bae0d90e68dfd3f7df7fccb0318b5cb7aa5edbc"
+    "key": "id:2026-12-19-united-states-postal-service",
+    "hash": "f6090f7657a680c69d33ddbe6843e386e3b84e802d6a40732e5b31df12701ad5"
   },
   "disclosedOn": "2026-12-19",
+  "confirmedOn": "2026-12-22",
   "claim": {
-    "claimedOn": "2026-12-19"
+    "claimedOn": "2026-12-19",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-22",
+    "responseSource": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+    "checkedOn": "2026-12-23"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "transportation"
+  ],
+  "countries": [
+    "US"
   ],
   "tags": [
     "ransomware",
@@ -24,7 +32,7 @@
     "thecabal"
   ],
   "victim": {
-    "name": "USPS — Sample Pack"
+    "name": "United States Postal Service"
   },
   "actorNames": [
     "The Cabal"
@@ -32,33 +40,37 @@
   "parties": [
     {
       "role": "victim",
-      "ref": "ORG-50689",
-      "name": "USPS — Sample Pack"
+      "ref": "ORG-51156",
+      "name": "United States Postal Service"
     },
     {
       "role": "actor",
       "ref": "ACT-01586",
       "name": "The Cabal",
-      "basis": "self-claimed"
+      "basis": "self-claimed",
+      "source": "https://www.ransomlook.io/group/the%20cabal"
     }
   ],
   "crosswalk": {
     "ransomlook": "the cabal|USPS — Sample Pack (10 datasets)"
   },
   "references": [
-    "https://www.ransomlook.io/group/the%20cabal"
+    "https://www.ransomlook.io/group/the%20cabal",
+    "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+    "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+    "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
   ],
   "texts": {
     "en": {
-      "title": "USPS — Sample Pack ransomware attack (The Cabal, 2026)",
-      "summary": "USPS — Sample Pack was named on the The Cabal data-leak (extortion) site on 19 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "USPS: cyberattack contained after The Cabal posts data sample",
+      "summary": "The extortion group The Cabal listed a \"USPS — Sample Pack\" on its leak site on 19 December 2026, as RansomLook recorded, and posted a small sample of data it says it stole from the United States Postal Service. On 22 December a USPS spokesperson told The Record that the Postal Service had identified suspicious activity and taken steps to investigate, contain and remediate it, that there was no indication of a widespread attack on its enterprise and that its systems remained available. USPS has not said when the intrusion happened, which systems were involved or what data, if any, was taken."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre USPS — Sample Pack (The Cabal, 2026)",
-      "summary": "USPS — Sample Pack a été désigné sur le site de fuite (extorsion) du groupe The Cabal le 19 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "USPS : cyberattaque contenue après la diffusion d'un échantillon par The Cabal",
+      "summary": "Le groupe d'extorsion The Cabal a inscrit un « USPS — Sample Pack » sur son site de fuite le 19 décembre 2026, selon le relevé de RansomLook, et publié un petit échantillon de données qu'il dit avoir dérobées au service postal des États-Unis (USPS). Le 22 décembre, un porte-parole de l'USPS a déclaré à The Record que le service postal avait repéré une activité suspecte et pris des mesures pour l'examiner, la contenir et y remédier, que rien n'indiquait une attaque généralisée contre l'entreprise et que ses systèmes restaient disponibles. L'USPS n'a précisé ni la date de l'intrusion, ni les systèmes concernés, ni les données éventuellement emportées."
     }
   },
   "publishedAt": "2026-12-19T12:00:00.000Z",
   "createdAt": "2026-12-19T05:49:19.416Z",
-  "updatedAt": "2026-12-19T05:49:19.416Z"
+  "updatedAt": "2026-12-23T05:50:51.104Z"
 }

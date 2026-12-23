@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15540",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:dekuiperinfrabouw",
+    "hash": "a8d832e2c758a4fe59c162a787658fd79b99681a015cc2260ff5bf66af323ef8"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "De Kuiper Infrabouw"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51212",
+      "name": "De Kuiper Infrabouw"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|De Kuiper Infrabouw"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "De Kuiper Infrabouw ransomware attack (TheGentlemen, 2026)",
+      "summary": "De Kuiper Infrabouw was named on the TheGentlemen data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre De Kuiper Infrabouw (TheGentlemen, 2026)",
+      "summary": "De Kuiper Infrabouw a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:51:56.709Z",
+  "updatedAt": "2026-12-23T05:51:56.709Z"
+}

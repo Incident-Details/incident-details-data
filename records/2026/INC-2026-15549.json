@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15549",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:proteanconstructionproducts",
+    "hash": "32747ae0c6f169c9700de6d58bf24e14a3846fc895da0a36f8bf28ca72a51f6a"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "construction"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Protean Construction Products"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51221",
+      "name": "Protean Construction Products"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Protean Construction Products"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Protean Construction Products ransomware attack (TheGentlemen, 2026)",
+      "summary": "Protean Construction Products was named on the TheGentlemen data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Protean Construction Products (TheGentlemen, 2026)",
+      "summary": "Protean Construction Products a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:51:57.450Z",
+  "updatedAt": "2026-12-23T05:51:57.450Z"
+}

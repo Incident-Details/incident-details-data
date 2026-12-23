@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15598",
+  "state": "published",
+  "source": {
+    "key": "rl:global-secret-group:northwestgroup",
+    "hash": "ad02e5e8b774f2f060fe0449a8db815a10599f6216ffa118baed2f36f292324c"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "globalsecretgroup"
+  ],
+  "victim": {
+    "name": "The Northwest Group, LLC"
+  },
+  "actorNames": [
+    "Global Secret Group"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51268",
+      "name": "The Northwest Group, LLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01430",
+      "name": "Global Secret Group",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "global secret group|The Northwest Group, LLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/global%20secret%20group"
+  ],
+  "texts": {
+    "en": {
+      "title": "The Northwest Group, LLC ransomware attack (Global Secret Group, 2026)",
+      "summary": "The Northwest Group, LLC was named on the Global Secret Group data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre The Northwest Group, LLC (Global Secret Group, 2026)",
+      "summary": "The Northwest Group, LLC a été désigné sur le site de fuite (extorsion) du groupe Global Secret Group le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:01.042Z",
+  "updatedAt": "2026-12-23T05:52:01.042Z"
+}

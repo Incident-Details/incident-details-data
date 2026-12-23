@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15518",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-upstage",
+    "hash": "9dbbc1ee8c8c01f3462c4ce58f1e3ebd05ec7743648355b199579ff828ce7ae2"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-11",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Upstage"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51196",
+      "name": "Upstage"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210443"
+  ],
+  "texts": {
+    "en": {
+      "title": "Upstage: developer console users' contact and payment data exposed",
+      "summary": "South Korean AI company Upstage found on 15 December 2026 that an unidentified attacker, who had entered through an internal operations website on 11 December, had viewed customer and payment records held in internal business logs, Daily Secu reported on 22 December. About 1% of users of its developer and enterprise console are affected; emails, payment history, the last four card digits, card expiry dates, affiliations and member IDs were exposed, but not names, resident registration numbers, passwords or full card numbers, according to the company. Upstage reported the incident to the Personal Information Protection Commission and KISA and notified affected customers."
+    },
+    "fr": {
+      "title": "Upstage : coordonnées et paiements d'utilisateurs de sa console exposés",
+      "summary": "L'entreprise sud-coréenne d'IA Upstage a découvert le 15 décembre 2026 qu'un attaquant non identifié, entré le 11 décembre par un site interne d'exploitation, avait consulté des données de clients et de paiement conservées dans des journaux internes, selon Daily Secu le 22 décembre. Environ 1 % des utilisateurs de sa console pour développeurs et entreprises sont concernés ; e-mails, historique de paiement, quatre derniers chiffres et date d'expiration des cartes, affiliations et identifiants de membre ont été exposés, mais pas les noms, numéros d'enregistrement de résident, mots de passe ni numéros complets de carte, d'après l'entreprise. Upstage a signalé l'incident à la Personal Information Protection Commission et à la KISA et prévenu les clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:55.293Z",
+  "createdAt": "2026-12-23T05:50:55.293Z",
+  "updatedAt": "2026-12-23T05:50:55.293Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15480",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-10-18-japan-football-association",
+    "hash": "9fe36fd8ad042213e2bce697f48fef562cb7b53c31ed49d85e4b6abd4a10ff50"
+  },
+  "disclosedOn": "2026-10-18",
+  "occurredOn": "2026-10-17",
+  "confirmedOn": "2026-10-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 2500000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Japan Football Association"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51146",
+      "name": "Japan Football Association"
+    }
+  ],
+  "references": [
+    "https://www.jfa.jp/about_jfa/news/00036934/",
+    "https://www.jfa.jp/about_jfa/news/00037132/",
+    "https://scan.netsecurity.ne.jp/article/2026/12/23/57131.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Japan Football Association: JFA Passport attack puts 2.5M members' data at risk",
+      "summary": "The Japan Football Association said on 18 October 2026 that its official app JFA Passport had been attacked by a third party on 17 October between about 03:25 and 19:00, forcing it to suspend some features until 22 October. In a fourth notice on 9 December it said that, while no leak had been confirmed, stolen credentials could under certain conditions have been used to view member data and it could not prove this had not happened: about 2.5 million JFA ID members are concerned, with names, birth dates, prefecture and referee, coach and player registration details, and for app users face photos and app history. Card data, emails and passwords were not included."
+    },
+    "fr": {
+      "title": "Fédération japonaise de football : l'attaque contre JFA Passport expose 2,5 M de membres",
+      "summary": "La Fédération japonaise de football (JFA) a annoncé le 18 octobre 2026 que son application officielle JFA Passport avait été attaquée par un tiers le 17 octobre entre 3 h 25 et 19 h environ, l'obligeant à suspendre certaines fonctions jusqu'au 22 octobre. Dans un quatrième communiqué du 9 décembre, elle indique que, sans fuite confirmée, des identifiants volés auraient pu permettre sous certaines conditions de consulter les données des membres et qu'elle ne peut prouver le contraire : environ 2,5 millions de membres JFA ID sont concernés, avec nom, date de naissance, préfecture et données d'enregistrement d'arbitres, d'entraîneurs et de joueurs, ainsi que, pour les utilisateurs de l'application, photos d'identité et historique d'utilisation. Données de carte, e-mails et mots de passe ne sont pas concernés."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:49.951Z",
+  "createdAt": "2026-12-23T05:50:49.952Z",
+  "updatedAt": "2026-12-23T05:50:49.952Z"
+}

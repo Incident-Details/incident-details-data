@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15487",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-clarens-automobiles",
+    "hash": "04ee1dd16e1f69a6dd46490d93c90c4c42ff79eebd5d97e899f58389b66bbbd8"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-11",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Clarens Automobiles"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51157",
+      "name": "Clarens Automobiles"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/clarens-automobiles-premier-distributeur-stellantis-en-france-victime-dune-cyberattaque/",
+    "https://frenchbreaches.com/alertes/clarens-automobiles-cyberattaque-fuite-donnees-clients-peugeot-citroen-mxyq7spazb5d92cjq6"
+  ],
+  "texts": {
+    "en": {
+      "title": "Clarens Automobiles: customers' contact details and marketing files downloaded",
+      "summary": "Clarens Automobiles, the Groupe Dubreuil subsidiary that distributes Stellantis brands in France, told customers and prospects in a letter dated 21 December 2026 that an attacker downloaded files on its commercial communications on 11 December, an access it detected on 17 December, according to the copy obtained by Cyberattaque.org. Email addresses, phone numbers and records of marketing SMS and emails are concerned, but not passwords or bank data. The company stopped the access, strengthened its security and informed the CNIL; it has not said how many people are affected."
+    },
+    "fr": {
+      "title": "Clarens Automobiles : coordonnées de clients et fichiers marketing téléchargés",
+      "summary": "Clarens Automobiles, filiale du groupe Dubreuil qui distribue les marques Stellantis en France, a informé clients et prospects par un courrier daté du 21 décembre 2026 qu'un acteur malveillant avait téléchargé le 11 décembre des fichiers relatifs à ses communications commerciales, un accès détecté le 17 décembre, selon la copie obtenue par Cyberattaque.org. Adresses e-mail, numéros de téléphone et historique des envois marketing par SMS et e-mail sont concernés, mais ni mots de passe ni données bancaires. L'entreprise a coupé l'accès, renforcé sa sécurité et informé la CNIL ; elle n'a pas indiqué le nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:51.186Z",
+  "createdAt": "2026-12-23T05:50:51.187Z",
+  "updatedAt": "2026-12-23T05:50:51.187Z"
+}

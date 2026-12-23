@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-15510",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-national-institute-for-international-education",
+    "hash": "70fae9d03a887b9bd2645dbe05254e6557abd19bd97f2440ac6243d4ef087b21"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "National Institute for International Education"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51185",
+      "name": "National Institute for International Education"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210440"
+  ],
+  "texts": {
+    "en": {
+      "title": "NIIED: Study in Korea system hacked, members' data leaked",
+      "summary": "South Korea's National Institute for International Education, an agency of the Ministry of Education, said in a notice that its Study in Korea website for international students had suffered an abnormal external attack, which it confirmed on 18 December 2026, and that members' personal data had leaked, Daily Secu reported on 22 December. The institute has not said how many members are affected or which data items were taken, saying they vary by member, and opened a lookup service on 22 December. It blocked the access path with the server management agency, patched similar vulnerabilities, reviewed the whole site and is resetting members' passwords."
+    },
+    "fr": {
+      "title": "NIIED : le système Study in Korea piraté, données de membres divulguées",
+      "summary": "L'Institut national de l'éducation internationale de Corée du Sud, organisme du ministère de l'Éducation, a indiqué dans un avis que son site Study in Korea destiné aux étudiants étrangers avait subi une attaque extérieure anormale, constatée le 18 décembre 2026, et que des données personnelles de membres avaient fuité, selon Daily Secu le 22 décembre. L'institut n'a précisé ni le nombre de membres touchés ni les données prises, qui varient selon les membres, et a ouvert le 22 décembre un service de vérification. Il a bloqué la voie d'accès avec l'organisme gestionnaire des serveurs, corrigé les vulnérabilités de même type, contrôlé l'ensemble du site et réinitialise les mots de passe des membres."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:54.083Z",
+  "createdAt": "2026-12-23T05:50:54.084Z",
+  "updatedAt": "2026-12-23T05:50:54.084Z"
+}

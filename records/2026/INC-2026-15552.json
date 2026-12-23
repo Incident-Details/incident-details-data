@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15552",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:thousandislandsplayhouse",
+    "hash": "120f182f20e41493b6ff16ee987bff11ee14c26e02748501377b09126c7aad11"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Thousand Islands Playhouse"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51224",
+      "name": "Thousand Islands Playhouse"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Thousand Islands Playhouse"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Thousand Islands Playhouse ransomware attack (TheGentlemen, 2026)",
+      "summary": "Thousand Islands Playhouse was named on the TheGentlemen data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Thousand Islands Playhouse (TheGentlemen, 2026)",
+      "summary": "Thousand Islands Playhouse a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:51:57.718Z",
+  "updatedAt": "2026-12-23T05:51:57.718Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15484",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-gakken-products-support",
+    "hash": "694277fa05bd605a095cff49f3c2e72d47deae13b7b543faab38f0f524855c85"
+  },
+  "disclosedOn": "2026-12-10",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 2625279
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Gakken Products Support"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51151",
+      "name": "Gakken Products Support"
+    }
+  ],
+  "references": [
+    "https://www.gakken.co.jp/ja/news/20269370289940480.html",
+    "https://www.gakken.co.jp/ja/news/20269370289940485.html",
+    "https://scan.netsecurity.ne.jp/article/2026/12/23/57135.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Gakken: Gakken ID portal flaw exploited, up to 2.63M users' data leaked",
+      "summary": "Gakken Holdings said on 10 December 2026 that a third party had exploited a vulnerability in the portal of Gakken ID, the shared member ID run by its subsidiary Gakken Products Support, and that it found on 9 December that up to 2,625,279 users' details had leaked, some of them minors': Gakken ID, name, date of birth, gender, address, phone number and email address. Passwords, card data, sensitive data and My Number or licence data were not included. It reported to the Personal Information Protection Commission, took the portal and the group's linked service sites offline on 9 December and began reopening checked sites on 11 December."
+    },
+    "fr": {
+      "title": "Gakken : faille du portail Gakken ID exploitée, données de 2,63 M d'utilisateurs divulguées",
+      "summary": "Gakken Holdings a annoncé le 10 décembre 2026 qu'un tiers avait exploité une vulnérabilité du portail de Gakken ID, l'identifiant de membre commun géré par sa filiale Gakken Products Support, et qu'elle avait constaté le 9 décembre la fuite des données de 2 625 279 utilisateurs au plus, dont des mineurs : identifiant Gakken ID, nom, date de naissance, sexe, adresse, téléphone et adresse e-mail. Mots de passe, données de carte, données sensibles et numéros My Number ou de permis ne sont pas concernés. Le groupe a prévenu la Commission de protection des informations personnelles, arrêté le portail et les sites de services liés le 9 décembre et commencé à rouvrir les sites vérifiés le 11 décembre."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:50.510Z",
+  "createdAt": "2026-12-23T05:50:50.510Z",
+  "updatedAt": "2026-12-23T05:50:50.510Z"
+}

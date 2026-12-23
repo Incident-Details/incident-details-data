@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15482",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-sompo-japan-insurance",
+    "hash": "872fd7eef81bbed6779b49132539dcbe222a04e1330774be5367477fe04e4eff"
+  },
+  "eventKey": "i-entry-2026-12",
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-12-04",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 27570000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Sompo Japan Insurance"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51148",
+      "name": "Sompo Japan Insurance"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49740",
+      "name": "Scala Communications"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14081",
+      "source": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "createdAt": "2026-12-23T05:50:50.241Z"
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sompo Japan Insurance: up to 27.57M records exposed via i-entry survey tool",
+      "summary": "Sompo Japan Insurance said on 7 December 2026 that customer data may have leaked after servers of i-entry, the survey system run for it by Scala Communications, were accessed on 4 December. In an update on 21 December, reported by BleepingComputer, it put the exposure at up to about 27.57 million records, including 11.62 million with policyholder names, contact details, birth dates and policy numbers, and 960,000 free-text survey answers that may hold health information; it said no bank, card or My Number data was involved and its own systems were not breached. It is a separate incident from the Scala i-ask breach Sompo disclosed in October."
+    },
+    "fr": {
+      "title": "Sompo Japan Insurance : jusqu'à 27,57 M de données exposées via l'outil d'enquête i-entry",
+      "summary": "Sompo Japan Insurance a indiqué le 7 décembre 2026 que des données de clients avaient pu fuiter après l'accès, le 4 décembre, aux serveurs d'i-entry, le système d'enquêtes que Scala Communications exploite pour son compte. Dans une mise à jour du 21 décembre rapportée par BleepingComputer, l'assureur a chiffré l'exposition à environ 27,57 millions d'enregistrements au plus, dont 11,62 millions contenant nom, coordonnées, date de naissance et numéro de contrat des assurés, et 960 000 réponses libres à des enquêtes pouvant contenir des informations de santé ; aucune donnée bancaire, de carte ou My Number n'est concernée et ses propres systèmes n'ont pas été touchés. Il s'agit d'un incident distinct de l'intrusion dans i-ask de Scala annoncée en octobre."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:50.233Z",
+  "createdAt": "2026-12-23T05:50:50.234Z",
+  "updatedAt": "2026-12-23T05:50:50.234Z"
+}

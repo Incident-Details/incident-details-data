@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15498",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-aig-insurance-hong-kong",
+    "hash": "638edbf5a823afd64339b216081e89d9567314c4da483e6bd4525ccd72589b9b"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "HK"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "AIG Insurance Hong Kong"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51171",
+      "name": "AIG Insurance Hong Kong"
+    }
+  ],
+  "references": [
+    "https://unwire.hk/2026/12/22/aig-hong-kong-insurance-customer-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=aig-hong-kong-insurance-customer-data-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "AIG Hong Kong: online policy platform hit, ID and passport data exposed",
+      "summary": "AIG Insurance Hong Kong said an unauthorised party used automated attacks to access its online insurance application platform, an incident it discovered on 30 November 2026, and took the platform offline before restoring it. Customers' names, Hong Kong identity card and passport numbers, dates of birth, addresses, emails, phone numbers and policy and certificate numbers may be affected, but not financial data; the number of customers concerned is still being verified. The Privacy Commissioner for Personal Data, notified on 4 December, confirmed to the press that ID and passport numbers may be involved; AIG says it has found no misuse and is notifying affected customers."
+    },
+    "fr": {
+      "title": "AIG Hong Kong : plateforme de souscription visée, pièces d'identité exposées",
+      "summary": "AIG Insurance Hong Kong a indiqué qu'un tiers non autorisé avait accédé, au moyen d'attaques automatisées, à sa plateforme de souscription en ligne, un incident découvert le 30 novembre 2026, et que la plateforme avait été mise hors ligne puis rétablie. Noms, numéros de carte d'identité hongkongaise et de passeport, dates de naissance, adresses, e-mails, téléphones et numéros de police et de certificat des clients pourraient être concernés, mais pas les données financières ; le nombre de clients touchés est en cours de vérification. Le commissaire à la protection des données personnelles, informé le 4 décembre, a confirmé à la presse que des numéros d'identité et de passeport pourraient être en cause ; AIG dit n'avoir constaté aucun usage abusif et prévient les clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:52.678Z",
+  "createdAt": "2026-12-23T05:50:52.679Z",
+  "updatedAt": "2026-12-23T05:50:52.679Z"
+}

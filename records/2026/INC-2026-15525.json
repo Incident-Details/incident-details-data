@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15525",
+  "state": "published",
+  "source": {
+    "key": "rl:morpheus:bayareacommunityhealth",
+    "hash": "3bb9595a596d0e4c6db33331281a35713fd8297c5121525d8660217ddaecd09e"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "morpheus"
+  ],
+  "victim": {
+    "name": "Bay Area Community Health"
+  },
+  "actorNames": [
+    "Morpheus"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-14577",
+      "name": "Bay Area Community Health"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01384",
+      "name": "Morpheus",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "morpheus|Bay Area Community Health"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/morpheus"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bay Area Community Health ransomware attack (Morpheus, 2026)",
+      "summary": "Bay Area Community Health was named on the Morpheus data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Bay Area Community Health (Morpheus, 2026)",
+      "summary": "Bay Area Community Health a été désigné sur le site de fuite (extorsion) du groupe Morpheus le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:51:54.954Z",
+  "updatedAt": "2026-12-23T05:51:54.954Z"
+}

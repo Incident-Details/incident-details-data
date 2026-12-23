@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15506",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-kutxabank",
+    "hash": "f7353bd3afb5cb5f14a8290e399f342bbd9d7bade78b6e4952e0b57e8912ed34"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Kutxabank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51181",
+      "name": "Kutxabank"
+    }
+  ],
+  "references": [
+    "https://www.escudodigital.com/ciberseguridad/kutxabank-investiga-un-acceso-no-autorizado-a-datos-de-clientes-en-servidores-de-un-proveedor-externo.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kutxabank: contact-form data accessed on a provider's servers",
+      "summary": "Spanish bank Kutxabank said on 22 December 2026, in information reported by Europa Press and Escudo Digital, that it had detected a security incident in which initial analysis found unauthorised malicious access to several contact forms on servers, run by an external company it did not name, that host some of its secondary web pages. Personal data submitted through those forms is concerned; the bank said no banking data appeared to be involved, though the full scope was still being determined. It isolated the servers, restricted access, launched a forensic investigation, informed the competent authorities and began notifying affected customers individually; it has not said how many."
+    },
+    "fr": {
+      "title": "Kutxabank : données de formulaires de contact consultées chez un prestataire",
+      "summary": "La banque espagnole Kutxabank a indiqué le 22 décembre 2026, selon des informations relayées par Europa Press et Escudo Digital, avoir détecté un incident de sécurité : les premières analyses ont mis au jour un accès malveillant non autorisé à plusieurs formulaires de contact hébergés sur des serveurs gérés par une société externe, qu'elle ne nomme pas, et qui accueillent certaines de ses pages web secondaires. Les données personnelles saisies dans ces formulaires sont concernées ; la banque affirme qu'aucune donnée bancaire ne semble touchée, l'étendue exacte restant à établir. Elle a isolé les serveurs, restreint les accès, lancé une enquête forensique, informé les autorités compétentes et commencé à prévenir individuellement les clients concernés, sans en préciser le nombre."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:53.708Z",
+  "createdAt": "2026-12-23T05:50:53.709Z",
+  "updatedAt": "2026-12-23T05:50:53.709Z"
+}

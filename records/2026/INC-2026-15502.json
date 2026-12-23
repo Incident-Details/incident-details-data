@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15502",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-enemat",
+    "hash": "2de727e54015fd529f7fc4b1149214d13b5db59433d074bc25b3b25603abaa64"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Enemat"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51176",
+      "name": "Enemat"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/cyberattaque-chez-enemat-les-donnees-fiscales-des-beneficiaires-de-primes-energie-exposees/",
+    "https://frenchbreaches.com/alertes/enemat-cyberattaque-fuite-donnees-primes-energie-cee-mxz6csx767zgvgzgnsv"
+  ],
+  "texts": {
+    "en": {
+      "title": "Enemat: energy-grant beneficiaries' identity and tax data exposed",
+      "summary": "Enemat, a Paris company that funds energy-renovation work through energy savings certificates, emailed beneficiaries that an unauthorised third party had accessed one of its tools for managing energy-premium files, according to a copy of the message reported by Cyberattaque.org on 22 December 2026. Identity, email addresses, phone numbers and some tax data linked to the files may be concerned. Enemat says it stopped the access, took corrective measures and informed the CNIL; it has not said when the intrusion happened or how many people are affected."
+    },
+    "fr": {
+      "title": "Enemat : identité et données fiscales de bénéficiaires de primes énergie exposées",
+      "summary": "Enemat, société parisienne qui finance des travaux de rénovation énergétique via les certificats d'économies d'énergie, a écrit à des bénéficiaires qu'un tiers non autorisé avait accédé à l'un de ses outils de gestion des dossiers de primes énergie, selon une copie du message rapportée par Cyberattaque.org le 22 décembre 2026. Identité, adresses e-mail, numéros de téléphone et certaines données fiscales liées aux dossiers peuvent être concernés. Enemat dit avoir stoppé l'accès, pris des mesures correctives et informé la CNIL ; elle n'a précisé ni la date de l'intrusion ni le nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:53.269Z",
+  "createdAt": "2026-12-23T05:50:53.270Z",
+  "updatedAt": "2026-12-23T05:50:53.270Z"
+}

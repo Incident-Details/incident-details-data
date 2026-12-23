@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15504",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-interhome",
+    "hash": "349d03154d46b1ea5644f97011fed0147d8cc0d389a120843aac93a17f94be58"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Interhome"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51178",
+      "name": "Interhome"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/cyberattaque-chez-interhome-les-donnees-de-reservation-des-vacanciers-en-fuite/",
+    "https://frenchbreaches.com/alertes/interhome-cyberattaque-fuite-donnees-reservations-voyageurs-mxynygizel09gu6bjkr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Interhome: holiday-rental booking data exposed through a booking interface",
+      "summary": "HHD AG, the Swiss operator of the Interhome holiday-rental platform owned by HomeToGo, notified customers that attackers had exploited a weakness in an interface of its booking system on 20 December 2026, according to copies of the notice seen by Cyberattaque.org and FrenchBreaches. Names, contact and postal details, booking numbers, accommodation, dates and prices, companions' number and age ranges, booked services, invoices, payment confirmations and, in some cases, travel documents may be concerned; Interhome says no card data was compromised and that it fixed the flaw. It warned of phishing by SMS, WhatsApp and email impersonating it, notified customers before its investigation ended and has not given a number of people affected."
+    },
+    "fr": {
+      "title": "Interhome : données de réservation de vacanciers exposées via une interface",
+      "summary": "HHD AG, la société suisse qui exploite la plateforme de locations de vacances Interhome, propriété de HomeToGo, a informé ses clients que des attaquants avaient exploité une faiblesse dans une interface de son système de réservation le 20 décembre 2026, selon les copies de la notification consultées par Cyberattaque.org et FrenchBreaches. Noms, coordonnées et adresses, numéros de réservation, logement, dates et prix, nombre et tranches d'âge des accompagnants, services réservés, factures, confirmations de paiement et, dans certains cas, documents de voyage peuvent être concernés ; Interhome affirme qu'aucune donnée de carte n'a été compromise et que la faille est corrigée. Elle met en garde contre des messages frauduleux par SMS, WhatsApp et e-mail en son nom, a prévenu ses clients avant la fin de l'enquête et n'a pas communiqué de nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:53.454Z",
+  "createdAt": "2026-12-23T05:50:53.454Z",
+  "updatedAt": "2026-12-23T05:50:53.454Z"
+}

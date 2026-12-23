@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15495",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-iowa-state-university",
+    "hash": "3d65e21ba59bc94c932bd5de110d1e52161e25acc598a9c05af4b869e027dabb"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Iowa State University"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51167",
+      "name": "Iowa State University"
+    }
+  ],
+  "references": [
+    "https://www.kcci.com/article/iowa-state-university-responds-to-unauthorized-access-to-websites/74764443",
+    "https://dysruptionhub.com/iowa-state-university-cybersecurity-incident/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Iowa State University: websites taken offline after unauthorised access",
+      "summary": "Iowa State University said on 21 December 2026 that it was responding to unauthorised access to its websites and had taken some websites and systems offline as a precaution, KCCI reported; Canvas, Workday and Microsoft 365 stayed available. A university status update said eduroam wireless access would also be unavailable while websites were restored, DysruptionHub reported. The university said it had no evidence that sensitive data was accessed and has not said how the access happened or who was behind it."
+    },
+    "fr": {
+      "title": "Université d'État de l'Iowa : sites web mis hors ligne après un accès non autorisé",
+      "summary": "L'université d'État de l'Iowa a indiqué le 21 décembre 2026 qu'elle réagissait à un accès non autorisé à ses sites web et avait mis hors ligne, par précaution, certains sites et systèmes, a rapporté KCCI ; Canvas, Workday et Microsoft 365 restaient disponibles. Selon DysruptionHub, une mise à jour de la page d'état de l'université précisait que l'accès sans fil eduroam serait lui aussi indisponible pendant la remise en service des sites. L'université dit n'avoir aucune preuve d'un accès à des données sensibles et n'a précisé ni comment l'accès a eu lieu ni qui en est l'auteur."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:52.173Z",
+  "createdAt": "2026-12-23T05:50:52.173Z",
+  "updatedAt": "2026-12-23T05:50:52.173Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15574",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:philippinebritishassurance",
+    "hash": "b34f5f3063f0dc5672fce9df0ae80ab7fccc4cf6106adff50170e5bba4e12162"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Philippine British Assurance"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51244",
+      "name": "Philippine British Assurance"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Philippine British Assurance"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Philippine British Assurance ransomware attack (TheGentlemen, 2026)",
+      "summary": "Philippine British Assurance was named on the TheGentlemen data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Philippine British Assurance (TheGentlemen, 2026)",
+      "summary": "Philippine British Assurance a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:51:59.446Z",
+  "updatedAt": "2026-12-23T05:51:59.446Z"
+}

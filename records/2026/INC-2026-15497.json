@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-15497",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-w3c",
+    "hash": "426f4f9c0767e45bd5d58b9c77ef6706e1d6b8b0a01ff39cc1c106ad461bf0c1"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-19",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "motive": "financial",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "W3C"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51170",
+      "name": "W3C"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/nu-html-checker",
+      "name": "Nu HTML Checker"
+    }
+  ],
+  "references": [
+    "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+    "https://www.cyberattaque.org/le-w3c-pirate-une-faille-critique-dans-le-validateur-html-expose-les-coulisses-du-web/",
+    "https://bonjourlafuite.eu.org/#w3c-2026-12-22"
+  ],
+  "texts": {
+    "en": {
+      "title": "W3C: attacker roams internal systems for 32 hours via the HTML validator",
+      "summary": "The World Wide Web Consortium said on 21 December 2026 that an attacker got in on 19 December through a vulnerability in the Nu HTML Checker behind its public HTML validator (advisory GHSA-h42g-x9f9-rgvr), then used SSH keys and passwords found on its servers to move through internal systems for about 32 hours until access was cut on 20 December. W3C treats everything readable as exposed: hashed account passwords (the credential directory was copied), member and participant databases, some staff and Board mailboxes, internal documents, support tickets, source code and server credentials; it says the attacker searched mail for payment, banking and cryptocurrency terms and that no specification was altered. It reset all W3C account passwords, took the HTML validator offline and suspended five other checkers, is rotating credentials and rebuilding servers; no number of accounts has been given."
+    },
+    "fr": {
+      "title": "W3C : un attaquant circule 32 heures dans ses systèmes via le validateur HTML",
+      "summary": "Le World Wide Web Consortium a indiqué le 21 décembre 2026 qu'un attaquant s'était introduit le 19 décembre par une vulnérabilité du Nu HTML Checker qui fait tourner son validateur HTML public (avis GHSA-h42g-x9f9-rgvr), puis avait utilisé des clés SSH et des mots de passe trouvés sur ses serveurs pour circuler dans ses systèmes internes pendant environ 32 heures, jusqu'à la coupure de l'accès le 20 décembre. Le W3C considère comme exposé tout ce qui était lisible : mots de passe hachés des comptes (l'annuaire des identifiants a été copié), bases des membres et participants, certaines boîtes mail du personnel et du conseil, documents internes, tickets de support, code source et identifiants des serveurs ; il précise que l'attaquant a cherché dans les courriels des termes liés aux paiements, à la banque et aux cryptomonnaies et qu'aucune spécification n'a été modifiée. Il a réinitialisé tous les mots de passe, mis hors ligne le validateur HTML et suspendu cinq autres outils, renouvelle les identifiants et reconstruit les serveurs ; aucun nombre de comptes n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:52.588Z",
+  "createdAt": "2026-12-23T05:50:52.589Z",
+  "updatedAt": "2026-12-23T05:50:52.589Z"
+}

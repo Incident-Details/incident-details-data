@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15558",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:millenniumsmiles",
+    "hash": "f6c01747d0d8910cec1e9545c3ebc096c34e1c8f93ffa7b359d8ba7b982fea48"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Millennium Smiles"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51230",
+      "name": "Millennium Smiles"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Millennium Smiles"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Millennium Smiles ransomware attack (TheGentlemen, 2026)",
+      "summary": "Millennium Smiles was named on the TheGentlemen data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Millennium Smiles (TheGentlemen, 2026)",
+      "summary": "Millennium Smiles a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:51:58.232Z",
+  "updatedAt": "2026-12-23T05:51:58.232Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15505",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-krajowa-izba-rozliczeniowa",
+    "hash": "df049b417ac38e054d65718f42e7f60942f8bcd91f3c661a2e2d4680a48f391f"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-15",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Krajowa Izba Rozliczeniowa"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51180",
+      "name": "Krajowa Izba Rozliczeniowa"
+    }
+  ],
+  "references": [
+    "https://sekurak.pl/incydent-bezpieczenstwa-w-krajowej-izbie-rozliczeniowej-kir-wyciek-danych-osobowych-w-tym-numerow-dokumentow-tozsamosci/"
+  ],
+  "texts": {
+    "en": {
+      "title": "KIR: certificate customers' ID and PESEL data exposed in hack",
+      "summary": "Krajowa Izba Rozliczeniowa (KIR), Poland's clearing house and a provider of qualified electronic signature certificates, said in a notice reported by Sekurak on 22 December 2026 that a hacker attack on 15 December 2026 hit part of its sales service used for online renewal of card-based certificates, breaching the confidentiality of some customers' data. Names, email addresses, PESEL numbers, identity document type, series and number, certificate card and certificate numbers and the fact of using trust services may be concerned. KIR said issued certificates were not affected, were not taken over and need not be revoked; it has not said how many customers are concerned."
+    },
+    "fr": {
+      "title": "KIR : données d'identité et PESEL de clients exposées lors d'un piratage",
+      "summary": "Krajowa Izba Rozliczeniowa (KIR), la chambre de compensation polonaise qui délivre aussi des certificats de signature électronique qualifiée, a indiqué dans un communiqué relayé par Sekurak le 22 décembre 2026 qu'une attaque informatique survenue le 15 décembre 2026 avait touché une partie de son service de vente servant au renouvellement en ligne des certificats sur carte, portant atteinte à la confidentialité des données d'une partie de ses clients. Peuvent être concernés les noms, adresses e-mail, numéros PESEL, type, série et numéro de pièce d'identité, numéros de carte et de certificat, ainsi que le fait d'utiliser des services de confiance. KIR affirme que les certificats émis n'ont pas été touchés, n'ont pas été dérobés et n'ont pas à être révoqués ; elle n'a pas précisé le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:53.621Z",
+  "createdAt": "2026-12-23T05:50:53.622Z",
+  "updatedAt": "2026-12-23T05:50:53.622Z"
+}

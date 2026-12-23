@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15587",
+  "state": "published",
+  "source": {
+    "key": "rl:kn0tt:cityofalamogordonewmexico",
+    "hash": "3ece6beb8eaef8d2cdac68b7deae870b0f85e8fa4b5ad73236e28761c5a99d3c"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "kn0tt"
+  ],
+  "victim": {
+    "name": "City of Alamogordo, New Mexico"
+  },
+  "actorNames": [
+    "Kn0tt"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51257",
+      "name": "City of Alamogordo, New Mexico"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01633",
+      "name": "Kn0tt",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "kn0tt|City of Alamogordo, New Mexico (COA)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/kn0tt"
+  ],
+  "texts": {
+    "en": {
+      "title": "City of Alamogordo, New Mexico ransomware attack (Kn0tt, 2026)",
+      "summary": "City of Alamogordo, New Mexico was named on the Kn0tt data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre City of Alamogordo, New Mexico (Kn0tt, 2026)",
+      "summary": "City of Alamogordo, New Mexico a été désigné sur le site de fuite (extorsion) du groupe Kn0tt le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:00.304Z",
+  "updatedAt": "2026-12-23T05:52:00.304Z"
+}

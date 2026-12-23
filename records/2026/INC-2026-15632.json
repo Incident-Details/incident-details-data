@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15632",
+  "state": "published",
+  "source": {
+    "key": "rl:hyflock:bridgeway",
+    "hash": "656ab192f8d9124b3332be0da58e0c7c9622082dc80d92278e784b5f55a3e36f"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "hyflock"
+  ],
+  "victim": {
+    "name": "Bridgeway, Inc"
+  },
+  "actorNames": [
+    "Hyflock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-32766",
+      "name": "Bridgeway, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01459",
+      "name": "Hyflock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "hyflock|Bridgeway, Inc. Data Breach"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/hyflock"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bridgeway, Inc ransomware attack (Hyflock, 2026)",
+      "summary": "Bridgeway, Inc was named on the Hyflock data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Bridgeway, Inc (Hyflock, 2026)",
+      "summary": "Bridgeway, Inc a été désigné sur le site de fuite (extorsion) du groupe Hyflock le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:04.401Z",
+  "updatedAt": "2026-12-23T05:52:04.840Z"
+}

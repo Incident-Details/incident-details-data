@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15589",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:premiermedicallaboratory",
+    "hash": "ce3da1f2627a726fb55d1aec01c804637490797a2caca022ec2ccb87ed77e741"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "Premier Medical Laboratory, Inc"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51259",
+      "name": "Premier Medical Laboratory, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|Premier Medical Laboratory, Inc"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "Premier Medical Laboratory, Inc ransomware attack (Inc Ransom, 2026)",
+      "summary": "Premier Medical Laboratory, Inc was named on the Inc Ransom data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Premier Medical Laboratory, Inc (Inc Ransom, 2026)",
+      "summary": "Premier Medical Laboratory, Inc a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:00.435Z",
+  "updatedAt": "2026-12-23T05:52:00.435Z"
+}

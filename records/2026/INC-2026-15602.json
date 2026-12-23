@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15602",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:ascendlaboratories",
+    "hash": "e6fbbc6f10920a02aa67c8a82eb256c9c1eaf989727ddec02aec1bdc98e1b277"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "ascendlaboratories.com"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51272",
+      "name": "ascendlaboratories.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|ascendlaboratories.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "ascendlaboratories.com ransomware attack (Brain Cipher, 2026)",
+      "summary": "ascendlaboratories.com was named on the Brain Cipher data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ascendlaboratories.com (Brain Cipher, 2026)",
+      "summary": "ascendlaboratories.com a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:01.307Z",
+  "updatedAt": "2026-12-23T05:52:01.307Z"
+}

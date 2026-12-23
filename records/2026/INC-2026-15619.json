@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15619",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:big5electronics",
+    "hash": "fe68c599be33167fbfd2baeb32fd074643583ec73882fc6a3b59ce60f4708bad"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Big 5 Electronics"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51289",
+      "name": "Big 5 Electronics"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Big 5 Electronics"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Big 5 Electronics ransomware attack (TheGentlemen, 2026)",
+      "summary": "Big 5 Electronics was named on the TheGentlemen data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Big 5 Electronics (TheGentlemen, 2026)",
+      "summary": "Big 5 Electronics a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:02.686Z",
+  "updatedAt": "2026-12-23T05:52:02.686Z"
+}

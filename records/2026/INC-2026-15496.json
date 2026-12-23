@@ -1,0 +1,91 @@
+{
+  "id": "INC-2026-15496",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-ivanti",
+    "hash": "54a4e676bf6faefc7cfe99688d4b5c7232b4aeed11fd6b8b915d7913accd399c"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Ivanti"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03631",
+      "name": "Ivanti"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/ivanti-itsm",
+      "name": "Ivanti ITSM"
+    }
+  ],
+  "references": [
+    "https://status.ivanticloud.com/incidents/7s1snlgcr914",
+    "https://www.nomios.co.uk/news-blog/ivanti-itsm-incident-nomios-soc-findings-guidance/",
+    "https://dysruptionhub.com/ivanti-cyberattack-itsm-cloud-outage/?utm_source=rss",
+    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+    "https://www.ithome.com.tw/news/181570",
+    "https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html",
+    "https://www.security.nl/posting/967023/Ivanti+haalt+ITSM-cloudomgeving+wegens+security-incident+offline?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ivanti: ITSM cloud suspended worldwide after customer credentials taken",
+      "summary": "Ivanti suspended its cloud-hosted IT Service Management and IT Asset Management service in all regions from 21 December 2026 to contain a security incident, according to its status page, which gave no restoration time as of 23 December. As relayed by the security firm Nomios on 21 December, Ivanti said suspicious activity was first seen on 17 December in one cloud environment and on 20 December in others, that a database holding credentials customers had shared with the ITSM service was accessed, and that those credentials were used against a limited number of customer environments. Ivanti attributed the intrusion to automated AI-driven tooling it called ARTEX abusing legitimate product functions and said it did not believe a zero-day was involved; how the attackers first got in has not been established, and no group has been named.",
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "event": "Ivanti first sees suspicious activity in one ITSM cloud environment."
+        },
+        {
+          "date": "2026-12-20",
+          "event": "Activity found in further environments; Nomios sees attempts to use customers' ITSM integration credentials."
+        },
+        {
+          "date": "2026-12-21",
+          "event": "Ivanti's status page reports the ITSM cloud service suspended to contain a security incident."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Ivanti : le cloud ITSM suspendu dans le monde après le vol d'identifiants clients",
+      "summary": "Ivanti a suspendu à partir du 21 décembre 2026, dans toutes les régions, son service cloud de gestion des services informatiques (ITSM) et de gestion des actifs informatiques pour contenir un incident de sécurité, selon sa page d'état, qui n'indiquait toujours aucune date de rétablissement le 23 décembre. D'après les informations relayées le 21 décembre par la société de sécurité Nomios, Ivanti a indiqué qu'une activité suspecte avait été repérée le 17 décembre dans un environnement cloud puis le 20 décembre dans d'autres, qu'une base contenant des identifiants confiés par les clients au service ITSM avait été consultée et que ces identifiants avaient servi contre un nombre limité d'environnements clients. Ivanti attribue l'intrusion à un outil automatisé fondé sur l'IA, qu'il appelle ARTEX, détournant des fonctions légitimes du produit, et dit ne pas croire à l'exploitation d'une faille zero-day ; la manière dont les attaquants sont entrés n'est pas établie et aucun groupe n'a été nommé.",
+      "timeline": [
+        {
+          "date": "2026-12-17",
+          "event": "Ivanti repère une première activité suspecte dans un environnement cloud ITSM."
+        },
+        {
+          "date": "2026-12-20",
+          "event": "Activité constatée dans d'autres environnements ; Nomios observe des tentatives d'utilisation d'identifiants d'intégration ITSM de clients."
+        },
+        {
+          "date": "2026-12-21",
+          "event": "La page d'état d'Ivanti annonce la suspension du service cloud ITSM pour contenir un incident de sécurité."
+        }
+      ]
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:52.258Z",
+  "createdAt": "2026-12-23T05:50:52.258Z",
+  "updatedAt": "2026-12-23T05:50:52.258Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15592",
+  "state": "published",
+  "source": {
+    "key": "rl:aoqin-leaks:pollakfoodmedicaldistributors",
+    "hash": "a41f635c6008fa701496d87d30fd9f05bcfc20fc21659a083ebe6829835a7629"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "aoqinleaks"
+  ],
+  "victim": {
+    "name": "Pollak Food & Medical Distributors"
+  },
+  "actorNames": [
+    "Aoqin Leaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51262",
+      "name": "Pollak Food & Medical Distributors"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01468",
+      "name": "Aoqin Leaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "aoqin leaks|Pollak Food & Medical Distributors"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/aoqin%20leaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pollak Food & Medical Distributors ransomware attack (Aoqin Leaks, 2026)",
+      "summary": "Pollak Food & Medical Distributors was named on the Aoqin Leaks data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Pollak Food & Medical Distributors (Aoqin Leaks, 2026)",
+      "summary": "Pollak Food & Medical Distributors a été désigné sur le site de fuite (extorsion) du groupe Aoqin Leaks le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:00.633Z",
+  "updatedAt": "2026-12-23T05:52:00.633Z"
+}

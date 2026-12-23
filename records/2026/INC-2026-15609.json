@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15609",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:atlasinvest",
+    "hash": "1e64ec2a8a2764e5a4960bf9312d138f7eb0cd65fa9bec8c7ed51ce7e68f5f0d"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "AtlasInvest"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51279",
+      "name": "AtlasInvest"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|AtlasInvest"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "AtlasInvest ransomware attack (TheGentlemen, 2026)",
+      "summary": "AtlasInvest was named on the TheGentlemen data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre AtlasInvest (TheGentlemen, 2026)",
+      "summary": "AtlasInvest a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:01.772Z",
+  "updatedAt": "2026-12-23T05:52:01.772Z"
+}

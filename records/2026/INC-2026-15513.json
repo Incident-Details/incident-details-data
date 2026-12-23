@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15513",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-nib",
+    "hash": "8c3721bc99b7b84ab2aa65c7a74c9974493298b13357e6944150a5d1ccba8046"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "figures": {
+    "peopleAffected": 60000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "nib"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51189",
+      "name": "nib"
+    }
+  ],
+  "references": [
+    "https://www.itnews.com.au/news/nib-breach-hits-internal-document-storage-system-631240?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+"
+  ],
+  "texts": {
+    "en": {
+      "title": "nib: intruder reaches internal document store, 60,000 members affected",
+      "summary": "Australian health insurer nib told the ASX on 22 December 2026 that a threat actor had accessed an internal document storage system, affecting about 60,000 policyholders whose names, dates of birth, customer numbers and contact details from 2020 and 2021 were held there, as well as some corporate records, iTnews reported. In the same filing nib disclosed a separate breach of a third-party support ticketing system used by its subsidiary GU Health, affecting fewer than 50 policyholders. nib said both incidents were contained, that it remained fully operational and that it did not expect a material financial impact; it has not said how the attacker got in."
+    },
+    "fr": {
+      "title": "nib : un intrus dans le stockage documentaire, 60 000 assurés touchés",
+      "summary": "L'assureur santé australien nib a indiqué le 22 décembre 2026 à l'ASX qu'un acteur malveillant avait accédé à un système interne de stockage de documents, touchant environ 60 000 assurés dont les noms, dates de naissance, numéros de client et coordonnées des années 2020 et 2021 y figuraient, ainsi que certains documents internes, selon iTnews. Dans la même déclaration, nib a signalé une intrusion distincte dans un outil de tickets d'assistance d'un prestataire utilisé par sa filiale GU Health, concernant moins de 50 assurés. nib affirme que les deux incidents sont maîtrisés, que son activité se poursuit normalement et qu'il n'attend pas d'effet financier significatif ; il n'a pas dit comment l'attaquant s'est introduit."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:54.423Z",
+  "createdAt": "2026-12-23T05:50:54.423Z",
+  "updatedAt": "2026-12-23T05:50:54.423Z"
+}

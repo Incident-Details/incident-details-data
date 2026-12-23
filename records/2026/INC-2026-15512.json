@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15512",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-nhk",
+    "hash": "14618b8fbe93d69b27d7a9867d1f8e930bcba6d1d53967f25ee823423d4bd78f"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 1871
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "NHK"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51188",
+      "name": "NHK"
+    }
+  ],
+  "references": [
+    "https://www.nhk.or.jp/info/pressrelease/assets/pdf/2026/20261222informationleak.pdf",
+    "https://piyolog.hatenadiary.jp/entry/2026/12/22/230245"
+  ],
+  "texts": {
+    "en": {
+      "title": "NHK: NHK ONE account passwords reset by intruder, 1,871 accounts' data leaked",
+      "summary": "Public broadcaster NHK said on 22 December 2026 that from late on 21 December a surge of access from specific IP addresses hit the system managing NHK ONE streaming accounts, and the passwords of 1,937 accounts were reset without their owners' action. Data from 1,871 accounts leaked so far: email addresses and, where registered, login IDs, phone numbers, favourite programmes and URLs of programmes watched; NHK said the licence-fee account system holding names and addresses was not affected. It blocked further resets by 13:00 on 22 December, suspended password reset and email changes, will delete the affected accounts and is investigating the cause."
+    },
+    "fr": {
+      "title": "NHK : mots de passe de comptes NHK ONE réinitialisés, données de 1 871 comptes divulguées",
+      "summary": "Le diffuseur public NHK a annoncé le 22 décembre 2026 qu'à partir de la fin de soirée du 21 décembre, un afflux de connexions venant d'adresses IP précises avait visé le système de gestion des comptes du service de diffusion NHK ONE, et que les mots de passe de 1 937 comptes avaient été réinitialisés sans action de leurs titulaires. Les données de 1 871 comptes ont fuité à ce stade : adresses e-mail et, le cas échéant, identifiants, numéros de téléphone, programmes favoris et URL des programmes regardés ; le système des comptes de redevance, qui contient noms et adresses, n'est pas touché selon NHK. Le diffuseur a bloqué de nouvelles réinitialisations avant 13 h le 22 décembre, suspendu la réinitialisation des mots de passe et le changement d'adresse e-mail, supprimera les comptes concernés et recherche la cause."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:54.335Z",
+  "createdAt": "2026-12-23T05:50:54.336Z",
+  "updatedAt": "2026-12-23T05:50:54.336Z"
+}

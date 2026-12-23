@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15493",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-erie-indemnity",
+    "hash": "bd2183faa1ad5dbf07752e5bd292f543b81a98b6baa3357d4129b301eff5c9f7"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Erie Indemnity"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51163",
+      "name": "Erie Indemnity"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51164",
+      "name": "Erie Insurance Exchange"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/erie-indemnity-cyberattack-policy-claims-data/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Erie Indemnity: intruder takes policy and claims data",
+      "summary": "Erie Indemnity, which manages policy issuance and other operations for the property and casualty insurer Erie Insurance Exchange, said in a filing with the US Securities and Exchange Commission on 21 December 2026 that it was responding to a cyberattack, the earliest event in the filing being dated 16 December, DysruptionHub reported. The company believes the intruder took data that may include confidential information about policies and claims of the Exchange and its subsidiaries, said containment caused only minor interruptions to its operations, and brought in outside experts and law enforcement. It has not said how many people are affected or who was responsible, and will notify people where the law requires."
+    },
+    "fr": {
+      "title": "Erie Indemnity : un intrus emporte des données de contrats et de sinistres",
+      "summary": "Erie Indemnity, qui gère l'émission des contrats et d'autres opérations pour l'assureur de dommages Erie Insurance Exchange, a indiqué dans un document déposé le 21 décembre 2026 auprès de la Securities and Exchange Commission américaine qu'elle faisait face à une cyberattaque, le premier événement mentionné remontant au 16 décembre, a rapporté DysruptionHub. L'entreprise pense que l'intrus a emporté des données pouvant contenir des informations confidentielles sur des contrats et des sinistres de l'Exchange et de ses filiales ; elle affirme que les mesures de confinement n'ont causé que des interruptions mineures de ses activités et a fait appel à des experts extérieurs et aux forces de l'ordre. Elle n'a précisé ni le nombre de personnes concernées ni l'auteur, et préviendra les personnes lorsque la loi l'exige."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:51.874Z",
+  "createdAt": "2026-12-23T05:50:51.874Z",
+  "updatedAt": "2026-12-23T05:50:51.874Z"
+}

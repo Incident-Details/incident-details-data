@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15507",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-labour-party",
+    "hash": "75e13efe3a97796545dc69623fcf0a1bbc8a38f4e3a91372e1c19e933485d4e0"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "exposed",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Labour Party"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51182",
+      "name": "Labour Party"
+    }
+  ],
+  "references": [
+    "https://therecord.media/uk-labor-party-data-breach"
+  ],
+  "texts": {
+    "en": {
+      "title": "Labour Party: member and supporter data accessed in cyber incident",
+      "summary": "The UK Labour Party told members by email on 22 December 2026 that some data held on party digital systems, including a limited amount of personal data of members and supporters, had been accessed in a cyber incident, The Record reported. The incident forced it to take digital campaigning and membership tools offline; Labour said its main membership and donation systems and the financial data they hold were not improperly accessed. It reported the incident to the National Cyber Security Centre, the police and the Information Commission, is working with forensic specialists, and has not said how many people are affected or who was responsible."
+    },
+    "fr": {
+      "title": "Parti travailliste : des données de membres et sympathisants consultées lors d'un incident",
+      "summary": "Le Parti travailliste britannique a informé ses membres par e-mail le 22 décembre 2026 que des données conservées sur des systèmes numériques du parti, dont une quantité limitée de données personnelles de membres et de sympathisants, avaient été consultées lors d'un incident de cybersécurité, a rapporté The Record. L'incident l'a contraint à mettre hors ligne ses outils numériques de campagne et d'adhésion ; le parti affirme que ses principaux systèmes d'adhésion et de dons, et les données financières qu'ils contiennent, n'ont pas fait l'objet d'un accès indu. Il a signalé l'incident au National Cyber Security Centre, à la police et à l'Information Commission, travaille avec des spécialistes en investigation numérique et n'a précisé ni le nombre de personnes concernées ni l'auteur."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:53.795Z",
+  "createdAt": "2026-12-23T05:50:53.795Z",
+  "updatedAt": "2026-12-23T05:50:53.795Z"
+}

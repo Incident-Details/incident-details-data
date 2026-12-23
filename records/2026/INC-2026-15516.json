@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15516",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-renault-retail-group",
+    "hash": "4e7eaee2ec2b458f2129697a02b8ebaa2c758e95a76453dae489ecf9401ca4a1"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-14",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Renault Retail Group"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51192",
+      "name": "Renault Retail Group"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/renault-les-plaques-dimmatriculation-de-ses-clients-exposees-apres-une-cyberattaque/",
+    "https://frenchbreaches.com/alertes/renault-retail-group-cyberattaque-fuite-donnees-clients-mxyj9rrqmk6dnh3x"
+  ],
+  "texts": {
+    "en": {
+      "title": "Renault Retail Group: customers' data exposed at a call-handling provider",
+      "summary": "Renault Retail Group, the Renault group's dealership subsidiary, told customers that on 14 December 2026 a cyberattack on an unnamed provider handling phone calls and customer requests for its dealerships let an unauthorised party access files of personal data; it was informed the next day, according to the notice obtained by Cyberattaque.org. Names, phone numbers, email addresses, vehicle registration numbers and the nature, dates and follow-up of customer requests are concerned. RRG notified the CNIL on 17 December and warned of calls and messages impersonating Renault, Dacia, Alpine or Mobilize; it has not said how many customers are affected."
+    },
+    "fr": {
+      "title": "Renault Retail Group : données de clients exposées chez un prestataire d'appels",
+      "summary": "Renault Retail Group, la filiale de distribution du groupe Renault, a informé ses clients que le 14 décembre 2026 une cyberattaque visant un prestataire non nommé, chargé des appels et des demandes clients de ses concessions, avait permis à un tiers non autorisé d'accéder à des fichiers de données personnelles ; il en a été averti le lendemain, selon la notification obtenue par Cyberattaque.org. Noms, numéros de téléphone, adresses e-mail, plaques d'immatriculation ainsi que la nature, les dates et le suivi des demandes sont concernés. RRG a notifié la CNIL le 17 décembre et met en garde contre des appels et messages usurpant Renault, Dacia, Alpine ou Mobilize ; il n'a pas indiqué combien de clients sont touchés."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:54.732Z",
+  "createdAt": "2026-12-23T05:50:54.733Z",
+  "updatedAt": "2026-12-23T05:50:54.733Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15611",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:shamrockplumbing",
+    "hash": "a3c6ca7f0e43767af61791db9e962a515f743312fed2a132608963d64159ecb9"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "construction"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Shamrock Plumbing"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51281",
+      "name": "Shamrock Plumbing"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Shamrock Plumbing"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Shamrock Plumbing ransomware attack (TheGentlemen, 2026)",
+      "summary": "Shamrock Plumbing was named on the TheGentlemen data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Shamrock Plumbing (TheGentlemen, 2026)",
+      "summary": "Shamrock Plumbing a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:01.904Z",
+  "updatedAt": "2026-12-23T05:52:01.904Z"
+}

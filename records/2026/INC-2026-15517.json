@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15517",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-screwfix",
+    "hash": "865e60d65efac965eee6a38b8dd37e4fe2b02321f37152a5c486ff0970c91c4f"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Screwfix"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51194",
+      "name": "Screwfix"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://www.cyberattaque.org/screwfix-alerte-ses-clients-apres-une-cyberattaque-les-historiques-de-commandes-exposes/",
+      "createdAt": "2026-12-23T05:50:55.099Z"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/screwfix-alerte-ses-clients-apres-une-cyberattaque-les-historiques-de-commandes-exposes/",
+    "https://bonjourlafuite.eu.org/#screwfix-2026-12-22"
+  ],
+  "texts": {
+    "en": {
+      "title": "Screwfix: customers' order data taken in the Yotpo breach",
+      "summary": "Screwfix, the Kingfisher group's tools and DIY retailer, told French customers that an unauthorised third party accessed their personal data at its reviews and marketing provider Yotpo, according to the notice obtained by Cyberattaque.org on 22 December 2026. Names, email addresses, phone numbers, order references, purchase dates and products bought are concerned, but not passwords or bank details. Screwfix says the access has been stopped, that it is investigating with Yotpo and specialists and that it notified the CNIL; it has not said how many customers are affected."
+    },
+    "fr": {
+      "title": "Screwfix : données de commandes de clients dérobées lors de la fuite Yotpo",
+      "summary": "Screwfix, l'enseigne d'outillage et de bricolage du groupe Kingfisher, a informé ses clients français qu'un tiers non autorisé avait accédé à leurs données personnelles chez Yotpo, son prestataire d'avis et de marketing, selon la notification obtenue par Cyberattaque.org le 22 décembre 2026. Noms, adresses e-mail, numéros de téléphone, références de commande, dates d'achat et produits achetés sont concernés, mais ni mots de passe ni coordonnées bancaires. Screwfix indique que l'accès a été stoppé, qu'il enquête avec Yotpo et des spécialistes et qu'il a notifié la CNIL ; il n'a pas précisé le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:55.092Z",
+  "createdAt": "2026-12-23T05:50:55.092Z",
+  "updatedAt": "2026-12-23T05:50:55.092Z"
+}

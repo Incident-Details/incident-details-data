@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-15603",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:isoskele",
+    "hash": "f23a70560a99d311598d3cd7a8c13ead2166c06c52a71b406b7d44e04077ca1e"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "isoskele.fr"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51273",
+      "name": "isoskele.fr"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|isoskele.fr"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "isoskele.fr ransomware attack (Brain Cipher, 2026)",
+      "summary": "isoskele.fr was named on the Brain Cipher data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre isoskele.fr (Brain Cipher, 2026)",
+      "summary": "isoskele.fr a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:01.373Z",
+  "updatedAt": "2026-12-23T05:52:32.040Z"
+}

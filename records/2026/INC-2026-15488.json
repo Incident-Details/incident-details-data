@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15488",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-cromwell-public-schools",
+    "hash": "0ce73bc83019b686013d3c899d4bd9e0caa20dd2a145ec21beb49429b6a1844e"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Cromwell Public Schools"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51158",
+      "name": "Cromwell Public Schools"
+    }
+  ],
+  "references": [
+    "https://www.wfsb.com/2026/12/22/cromwell-public-schools-reports-cybersecurity-incident-affecting-district-network/",
+    "https://dysruptionhub.com/cromwell-schools-cyber-incident/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cromwell Public Schools: network restricted after cyber incident",
+      "summary": "Cromwell Public Schools in Connecticut told families on 21 December 2026 that it had identified a cybersecurity incident affecting parts of its network and had taken affected systems offline and restricted network access as a precaution, WFSB reported. Superintendent Mike Lucas said emergency systems were back online and classes would run normally, though contacting school offices and some district resources could be affected. The district hired legal counsel and a forensics firm, notified law enforcement and sought state help; it has not said whether any data was accessed."
+    },
+    "fr": {
+      "title": "Écoles publiques de Cromwell : accès au réseau restreint après un incident",
+      "summary": "Le district scolaire de Cromwell (Cromwell Public Schools), dans le Connecticut, a informé les familles le 21 décembre 2026 avoir détecté un incident de cybersécurité touchant une partie de son réseau, mis hors ligne les systèmes concernés et restreint l'accès au réseau par précaution, a rapporté WFSB. Le surintendant Mike Lucas a indiqué que les systèmes d'urgence fonctionnaient de nouveau et que les cours auraient lieu normalement, même si joindre les secrétariats et accéder à certaines ressources du district pouvait être difficile. Le district a engagé un conseil juridique et un cabinet d'investigation numérique, prévenu les forces de l'ordre et sollicité l'aide de l'État ; il n'a pas dit si des données avaient été consultées."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:51.355Z",
+  "createdAt": "2026-12-23T05:50:51.356Z",
+  "updatedAt": "2026-12-23T05:50:51.356Z"
+}

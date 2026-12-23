@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15486",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-plainville-connecticut",
+    "hash": "c84b8af11b5e3ee558565acde2bd49fd4ab6e728e5931117dea8ebe57f908fae"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration",
+    "education"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Town of Plainville"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51154",
+      "name": "Town of Plainville"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51155",
+      "name": "Plainville Community Schools"
+    }
+  ],
+  "references": [
+    "https://www.plainville-ct.gov/m/newsflash/home/detail/273",
+    "https://dysruptionhub.com/plainville-town-schools-cyber-incident/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Plainville, Connecticut: town and school network offline after cyber incident",
+      "summary": "The Town of Plainville, Connecticut, first reported an outage of phones and internet in municipal buildings on 18 December 2026 and said on 21 December that it and Plainville Community Schools had suffered a cybersecurity incident on their shared computer network, which their shared IT department detected and contained. The town's networks remained offline; 911 and phone lines to town offices worked and the website stayed up, though some online services could be unavailable. The town said there was no indication of a significant data breach or of sensitive information being compromised; no attacker has been named."
+    },
+    "fr": {
+      "title": "Plainville (Connecticut) : le réseau de la ville et des écoles hors ligne après un incident",
+      "summary": "La ville de Plainville, dans le Connecticut, a signalé le 18 décembre 2026 une panne des téléphones et d'Internet dans les bâtiments municipaux, puis a indiqué le 21 décembre qu'elle et les écoles de Plainville (Plainville Community Schools) avaient subi un incident de cybersécurité sur leur réseau informatique commun, repéré et contenu par leur service informatique partagé. Les réseaux de la ville restaient hors ligne ; le 911 et les lignes téléphoniques des services municipaux fonctionnaient et le site web restait accessible, même si certains services en ligne pouvaient être indisponibles. La ville dit n'avoir aucun signe d'une violation de données importante ni de compromission d'informations sensibles ; aucun attaquant n'a été nommé."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:50.851Z",
+  "createdAt": "2026-12-23T05:50:50.851Z",
+  "updatedAt": "2026-12-23T05:50:50.851Z"
+}

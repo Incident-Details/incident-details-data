@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15501",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-digital-agency-of-japan",
+    "hash": "fd0e5dd6ff43e30fea2271615326d39e7fa0a5f00f5c829eacdcb3671f942a35"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Digital Agency of Japan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03447",
+      "name": "Digital Agency of Japan"
+    }
+  ],
+  "references": [
+    "https://piyolog.hatenadiary.jp/entry/2026/12/22/215554",
+    "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news082.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Digital Agency of Japan: Mynaportal e-application systems shut after intrusion",
+      "summary": "Japan's Digital Minister said at a press conference on 22 December 2026 that the Digital Agency had detected unauthorised access on 19 December to two systems reached through the Mynaportal citizen portal, the electronic application system for local governments and the one-stop company-registration service, and had shut both down and cut their outside connections the same day. Online procedures such as moving-house notifications, passport and pension applications and public-benefit account registration, and several Mynaportal APIs used by private software, were unavailable; the cause, scope and whether personal data left are under investigation."
+    },
+    "fr": {
+      "title": "Agence numérique du Japon : systèmes de demande en ligne de Mynaportal coupés après une intrusion",
+      "summary": "Le ministre japonais du Numérique a déclaré en conférence de presse le 22 décembre 2026 que l'Agence numérique avait détecté le 19 décembre un accès non autorisé à deux systèmes accessibles par le portail citoyen Mynaportal, le système de demandes électroniques aux collectivités et le guichet unique de création d'entreprise, et les avait arrêtés et coupés de l'extérieur le jour même. Des démarches en ligne comme les déclarations de déménagement, les demandes de passeport et de pension ou l'enregistrement du compte de versement des aides publiques, ainsi que plusieurs API de Mynaportal utilisées par des logiciels privés, sont indisponibles ; la cause, l'étendue et une éventuelle fuite de données personnelles font l'objet d'une enquête."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:53.182Z",
+  "createdAt": "2026-12-23T05:50:53.183Z",
+  "updatedAt": "2026-12-23T05:50:53.183Z"
+}

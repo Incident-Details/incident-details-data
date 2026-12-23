@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15622",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:magmannheimer",
+    "hash": "404d717cf1a4dfd642328881d3001083edeefc474cde584a88917d3667366b63"
+  },
+  "disclosedOn": "2026-12-22",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "MAG Mannheimer"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51292",
+      "name": "MAG Mannheimer"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|MAG Mannheimer"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "MAG Mannheimer ransomware attack (TheGentlemen, 2026)",
+      "summary": "MAG Mannheimer was named on the TheGentlemen data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre MAG Mannheimer (TheGentlemen, 2026)",
+      "summary": "MAG Mannheimer a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-22T12:00:00.000Z",
+  "createdAt": "2026-12-23T05:52:03.032Z",
+  "updatedAt": "2026-12-23T05:52:03.032Z"
+}

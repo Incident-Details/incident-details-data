@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15485",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-afterbuy",
+    "hash": "0b729bff2b04ef91617ac7d1ef26b82a59af0b14fa20cae553d5fdf169a411c7"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Afterbuy"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51153",
+      "name": "Afterbuy"
+    }
+  ],
+  "references": [
+    "https://www.heise.de/news/Afterbuy-nach-Cyberangriff-Neustart-im-Weihnachtsgeschaeft-11569823.html",
+    "https://onlinemarktplatz.de/298040/afterbuy-ausfall-2026/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Afterbuy: e-commerce platform offline after attack, data likely leaked",
+      "summary": "Afterbuy, the e-commerce management software run by ViA-Online in Krefeld, took its systems offline as a precaution on the morning of 17 December 2026 after signs of an attack, halting order imports and stock synchronisation for the online merchants that use it. Two days later it said forensic experts believed personal data had probably flowed out; the categories and scope are still being examined, and it urged merchants to report the incident to their data protection authorities. Systems restarted gradually from the evening of 19 December and were largely back by 22 December, with some functions still missing; all users had to reset passwords and API credentials, heise reported."
+    },
+    "fr": {
+      "title": "Afterbuy : plateforme e-commerce hors ligne après une attaque, fuite probable",
+      "summary": "Afterbuy, le logiciel de gestion e-commerce exploité par ViA-Online à Krefeld, a coupé ses systèmes par précaution le 17 décembre 2026 au matin après des signes d'attaque, interrompant l'import des commandes et la synchronisation des stocks des commerçants en ligne qui l'utilisent. Deux jours plus tard, il a indiqué que des experts forensiques estimaient probable une fuite de données personnelles ; leurs catégories et leur ampleur sont encore à l'étude, et il a invité les commerçants à signaler l'incident à leur autorité de protection des données. Les systèmes ont redémarré progressivement à partir du 19 décembre au soir et étaient en grande partie rétablis le 22 décembre, certaines fonctions manquant encore ; tous les utilisateurs ont dû renouveler mots de passe et identifiants API, selon heise."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:50.676Z",
+  "createdAt": "2026-12-23T05:50:50.676Z",
+  "updatedAt": "2026-12-23T05:50:50.676Z"
+}

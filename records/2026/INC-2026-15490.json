@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15490",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-dicker-data",
+    "hash": "45442ca5381c60baa753f8f6f81075e63f20cc9e321980449ea79d62ef03a6cb"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-19",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "credential-abuse",
+    "causes": [
+      "ICE-103"
+    ]
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Dicker Data"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51160",
+      "name": "Dicker Data"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-cloud-solution-provider",
+      "name": "Microsoft Cloud Solution Provider"
+    }
+  ],
+  "references": [
+    "https://www.arnnet.com.au/article/4263580/dicker-datas-microsoft-csp-management-environments-breached.html",
+    "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+    "https://www.secnews.gr/761446/dicker-data-microsoft-csp-paraviasi/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dicker Data: intruder reaches partners' Microsoft tenancies",
+      "summary": "Australian technology distributor Dicker Data said an unauthorised third party used stolen credentials on 19 and 20 December 2026 to enter the environments it uses to manage Microsoft Cloud Solution Provider partners, getting past multi-factor authentication with Temporary Access Passes, then creating accounts with administrator rights and resetting user passwords, ARN reported on 21 December. ARN gave 57 Microsoft tenancies managed by 48 partners as affected; other coverage of a later company statement cites 62 tenancies and 53 partners. Dicker Data said it had found no evidence of data being stolen and that its internal systems, billing platform and website were not accessed; no attacker has been named."
+    },
+    "fr": {
+      "title": "Dicker Data : un intrus atteint les environnements Microsoft de partenaires",
+      "summary": "Le distributeur australien de technologies Dicker Data a indiqué qu'un tiers non autorisé avait utilisé des identifiants volés les 19 et 20 décembre 2026 pour pénétrer dans les environnements qui lui servent à gérer les partenaires du programme Microsoft Cloud Solution Provider, en contournant l'authentification multifacteur au moyen de Temporary Access Passes, puis avait créé des comptes dotés de droits d'administrateur et réinitialisé des mots de passe, a rapporté ARN le 21 décembre. ARN fait état de 57 environnements Microsoft gérés par 48 partenaires ; d'autres comptes rendus d'une déclaration ultérieure de l'entreprise citent 62 environnements et 53 partenaires. Dicker Data dit n'avoir trouvé aucune preuve de vol de données et que ses systèmes internes, sa plateforme de facturation et son site web n'ont pas été atteints ; aucun attaquant n'a été nommé."
+    }
+  },
+  "publishedAt": "2026-12-23T05:50:51.530Z",
+  "createdAt": "2026-12-23T05:50:51.530Z",
+  "updatedAt": "2026-12-23T05:50:51.530Z"
+}
