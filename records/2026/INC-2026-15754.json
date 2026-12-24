@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-15754",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-mobeye",
+    "hash": "e473ea59e094ced4951ad93184516cab9bc4c276dbb7a0c9942b658323419b24"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-15",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Mobeye"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51423",
+      "name": "Mobeye"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50145",
+      "name": "alwaysdata"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14465",
+      "createdAt": "2026-12-24T22:08:42.190Z"
+    }
+  ],
+  "references": [
+    "https://help.alwaysdata.com/fr/blog/2026-12-18-security-bulletin-december-15-intrusion/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mobeye: app users' account data exposed in the alwaysdata intrusion",
+      "summary": "Users of the Mobeye app, a Roamler company, received an email from it on 24 December 2026 saying that an attacker who got into the infrastructure of its web host alwaysdata on 15 December had access until 16 December to the legacy Mobeye database holding their account's personal data. Mobeye says it has seen no sign the data were copied or misused but cannot rule it out, and advises users who reused their Mobeye password elsewhere to change it. It restricted access to the database and reported the incident to the Dutch data protection authority. The database, kept online for technical compatibility, has received no new data from the consumer app since September 2023 and is due to be shut down, with its data deleted, in mid-January 2027. The number of users concerned is not known."
+    },
+    "fr": {
+      "title": "Mobeye : les données des comptes de l'application exposées lors de l'intrusion chez alwaysdata",
+      "summary": "Les utilisateurs de l'application Mobeye, société du groupe Roamler, ont reçu le 24 décembre 2026 un e-mail indiquant qu'un attaquant entré le 15 décembre sur l'infrastructure de son hébergeur alwaysdata a eu accès jusqu'au 16 décembre à l'ancienne base de données de Mobeye, qui contient les données personnelles de leur compte. Mobeye dit n'avoir vu aucun signe de copie ou d'usage abusif sans pouvoir l'exclure, et conseille à ceux qui réutilisent leur mot de passe Mobeye ailleurs de le changer. Elle a restreint l'accès à la base et signalé l'incident à l'autorité néerlandaise de protection des données. Cette base, maintenue en ligne pour des raisons de compatibilité technique, ne reçoit plus de nouvelles données de l'application grand public depuis septembre 2023 et doit être mise hors service, avec suppression de ses données, à la mi-janvier 2027. Le nombre d'utilisateurs concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-24T22:08:42.169Z",
+  "createdAt": "2026-12-24T22:08:42.170Z",
+  "updatedAt": "2026-12-24T22:08:42.170Z"
+}
