@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15707",
+  "state": "published",
+  "source": {
+    "key": "rl:vexy:guangdongnanfenggroup",
+    "hash": "2f388bb72a40a8bdc283edc5ad2051514434d69d01ff5e259dbb5d2346316c1e"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vexy"
+  ],
+  "victim": {
+    "name": "Guangdong Nanfeng Group"
+  },
+  "actorNames": [
+    "Vexy"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51377",
+      "name": "Guangdong Nanfeng Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01450",
+      "name": "Vexy",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vexy|Guangdong Nanfeng Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vexy"
+  ],
+  "texts": {
+    "en": {
+      "title": "Guangdong Nanfeng Group ransomware attack (Vexy, 2026)",
+      "summary": "Guangdong Nanfeng Group was named on the Vexy data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Guangdong Nanfeng Group (Vexy, 2026)",
+      "summary": "Guangdong Nanfeng Group a été désigné sur le site de fuite (extorsion) du groupe Vexy le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:38.157Z",
+  "updatedAt": "2026-12-24T05:55:38.157Z"
+}

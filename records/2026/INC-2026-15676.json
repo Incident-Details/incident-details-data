@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15676",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-table-online",
+    "hash": "a8717986d59aca4a0fe627666638aabce46fa15e23f965e9a6c007859ff2a0b0"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FI",
+    "EE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Table Online"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51347",
+      "name": "Table Online"
+    }
+  ],
+  "references": [
+    "https://yle.fi/a/74-20263934?origin=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Table Online: restaurant booking data of over a million people taken",
+      "summary": "Restaurant booking service Table Online announced a data breach on 23 December 2026 in its former booking system, which held reservations made from 2010 to 2026 at about 1,700 restaurants in Finland and Estonia, Yle reported. The breach is currently thought to concern 1.3 to 1.6 million people, with names, phone numbers, email addresses and booking details accessed; data taken from the system has been used in WhatsApp scams asking customers for advance payments to keep their table. Table Online does not store payment card details."
+    },
+    "fr": {
+      "title": "Table Online : données de réservation de plus d'un million de personnes dérobées",
+      "summary": "Le service de réservation de restaurants Table Online a annoncé le 23 décembre 2026 une violation de données dans son ancien système de réservation, qui contenait les réservations faites de 2010 à 2026 dans environ 1 700 restaurants en Finlande et en Estonie, selon Yle. L'intrusion concernerait à ce stade 1,3 à 1,6 million de personnes, dont les noms, numéros de téléphone, adresses e-mail et détails de réservation ont été consultés ; des données extraites du système ont servi à des arnaques sur WhatsApp réclamant aux clients un paiement anticipé pour conserver leur table. Table Online ne conserve pas les données de cartes bancaires."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:41.082Z",
+  "createdAt": "2026-12-24T05:54:41.082Z",
+  "updatedAt": "2026-12-24T05:54:41.082Z"
+}

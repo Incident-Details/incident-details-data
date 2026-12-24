@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15742",
+  "state": "published",
+  "source": {
+    "key": "rl:everest:answeringlegal",
+    "hash": "9b171eba65aecb7d6de0a15705e080b428db461bab3e07db56f6d04af6de68ef"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "everest"
+  ],
+  "victim": {
+    "name": "Answering Legal"
+  },
+  "actorNames": [
+    "Everest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51410",
+      "name": "Answering Legal"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00200",
+      "name": "Everest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "everest|Answering Legal"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/everest"
+  ],
+  "texts": {
+    "en": {
+      "title": "Answering Legal ransomware attack (Everest, 2026)",
+      "summary": "Answering Legal was named on the Everest data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Answering Legal (Everest, 2026)",
+      "summary": "Answering Legal a été désigné sur le site de fuite (extorsion) du groupe Everest le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:41.047Z",
+  "updatedAt": "2026-12-24T05:55:41.047Z"
+}

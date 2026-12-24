@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-15656",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-across-solutions",
+    "hash": "5e28919cd02c1c88908aa3f110d65ad53893bd8ae2eab06042615afeac5699e7"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Across Solutions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51326",
+      "name": "Across Solutions"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261222501031.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Across Solutions: MOS ordering service down after intrusion",
+      "summary": "System Support Holdings said on 22 December 2026 that its subsidiary Across Solutions found unauthorised access to some servers of its mobile ordering system MOS, and that threatening emails had been sent to some of its customers. All customers were unable to use the service, the affected servers were shut down, and whether any data leaked was still under investigation; the group expects only a minor effect on its results."
+    },
+    "fr": {
+      "title": "Across Solutions : le service de commande MOS à l'arrêt après une intrusion",
+      "summary": "System Support Holdings a indiqué le 22 décembre 2026 que sa filiale Across Solutions avait constaté un accès non autorisé à certains serveurs de son système de commande mobile MOS, et que des e-mails menaçants avaient été envoyés à une partie de ses clients. Aucun client ne pouvait utiliser le service, les serveurs touchés ont été arrêtés, et l'existence d'une fuite de données restait à l'étude ; le groupe prévoit un effet mineur sur ses résultats."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:38.414Z",
+  "createdAt": "2026-12-24T05:54:38.415Z",
+  "updatedAt": "2026-12-24T05:54:38.415Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15661",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-hankyu-hanshin-hotels",
+    "hash": "f9618c91058f7eedc350866a8a0fbe4299df27b03c7da75a6d58f9aad530ba33"
+  },
+  "disclosedOn": "2026-12-22",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 119
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Hankyu Hanshin Hotels"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51314",
+      "name": "Hankyu Hanshin Hotels"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51312",
+      "name": "NCS&A"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261223501587.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hankyu Hanshin Hotels: Dai-ichi Hotel Tokyo bookings exposed at NCS&A",
+      "summary": "NCS&A said in a 23 December 2026 stock-exchange filing that on 18 December it detected unauthorised access to a dedicated booking service it provides to Hankyu Hanshin Hotels, first announced on 22 December. Up to 119 reservations made through the hotel group's official site for stays at Dai-ichi Hotel Tokyo in January 2025 may have leaked, with names, addresses, phone numbers, emails, dates of birth, gender, member numbers and booking details, but no card or passport data. NCS&A noted that the hotel group's current booking site is not its system."
+    },
+    "fr": {
+      "title": "Hankyu Hanshin Hotels : réservations du Dai-ichi Hotel Tokyo exposées chez NCS&A",
+      "summary": "NCS&A a indiqué dans une déclaration boursière du 23 décembre 2026 avoir détecté le 18 décembre un accès non autorisé à un service de réservation dédié qu'elle fournit à Hankyu Hanshin Hotels, annoncé le 22 décembre. Jusqu'à 119 réservations effectuées sur le site officiel du groupe hôtelier pour des séjours au Dai-ichi Hotel Tokyo en janvier 2025 ont pu fuiter, avec noms, adresses, téléphones, e-mails, dates de naissance, sexe, numéros de membre et détails de réservation, mais sans données de carte ni de passeport. NCS&A précise que le site de réservation actuel du groupe n'est pas son système."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:39.225Z",
+  "createdAt": "2026-12-24T05:54:39.225Z",
+  "updatedAt": "2026-12-24T05:54:39.225Z"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-15642",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-ncs-a",
+    "hash": "121fd6b7ce073304a2edb72122823565b017ad83dfb101ca4918bf5e3918abdb"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true,
+    "downstreamOrgs": 2
+  },
+  "victim": {
+    "name": "NCS&A"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51312",
+      "name": "NCS&A"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51313",
+      "name": "Super Hotel"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51314",
+      "name": "Hankyu Hanshin Hotels"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261223501587.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "NCS&A: hotel booking services it runs for clients breached",
+      "summary": "Tokyo-listed IT services firm NCS&A told the stock exchange on 23 December 2026 that the online booking service it provides to Super Hotel was accessed without authorisation, which it first announced on 15 December after Super Hotel reported guests receiving suspicious messages on 14 December; names, addresses, emails, phone numbers, hotels and stay dates of 55,079 members may have leaked, and the service was halted and later restored. While monitoring, NCS&A found on 18 December a separate intrusion into a dedicated booking service it runs for Hankyu Hanshin Hotels, which may have exposed 119 past reservations at Dai-ichi Hotel Tokyo. NCS&A said it held no card data, has reported to the data-protection commission and the police, and withheld the attack method."
+    },
+    "fr": {
+      "title": "NCS&A : intrusion dans les services de réservation hôtelière de ses clients",
+      "summary": "La société de services informatiques NCS&A, cotée à Tokyo, a indiqué à la Bourse le 23 décembre 2026 que le service de réservation en ligne qu'elle fournit à Super Hotel avait fait l'objet d'un accès non autorisé, ce qu'elle avait annoncé le 15 décembre après que Super Hotel lui eut signalé le 14 décembre des messages suspects reçus par des clients ; les noms, adresses, e-mails, téléphones, hôtels et dates de séjour de 55 079 membres ont pu fuiter, et le service a été suspendu puis rétabli. En renforçant sa surveillance, NCS&A a découvert le 18 décembre une autre intrusion, dans un service de réservation dédié qu'elle exploite pour Hankyu Hanshin Hotels, qui a pu exposer 119 réservations passées au Dai-ichi Hotel Tokyo. NCS&A dit ne détenir aucune donnée de carte, a saisi la commission de protection des données et la police, et ne précise pas la méthode d'attaque."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:36.672Z",
+  "createdAt": "2026-12-24T05:54:36.672Z",
+  "updatedAt": "2026-12-24T05:54:36.672Z"
+}

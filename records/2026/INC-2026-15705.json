@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15705",
+  "state": "published",
+  "source": {
+    "key": "rl:global-secret-group:alliedmouldedproducts",
+    "hash": "9043397404a7bd3b75a91160c4b13a03fe25274b780806f3c60fd1ac0e985319"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "globalsecretgroup"
+  ],
+  "victim": {
+    "name": "Allied Moulded Products"
+  },
+  "actorNames": [
+    "Global Secret Group"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51375",
+      "name": "Allied Moulded Products"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01430",
+      "name": "Global Secret Group",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "global secret group|Allied Moulded Products"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/global%20secret%20group"
+  ],
+  "texts": {
+    "en": {
+      "title": "Allied Moulded Products ransomware attack (Global Secret Group, 2026)",
+      "summary": "Allied Moulded Products was named on the Global Secret Group data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Allied Moulded Products (Global Secret Group, 2026)",
+      "summary": "Allied Moulded Products a été désigné sur le site de fuite (extorsion) du groupe Global Secret Group le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:37.994Z",
+  "updatedAt": "2026-12-24T05:55:37.994Z"
+}

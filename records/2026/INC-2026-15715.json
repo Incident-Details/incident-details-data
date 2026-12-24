@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15715",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:mixmediagroup",
+    "hash": "8dd0960ba74f01f56ec6aaee86c4014b4de85b9cfb25b038b082faa3fbc43ed7"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "information"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Mix Media Group, LLC"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51384",
+      "name": "Mix Media Group, LLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Mix Media Group, LLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mix Media Group, LLC ransomware attack (n0n, 2026)",
+      "summary": "Mix Media Group, LLC was named on the n0n data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mix Media Group, LLC (n0n, 2026)",
+      "summary": "Mix Media Group, LLC a été désigné sur le site de fuite (extorsion) du groupe n0n le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:38.812Z",
+  "updatedAt": "2026-12-24T05:55:38.812Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15669",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-visilab",
+    "hash": "42b2d1b66b9609b414f9a9e0b649dc8552f44e4b60d02da837ecfca59d1ee73c"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Visilab"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51340",
+      "name": "Visilab"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/visilabgroup-une-cyberattaque-expose-les-donnees-des-clients-de-trois-enseignes-du-geant-suisse-de-loptique/",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOWNPeGxfNld1bktuaVJKcFNUUnQ5Y29la0xCUlRGRk5vWUtGQ1ZKV0VQWHhZYk9GMzZEUUpmTC05RlZTQUF0X1BUb2M2N1VwdnhmejhLOWxKUnZxR1RWYjlPakVib2E0T2JLZUlPUVlhRnBGeXR3VUZTX0FCQlV5VWJOcjc3YXlINWdsWkFTTnBUakNCY2dPdGFRV3o5UGZQSER3SDVsWEp4ay0zUVRGRm9qbk9SYXdaVTN1ZFdwUDVLR3hrUmpqaFVCeXVzak9qMy1F?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWkg1elJhNTg4cGgwOS1ib3JrUWhZbVA3VUd1M3pIOGs2d0ZvOUxTVE1SOWdwcGVjbmpEZXg0dmxlc2ExdTZCMmp2Zi1ZOUdGUV8wcXRXdUpJR0Q3WHR1SUJrZ2hIMmI2cWZUVmdUTkw1T0F6UWRJYUkzOWdQY0hPSUNSYm91ZjJFMFJlT0VyWVRsLWptcGxkdVhpQUFnQk9kei1vZTdpUHlHYmFwXzhQWjZYQVhjTU5VMFAyag?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMXJFZVdXc25BTWJmdmlhWjU2Rk5wQ3dBMnhqSEV2dWpXREJHTHNTZms5cGZrTjFuY1ZwWklqMHVGWExDWnV4R2xiMTdZeF9Pd0hQaEJMZ3I2UHc2azMxa1VhUFVUanNkRUlZaW15azdnalgwU1dPZUZabkNBdnZCcVF5ZWlSdExuWldpSHNEc3NsOVRCYUd4Q2lHY0Fkb1NaUFRfVk9ZTEVyeEFq?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Visilab: customer data of three Swiss optician chains accessed",
+      "summary": "In notices dated 22 December 2026, the Swiss optician chains Visilab, McOptic and Linsenmax, part of EssilorLuxottica's VisilabGroup, told customers that their personal data had been accessed without authorisation through the companies' web systems, according to Cyberattaque.org. The intrusion was discovered on 16 December and data were compromised from at least 14 December: names, postal and email addresses, phone numbers, dates of birth, customer-account details and order, booking and appointment information, with visual-correction details for some contact-lens subscriptions and possibly the last four digits of some saved cards, but not full bank or card details. Visilab says it notified the Swiss data protection commissioner on 22 December and reset online passwords as a precaution; the number of people affected is not known."
+    },
+    "fr": {
+      "title": "Visilab : données de clients de trois chaînes d'optique suisses consultées",
+      "summary": "Dans des messages datés du 22 décembre 2026, les enseignes d'optique suisses Visilab, McOptic et Linsenmax, qui appartiennent à VisilabGroup, filiale d'EssilorLuxottica, ont informé leurs clients d'un accès non autorisé à leurs données personnelles via les systèmes web des sociétés, selon Cyberattaque.org. L'intrusion a été découverte le 16 décembre et des données ont été compromises au moins depuis le 14 décembre : noms, adresses postales et e-mail, téléphones, dates de naissance, informations de compte client et détails de commandes, réservations et rendez-vous, avec des informations de correction visuelle pour certains abonnements de lentilles et peut-être les quatre derniers chiffres de certaines cartes enregistrées, mais pas les coordonnées bancaires ni les numéros de carte complets. Visilab indique avoir notifié le Préposé fédéral à la protection des données le 22 décembre et réinitialisé les mots de passe en ligne par précaution ; le nombre de personnes touchées n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:40.260Z",
+  "createdAt": "2026-12-24T05:54:40.261Z",
+  "updatedAt": "2026-12-24T05:54:40.261Z"
+}

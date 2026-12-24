@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15694",
+  "state": "published",
+  "source": {
+    "key": "rl:ransomhouse:bonefurniture",
+    "hash": "58c39ce34a3b0a6546c159209f9ca4c28ae1d8232e64e768dceb8d5a75fcddcc"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ransomhouse"
+  ],
+  "victim": {
+    "name": "B.one Furniture Co., Ltd"
+  },
+  "actorNames": [
+    "RansomHouse"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51364",
+      "name": "B.one Furniture Co., Ltd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00143",
+      "name": "RansomHouse",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ransomhouse|B.one Furniture Co., Ltd"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ransomhouse"
+  ],
+  "texts": {
+    "en": {
+      "title": "B.one Furniture Co., Ltd ransomware attack (RansomHouse, 2026)",
+      "summary": "B.one Furniture Co., Ltd was named on the RansomHouse data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre B.one Furniture Co., Ltd (RansomHouse, 2026)",
+      "summary": "B.one Furniture Co., Ltd a été désigné sur le site de fuite (extorsion) du groupe RansomHouse le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:37.104Z",
+  "updatedAt": "2026-12-24T05:55:37.104Z"
+}

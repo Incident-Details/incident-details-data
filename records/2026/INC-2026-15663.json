@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15663",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-krajowa-izba-gospodarcza",
+    "hash": "f1cf077d33f83694c1eef260ef31c93cf20984aa750bd7ee10d9c2a1db0b198a"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2025-10-26",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Krajowa Izba Gospodarcza"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51334",
+      "name": "Krajowa Izba Gospodarcza"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/wlamanie-na-maila-krajowej-izby-gospodarczej-zagrozone-numery-paszportow"
+  ],
+  "texts": {
+    "en": {
+      "title": "Polish Chamber of Commerce: employee mailbox accessed for over a year",
+      "summary": "Krajowa Izba Gospodarcza, the Polish Chamber of Commerce, said on 22 December 2026 that a third party had gained unauthorised access to an employee's work mailbox, first on 26 October 2025, according to CyberDefence24. The mailbox held correspondence on trade missions and trips abroad, so names, dates and places of birth, nationality, passport or ID card numbers with scans, contact and travel details may be affected. The chamber reported the breach to the Polish data protection authority UODO and is informing the people concerned."
+    },
+    "fr": {
+      "title": "Chambre polonaise de commerce : boîte mail d'un salarié consultée pendant plus d'un an",
+      "summary": "Krajowa Izba Gospodarcza, la Chambre polonaise de commerce, a indiqué le 22 décembre 2026 qu'un tiers avait accédé sans autorisation à la boîte mail professionnelle d'un salarié, la première fois le 26 octobre 2025, selon CyberDefence24. La boîte contenait des échanges sur des missions économiques et des voyages à l'étranger : noms, dates et lieux de naissance, nationalité, numéros de passeport ou de carte d'identité avec leurs copies, coordonnées et informations de voyage peuvent être concernés. La chambre a notifié l'autorité polonaise de protection des données (UODO) et prévient les personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:39.390Z",
+  "createdAt": "2026-12-24T05:54:39.391Z",
+  "updatedAt": "2026-12-24T05:54:39.391Z"
+}

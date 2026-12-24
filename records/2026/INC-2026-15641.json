@@ -1,0 +1,83 @@
+{
+  "id": "INC-2026-15641",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-13-douglas-omaha-technology-commission",
+    "hash": "307cfd33ebc07840c5a6af44da560e4ed735ede328c2ae1e22e68adfb87c71a5"
+  },
+  "disclosedOn": "2026-12-13",
+  "occurredOn": "2026-12-13",
+  "confirmedOn": "2026-12-15",
+  "claim": {
+    "claimedOn": "2026-12-13"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "vector": "vulnerability-exploit",
+    "motive": "financial",
+    "responseStatus": "ongoing",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local",
+    "downstreamOrgs": 2
+  },
+  "victim": {
+    "name": "Douglas Omaha Technology Commission"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51309",
+      "name": "Douglas Omaha Technology Commission"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed",
+      "source": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51310",
+      "name": "City of Omaha"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51311",
+      "name": "Douglas County"
+    }
+  ],
+  "references": [
+    "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+    "https://wowt.com/2026/12/17/source-omaha-cyberattack-identified"
+  ],
+  "texts": {
+    "en": {
+      "title": "Omaha and Douglas County shared IT network hit by ransomware",
+      "summary": "A cyberattack that began on 13 December 2026 took down the internet, phone and police systems of the City of Omaha and Douglas County, Nebraska, whose shared network is run by the Douglas Omaha Technology Commission (DOTComm); officials confirmed the attack on 15 December and 911 kept working. DOTComm's chief information officer said on 17 December that the attackers entered through a critical vulnerability in Microsoft's framework dubbed NemesIIS (WOWT). The INC ransomware group claimed the attack on 22 December, and on 23 December Mayor John Ewing Jr. and County Board chair Roger Garcia confirmed the extortion and that data was stolen, without saying what data, The Record reported; the FBI is involved."
+    },
+    "fr": {
+      "title": "Omaha et le comté de Douglas : leur réseau informatique commun rançonné",
+      "summary": "Une cyberattaque commencée le 13 décembre 2026 a mis hors service l'internet, la téléphonie et les systèmes de police de la ville d'Omaha et du comté de Douglas, au Nebraska, dont le réseau commun est géré par la Douglas Omaha Technology Commission (DOTComm) ; les autorités ont confirmé l'attaque le 15 décembre et le 911 a continué de fonctionner. Le directeur informatique de DOTComm a déclaré le 17 décembre que les attaquants étaient entrés par une vulnérabilité critique de l'environnement Microsoft surnommée NemesIIS (WOWT). Le groupe de rançongiciel INC a revendiqué l'attaque le 22 décembre et, le 23 décembre, le maire John Ewing Jr. et le président du conseil du comté Roger Garcia ont confirmé l'extorsion et le vol de données, sans préciser lesquelles, selon The Record ; le FBI participe à l'enquête."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:36.450Z",
+  "createdAt": "2026-12-24T05:54:36.450Z",
+  "updatedAt": "2026-12-24T05:54:36.450Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15692",
+  "state": "published",
+  "source": {
+    "key": "rl:x-corp:outreachai",
+    "hash": "76f6ea531d79e4ded439ba022ce9c9885cf22e0dcf1714f8ff2e33c21cf7ef68"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "xcorp"
+  ],
+  "victim": {
+    "name": "Outreach AI"
+  },
+  "actorNames": [
+    "X Corp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51362",
+      "name": "Outreach AI"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01636",
+      "name": "X Corp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "x corp|Outreach AI"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/x%20corp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Outreach AI ransomware attack (X Corp, 2026)",
+      "summary": "Outreach AI was named on the X Corp data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Outreach AI (X Corp, 2026)",
+      "summary": "Outreach AI a été désigné sur le site de fuite (extorsion) du groupe X Corp le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:36.943Z",
+  "updatedAt": "2026-12-24T05:55:36.943Z"
+}

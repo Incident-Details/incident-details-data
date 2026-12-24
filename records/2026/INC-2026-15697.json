@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15697",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:wekkebbmschoonmaakdiensten",
+    "hash": "c1141b37907c2a0ae2c32d9bc5bd4f7ce48faca01fc437486ccaa16a4902d766"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Wekke/BBM Schoonmaakdiensten"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51367",
+      "name": "Wekke/BBM Schoonmaakdiensten"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Wekke/BBM Schoonmaakdiensten"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Wekke/BBM Schoonmaakdiensten ransomware attack (Qilin, 2026)",
+      "summary": "Wekke/BBM Schoonmaakdiensten was named on the Qilin data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Wekke/BBM Schoonmaakdiensten (Qilin, 2026)",
+      "summary": "Wekke/BBM Schoonmaakdiensten a été désigné sur le site de fuite (extorsion) du groupe Qilin le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:37.348Z",
+  "updatedAt": "2026-12-24T05:55:37.348Z"
+}

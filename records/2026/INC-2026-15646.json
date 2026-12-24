@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15646",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-ekyss",
+    "hash": "2a9544b237ab2783a53f3ea4baba038acda6a4142e3d840328e5d0f370c02545"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-10-06",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "eKYSS"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51317",
+      "name": "eKYSS"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210447",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210446"
+  ],
+  "texts": {
+    "en": {
+      "title": "eKYSS: MyPool language-learning members' data and passwords leaked",
+      "summary": "eKYSS, which runs the South Korean language-learning platform MyPool, posted a notice on 17 December 2026 saying attackers had taken member data in October, according to DailySecu. Using forged login details, an attacker viewed member lists in its business admin system on 6 and 7 October, and between 15 and 30 October a flaw in the course-search function was exploited to pull broader data, including emails, names, phone numbers, passwords, login tokens, social-login links and learning records. eKYSS found the access on 16 December, reported it to the data-protection commission and KISA on 17 December, and has not said how many members were affected."
+    },
+    "fr": {
+      "title": "eKYSS : données et mots de passe des membres de MyPool divulgués",
+      "summary": "eKYSS, qui exploite la plateforme sud-coréenne d'apprentissage des langues MyPool, a publié le 17 décembre 2026 un avis indiquant que des attaquants avaient dérobé des données de membres en octobre, selon DailySecu. Avec des identifiants falsifiés, un attaquant a consulté les listes de membres de son système d'administration pour entreprises les 6 et 7 octobre, puis du 15 au 30 octobre une faille de la fonction de recherche de cours a été exploitée pour extraire davantage de données, dont e-mails, noms, téléphones, mots de passe, jetons de connexion, liaisons de connexion sociale et historiques d'apprentissage. eKYSS a découvert ces accès le 16 décembre, les a signalés le 17 à la commission de protection des données et à la KISA, et n'a pas précisé le nombre de membres touchés."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:37.077Z",
+  "createdAt": "2026-12-24T05:54:37.077Z",
+  "updatedAt": "2026-12-24T05:54:37.077Z"
+}

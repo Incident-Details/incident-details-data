@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15688",
+  "state": "published",
+  "source": {
+    "key": "rl:ransomhouse:usrobotics",
+    "hash": "8a7ae947f391da1bce4379a3dd641a518185deeb106966d32fdb28e8fafe42e8"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ransomhouse"
+  ],
+  "victim": {
+    "name": "USRobotics"
+  },
+  "actorNames": [
+    "RansomHouse"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51358",
+      "name": "USRobotics"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00143",
+      "name": "RansomHouse",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ransomhouse|USRobotics"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ransomhouse"
+  ],
+  "texts": {
+    "en": {
+      "title": "USRobotics ransomware attack (RansomHouse, 2026)",
+      "summary": "USRobotics was named on the RansomHouse data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre USRobotics (RansomHouse, 2026)",
+      "summary": "USRobotics a été désigné sur le site de fuite (extorsion) du groupe RansomHouse le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:36.614Z",
+  "updatedAt": "2026-12-24T05:55:36.614Z"
+}

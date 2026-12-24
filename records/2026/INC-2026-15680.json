@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15680",
+  "state": "published",
+  "source": {
+    "key": "rl:aurora:dvainternational",
+    "hash": "f27a79ea467139bce1c5f88298ed5dcdc0f330d777fa1c5a1a881b84dc270557"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "aurora"
+  ],
+  "victim": {
+    "name": "DVA International GmbH"
+  },
+  "actorNames": [
+    "Aurora"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51350",
+      "name": "DVA International GmbH"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00254",
+      "name": "Aurora",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "aurora|DVA International GmbH"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/aurora"
+  ],
+  "texts": {
+    "en": {
+      "title": "DVA International GmbH ransomware attack (Aurora, 2026)",
+      "summary": "DVA International GmbH was named on the Aurora data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre DVA International GmbH (Aurora, 2026)",
+      "summary": "DVA International GmbH a été désigné sur le site de fuite (extorsion) du groupe Aurora le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:35.959Z",
+  "updatedAt": "2026-12-24T05:55:35.959Z"
+}

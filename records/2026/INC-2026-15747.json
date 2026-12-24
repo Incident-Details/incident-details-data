@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15747",
+  "state": "published",
+  "source": {
+    "key": "rl:everest:bordasbordas",
+    "hash": "b013364aa6b20fb803c7ee07baa0656fe9c002eb27f383d23b4b60c19b0204e9"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "everest"
+  ],
+  "victim": {
+    "name": "Bordas & Bordas"
+  },
+  "actorNames": [
+    "Everest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51415",
+      "name": "Bordas & Bordas"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00200",
+      "name": "Everest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "everest|Bordas & Bordas"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/everest"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bordas & Bordas ransomware attack (Everest, 2026)",
+      "summary": "Bordas & Bordas was named on the Everest data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Bordas & Bordas (Everest, 2026)",
+      "summary": "Bordas & Bordas a été désigné sur le site de fuite (extorsion) du groupe Everest le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:41.466Z",
+  "updatedAt": "2026-12-24T05:55:41.466Z"
+}

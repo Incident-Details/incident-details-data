@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15748",
+  "state": "published",
+  "source": {
+    "key": "rl:everest:mcmc",
+    "hash": "b9558bc110895f9ae15f4ae2dbc64f94d892ebe167b2a65fdf5cdcaf3306ddd7"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "everest"
+  ],
+  "victim": {
+    "name": "MCMC"
+  },
+  "actorNames": [
+    "Everest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51416",
+      "name": "MCMC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00200",
+      "name": "Everest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "everest|MCMC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/everest"
+  ],
+  "texts": {
+    "en": {
+      "title": "MCMC ransomware attack (Everest, 2026)",
+      "summary": "MCMC was named on the Everest data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre MCMC (Everest, 2026)",
+      "summary": "MCMC a été désigné sur le site de fuite (extorsion) du groupe Everest le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:41.538Z",
+  "updatedAt": "2026-12-24T05:55:41.538Z"
+}

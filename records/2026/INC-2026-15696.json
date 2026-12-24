@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15696",
+  "state": "published",
+  "source": {
+    "key": "rl:x-corp:rayus",
+    "hash": "303b71302840e0254f380e27f06b4fcab89689c77f7ade49e58fc9ada394a78f"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "xcorp"
+  ],
+  "victim": {
+    "name": "Rayus"
+  },
+  "actorNames": [
+    "X Corp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51366",
+      "name": "Rayus"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01636",
+      "name": "X Corp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "x corp|Rayus"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/x%20corp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rayus ransomware attack (X Corp, 2026)",
+      "summary": "Rayus was named on the X Corp data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Rayus (X Corp, 2026)",
+      "summary": "Rayus a été désigné sur le site de fuite (extorsion) du groupe X Corp le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:37.268Z",
+  "updatedAt": "2026-12-24T05:55:37.268Z"
+}

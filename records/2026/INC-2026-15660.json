@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15660",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-fio-banka",
+    "hash": "9869619cb95bf34616970583bd4bc89cdd7b2bd9c984914a8773b9186ef9c3eb"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "SK",
+    "CZ"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Fio banka"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51332",
+      "name": "Fio banka"
+    }
+  ],
+  "references": [
+    "https://www.seznamzpravy.cz/clanek/ekonomika-finance-fio-banka-pod-kyberutokem-mezi-poskozenymi-byli-i-ctyri-klienti-z-ceska-323625",
+    "https://zive.aktuality.sk/clanok/cSfOLmK/slovakom-zmizlo-z-uctov-vo-fio-banke-500-tisic-eur-banka-tvrdi-ze-udaje-klientov-neunikli/",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/stracili-pieniadze-po-cyberataku-na-bank-dostana-zwrot"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fio banka: half a million euros taken from clients' accounts",
+      "summary": "Fio banka, which operates in Czechia and Slovakia, said its IT specialists detected and stopped a cyberattack on 21 December 2026, during which its operations were limited for about 30 minutes. Its spokesperson told Seznam Zprávy on 22 December that the attacker used publicly known numbers of transparent accounts to make fraudulent payments from about thirty clients' accounts, four of them Czech, for about 500,000 euros in all, that nothing pointed to a leak of client data, and that the bank was refunding the clients in full. How the attacker got into the accounts has not been explained; the Slovak daily Sme, which first reported the case, said the money went to an account with a Lithuanian IBAN."
+    },
+    "fr": {
+      "title": "Fio banka : un demi-million d'euros détourné des comptes de clients",
+      "summary": "Fio banka, présente en Tchéquie et en Slovaquie, a indiqué que ses informaticiens avaient détecté et stoppé une cyberattaque le 21 décembre 2026, pendant laquelle son activité a été limitée une trentaine de minutes. Son porte-parole a déclaré le 22 décembre à Seznam Zprávy que l'attaquant s'était servi des numéros publics de comptes transparents pour effectuer des paiements frauduleux depuis les comptes d'une trentaine de clients, dont quatre Tchèques, pour environ 500 000 euros au total, que rien n'indiquait une fuite de données clients et que la banque remboursait intégralement les clients. La manière dont l'attaquant a accédé aux comptes n'a pas été expliquée ; le quotidien slovaque Sme, qui a révélé l'affaire, indique que les fonds ont été virés vers un compte à IBAN lituanien."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:39.077Z",
+  "createdAt": "2026-12-24T05:54:39.078Z",
+  "updatedAt": "2026-12-24T05:54:39.078Z"
+}

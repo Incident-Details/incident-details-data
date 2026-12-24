@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15657",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-anglo-american-chile",
+    "hash": "19faa7a451126afa79cb1e7f60e8929cd138728b0780302e0d1500381bb24990"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "mining"
+  ],
+  "countries": [
+    "CL"
+  ],
+  "victim": {
+    "name": "Anglo American Chile"
+  },
+  "actorNames": [
+    "Korruptex"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51328",
+      "name": "Anglo American Chile"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01635",
+      "name": "Korruptex",
+      "basis": "vendor-report",
+      "source": "https://www.24horas.cl/actualidad/nacional/posible-filtracion-datos-anglo-american"
+    }
+  ],
+  "references": [
+    "https://www.24horas.cl/actualidad/nacional/posible-filtracion-datos-anglo-american",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWF6aW1vTVJELWs2aE83RHhJanZHZm5ZdnBPWjZtWTFPMk41X0JxR0hDZVRQUEJkaUNEcmtnWlFqRFVEUjhXVE9CeUJrNkxZN2lQc25zYnhHejE0VVJZUjl1THFxVUtQRUhQWWszdzhnOG1wNkg5bjYyWTdLbm1zMVpVbjQ1MFhZekHSAY8BQVVfeXFMT19tTU42Y3ZHdDFhc0syLTFNYURaaXl5ZHRhSnpMVzZiU1FRVHlFa2s3My1NLTRuallTRWEyYUR4TVVSYlBVbzliXzE5ZFdhTVE5dnZ4dzB3MnlDcmZDNi1hQW16bHBhWk03OUxTLTN4LUFXQ2pxTUYxclNVY2ttMWhYdnpYNE1TbWgwQzh3a2M?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Anglo American Chile investigates a cybersecurity event",
+      "summary": "Anglo American confirmed to 24horas on 22 December 2026 that it is investigating a cybersecurity event that Chile's National Cybersecurity Agency (ANCI) alerted it to. The threat-intelligence platform Vecert Analyzer had issued a preventive alert about internal documents of its Los Bronces division said to be leaked by an actor it calls Korruptex: security and contract documents, contractor lists and partial screenshots of an operational system, possibly with national ID numbers, phone numbers, emails and handwritten signatures. Vecert could not verify an intrusion or how the documents were obtained, and the company's confirmation does not establish that data was leaked or its systems breached."
+    },
+    "fr": {
+      "title": "Anglo American Chile enquête sur un événement de cybersécurité",
+      "summary": "Anglo American a confirmé à 24horas le 22 décembre 2026 enquêter sur un événement de cybersécurité que l'Agence nationale de cybersécurité chilienne (ANCI) lui a signalé. La plateforme de veille Vecert Analyzer avait émis une alerte préventive sur des documents internes de sa division Los Bronces qui auraient été divulgués par un acteur qu'elle nomme Korruptex : documents de sécurité et contrats, listes de sous-traitants et captures partielles d'un système opérationnel, avec peut-être des numéros d'identité, téléphones, adresses électroniques et signatures manuscrites. Vecert n'a pu vérifier ni intrusion ni la manière dont les documents ont été obtenus, et la confirmation de l'entreprise n'établit ni fuite de données ni compromission de ses systèmes."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:38.646Z",
+  "createdAt": "2026-12-24T05:54:38.647Z",
+  "updatedAt": "2026-12-24T05:54:38.647Z"
+}

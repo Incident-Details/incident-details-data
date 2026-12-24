@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-15650",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-20-korean-association-of-foreign-language-education",
+    "hash": "aa126572cce77490f9097e8a21d6120338271ae61266ee0043640a57d7b07db5"
+  },
+  "eventKey": "chain:id-2026-12-19-kyobo-book-centre",
+  "disclosedOn": "2026-12-20",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Korean Association of Foreign Language Education"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51320",
+      "name": "Korean Association of Foreign Language Education"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51091",
+      "name": "Kyobo Book Centre"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15423",
+      "source": "https://www.dailysecu.com/news/articleView.html?idxno=210453",
+      "createdAt": "2026-12-24T05:54:37.488Z"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210453"
+  ],
+  "texts": {
+    "en": {
+      "title": "Korean Association of Foreign Language Education: members' data leaked at Kyobo",
+      "summary": "The Korean Association of Foreign Language Education posted on its website on 20 December 2026 a notice from Kyobo Book Centre, whose service hosts the society's website, saying members' personal data had leaked in the breach of that service, according to DailySecu. The eleven items include member numbers, website IDs, encrypted and some plaintext passwords, names in Korean and English, emails, dates of birth, phone numbers, paper-submission IDs, positions and departments. Kyobo said it detected the intrusion on 9 December and confirmed the leak on 16 December; the number of members affected was not given."
+    },
+    "fr": {
+      "title": "Korean Association of Foreign Language Education : données de membres divulguées chez Kyobo",
+      "summary": "La Korean Association of Foreign Language Education a publié le 20 décembre 2026 sur son site un avis de Kyobo Book Centre, dont le service héberge le site de la société savante, indiquant que des données personnelles de membres avaient fuité lors du piratage de ce service, selon DailySecu. Les onze éléments comprennent numéros de membre, identifiants, mots de passe chiffrés et parfois en clair, noms en coréen et en anglais, e-mails, dates de naissance, téléphones, identifiants de soumission d'articles, fonctions et services. Kyobo indique avoir détecté l'intrusion le 9 décembre et confirmé la fuite le 16 décembre ; le nombre de membres touchés n'a pas été donné."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:37.483Z",
+  "createdAt": "2026-12-24T05:54:37.483Z",
+  "updatedAt": "2026-12-24T05:54:37.483Z"
+}

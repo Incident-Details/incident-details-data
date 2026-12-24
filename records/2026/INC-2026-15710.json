@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15710",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:scientureholdings",
+    "hash": "9610e601eba11bc3100a191489a2216257bf43b505d773f9ccf202b8a4b6534f"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Scienture Holdings, Inc"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51380",
+      "name": "Scienture Holdings, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Scienture Holdings, Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Scienture Holdings, Inc ransomware attack (n0n, 2026)",
+      "summary": "Scienture Holdings, Inc was named on the n0n data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Scienture Holdings, Inc (n0n, 2026)",
+      "summary": "Scienture Holdings, Inc a été désigné sur le site de fuite (extorsion) du groupe n0n le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:38.402Z",
+  "updatedAt": "2026-12-24T05:55:38.402Z"
+}

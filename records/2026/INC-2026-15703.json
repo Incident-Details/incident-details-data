@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15703",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:meritsoftware",
+    "hash": "46506695d6724ad30303bb6c69dbc450b519b74c2c02d47fc19a1cbc35c1b643"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "information"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Merit Software"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51373",
+      "name": "Merit Software"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Merit Software"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Merit Software ransomware attack (Rhysida, 2026)",
+      "summary": "Merit Software was named on the Rhysida data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Merit Software (Rhysida, 2026)",
+      "summary": "Merit Software a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:37.835Z",
+  "updatedAt": "2026-12-24T05:55:37.835Z"
+}

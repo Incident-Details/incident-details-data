@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15690",
+  "state": "published",
+  "source": {
+    "key": "rl:ivy-glimmer:intersnackgroup",
+    "hash": "86d44a0451274fa780f4ed5edb6055a6532e0ac4439b9aceacf1c67646563224"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ivyglimmer"
+  ],
+  "victim": {
+    "name": "Intersnack Group"
+  },
+  "actorNames": [
+    "Ivy Glimmer"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51360",
+      "name": "Intersnack Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01638",
+      "name": "Ivy Glimmer",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ivy glimmer|Intersnack Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ivy%20glimmer"
+  ],
+  "texts": {
+    "en": {
+      "title": "Intersnack Group ransomware attack (Ivy Glimmer, 2026)",
+      "summary": "Intersnack Group was named on the Ivy Glimmer data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Intersnack Group (Ivy Glimmer, 2026)",
+      "summary": "Intersnack Group a été désigné sur le site de fuite (extorsion) du groupe Ivy Glimmer le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:36.778Z",
+  "updatedAt": "2026-12-24T05:55:36.778Z"
+}

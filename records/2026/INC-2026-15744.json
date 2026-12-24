@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15744",
+  "state": "published",
+  "source": {
+    "key": "rl:everest:southernoakinsurance",
+    "hash": "c5f141c0aae626ccf706e420e6bb0bd1f56a5e4d2a0f1ef9546e79e7725050e9"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "everest"
+  ],
+  "victim": {
+    "name": "Southern Oak Insurance"
+  },
+  "actorNames": [
+    "Everest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51412",
+      "name": "Southern Oak Insurance"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00200",
+      "name": "Everest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "everest|Southern Oak Insurance"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/everest"
+  ],
+  "texts": {
+    "en": {
+      "title": "Southern Oak Insurance ransomware attack (Everest, 2026)",
+      "summary": "Southern Oak Insurance was named on the Everest data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Southern Oak Insurance (Everest, 2026)",
+      "summary": "Southern Oak Insurance a été désigné sur le site de fuite (extorsion) du groupe Everest le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:41.214Z",
+  "updatedAt": "2026-12-24T05:55:41.214Z"
+}

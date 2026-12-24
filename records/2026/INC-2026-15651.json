@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-15651",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-caseking",
+    "hash": "0c5cc87b753fb18e8cd6fbff84d1d67e99d86830a937bf6e37a545ae7a9c7845"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Caseking"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51321",
+      "name": "Caseking"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://extreme.pcgameshardware.de/threads/680636",
+      "createdAt": "2026-12-24T05:54:37.655Z"
+    }
+  ],
+  "references": [
+    "https://www.golem.de/news/sicherheitsvorfall-beim-bewertungsdienst-caseking-kundendaten-bei-dienstleister-yotpo-entwendet-2612-216662.html",
+    "https://extreme.pcgameshardware.de/threads/680636",
+    "https://www.mydealz.de/diskussion/caseking-ist-ebenfalls-von-einem-sicherheitsvorfall-betroffen-2899778"
+  ],
+  "texts": {
+    "en": {
+      "title": "Caseking: customer names and emails taken in the Yotpo breach",
+      "summary": "Berlin hardware retailer Caseking has been emailing customers since 21 December 2026 that names and email addresses were stolen from its former review-service provider Yotpo, after unauthorised parties accessed an internal Yotpo system, PC Games Hardware and Golem reported. Caseking says it has ended its work with Yotpo and had the customer data still held there deleted, and warns customers to check payment requests and shipping emails carefully; it has not said how many people are affected."
+    },
+    "fr": {
+      "title": "Caseking : noms et e-mails de clients dérobés lors de la fuite Yotpo",
+      "summary": "Le revendeur berlinois de matériel informatique Caseking écrit depuis le 21 décembre 2026 à ses clients que des noms et adresses e-mail ont été dérobés chez Yotpo, son ancien prestataire d'avis clients, après l'accès de tiers non autorisés à un système interne de Yotpo, ont rapporté PC Games Hardware et Golem. Caseking indique avoir mis fin à sa collaboration avec Yotpo et fait supprimer les données clients qui y restaient, et invite ses clients à examiner avec soin les demandes de paiement et les e-mails d'expédition ; il n'a pas indiqué le nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:37.650Z",
+  "createdAt": "2026-12-24T05:54:37.651Z",
+  "updatedAt": "2026-12-24T05:54:37.651Z"
+}

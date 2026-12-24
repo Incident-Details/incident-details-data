@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15739",
+  "state": "published",
+  "source": {
+    "key": "rl:everest:esquiredepositionsolutions",
+    "hash": "5e9f86d9e54a35d3a6fb7012a236d1ce4c297689dab47138958775bde56584f5"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "everest"
+  ],
+  "victim": {
+    "name": "Esquire Deposition Solutions"
+  },
+  "actorNames": [
+    "Everest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51407",
+      "name": "Esquire Deposition Solutions"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00200",
+      "name": "Everest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "everest|Esquire Deposition Solutions"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/everest"
+  ],
+  "texts": {
+    "en": {
+      "title": "Esquire Deposition Solutions ransomware attack (Everest, 2026)",
+      "summary": "Esquire Deposition Solutions was named on the Everest data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Esquire Deposition Solutions (Everest, 2026)",
+      "summary": "Esquire Deposition Solutions a été désigné sur le site de fuite (extorsion) du groupe Everest le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:40.797Z",
+  "updatedAt": "2026-12-24T05:55:40.797Z"
+}

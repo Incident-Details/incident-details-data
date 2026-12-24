@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15673",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-fidelity-international",
+    "hash": "3982dd804494b3871f80ff8e22cef44a260a4b652b80860226af377f65b024a0"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Fidelity International"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51344",
+      "name": "Fidelity International"
+    }
+  ],
+  "references": [
+    "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+    "https://www.fidelity.co.uk/customer-communication/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fidelity International: UK investors' details taken via email platform",
+      "summary": "Fidelity International said in a notice on its UK website that an unauthorised third party obtained some of its Personal Investing customers' names, email addresses, dates of birth and postcodes through a platform used to email customers, which it says is separate from the systems that manage investments; Recorded Future News reported it on 23 December 2026. Fidelity says the access was removed immediately, that it is contacting affected customers directly and that they need not change their passwords. It has not said how many customers are affected, how access was gained or whether the platform is run by a third party."
+    },
+    "fr": {
+      "title": "Fidelity International : données d'investisseurs britanniques dérobées via l'e-mailing",
+      "summary": "Fidelity International a indiqué dans un avis publié sur son site britannique qu'un tiers non autorisé avait obtenu les noms, adresses e-mail, dates de naissance et codes postaux d'une partie de ses clients Personal Investing via une plateforme servant à leur envoyer des e-mails, distincte selon lui des systèmes de gestion des placements ; Recorded Future News l'a rapporté le 23 décembre 2026. Fidelity affirme avoir immédiatement supprimé cet accès, contacter directement les clients concernés et qu'ils n'ont pas à changer leur mot de passe. Il n'a précisé ni le nombre de clients touchés, ni la manière dont l'accès a été obtenu, ni si la plateforme est exploitée par un tiers."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:40.833Z",
+  "createdAt": "2026-12-24T05:54:40.834Z",
+  "updatedAt": "2026-12-24T05:54:40.834Z"
+}

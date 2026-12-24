@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15678",
+  "state": "published",
+  "source": {
+    "key": "rl:x-corp:dickinsonwrightpllc",
+    "hash": "ddc30aea6f9cc8f6c9b8116a4cbb06e61a8b94e529b53ec719eda42e69291d74"
+  },
+  "disclosedOn": "2026-12-21",
+  "claim": {
+    "claimedOn": "2026-12-21"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "xcorp"
+  ],
+  "victim": {
+    "name": "DICKINSON WRIGHT PLLC"
+  },
+  "actorNames": [
+    "X Corp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51348",
+      "name": "DICKINSON WRIGHT PLLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01636",
+      "name": "X Corp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "x corp|DICKINSON WRIGHT PLLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/x%20corp"
+  ],
+  "texts": {
+    "en": {
+      "title": "DICKINSON WRIGHT PLLC ransomware attack (X Corp, 2026)",
+      "summary": "DICKINSON WRIGHT PLLC was named on the X Corp data-leak (extortion) site on 21 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre DICKINSON WRIGHT PLLC (X Corp, 2026)",
+      "summary": "DICKINSON WRIGHT PLLC a été désigné sur le site de fuite (extorsion) du groupe X Corp le 21 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-21T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:22.488Z",
+  "updatedAt": "2026-12-24T05:55:22.488Z"
+}

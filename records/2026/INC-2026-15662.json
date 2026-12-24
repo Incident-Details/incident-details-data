@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15662",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-holstebro-auktioner",
+    "hash": "3c8139ce30a90c14b5ecf961265c8950ffe9f6001d19e2c943f755feda07c6f4"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "DK"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Holstebro Auktioner"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51333",
+      "name": "Holstebro Auktioner"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.dk/art/298259/dansk-auktionshus-ramt-af-hackerangreb-advarer-kunder-om-svindelforsoeg?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS"
+  ],
+  "texts": {
+    "en": {
+      "title": "Holstebro Auktioner: bidders' contact details and bid history accessed",
+      "summary": "Jutland auction house Holstebro Auktioner told customers by email that a cyberattack a few days earlier had given hackers access to data including names, addresses, phone numbers and bid history from 14 November 2023 to 8 December 2026, Computerworld reported on 22 December 2026, citing Dagbladet Holstebro Struer. The company reported the incident to the Danish data protection authority and warned customers about possible fraud attempts."
+    },
+    "fr": {
+      "title": "Holstebro Auktioner : coordonnées et historique d'enchères consultés",
+      "summary": "La maison de ventes aux enchères du Jutland Holstebro Auktioner a informé ses clients par e-mail qu'une cyberattaque survenue quelques jours plus tôt avait donné à des pirates accès à des données comprenant noms, adresses, numéros de téléphone et l'historique des enchères du 14 novembre 2023 au 8 décembre 2026, selon Computerworld le 22 décembre 2026, citant Dagbladet Holstebro Struer. L'entreprise a signalé l'incident à l'autorité danoise de protection des données et mis ses clients en garde contre d'éventuelles tentatives d'escroquerie."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:39.309Z",
+  "createdAt": "2026-12-24T05:54:39.310Z",
+  "updatedAt": "2026-12-24T05:54:39.310Z"
+}

@@ -1,0 +1,72 @@
+{
+  "id": "INC-2026-15672",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-coop-norge",
+    "hash": "0194847745b361490d5717f8ba9949f4bebbd2db9b49c81ba933b4a702fa4969"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "NO"
+  ],
+  "figures": {
+    "peopleAffected": 1000000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Coop Norge"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51343",
+      "name": "Coop Norge"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://www.digi.no/sikkerhet/en-million-coop-kunder-rammet-av-dataangrep/7197886",
+      "createdAt": "2026-12-24T05:54:40.746Z"
+    }
+  ],
+  "references": [
+    "https://www.digi.no/sikkerhet/en-million-coop-kunder-rammet-av-dataangrep/7197886"
+  ],
+  "texts": {
+    "en": {
+      "title": "Coop Norway: one million customers' data taken at Yotpo",
+      "summary": "Coop in Norway said on 23 December 2026 that it had informed one million affected customers that hackers had taken customer and order information in a breach at its supplier Yotpo, according to an NTB report carried by Digi.no; Coop had confirmed on 21 December that customers of its Obs and Obs Bygg stores were affected. Coop said the unauthorised access at the supplier had been stopped, reported the breach to the Norwegian data protection authority and asked customers to be wary of unexpected emails or text messages about orders, deliveries, refunds or gift cards."
+    },
+    "fr": {
+      "title": "Coop Norvège : données d'un million de clients dérobées chez Yotpo",
+      "summary": "Coop en Norvège a indiqué le 23 décembre 2026 avoir informé un million de clients concernés que des pirates avaient dérobé des informations clients et de commandes lors d'une intrusion chez son fournisseur Yotpo, selon une dépêche NTB reprise par Digi.no ; Coop avait confirmé le 21 décembre que des clients de ses magasins Obs et Obs Bygg étaient touchés. Coop précise que l'accès non autorisé chez le fournisseur a été stoppé, a signalé la violation à l'autorité norvégienne de protection des données et invite ses clients à se méfier des e-mails ou SMS inattendus concernant des commandes, livraisons, remboursements ou cartes cadeaux."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:40.741Z",
+  "createdAt": "2026-12-24T05:54:40.741Z",
+  "updatedAt": "2026-12-24T05:54:40.741Z"
+}

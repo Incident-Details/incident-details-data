@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15655",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-trmnl",
+    "hash": "8182a06675770432fca368f30b07744907233b39de91a131bb107310000a2358"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "TRMNL"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51325",
+      "name": "TRMNL"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/signoz",
+      "name": "SigNoz"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#trmnl-2026-12-21",
+    "https://bonjourlafuite.eu.org/img/trmnl.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "TRMNL: admin panel accessed via SigNoz flaw, users' API keys exposed",
+      "summary": "TRMNL, maker of an e-ink display device, told users in a security notice published by Bonjour la fuite that on 21 December 2026 an attacker exploited a security flaw in SigNoz, a self-hosted monitoring tool it uses, to reach its admin panel. From there the attacker accessed various credentials, including API keys for users' connected third-party apps, but not payment details. TRMNL says it cut the attacker's access within 45 minutes, that users need take no action and that it will pursue the attacker; it has not said how many users are concerned."
+    },
+    "fr": {
+      "title": "TRMNL : panneau d'administration atteint via une faille SigNoz, clés d'API exposées",
+      "summary": "TRMNL, fabricant d'un écran à encre électronique, a informé ses utilisateurs, dans un avis de sécurité publié par Bonjour la fuite, que le 21 décembre 2026 un attaquant avait exploité une faille de SigNoz, un outil de supervision auto-hébergé qu'il utilise, pour accéder à son panneau d'administration. L'attaquant a ensuite eu accès à divers identifiants, dont les clés d'API des applications tierces connectées par les utilisateurs, mais pas aux données de paiement. TRMNL indique avoir coupé cet accès en 45 minutes, que les utilisateurs n'ont rien à faire et qu'il poursuivra l'attaquant ; il n'a pas indiqué le nombre d'utilisateurs concernés."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:38.291Z",
+  "createdAt": "2026-12-24T05:54:38.292Z",
+  "updatedAt": "2026-12-24T05:54:38.292Z"
+}

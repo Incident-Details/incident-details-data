@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15685",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:omsgroup",
+    "hash": "9318d586423aa87e4256978411452fcb42605527d67761b28eeea104c56d2511"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "OMS GROUP"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51355",
+      "name": "OMS GROUP"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|OMS GROUP"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "OMS GROUP ransomware attack (Qilin, 2026)",
+      "summary": "OMS GROUP was named on the Qilin data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre OMS GROUP (Qilin, 2026)",
+      "summary": "OMS GROUP a été désigné sur le site de fuite (extorsion) du groupe Qilin le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:36.367Z",
+  "updatedAt": "2026-12-24T05:55:36.367Z"
+}

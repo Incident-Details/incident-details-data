@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15659",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-canadian-blood-services",
+    "hash": "e681e2e9fd38b45234d02386ec52bdbc3dda67b74cb7b556e137678fbefa1fd8"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Canadian Blood Services"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51331",
+      "name": "Canadian Blood Services"
+    }
+  ],
+  "references": [
+    "https://cp24.com/news/canada/2026/12/22/canadian-blood-services-responding-to-cybersecurity-breach-donor-centres-still-open",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSWtSZ0toT0toZTk5czVMLUVhdW5KSXR5bWNYdmg0NVVhUXFuUHdBNXRpSVJ5SFpVTmw0VGFRbzBBd2ZCMXRwTUMtcE44bmhrSkZLVFRlaE5XNWNyd2dNY2tLVHNZY0drc3U5Mkh5d1ZxYWt0MGh4ZE1YbmF0a2x5SlBpd0I2QUV6c1JZa2RLUFZhOWVsdE9jYWRR?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNk8tbEowTkZQOFNXRjdVVmJLeVhXZ05rZVMzM2ZXVUJOQS1SUndsaEF6VHRvMlpYQUczQ3JaYjh2ekdTdHpZeXZudFFnVk10UWNIOXRIUXNKbUY3eFZ2TF9fUDdILURUZjg3bmp4bU40MVJRZDVOOGFrZ2lqTGtGczQ5dzdvUTUy?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Canadian Blood Services: network intrusion takes booking offline",
+      "summary": "Canadian Blood Services said on 22 December 2026 that technical issues it identified on 21 December were linked to unauthorised access to its network, The Canadian Press reported. It took immediate steps to contain the issue, shut down access to some systems, and its online services and future appointment booking were unavailable; donor centres stayed open and accepted walk-ins. The organisation said it had no evidence that any information had been misused and that the safety of blood, plasma, platelets, stem cells, organs and tissues was not compromised; it has not said who was behind it or whether data was taken."
+    },
+    "fr": {
+      "title": "Société canadienne du sang : une intrusion met la prise de rendez-vous hors ligne",
+      "summary": "La Société canadienne du sang a indiqué le 22 décembre 2026 que des problèmes techniques repérés le 21 décembre étaient liés à un accès non autorisé à son réseau, a rapporté La Presse canadienne. Elle a pris des mesures immédiates pour circonscrire l'incident et coupé l'accès à certains systèmes ; ses services en ligne et la prise de futurs rendez-vous étaient indisponibles, tandis que les centres de collecte restaient ouverts et acceptaient les donneurs sans rendez-vous. L'organisme dit n'avoir aucune preuve d'utilisation abusive d'informations et assure que la sécurité du sang, du plasma, des plaquettes, des cellules souches, des organes et des tissus n'est pas compromise ; il n'a dit ni qui est en cause ni si des données ont été prises."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:38.975Z",
+  "createdAt": "2026-12-24T05:54:38.975Z",
+  "updatedAt": "2026-12-24T05:54:38.975Z"
+}

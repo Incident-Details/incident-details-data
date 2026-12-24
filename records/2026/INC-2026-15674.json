@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15674",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-kelag",
+    "hash": "06dce8b7dec962f36a4d6aa45b0f17d4916e98861262a3afc86a19f12863c0a4"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "AT"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Kelag"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51345",
+      "name": "Kelag"
+    }
+  ],
+  "references": [
+    "https://www.derstandard.at/story/3000000355811/cyberangriff-auf-kelag-daten-von-bis-zu-240000-kunden-betroffen?ref=rss",
+    "https://kaernten.orf.at/stories/3384955/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kelag: up to 240,000 customer records taken from its website",
+      "summary": "Carinthian energy supplier Kelag said on 23 December 2026 that unknown attackers had accessed its website on Sunday 20 December and taken personal customer data, which by its current assessment may cover up to 240,000 customer records; bank details of 121 customers were also taken and those customers were contacted personally, ORF Kärnten reported. Kelag briefly took its customer portals offline, filed an incident report under the network and information security law on 22 December and notified the data protection authority on 23 December, and warned customers about fake Kelag messages."
+    },
+    "fr": {
+      "title": "Kelag : jusqu'à 240 000 fiches clients dérobées sur son site",
+      "summary": "Le fournisseur d'énergie carinthien Kelag a indiqué le 23 décembre 2026 que des attaquants inconnus avaient accédé à son site web le dimanche 20 décembre et en avaient extrait des données personnelles de clients, qui pourraient concerner selon son évaluation actuelle jusqu'à 240 000 fiches clients ; les coordonnées bancaires de 121 clients ont aussi été dérobées et ces clients ont été contactés personnellement, selon ORF Kärnten. Kelag a brièvement mis hors ligne ses portails clients, a déposé le 22 décembre une déclaration d'incident au titre de la loi sur la sécurité des réseaux et de l'information, a notifié l'autorité de protection des données le 23 décembre et a mis ses clients en garde contre de faux messages à son nom."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:40.913Z",
+  "createdAt": "2026-12-24T05:54:40.914Z",
+  "updatedAt": "2026-12-24T05:54:40.914Z"
+}

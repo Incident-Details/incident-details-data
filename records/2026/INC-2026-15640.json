@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15640",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-02-value-golf",
+    "hash": "2dc344c8b425637cd67b3b12255830392d292f18c9e24f5bc2c597838faa1d4d"
+  },
+  "disclosedOn": "2026-11-02",
+  "confirmedOn": "2026-11-02",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 56309
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Value Golf"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51308",
+      "name": "Value Golf"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261223501374.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Value Golf: 56,309 golf-booking members' emails accessed",
+      "summary": "Value Golf, a Tokyo-listed golf services company, first disclosed on 2 November 2026 unauthorised access to its solo golf booking service 1nin Yoyaku Land. In a second report on 23 December it said a flaw in a feature that automatically filled in email addresses at sign-up left the login emails of 362,917 members viewable, and that access logs show a third party accessed 56,309 of them; whether they were actually taken could not be established, and no names or passwords were involved. It closed the route on 1 November, removed the feature, reported to the data-protection commission and filed a police complaint; a final report is due after the investigation ends in late January 2027."
+    },
+    "fr": {
+      "title": "Value Golf : les e-mails de 56 309 membres d'un service de golf consultés",
+      "summary": "Value Golf, société de services golfiques cotée à Tokyo, a signalé le 2 novembre 2026 un accès non autorisé à son service de réservation de golf en solo 1nin Yoyaku Land. Dans un deuxième rapport du 23 décembre, elle indique qu'un défaut d'une fonction de saisie automatique des adresses e-mail à l'inscription rendait consultables les e-mails de connexion de 362 917 membres, et que les journaux montrent qu'un tiers a accédé à 56 309 d'entre eux ; leur récupération effective n'a pu être établie, et ni noms ni mots de passe ne sont concernés. Elle a fermé l'accès le 1er novembre, supprimé la fonction, saisi la commission de protection des données et porté plainte ; un rapport final suivra la fin de l'enquête, fin janvier 2027."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:36.230Z",
+  "createdAt": "2026-12-24T05:54:36.230Z",
+  "updatedAt": "2026-12-24T05:54:36.230Z"
+}

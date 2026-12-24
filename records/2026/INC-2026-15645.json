@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15645",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-bandai-spirits",
+    "hash": "cbe8e206cf34d8f767e7a82ae89da183c710fa4d1b6a749fad41aafadb51dfad"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-11-28",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 41807
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Bandai Spirits"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51316",
+      "name": "Bandai Spirits"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/23/57136.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bandai Spirits: up to 41,807 Premium Bandai members' data taken",
+      "summary": "Bandai Spirits said on 17 December 2026 that a third party broke into an outside contractor's event-management service used for event pick-up of Premium Bandai online orders and took member data between 28 and 30 November, according to ScanNetSecurity. Up to 41,807 people who used the pick-up option at events since November 2017 are concerned, with Premium Bandai member IDs, dates of birth, gender and Club Tamashii Members numbers; names, addresses, emails, passwords and card numbers were not involved. The contractor told Bandai Spirits on 7 December; the main Premium Bandai system was not breached and no misuse has been seen."
+    },
+    "fr": {
+      "title": "Bandai Spirits : données de jusqu'à 41 807 membres Premium Bandai dérobées",
+      "summary": "Bandai Spirits a indiqué le 17 décembre 2026 qu'un tiers s'était introduit dans le service de gestion d'événements d'un sous-traitant, utilisé pour le retrait sur place lors d'événements des commandes Premium Bandai, et y avait pris des données de membres entre le 28 et le 30 novembre, selon ScanNetSecurity. Jusqu'à 41 807 personnes ayant utilisé ce retrait depuis novembre 2017 sont concernées : identifiants de membre Premium Bandai, dates de naissance, sexe et numéros Club Tamashii Members ; noms, adresses, e-mails, mots de passe et numéros de carte ne sont pas concernés. Le sous-traitant a prévenu Bandai Spirits le 7 décembre ; le système principal de Premium Bandai n'a pas été touché et aucun usage frauduleux n'a été constaté."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:36.995Z",
+  "createdAt": "2026-12-24T05:54:36.996Z",
+  "updatedAt": "2026-12-24T05:54:36.996Z"
+}

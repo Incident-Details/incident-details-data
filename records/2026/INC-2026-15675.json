@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15675",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-salling-group",
+    "hash": "3d48a3f39471a07b50ae6fa14596e6be9acbe55bbb1b6611df1dcb5720e13cf2"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "DK",
+    "DE",
+    "PL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Salling Group"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51346",
+      "name": "Salling Group"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.dk/art/298289/salling-group-ramt-af-hackerangreb-kunders-oplysninger-er-laekket?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS",
+    "https://www.digi.no/sikkerhet/danmarks-storste-dagligvarekonsern-hacket-175000-ansatte-rammet/7197698",
+    "https://www.kathimerini.gr/world/564673381/dania-kyvernoepithesi-ston-megalytero-omilo-lianemporioy-tis-choras-eos-kai-175-000-ergazomenoi-epireazontai/",
+    "https://www.insider.gr/eidiseis/438005/kybernoepithesi-ston-megalytero-omilo-lianemporioy-tis-danias-epireazontai-175000"
+  ],
+  "texts": {
+    "en": {
+      "title": "Salling Group: personal data of up to 175,000 staff accessed",
+      "summary": "Danish retailer Salling Group, owner of Netto, føtex and Bilka, said on 23 December 2026 that unauthorised people had accessed personal data of current and former employees, and that it had closed the access and reported the incident to the Danish data protection authority and the police. Its press officer told the NTB agency that up to 175,000 people in Denmark, Germany and Poland are concerned, with personal identity numbers, phone numbers and addresses, and that a weakness in the group's IT structure had been exploited. In a separate incident, the group said, a data leak at its supplier Sprinting Software exposed email addresses and phone numbers of customers who ordered from the føtex and Bilka catering service, up to 7,000 people according to NTB."
+    },
+    "fr": {
+      "title": "Salling Group : données personnelles de jusqu'à 175 000 salariés consultées",
+      "summary": "Le distributeur danois Salling Group, propriétaire de Netto, føtex et Bilka, a annoncé le 23 décembre 2026 que des personnes non autorisées avaient accédé aux données personnelles de salariés actuels et anciens, qu'il avait fermé ces accès et signalé l'incident à l'autorité danoise de protection des données et à la police. Son attaché de presse a indiqué à l'agence NTB que jusqu'à 175 000 personnes au Danemark, en Allemagne et en Pologne sont concernées, avec leurs numéros d'identification personnels, numéros de téléphone et adresses, et qu'une faiblesse de l'infrastructure informatique du groupe avait été exploitée. Dans un incident distinct, selon le groupe, une fuite chez son sous-traitant Sprinting Software a exposé les adresses e-mail et numéros de téléphone de clients ayant commandé auprès du service traiteur de føtex et Bilka, jusqu'à 7 000 personnes selon NTB."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:40.998Z",
+  "createdAt": "2026-12-24T05:54:40.998Z",
+  "updatedAt": "2026-12-24T05:54:40.998Z"
+}

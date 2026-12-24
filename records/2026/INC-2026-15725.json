@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15725",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:mckesson",
+    "hash": "22f0b054af1dd5b7061539b872061e4f25275ef015e63b29ee9d8ad3f8821dad"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "McKesson Corporation"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03430",
+      "name": "McKesson Corporation"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|McKesson Corporation"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "McKesson Corporation ransomware attack (n0n, 2026)",
+      "summary": "McKesson Corporation was named on the n0n data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre McKesson Corporation (n0n, 2026)",
+      "summary": "McKesson Corporation a été désigné sur le site de fuite (extorsion) du groupe n0n le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:39.625Z",
+  "updatedAt": "2026-12-24T05:55:39.625Z"
+}

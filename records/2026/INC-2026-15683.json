@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15683",
+  "state": "published",
+  "source": {
+    "key": "rl:falcon:neurocrinebiosciences",
+    "hash": "176c99612b4306fa0a4549ff08394b4f2b0eca5e297cc975d0049ae80e937984"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "falcon"
+  ],
+  "victim": {
+    "name": "Neurocrine Biosciences, Inc"
+  },
+  "actorNames": [
+    "Falcon"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51353",
+      "name": "Neurocrine Biosciences, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00262",
+      "name": "Falcon",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "falcon|Neurocrine Biosciences, Inc"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/falcon"
+  ],
+  "texts": {
+    "en": {
+      "title": "Neurocrine Biosciences, Inc ransomware attack (Falcon, 2026)",
+      "summary": "Neurocrine Biosciences, Inc was named on the Falcon data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Neurocrine Biosciences, Inc (Falcon, 2026)",
+      "summary": "Neurocrine Biosciences, Inc a été désigné sur le site de fuite (extorsion) du groupe Falcon le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:36.204Z",
+  "updatedAt": "2026-12-24T05:55:36.204Z"
+}

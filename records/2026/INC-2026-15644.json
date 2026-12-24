@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15644",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-resona-bank",
+    "hash": "826eb59de4e69e8d26abd1980cff9d634ac51f7c20d64566756bc5e929276148"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 30000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "disrupted": true,
+    "downstreamOrgs": 4087
+  },
+  "victim": {
+    "name": "Resona Bank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51315",
+      "name": "Resona Bank"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194336",
+    "https://www.oanda.jp/lab-education/market_news/kn_2026121601001969/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Resona Bank: payment-approval service for condominiums breached",
+      "summary": "Resona Bank announced on 16 December 2026 that its transfer-approval service for condominium management companies and owners' associations was accessed by a third party on 10 December and suspended the next day, according to Kyodo and Security NEXT. Names, user IDs, emails and phone numbers of staff at 10 management companies and of 4,077 associations, the associations' registered accounts, and about 30,000 payee records with bank, branch, account number, holder and amount may have been viewed. The bank said its core systems were not affected and no fraudulent transfers had been found; the cause is under investigation."
+    },
+    "fr": {
+      "title": "Resona Bank : intrusion dans un service d'approbation de virements",
+      "summary": "Resona Bank a annoncé le 16 décembre 2026 que son service d'approbation de virements destiné aux sociétés de gestion et aux syndicats de copropriété avait été consulté par un tiers le 10 décembre et suspendu le lendemain, selon Kyodo et Security NEXT. Les noms, identifiants, e-mails et téléphones des responsables de 10 sociétés de gestion et de 4 077 syndicats, les comptes enregistrés des syndicats et environ 30 000 fiches de bénéficiaires (banque, agence, numéro de compte, titulaire, montant) ont pu être consultés. La banque indique que ses systèmes centraux ne sont pas touchés et qu'aucun virement frauduleux n'a été constaté ; la cause est à l'étude."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:36.912Z",
+  "createdAt": "2026-12-24T05:54:36.912Z",
+  "updatedAt": "2026-12-24T05:54:36.912Z"
+}

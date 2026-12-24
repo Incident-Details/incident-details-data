@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15733",
+  "state": "published",
+  "source": {
+    "key": "rl:metaencryptor:detegoglobal",
+    "hash": "cd8acc72d0a896c2127e2948f1888ddd5cf8a9f586a47f5359550c4d8515cc1b"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "metaencryptor"
+  ],
+  "victim": {
+    "name": "Detego Global"
+  },
+  "actorNames": [
+    "Metaencryptor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51401",
+      "name": "Detego Global"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00210",
+      "name": "Metaencryptor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "metaencryptor|Detego Global"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/metaencryptor"
+  ],
+  "texts": {
+    "en": {
+      "title": "Detego Global ransomware attack (Metaencryptor, 2026)",
+      "summary": "Detego Global was named on the Metaencryptor data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Detego Global (Metaencryptor, 2026)",
+      "summary": "Detego Global a été désigné sur le site de fuite (extorsion) du groupe Metaencryptor le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:40.298Z",
+  "updatedAt": "2026-12-24T05:55:40.298Z"
+}

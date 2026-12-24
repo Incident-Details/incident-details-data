@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15671",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-bauer-media-audio-ireland",
+    "hash": "f5e754d4bfc8de745ee8705dede6b21270b4e2c49eab15133abd53d5e120bf10"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "IE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Bauer Media Audio Ireland"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51342",
+      "name": "Bauer Media Audio Ireland"
+    }
+  ],
+  "references": [
+    "https://www.rte.ie/news/ireland/2026/1223/1603953-bauer-media-cash-machine-data/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bauer Media Ireland: Today FM competition entrants' details accessed",
+      "summary": "Bauer Media Audio Ireland said it discovered on 17 December 2026 that an unauthorised third party had accessed a system run by one of its external service providers that held contact details of people who entered the Today FM cash machine competition online, RTÉ reported on 23 December. The company said the attacker used NemesIIS, a recently disclosed flaw in Microsoft server software, that names, email addresses and phone numbers were involved but not passwords or payment details, and that the prize-draw system was not accessed. The Data Protection Commission confirmed it had received a breach notification."
+    },
+    "fr": {
+      "title": "Bauer Media Irlande : coordonnées des participants à un jeu de Today FM consultées",
+      "summary": "Bauer Media Audio Ireland a indiqué avoir découvert le 17 décembre 2026 qu'un tiers non autorisé avait accédé à un système exploité par l'un de ses prestataires externes, qui contenait les coordonnées des personnes ayant participé en ligne au jeu « cash machine » de Today FM, selon RTÉ le 23 décembre. L'entreprise précise que l'attaquant a exploité NemesIIS, une faille récemment révélée d'un logiciel serveur de Microsoft, que les noms, adresses e-mail et numéros de téléphone sont concernés mais pas les mots de passe ni les données de paiement, et que le système de tirage au sort n'a pas été touché. La Data Protection Commission a confirmé avoir reçu une notification de violation."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:40.583Z",
+  "createdAt": "2026-12-24T05:54:40.584Z",
+  "updatedAt": "2026-12-24T05:54:40.584Z"
+}

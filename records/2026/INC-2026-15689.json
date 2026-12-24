@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15689",
+  "state": "published",
+  "source": {
+    "key": "rl:paradox:apollogroupmanagement",
+    "hash": "f5d6c7cb926c0db6161349075a848da4897d7b838784966a3af2c4acff3839c9"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "paradox"
+  ],
+  "victim": {
+    "name": "Apollo Group Management"
+  },
+  "actorNames": [
+    "Paradox"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51359",
+      "name": "Apollo Group Management"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01637",
+      "name": "Paradox",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "paradox|Apollo Group Management"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/paradox"
+  ],
+  "texts": {
+    "en": {
+      "title": "Apollo Group Management ransomware attack (Paradox, 2026)",
+      "summary": "Apollo Group Management was named on the Paradox data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Apollo Group Management (Paradox, 2026)",
+      "summary": "Apollo Group Management a été désigné sur le site de fuite (extorsion) du groupe Paradox le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:36.695Z",
+  "updatedAt": "2026-12-24T05:55:36.695Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15740",
+  "state": "published",
+  "source": {
+    "key": "rl:everest:hankinseastupdeatontonnseayscarborough",
+    "hash": "4622831a0a2713d4fe4d4b22c6ff72204a44fea1f1323a3e87e022e0f247f3e0"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "everest"
+  ],
+  "victim": {
+    "name": "Hankins Eastup Deaton Tonn Seay & Scarborough"
+  },
+  "actorNames": [
+    "Everest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51408",
+      "name": "Hankins Eastup Deaton Tonn Seay & Scarborough"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00200",
+      "name": "Everest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "everest|Hankins Eastup Deaton Tonn Seay & Scarborough"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/everest"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hankins Eastup Deaton Tonn Seay & Scarborough ransomware attack (Everest, 2026)",
+      "summary": "Hankins Eastup Deaton Tonn Seay & Scarborough was named on the Everest data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Hankins Eastup Deaton Tonn Seay & Scarborough (Everest, 2026)",
+      "summary": "Hankins Eastup Deaton Tonn Seay & Scarborough a été désigné sur le site de fuite (extorsion) du groupe Everest le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:40.881Z",
+  "updatedAt": "2026-12-24T05:55:40.881Z"
+}

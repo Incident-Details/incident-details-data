@@ -1,0 +1,73 @@
+{
+  "id": "INC-2026-15670",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-association-francaise-d-astronomie",
+    "hash": "8d0b4f4154fe83f4fb3a8e89a730744c8efa9876267e092f1a599630efa5e096"
+  },
+  "eventKey": "chain:id-2026-12-18-opper",
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Association française d'astronomie"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51341",
+      "name": "Association française d'astronomie"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51035",
+      "name": "Opper"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15390",
+      "source": "https://bonjourlafuite.eu.org/img/ciel-espace.png",
+      "createdAt": "2026-12-24T05:54:40.501Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#ciel-espace-2026-12-17",
+    "https://bonjourlafuite.eu.org/img/ciel-espace.png",
+    "https://frenchbreaches.com/alertes/ciel-espace-cyberattaque-piratage-opper-fuite-donnees-abonnes-mxz06r7187wzcqduex6",
+    "https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ciel & Espace: subscriber data exposed in the Opper attack",
+      "summary": "The Association française d'astronomie, publisher of the magazine Ciel & Espace, told subscribers that its subscription-management provider Opper was hit by a cyberattack between 17 and 19 December 2026 that concerns nearly a hundred press titles. Names, postal and email addresses, phone numbers and subscription details may have been viewed; for subscribers to its Discovery offer paying by card, the last four digits and expiry date of the card may also have been exposed, while full card numbers are not kept by the provider. The association says passwords for its website are on a separate system and were not touched; it has not given a number of people concerned."
+    },
+    "fr": {
+      "title": "Ciel & Espace : des données d'abonnés exposées lors de l'attaque contre Opper",
+      "summary": "L'Association française d'astronomie, éditrice du magazine Ciel & Espace, a informé ses abonnés que son prestataire de gestion des abonnements, Opper, avait été victime entre le 17 et le 19 décembre 2026 d'une cyberattaque concernant près d'une centaine de titres de presse. Noms, adresses postales et e-mail, numéros de téléphone et informations d'abonnement ont pu être consultés ; pour les abonnés à l'offre Découverte payant par carte, les quatre derniers chiffres et la date d'expiration de la carte ont aussi pu être exposés, le prestataire ne conservant pas le numéro complet. L'association précise que les mots de passe de son site sont hébergés sur un système distinct et n'ont pas été touchés ; elle n'a pas indiqué le nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:40.496Z",
+  "createdAt": "2026-12-24T05:54:40.496Z",
+  "updatedAt": "2026-12-24T05:54:40.496Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15643",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-super-hotel",
+    "hash": "a9f657f5d2638a34979827073bfaf18eae8a6e24830ee96ade3eb71eafab20f7"
+  },
+  "disclosedOn": "2026-12-15",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 55079
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Super Hotel"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51313",
+      "name": "Super Hotel"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51312",
+      "name": "NCS&A"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261223501587.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Super Hotel: 55,079 members' booking data exposed at supplier NCS&A",
+      "summary": "NCS&A, which runs the online booking service of Japanese hotel chain Super Hotel, said that on 14 December 2026 Super Hotel told it guests were receiving suspicious messages, and that it then found unauthorised access to the service, first announced on 15 December. According to NCS&A's 23 December filing, names, addresses, emails, phone numbers, hotels and stay dates entered by 55,079 members may have leaked; no card data was held. Phishing messages posing as booking confirmations urged guests to click a link within 24 hours."
+    },
+    "fr": {
+      "title": "Super Hotel : données de réservation de 55 079 membres exposées chez NCS&A",
+      "summary": "NCS&A, qui exploite le service de réservation en ligne de la chaîne hôtelière japonaise Super Hotel, indique que Super Hotel lui a signalé le 14 décembre 2026 que des clients recevaient des messages suspects, et qu'elle a ensuite constaté un accès non autorisé au service, annoncé le 15 décembre. Selon la déclaration de NCS&A du 23 décembre, les noms, adresses, e-mails, téléphones, hôtels et dates de séjour saisis par 55 079 membres ont pu fuiter ; aucune donnée de carte n'était détenue. Des messages d'hameçonnage imitant des confirmations de réservation incitaient les clients à cliquer sur un lien sous 24 heures."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:36.825Z",
+  "createdAt": "2026-12-24T05:54:36.826Z",
+  "updatedAt": "2026-12-24T05:54:36.826Z"
+}

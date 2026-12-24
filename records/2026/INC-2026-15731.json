@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15731",
+  "state": "published",
+  "source": {
+    "key": "rl:play:greennewtonjamison",
+    "hash": "ead8beac362ef73a1ff163a284be3371197d37b9c762c91ac89c9b8dd0f82199"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "Green Newton Jamison"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51399",
+      "name": "Green Newton Jamison"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|Green Newton Jamison"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "Green Newton Jamison ransomware attack (Play, 2026)",
+      "summary": "Green Newton Jamison was named on the Play data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Green Newton Jamison (Play, 2026)",
+      "summary": "Green Newton Jamison a été désigné sur le site de fuite (extorsion) du groupe Play le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:40.132Z",
+  "updatedAt": "2026-12-24T05:55:40.132Z"
+}

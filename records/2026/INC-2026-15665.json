@@ -1,0 +1,72 @@
+{
+  "id": "INC-2026-15665",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-linvosges",
+    "hash": "9d625566c91e1f63226f85c2ade5d43da7045ed830dd604e60894eee0dae3ddc"
+  },
+  "eventKey": "chain:rl-the-gentlemen-infflux",
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Linvosges"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51336",
+      "name": "Linvosges"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-31906",
+      "name": "Infflux"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-11912",
+      "source": "https://www.cyberattaque.org/infflux-la-cyberattaque-se-confirme-chez-le-geant-francais-des-logiciels-logistiques/",
+      "createdAt": "2026-12-24T05:54:39.755Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#linvosges-2026-12-22",
+    "https://bonjourlafuite.eu.org/img/linvosges.png",
+    "https://frenchbreaches.com/alertes/linvosges-fuite-donnees-clients-infflux-mxzkiypob4w1zdrn",
+    "https://www.cyberattaque.org/infflux-la-cyberattaque-se-confirme-chez-le-geant-francais-des-logiciels-logistiques/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Linvosges: customer data extracted at logistics software provider Infflux",
+      "summary": "Home-linen retailer Linvosges told customers that on 18 December 2026 Infflux, whose software it uses to run its warehouse and shipping, informed it that an unauthorised third party had accessed Infflux's internal system and extracted data from a file containing Linvosges customers' personal data. According to Infflux, the data concerned are names, postal addresses, phone numbers and Linvosges customer numbers, the notice says. Linvosges has not said how many customers are affected; Cyberattaque.org notes that Infflux had been claimed by the TheGentlemen group in November, without an established link to this intrusion."
+    },
+    "fr": {
+      "title": "Linvosges : des données clients extraites chez l'éditeur logistique Infflux",
+      "summary": "Le spécialiste du linge de maison Linvosges a informé ses clients que le 18 décembre 2026, Infflux, dont il utilise le logiciel pour gérer son entrepôt et ses expéditions, l'avait prévenu qu'un tiers non autorisé avait accédé à son système interne et extrait des données d'un fichier contenant des données personnelles de clients de Linvosges. Selon Infflux, sont concernés les noms, adresses postales, numéros de téléphone et numéros de client Linvosges, indique la notification. Linvosges n'a pas précisé le nombre de clients touchés ; Cyberattaque.org relève qu'Infflux avait été revendiqué par le groupe TheGentlemen en novembre, sans lien établi avec cette intrusion."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:39.748Z",
+  "createdAt": "2026-12-24T05:54:39.749Z",
+  "updatedAt": "2026-12-24T05:54:39.749Z"
+}

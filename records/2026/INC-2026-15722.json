@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15722",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:fowlerfinancialgroup",
+    "hash": "a2d57b61211c9720e6b838a6bf03b2d522c70cd8234da2093f2bdd1333624ccf"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Fowler Financial Group"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51391",
+      "name": "Fowler Financial Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Fowler Financial Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fowler Financial Group ransomware attack (n0n, 2026)",
+      "summary": "Fowler Financial Group was named on the n0n data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Fowler Financial Group (n0n, 2026)",
+      "summary": "Fowler Financial Group a été désigné sur le site de fuite (extorsion) du groupe n0n le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:39.381Z",
+  "updatedAt": "2026-12-24T05:55:39.381Z"
+}

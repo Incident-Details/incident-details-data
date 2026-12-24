@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15653",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-signpost",
+    "hash": "16c970de99c9422f36395db3bb3ed21cdc86790ef88b47fc1ae99864233b8adc"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Signpost"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51323",
+      "name": "Signpost"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/signpost-cyberattaque-piratage-fuite-donnees-ecoles-europe-mxyzm90y8o9ave4bscr",
+    "https://www.dhnet.be/dernieres-depeches/2026/12/22/cyberattaques-signpost-fournisseur-informatique-dans-lenseignement-touche-a-son-tour-par-une-attaque-KJERX3LMKNBEVHRNPCBUCYD4JI/",
+    "https://aa.com.tr/en/europe/belgian-education-technology-provider-hit-by-cyberattack/4167117"
+  ],
+  "texts": {
+    "en": {
+      "title": "Signpost: education IT provider takes systems offline after attack",
+      "summary": "Signpost, a Belgian provider of IT solutions to more than 3,500 schools in Europe, told users on the evening of 21 December 2026 that it had detected a security incident and took the affected systems offline, making its online shops and the My Signpost personal area unavailable, DH and the Anadolu agency reported. The company warned users to be wary of messages sent in its name. Broadcaster RTL reported that personal and banking data may have been disclosed, which Signpost had not confirmed; no attacker or number of people affected has been named."
+    },
+    "fr": {
+      "title": "Signpost : le fournisseur informatique des écoles coupe ses systèmes après une attaque",
+      "summary": "Signpost, fournisseur belge de solutions informatiques pour plus de 3 500 écoles en Europe, a informé ses utilisateurs le 21 décembre 2026 au soir avoir détecté un incident de sécurité et mis hors ligne les systèmes touchés, rendant indisponibles ses boutiques en ligne et l'espace personnel My Signpost, ont rapporté la DH et l'agence Anadolu. L'entreprise a appelé ses utilisateurs à se méfier des messages envoyés en son nom. La chaîne RTL a rapporté que des données personnelles et bancaires auraient été divulguées, ce que Signpost n'avait pas confirmé ; aucun attaquant ni nombre de personnes touchées n'a été indiqué."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:38.063Z",
+  "createdAt": "2026-12-24T05:54:38.064Z",
+  "updatedAt": "2026-12-24T05:54:38.064Z"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15658",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-brico-depot-espana",
+    "hash": "7cc762a9ce531db067fd08cda97909c3b1ceb8c6ea2d4d60744cc81417d9114e"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Brico Depôt España"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51330",
+      "name": "Brico Depôt España"
+    }
+  ],
+  "references": [
+    "https://www.escudodigital.com/ciberseguridad/brico-depot-alerta-a-sus-clientes-de-una-filtracion-de-datos-personales-tras-un-incidente-de-seguridad.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Brico Depôt Spain: order data exposed at its reviews provider",
+      "summary": "Brico Depôt in Spain told customers that an outside company managing customer reviews on its behalf had suffered an incident exposing email addresses, order references and dates, and information on the products bought, Escudo Digital reported on 22 December 2026. The DIY retailer said its own website and apps were not compromised, gave no number of people affected and did not name the provider."
+    },
+    "fr": {
+      "title": "Brico Depôt Espagne : données de commandes exposées chez son prestataire d'avis",
+      "summary": "Brico Depôt en Espagne a informé ses clients qu'une société externe gérant pour son compte les avis clients avait subi un incident exposant adresses e-mail, références et dates de commandes et informations sur les produits achetés, selon Escudo Digital le 22 décembre 2026. L'enseigne de bricolage indique que son site et ses applications n'ont pas été compromis, sans préciser le nombre de personnes concernées ni nommer le prestataire."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:38.862Z",
+  "createdAt": "2026-12-24T05:54:38.863Z",
+  "updatedAt": "2026-12-24T05:54:38.863Z"
+}

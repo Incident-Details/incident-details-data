@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15654",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-smartcara",
+    "hash": "f6fa965afdb7e5a6c062b8237afeae0a58a02a4496eae4a57d0bd1559c44e1d7"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Smartcara"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51324",
+      "name": "Smartcara"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210454"
+  ],
+  "texts": {
+    "en": {
+      "title": "Smartcara: after-sales system hacked, customer details leaked",
+      "summary": "South Korean food-waste-disposer maker Smartcara posted an apology on 21 December 2026 saying that on 18 December access details for its after-sales request system were exposed and used for unauthorised access, leaking data of customers who requested repairs between January 2022 and 11 September 2026, according to DailySecu. Names, mobile numbers, postcodes, addresses and the content and status of repair requests were taken; resident registration numbers and payment data were not collected. Smartcara shut the system for good, will destroy the stored data, reported to the data-protection commission and KISA, and gave no number of people affected."
+    },
+    "fr": {
+      "title": "Smartcara : système de SAV piraté, données de clients divulguées",
+      "summary": "Le fabricant sud-coréen de broyeurs de déchets alimentaires Smartcara a publié le 21 décembre 2026 des excuses indiquant que, le 18 décembre, les informations d'accès à son système de demandes de service après-vente ont été exposées et utilisées pour un accès non autorisé, entraînant la fuite des données des clients ayant demandé une réparation entre janvier 2022 et le 11 septembre 2026, selon DailySecu. Noms, numéros de mobile, codes postaux, adresses, contenu et état des demandes ont été dérobés ; les numéros d'identification et données de paiement n'étaient pas collectés. Smartcara a fermé définitivement le système, détruira les données stockées, a saisi la commission de protection des données et la KISA, sans donner le nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:38.171Z",
+  "createdAt": "2026-12-24T05:54:38.171Z",
+  "updatedAt": "2026-12-24T05:54:38.171Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15649",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-20-interbank",
+    "hash": "3b84c66fa9cf9cb762c79cc8be6810dac1ee8ac1694f86c0a1041f2cedfcb68a"
+  },
+  "disclosedOn": "2026-12-20",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "PE"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Interbank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-01099",
+      "name": "Interbank"
+    }
+  ],
+  "references": [
+    "https://gestion.pe/tu-dinero/finanzas-personales/interbank-revela-que-apago-sus-canales-tras-detectar-ciberataque-potenciado-por-ia-noticia/",
+    "https://gestion.pe/tu-dinero/interbank-sbs-precisa-por-que-demoro-en-restablecer-operaciones-noticia/",
+    "https://gestion.pe/tu-dinero/interbank-bcrp-evaluara-multas-porque-se-han-restringido-operaciones-a-usuarios-noticia/",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcHVrOEJab0h1ck9VUWNQVTRSeGRhVkV3OXdLZ0FIVXN5NFNhRU51ZUhLbFRnNVFlRkxaTnNnUWdSclRFMEFJT1Ywa0J4cE96MjFBOWwwaVpSVWd4eGNNczRBSHZsX2dkRTNhYnUxcUFtU1U5NDMyZ3ZmYjdhQVhoSTdyZjMzbmRRWVJXN25aU3lIZGpWcTlYYktjcGx2cFEwajRyang2ZU05YWYxMDBCak9XMzJKRzlPcFZ3R1J4ZGxlU3J2Q0Y3aEp6QjJ0alRETjR2VVc2TQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihgJBVV95cUxQcE9ucW04RFZKX0VaaGhsMUt1REFNbkp4NVY0dWZENTlIZlpVaWNGQjBfQ2x6OEJ2STl4VWNza0xTbE42X0xpb1ZkX3JnOWpJV291ZDVReVpwejl1REJpX0Myb084U2VqdjFrWUxpempaY2ZvOUFGMVBKVG5pdDQ2dnhSa1FsWU9pQkQtcGtTMUx0RVVOTFYtYVRIVTZKVW9ORDBqVks3YUpKbnpZUmV3Q1p0UERqU2g0ZUNyOXRkSnZ2TGtWMF91c2cwMFdkOTNTUXNlVUROSkhVTTVFbkNNNlRzQ3JGcDJqbVM5T1J6Z2tvb3FHSUFBaXpKdFdSdGprN2hjQ0ZB?oc=5",
+    "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZi1SVHQ3VTlfTTdkMFZidlMzOUJOWkoxaVdYZ1FRYXI2cDVlSHZ5WHdId3lGV1VPdWJ0SVlucW9lSFVudHB4UUIwT1pYc0JoLXJkR0NXUWJqS1UySEdrVDg0TWRZbjFCclpiX2NUZlBZdFpGb3d5ZG1aZF9PY2xEQWxrZE1nQlZBNmFKYzdEdVdRU1pya3ZDOXZiNC05MzV2cVlNS25fYlRNalNTdksxVmJGUGU4RjhNNWxWNFVzNXc5V3JhYklvRXBjRXgyN3VIVXV5anlCbTFaZVpaVGhxUlB3LVBaUmx1MjBRTGFKakpmbE1oaGQxUEFGTQ?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Interbank shuts its channels for days after an AI-driven attack",
+      "summary": "Peruvian bank Interbank's app and ATM services went down on 20 December 2026, which it first described as preventive work; on 23 December it said it had shut down its channels after detecting an AI-powered threat in its systems, and acknowledged it should have explained this sooner, Gestión reported. The head of the banking regulator SBS, Sergio Espinosa, told a congressional committee that the SBS had been told of a cyberattack from the start, that the threat came from an AI-based program called Artex, and that the attackers sought the keys the bank uses to process aggregated transactions, which had to be replaced. The central bank BCRP said it was evaluating fines; no customer data loss has been reported."
+    },
+    "fr": {
+      "title": "Interbank coupe ses canaux plusieurs jours après une attaque dopée à l'IA",
+      "summary": "L'application et les distributeurs de la banque péruvienne Interbank ont cessé de fonctionner le 20 décembre 2026, ce qu'elle a d'abord présenté comme des travaux préventifs ; le 23 décembre, elle a indiqué avoir coupé ses canaux après avoir détecté dans ses systèmes une menace dopée à l'intelligence artificielle, et reconnu qu'elle aurait dû l'expliquer plus tôt, selon Gestión. Le surintendant des banques (SBS), Sergio Espinosa, a déclaré devant une commission parlementaire que la SBS avait été informée d'une cyberattaque dès le début, que la menace venait d'un programme fondé sur l'IA appelé Artex et que les attaquants visaient les clés servant à traiter les transactions agrégées, qu'il a fallu remplacer. La banque centrale (BCRP) a dit étudier des amendes ; aucune perte de données de clients n'a été signalée."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:37.331Z",
+  "createdAt": "2026-12-24T05:54:37.331Z",
+  "updatedAt": "2026-12-24T05:54:37.331Z"
+}

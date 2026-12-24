@@ -1,0 +1,76 @@
+{
+  "id": "INC-2024-07833",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2024-03-15-nhs-dumfries-and-galloway",
+    "hash": "2f417f1e8d1ea199021913484947d5ffdda0743da456cad52bded04185e9ae2a"
+  },
+  "disclosedOn": "2024-03-15",
+  "confirmedOn": "2024-03-15",
+  "claim": {
+    "claimedOn": "2024-03-15"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "vector": "credential-abuse",
+    "motive": "financial",
+    "actorType": "criminal",
+    "causes": [
+      "ICE-101"
+    ]
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "figures": {
+    "peopleAffected": 474741
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "NHS Dumfries and Galloway"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51307",
+      "name": "NHS Dumfries and Galloway"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed",
+      "source": "https://therecord.media/nhs-cyberattack-scotland-ransomware"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/967004/Schotse+gezondheidsdienst+krijgt+boete+voor+zeer+gevoelig+datalek?channel=rss",
+    "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+    "https://www.itpro.com/cyber-resilience/data-breaches/scottish-nhs-trust-fined-after-patient-data-stolen-and-published-on-the-dark-web",
+    "https://www.itpro.com/security/ransomware/ransomware-group-threatens-to-publish-3tb-of-stolen-patient-data-after-dumfries-and-galloway-attack"
+  ],
+  "texts": {
+    "en": {
+      "title": "NHS Dumfries and Galloway fined after INC Ransom stole patient data",
+      "summary": "NHS Dumfries and Galloway, a Scottish health board, disclosed a cyberattack on 15 March 2024; INC Ransom claimed it and, after the board refused to pay, published stolen files, which the board confirmed in May 2024. On 16 December 2026 the UK Information Commission fined the board £102,900, finding that an attacker had entered in February 2024 through a VPN with valid credentials of an account that should not have had remote access, that passwords of five characters were allowed and that remote and administrator access had no multi-factor authentication. The regulator puts the people affected at 474,741 at least, with about 4.7 TB taken, including mental-health, sexual-health and genetic test records."
+    },
+    "fr": {
+      "title": "NHS Dumfries and Galloway sanctionné après le vol de données de patients par INC Ransom",
+      "summary": "NHS Dumfries and Galloway, une autorité de santé écossaise, a révélé une cyberattaque le 15 mars 2024 ; INC Ransom l'a revendiquée et, l'autorité ayant refusé de payer, a publié des fichiers volés, ce que l'autorité a confirmé en mai 2024. Le 16 décembre 2026, l'Information Commission britannique lui a infligé une amende de 102 900 livres, estimant qu'un attaquant était entré en février 2024 par un VPN avec les identifiants valides d'un compte qui n'aurait pas dû disposer d'un accès à distance, que des mots de passe de cinq caractères étaient admis et que les accès à distance et administrateur n'avaient pas d'authentification multifacteur. Le régulateur fait état d'au moins 474 741 personnes concernées et d'environ 4,7 To dérobés, dont des dossiers de santé mentale, de santé sexuelle et des résultats de tests génétiques."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:36.042Z",
+  "createdAt": "2026-12-24T05:54:36.043Z",
+  "updatedAt": "2026-12-24T05:54:36.043Z"
+}

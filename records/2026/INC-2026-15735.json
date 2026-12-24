@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15735",
+  "state": "published",
+  "source": {
+    "key": "rl:sanguis:isccjaroudigroup",
+    "hash": "6de9c8a42ba25a1ddf1a72ff84cc27fb80b6b6f573a119ff0eee05ac5a40fc11"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "sanguis"
+  ],
+  "victim": {
+    "name": "ISCC / JAROUDI GROUP"
+  },
+  "actorNames": [
+    "Sanguis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51403",
+      "name": "ISCC / JAROUDI GROUP"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01625",
+      "name": "Sanguis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "sanguis|ISCC / JAROUDI GROUP"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/sanguis"
+  ],
+  "texts": {
+    "en": {
+      "title": "ISCC / JAROUDI GROUP ransomware attack (Sanguis, 2026)",
+      "summary": "ISCC / JAROUDI GROUP was named on the Sanguis data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ISCC / JAROUDI GROUP (Sanguis, 2026)",
+      "summary": "ISCC / JAROUDI GROUP a été désigné sur le site de fuite (extorsion) du groupe Sanguis le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:40.464Z",
+  "updatedAt": "2026-12-24T05:55:40.464Z"
+}

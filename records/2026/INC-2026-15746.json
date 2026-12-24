@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15746",
+  "state": "published",
+  "source": {
+    "key": "rl:everest:reddyneumannbrownpc",
+    "hash": "74234f86b94d944d4827ebf807a083099bc6426c9125bb1112dc3c3c2e078c10"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "everest"
+  ],
+  "victim": {
+    "name": "Reddy Neumann Brown PC"
+  },
+  "actorNames": [
+    "Everest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51414",
+      "name": "Reddy Neumann Brown PC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00200",
+      "name": "Everest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "everest|Reddy Neumann Brown PC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/everest"
+  ],
+  "texts": {
+    "en": {
+      "title": "Reddy Neumann Brown PC ransomware attack (Everest, 2026)",
+      "summary": "Reddy Neumann Brown PC was named on the Everest data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Reddy Neumann Brown PC (Everest, 2026)",
+      "summary": "Reddy Neumann Brown PC a été désigné sur le site de fuite (extorsion) du groupe Everest le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:41.380Z",
+  "updatedAt": "2026-12-24T05:55:41.380Z"
+}

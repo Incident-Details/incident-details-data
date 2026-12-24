@@ -1,0 +1,61 @@
+{
+  "id": "INC-2025-11119",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2025-09-20-feira-de-santana",
+    "hash": "8116cf03e4d0e0d58e6b9f75f3e38084d847b54c51fcf342a477fc30c19d969a"
+  },
+  "disclosedOn": "2025-09-20",
+  "occurredOn": "2025-09-20",
+  "confirmedOn": "2025-09-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration",
+    "causes": [
+      "ICE-503"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "figures": {
+    "peopleAffected": 1241
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Feira de Santana"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49021",
+      "name": "Feira de Santana"
+    }
+  ],
+  "references": [
+    "https://convergenciadigital.com.br/governo/anpd-impoe-sancoes-a-prefeitura-de-feira-de-santana-ba-pelo-vazamento-de-dados-medicos-de-1-200-pessoas/",
+    "https://site.cff.org.br/noticia/Noticias-gerais/22/09/2025/prefeitura-de-feira-de-santana-divulga-nomes-de-pessoas-com-hiv-em-diario-oficial-e-caso-viraliza-na",
+    "https://news.google.com/rss/articles/CBMingJBVV95cUxQbHhVMEJvbDFLaTBETEowcVBwdmVSbWJsWHRnSHJrVXBjcVJCbHhpN3BnODY5NzNiSDNNSHlxenJjSjdPeVdSS09FdDVSSkJxZHlYLVNuSVFDNVkzdzRNVlU2enJITGhqXzNkZGdCOVlsZWNLaU1IR0ZlZ2lsd1A1cmk1QmUzcUtKSzZyQjJYNnNveFBjRmZneUVuY3lTZnBuaFhOTTBsQ3JxMmJ1bjRxY2tpTVRQcFpibFBYcHZ2YTBBWWtNblNjNUQyN3JpV0tGUElkRFVRckVJcWVCdUdrMU10bGZmYkg1WEJOa3B0MkVmSk9NN2xFUHB6Q2JXd1E5a2xmc0F2RERLZ1pTRENIdUdyRGpqcUdGM0d5UGJn?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Feira de Santana publishes residents' diagnoses in its official gazette",
+      "summary": "The city of Feira de Santana, in Bahia, published in its electronic official gazette of 20 September 2025 lists of residents losing a free transit pass, with their names and diagnoses of HIV, sickle cell anaemia or fibromyalgia; the city said the names had been published in error and opened an internal inquiry. Brazil's data protection authority ANPD later concluded a sanction procedure, reported in October 2026, finding six breaches of the LGPD, including failure to notify the authority and those affected, and imposed a warning, public notice of the infringement and corrective measures. Convergência Digital puts the number of people exposed at 1,241."
+    },
+    "fr": {
+      "title": "Feira de Santana publie les diagnostics d'habitants dans son journal officiel",
+      "summary": "La ville de Feira de Santana, dans l'État de Bahia, a publié dans son journal officiel électronique du 20 septembre 2025 des listes d'habitants privés d'un titre de transport gratuit, avec leur nom et un diagnostic de VIH, de drépanocytose ou de fibromyalgie ; la ville a déclaré que les noms avaient été publiés par erreur et ouvert une enquête interne. L'autorité brésilienne de protection des données (ANPD) a ensuite clos une procédure de sanction, rapportée en octobre 2026, relevant six manquements à la LGPD, dont l'absence de notification à l'autorité et aux personnes concernées, et a prononcé un avertissement, la publicité de l'infraction et des mesures correctives. Convergência Digital chiffre à 1 241 le nombre de personnes exposées."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:36.161Z",
+  "createdAt": "2026-12-24T05:54:36.162Z",
+  "updatedAt": "2026-12-24T05:54:36.162Z"
+}

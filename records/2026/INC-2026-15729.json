@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15729",
+  "state": "published",
+  "source": {
+    "key": "rl:play:carstar",
+    "hash": "9a28285717d67b2c015f0cf615e29a9736eae3fff39411accd5cacb6a13fb3cc"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "CARSTAR"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51397",
+      "name": "CARSTAR"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|CARSTAR"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "CARSTAR ransomware attack (Play, 2026)",
+      "summary": "CARSTAR was named on the Play data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre CARSTAR (Play, 2026)",
+      "summary": "CARSTAR a été désigné sur le site de fuite (extorsion) du groupe Play le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:39.965Z",
+  "updatedAt": "2026-12-24T05:55:39.965Z"
+}

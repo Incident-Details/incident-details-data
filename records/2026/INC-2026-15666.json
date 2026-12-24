@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15666",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-sault-ste-marie",
+    "hash": "47ae153cd8517b21c68b506a2c9a7b75814790383f695ec07e7489baa0a6cdc6"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "vector": "vulnerability-exploit",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "City of Sault Ste. Marie"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51337",
+      "name": "City of Sault Ste. Marie"
+    }
+  ],
+  "references": [
+    "https://www.bnnbloomberg.ca/business/technology/2026/12/23/ransomware-attack-forces-city-of-sault-ste-marie-to-take-online-property-tax-service-offline/",
+    "https://www.ctvnews.ca/northern-ontario/article/ransomware-attack-forces-city-of-sault-ste-marie-to-take-online-property-tax-service-offline/",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeXc3QmJHUmNrMHA0blE4WWZ3RTh3VlVjN3E1dUxhUUZEX25mNk5EY2pwZkhQRWZvVVpVdnhRSW5MU28teDlOcUhvamh0Yk1TYlN5bHRHVzV0OGtuWE1tVTI3am5hTVYzRjJ0ZklJbVdBRUJQdTJDeVhLajhCRGpZd0xPbXdZbHdGd0FHQ0cwUFVVWUZwYzFLLWRvUUh5YzBuTlBsSUJYSHNLOFNPVXJZMzR2T0pUUmlwenpaR25VdENfdlNFbEl6NWhGdkt0Slo2Z3JnUTVIN2I?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sault Ste. Marie: property tax portal data taken, publication threatened",
+      "summary": "The City of Sault Ste. Marie, Ontario, took its Virtual City Hall online property tax service offline on 22 December 2026 after learning on 21 December that an unauthorised party had exploited a vulnerability in the Microsoft web server hosting it, BNN Bloomberg and CTV News reported. The city said personal information of some users held in historical server log files from 2019, 2021, 2022 and 2024 was taken, possibly with property assessment roll numbers, and that the threat actors had threatened to publish it. Chief administrative officer Tom Vair said the incident appeared isolated to that server, which sat outside the city's core network; no group has been named and no count given."
+    },
+    "fr": {
+      "title": "Sault Ste. Marie : données du portail de taxe foncière volées, publication menacée",
+      "summary": "La ville de Sault Ste. Marie, en Ontario, a mis hors ligne le 22 décembre 2026 son service en ligne de taxe foncière Virtual City Hall après avoir appris le 21 décembre qu'un tiers non autorisé avait exploité une vulnérabilité du serveur web Microsoft qui l'hébergeait, ont rapporté BNN Bloomberg et CTV News. La ville indique que des informations personnelles de certains utilisateurs contenues dans d'anciens journaux du serveur datant de 2019, 2021, 2022 et 2024 ont été dérobées, peut-être avec des numéros de rôle d'évaluation foncière, et que les auteurs ont menacé de les publier. Le directeur général Tom Vair a déclaré que l'incident semblait limité à ce serveur, situé hors du réseau principal de la ville ; aucun groupe n'a été nommé et aucun nombre de personnes donné."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:39.877Z",
+  "createdAt": "2026-12-24T05:54:39.877Z",
+  "updatedAt": "2026-12-24T05:54:39.877Z"
+}

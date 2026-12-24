@@ -1,0 +1,74 @@
+{
+  "id": "INC-2026-15664",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-la-revue-dessinee",
+    "hash": "ef014647f6691f14b1868baa222c185fde97923bacb9c20627c878981f0a8792"
+  },
+  "eventKey": "chain:id-2026-12-18-opper",
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "La Revue Dessinée"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51335",
+      "name": "La Revue Dessinée"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51035",
+      "name": "Opper"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15390",
+      "source": "https://bonjourlafuite.eu.org/#la-revue-dessinee-2026-12-17",
+      "createdAt": "2026-12-24T05:54:39.578Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#la-revue-dessinee-2026-12-17",
+    "https://bonjourlafuite.eu.org/#topo-2026-12-17",
+    "https://bonjourlafuite.eu.org/img/revue-dessinee.png",
+    "https://frenchbreaches.com/alertes/la-revue-dessinee-topo-cyberattaque-fuite-donnees-opper-mxyq5s3t4up2zi7qi8v",
+    "https://www.cyberattaque.org/opper-au-coeur-dune-cyberattaque-touchant-plus-de-100-journaux/"
+  ],
+  "texts": {
+    "en": {
+      "title": "La Revue Dessinée and Topo: subscriber accounts exposed via provider",
+      "summary": "In a notice dated 22 December 2026, the comics-journalism magazines La Revue Dessinée and Topo told readers that their provider for subscriptions and online sales suffered a cyberattack between 17 and 19 December. Names, postal and email addresses, phone numbers, subscription details, account usernames and passwords may have been read, as well as the last four digits and expiry date of the bank card used, but not the full card number, which is not stored. Passwords were deactivated as a precaution. Bonjour la fuite identifies the provider as Opper, whose attack over the same days affected about a hundred press titles; no number of affected readers has been given."
+    },
+    "fr": {
+      "title": "La Revue Dessinée et Topo : comptes d'abonnés exposés chez un prestataire",
+      "summary": "Dans un message daté du 22 décembre 2026, les revues de journalisme en bande dessinée La Revue Dessinée et Topo ont informé leurs lecteurs que leur prestataire de gestion des abonnements et des achats en ligne avait subi une cyberattaque entre le 17 et le 19 décembre. Noms, adresses postales et e-mail, téléphones, informations d'abonnement, identifiants et mots de passe des comptes ont pu être lus, ainsi que les quatre derniers chiffres et la date d'expiration de la carte bancaire utilisée, mais pas son numéro complet, qui n'est pas conservé. Les mots de passe ont été désactivés par précaution. Bonjour la fuite identifie ce prestataire comme Opper, dont l'attaque a touché les mêmes jours une centaine de titres de presse ; aucun nombre de lecteurs concernés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:39.573Z",
+  "createdAt": "2026-12-24T05:54:39.573Z",
+  "updatedAt": "2026-12-24T05:54:39.573Z"
+}

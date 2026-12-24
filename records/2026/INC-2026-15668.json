@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15668",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-stars-music",
+    "hash": "84a4f5c5b16e3cfda3e446d4632921f38cea615f3bc6f4c341b8b21e71b8f7ca"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Star's Music"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51339",
+      "name": "Star's Music"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#stars-music-2026-12-22",
+    "https://bonjourlafuite.eu.org/img/stars-music.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Star's Music: customers' emails, phones and encrypted passwords copied",
+      "summary": "French musical-instrument retailer Star's Music told customers, in a notice published by Bonjour la fuite on 22 December 2026, that its computer system was intruded upon in early December and that email addresses, mobile phone numbers where given and passwords in encrypted form were copied. It says bank details are not concerned as it does not store them. The retailer says it ended the intrusion, fixed the security flaw, deactivated the affected passwords and informed the CNIL; it has not said how many customers are affected."
+    },
+    "fr": {
+      "title": "Star's Music : e-mails, téléphones et mots de passe chiffrés de clients copiés",
+      "summary": "Le distributeur français d'instruments de musique Star's Music a informé ses clients, dans un message publié par Bonjour la fuite le 22 décembre 2026, que son système informatique avait fait l'objet d'une intrusion début décembre et que des adresses e-mail, des numéros de téléphone mobile lorsqu'ils avaient été fournis et des mots de passe sous forme chiffrée avaient été copiés. Il précise que les données bancaires ne sont pas concernées, car il ne les conserve pas. L'enseigne indique avoir mis fin à l'intrusion, corrigé la faille, désactivé les mots de passe concernés et informé la CNIL ; elle n'a pas indiqué le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:40.169Z",
+  "createdAt": "2026-12-24T05:54:40.170Z",
+  "updatedAt": "2026-12-24T05:54:40.170Z"
+}

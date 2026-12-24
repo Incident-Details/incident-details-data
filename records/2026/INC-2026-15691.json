@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15691",
+  "state": "published",
+  "source": {
+    "key": "rl:x-corp:americanequity",
+    "hash": "f84b2ffc5b90cbc713a46636fb059fd5058489e6f79e6570a901a0344a1ef684"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "xcorp"
+  ],
+  "victim": {
+    "name": "American Equity"
+  },
+  "actorNames": [
+    "X Corp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51361",
+      "name": "American Equity"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01636",
+      "name": "X Corp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "x corp|American Equity"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/x%20corp"
+  ],
+  "texts": {
+    "en": {
+      "title": "American Equity ransomware attack (X Corp, 2026)",
+      "summary": "American Equity was named on the X Corp data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre American Equity (X Corp, 2026)",
+      "summary": "American Equity a été désigné sur le site de fuite (extorsion) du groupe X Corp le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:36.861Z",
+  "updatedAt": "2026-12-24T05:55:36.861Z"
+}

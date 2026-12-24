@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-15648",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-20-grand-view-systems",
+    "hash": "ae764e7aa6cb3c93447676b7d71b4d1a9c2d7facd72a539d01396ac587c473c0"
+  },
+  "disclosedOn": "2026-12-20",
+  "claim": {
+    "claimedOn": "2026-12-20"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Grand View Systems"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51319",
+      "name": "Grand View Systems"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://www.escudodigital.com/ciberseguridad/masones-brecha-datos-2026-12-22.html"
+    }
+  ],
+  "references": [
+    "https://www.escudodigital.com/ciberseguridad/masones-brecha-datos-2026-12-22.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Grand View Systems: Masonic membership data claimed on a forum",
+      "summary": "A threat actor calling itself Chimera claimed on a hacking forum, on or around 20 December 2026, to have taken data from Grand View Systems, a Louisiana company that makes management software for Masonic organisations, Escudo Digital reported on 23 December. The actor says the data cover about 280,000 members and more than 2,400 lodges in 18 US jurisdictions, with names, postal addresses, phone numbers, emails, Masonic degrees, roles and lodge memberships. These figures are the actor's own; Grand View Systems has not commented and the data's authenticity has not been confirmed."
+    },
+    "fr": {
+      "title": "Grand View Systems : données de membres francs-maçons revendiquées sur un forum",
+      "summary": "Un acteur se faisant appeler Chimera a affirmé sur un forum de pirates, vers le 20 décembre 2026, avoir dérobé des données de Grand View Systems, entreprise de Louisiane qui édite des logiciels de gestion pour les organisations maçonniques, a rapporté Escudo Digital le 23 décembre. Selon lui, les données portent sur environ 280 000 membres et plus de 2 400 loges dans 18 juridictions américaines, avec noms, adresses postales, numéros de téléphone, adresses électroniques, grades maçonniques, fonctions et appartenance aux loges. Ces chiffres sont ceux de l'acteur ; Grand View Systems ne s'est pas exprimé et l'authenticité des données n'est pas confirmée."
+    }
+  },
+  "publishedAt": "2026-12-24T05:54:37.248Z",
+  "createdAt": "2026-12-24T05:54:37.248Z",
+  "updatedAt": "2026-12-24T05:54:37.248Z"
+}

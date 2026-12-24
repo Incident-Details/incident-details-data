@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15702",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:santehealthsystem",
+    "hash": "2313afe9d1d772cb9a247c5be777427e83e7c7fcb3f231addf30d0324283ceb3"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Sante Health System"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51372",
+      "name": "Sante Health System"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Sante Health System"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sante Health System ransomware attack (TheGentlemen, 2026)",
+      "summary": "Sante Health System was named on the TheGentlemen data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Sante Health System (TheGentlemen, 2026)",
+      "summary": "Sante Health System a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-23T12:00:00.000Z",
+  "createdAt": "2026-12-24T05:55:37.752Z",
+  "updatedAt": "2026-12-24T05:55:37.752Z"
+}
