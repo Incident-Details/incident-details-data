@@ -46,19 +46,21 @@
   ],
   "references": [
     "https://frenchbreaches.com/alertes/cegid-cyberattaque-qonto-suspension-paiements-bancaires-mxyu88z6ocw8brw9nv",
-    "https://www.cyberattaque.org/une-cyberattaque-chez-cegid-perturbe-les-services-bancaires-des-entreprises/"
+    "https://www.cyberattaque.org/une-cyberattaque-chez-cegid-perturbe-les-services-bancaires-des-entreprises/",
+    "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+    "https://bonjourlafuite.eu.org/#qonto-2026-12-20"
   ],
   "texts": {
     "en": {
       "title": "Cegid: banking platforms taken offline after an intrusion",
-      "summary": "Lyon-based business software publisher Cegid confirmed to Le Progrès on 22 December 2026 that it was investigating a security incident affecting two platforms, CRB and CSB, which carry bank statement exchanges (EBICS) and, depending on the setup, payments for its clients; it took them offline as a precaution and called in outside specialists. Fintech Qonto told its business clients that a provider's systems had been accessed without authorisation on 20 December and suspended bank synchronisation and payments running through Cegid, saying its own systems were not compromised; Thémis Banque also suspended some online banking services after an intrusion at a hosting and remote-access provider, which FrenchBreaches and Le Progrès link to Cegid. No theft of data or diversion of funds has been confirmed."
+      "summary": "Lyon-based business software publisher Cegid confirmed to Le Progrès on 22 December 2026 that it was investigating a security incident affecting two platforms, CRB and CSB, which carry bank statement exchanges (EBICS) and, depending on the setup, payments for its clients; it took them offline as a precaution and called in outside specialists, and Recorded Future News reports the incident was detected on 20 December. Fintech Qonto told its business clients that a provider's systems had been accessed without authorisation on 20 December and suspended bank synchronisation and payments running through Cegid, saying its own systems were not compromised; it told Recorded Future News that low-value test attempts were made through the Cegid link on a very limited number of customer accounts, without saying whether any succeeded, and that about 3% of its customers, some 22,000 businesses, cannot use the link. Thémis Banque also suspended some online banking services after an intrusion at a hosting and remote-access provider, which FrenchBreaches and Le Progrès link to Cegid. No theft of data or diversion of funds has been confirmed."
     },
     "fr": {
       "title": "Cegid : des plateformes bancaires coupées après une intrusion",
-      "summary": "L'éditeur lyonnais de logiciels de gestion Cegid a confirmé au Progrès le 22 décembre 2026 enquêter sur un incident de sécurité touchant deux plateformes, CRB et CSB, qui assurent pour ses clients l'échange de relevés bancaires (EBICS) et, selon les intégrations, des paiements ; il les a mises hors ligne par précaution et a fait appel à des spécialistes externes. La fintech Qonto a informé ses clients professionnels qu'un prestataire avait subi un accès non autorisé le 20 décembre et a suspendu la synchronisation bancaire et les paiements passant par Cegid, en assurant que ses propres systèmes n'étaient pas compromis ; Thémis Banque a aussi suspendu une partie de ses services en ligne après une intrusion chez un prestataire d'hébergement et d'accès à distance, que FrenchBreaches et Le Progrès relient à Cegid. Aucun vol de données ni détournement de fonds n'est confirmé."
+      "summary": "L'éditeur lyonnais de logiciels de gestion Cegid a confirmé au Progrès le 22 décembre 2026 enquêter sur un incident de sécurité touchant deux plateformes, CRB et CSB, qui assurent pour ses clients l'échange de relevés bancaires (EBICS) et, selon les intégrations, des paiements ; il les a mises hors ligne par précaution et a fait appel à des spécialistes externes, et Recorded Future News indique que l'incident a été détecté le 20 décembre. La fintech Qonto a informé ses clients professionnels qu'un prestataire avait subi un accès non autorisé le 20 décembre et a suspendu la synchronisation bancaire et les paiements passant par Cegid, en assurant que ses propres systèmes n'étaient pas compromis ; elle a indiqué à Recorded Future News que des tentatives de test de faible montant avaient été faites via la connexion Cegid sur un nombre très limité de comptes clients, sans préciser si certaines avaient abouti, et qu'environ 3 % de ses clients, quelque 22 000 entreprises, ne peuvent plus utiliser cette connexion. Thémis Banque a aussi suspendu une partie de ses services en ligne après une intrusion chez un prestataire d'hébergement et d'accès à distance, que FrenchBreaches et Le Progrès relient à Cegid. Aucun vol de données ni détournement de fonds n'est confirmé."
     }
   },
   "publishedAt": "2026-12-23T05:50:53.082Z",
   "createdAt": "2026-12-23T05:50:53.082Z",
-  "updatedAt": "2026-12-23T05:50:53.082Z"
+  "updatedAt": "2026-12-24T05:46:07.000Z"
 }

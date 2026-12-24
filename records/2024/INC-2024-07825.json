@@ -12,13 +12,18 @@
   },
   "classification": {
     "confidence": "confirmed",
-    "impact": "data-theft"
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
   },
   "sectors": [
     "manufacturing"
   ],
   "countries": [
-    "US"
+    "US",
+    "KR"
   ],
   "harm": {
     "data": "stolen",
@@ -35,19 +40,20 @@
     }
   ],
   "references": [
-    "https://techcrunch.com/2024/05/09/dell-discloses-data-breach-of-customers-physical-addresses"
+    "https://techcrunch.com/2024/05/09/dell-discloses-data-breach-of-customers-physical-addresses",
+    "https://www.boannews.com/news/articleView.html?idxno=148224"
   ],
   "texts": {
     "en": {
       "title": "Dell warns customers of breach in purchase-data portal",
-      "summary": "Dell notified customers on 9 May 2024 that a Dell portal with access to a database of customer purchase information had been involved in an incident, exposing names, physical addresses and hardware and order details such as service tags, item descriptions, order dates and warranty information. Dell said the data did not include email addresses, phone numbers, financial or payment information, and that it was working with a forensics firm and law enforcement; it declined to say how many customers were affected. A seller on a hacking forum had claimed in late April to hold data on 49 million Dell customers, a figure Dell did not confirm."
+      "summary": "Dell notified customers on 9 May 2024 that a portal with access to a database of customer purchase information had been involved in an incident, exposing names, physical addresses and order and warranty details but not emails, phone numbers or payment data; it did not say how many customers were affected, and a forum seller had claimed data on 49 million customers, a figure Dell did not confirm. On 23 December 2026 South Korea's Personal Information Protection Commission fined Dell International 634 million won, according to Boannews: from around February 2024 an attacker called a product-lookup API of the warranty and customer-service portal to download data of 16,420 people in Korea, the API lacked permission checks, and Dell did not react for over a month although API traffic rose to as much as 100,000 times normal."
     },
     "fr": {
       "title": "Dell avertit ses clients d'une fuite via un portail d'achats",
-      "summary": "Dell a informé ses clients le 9 mai 2024 qu'un portail donnant accès à une base de données d'achats clients avait été concerné par un incident, exposant noms, adresses postales et détails de matériel et de commandes (numéro de service, description, date de commande, garantie). Dell a précisé que les données ne comprenaient ni e-mails, ni téléphones, ni informations financières ou de paiement, et qu'il travaillait avec un cabinet d'investigation et les forces de l'ordre ; il a refusé de dire combien de clients étaient touchés. Un vendeur sur un forum de pirates avait affirmé fin avril détenir les données de 49 millions de clients Dell, chiffre que Dell n'a pas confirmé."
+      "summary": "Dell a prévenu ses clients le 9 mai 2024 qu'un portail ayant accès à une base d'informations d'achat avait été impliqué dans un incident, exposant noms, adresses postales et détails de commande et de garantie, mais ni e-mails, ni téléphones, ni données de paiement ; Dell n'a pas donné le nombre de clients touchés, et un vendeur sur un forum affirmait détenir les données de 49 millions de clients, chiffre non confirmé. Le 23 décembre 2026, la Commission sud-coréenne de protection des informations personnelles a infligé à Dell International une amende de 634 millions de wons, selon Boannews : à partir de février 2024 environ, un attaquant a appelé une API de consultation de produits du portail de garantie et de service client pour télécharger les données de 16 420 personnes en Corée, l'API ne contrôlait pas les autorisations, et Dell n'a pas réagi pendant plus d'un mois alors que le trafic de l'API atteignait jusqu'à 100 000 fois la normale."
     }
   },
   "publishedAt": "2026-12-09T21:52:55.240Z",
   "createdAt": "2026-12-09T21:52:55.241Z",
-  "updatedAt": "2026-12-09T21:52:55.241Z"
+  "updatedAt": "2026-12-24T06:00:00.000Z"
 }

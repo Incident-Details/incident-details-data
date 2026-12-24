@@ -20,7 +20,7 @@
     "KR"
   ],
   "figures": {
-    "peopleAffected": 9490
+    "peopleAffected": 124748
   },
   "harm": {
     "data": "stolen",
@@ -37,19 +37,20 @@
     }
   ],
   "references": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210314"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210314",
+    "https://www.boannews.com/news/articleView.html?idxno=148230"
   ],
   "texts": {
     "en": {
-      "title": "Mathpresso: 9,490 QANDA users' data and AI tutor chats exposed",
-      "summary": "Mathpresso, which runs the AI learning app QANDA, said on 17 December 2026 that an attacker had exploited several flaws between 5 and 14 December to view data of 9,490 members, and that there are signs of further leaks whose victims it has not yet identified. The flaws included missing access checks, an internal tool reachable from outside, an unprotected test server and a login function that skipped identity checks, used to log into 37 accounts. Exposed data includes names, emails, student and guardian phone numbers, schools and grades, exam papers, AI tutor conversations, tutoring records and login tokens; passwords, card and account numbers and resident registration numbers were not affected, and the company reported to KISA and the Personal Information Protection Commission."
+      "title": "Mathpresso: data of 124,748 QANDA users exposed in intrusion",
+      "summary": "Mathpresso, which runs the AI learning app QANDA, said on 17 December 2026 that an attacker exploited several flaws between 5 and 14 December, including missing access checks, an internal tool reachable from outside and an unprotected test server, to view data of 9,490 members: names, emails, student and guardian phone numbers, schools, exam papers, AI tutor chats and login tokens. On 24 December it said, according to Boannews, that the same intrusion exposed data of a further 115,258 members, for a total of 124,748: the attacker created an account on the management tool of a development server holding an old copy of member data, mostly member numbers, names and social-login identifiers, and viewed AI tutor chat titles and app notices through an internal tool. Mathpresso said no passwords, card or account numbers or resident registration numbers were involved, and it reported to KISA and the data-protection commission."
     },
     "fr": {
-      "title": "Mathpresso : données de 9 490 utilisateurs de QANDA et échanges avec l’IA exposés",
-      "summary": "Mathpresso, qui exploite l’application d’apprentissage par IA QANDA, a annoncé le 17 décembre 2026 qu’un attaquant avait exploité plusieurs failles entre le 5 et le 14 décembre pour consulter les données de 9 490 membres, et que d’autres fuites dont les victimes ne sont pas encore identifiées sont probables. Parmi les failles : contrôles d’accès absents, outil interne accessible depuis l’extérieur, serveur de test non protégé et fonction de connexion sans vérification d’identité, utilisée pour entrer dans 37 comptes. Les données exposées comprennent noms, e-mails, téléphones des élèves et des parents, écoles et niveaux, sujets d’examen, conversations avec le tuteur IA, comptes rendus de cours et jetons de connexion ; mots de passe, numéros de carte et de compte et numéros d’identité ne sont pas concernés, et l’entreprise a alerté la KISA et la Commission de protection des informations personnelles."
+      "title": "Mathpresso : données de 124 748 utilisateurs de QANDA exposées",
+      "summary": "Mathpresso, qui exploite l’application d’apprentissage par IA QANDA, a annoncé le 17 décembre 2026 qu’un attaquant avait exploité plusieurs failles entre le 5 et le 14 décembre (contrôles d’accès absents, outil interne accessible de l’extérieur, serveur de test non protégé) pour consulter les données de 9 490 membres : noms, e-mails, téléphones des élèves et des parents, écoles, sujets d’examen, échanges avec le tuteur IA et jetons de connexion. Le 24 décembre, selon Boannews, elle a indiqué que la même intrusion avait exposé les données de 115 258 autres membres, soit 124 748 au total : l’attaquant s’est créé un compte sur l’outil de gestion d’un serveur de développement contenant une ancienne copie des données, surtout numéros de membre, noms et identifiants de connexion sociale, et a consulté via un outil interne des titres d’échanges avec le tuteur IA et des notifications. Ni mots de passe, ni numéros de carte, de compte ou d’identité ne sont concernés selon l’entreprise, qui a alerté la KISA et l’autorité de protection des données."
     }
   },
   "publishedAt": "2026-12-22T09:43:58.956Z",
   "createdAt": "2026-12-22T09:43:58.957Z",
-  "updatedAt": "2026-12-22T09:43:58.957Z"
+  "updatedAt": "2026-12-24T06:00:00.000Z"
 }

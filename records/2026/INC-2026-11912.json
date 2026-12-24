@@ -5,6 +5,7 @@
     "key": "rl:the-gentlemen:infflux",
     "hash": "79aeb777b1556d7d00d676a247c9b096bde717b0ed3cda7fe06aaa4ecea1f8e4"
   },
+  "eventKey": "chain:rl-the-gentlemen-infflux",
   "disclosedOn": "2026-11-16",
   "claim": {
     "claimedOn": "2026-11-16"
@@ -23,6 +24,10 @@
     "leak-site",
     "thegentlemen"
   ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
   "victim": {
     "name": "Infflux"
   },
@@ -46,19 +51,22 @@
     "ransomlook": "the gentlemen|Infflux"
   },
   "references": [
-    "https://www.ransomlook.io/group/the%20gentlemen"
+    "https://www.ransomlook.io/group/the%20gentlemen",
+    "https://www.cyberattaque.org/infflux-la-cyberattaque-se-confirme-chez-le-geant-francais-des-logiciels-logistiques/",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNem9Nc292b1ZrTUVtXzYtdEVGMS1XOG11Z0hEOXFwUGV5d29aU2RKejR3U2JpVnBGSV9iWjdad19SUEl4alVSR3VpSlpBM1JHc0FORF9aUEJhZDNSc1FuYzU4N2NuQ1lmVVRJOXpXblZlaHpld2tfV2U1c1RoLU5scmhLTktwS25MRWtPdEVjc0hKYldnN3lsR3cwTy1FYkNsWHhoMnpJc0Vla09CYjlmOGdBSHI?oc=5",
+    "https://bonjourlafuite.eu.org/img/linvosges.png"
   ],
   "texts": {
     "en": {
-      "title": "Infflux ransomware attack (TheGentlemen, 2026)",
-      "summary": "Infflux was named on the TheGentlemen data-leak (extortion) site on 16 November 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Infflux: TheGentlemen claim, then a client confirms data theft",
+      "summary": "Infflux, a French publisher of warehouse and logistics software (BEXT), was named on the TheGentlemen data-leak (extortion) site on 16 November 2026, as RansomLook recorded. Home-linen retailer Linvosges later told its customers that Infflux informed it on 18 December 2026 that an unauthorised third party had accessed Infflux's internal system and extracted a file holding Linvosges customers' names, postal addresses, phone numbers and customer numbers, according to the notice published by Bonjour la fuite and Cyberattaque.org. Infflux has made no public statement, and Cyberattaque.org notes that the link between this intrusion and the group's claim has not been established."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Infflux (TheGentlemen, 2026)",
-      "summary": "Infflux a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 16 novembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Infflux : revendiqué par TheGentlemen, puis un vol de données confirmé par un client",
+      "summary": "Infflux, éditeur français de logiciels de gestion d'entrepôt et de logistique (BEXT), a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 16 novembre 2026, selon RansomLook. Le spécialiste du linge de maison Linvosges a ensuite informé ses clients qu'Infflux l'avait prévenu le 18 décembre 2026 qu'un tiers non autorisé avait accédé à son système interne et extrait un fichier contenant les noms, adresses postales, numéros de téléphone et numéros de client de clients de Linvosges, selon la notification publiée par Bonjour la fuite et Cyberattaque.org. Infflux ne s'est pas exprimé publiquement, et Cyberattaque.org souligne que le lien entre cette intrusion et la revendication du groupe n'est pas établi."
     }
   },
   "publishedAt": "2026-11-16T12:00:00.000Z",
   "createdAt": "2026-12-01T13:38:50.246Z",
-  "updatedAt": "2026-12-01T22:58:31.263Z"
+  "updatedAt": "2026-12-24T05:54:39.765Z"
 }
