@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15753",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-outletcity",
+    "hash": "6dae83a62d5722253f8b44644ff455c0923c247d0b0e9a43fa0cd4c0940c9ee4"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Outletcity"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51422",
+      "name": "Outletcity"
+    }
+  ],
+  "references": [
+    "https://www.outletcity.com/de/metzingen/club-bedingungen/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Outletcity Metzingen: Outletcity Club members' data possibly accessed at a service provider",
+      "summary": "Members of the Outletcity Club, the loyalty programme run by OUTLETCITY AG for the Outletcity Metzingen outlet centre, received an email from the company on 24 December 2026 saying that the external provider operating the club had reported a security incident in which access to some customer data cannot be ruled out: salutation, name, email address and membership number. Passwords and payment data such as card or bank details are not affected, and the company says it has no sign of misuse. The provider blocked the unauthorised access and added security measures; some club functions are temporarily unavailable as a precaution, and the competent data-protection authority was informed. The provider is not named and the number of members concerned is not known."
+    },
+    "fr": {
+      "title": "Outletcity Metzingen : les données des membres de l'Outletcity Club peut-être consultées chez un prestataire",
+      "summary": "Les membres de l'Outletcity Club, programme de fidélité géré par OUTLETCITY AG pour le centre de magasins d'usine Outletcity Metzingen, ont reçu le 24 décembre 2026 un e-mail de l'entreprise indiquant que le prestataire externe qui exploite le club lui a signalé un incident de sécurité dans lequel un accès à certaines données clients ne peut être exclu : civilité, nom, adresse e-mail et numéro de membre. Les mots de passe et les données de paiement (carte ou compte bancaire) ne sont pas concernés, et l'entreprise dit n'avoir aucun indice d'utilisation abusive. Le prestataire a bloqué l'accès non autorisé et renforcé sa sécurité ; certaines fonctions du club sont temporairement indisponibles par précaution, et l'autorité de protection des données compétente a été informée. Le prestataire n'est pas nommé et le nombre de membres concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-24T10:01:53.131Z",
+  "createdAt": "2026-12-24T10:01:53.132Z",
+  "updatedAt": "2026-12-24T10:01:53.132Z"
+}
