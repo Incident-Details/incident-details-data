@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15809",
+  "state": "published",
+  "source": {
+    "key": "rl:eclipse:shanghaiyutianguanjiatechnology",
+    "hash": "ffcd52cd96cc55cadd2276620becd6d0ba3aa00a89e240fe52b460f53581a1e5"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "eclipse"
+  ],
+  "victim": {
+    "name": "Shanghai Yutian Guanjia Technology"
+  },
+  "actorNames": [
+    "Eclipse"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51483",
+      "name": "Shanghai Yutian Guanjia Technology"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01444",
+      "name": "Eclipse",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "eclipse|Shanghai Yutian Guanjia Technology (\"Mobitech\")"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/eclipse"
+  ],
+  "texts": {
+    "en": {
+      "title": "Shanghai Yutian Guanjia Technology ransomware attack (Eclipse, 2026)",
+      "summary": "Shanghai Yutian Guanjia Technology was named on the Eclipse data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Shanghai Yutian Guanjia Technology (Eclipse, 2026)",
+      "summary": "Shanghai Yutian Guanjia Technology a été désigné sur le site de fuite (extorsion) du groupe Eclipse le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:16.630Z",
+  "updatedAt": "2026-12-25T05:53:16.630Z"
+}

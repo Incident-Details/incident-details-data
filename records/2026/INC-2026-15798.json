@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15798",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:eventusa",
+    "hash": "1d9f20108050a407d78e8c85a7508e169b4750f8103fa002a196b8a55f9a6626"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "Event USA"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51473",
+      "name": "Event USA"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|Event USA"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "Event USA ransomware attack (Inc Ransom, 2026)",
+      "summary": "Event USA was named on the Inc Ransom data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Event USA (Inc Ransom, 2026)",
+      "summary": "Event USA a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:15.775Z",
+  "updatedAt": "2026-12-25T05:53:15.775Z"
+}

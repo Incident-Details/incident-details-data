@@ -1,0 +1,73 @@
+{
+  "id": "INC-2026-15758",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-cu-answers",
+    "hash": "232911c747618e91e727e3e31fe20d1f411abb00c97bc7a246793849baabcbac"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-18",
+  "classification": {
+    "confidence": "reported",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional",
+    "downstreamOrgs": 4
+  },
+  "victim": {
+    "name": "CU*Answers"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51428",
+      "name": "CU*Answers"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51429",
+      "name": "MEMBERS1st Community Credit Union"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51430",
+      "name": "TruNorth Federal Credit Union"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51431",
+      "name": "Quest Federal Credit Union"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51432",
+      "name": "Notre Dame Federal Credit Union"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/cu-answers-credit-union-cyberattack/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "CU*Answers: incident disrupts online banking at credit unions",
+      "summary": "Four US credit unions lost mobile or online banking from 18 December 2026, DysruptionHub reported on 23 December: Iowa's MEMBERS1st described a targeted cybersecurity incident, and TruNorth a targeted security issue at its data processor, which another credit union identified as CU*Answers, the Grand Rapids provider of the It's Me 247 platform; Quest and Notre Dame federal credit unions also had outages. Services were partly restored by 21-22 December, and MEMBERS1st and Quest said they had no sign member data or bill payments were affected. CU*Answers said on 22 December it had no evidence linking an earlier eDOC software incident to the 18 December events, but has not said whether member data was compromised or confirmed that all four outages share one cause."
+    },
+    "fr": {
+      "title": "CU*Answers : un incident perturbe la banque en ligne de credit unions",
+      "summary": "Quatre credit unions américaines ont perdu leurs services bancaires mobiles ou en ligne à partir du 18 décembre 2026, selon DysruptionHub le 23 décembre : MEMBERS1st, dans l'Iowa, a évoqué un incident de cybersécurité ciblé et TruNorth un problème de sécurité ciblé chez son prestataire de traitement, qu'une autre credit union a identifié comme CU*Answers, fournisseur de la plateforme It's Me 247 basé à Grand Rapids ; les credit unions fédérales Quest et Notre Dame ont aussi subi des pannes. Les services ont été en partie rétablis les 21 et 22 décembre, et MEMBERS1st et Quest disent n'avoir constaté aucune atteinte aux données des membres ni aux paiements de factures. CU*Answers a déclaré le 22 décembre n'avoir aucun élément reliant un précédent incident touchant le logiciel eDOC aux événements du 18 décembre, sans dire si des données de membres ont été compromises ni confirmer que les quatre pannes ont une même cause."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:24.930Z",
+  "createdAt": "2026-12-25T05:52:24.930Z",
+  "updatedAt": "2026-12-25T05:52:24.930Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15773",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-doppelmayr",
+    "hash": "86725f55dedd6d2e79f9ddca3b971c63b98d12fa2732cfae13738d975ee0e0f7"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "AT"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Doppelmayr"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51447",
+      "name": "Doppelmayr"
+    }
+  ],
+  "references": [
+    "https://www.derstandard.at/story/3000000355773/datenleck-nach-cyberangriff-auf-seilbahnhersteller-doppelmayr?ref=rss",
+    "https://www.vol.at/nach-cyberangriff-doppelmayr-meldet-datenleck/11695769"
+  ],
+  "texts": {
+    "en": {
+      "title": "Doppelmayr: personal data copied from a web server",
+      "summary": "Austrian cable-car maker Doppelmayr said on 23 December 2026 that unauthorised persons had accessed one of its web servers in mid-December and copied personal data stored there, Vol.at and Der Standard reported, citing ORF Vorarlberg. People who sent an enquiry, subscribed to a newsletter, entered a competition or used a communication platform may be affected; the data may include names, phone numbers, emails, dates of birth, gender, employer, message contents and attachments, IP addresses and account credentials, which the company says were encrypted. Doppelmayr says health data, its ropeway installations, product controls and customer systems were not affected; it replaced the server, reset passwords and is investigating with outside experts, and gave no number of people affected."
+    },
+    "fr": {
+      "title": "Doppelmayr : des données personnelles copiées sur un serveur web",
+      "summary": "Le fabricant autrichien de remontées mécaniques Doppelmayr a indiqué le 23 décembre 2026 que des personnes non autorisées avaient accédé à la mi-décembre à l'un de ses serveurs web et copié les données personnelles qui y étaient stockées, selon Vol.at et Der Standard, citant l'ORF Vorarlberg. Sont potentiellement concernées les personnes ayant envoyé une demande, souscrit à une lettre d'information, participé à un jeu-concours ou utilisé une plateforme de communication ; les données peuvent comprendre noms, téléphones, e-mails, dates de naissance, sexe, employeur, contenu des messages et pièces jointes, adresses IP et identifiants de compte, chiffrés selon l'entreprise. Doppelmayr affirme que les données de santé, ses installations de transport par câble, les commandes de ses produits et les systèmes de ses clients n'ont pas été touchés ; elle a remplacé le serveur, réinitialisé les mots de passe et enquête avec des experts externes, sans donner de nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:26.665Z",
+  "createdAt": "2026-12-25T05:52:26.665Z",
+  "updatedAt": "2026-12-25T05:52:26.665Z"
+}

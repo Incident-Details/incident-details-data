@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15761",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-barnes-noble",
+    "hash": "de097c99abf56ff9d1d940a358a57a0ec5c9e0b16faf508a437d7aed46e3a3be"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-21",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "motive": "financial",
+    "actorType": "criminal",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "US"
+  ],
+  "victim": {
+    "name": "Barnes & Noble"
+  },
+  "actorNames": [
+    "QuickFetch"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50124",
+      "name": "Barnes & Noble"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01639",
+      "name": "QuickFetch",
+      "basis": "vendor-report",
+      "source": "https://sansec.io/research/quickfetch-supply-chain-attacks"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51434",
+      "name": "Clarip"
+    }
+  ],
+  "references": [
+    "https://sansec.io/research/quickfetch-supply-chain-attacks",
+    "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "https://dailysecurityreview.com/cyber-security/quickfetch-skimmer-hits-digicert-checkout-and-barnes-noble/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Barnes & Noble: tampered Clarip script ran on its website",
+      "summary": "Sansec reported on 22 December 2026 that on 21 December attackers it calls the QuickFetch card-skimming group modified a script hosted by privacy software provider Clarip that runs on the websites of Barnes & Noble, SparkNotes and Paper Source, among others. According to Sansec the Clarip scripts were flagged publicly and cleaned up the same day; its report does not say what the altered script collected on Barnes & Noble's site. Barnes & Noble has not commented, and no theft of customer payment data has been confirmed."
+    },
+    "fr": {
+      "title": "Barnes & Noble : un script Clarip piégé exécuté sur son site",
+      "summary": "Sansec a indiqué le 22 décembre 2026 que, le 21 décembre, des attaquants qu'elle rattache au groupe de vol de cartes QuickFetch avaient modifié un script hébergé par l'éditeur de logiciels de confidentialité Clarip, exécuté notamment sur les sites de Barnes & Noble, SparkNotes et Paper Source. Selon Sansec, les scripts de Clarip ont été signalés publiquement et nettoyés le jour même ; son rapport ne précise pas ce que le script modifié collectait sur le site de Barnes & Noble. Barnes & Noble ne s'est pas exprimé et aucun vol de données de paiement de clients n'a été confirmé."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:25.246Z",
+  "createdAt": "2026-12-25T05:52:25.247Z",
+  "updatedAt": "2026-12-25T05:52:25.247Z"
+}

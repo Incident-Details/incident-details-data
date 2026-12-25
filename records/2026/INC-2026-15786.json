@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-15786",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-universitat-wien",
+    "hash": "c66f148294660ab0cac9053e0bb4799f4812e48498b39d8118acad224e3a31dc"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "AT"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Universität Wien"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51462",
+      "name": "Universität Wien"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50717",
+      "name": "Matrix42"
+    }
+  ],
+  "references": [
+    "https://zid.univie.ac.at/artikel/sicherheitsvorfall-beim-externen-it-dienstleister-matrix42",
+    "https://www.derstandard.at/story/3000000355836/cyberangriff-auf-it-dienstleister-der-uni-wien?ref=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "University of Vienna: user account data read out at Matrix42",
+      "summary": "The University of Vienna's IT centre said on 23 December 2026 that, during a cyberattack on Matrix42, the external provider of its software ordering and deployment services for students and staff, unauthorised persons read out personal data of university users, mainly university email addresses and technical account identifiers; Der Standard reported that, depending on the account, names and student ID numbers were also stored. The university says no passwords were affected and its own IT infrastructure was not hit, that Matrix42 has closed the security gap and is investigating, and that it reported the incident to the data protection authority straight away; it gave no number of people affected."
+    },
+    "fr": {
+      "title": "Université de Vienne : données de comptes utilisateurs lues chez Matrix42",
+      "summary": "Le centre informatique de l'Université de Vienne a indiqué le 23 décembre 2026 que, lors d'une cyberattaque contre Matrix42, son prestataire externe pour la commande et le déploiement de logiciels destinés aux étudiants et au personnel, des personnes non autorisées ont lu des données personnelles d'utilisateurs de l'université, surtout des adresses e-mail universitaires et des identifiants techniques de comptes ; selon Der Standard, les noms et numéros d'étudiant étaient aussi enregistrés pour certains comptes. L'université affirme qu'aucun mot de passe n'est concerné et que sa propre infrastructure n'a pas été touchée, que Matrix42 a corrigé la faille et enquête, et qu'elle a aussitôt signalé l'incident à l'autorité de protection des données ; elle n'a pas donné le nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:28.215Z",
+  "createdAt": "2026-12-25T05:52:28.216Z",
+  "updatedAt": "2026-12-25T05:52:28.216Z"
+}

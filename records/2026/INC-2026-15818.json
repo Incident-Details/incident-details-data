@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15818",
+  "state": "published",
+  "source": {
+    "key": "rl:redwire:medcare",
+    "hash": "5d299d06841179984e7b6f9a3749450c5180311b999a9f11c82e3e0910f4b65b"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redwire"
+  ],
+  "victim": {
+    "name": "Medcare"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51491",
+      "name": "Medcare"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redwire|Medcare"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redwire"
+  ],
+  "texts": {
+    "en": {
+      "title": "Medcare ransomware attack (Redwire, 2026)",
+      "summary": "Medcare was named on the Redwire data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Medcare (Redwire, 2026)",
+      "summary": "Medcare a été désigné sur le site de fuite (extorsion) du groupe Redwire le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:17.331Z",
+  "updatedAt": "2026-12-25T05:53:17.331Z"
+}

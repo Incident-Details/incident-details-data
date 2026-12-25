@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15813",
+  "state": "published",
+  "source": {
+    "key": "rl:falcon:conduent",
+    "hash": "cfbe7ac853452abcd211e9b404bdcfb151755757ccd645daacc677acaebdc468"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "falcon"
+  ],
+  "victim": {
+    "name": "Conduent"
+  },
+  "actorNames": [
+    "Falcon"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-05989",
+      "name": "Conduent"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00262",
+      "name": "Falcon",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "falcon|Conduent Incorporated"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/falcon"
+  ],
+  "texts": {
+    "en": {
+      "title": "Conduent ransomware attack (Falcon, 2026)",
+      "summary": "Conduent was named on the Falcon data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Conduent (Falcon, 2026)",
+      "summary": "Conduent a été désigné sur le site de fuite (extorsion) du groupe Falcon le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:16.936Z",
+  "updatedAt": "2026-12-25T05:53:16.936Z"
+}

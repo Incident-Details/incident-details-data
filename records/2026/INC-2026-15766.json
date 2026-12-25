@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15766",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-fimlab",
+    "hash": "bbb5b2d7cf3fcd2c439edbe77961dfb5112fd904e1af7ddc1ebd10d5cdf2b892"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "FI"
+  ],
+  "figures": {
+    "recordsAffected": 500
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Fimlab"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51440",
+      "name": "Fimlab"
+    }
+  ],
+  "references": [
+    "https://yle.fi/a/74-20263660",
+    "https://yle.fi/a/74-20263764"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fimlab: sample-kit order forms with ID codes downloaded",
+      "summary": "Fimlab, Finland's largest healthcare laboratory company, owned by five wellbeing services counties, said an outside party gained unauthorised access to its separate, internet-facing electronic form service used to order sampling supplies and downloaded the stored forms, Yle reported on 22 December 2026. About 500 forms filled in since 1 October 2025 were affected, holding names, personal identity codes, contact details and order and sampling information, but no laboratory test results; Fimlab closed the service on detection and reported the breach to the data protection ombudsman, the National Cyber Security Centre and the police. Chief executive Ari Miettinen said the attack was AI-assisted and that the speed of the exploitation pointed to a professional."
+    },
+    "fr": {
+      "title": "Fimlab : des formulaires de commande avec identifiants nationaux téléchargés",
+      "summary": "Fimlab, premier laboratoire d'analyses médicales de Finlande, détenu par cinq régions de bien-être, a indiqué qu'un tiers avait accédé sans autorisation à son service de formulaires électroniques, un système distinct accessible par internet servant à commander du matériel de prélèvement, et téléchargé les formulaires enregistrés, a rapporté Yle le 22 décembre 2026. Environ 500 formulaires remplis depuis le 1er octobre 2025 sont concernés, avec noms, numéros d'identité personnels, coordonnées et informations de commande et de prélèvement, mais sans résultats d'analyses ; Fimlab a fermé le service dès la détection et signalé la violation au médiateur de la protection des données, au Centre national de cybersécurité et à la police. Son directeur général Ari Miettinen a déclaré que l'attaque avait été assistée par l'IA et que la rapidité de l'exploitation désignait un professionnel."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:25.838Z",
+  "createdAt": "2026-12-25T05:52:25.838Z",
+  "updatedAt": "2026-12-25T05:52:25.838Z"
+}

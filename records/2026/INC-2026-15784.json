@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-15784",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-speedo-international",
+    "hash": "7c514cf099ab07120110ea74fc360078bd53d749d727c4b7a17aa8476dd8d4bc"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Speedo International"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51460",
+      "name": "Speedo International"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://speedo.com/fr-fr/pages/security-update",
+      "createdAt": "2026-12-25T05:52:27.995Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#speedo-2026-12-23",
+    "https://bonjourlafuite.eu.org/img/speedo.png",
+    "https://speedo.com/fr-fr/pages/security-update"
+  ],
+  "texts": {
+    "en": {
+      "title": "Speedo: customer contact and order data exposed at Yotpo",
+      "summary": "Speedo International told customers of its French online shop, in an email published by Bonjour la fuite on 23 December 2026 and on a security page of its website, that a breach at Yotpo, the outside partner that manages its customer reviews, may have affected some customer details. Its notice lists names, email addresses, phone numbers where given and order numbers, and says payment information, bank details and passwords were not affected and that Yotpo has ended the unauthorised access. Speedo says its own website was not at fault; no number of customers affected has been given."
+    },
+    "fr": {
+      "title": "Speedo : coordonnées et commandes de clients exposées chez Yotpo",
+      "summary": "Speedo International a informé les clients de sa boutique en ligne française, par un e-mail publié par Bonjour la fuite le 23 décembre 2026 et sur une page de sécurité de son site, qu'une violation chez Yotpo, le partenaire externe qui gère ses avis clients, pourrait avoir concerné certaines coordonnées de clients. Sa notice cite les noms, adresses e-mail, numéros de téléphone s'ils étaient renseignés et numéros de commande, et précise que ni les données de paiement, ni les coordonnées bancaires, ni les mots de passe ne sont touchés et que Yotpo a mis fin à l'accès non autorisé. Speedo indique que son propre site n'est pas en cause ; aucun nombre de clients touchés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:27.990Z",
+  "createdAt": "2026-12-25T05:52:27.991Z",
+  "updatedAt": "2026-12-25T05:52:27.991Z"
+}

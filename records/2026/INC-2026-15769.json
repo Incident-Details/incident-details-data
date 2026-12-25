@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15769",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-ss-bodyguard",
+    "hash": "7a4e3d73f77a34fbdb531b56b0949b766009eb891402e78e244d63f920e0ed08"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 634
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "SS Bodyguard"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51443",
+      "name": "SS Bodyguard"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194418"
+  ],
+  "texts": {
+    "en": {
+      "title": "SS Bodyguard: security-goods web shop card data of 634 customers leaked",
+      "summary": "SS Bodyguard, which runs the Japanese security-goods web shop Bodyguard, said that attackers exploited a system vulnerability and tampered with the payment application, Security NEXT reported on 22 December 2026. Police told it on 7 August that card data might have leaked; it stopped card payments that day, reported to the Personal Information Protection Commission on 12 August and concluded on 22 October that card data of 634 customers who paid between 12 June and 7 August, with names, numbers, expiry dates and security codes, had leaked and some may have been misused."
+    },
+    "fr": {
+      "title": "SS Bodyguard : cartes de 634 clients d'une boutique en ligne divulguées",
+      "summary": "SS Bodyguard, qui exploite la boutique en ligne japonaise d'articles de sécurité Bodyguard, a indiqué que des attaquants avaient exploité une vulnérabilité et modifié l'application de paiement, selon Security NEXT le 22 décembre 2026. La police l'a avertie le 7 août d'une possible fuite de données de carte ; elle a arrêté le paiement par carte le jour même, prévenu la Commission de protection des informations personnelles le 12 août et conclu le 22 octobre que les données de carte de 634 clients ayant payé entre le 12 juin et le 7 août, avec noms, numéros, dates d'expiration et codes de sécurité, avaient fuité et que certaines ont pu être utilisées frauduleusement."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:26.163Z",
+  "createdAt": "2026-12-25T05:52:26.163Z",
+  "updatedAt": "2026-12-25T05:52:26.163Z"
+}

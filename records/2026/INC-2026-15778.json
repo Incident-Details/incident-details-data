@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15778",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-mapfre-espana",
+    "hash": "f1b5c4610eb580d4847c75d1d81b0205abeb8a17037a7f8d593c713c1df3ee83"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Mapfre España"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51453",
+      "name": "Mapfre España"
+    }
+  ],
+  "references": [
+    "https://www.escudodigital.com/ciberseguridad/aseguradoras-mapfre-occident-brechas-datos.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mapfre España: broker portal entered with brokers' valid logins",
+      "summary": "Spanish insurer Mapfre España told policyholders that an unauthorised party had accessed its online portal for intermediaries using valid credentials of users at several brokerage firms, Escudo Digital reported on 23 December 2026. According to the notice, the intruder obtained customers' names, surnames and national ID (DNI) numbers and details of their policy receipts, including premiums, amounts, dates, due dates and the bank account used to collect premiums. Mapfre says it activated its incident response, preserved evidence, informed the affected brokerages and reported the incident to the AEPD data protection agency and the police, and has seen no actual fraud so far; it gave no number of customers affected."
+    },
+    "fr": {
+      "title": "Mapfre España : portail des courtiers ouvert avec des identifiants valides",
+      "summary": "L'assureur espagnol Mapfre España a informé ses assurés qu'un tiers non autorisé avait accédé à son portail en ligne destiné aux intermédiaires à l'aide d'identifiants valides d'utilisateurs de plusieurs sociétés de courtage, a rapporté Escudo Digital le 23 décembre 2026. Selon l'avis, l'intrus a obtenu les noms, prénoms et numéros de pièce d'identité (DNI) de clients ainsi que des détails de leurs quittances, dont primes, montants, dates, échéances et compte bancaire de prélèvement des primes. Mapfre dit avoir activé sa procédure de réponse, conservé les preuves, prévenu les courtiers concernés et signalé l'incident à l'agence de protection des données AEPD et à la police, sans constater de fraude à ce stade ; elle n'a pas donné le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:27.186Z",
+  "createdAt": "2026-12-25T05:52:27.186Z",
+  "updatedAt": "2026-12-25T05:52:27.186Z"
+}

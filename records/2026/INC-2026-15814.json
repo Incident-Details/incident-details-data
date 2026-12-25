@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15814",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:canadianfruitproduce",
+    "hash": "4145366326d2d737032c3d0a7eead7190ad9859c8053a5c68561e20f808f06a8"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Canadian Fruit & Produce"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51487",
+      "name": "Canadian Fruit & Produce"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Canadian Fruit & Produce"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Canadian Fruit & Produce ransomware attack (Qilin, 2026)",
+      "summary": "Canadian Fruit & Produce was named on the Qilin data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Canadian Fruit & Produce (Qilin, 2026)",
+      "summary": "Canadian Fruit & Produce a été désigné sur le site de fuite (extorsion) du groupe Qilin le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:17.018Z",
+  "updatedAt": "2026-12-25T05:53:17.018Z"
+}

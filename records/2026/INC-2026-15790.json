@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15790",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-korea-federation-of-banks",
+    "hash": "228670471386b06302b0cdaac0393fce782c6b4840ba5b1e0dcfc62b321518dd"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 59000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Korea Federation of Banks"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51466",
+      "name": "Korea Federation of Banks"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148227",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210473"
+  ],
+  "texts": {
+    "en": {
+      "title": "Korea Federation of Banks: data of 59,000 loan brokers stolen",
+      "summary": "The Korea Federation of Banks said on 24 December 2026 that its loan-broker lookup system had been attacked from outside on 21 December and that personal data of about 59,000 registered loan brokers had been taken, Boan News and Daily Secu reported. The data include names, resident registration numbers, mobile numbers, addresses, registration numbers and contracted financial institutions, and for some brokers details from documents filed for registration. It detected the anomaly early on 22 December, blocked the attacking IP addresses, reported to the authorities including the Personal Information Protection Commission and notified the brokers; no misuse had been reported."
+    },
+    "fr": {
+      "title": "Fédération coréenne des banques : données de 59 000 courtiers volées",
+      "summary": "La Fédération coréenne des banques (Korea Federation of Banks) a indiqué le 24 décembre 2026 que son système de consultation des courtiers en crédit avait été attaqué de l'extérieur le 21 décembre et que les données personnelles d'environ 59 000 courtiers enregistrés avaient été prises, selon Boan News et Daily Secu. Elles comprennent noms, numéros d'enregistrement de résident, téléphones mobiles, adresses, numéros d'enregistrement et établissements financiers partenaires, et pour certains courtiers des éléments des pièces fournies lors de l'enregistrement. Elle a détecté l'anomalie tôt le 22 décembre, bloqué les adresses IP de l'attaquant, prévenu les autorités dont la Commission de protection des informations personnelles et averti les courtiers ; aucun usage abusif n'avait été signalé."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:28.567Z",
+  "createdAt": "2026-12-25T05:52:28.567Z",
+  "updatedAt": "2026-12-25T05:52:28.567Z"
+}

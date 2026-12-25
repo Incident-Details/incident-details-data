@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15768",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-roompot",
+    "hash": "58e4661ac7e2a78ca5ec16485d0f1a802cd241fee3e9206b3c7341e0b564416f"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-09",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Roompot"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51442",
+      "name": "Roompot"
+    }
+  ],
+  "references": [
+    "https://news.landal.com/informatie-over-een-data-incident-bij-roompot-nu-onderdeel-van-landal",
+    "https://www.security.nl/posting/967183/Roompot+getroffen+door+datalek%3A+%27Persoonlijke+gegevens+gasten+gestolen%27?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Roompot: holiday-park guests' data copied at an IT partner",
+      "summary": "Landal, which Roompot is now part of, said on 22 December 2026 that between 9 and 15 December attackers hit one of its IT partners, which it did not name, and copied files from older Roompot booking systems. Depending on the person, names, home addresses, dates of birth, emails, phone numbers and stay details (park, dates, number and age group of the party) of guests who stayed at Roompot parks between October 2022 and January 2025, and of some Roompot home owners, were taken; Landal says no passwords, payment card details or Landal guests' data were involved. It reported the incident to the Dutch data protection authority, changed access keys and passwords with its partner, and gave no number of people affected."
+    },
+    "fr": {
+      "title": "Roompot : données de clients de parcs de vacances copiées chez un prestataire",
+      "summary": "Landal, dont Roompot fait désormais partie, a indiqué le 22 décembre 2026 qu'entre le 9 et le 15 décembre des attaquants avaient visé l'un de ses partenaires informatiques, qu'il ne nomme pas, et copié des fichiers d'anciens systèmes de réservation de Roompot. Selon les personnes, les noms, adresses, dates de naissance, e-mails, téléphones et détails de séjour (parc, dates, nombre et tranche d'âge des voyageurs) de clients ayant séjourné dans des parcs Roompot entre octobre 2022 et janvier 2025, ainsi que de certains propriétaires de logements Roompot, ont été dérobés ; Landal affirme qu'aucun mot de passe, aucune donnée de carte bancaire ni aucune donnée de clients Landal n'est concerné. Il a signalé l'incident à l'autorité néerlandaise de protection des données, changé clés d'accès et mots de passe avec son partenaire, et n'a pas donné le nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:25.999Z",
+  "createdAt": "2026-12-25T05:52:26.000Z",
+  "updatedAt": "2026-12-25T05:52:26.000Z"
+}

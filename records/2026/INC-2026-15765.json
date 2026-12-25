@@ -1,0 +1,79 @@
+{
+  "id": "INC-2026-15765",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-digicert",
+    "hash": "ab936dc43777513d6980ca45f9016623dbf2f3137b67c3b9606597cbea95a224"
+  },
+  "disclosedOn": "2026-12-22",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "motive": "financial",
+    "actorType": "criminal",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "DigiCert"
+  },
+  "actorNames": [
+    "QuickFetch"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51438",
+      "name": "DigiCert"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01639",
+      "name": "QuickFetch",
+      "basis": "vendor-report",
+      "source": "https://sansec.io/research/quickfetch-supply-chain-attacks"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/onelink",
+      "name": "OneLink"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51439",
+      "name": "TransPerfect"
+    }
+  ],
+  "references": [
+    "https://sansec.io/research/quickfetch-supply-chain-attacks",
+    "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "https://dailysecurityreview.com/cyber-security/quickfetch-skimmer-hits-digicert-checkout-and-barnes-noble/"
+  ],
+  "texts": {
+    "en": {
+      "title": "DigiCert: card skimmer planted in its online shopping cart",
+      "summary": "E-commerce security firm Sansec reported on 22 December 2026 that it had found a card skimmer, which it attributes to a group it calls QuickFetch, on the shopping cart of certificate authority DigiCert. According to Sansec, the code arrived through DigiCert's settings file at OneLink, a website translation service run by TransPerfect, and was built to capture card numbers, expiry dates, security codes, names, addresses, phone numbers and emails when shoppers paid; it also noted that an altered version of the UserWay accessibility widget loaded on the site on 17 December. DigiCert has not said how long the code was live or how many customers entered payment details, and no victim statement had been reported."
+    },
+    "fr": {
+      "title": "DigiCert : un skimmer de cartes implanté dans son panier en ligne",
+      "summary": "La société de sécurité du commerce en ligne Sansec a indiqué le 22 décembre 2026 avoir trouvé sur le panier d'achat de l'autorité de certification DigiCert un skimmer de cartes bancaires, qu'elle attribue à un groupe qu'elle nomme QuickFetch. Selon Sansec, le code est arrivé par le fichier de configuration de DigiCert chez OneLink, service de traduction de sites exploité par TransPerfect, et était conçu pour capter numéros de carte, dates d'expiration, cryptogrammes, noms, adresses, téléphones et e-mails au moment du paiement ; elle signale aussi qu'une version modifiée du widget d'accessibilité UserWay a été chargée sur le site le 17 décembre. DigiCert n'a pas dit combien de temps le code est resté actif ni combien de clients ont saisi leurs données de paiement, et aucune déclaration de sa part n'a été rapportée."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:25.757Z",
+  "createdAt": "2026-12-25T05:52:25.757Z",
+  "updatedAt": "2026-12-25T05:52:25.757Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15777",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-interdiscount",
+    "hash": "903286c6ca1505e96f09268026f8decef5a108f2b74a9b816f18725c1fffd6ac"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Interdiscount"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51451",
+      "name": "Interdiscount"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/wirtschaft/schweiz/984206371-cyberangriffe-auf-die-schweiz-interdiscount-offenbar-opfer-von-angriff",
+    "https://www.watson.ch/wirtschaft/schweiz/984206371-cyberangriffe-auf-die-schweiz-interdiscount-opfer-von-angriff",
+    "https://www.finanzen.ch/nachrichten/konjunktur/interdiscount-offenbar-ebenfalls-opfer-von-hackerangriff-1036852148"
+  ],
+  "texts": {
+    "en": {
+      "title": "Interdiscount: customers' order data accessed by intruders",
+      "summary": "Swiss electronics retailer Interdiscount, part of the Coop group, told customers by email that unauthorised third parties had gained access to order-related data on Monday 21 December 2026, the AWP agency reported on 23 December. The data appear on delivery notes and warranty documents: names, delivery addresses, phone numbers, emails, ordered items and the chosen payment method; card numbers, bank details, full payment data and account passwords were not affected, the company says. Interdiscount says it stopped the access and closed the security gap, that business was not materially affected and that it is investigating with outside security experts; it did not say how many customers were affected or who was behind the attack."
+    },
+    "fr": {
+      "title": "Interdiscount : des données de commandes de clients consultées",
+      "summary": "Le détaillant suisse d'électronique Interdiscount, filiale du groupe Coop, a informé ses clients par e-mail que des tiers non autorisés avaient accédé le lundi 21 décembre 2026 à des données liées aux commandes, a rapporté l'agence AWP le 23 décembre. Il s'agit des informations figurant sur les bons de livraison et les documents de garantie : noms, adresses de livraison, téléphones, e-mails, articles commandés et moyen de paiement choisi ; les numéros de carte, coordonnées bancaires, données de paiement complètes et mots de passe des comptes ne sont pas concernés, selon l'entreprise. Interdiscount dit avoir stoppé l'accès et fermé la faille, que l'activité n'a pas été sensiblement touchée et qu'elle enquête avec des experts externes ; elle n'a précisé ni le nombre de clients touchés ni l'auteur de l'attaque."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:27.046Z",
+  "createdAt": "2026-12-25T05:52:27.046Z",
+  "updatedAt": "2026-12-25T05:52:27.046Z"
+}

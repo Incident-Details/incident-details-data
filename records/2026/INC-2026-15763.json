@@ -1,0 +1,76 @@
+{
+  "id": "INC-2026-15763",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-casio",
+    "hash": "7420324c84afc5ac6a5a51f67e202202e8ae7e51aba8753460f8bf3cea9db6cd"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "JP",
+    "US",
+    "GB"
+  ],
+  "figures": {
+    "recordsAffected": 1350867
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Casio Computer"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51436",
+      "name": "Casio Computer"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://www.casio.co.jp/release/2026/1222-yotpo/",
+      "createdAt": "2026-12-25T05:52:25.501Z"
+    }
+  ],
+  "references": [
+    "https://www.casio.co.jp/release/2026/1222-yotpo/",
+    "https://gadgetsandwearables.com/2026/12/23/casio-g-shock-data-breach-yotpo/",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdnZLTEgtZkVCcmN6WHo2c3M3eTVFTncySGsxajNicjdILUtiRFhKYVRNVXJIcTl2d09MWFJtR2cteFlRcXRvTDFFRHBuT0FfSVd3UUJKOFJLT3VtMWcweTRPaFlpWWVZQWJEQ3M2bHpTZnloaTJqSGNIWjduQlotc21MN0ZFbUVnY3FoazFFY0lmMlktRk00Wk90dw?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Casio: 1.35 million online-store records exposed in the Yotpo breach",
+      "summary": "Casio Computer said on 22 December 2026 that Yotpo, the US vendor of the review and marketing tool used by its online stores, had told it on 14 December that an unauthorised third party had accessed Yotpo's servers. About 1,350,867 records of customers of its direct online stores in Japan, the US and the UK may have leaked, containing some or all of names, email addresses and phone numbers; Casio holds no card data and said it found no intrusion into its own systems. It reported the case to Japan's Personal Information Protection Commission on 17 December, suspended reviews and data collection through Yotpo, and will email affected customers."
+    },
+    "fr": {
+      "title": "Casio : 1,35 million de fiches clients exposées dans la fuite Yotpo",
+      "summary": "Casio Computer a indiqué le 22 décembre 2026 que Yotpo, l'éditeur américain de l'outil d'avis et de marketing utilisé par ses boutiques en ligne, l'avait informé le 14 décembre qu'un tiers non autorisé avait accédé à ses serveurs. Environ 1 350 867 fiches de clients de ses boutiques en ligne directes au Japon, aux États-Unis et au Royaume-Uni ont pu fuiter, avec tout ou partie des noms, adresses e-mail et numéros de téléphone ; Casio ne détient pas de données de carte et dit n'avoir constaté aucune intrusion dans ses propres systèmes. L'entreprise a signalé l'incident à la Commission japonaise de protection des informations personnelles le 17 décembre, suspendu les avis et la collecte de données via Yotpo et va prévenir les clients concernés par e-mail."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:25.495Z",
+  "createdAt": "2026-12-25T05:52:25.496Z",
+  "updatedAt": "2026-12-25T05:52:25.496Z"
+}

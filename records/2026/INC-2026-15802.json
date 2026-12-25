@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15802",
+  "state": "published",
+  "source": {
+    "key": "rl:booba-team:eyeassociates",
+    "hash": "0d7c43c07638e06d917590ed4a73a959d012faf4d0f333dea985d4e1e3949192"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "boobateam"
+  ],
+  "victim": {
+    "name": "Eye Associates"
+  },
+  "actorNames": [
+    "Booba Team"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51477",
+      "name": "Eye Associates"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01433",
+      "name": "Booba Team",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "booba team|Eye Associates"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/booba%20team"
+  ],
+  "texts": {
+    "en": {
+      "title": "Eye Associates ransomware attack (Booba Team, 2026)",
+      "summary": "Eye Associates was named on the Booba Team data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Eye Associates (Booba Team, 2026)",
+      "summary": "Eye Associates a été désigné sur le site de fuite (extorsion) du groupe Booba Team le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:16.080Z",
+  "updatedAt": "2026-12-25T05:53:16.080Z"
+}

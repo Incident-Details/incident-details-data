@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15776",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-homeplus",
+    "hash": "044c85bf195b32ae7a8a13cfb116ad3e0d01ae0126faaf85e0fd855712b9b166"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 8700
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Homeplus"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51450",
+      "name": "Homeplus"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148221"
+  ],
+  "texts": {
+    "en": {
+      "title": "Homeplus: internal system hack leaks data of 8,700 employees",
+      "summary": "South Korean retailer Homeplus told its staff by text message on 23 December 2026 that an outside attacker had illegally accessed its internal information system early on 20 December and leaked personal data of about 8,700 employees, its whole current workforce, Boan News reported. Names, dates of birth, mobile numbers and encrypted passwords were taken; customer data is reported not to be involved. Homeplus said it had reported the incident to the authorities and had blocked foreign IP access on 21 December."
+    },
+    "fr": {
+      "title": "Homeplus : piratage interne, données de 8 700 salariés divulguées",
+      "summary": "Le distributeur sud-coréen Homeplus a informé son personnel par SMS le 23 décembre 2026 qu'un attaquant extérieur avait accédé illégalement à son système d'information interne tôt le 20 décembre et fait fuiter les données personnelles d'environ 8 700 salariés, soit tout l'effectif actuel, selon Boan News. Noms, dates de naissance, numéros de mobile et mots de passe chiffrés ont été pris ; les données des clients ne seraient pas concernées. Homeplus dit avoir signalé l'incident aux autorités et bloqué les accès depuis l'étranger le 21 décembre."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:26.975Z",
+  "createdAt": "2026-12-25T05:52:26.975Z",
+  "updatedAt": "2026-12-25T05:52:26.975Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15805",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:southgobiresources",
+    "hash": "8a049aa78438594834faa6082f2378cc8289a01207f17713b85270858e56e101"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "SouthGobi Resources"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51480",
+      "name": "SouthGobi Resources"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|SouthGobi Resources"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "SouthGobi Resources ransomware attack (TheGentlemen, 2026)",
+      "summary": "SouthGobi Resources was named on the TheGentlemen data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre SouthGobi Resources (TheGentlemen, 2026)",
+      "summary": "SouthGobi Resources a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:16.317Z",
+  "updatedAt": "2026-12-25T05:53:16.317Z"
+}

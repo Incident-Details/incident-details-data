@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15757",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-voya-financial-advisors",
+    "hash": "7b42990f8215007487f8b04e11d5ca635f8ff0a2ba18db2519a0f119199d6f2d"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-10-26",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Voya Financial Advisors"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-04491",
+      "name": "Voya Financial Advisors"
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+    "https://www.investmentnews.com/goria/technology/financial-advisors-the-targets-of-tech-breach-at-voya-financial/269576",
+    "https://www.claimdepot.com/data-breach/voya-financial-advisors-2026-12"
+  ],
+  "texts": {
+    "en": {
+      "title": "Voya Financial Advisors: advisors' data taken from online portals",
+      "summary": "Voya Financial said in an SEC filing on 21 December 2026 that on 29 October it identified unauthorised access to two online portals and that personal information of a significant number of financial advisors had been obtained; it said the incident was promptly contained, customer funds stayed secure and systems remained online. Notices filed by its broker-dealer Voya Financial Advisors with US state attorneys general from mid-December, as compiled by ClaimDepot, name the Voya for Professionals (VPro) portal, put the access on 26-27 October and list names and Social Security numbers, with 6,356 Texas and 1,340 South Carolina residents among those notified. No overall count has been published; those affected are offered 24 months of credit monitoring."
+    },
+    "fr": {
+      "title": "Voya Financial Advisors : données de conseillers volées sur des portails",
+      "summary": "Voya Financial a indiqué dans un document déposé auprès de la SEC le 21 décembre 2026 avoir détecté le 29 octobre un accès non autorisé à deux portails en ligne et que des informations personnelles d'un nombre important de conseillers financiers avaient été obtenues ; selon le groupe, l'incident a été rapidement maîtrisé, les fonds des clients sont restés en sécurité et les systèmes sont restés en ligne. Les notifications déposées à partir de la mi-décembre par sa filiale de courtage Voya Financial Advisors auprès de procureurs généraux d'États américains, recensées par ClaimDepot, citent le portail Voya for Professionals (VPro), situent l'accès les 26 et 27 octobre et mentionnent noms et numéros de sécurité sociale, avec 6 356 résidents du Texas et 1 340 de Caroline du Sud parmi les personnes prévenues. Aucun total n'a été publié ; les personnes concernées se voient proposer 24 mois de surveillance de crédit."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:24.509Z",
+  "createdAt": "2026-12-25T05:52:24.509Z",
+  "updatedAt": "2026-12-25T05:52:24.509Z"
+}

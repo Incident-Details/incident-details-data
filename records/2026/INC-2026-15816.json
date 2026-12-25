@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15816",
+  "state": "published",
+  "source": {
+    "key": "rl:falcon:aar",
+    "hash": "117846d39be66d84442156d296b5d55f0741ebf8ca12a8ea7ba8a7f6afe0909d"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "falcon"
+  ],
+  "victim": {
+    "name": "AAR CORP"
+  },
+  "actorNames": [
+    "Falcon"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51489",
+      "name": "AAR CORP"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00262",
+      "name": "Falcon",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "falcon|AAR CORP"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/falcon"
+  ],
+  "texts": {
+    "en": {
+      "title": "AAR CORP ransomware attack (Falcon, 2026)",
+      "summary": "AAR CORP was named on the Falcon data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre AAR CORP (Falcon, 2026)",
+      "summary": "AAR CORP a été désigné sur le site de fuite (extorsion) du groupe Falcon le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:17.176Z",
+  "updatedAt": "2026-12-25T05:53:17.176Z"
+}

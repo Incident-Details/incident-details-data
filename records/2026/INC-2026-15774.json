@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15774",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-emma",
+    "hash": "c35a8ef61848fa20b67be26c93b551bf79ea203f19bf01cf9697eef4ccaad6a0"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Emma"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51448",
+      "name": "Emma"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://bonjourlafuite.eu.org/img/emma.png",
+      "createdAt": "2026-12-25T05:52:26.825Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#emma-2026-12-23",
+    "https://bonjourlafuite.eu.org/img/emma.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Emma: customer order data taken in the Yotpo breach",
+      "summary": "The retailer Emma told its French-speaking customers that, based on what Yotpo, the outside provider managing its product reviews, has told it, an unauthorised party accessed Yotpo's internal systems and downloaded the data stored there, including data on orders placed with Emma. The notice, published by the tracker Bonjour la fuite on 23 December 2026, says names, email addresses and order information are concerned, varying from case to case. Emma says nothing so far indicates that passwords, card or bank details are involved; no number of customers affected has been given."
+    },
+    "fr": {
+      "title": "Emma : données de commandes clients dérobées lors de la fuite chez Yotpo",
+      "summary": "L'enseigne Emma a informé ses clients francophones que, d'après les informations transmises par Yotpo, le prestataire externe qui gère ses avis produits, un tiers non autorisé a accédé aux systèmes internes de Yotpo et téléchargé les données qui y étaient stockées, dont des données sur les commandes passées chez Emma. La notification, publiée par le site Bonjour la fuite le 23 décembre 2026, cite les noms, adresses e-mail et informations de commande, l'étendue variant d'un cas à l'autre. Emma indique que rien ne montre à ce jour que les mots de passe, données de carte ou coordonnées bancaires soient concernés ; aucun nombre de clients touchés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:26.820Z",
+  "createdAt": "2026-12-25T05:52:26.820Z",
+  "updatedAt": "2026-12-25T05:52:26.820Z"
+}

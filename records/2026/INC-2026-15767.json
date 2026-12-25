@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15767",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-occident",
+    "hash": "487717077b28a57c06fe5bc6c8d65a00af2e102eeec9a7471141dafcdfffa7ac"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Occident"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51441",
+      "name": "Occident"
+    }
+  ],
+  "references": [
+    "https://www.escudodigital.com/ciberseguridad/aseguradoras-mapfre-occident-brechas-datos.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Occident: customers' names and policy types accessed",
+      "summary": "Spanish insurer Occident confirmed on 22 December 2026 an unauthorised access to its systems, which it described as limited in scope, Escudo Digital reported. According to the company's communication and notices to affected customers, the intruder reached basic information on some customers, namely names, surnames and the type of policies they hold, while its checks found that bank accounts, cards, passwords and contact details were not affected. Occident says it fixed the vulnerability and notified the AEPD data protection agency; it gave no number of customers affected and did not say who was behind it."
+    },
+    "fr": {
+      "title": "Occident : noms de clients et types de contrats consultés",
+      "summary": "L'assureur espagnol Occident a confirmé le 22 décembre 2026 un accès non autorisé à ses systèmes, d'une portée qu'il qualifie de limitée, a rapporté Escudo Digital. Selon la communication de l'entreprise et les avis envoyés aux clients concernés, l'intrus a atteint des informations de base sur certains clients, à savoir noms, prénoms et type de contrats souscrits, tandis que ses vérifications indiquent que comptes bancaires, cartes, mots de passe et coordonnées ne sont pas concernés. Occident dit avoir corrigé la vulnérabilité et notifié l'agence de protection des données AEPD ; elle n'a donné ni le nombre de clients touchés ni l'auteur de l'accès."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:25.919Z",
+  "createdAt": "2026-12-25T05:52:25.920Z",
+  "updatedAt": "2026-12-25T05:52:25.920Z"
+}

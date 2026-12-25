@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15799",
+  "state": "published",
+  "source": {
+    "key": "rl:anubis:darroisvilleymaillotbrochier",
+    "hash": "4684ad6ca0e47b71b681959050c75fdcaf1e17d48abba64dd3be8bbc172357f8"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "anubis"
+  ],
+  "victim": {
+    "name": "Darrois Villey Maillot Brochier"
+  },
+  "actorNames": [
+    "Anubis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51474",
+      "name": "Darrois Villey Maillot Brochier"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00228",
+      "name": "Anubis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "anubis|Darrois Villey Maillot Brochier"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/anubis"
+  ],
+  "texts": {
+    "en": {
+      "title": "Darrois Villey Maillot Brochier ransomware attack (Anubis, 2026)",
+      "summary": "Darrois Villey Maillot Brochier was named on the Anubis data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Darrois Villey Maillot Brochier (Anubis, 2026)",
+      "summary": "Darrois Villey Maillot Brochier a été désigné sur le site de fuite (extorsion) du groupe Anubis le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:15.845Z",
+  "updatedAt": "2026-12-25T05:53:15.845Z"
+}

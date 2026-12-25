@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15826",
+  "state": "published",
+  "source": {
+    "key": "rl:redwire:1800accountant",
+    "hash": "adbedb91a1246be8190431b00583f17bfb35ce4adbfc23e30643a70c7602bb85"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redwire"
+  ],
+  "victim": {
+    "name": "1-800Accountant"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-21035",
+      "name": "1-800Accountant"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redwire|1-800Accountant"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redwire"
+  ],
+  "texts": {
+    "en": {
+      "title": "1-800Accountant ransomware attack (Redwire, 2026)",
+      "summary": "1-800Accountant was named on the Redwire data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre 1-800Accountant (Redwire, 2026)",
+      "summary": "1-800Accountant a été désigné sur le site de fuite (extorsion) du groupe Redwire le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:17.946Z",
+  "updatedAt": "2026-12-25T05:53:17.946Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15827",
+  "state": "published",
+  "source": {
+    "key": "rl:whitearmor:csxgroup",
+    "hash": "813a8e23e4952f6ed5b6675b27210aee8b99d20b6e7ea64082f2cebd3669d333"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "whitearmor"
+  ],
+  "victim": {
+    "name": "CSX Group"
+  },
+  "actorNames": [
+    "WhiteArmor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51499",
+      "name": "CSX Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00280",
+      "name": "WhiteArmor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "whitearmor|CSX Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/whitearmor"
+  ],
+  "texts": {
+    "en": {
+      "title": "CSX Group ransomware attack (WhiteArmor, 2026)",
+      "summary": "CSX Group was named on the WhiteArmor data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre CSX Group (WhiteArmor, 2026)",
+      "summary": "CSX Group a été désigné sur le site de fuite (extorsion) du groupe WhiteArmor le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:18.023Z",
+  "updatedAt": "2026-12-25T05:53:18.023Z"
+}

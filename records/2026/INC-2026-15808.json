@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15808",
+  "state": "published",
+  "source": {
+    "key": "rl:eclipse:carolinawarehousing",
+    "hash": "d7f0b124afc38ca723120b8ba18b5a2f5195c3a782d7359efa0f3ddcb856a064"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "eclipse"
+  ],
+  "victim": {
+    "name": "Carolina Warehousing LLC"
+  },
+  "actorNames": [
+    "Eclipse"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51482",
+      "name": "Carolina Warehousing LLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01444",
+      "name": "Eclipse",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "eclipse|Carolina Warehousing LLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/eclipse"
+  ],
+  "texts": {
+    "en": {
+      "title": "Carolina Warehousing LLC ransomware attack (Eclipse, 2026)",
+      "summary": "Carolina Warehousing LLC was named on the Eclipse data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Carolina Warehousing LLC (Eclipse, 2026)",
+      "summary": "Carolina Warehousing LLC a été désigné sur le site de fuite (extorsion) du groupe Eclipse le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:16.554Z",
+  "updatedAt": "2026-12-25T05:53:16.554Z"
+}

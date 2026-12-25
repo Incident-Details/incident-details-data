@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15822",
+  "state": "published",
+  "source": {
+    "key": "rl:redwire:freedommortgage",
+    "hash": "998c7036aeb287bb5a67aae431705744e95bfff343620d2e18b5df1db0b09cdc"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redwire"
+  ],
+  "victim": {
+    "name": "Freedom Mortgage"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51495",
+      "name": "Freedom Mortgage"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redwire|Freedom Mortgage"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redwire"
+  ],
+  "texts": {
+    "en": {
+      "title": "Freedom Mortgage ransomware attack (Redwire, 2026)",
+      "summary": "Freedom Mortgage was named on the Redwire data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Freedom Mortgage (Redwire, 2026)",
+      "summary": "Freedom Mortgage a été désigné sur le site de fuite (extorsion) du groupe Redwire le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:17.636Z",
+  "updatedAt": "2026-12-25T05:53:17.636Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-15783",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-skema-business-school",
+    "hash": "d67f1591186af3eb05ed26f5cc0444725ee5828004b7f8f3b583cbfe4fb5743e"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "SKEMA Business School"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51458",
+      "name": "SKEMA Business School"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51459",
+      "name": "Eudonet"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/skema-business-school-les-donnees-des-diplomes-menacees-par-une-cyberattaque/",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYW1vd2NfZjFPbjRDbXNkaFFHNUdaVjF4WjJxaWhEaFM1RUU4VGt6SlZib2tWT0w3TTdjZkNGN2lKS05FdnFnVUZrQUUxdTVxLWJ6QnQ1bHZpRDN2NlBON2tIeG5jZ0tMMjU0QkVpNE1LV012YXNRQW4tejF2S05BRkpsb1RXNmFGNThIaThLdHdOTHJ5WXN1RkJvLXVTazNZZlVoSkN2TnA2Zw?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "SKEMA Business School: alumni data at risk after supplier attack",
+      "summary": "SKEMA Business School told its graduates that personal data may have been compromised in an attack on Eudonet, the provider operating the Netanswer platform used by its alumni network of about 66,000 graduates, according to Cyberattaque.org, which obtained the message and reported it on 23 December 2026. The school has not said which data was affected or how many people are concerned, and nothing indicates its own systems were breached. SKEMA says it contacted the provider and advised alumni to be wary of unusual requests, links or attachments."
+    },
+    "fr": {
+      "title": "SKEMA Business School : données de diplômés menacées après l'attaque d'un prestataire",
+      "summary": "SKEMA Business School a informé ses diplômés que des données personnelles pourraient avoir été compromises lors d'une attaque contre Eudonet, le prestataire qui exploite la plateforme Netanswer utilisée par son réseau d'anciens d'environ 66 000 diplômés, selon Cyberattaque.org, qui a obtenu le message et l'a rapporté le 23 décembre 2026. L'école n'a précisé ni les données concernées ni le nombre de personnes touchées, et rien n'indique que ses propres systèmes aient été compromis. SKEMA dit avoir contacté le prestataire et conseille aux anciens de se méfier des demandes, liens ou pièces jointes inhabituels."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:27.851Z",
+  "createdAt": "2026-12-25T05:52:27.851Z",
+  "updatedAt": "2026-12-25T05:52:27.851Z"
+}

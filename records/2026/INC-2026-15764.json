@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15764",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-chilowe",
+    "hash": "489bd41083a1edd75e960ecdb67c8b6ebc5d3e858b316d55a31ea96765d8e4c2"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information",
+    "administrative-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Chilowé"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51437",
+      "name": "Chilowé"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/chilowe-cyberattaque-piratage-fuite-donnees-clients-mxyr5dbddzw1edz8dpl"
+  ],
+  "texts": {
+    "en": {
+      "title": "Chilowé: retired travel-club websites breached",
+      "summary": "Chilowé, a French outdoor and micro-adventure media company, told the people concerned that it discovered on 18 December 2026 an intrusion into two retired websites on its infrastructure, the site of its former travel agency Club Chilowé and a Christmas mini-site, both now closed for good, according to the notification relayed by FrenchBreaches on 22 December. Depending on the user, names, email addresses, phone numbers, delivery and billing addresses, dates of birth, order histories and hashed passwords were exposed; the company says it has no evidence the data was copied but cannot rule it out. Card data was not stored on these sites, payments being handled by Stripe; Chilowé says it informed the CNIL and has not given a number of people affected."
+    },
+    "fr": {
+      "title": "Chilowé : intrusion dans d'anciens sites de son club de voyages",
+      "summary": "Chilowé, média français consacré au plein air et à la micro-aventure, a informé les personnes concernées avoir découvert le 18 décembre 2026 une intrusion dans deux anciens sites hébergés sur son infrastructure, celui de son ex-agence de voyages Club Chilowé et un mini-site de Noël, désormais fermés définitivement, selon la notification relayée par FrenchBreaches le 22 décembre. Selon les utilisateurs, noms, adresses e-mail, numéros de téléphone, adresses de livraison et de facturation, dates de naissance, historiques de commandes et mots de passe chiffrés ont été exposés ; l'entreprise dit n'avoir aucune preuve d'une copie des données sans pouvoir l'exclure. Aucune donnée de carte n'était stockée sur ces sites, les paiements passant par Stripe ; Chilowé indique avoir informé la CNIL et n'a pas communiqué de nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:25.596Z",
+  "createdAt": "2026-12-25T05:52:25.597Z",
+  "updatedAt": "2026-12-25T05:52:25.597Z"
+}

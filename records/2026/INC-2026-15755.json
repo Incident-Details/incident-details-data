@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15755",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-10-ministry-of-digital-affairs",
+    "hash": "c9c83843001f41ce0c153c6d437bc78836727105abfcd54bbb6fe34ddb9cc79b"
+  },
+  "disclosedOn": "2026-11-10",
+  "confirmedOn": "2026-11-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Ministry of Digital Affairs"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51425",
+      "name": "Ministry of Digital Affairs"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-na-epuap-ministerstwo-cyfryzacji-nadal-wyjasnia-incydent"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ministry of Digital Affairs: cyberattack takes ePUAP portal offline",
+      "summary": "Poland's deputy prime minister and digital affairs minister Krzysztof Gawkowski announced on 10 November 2026 that a cyberattack on ePUAP, the state's online public-services platform, had been detected and stopped; the platform was taken offline as a precaution and fully restored nine days later, CyberDefence24 reported, and the finance ministry said on 24 November that problems filing JPK tax files had ended. Gawkowski said on 12 November that the attack came from abroad; a deputy minister's answer to MPs dated 12 December said the ABW internal security agency and NASK were handling it. On 23 December the ministry told CyberDefence24 that the attack had been detected by the monitoring of the Central Computing Centre (COI) and that the investigation was still under way; it has not said what data, if any, was affected."
+    },
+    "fr": {
+      "title": "Ministère polonais du Numérique : une cyberattaque coupe le portail ePUAP",
+      "summary": "Le vice-Premier ministre et ministre polonais du Numérique Krzysztof Gawkowski a annoncé le 10 novembre 2026 qu'une cyberattaque contre ePUAP, la plateforme publique de services administratifs en ligne, avait été détectée et stoppée ; la plateforme a été mise hors ligne par précaution et entièrement rétablie neuf jours plus tard, selon CyberDefence24, et le ministère des Finances a indiqué le 24 novembre que les difficultés de dépôt des fichiers fiscaux JPK étaient résolues. Gawkowski a déclaré le 12 novembre que l'attaque venait de l'étranger ; une réponse d'un vice-ministre aux députés datée du 12 décembre précise que l'agence de sécurité intérieure ABW et le NASK sont chargés de l'affaire. Le 23 décembre, le ministère a indiqué à CyberDefence24 que l'attaque avait été détectée par la surveillance du Centre informatique central (COI) et que l'enquête se poursuivait ; il n'a pas dit si des données avaient été touchées."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:24.306Z",
+  "createdAt": "2026-12-25T05:52:24.306Z",
+  "updatedAt": "2026-12-25T05:52:24.306Z"
+}

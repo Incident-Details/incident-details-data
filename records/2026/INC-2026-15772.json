@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-15772",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-crosscall",
+    "hash": "93a7e86271d1d90767f64f3d2bbd75a6ffe83eb5e48da8b56afd120c750922b5"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Crosscall"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51446",
+      "name": "Crosscall"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://bonjourlafuite.eu.org/img/crosscall.png",
+      "createdAt": "2026-12-25T05:52:26.578Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#crosscall-2026-12-23",
+    "https://bonjourlafuite.eu.org/img/crosscall.png",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc0tMR0hFdDhLbHM5b0ZVS2JXbWw3MjJHZGswQU5INnlZdGZ5SUhtQ2hGN0ItRzJpS1pISHhYRy10WF9mTDJsSkNsS05jTzdJRTNlbGpYTVpCYTl6MV9LRUlIZHFoVXFtZ0dlRk0tcDM4WmRxN1Rnb0I3Q05CalFZS1ptOGVOY25NUHdQNTZrWjRhRE5zT0Q4aGpUNi1CNDJpdmM5cmdSMkw?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Crosscall: customer order data exposed in the Yotpo breach",
+      "summary": "Crosscall told customers that on 10 December 2026 Yotpo, which runs the customer reviews and loyalty programme of its online shop, suffered a security incident in which an unauthorised party reached part of the data Yotpo processes for Crosscall, which may have been viewed or copied. The notice, published by the tracker Bonjour la fuite on 23 December, lists names, email addresses, order numbers and dates and the products ordered. Crosscall says outside experts confirmed on 14 December that the access was contained, that it renewed its access keys to the service and notified the CNIL; no number of customers affected has been given."
+    },
+    "fr": {
+      "title": "Crosscall : données de commandes clients exposées lors de la fuite chez Yotpo",
+      "summary": "Crosscall a informé ses clients que le 10 décembre 2026 Yotpo, qui gère les avis clients et le programme de fidélité de sa boutique en ligne, a subi un incident de sécurité au cours duquel un tiers non autorisé a accédé à une partie des données que Yotpo traite pour Crosscall, qui ont pu être consultées ou copiées. La notification, publiée par le site Bonjour la fuite le 23 décembre, cite les noms, adresses e-mail, numéros et dates de commande et les produits commandés. Crosscall indique que des experts externes ont confirmé le 14 décembre que l'accès était contenu, qu'il a renouvelé ses clés d'accès au service et notifié la CNIL ; aucun nombre de clients touchés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:26.573Z",
+  "createdAt": "2026-12-25T05:52:26.574Z",
+  "updatedAt": "2026-12-25T05:52:26.574Z"
+}

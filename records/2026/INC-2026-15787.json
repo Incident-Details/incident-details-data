@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15787",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-ville-de-versailles",
+    "hash": "ac024e0e05f9a2d2af4130c59fa59604b62c8f449598bdd4c9a844cf4dfaf58b"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Ville de Versailles"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51463",
+      "name": "Ville de Versailles"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51464",
+      "name": "Extenso"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#commune-de-versailles-2026-12-23",
+    "https://bonjourlafuite.eu.org/img/versailles.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Versailles: parking-permit users' data accessed at Extenso",
+      "summary": "The City of Versailles told residents that a security incident occurred on the night of 20 to 21 December 2026 at Extenso, the provider that runs its residential parking-permit portal, giving unauthorised access to some users' personal data. According to the notice, published by Bonjour la fuite on 23 December, names, postal and email addresses, phone numbers and residential parking zones are concerned, and the incident also affected other local authorities. The city says, citing the provider's checks, that no bank data, payment means, passwords, identity documents or vehicle registrations were compromised and that Extenso fixed the flaw; no number of people affected has been given."
+    },
+    "fr": {
+      "title": "Versailles : données d'usagers du stationnement consultées chez Extenso",
+      "summary": "La Ville de Versailles a informé ses administrés qu'un incident de sécurité informatique est survenu dans la nuit du 20 au 21 décembre 2026 chez Extenso, le prestataire qui gère son portail des autorisations de stationnement résidentiel, entraînant un accès non autorisé à certaines données personnelles d'usagers. Selon la notification, publiée par Bonjour la fuite le 23 décembre, les noms, adresses postales et électroniques, numéros de téléphone et secteurs de stationnement résidentiel sont concernés, et l'incident touche aussi d'autres collectivités. La ville indique, sur la foi des vérifications du prestataire, qu'aucune donnée bancaire, moyen de paiement, mot de passe, document d'identité ni immatriculation n'a été compromis et qu'Extenso a corrigé la faille ; aucun nombre de personnes touchées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:28.370Z",
+  "createdAt": "2026-12-25T05:52:28.370Z",
+  "updatedAt": "2026-12-25T05:52:28.370Z"
+}

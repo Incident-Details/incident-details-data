@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15794",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-second-retailing",
+    "hash": "de606aa0229cfb5b898ec60933549521ae1cb3d349e2090acf3c9c2dc6113c12"
+  },
+  "disclosedOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 54059
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Second Retailing"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51469",
+      "name": "Second Retailing"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261225503545.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Second Retailing: 2nd Street web shop card data of 54,059 orders taken",
+      "summary": "Second Retailing, operator of the 2nd Street second-hand chain, said in a TDnet filing on 25 December 2026 that it confirmed unauthorised access to the 2nd Street official site on 21 December and found that card and personal details entered at checkout on its online shop between 22 June and 21 December had been extracted and sent out by a third party: 54,059 records with full card numbers, cardholder names, expiry dates and security codes, plus emails, names, postcodes, addresses and phone numbers. It says the shop's system logged order input, card data included, for six months; it stopped related apps and web services on 21 December and is investigating with an outside firm."
+    },
+    "fr": {
+      "title": "Second Retailing : données de carte de 54 059 commandes 2nd Street volées",
+      "summary": "Second Retailing, exploitant de la chaîne d'occasion 2nd Street, a indiqué dans une déclaration TDnet du 25 décembre 2026 avoir constaté le 21 décembre un accès non autorisé au site officiel de 2nd Street et découvert que les données de carte et personnelles saisies lors des commandes sur sa boutique en ligne entre le 22 juin et le 21 décembre avaient été extraites et envoyées à l'extérieur par un tiers : 54 059 enregistrements avec numéros de carte complets, noms des titulaires, dates d'expiration et codes de sécurité, ainsi qu'e-mails, noms, codes postaux, adresses et téléphones. Elle explique que le système de la boutique conservait six mois dans ses journaux les saisies de commande, cartes comprises ; elle a arrêté le 21 décembre les applications et services web liés et enquête avec un prestataire externe."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:28.879Z",
+  "createdAt": "2026-12-25T05:52:28.879Z",
+  "updatedAt": "2026-12-25T05:52:28.879Z"
+}

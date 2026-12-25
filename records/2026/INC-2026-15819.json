@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15819",
+  "state": "published",
+  "source": {
+    "key": "rl:redwire:protectivelife",
+    "hash": "4e25b946764248684be46fc391b1da38338d6bd6f52db6297a6c45768aaa9ce4"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redwire"
+  ],
+  "victim": {
+    "name": "Protective Life"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51492",
+      "name": "Protective Life"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redwire|Protective Life"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redwire"
+  ],
+  "texts": {
+    "en": {
+      "title": "Protective Life ransomware attack (Redwire, 2026)",
+      "summary": "Protective Life was named on the Redwire data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Protective Life (Redwire, 2026)",
+      "summary": "Protective Life a été désigné sur le site de fuite (extorsion) du groupe Redwire le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:17.406Z",
+  "updatedAt": "2026-12-25T05:53:17.406Z"
+}

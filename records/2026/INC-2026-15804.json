@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15804",
+  "state": "published",
+  "source": {
+    "key": "rl:booba-team:accesshealthlouisiana",
+    "hash": "104da2925c5bfd9ecd33f699467da563af401cb96f059f5ff2f93dbbf2556ecb"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "boobateam"
+  ],
+  "victim": {
+    "name": "Access Health Louisiana"
+  },
+  "actorNames": [
+    "Booba Team"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51479",
+      "name": "Access Health Louisiana"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01433",
+      "name": "Booba Team",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "booba team|Access Health Louisiana"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/booba%20team"
+  ],
+  "texts": {
+    "en": {
+      "title": "Access Health Louisiana ransomware attack (Booba Team, 2026)",
+      "summary": "Access Health Louisiana was named on the Booba Team data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Access Health Louisiana (Booba Team, 2026)",
+      "summary": "Access Health Louisiana a été désigné sur le site de fuite (extorsion) du groupe Booba Team le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:16.238Z",
+  "updatedAt": "2026-12-25T05:53:16.238Z"
+}

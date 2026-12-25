@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15800",
+  "state": "published",
+  "source": {
+    "key": "rl:booba-team:liewendobaussen",
+    "hash": "3450b04a240d4b0fd421105ebaa70680c76063d326872545e104e69dde57bd1a"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "boobateam"
+  ],
+  "victim": {
+    "name": "Liewen Dobaussen"
+  },
+  "actorNames": [
+    "Booba Team"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51475",
+      "name": "Liewen Dobaussen"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01433",
+      "name": "Booba Team",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "booba team|Liewen Dobaussen"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/booba%20team"
+  ],
+  "texts": {
+    "en": {
+      "title": "Liewen Dobaussen ransomware attack (Booba Team, 2026)",
+      "summary": "Liewen Dobaussen was named on the Booba Team data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Liewen Dobaussen (Booba Team, 2026)",
+      "summary": "Liewen Dobaussen a été désigné sur le site de fuite (extorsion) du groupe Booba Team le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:15.922Z",
+  "updatedAt": "2026-12-25T05:53:15.922Z"
+}

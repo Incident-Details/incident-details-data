@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15789",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-french-ministry-of-the-interior",
+    "hash": "a9d011ad1c076e4b44b5335b52c852bd7ceb6f0b069dccdd712fcc8ca8a33cdb"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "French Ministry of the Interior"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-02733",
+      "name": "French Ministry of the Interior"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/cyberattaque-le-ministere-de-linterieur-coupe-lacces-mobile-aux-emails-de-ses-agents/",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYlFLNVFOeGxSWGlteUd3dW0tVjVTZ2h2eWxyaFR6VjlEU3p6OS1Ddkh3SGdmUDR0VTJ3Y2RqOEhhczdvMkhWeEFaWmdUeXplNDNCTENhc1hoendDZUpBMi0zZjM1QVl6ZUU0QjE5cnRwaENqTy04TjZxeXZMM2dhcjNwdkVfbVdVaXlZVU45X1ZycE1Mb01abDlKSXR4YWpJbVRwY1FhY3ZYMV9xUjg4Q2NVZk8?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWHkxbnc4V2ZVelMzMzdJTWh6dWEzdW5jMTlIZXNrSFE3N3BJeVJlc1NUV0ZTRXpUSjdZeTNDZ0EtNGxtb195ZHR6VDRMc19OZy1WV1JSQzRxZWlSTDZzNEc0c2t0ZnNyM0YydXZIUVRINUY3LU1YSk02T21icVh6WjVGR2ZfY1I3VUc5RlVFM3JBeFFSWFI4TGQyOGhoZ1BRZHRHUlBJUzl0X2pDNnlocVFwcnZ2bnlueE5QbTdPWHI5OEF6aXVFaFVtVEpWbWM?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSndWZkhQOUVxMHg5NFFTUVhaZ3MtWWZEOUdMWVRaR2hJYTlxQ1d3blB2VTBtVHlqaE1yQ0lQaEVzN2lkdjV6bEhEcDliQXpFVld5SDYtdE83S1N4OEdkalFSTlZaYjVNaTQzeVJlZUxYWFN0N0FESGNWa1V2dlh3X1dqbXRsU2NBdWNxVDQzQUU4ODJOQTlSY2ZZOEZfRGt5ZXFPaHlMVDFiS1BTbFVrX2kzaFhGa2NmZVlKaHl6OE10TXlX?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMnlmTUQwVEZCdkRNTGZtNnpKZ0EtaVlBLVdDUEFqbXROdDVWUVNOREdQX0g0TXptVDdXV01hcWpqM2xyX2YyYnk2dU1sVU5KYWtZZGNnRHRWOVJZb1B4Nm1Yd0tpV2NWcXNSVmY5SnZNcnVZR01rZUxiUk82cmx2enN4bkJqNE5qUnRYaU5mY0UyVTRIdHpTeENZSFIxa0JG?oc=5",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaklrbDVIbEFJTVNRbmtjMkFtUE9MZnE5Y3BTZmpQYlpsdXotWTJockNNME1UZVNKUHhGMm0tT2RjWXdxNGFub1U4cWtQRUw3eGpNdHBBcEdCd3ZVUld4aDRqc3F6VUFpQ3VxblFfUy1ac1lLUmN6MFc2ZVFSUE5DOGJmd3RvRG5OeG9KX2pSRzd1NmFFZXpqMHlRTldERUtlOUNkUFdjTnVpcTJ3a3laTkJfeVpLeFFyWDE1Zlh5R1lNWWV6ZkMzWi1icmlKWGtiZ0tJclRRcGlPUEZvdGt2Qg?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "French Interior Ministry suspends staff mobile email system after attack",
+      "summary": "France's Ministry of the Interior said in a statement on 24 December 2026 that, after an alert from the national cybersecurity agency ANSSI, it had temporarily suspended HESPERIS, the system that manages its professional mobile phones and lets mainly administrative staff read work email on them, in order to clean and harden it, according to Cyberattaque.org. The ministry renewed the security certificates of the accounts concerned, is analysing suspicious connections with ANSSI, reported the matter to the Paris prosecutor, which opened an investigation, and informed the CNIL. It says police and gendarmerie operational systems are not affected; no theft of data has been confirmed and no attacker has been named."
+    },
+    "fr": {
+      "title": "Le ministère de l'Intérieur suspend la messagerie mobile de ses agents après une attaque",
+      "summary": "Le ministère de l'Intérieur a indiqué dans un communiqué du 24 décembre 2026 qu'après une alerte de l'ANSSI il avait suspendu temporairement HESPERIS, le système de gestion de ses téléphones mobiles professionnels qui permet surtout aux personnels administratifs de consulter leurs e-mails, afin de l'assainir et de le renforcer, selon Cyberattaque.org. Le ministère a renouvelé les certificats de sécurité des comptes concernés, analyse les connexions suspectes avec l'ANSSI, a saisi la procureure de Paris, qui a ouvert une enquête, et informé la CNIL. Il précise que les moyens opérationnels de la police et de la gendarmerie ne sont pas touchés ; aucun vol de données n'a été confirmé et aucun auteur n'a été identifié."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:28.501Z",
+  "createdAt": "2026-12-25T05:52:28.501Z",
+  "updatedAt": "2026-12-25T05:52:28.501Z"
+}

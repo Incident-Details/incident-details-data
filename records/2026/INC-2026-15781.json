@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15781",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-pyszne-pl",
+    "hash": "01401a261b69d46428493189f949cc9a2b72332a9d40cd0c6b8b0cc221a9c28a"
+  },
+  "eventKey": "chain:id-2026-12-10-stuart",
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-07",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Pyszne.pl"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51456",
+      "name": "Pyszne.pl"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49842",
+      "name": "Stuart"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14182",
+      "source": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-klientow-pysznepl-mogl-objac-adresy-dostaw",
+      "createdAt": "2026-12-25T05:52:27.630Z"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-klientow-pysznepl-mogl-objac-adresy-dostaw"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pyszne.pl: delivery customers' data copied at Stuart",
+      "summary": "Polish food-ordering platform Pyszne.pl emailed some customers about an incident at its delivery contractor Stuart Polska, CyberDefence24 reported on 23 December 2026: on 7 December 2026 an unauthorised outside party accessed Stuart's systems and copied delivery information for orders placed through Pyszne.pl between 5 December 2025 and 19 October 2026. For all affected orders the names, delivery addresses and locations, notes to couriers and order details were taken, and for some also emails, phone numbers, dates of birth for age-checked orders, text messages and call metadata, but not call contents or payment data. Pyszne.pl says it reported the breach to the data protection authority; it gave no number of customers affected."
+    },
+    "fr": {
+      "title": "Pyszne.pl : données de clients livrés copiées chez Stuart",
+      "summary": "La plateforme polonaise de commande de repas Pyszne.pl a écrit à certains clients au sujet d'un incident chez son prestataire de livraison Stuart Polska, a rapporté CyberDefence24 le 23 décembre 2026 : le 7 décembre 2026, un tiers non autorisé a accédé aux systèmes de Stuart et copié des informations de livraison de commandes passées sur Pyszne.pl entre le 5 décembre 2025 et le 19 octobre 2026. Pour toutes les commandes concernées, les noms, adresses et localisations de livraison, consignes aux livreurs et détails des commandes ont été pris, et pour certaines aussi e-mails, téléphones, dates de naissance pour les commandes avec contrôle d'âge, SMS et métadonnées d'appels, mais ni le contenu des appels ni les données de paiement. Pyszne.pl dit avoir signalé la violation à l'autorité de protection des données ; elle n'a pas donné le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:27.625Z",
+  "createdAt": "2026-12-25T05:52:27.626Z",
+  "updatedAt": "2026-12-25T05:52:27.626Z"
+}

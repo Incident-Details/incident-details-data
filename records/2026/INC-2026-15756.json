@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15756",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-26-thinca",
+    "hash": "1baa018daf90e225e208621a8fa83848b248b86a92c6ba54649b430b206ed6e9"
+  },
+  "disclosedOn": "2026-11-26",
+  "confirmedOn": "2026-11-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 5310
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Thinca"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51426",
+      "name": "Thinca"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261223501678.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Thinca: internal business system server breached, 5,310 records leaked",
+      "summary": "Thinca, the Tokyo company behind the Kaikura call-management service, said in a TDnet filing of 23 December 2026, its final report on an incident first announced on 26 November, that an intruder exploited a web-application vulnerability in an internal business system, took administrator rights on its server and leaked 5,310 data items, 4,785 of them personal information. It says no sensitive data, user IDs and passwords, card or bank details were involved, that Kaikura and its customers' call recordings were not accessed, and that it reported to the Personal Information Protection Commission and consulted the police; it has retired the server and found no misuse."
+    },
+    "fr": {
+      "title": "Thinca : serveur d'un système interne piraté, 5 310 données divulguées",
+      "summary": "Thinca, la société tokyoïte qui édite le service de gestion d'appels Kaikura, a indiqué dans une déclaration TDnet du 23 décembre 2026, rapport final d'un incident annoncé le 26 novembre, qu'un intrus a exploité une vulnérabilité d'une application web d'un système de gestion interne, obtenu les droits d'administrateur sur son serveur et fait fuiter 5 310 données, dont 4 785 informations personnelles. Elle précise qu'aucune donnée sensible, identifiant ou mot de passe d'utilisateur, ni donnée de carte ou bancaire n'est concernée, que Kaikura et les enregistrements d'appels de ses clients n'ont pas été atteints, et qu'elle a prévenu la Commission de protection des informations personnelles et consulté la police ; le serveur a été retiré et aucun usage abusif n'a été constaté."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:24.426Z",
+  "createdAt": "2026-12-25T05:52:24.427Z",
+  "updatedAt": "2026-12-25T05:52:24.427Z"
+}

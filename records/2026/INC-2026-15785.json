@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15785",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-universidade-estadual-de-campinas",
+    "hash": "ece480242af4546cad143c025c6bb9af311ee0caadf05b78d1902d7b4a12601d"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "harm": {
+    "data": "none",
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Universidade Estadual de Campinas"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51461",
+      "name": "Universidade Estadual de Campinas"
+    }
+  ],
+  "references": [
+    "https://www.acidadeon.com/campinas/cotidiano/ataque-hacker-afeta-radioterapia-do-caism-da-unicamp/",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT1UyUFhCc1hWUmpBNFotWmtQdVZFZEtnVVd3M2ZFYTM1SmZxdUplcXA5djhWM2REcXVFU0xDN3VGWlM5bGxiYWs1UXFOWWNRVFNxdGpISnpKVHZkaTNzWlZwenVIeUFySG1uOTVESHNRNkt4QURVaVU1TTVaZFlKS1BTRlp0bkF2VmtNZ1JWSzJmam9jVVBoeFA4SnBTWGNqbEpIaGVka0VEZ0NYQ21hTkkzdw?oc=5",
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNd2NwSUM1LXpXR2dUeUtzWTJzUTRZdnduN0k2OWdZekNVSXJPY0xjMm4yUC1DQnROclhhR05fQ2xDSUtVVjc4SnNWLWlBTGZaal90S1YwNDc3d0FBdWxMRDJNeG9jY1BJeWhUd0hRRUppZ1U1RTJVSHp2ZnhkOTgtdGxyVkk4TjlrR1ZPYVRUYUtuazFqcWNCR19Nay1EQWxYbTFad0I4VHcwSDZTeFFKbEZxd2dpSnh1T3c4OXNUX1Vmem9uOWNCRDFvSlRueGNUVkJtRTVmUC1MNldGVjU0MlFjY2VXVlRHcmpCdWowQdIB_gFBVV95cUxNSmZPeUh1dk9FSjY2MFV3cXZGUFdIbV9XM1VSZmh3VERzME1PWEJhenM4Z2VoanJfdTR1anFHQmpwZ3YzTU1kVFZZSmpEX0o4cE9HNHFzbzFHcWpjTXVuVWxncFJtcEVWdE9oTDl3RVBfTXFRY2VjRnRkdXFSNGp3ZmhLd1ZlZGJjRGtraDJudFpiclBKZVFydG1SMzBBSEFkMnlxMTRKWTVFelVoSUI0cENNTVlDSEhTMzF5YWRLeGs2RUVGTmZMYlVkZk1lMEU3cktRR0JZNHJWckZtSTVlZ3p6LW9PVURER0l0RkNMTFVuNTJabHdmajNOSk5ZQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilAJBVV95cUxNRHhlUnpRcFhLakJzT2hnZENmUXZ0TzFISjlVaXF2VjdfUVZHYWdIMlFmM0tJVGxVUEpxTnJmV0R6UnNtbTdKRE43MGVVcDVCUXV3aGdJdExSYmpBLUFYdFJjclhqNmRoWFBaLVc5N2tJWGZnVmM4aVlTa2pDRkJ6Y2VTVHQxQTQyMVV4MzhHOG82b3R4VUgtNUpCS0EtLW1PMFo2NlpJQlBzcERicjRldkpDMzFRRXZXMllnWG01R215enh5MzBudm9VMkNlX2syajQwd21aT1lFdjktUDFJVE45RnNFWnVJMmlOdzZhM01IVy1rQjVHS2JPcWg5YTNRd3hrWV9MSXFINzZpTjNNRXduS1HSAaMCQVVfeXFMTlE3V3pjbFk0aEZfWTczaTZSNS1CbzJ0bXQ4akt5amxkRG1pMWpzX0RHaDFoeXp3RTIzajFKbUVrRXlSbi1pZ3o0MWoxTHZxdENZWnRndWVaaGFsdDR0VlBGWUY5NkhEeDI0RjB1T3dGVmw1MnZNWEZha2FWTmtYVWZzTkw2Wmp4VTR6N3hRc29vdWExVTlQRWs5ZFg3WmJXYUF3UTF6a0ZIX0MxaDh0Qm9NVGRHYy1hS0NJWjhJU1BqNzlfUmRwRkhzQmNhb3F1SWZ3Qm9DaWNVcWRjMHRDTTIzblJPSTlQNE5vSTdtSFpkVGFTRTdlTnR0UF9WVm9EaVhWWmMyYThLSmt4c1h3Y0xIdFJrM3B5cHlTQ3FmaE9NRTAw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdFE1bUg2eFVZeWdPRktycXpSVEtBb1NQbmJ3UkRraWNCWGpwOHFSS1BSWkJtQlhmejV2VXhhTVhGbjNWczJEVEZyUlhHcHh5QWZtZXhyMlRqWFp1c19Hdi1nWHBhZXJtTVEwTk42MnRabVpMWm5BSHN0MjBYNURibXBBeUJiaW04Ql90b0taM2JLelU5MnJoZHdtbFUybENVVndUcldaOXpQUzNTeEdpbXZoOHFaTHlxTUdGUVNnM20?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNk5kQ05udjV0T1A1bXhuOVlGMEZwZjJINGs4MFlIZ0xlcC1mZ2ExeGhTckFtOXVlaTN2UlowbVNucmozNHVPRlVtaG5vWDBSa2NJM2xIeHlFN2tCeHVoVVBfUGRwcS1KeTFqMThZb0gxcEVwRFEtbTB4SjBtbkpMQVFYTkZjRXBKa2VvU1p0SlZ2RVFyU2VaaGtPWE9XVVdwVmFRZ2dQOGwzNEEtMmtLbA?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN1hIT1hPcExKRG5TZDFfQ1lVaWxQVEN5Slc2MzYtTkR0a1lNbDcwaV9LSFljMjQ3X3BsM1hTTjdpMTNqZzV5RGpPRDEzZzh0ZjBXTy1IMmN4RDV0ZTF5UE9KeE53WFJrZjhaaUN4T1NXX2dNRWliaHF1Y2lFQU9zbWlrVUxidVVXX0VwajQxcS1idWNzMlp4U3JCcDgzY2_SAaQBQVVfeXFMUDdvZWpRMjdHcGItMWg4dUFPMWFKa3NEMm91dko5M1ExMG83alQ2aElCeExjUkd3bDlZZ1pLOVphVmVzQlBfcE1xM1RhS2pGOVYzVUhRbkxMc0w5X2VsX2l1OWNiVG5pUldSLUVuU1gySzJPUWVfOGdicUU2bVhjaFV1d1k2QXQ0YWFFcERQbnN5dk5FNHdGSWFfRGFHSHhwV25HZzI?oc=5",
+    "https://news.google.com/rss/articles/CBMigAJBVV95cUxPMjZscFpKVHV2RHkxNmYzc3JMbTJnQ2hCczRWUE1sckNSbGRreHFnNDIteEx0OHRQQjFqX1lXQ3lfbjhVODJTcXl0VzhyMEY0RjRqXzlZN0lBdjBKNDNyNWtNU3FuUkRUTVpsX25HaVhJT1p5WVZCNnp3MkVBVjdzbzN2N2duNE5Sa0JTNXh2a29wVWZ0TUVrRFBndFo4eTRGLXRoeDZLQlVBeWtWV2ZzcnFYYmtJTEZYa1AxUEJEbDhWOTZMTFdDdnV4LUF3WEZQbWlUSWxULW9yWDhSSHZLam5zdGRuOGVYQVlaejYwNzEwU1RBSXNBNEMxcEFxTnBM?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSXJUNzk4ZGJ3c042ZC05N19US0J3WTBPSE9FSVNlNENVUDJmQzhWYWJlUzRNX2NEVFBpQnRiUHUxTUs0ZGtFMnlVSTBnSzRlcWZ6QnZfaTQxMzRacEZ6Y2dtYlNIWjRHeXhhUlRkTDFXYlZfSUZ1aGhGRVdaYjhicUY3cXJGZWpITkJWR3BHSV9HOVBnSEhIcUVwakNZdGM4Mk1OVy1yX215cnhXZVZ4bTVOMUJyalIzUmxVamVzMEY?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Unicamp: cyberattack halts radiotherapy at its Caism women's hospital",
+      "summary": "The University of Campinas (Unicamp) said a cyberattack on Sunday 20 December 2026 hit one of the computers in the control system of a linear accelerator used for cancer radiotherapy at Caism, its women's health hospital in Campinas, A Cidade ON reported on 23 December. Patients booked for sessions from 21 to 23 December had them postponed and rescheduled; Unicamp did not say how many, and said the planned treatment was not compromised. The computer was restored from backups, the university said no data was lost or leaked, and an investigation into the origin of the attack is under way; the press described it as ransomware, which Unicamp is not reported to have confirmed."
+    },
+    "fr": {
+      "title": "Unicamp : une cyberattaque interrompt la radiothérapie de l'hôpital Caism",
+      "summary": "L'Université de Campinas (Unicamp) a indiqué qu'une cyberattaque avait touché le dimanche 20 décembre 2026 l'un des ordinateurs du système de commande d'un accélérateur linéaire utilisé pour la radiothérapie des cancers au Caism, son hôpital de santé des femmes à Campinas, selon A Cidade ON le 23 décembre. Les séances prévues du 21 au 23 décembre ont été reportées et reprogrammées ; l'Unicamp n'a pas précisé le nombre de patientes concernées et assure que le traitement prévu n'est pas compromis. L'ordinateur a été restauré à partir de sauvegardes, l'université affirme qu'aucune donnée n'a été perdue ni divulguée, et une enquête sur l'origine de l'attaque est en cours ; la presse parle d'un rançongiciel, sans que l'Unicamp l'ait confirmé selon les articles."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:28.072Z",
+  "createdAt": "2026-12-25T05:52:28.072Z",
+  "updatedAt": "2026-12-25T05:52:28.072Z"
+}

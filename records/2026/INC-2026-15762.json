@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-15762",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-careernet",
+    "hash": "9de50c7e5878858382370f176799ef488be8397ebab34103c9089da1fc11d73e"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-22"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Careernet"
+  },
+  "actorNames": [
+    "Gunra"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51435",
+      "name": "Careernet"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01351",
+      "name": "Gunra",
+      "basis": "self-claimed",
+      "source": "https://www.dailysecu.com/news/articleView.html?idxno=210452"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210452",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210494",
+    "https://www.boannews.com/news/articleView.html?idxno=148240"
+  ],
+  "texts": {
+    "en": {
+      "title": "Careernet: job-portal operator confirms leak after Gunra claim",
+      "summary": "The Gunra ransomware group listed Careernet, the South Korean HR company behind the Career job portal, on its leak site on 22 December 2026, claiming 50 GB of data, Daily Secu reported; Boan News reported on 24 December that, after its one-day deadline passed, the group posted six screenshots showing member IDs, names, dates of birth, phone numbers, emails and addresses. Careernet said on its website on 24 December that it had found a leak of personal data that morning: according to Daily Secu, member data, CVs and hashed passwords from Career, and member data, test results and hashed passwords from its AI job-competency test C16. It has not given a number of people or confirmed a link to Gunra's claim."
+    },
+    "fr": {
+      "title": "Careernet : l'opérateur d'un site d'emploi confirme une fuite après Gunra",
+      "summary": "Le groupe de rançongiciel Gunra a inscrit le 22 décembre 2026 sur son site de fuite Careernet, entreprise sud-coréenne de ressources humaines qui exploite le site d'emploi Career, en revendiquant 50 Go de données, selon Daily Secu ; Boan News a rapporté le 24 décembre qu'à l'expiration de son ultimatum d'un jour, le groupe a publié six captures montrant identifiants, noms, dates de naissance, téléphones, e-mails et adresses de membres. Careernet a annoncé sur son site le 24 décembre avoir découvert le matin même une fuite de données personnelles : selon Daily Secu, données de membres, CV et mots de passe hachés de Career, ainsi que données de membres, résultats de tests et mots de passe hachés de son test d'aptitudes professionnelles par IA C16. Elle n'a donné ni nombre de personnes ni confirmé de lien avec la revendication de Gunra."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:25.338Z",
+  "createdAt": "2026-12-25T05:52:25.339Z",
+  "updatedAt": "2026-12-25T05:52:25.339Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15759",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-casa",
+    "hash": "e9c6ee743a9bbc0232b3f909475a3ca9064c7fecf3fc4f91b5f6be0d068c6ffa"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-13",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "casa"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-38980",
+      "name": "casa"
+    }
+  ],
+  "references": [
+    "https://blog.casa.io/december-2026-data-incident",
+    "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSmlPOE9xTjRmNE4xSXlNWUczNW5mLTNjaTFRQ1hYQmVOa21RMmU2U2ZUb2F3WlczeE1ZVDRQQzJzZ3RtaElqaFE4ano2RUs1RHJxRmgxcHNwWmZmWUdSSEFMbTk5bDZhN2VEVVJ1TzhZRnkzbmNLVXNzbVBCRl9XR2QzVlpVcElwRUxZdGM0a0YzSlFpRXk4b0E2b1RYRmVwcEFNc3JqZG03NUk?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTmNUdGc1ZkVwN1JmSFZZR2NYN0Z0Z0NfOEhkUXlXbklTbWZhQkFhcGVlUDdJNHBPSHh5N0dhVkQxQVN4bnM3dUZKZmhEQ2syMEZyZVBBR3hFU1F2eXBtRUIwbzBNUU5WckVfQTQ5R01hY2VMN1UyeEdBZVZManZaanQ2V2dJa2t3Yi0wSWZlNEtnZ1hQUE1YNndIU2ZRZlZlVEdiUmV5S3ViOWc?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oWmlldTZGYXVoUFNMbkFONUg3dmI5YUotZnEtZUtURXFNQ1FCQ2d0Q2hMNzl4WktWZTJzQlMtMmphMlVvOFVVVm9lM1pJRHU5Ujk3aWUxOW9HN1lUNjNyUl9pS09BbEV3SjZsWl9Ec3o?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Casa: subscription data of bitcoin wallet customers accessed",
+      "summary": "Bitcoin self-custody provider Casa said in a blog post by chief executive Nick Neuman on 21 December 2026 that an unauthorised third party had accessed its subscription management system on 13 December. For a subset of customers, email addresses, subscription tiers, account creation and expiry dates and, for some, a long-deprecated optional name field were exposed; Casa says vault keys, balances, transaction histories, legal names, addresses, phone numbers and ID documents were not. The company did not say how many customers were affected or how the intruder got in, and warned customers to expect phishing attempts aimed at their vaults or bitcoin."
+    },
+    "fr": {
+      "title": "Casa : données d'abonnement de clients d'un portefeuille bitcoin consultées",
+      "summary": "Le fournisseur de garde de bitcoins Casa a indiqué dans un billet de blog de son directeur général Nick Neuman, le 21 décembre 2026, qu'un tiers non autorisé avait accédé le 13 décembre à son système de gestion des abonnements. Pour une partie des clients, les adresses e-mail, le niveau d'abonnement, les dates de création et d'expiration du compte et, pour certains, un champ de nom facultatif abandonné depuis longtemps ont été exposés ; selon Casa, les clés des coffres, les soldes, l'historique des transactions, les noms légaux, adresses, numéros de téléphone et pièces d'identité ne l'ont pas été. L'entreprise n'a précisé ni le nombre de clients touchés ni le mode d'intrusion, et a prévenu ses clients de s'attendre à des tentatives d'hameçonnage visant leurs coffres ou leurs bitcoins."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:24.996Z",
+  "createdAt": "2026-12-25T05:52:24.997Z",
+  "updatedAt": "2026-12-25T05:52:24.997Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15810",
+  "state": "published",
+  "source": {
+    "key": "rl:eclipse:adientus",
+    "hash": "c8940a27c16adedeb0e2f6772ae4063a6226691f3d325d8f03b53ace5554c7a0"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "eclipse"
+  ],
+  "victim": {
+    "name": "Adient US LLC"
+  },
+  "actorNames": [
+    "Eclipse"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51484",
+      "name": "Adient US LLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01444",
+      "name": "Eclipse",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "eclipse|Adient US LLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/eclipse"
+  ],
+  "texts": {
+    "en": {
+      "title": "Adient US LLC ransomware attack (Eclipse, 2026)",
+      "summary": "Adient US LLC was named on the Eclipse data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Adient US LLC (Eclipse, 2026)",
+      "summary": "Adient US LLC a été désigné sur le site de fuite (extorsion) du groupe Eclipse le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:16.708Z",
+  "updatedAt": "2026-12-25T05:53:16.708Z"
+}

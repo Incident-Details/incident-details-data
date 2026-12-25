@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15820",
+  "state": "published",
+  "source": {
+    "key": "rl:redwire:meundies",
+    "hash": "4c33580d466876afc6ef97a9f375a4aa0122ae2097fb42004d0b0e239af7566c"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redwire"
+  ],
+  "victim": {
+    "name": "MeUndies"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51493",
+      "name": "MeUndies"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redwire|MeUndies"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redwire"
+  ],
+  "texts": {
+    "en": {
+      "title": "MeUndies ransomware attack (Redwire, 2026)",
+      "summary": "MeUndies was named on the Redwire data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre MeUndies (Redwire, 2026)",
+      "summary": "MeUndies a été désigné sur le site de fuite (extorsion) du groupe Redwire le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:17.482Z",
+  "updatedAt": "2026-12-25T05:53:17.482Z"
+}

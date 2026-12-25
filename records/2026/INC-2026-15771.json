@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15771",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-core-concept-technology",
+    "hash": "7ae5d16f825559b3b60952116207418989ca6ba08c62fbecab3b913a7dc87930"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-01",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Core Concept Technology"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51445",
+      "name": "Core Concept Technology"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261223501825.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Core Concept Technology: cloud intrusion takes source code and client credentials",
+      "summary": "Core Concept Technology said in a TDnet filing on 23 December 2026 that its credentials were taken in a breach of an outside IT management service it had used in the past, and that a third party used them on 1 December to enter its cloud environment, then used credentials stored there to reach its development environment, internal information-sharing platform and some client environments. It detected the intrusion on 8 December but access to the sharing platform continued until 18 December; emails and documents there are deemed leaked, and source code and credentials for some client projects were taken. Some services and client projects were paused; it reported to the Personal Information Protection Commission and consulted the police."
+    },
+    "fr": {
+      "title": "Core Concept Technology : intrusion cloud, code source et accès clients volés",
+      "summary": "Core Concept Technology a indiqué dans une déclaration TDnet du 23 décembre 2026 que ses identifiants avaient été dérobés lors du piratage d'un service externe de gestion informatique qu'elle utilisait auparavant, et qu'un tiers s'en est servi le 1er décembre pour entrer dans son environnement cloud, puis a utilisé des identifiants qui y étaient stockés pour atteindre son environnement de développement, sa plateforme interne de partage d'informations et certains environnements de clients. Elle a détecté l'intrusion le 8 décembre, mais l'accès à la plateforme de partage s'est poursuivi jusqu'au 18 décembre ; les courriels et documents qui s'y trouvaient sont considérés comme divulgués, et du code source et des identifiants de projets clients ont été pris. Des services et projets ont été suspendus ; elle a prévenu la Commission de protection des informations personnelles et consulté la police."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:26.408Z",
+  "createdAt": "2026-12-25T05:52:26.409Z",
+  "updatedAt": "2026-12-25T05:52:26.409Z"
+}

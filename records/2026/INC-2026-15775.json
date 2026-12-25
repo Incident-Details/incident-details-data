@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15775",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-gubelin",
+    "hash": "be8a8c3d72be875eaa576c5fab4feb2cccad9b3760a7c047bbd305f4f100bf00"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-09",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Gübelin"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51449",
+      "name": "Gübelin"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/la-maison-suisse-de-joaillerie-gubelin-touchee-par-une-cyberattaque/",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOT25uVFZfM1cwd090MllWaUdPejdyWThtVV94MllrYmdWR1ZXOERIdFdMd1A2dDMxSHlOS2VMTnNXalN0aHhGeHJ2YWNXTWk3REpjZDFpYzJ1REtpZVlOM1dOdHA2VzRpTnNyc0ZNR29fY2dleXZaSEtRazdYaGdmWGx2UUNEZ0dsT04zRVM3ck5EbHFqT1hTTXhNbTlvdw?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Gübelin: customers' contact details and purchase history exposed",
+      "summary": "The Swiss jeweller Gübelin confirmed to 20 Minuten that a vulnerability in a data interface was exploited on 9 December 2026, exposing customers' names, postal and email addresses, phone numbers and purchase history, as reported by Cyberattaque.org on 23 December. Gübelin says no payment or card data has been found affected so far and that its initial investigation showed its CRM was not compromised; it shut down some servers, disabled the interface and fixed the flaw. The company reported the incident to the police and the Federal Data Protection and Information Commissioner; no number of customers affected has been given."
+    },
+    "fr": {
+      "title": "Gübelin : coordonnées et historique d'achat de clients exposés",
+      "summary": "Le joaillier suisse Gübelin a confirmé à 20 Minuten qu'une vulnérabilité d'une interface de données a été exploitée le 9 décembre 2026, exposant noms, adresses postales et électroniques, numéros de téléphone et historique d'achat de clients, selon Cyberattaque.org le 23 décembre. Gübelin indique qu'aucune donnée de paiement ni de carte n'a été identifiée à ce stade et que son enquête initiale montre que son CRM n'a pas été compromis ; il a arrêté certains serveurs, désactivé l'interface et corrigé la faille. L'entreprise a signalé l'incident à la police et au Préposé fédéral à la protection des données et à la transparence ; aucun nombre de clients touchés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:26.902Z",
+  "createdAt": "2026-12-25T05:52:26.903Z",
+  "updatedAt": "2026-12-25T05:52:26.903Z"
+}

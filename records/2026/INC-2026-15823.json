@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15823",
+  "state": "published",
+  "source": {
+    "key": "rl:redwire:asterdmhealthcare",
+    "hash": "30d76c98f23ca945b9ffb49542c3e7c804d455c8ac7168dbc799ea61ed94184c"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redwire"
+  ],
+  "victim": {
+    "name": "Aster DM Healthcare"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51496",
+      "name": "Aster DM Healthcare"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redwire|Aster DM Healthcare"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redwire"
+  ],
+  "texts": {
+    "en": {
+      "title": "Aster DM Healthcare ransomware attack (Redwire, 2026)",
+      "summary": "Aster DM Healthcare was named on the Redwire data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Aster DM Healthcare (Redwire, 2026)",
+      "summary": "Aster DM Healthcare a été désigné sur le site de fuite (extorsion) du groupe Redwire le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:17.715Z",
+  "updatedAt": "2026-12-25T05:53:17.715Z"
+}

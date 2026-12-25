@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15796",
+  "state": "published",
+  "source": {
+    "key": "rl:lockbit5:boad",
+    "hash": "b125922ef559ed376eae6c69530e1f33487a140d390e0e6a96d9222f00fa1f93"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "lockbit5"
+  ],
+  "victim": {
+    "name": "boad.org"
+  },
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51471",
+      "name": "boad.org"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "lockbit5|boad.org"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/lockbit5"
+  ],
+  "texts": {
+    "en": {
+      "title": "boad.org ransomware attack (LockBit, 2026)",
+      "summary": "boad.org was named on the LockBit data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre boad.org (LockBit, 2026)",
+      "summary": "boad.org a été désigné sur le site de fuite (extorsion) du groupe LockBit le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:15.627Z",
+  "updatedAt": "2026-12-25T05:53:15.627Z"
+}

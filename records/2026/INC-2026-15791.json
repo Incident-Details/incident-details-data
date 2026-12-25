@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-15791",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-odk-solutions",
+    "hash": "ece38a7b31e26cda01115a3afd4f51847cf2a47ef2225672e32e5023e5df9b55"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 7238
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "ODK Solutions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49175",
+      "name": "ODK Solutions"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51467",
+      "name": "National Consumer Affairs Center of Japan"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261224502838.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "ODK Solutions: training site system for consumer centre breached",
+      "summary": "ODK Solutions said in a TDnet filing on 24 December 2026 that a third party had gained unauthorised access to the system it provides for the education and training portal of the National Consumer Affairs Center of Japan, which it found on 23 December and reported to the centre, closing the site the same day. Registered trainees' details may have leaked, up to 7,238 people according to the company, which is still establishing the data items, the cause and whether its other clients using the system are affected. It has notified the police and is reporting to the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "ODK Solutions : piratage du système d'un portail de formation public",
+      "summary": "ODK Solutions a indiqué dans une déclaration TDnet du 24 décembre 2026 qu'un tiers avait accédé sans autorisation au système qu'elle fournit pour le portail de formation du Centre national japonais de la consommation (National Consumer Affairs Center), ce qu'elle a découvert le 23 décembre et signalé au centre, en fermant le site le jour même. Les données des stagiaires inscrits ont pu fuiter, jusqu'à 7 238 personnes selon l'entreprise, qui cherche encore à établir les données concernées, la cause et l'éventuel impact sur ses autres clients utilisant le système. Elle a prévenu la police et procède à la déclaration auprès de la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:28.688Z",
+  "createdAt": "2026-12-25T05:52:28.689Z",
+  "updatedAt": "2026-12-25T05:52:28.689Z"
+}

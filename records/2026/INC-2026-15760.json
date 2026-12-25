@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15760",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-village-of-ridgewood",
+    "hash": "cf800abdf40a948df097e579a0581f936b36cba6dfd2348ecf7c702eeb19476e"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Village of Ridgewood"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51433",
+      "name": "Village of Ridgewood"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/ridgewood-new-jersey-municipal-network-cyber-incident/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Village of Ridgewood shuts its municipal network after cyber incident",
+      "summary": "The Village of Ridgewood, New Jersey, said in a notice on its website on 21 December 2026 that a cyber incident had occurred on 20 December and that it had shut down its municipal network as a precaution, cutting staff access to email, server files and networked computers, DysruptionHub reported. Village Hall stayed open and police, fire and emergency dispatch kept working, but the village warned of temporary disruptions to some municipal services and gave no restoration timetable. It notified local, state and federal law enforcement and is working with outside specialists; it has not said whether any data was accessed."
+    },
+    "fr": {
+      "title": "Ridgewood coupe son réseau municipal après un incident cyber",
+      "summary": "Le village de Ridgewood, dans le New Jersey, a indiqué dans un avis publié sur son site le 21 décembre 2026 qu'un incident cyber s'était produit le 20 décembre et qu'il avait coupé son réseau municipal par précaution, privant le personnel de messagerie, de fichiers serveur et d'ordinateurs en réseau, selon DysruptionHub. La mairie est restée ouverte et la police, les pompiers et les services d'urgence ont continué de fonctionner, mais le village a prévenu de perturbations temporaires de certains services municipaux, sans calendrier de rétablissement. Il a prévenu les forces de l'ordre locales, de l'État et fédérales et travaille avec des spécialistes externes ; il n'a pas dit si des données avaient été consultées."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:25.082Z",
+  "createdAt": "2026-12-25T05:52:25.083Z",
+  "updatedAt": "2026-12-25T05:52:25.083Z"
+}

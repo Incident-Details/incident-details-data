@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15795",
+  "state": "published",
+  "source": {
+    "key": "rl:abyss-data:communityresourceproject",
+    "hash": "17be18e3bccdc078eb014cca171d73c44ce6e5baba829e7078a2b2265fc4035c"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "abyssdata"
+  ],
+  "victim": {
+    "name": "Community Resource Project"
+  },
+  "actorNames": [
+    "Abyss-Data"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51470",
+      "name": "Community Resource Project"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01354",
+      "name": "Abyss-Data",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "abyss-data|Community Resource Project"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/abyss-data"
+  ],
+  "texts": {
+    "en": {
+      "title": "Community Resource Project ransomware attack (Abyss-Data, 2026)",
+      "summary": "Community Resource Project was named on the Abyss-Data data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Community Resource Project (Abyss-Data, 2026)",
+      "summary": "Community Resource Project a été désigné sur le site de fuite (extorsion) du groupe Abyss-Data le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:15.554Z",
+  "updatedAt": "2026-12-25T05:53:15.554Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15803",
+  "state": "published",
+  "source": {
+    "key": "rl:booba-team:losangeleshomelessservicesauthority",
+    "hash": "4354e15d98729abe5783f831c51bf411178d15022db8e02b7edcc5a03af6cf31"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "boobateam"
+  ],
+  "victim": {
+    "name": "Los Angeles Homeless Services Authority"
+  },
+  "actorNames": [
+    "Booba Team"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51478",
+      "name": "Los Angeles Homeless Services Authority"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01433",
+      "name": "Booba Team",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "booba team|Los Angeles Homeless Services Authority"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/booba%20team"
+  ],
+  "texts": {
+    "en": {
+      "title": "Los Angeles Homeless Services Authority ransomware attack (Booba Team, 2026)",
+      "summary": "Los Angeles Homeless Services Authority was named on the Booba Team data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Los Angeles Homeless Services Authority (Booba Team, 2026)",
+      "summary": "Los Angeles Homeless Services Authority a été désigné sur le site de fuite (extorsion) du groupe Booba Team le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:16.159Z",
+  "updatedAt": "2026-12-25T05:53:16.159Z"
+}

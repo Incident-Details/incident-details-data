@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15812",
+  "state": "published",
+  "source": {
+    "key": "rl:vexy:regardcamera",
+    "hash": "2449e20000c3fcbade148f790a864ce41b2ed6c14ab12bb70a8681c290749a38"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vexy"
+  ],
+  "victim": {
+    "name": "Regard Caméra"
+  },
+  "actorNames": [
+    "Vexy"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51486",
+      "name": "Regard Caméra"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01450",
+      "name": "Vexy",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vexy|Regard Caméra"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vexy"
+  ],
+  "texts": {
+    "en": {
+      "title": "Regard Caméra ransomware attack (Vexy, 2026)",
+      "summary": "Regard Caméra was named on the Vexy data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Regard Caméra (Vexy, 2026)",
+      "summary": "Regard Caméra a été désigné sur le site de fuite (extorsion) du groupe Vexy le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:16.858Z",
+  "updatedAt": "2026-12-25T05:53:16.858Z"
+}

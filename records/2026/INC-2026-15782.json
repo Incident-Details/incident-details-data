@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15782",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-reporterre",
+    "hash": "e1ee80d931d5cfd633988a96c75c5266f0d665be6050c8fa07d80aedba94bc82"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Reporterre"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51457",
+      "name": "Reporterre"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#reporterre-2026-12-23",
+    "https://bonjourlafuite.eu.org/img/reporterre.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Reporterre: donors' data exposed in website intrusion",
+      "summary": "The French environmental news outlet Reporterre told its donors and readers that its web platform suffered an intrusion over the preceding weekend, exposing part of the personal data tied to donor accounts: names, email and postal addresses. In the notice, published by Bonjour la fuite on 23 December 2026, Reporterre says bank details are not stored on its servers and were not affected, that it took its website offline to strengthen security and that the situation is under control. The outlet says it notified the CNIL and will file a criminal complaint; no number of people affected has been given."
+    },
+    "fr": {
+      "title": "Reporterre : données de donateurs exposées après une intrusion",
+      "summary": "Le média d'écologie Reporterre a informé ses donateurs et lecteurs que sa plateforme web avait subi une intrusion le week-end précédent, exposant une partie des données personnelles liées aux comptes donateurs : nom, prénom, courriel et adresse postale. Dans cette notification, publiée par Bonjour la fuite le 23 décembre 2026, Reporterre précise que les données bancaires ne sont pas stockées sur ses serveurs et ne sont pas concernées, qu'il a rendu son site inaccessible pour renforcer sa sécurité et que la situation est sous contrôle. Le média indique avoir notifié la CNIL et qu'une plainte pénale sera déposée ; aucun nombre de personnes touchées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:27.710Z",
+  "createdAt": "2026-12-25T05:52:27.710Z",
+  "updatedAt": "2026-12-25T05:52:27.710Z"
+}

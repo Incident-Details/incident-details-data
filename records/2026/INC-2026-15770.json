@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15770",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-barbour",
+    "hash": "985d9a8c77b044998711c5af1fdb5878702e583cbb64de3bd664acf2bc3f57fe"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Barbour"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51444",
+      "name": "Barbour"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://fashionunited.uk/news/business/barbour-customers-warned-after-cyber-breach-at-former-data-provider/2026122391979",
+      "createdAt": "2026-12-25T05:52:26.321Z"
+    }
+  ],
+  "references": [
+    "https://fashionunited.uk/news/business/barbour-customers-warned-after-cyber-breach-at-former-data-provider/2026122391979",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fX1o2V2ppUTluekNaeVJ1MU42TnpOSlRxNktrZ2lPYzdFWmR6ZWg3eHFTSHFiZVV4QzY4MF9WX3JwaG9aUlZDWVlwZkVQeXBGNHRDMGcwd0NvUEMxdUNBejkzcWRyN2RrbXduN1hTcUtoRTRMVVE?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Barbour: customers' details and past orders taken at former provider Yotpo",
+      "summary": "Barbour warned customers that names, email addresses, phone numbers and details of previous orders were compromised in the cyber incident at Yotpo, which supplied its customer-review services until July 2026, FashionUnited reported on 23 December 2026, citing The Telegraph. The British clothing brand said passwords, payment and banking details were not affected, that its own website was not impacted and that it had no evidence the information had been misused. No number of customers affected has been given."
+    },
+    "fr": {
+      "title": "Barbour : coordonnées et commandes de clients dérobées chez son ex-prestataire Yotpo",
+      "summary": "Barbour a averti ses clients que noms, adresses e-mail, numéros de téléphone et détails de commandes passées ont été compromis lors de l'incident chez Yotpo, qui lui fournissait ses services d'avis clients jusqu'en juillet 2026, a rapporté FashionUnited le 23 décembre 2026 en citant The Telegraph. La marque de vêtements britannique indique que ni les mots de passe ni les données de paiement et bancaires ne sont touchés, que son propre site n'a pas été affecté et qu'elle n'a aucune preuve d'une utilisation abusive des informations. Aucun nombre de clients touchés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:26.315Z",
+  "createdAt": "2026-12-25T05:52:26.316Z",
+  "updatedAt": "2026-12-25T05:52:26.316Z"
+}

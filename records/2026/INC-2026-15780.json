@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15780",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-ohlala-sellerie",
+    "hash": "3bcd6cffe5ca55ad8c22ef1809c587612c2b06d2522948f0a7564a49995b2b86"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Ohlala Sellerie"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51455",
+      "name": "Ohlala Sellerie"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://www.cyberattaque.org/le-specialiste-francais-de-lequitation-ohlala-sellerie-confirme-une-fuite-de-donnees/",
+      "createdAt": "2026-12-25T05:52:27.478Z"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/le-specialiste-francais-de-lequitation-ohlala-sellerie-confirme-une-fuite-de-donnees/",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdGRfbVBhUTk2QWROZkY5MUQ1NVpBRG5BYXNUdmFKZXZFbkc4czN6cS1hOHVwSWdCRTBTMGlMYnRhMmJyU2xmR3MtQ2gzVHhNZGNoWVB1RGs1UXE1M2F3b29sRWRxMWVYdTBMVElFWkFxVGF6ZjR2SThZSXQ5ZmhKOWhxOFFpQ3ctNmZ5anpGZUtrd3NYVzktOGhMRDUtSW1ta09FVE1WM21KeWZuNmpXS1ZoYjU?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ohlala Sellerie: customer contact data copied in the Yotpo breach",
+      "summary": "Ohlala Sellerie, an equestrian equipment retailer based in Cholet, told customers by email that an unauthorised person accessed one of the internal systems of its provider Yotpo and copied data of several brands, including its customers' first and last names, email addresses and phone numbers, according to Cyberattaque.org, which obtained the message and reported it on 23 December 2026. The company says postal addresses, bank details and passwords are not affected and that its own website and systems were not breached. It says it notified the CNIL and disabled the access involved; no number of customers affected has been given."
+    },
+    "fr": {
+      "title": "Ohlala Sellerie : coordonnées de clients copiées lors de la fuite chez Yotpo",
+      "summary": "Ohlala Sellerie, distributeur d'équipement équestre basé à Cholet, a informé ses clients par e-mail qu'une personne non autorisée a accédé à l'un des systèmes internes de son prestataire Yotpo et copié des données de plusieurs marques, dont les prénoms, noms, adresses e-mail et numéros de téléphone de ses clients, selon Cyberattaque.org, qui a obtenu le message et l'a rapporté le 23 décembre 2026. L'entreprise précise que les adresses postales, coordonnées bancaires et mots de passe ne sont pas concernés et que son site et ses systèmes n'ont pas été compromis. Elle indique avoir notifié la CNIL et désactivé l'accès en cause ; aucun nombre de clients touchés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:27.473Z",
+  "createdAt": "2026-12-25T05:52:27.474Z",
+  "updatedAt": "2026-12-25T05:52:27.474Z"
+}

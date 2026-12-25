@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-15779",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-myvariations",
+    "hash": "20bfe31f30a68d9510ce4491c48cb8a0a6bacbb80c69208c18415d143d624a6e"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "MyVariations"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51454",
+      "name": "MyVariations"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://bonjourlafuite.eu.org/img/my-variations.jpeg",
+      "createdAt": "2026-12-25T05:52:27.327Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#myvariations-2026-12-23",
+    "https://bonjourlafuite.eu.org/img/my-variations.jpeg",
+    "https://www.cyberattaque.org/myvariations-les-donnees-personnelles-des-clients-de-la-marque-francaise-de-brosses-a-dents-en-fuite/"
+  ],
+  "texts": {
+    "en": {
+      "title": "MyVariations: customer contact data taken in the Yotpo breach",
+      "summary": "MyVariations, a French electric-toothbrush brand, told customers that Yotpo, which runs its loyalty and referral programme, alerted it on 10 December 2026 to a possible incident and confirmed on 13 December that an unauthorised party had accessed one of its internal systems and extracted data. According to the notice, published by Bonjour la fuite and Cyberattaque.org on 23 December, names, email addresses and phone numbers may be involved, and the company has asked Yotpo whether order history is also affected. MyVariations says bank and card details and account passwords were never passed to Yotpo; no number of customers affected has been given."
+    },
+    "fr": {
+      "title": "MyVariations : coordonnées de clients dérobées lors de la fuite chez Yotpo",
+      "summary": "MyVariations, marque française de brosses à dents électriques, a informé ses clients que Yotpo, qui gère son programme de fidélité et de parrainage, l'a alertée le 10 décembre 2026 d'un possible incident puis lui a confirmé le 13 décembre qu'un tiers non autorisé avait accédé à l'un de ses systèmes internes et en avait extrait des données. Selon la notification, publiée par Bonjour la fuite et Cyberattaque.org le 23 décembre, les noms, adresses e-mail et numéros de téléphone peuvent être concernés, et l'entreprise a demandé à Yotpo si l'historique des commandes l'est aussi. MyVariations précise que les coordonnées bancaires, données de carte et mots de passe n'ont jamais été transmis à Yotpo ; aucun nombre de clients touchés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:27.321Z",
+  "createdAt": "2026-12-25T05:52:27.321Z",
+  "updatedAt": "2026-12-25T05:52:27.321Z"
+}

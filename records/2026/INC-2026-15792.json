@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15792",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-praemium",
+    "hash": "81a7ba1a9a0fb270fee678e8cf1ee13572ceb0c606b657e19b320a09216fc602"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Praemium"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51468",
+      "name": "Praemium"
+    }
+  ],
+  "references": [
+    "https://srnnews.com/australias-praemiums-wealth-management-platform-hit-by-cyberattack/",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XRnNQdlFGTEJzR1ZDdTVDWkxoNFlKT3JfUjdNVlozS0d2THVDc2tQdlV6Z0dHa0RuQk5ST1dVZDByakl6UjV3dzdHTWQ4WF9VZDZZbHU0NktkcFREMllwU0FBNnRrLWlBTkJ6Y2NOWWRELXRaMDZv?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Praemium: wealth platform data environment hit by cyber incident",
+      "summary": "Australian wealth management platform provider Praemium said on 24 December 2026 that a cybersecurity incident had affected a secondary data environment associated with its wealth management platform, hosted by Amazon Web Services, Reuters reported. The company said the information accessed may include names, contact details, dates of birth and account information. It did not say when the incident was detected, how many clients are affected or how the intruders got in."
+    },
+    "fr": {
+      "title": "Praemium : un environnement de données de sa plateforme visé",
+      "summary": "Le fournisseur australien de plateforme de gestion de patrimoine Praemium a indiqué le 24 décembre 2026 qu'un incident de cybersécurité avait touché un environnement de données secondaire associé à sa plateforme de gestion de patrimoine, hébergé par Amazon Web Services, selon Reuters. L'entreprise précise que les informations consultées peuvent comprendre des noms, coordonnées, dates de naissance et informations de compte. Elle n'a dit ni quand l'incident a été détecté, ni combien de clients sont concernés, ni comment les intrus ont pénétré ses systèmes."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:28.752Z",
+  "createdAt": "2026-12-25T05:52:28.753Z",
+  "updatedAt": "2026-12-25T05:52:28.753Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15811",
+  "state": "published",
+  "source": {
+    "key": "rl:vexy:tusnetwork",
+    "hash": "350b5a3bb46b39020809ef48659c724cc1cf19e17ee2b6921a588a8a3be31d6e"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vexy"
+  ],
+  "victim": {
+    "name": "TUS Network"
+  },
+  "actorNames": [
+    "Vexy"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51485",
+      "name": "TUS Network"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01450",
+      "name": "Vexy",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vexy|TUS Network"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vexy"
+  ],
+  "texts": {
+    "en": {
+      "title": "TUS Network ransomware attack (Vexy, 2026)",
+      "summary": "TUS Network was named on the Vexy data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre TUS Network (Vexy, 2026)",
+      "summary": "TUS Network a été désigné sur le site de fuite (extorsion) du groupe Vexy le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-24T12:00:00.000Z",
+  "createdAt": "2026-12-25T05:53:16.781Z",
+  "updatedAt": "2026-12-25T05:53:16.781Z"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "INC-2026-15793",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-alpha",
+    "hash": "40e0a1497cc39bf758f6d30e39bc4db667e34d415e0320631d86159a7630f732"
+  },
+  "disclosedOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "alpha"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-47264",
+      "name": "alpha"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261225503499.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Alpha: campaign system shut down after unauthorised access",
+      "summary": "Alpha, an Okayama-based company listed on the Tokyo and Nagoya exchanges, said in a TDnet filing on 25 December 2026 that it detected suspicious activity in the campaign system it operates on 16 December and later established that a third party had gained unauthorised access. It disconnected the server and suspended the system, and says it is investigating with an outside security firm the route, the scope and whether any information leaked; it describes the impact on its business as limited so far."
+    },
+    "fr": {
+      "title": "Alpha : système de campagnes arrêté après un accès non autorisé",
+      "summary": "Alpha, société d'Okayama cotée aux bourses de Tokyo et Nagoya, a indiqué dans une déclaration TDnet du 25 décembre 2026 avoir détecté le 16 décembre une activité suspecte dans le système de campagnes qu'elle exploite, puis établi qu'un tiers y avait accédé sans autorisation. Elle a déconnecté le serveur et suspendu le système, et enquête avec une société de sécurité externe sur la voie d'accès, l'étendue et une éventuelle fuite d'informations ; elle juge l'impact sur ses activités limité à ce stade."
+    }
+  },
+  "publishedAt": "2026-12-25T05:52:28.815Z",
+  "createdAt": "2026-12-25T05:52:28.815Z",
+  "updatedAt": "2026-12-25T05:52:28.815Z"
+}
