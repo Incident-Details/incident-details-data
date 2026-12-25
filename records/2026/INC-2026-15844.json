@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15844",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-paymium",
+    "hash": "017e660f565436eec2006334f3bc4472e7ee06edb0ff06bfb293ff4db76951bb"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-10-08",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Paymium"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51516",
+      "name": "Paymium"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51517",
+      "name": "Powens"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-12-18-paymium",
+    "https://cryptoactu.com/paymium-donnees-exposees-powens/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Paymium: depositors' payment history exposed at Powens",
+      "summary": "Paymium, the French cryptocurrency exchange, notified customers, as reported on 18 December 2026, that an unauthorised party used an authentication token of Powens, the provider handling its euro deposits, between 8 and 13 October 2026; the access was detected only on 9 December. Customers' names and the date, amount and status of their payments may have been viewed, along with the IBANs of Paymium's own receiving accounts; email and postal addresses, cards and login credentials were not affected. The number of customers concerned is not known."
+    },
+    "fr": {
+      "title": "Paymium : l'historique des dépôts de clients exposé chez Powens",
+      "summary": "Paymium, plateforme française d'échange de cryptomonnaies, a notifié ses clients, selon des articles du 18 décembre 2026, qu'un tiers non autorisé avait utilisé un jeton d'authentification de Powens, prestataire de ses dépôts en euros, entre le 8 et le 13 octobre 2026 ; l'accès n'a été détecté que le 9 décembre. Les noms des clients et la date, le montant et le statut de leurs paiements ont pu être consultés, ainsi que les IBAN des comptes de réception de Paymium ; adresses e-mail et postales, cartes et identifiants ne sont pas touchés. Le nombre de clients concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-25T16:15:43.198Z",
+  "createdAt": "2026-12-25T16:15:43.198Z",
+  "updatedAt": "2026-12-25T16:15:43.198Z"
+}

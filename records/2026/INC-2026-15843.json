@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-15843",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-nation-informatique",
+    "hash": "82792c1db97e52ea7fbf8476514fb0f9ca18f2b5d2b2f42ce5acea2193228c93"
+  },
+  "disclosedOn": "2026-12-18",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Nation Informatique"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51515",
+      "name": "Nation Informatique"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48365",
+      "name": "Arobases"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-12917",
+      "createdAt": "2026-12-25T16:15:43.061Z"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-12-18-nation-informatique",
+    "https://fuitesinfos.fr/article/2026-11-17-arobases"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nation Informatique: AZaccessoires customer database posted on a crime forum",
+      "summary": "The customer database of AZaccessoires, the now-closed online shop of the Paris company Nation Informatique, has been offered for free download on a cybercrime forum since 18 December 2026, Fuites Infos reported. It holds customers' names, postal addresses, phone numbers, email addresses, invoices, hashed passwords and thousands of after-sales requests with device serial numbers; Fuites Infos counts about 22,400 customers, most inactive for more than three years. The shop is among those listed in the breach of its web agency Arobases. The company has not commented."
+    },
+    "fr": {
+      "title": "Nation Informatique : la base clients d'AZaccessoires diffusée sur un forum cybercriminel",
+      "summary": "La base clients d'AZaccessoires, boutique en ligne aujourd'hui fermée de la société parisienne Nation Informatique, est proposée en téléchargement libre sur un forum cybercriminel depuis le 18 décembre 2026, a rapporté Fuites Infos. Elle contient noms, adresses postales, téléphones, e-mails, factures, mots de passe sous forme de condensats et des milliers de demandes de SAV avec numéros de série ; Fuites Infos compte environ 22 400 clients, la plupart inactifs depuis plus de trois ans. La boutique figure parmi celles citées dans la fuite de son agence web Arobases. L'entreprise n'a pas communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T16:15:43.056Z",
+  "createdAt": "2026-12-25T16:15:43.057Z",
+  "updatedAt": "2026-12-25T16:15:43.057Z"
+}

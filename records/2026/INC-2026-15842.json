@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-15842",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-le-creuset",
+    "hash": "c0d0f93678d55091c9c9a38e2ee9aa803842e6e606d2569792ec6baed6de0460"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-10",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Le Creuset"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51514",
+      "name": "Le Creuset"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "createdAt": "2026-12-25T16:15:42.913Z"
+    }
+  ],
+  "references": [
+    "https://thecircuitry.to/brief/13254ce1-bc6b-4b98-9c6c-139dccf5dc59"
+  ],
+  "texts": {
+    "en": {
+      "title": "Le Creuset: South African customers' data exposed in the Yotpo breach",
+      "summary": "Le Creuset told its South African customers that the breach at Yotpo, the e-commerce reviews and loyalty provider, affected their data, The Circuitry reported on 18 December 2026, relaying South African press. Yotpo says the access was contained on 14 December and that no card or bank details were accessed. The data fields and the number of customers concerned were not reported."
+    },
+    "fr": {
+      "title": "Le Creuset : des données de clients sud-africains exposées dans la fuite de Yotpo",
+      "summary": "Le Creuset a informé ses clients sud-africains que la fuite subie par Yotpo, prestataire d'avis clients et de fidélité pour l'e-commerce, touchait leurs données, a rapporté The Circuitry le 18 décembre 2026 en relayant la presse sud-africaine. Yotpo indique que l'accès a été circonscrit le 14 décembre et qu'aucune donnée de carte ou bancaire n'a été consultée. Les champs concernés et le nombre de clients n'ont pas été précisés."
+    }
+  },
+  "publishedAt": "2026-12-25T16:15:42.908Z",
+  "createdAt": "2026-12-25T16:15:42.908Z",
+  "updatedAt": "2026-12-25T16:15:42.908Z"
+}

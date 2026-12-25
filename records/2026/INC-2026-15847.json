@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15847",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-20-office-de-tourisme-de-fouesnant-les-glenan",
+    "hash": "29792591aa593b2ecc10ed6ba308e0e487faebda04d444f240b6e2f4cd828c96"
+  },
+  "disclosedOn": "2026-12-20",
+  "occurredOn": "2026-12-05",
+  "confirmedOn": "2026-12-20",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Office de tourisme de Fouesnant-les Glénan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51520",
+      "name": "Office de tourisme de Fouesnant-les Glénan"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50978",
+      "name": "Raccourci Agency"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15320",
+      "createdAt": "2026-12-25T16:15:43.482Z"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-12-14-nurtik"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fouesnant-les Glénan tourist office: contact files copied at Nurtik",
+      "summary": "The Fouesnant-les Glénan tourist office in Finistère says on its website, as reported by Fuites Infos, that an unauthorised party exploited a flaw in the Nurtik platform of its web provider Raccourci between 5 and 7 December 2026 and may have copied contact files hosted there, including those of its account; on the night of 7 December the attacker also used the platform to send phishing emails under its sender name. The number of contacts concerned is not known."
+    },
+    "fr": {
+      "title": "Office de tourisme de Fouesnant-les Glénan : des fichiers de contacts copiés chez Nurtik",
+      "summary": "L'office de tourisme de Fouesnant-les Glénan, dans le Finistère, indique sur son site, selon Fuites Infos, qu'un tiers non autorisé a exploité une faille de la plateforme Nurtik de son prestataire web Raccourci entre le 5 et le 7 décembre 2026 et a pu copier des fichiers de contacts qui y étaient hébergés, dont ceux de son compte ; dans la nuit du 7 décembre, l'attaquant a aussi utilisé la plateforme pour envoyer des courriels d'hameçonnage sous son nom d'expéditeur. Le nombre de contacts concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-25T16:15:43.476Z",
+  "createdAt": "2026-12-25T16:15:43.476Z",
+  "updatedAt": "2026-12-25T16:15:43.476Z"
+}

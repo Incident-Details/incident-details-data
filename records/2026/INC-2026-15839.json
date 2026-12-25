@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15839",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-17-loop-earplugs",
+    "hash": "785dbc3bfb98efd1af8da141b73418677ce84892f8485ffffb5b03fbf7b61a5a"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Loop Earplugs"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51511",
+      "name": "Loop Earplugs"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "createdAt": "2026-12-25T16:15:42.469Z"
+    }
+  ],
+  "references": [
+    "https://www.loopearplugs.com/pages/yotpo-incidents-notice"
+  ],
+  "texts": {
+    "en": {
+      "title": "Loop Earplugs: customers' order details exposed in the Yotpo breach",
+      "summary": "Loop Earplugs said on 17 December 2026 that Yotpo, which runs its product reviews and its Loop Circles loyalty programme, told it on 10 December that an unauthorised party had accessed Yotpo data, an access Yotpo says has been contained since 14 December. Customers who ordered since 2022 from its Global, US or Australian store should assume their name, email address, order number and products, and for some their phone number, are included; passwords and payment details are not shared with Yotpo. Loop disconnected Yotpo on 11 December and reported to the data protection authorities. The number of customers concerned is not known."
+    },
+    "fr": {
+      "title": "Loop Earplugs : des détails de commandes de clients exposés dans la fuite de Yotpo",
+      "summary": "Loop Earplugs a indiqué le 17 décembre 2026 que Yotpo, qui gère ses avis produits et son programme de fidélité Loop Circles, l'avait informé le 10 décembre qu'un tiers non autorisé avait accédé à des données de Yotpo, accès que Yotpo dit avoir circonscrit depuis le 14 décembre. Les clients ayant commandé depuis 2022 sur ses boutiques Global, US ou Australie doivent considérer que leurs nom, e-mail, numéro de commande et produits, et pour certains leur téléphone, sont concernés ; mots de passe et données de paiement ne sont pas partagés avec Yotpo. Loop a déconnecté Yotpo le 11 décembre et alerté les autorités de protection des données. Le nombre de clients concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-25T16:15:42.463Z",
+  "createdAt": "2026-12-25T16:15:42.464Z",
+  "updatedAt": "2026-12-25T16:15:42.464Z"
+}

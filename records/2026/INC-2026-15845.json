@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15845",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-zoomalia",
+    "hash": "98efd9d855baf0f163b2176ed1629d168655ed0ea277331f5d94f18d067856f3"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-11",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Zoomalia"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51518",
+      "name": "Zoomalia"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-12-18-zoomalia"
+  ],
+  "texts": {
+    "en": {
+      "title": "Zoomalia: pet retailer's customer data extracted",
+      "summary": "Zoomalia, the online and in-store pet retailer based in the Landes, told current and former customers in an email of 18 December 2026 that personal data had been fraudulently extracted from its systems on 11 December, Fuites Infos reported. Names, postal and email addresses, phone numbers, user IDs, account type, date of last orders and loyalty-point balances may be compromised; no bank data or passwords are. Zoomalia closed the access, informed the CNIL and filed a complaint. The number of customers concerned was not given."
+    },
+    "fr": {
+      "title": "Zoomalia : des données de clients de l'animalerie extraites",
+      "summary": "Zoomalia, enseigne d'animalerie en ligne et en magasin installée dans les Landes, a informé ses clients actuels et anciens par un e-mail du 18 décembre 2026 que des données personnelles avaient été extraites frauduleusement de ses systèmes le 11 décembre, a rapporté Fuites Infos. Noms, adresses postales et e-mail, téléphones, identifiants, type de compte, date des dernières commandes et solde de points de fidélité peuvent être compromis ; aucune donnée bancaire ni mot de passe ne l'est. Zoomalia a fermé l'accès, informé la CNIL et porté plainte. Le nombre de clients concernés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T16:15:43.270Z",
+  "createdAt": "2026-12-25T16:15:43.270Z",
+  "updatedAt": "2026-12-25T16:15:43.270Z"
+}

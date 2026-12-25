@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-15838",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-16-les-sables-d-olonne-agglomeration",
+    "hash": "aabfa5fe4d5524bf8cfa475249259987db14ec9e6f0ec96cbc973da39c0dfd68"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Les Sables d'Olonne Agglomération"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51510",
+      "name": "Les Sables d'Olonne Agglomération"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50809",
+      "name": "GESBAC"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15151",
+      "createdAt": "2026-12-25T16:15:42.323Z"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-12-16-gesbac",
+    "https://www.selectronic.fr/web/gesbac-cyberattaque-49-collectivites-donnees/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Les Sables d'Olonne Agglomération: residents' waste-service data exposed at GESBAC",
+      "summary": "Les Sables d'Olonne Agglomération is one of the first local authorities to tell residents that their data may have been reached in the intrusion into the servers of GESBAC, the publisher of its waste-management software, from 10 December 2026, Fuites Infos and Selectronic reported. The data held in the software include names, postal and email addresses, phone numbers, collection records and recycling-centre access with vehicle number plates. The number of residents concerned is not known."
+    },
+    "fr": {
+      "title": "Les Sables d'Olonne Agglomération : des données d'usagers du service des déchets exposées chez GESBAC",
+      "summary": "Les Sables d'Olonne Agglomération est l'une des premières collectivités à avoir prévenu ses habitants que leurs données avaient pu être atteintes lors de l'intrusion dans les serveurs de GESBAC, éditeur de son logiciel de gestion des déchets, à partir du 10 décembre 2026, ont rapporté Fuites Infos et Selectronic. Les données du logiciel comprennent noms, adresses postales et e-mail, téléphones, informations de collecte et accès aux déchèteries avec immatriculation. Le nombre d'usagers concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-25T16:15:42.316Z",
+  "createdAt": "2026-12-25T16:15:42.317Z",
+  "updatedAt": "2026-12-25T16:15:42.317Z"
+}

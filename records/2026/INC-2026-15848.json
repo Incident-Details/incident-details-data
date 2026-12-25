@@ -1,0 +1,49 @@
+{
+  "id": "INC-2026-15848",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-freres-gourmands",
+    "hash": "d0a2abea2eb76ebb6fd07487f9c705011aa83faa345e4a07a6a1c4c4c9b2af7b"
+  },
+  "disclosedOn": "2026-12-21",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Frères Gourmands"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51521",
+      "name": "Frères Gourmands"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-12-21-freres-gourmands"
+  ],
+  "texts": {
+    "en": {
+      "title": "Frères Gourmands: drinks distributor's customer tables posted on a crime forum",
+      "summary": "Two tables presented as coming from the database of Frères Gourmands, a Bobigny distributor of drinks to restaurants and bars, were posted free on a cybercrime forum on 21 December 2026, Fuites Infos reported. By its analysis they hold 9,881 customer records and 106 login accounts, with company names, addresses, phone numbers and emails, bank details for about four records in ten and some readable passwords; about 5,000 people are identifiable. The company had not confirmed the incident."
+    },
+    "fr": {
+      "title": "Frères Gourmands : des tables clients du distributeur de boissons diffusées sur un forum cybercriminel",
+      "summary": "Deux tables présentées comme issues de la base de Frères Gourmands, distributeur de boissons pour restaurants et bars installé à Bobigny, ont été diffusées gratuitement sur un forum cybercriminel le 21 décembre 2026, a rapporté Fuites Infos. Selon son analyse, elles contiennent 9 881 fiches clients et 106 comptes d'accès, avec raisons sociales, adresses, téléphones et e-mails, des coordonnées bancaires pour environ quatre fiches sur dix et des mots de passe lisibles ; environ 5 000 personnes sont identifiables. L'entreprise n'avait pas confirmé l'incident."
+    }
+  },
+  "publishedAt": "2026-12-25T16:15:43.565Z",
+  "createdAt": "2026-12-25T16:15:43.565Z",
+  "updatedAt": "2026-12-25T16:15:43.565Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-15841",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-bitstack",
+    "hash": "f8792b01e332d783b846b425692d93206e4553c326f4e473e02c0d9dd349eeb3"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-13",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Bitstack"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51513",
+      "name": "Bitstack"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50726",
+      "name": "Xpollens"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15068",
+      "createdAt": "2026-12-25T16:15:42.766Z"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/bitstack-les-iban-et-soldes-de-comptes-de-ses-clients-menaces-apres-un-incident-chez-xpollens/",
+    "https://www.selectronic.fr/web/nirio-bitstack-xpollens-fuite-iban/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bitstack: users' IBANs and balances exposed at Xpollens",
+      "summary": "Users of Bitstack, the French bitcoin savings app, received emails on the evening of 18 December 2026 from Bitstack and from Xpollens, the BPCE subsidiary that holds their euro accounts, saying that Xpollens suffered a security incident on 13 and 14 December, Cyberattaque.org and Selectronic reported. Names, dates of birth, email addresses, phone numbers, IBANs and Xpollens account balances may have been exposed. The number of users concerned is not known."
+    },
+    "fr": {
+      "title": "Bitstack : IBAN et soldes d'utilisateurs exposés chez Xpollens",
+      "summary": "Les utilisateurs de Bitstack, application française d'épargne en bitcoin, ont reçu le soir du 18 décembre 2026 des e-mails de Bitstack et de Xpollens, filiale de BPCE qui tient leurs comptes en euros, indiquant qu'Xpollens avait subi un incident de sécurité les 13 et 14 décembre, ont rapporté Cyberattaque.org et Selectronic. Noms, dates de naissance, e-mails, téléphones, IBAN et soldes des comptes Xpollens ont pu être exposés. Le nombre d'utilisateurs concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-25T16:15:42.762Z",
+  "createdAt": "2026-12-25T16:15:42.762Z",
+  "updatedAt": "2026-12-25T16:15:42.762Z"
+}

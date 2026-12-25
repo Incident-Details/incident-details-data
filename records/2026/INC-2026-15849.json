@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15849",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-21-nirio",
+    "hash": "c18a3cfd028b3aa6d4d1bbc6cd62d39d8ba4c820f8e9e3ef6ce0e7299d93e1fd"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-13",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Nirio"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51522",
+      "name": "Nirio"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50726",
+      "name": "Xpollens"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15068",
+      "createdAt": "2026-12-25T16:15:43.702Z"
+    }
+  ],
+  "references": [
+    "https://www.selectronic.fr/web/nirio-bitstack-xpollens-fuite-iban/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nirio: customers' IBANs and balances exposed at Xpollens",
+      "summary": "Nirio, the payment account of the FDJ United group, warned its customers on 21 December 2026 of a data leak at Xpollens, its BPCE-owned payment provider, which was hit on 13 and 14 December, Selectronic reported. Names, dates of birth, email addresses, phone numbers and, where applicable, IBANs and account balances may be compromised; Nirio says transactions, credentials, passwords and funds are not affected. The number of customers concerned is not known."
+    },
+    "fr": {
+      "title": "Nirio : IBAN et soldes de clients exposés chez Xpollens",
+      "summary": "Nirio, le compte de paiement du groupe FDJ United, a prévenu ses clients le 21 décembre 2026 d'une fuite de données chez Xpollens, son prestataire de paiement filiale de BPCE, visé les 13 et 14 décembre, a rapporté Selectronic. Noms, dates de naissance, e-mails, téléphones et, le cas échéant, IBAN et soldes peuvent être compromis ; Nirio précise que les opérations, identifiants, mots de passe et fonds ne sont pas touchés. Le nombre de clients concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-25T16:15:43.698Z",
+  "createdAt": "2026-12-25T16:15:43.698Z",
+  "updatedAt": "2026-12-25T16:15:43.698Z"
+}

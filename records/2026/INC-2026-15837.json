@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15837",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-14-syndex",
+    "hash": "d04108f7c18fe37e9524eb9f66902b47e4d48cbc96ca39dd889a070fcd11b471"
+  },
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-11-15",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Syndex"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-32517",
+      "name": "Syndex"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48838",
+      "name": "Flatchr"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13416",
+      "createdAt": "2026-12-25T16:15:42.121Z"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-11-18-flatchr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Syndex: all job candidates' files extracted at Flatchr",
+      "summary": "Syndex, the consultancy that advises employee representatives, told its job candidates in a notice of 14 December 2026, reported by Fuites Infos, that an unauthorised person accessed candidate files in Flatchr, its recruitment software, on the night of 15 to 16 November 2026; it says the volume of requests is compatible with the extraction of all candidate files in its account. Names, email addresses, phone numbers, career history, training, skills, profile links, positions applied for and cover letters are concerned. The number of candidates was not given."
+    },
+    "fr": {
+      "title": "Syndex : toutes les fiches de candidats extraites chez Flatchr",
+      "summary": "Syndex, cabinet de conseil auprès des représentants du personnel, a informé ses candidats dans un avis du 14 décembre 2026, rapporté par Fuites Infos, qu'une personne non autorisée avait consulté des fiches de candidats dans Flatchr, son logiciel de recrutement, dans la nuit du 15 au 16 novembre 2026 ; il estime le volume de requêtes compatible avec l'extraction de toutes les fiches de son compte. Noms, e-mails, téléphones, parcours, formations, compétences, liens de profils, postes visés et lettres de motivation sont concernés. Le nombre de candidats n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T16:15:42.095Z",
+  "createdAt": "2026-12-25T16:15:42.097Z",
+  "updatedAt": "2026-12-25T16:15:42.097Z"
+}

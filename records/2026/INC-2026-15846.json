@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15846",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-19-consuel",
+    "hash": "59e3e87effd8783238de6846e974954d692418f813f58492413abdef94199c85"
+  },
+  "disclosedOn": "2026-12-19",
+  "occurredOn": "2026-12-16",
+  "confirmedOn": "2026-12-19",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "CONSUEL"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51519",
+      "name": "CONSUEL"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-12-19-consuel"
+  ],
+  "texts": {
+    "en": {
+      "title": "CONSUEL: electrical-installation site documents copied",
+      "summary": "CONSUEL, the French association that certifies electrical installations before they are connected, said in a statement on its website, captured on 19 December 2026, that fraudulent access to its information system, via its portal monespaceconsuel.com, was detected on 16 December and that a third party exploited a since-fixed flaw to copy part of the site documents sent by electricians, apparently without changing or deleting them. Installations submitted between 1 October 2021 and 16 December 2026 may be concerned. The number of people affected was not given."
+    },
+    "fr": {
+      "title": "CONSUEL : des documents de chantier d'installations électriques copiés",
+      "summary": "Le CONSUEL, association qui délivre les attestations de conformité des installations électriques avant leur mise sous tension, a indiqué dans un communiqué sur son site, relevé le 19 décembre 2026, qu'un accès frauduleux à son système d'information, via le portail monespaceconsuel.com, avait été détecté le 16 décembre et qu'un tiers avait exploité une faille depuis corrigée pour copier une partie des documents de chantier transmis par les électriciens, apparemment sans les modifier ni les supprimer. Les installations soumises entre le 1er octobre 2021 et le 16 décembre 2026 peuvent être concernées. Le nombre de personnes touchées n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T16:15:43.339Z",
+  "createdAt": "2026-12-25T16:15:43.340Z",
+  "updatedAt": "2026-12-25T16:15:43.340Z"
+}

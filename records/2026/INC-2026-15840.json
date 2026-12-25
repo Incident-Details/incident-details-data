@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-15840",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-18-bass-boat-europe",
+    "hash": "b3f67a33af029103104f8337c6426b3cd1919ad8ec19758c33ed963bf7a83131"
+  },
+  "disclosedOn": "2026-12-18",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Bass Boat Europe"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51512",
+      "name": "Bass Boat Europe"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48365",
+      "name": "Arobases"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-12917",
+      "createdAt": "2026-12-25T16:15:42.615Z"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-12-18-bass-boat-europe",
+    "https://fuitesinfos.fr/article/2026-11-17-arobases"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bass Boat Europe: old shop's customer database posted on a crime forum",
+      "summary": "An old customer database of Bass Boat Europe, a seller of boats and fishing gear near Lyon, has been offered for free download on a cybercrime forum since 18 December 2026, Fuites Infos reported. It covers the shop before its November 2022 rebuild: names, addresses, phone numbers, email addresses and orders since 2011, dates of birth for about half the customers, hashed passwords, and readable passwords for about 270 customers in stored emails; Fuites Infos counts about 3,150 customers. The shop is among those listed in the breach of its former web agency Arobases. The company has not commented."
+    },
+    "fr": {
+      "title": "Bass Boat Europe : l'ancienne base clients diffusée sur un forum cybercriminel",
+      "summary": "Une ancienne base clients de Bass Boat Europe, vendeur de bateaux et de matériel de pêche près de Lyon, est proposée en téléchargement libre sur un forum cybercriminel depuis le 18 décembre 2026, a rapporté Fuites Infos. Elle couvre la boutique d'avant sa refonte de novembre 2022 : noms, adresses, téléphones, e-mails et commandes depuis 2011, date de naissance pour près de la moitié des clients, mots de passe sous forme de condensats et, pour environ 270 clients, lisibles dans des courriels conservés ; Fuites Infos compte environ 3 150 clients. La boutique figure parmi celles citées dans la fuite de son ancienne agence web Arobases. L'entreprise n'a pas communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T16:15:42.611Z",
+  "createdAt": "2026-12-25T16:15:42.612Z",
+  "updatedAt": "2026-12-25T16:15:42.612Z"
+}
