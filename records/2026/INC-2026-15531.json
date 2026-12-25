@@ -6,17 +6,21 @@
     "hash": "3250f2a52520beca8600944642e133d2e3809e4fea8d16d585e2d34697e196d6"
   },
   "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-23",
   "claim": {
     "claimedOn": "2026-12-22"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "manufacturing"
+  ],
+  "countries": [
+    "TW"
   ],
   "tags": [
     "ransomware",
@@ -46,19 +50,20 @@
     "ransomlook": "the gentlemen|Advantech"
   },
   "references": [
-    "https://www.ransomlook.io/group/the%20gentlemen"
+    "https://www.ransomlook.io/group/the%20gentlemen",
+    "https://www.ithome.com.tw/news/181634"
   ],
   "texts": {
     "en": {
-      "title": "Advantech ransomware attack (TheGentlemen, 2026)",
-      "summary": "Advantech was named on the TheGentlemen data-leak (extortion) site on 22 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Advantech confirms cyberattack after The Gentlemen listing",
+      "summary": "The Gentlemen extortion group named Advantech on its data-leak site on 22 December 2026, as RansomLook recorded. On the evening of 23 December the Taiwanese industrial-computer maker disclosed on the Market Observation Post System that it had suffered a cyberattack, iThome reported: it isolated systems, disabled the accounts concerned, replaced certificates and removed malware after identifying abnormal access, and said operations were not affected and the impact was not material. Advantech did not mention the group's claim or say whether data was taken."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Advantech (TheGentlemen, 2026)",
-      "summary": "Advantech a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 22 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Advantech confirme une cyberattaque après sa mise en ligne par The Gentlemen",
+      "summary": "Le groupe d'extorsion The Gentlemen a inscrit Advantech sur son site de fuite le 22 décembre 2026, comme l'a relevé RansomLook. Le soir du 23 décembre, le fabricant taïwanais d'ordinateurs industriels a déclaré sur le Market Observation Post System avoir subi une cyberattaque, selon iThome : après avoir repéré des accès anormaux, il a isolé des systèmes, désactivé les comptes concernés, remplacé des certificats et supprimé des logiciels malveillants, et affirme que ses opérations n'ont pas été touchées et que l'impact n'est pas significatif. Advantech n'a pas évoqué la revendication du groupe ni dit si des données avaient été prises."
     }
   },
   "publishedAt": "2026-12-22T12:00:00.000Z",
   "createdAt": "2026-12-23T05:51:55.842Z",
-  "updatedAt": "2026-12-23T05:51:55.842Z"
+  "updatedAt": "2026-12-25T06:30:00.000Z"
 }

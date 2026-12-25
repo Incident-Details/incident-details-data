@@ -7,16 +7,23 @@
   },
   "disclosedOn": "2026-12-23",
   "claim": {
-    "claimedOn": "2026-12-23"
+    "claimedOn": "2026-12-23",
+    "victimResponse": "denied",
+    "responseOn": "2026-12-24",
+    "responseSource": "https://eco.sapo.pt/2026/12/24/fidelidade-sem-evidencias-de-acesso-a-dados-apos-alegado-ataque-informatico/",
+    "checkedOn": "2026-12-25"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "disputed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "finance"
+  ],
+  "countries": [
+    "PT"
   ],
   "tags": [
     "ransomware",
@@ -46,19 +53,20 @@
     "ransomlook": "n0n|Fidelidade"
   },
   "references": [
-    "https://www.ransomlook.io/group/n0n"
+    "https://www.ransomlook.io/group/n0n",
+    "https://eco.sapo.pt/2026/12/24/fidelidade-sem-evidencias-de-acesso-a-dados-apos-alegado-ataque-informatico/"
   ],
   "texts": {
     "en": {
-      "title": "Fidelidade ransomware attack (n0n, 2026)",
-      "summary": "Fidelidade was named on the n0n data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Fidelidade: n0n extortion claim, insurer finds no sign of access",
+      "summary": "Portuguese insurer Fidelidade was named on the n0n data-leak (extortion) site on 23 December 2026, as RansomLook recorded it; the listing threatened to publish customer data on 29 December, ECO reported. On 24 December Fidelidade told the Lusa agency that it had received a message from a criminal group claiming to hold information on a small number of its customers, but that its analyses so far had found no evidence of unauthorised access; it said it had opened a deeper investigation with cybersecurity specialists and tightened access controls and monitoring."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Fidelidade (n0n, 2026)",
-      "summary": "Fidelidade a été désigné sur le site de fuite (extorsion) du groupe n0n le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Fidelidade : revendication d'extorsion de n0n, l'assureur ne voit pas d'accès",
+      "summary": "L'assureur portugais Fidelidade a été inscrit le 23 décembre 2026 sur le site de fuite (extorsion) du groupe n0n, comme l'a relevé RansomLook ; l'annonce menaçait de publier des données de clients le 29 décembre, selon ECO. Le 24 décembre, Fidelidade a indiqué à l'agence Lusa avoir reçu un message d'un groupe criminel affirmant détenir des informations sur un petit nombre de ses clients, mais que ses analyses n'avaient à ce stade relevé aucune preuve d'accès non autorisé ; elle dit avoir ouvert une enquête approfondie avec des spécialistes en cybersécurité et renforcé ses contrôles d'accès et sa surveillance."
     }
   },
   "publishedAt": "2026-12-23T12:00:00.000Z",
   "createdAt": "2026-12-24T05:55:39.300Z",
-  "updatedAt": "2026-12-24T05:55:39.300Z"
+  "updatedAt": "2026-12-25T09:00:00.000Z"
 }

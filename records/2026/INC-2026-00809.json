@@ -8,8 +8,9 @@
   "disclosedOn": "2026-11-08",
   "occurredOn": "2026-10-28",
   "classification": {
-    "confidence": "reported",
+    "confidence": "confirmed",
     "impact": "data-theft",
+    "vector": "vulnerability-exploit",
     "responseStatus": "ongoing"
   },
   "sectors": [
@@ -27,7 +28,12 @@
     "customer-data"
   ],
   "figures": {
-    "peopleAffected": 7700000
+    "peopleAffected": 8752552
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "disrupted": true
   },
   "rated": "PB:H/PS:1/OB:L/OS:1/SB:N/SS:0/H:P-PRI1+O-FUN1",
   "victim": {
@@ -51,12 +57,13 @@
   "references": [
     "https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers/",
     "https://privacyneedle.com/data-breaches/iris-ohyama-cloud-breach-exposes-7m-customers/",
-    "https://www.newsbytesapp.com/news/science/japanese-retailer-reports-data-breach-affecting-7-7-million-people/story"
+    "https://www.newsbytesapp.com/news/science/japanese-retailer-reports-data-breach-affecting-7-7-million-people/story",
+    "https://www.security-next.com/194687"
   ],
   "texts": {
     "en": {
-      "title": "Iris Ohyama cloud breach may expose data of up to 7.7 million Iris Plaza shoppers (2026)",
-      "summary": "Japanese homeware maker Iris Ohyama said unauthorised access to a third-party cloud service used by its Iris Plaza online store may have exposed the personal data of as many as 7.7 million people.",
+      "title": "Iris Ohyama: Iris Plaza review-feature flaw exposes up to 8.75M people",
+      "summary": "Japanese homeware maker Iris Ohyama said in November 2026 that unauthorised access to a third-party cloud service used by its Iris Plaza online store may have exposed the personal data of up to 7.7 million people. According to Security NEXT on 24 December, the forensic investigation found that attackers had exploited a vulnerability in the site's review-posting function to plant a malicious file, found on 28 October, and raised the count to up to about 8.75 million: 5,844,429 members including former ones (names, addresses, phone numbers, emails, gender, dates of birth and passwords), 2,903,544 guest buyers and campaign entrants, and 4,579 people who sent enquiries through the site of its Unidy home centres. The site and related systems were taken offline.",
       "body": "On **8 November 2026**, **Iris Ohyama** — the Sendai-based Japanese manufacturer and retailer of home appliances and household goods — was reported to have suffered a data breach affecting up to **7.7 million people** through its **Iris Plaza** online store. The company discovered a suspicious file in a third-party cloud service used by Iris Plaza, confirmed that an outside party had gained unauthorised access, and suspended the store and related systems as a precaution on 28 October. It notified Japan's Personal Information Protection Commission and the police the following day.\n\n## What was exposed\n\nThe affected cloud service held customer records that may include full names, physical addresses, phone numbers, email addresses, gender and dates of birth, along with account passwords for some users. Iris Ohyama estimates the breach touches roughly **5.8 million registered and former members** of the Iris Plaza store and an additional **1.9 million non-members**, for a potential total of up to 7.7 million people, though it stresses that the exact figures are still being confirmed. Passwords for active registered members were stored in encrypted form, no passwords were held for former members, and no credit card information was kept in the affected service.\n\n## Why it matters\n\nEven without payment-card data, the combination of names, contact details and dates of birth is more than enough to power targeted phishing and social-engineering campaigns against a very large customer base. Iris Ohyama has not identified the perpetrators and says it has received no direct communication from them. As of 5 November it had seen no reports of the exposed information being misused or of financial losses tied to the breach, and its investigation remained ongoing.\n\nThe company urged customers to stay alert to suspicious emails and messages, and advised anyone who had reused their Iris Plaza password on other services to change those credentials immediately.",
       "timeline": [
         {
@@ -78,8 +85,8 @@
       ]
     },
     "fr": {
-      "title": "Une fuite cloud chez Iris Ohyama pourrait exposer les données de 7,7 millions de clients d'Iris Plaza (2026)",
-      "summary": "Le fabricant japonais d'articles ménagers Iris Ohyama a indiqué qu'un accès non autorisé à un service cloud tiers utilisé par sa boutique en ligne Iris Plaza pourrait avoir exposé les données personnelles de jusqu'à 7,7 millions de personnes.",
+      "title": "Iris Ohyama : faille des avis d'Iris Plaza, jusqu'à 8,75 M de personnes exposées",
+      "summary": "Le fabricant japonais d'articles ménagers Iris Ohyama a indiqué en novembre 2026 qu'un accès non autorisé à un service cloud tiers utilisé par sa boutique en ligne Iris Plaza pourrait avoir exposé les données personnelles de jusqu'à 7,7 millions de personnes. Selon Security NEXT le 24 décembre, l'enquête technique a établi que les attaquants avaient exploité une vulnérabilité de la fonction de dépôt d'avis du site pour y installer un fichier malveillant, découvert le 28 octobre, et porté le décompte à environ 8,75 millions au plus : 5 844 429 membres, anciens compris (noms, adresses, téléphones, e-mails, sexe, dates de naissance et mots de passe), 2 903 544 acheteurs sans compte et participants à des campagnes, et 4 579 personnes ayant écrit via le site de ses magasins de bricolage Unidy. Le site et les systèmes liés ont été mis hors ligne.",
       "body": "Le **8 novembre 2026**, **Iris Ohyama** — le fabricant et distributeur japonais d'appareils électroménagers et d'articles ménagers basé à Sendai — a été signalé comme victime d'une fuite de données touchant jusqu'à **7,7 millions de personnes** via sa boutique en ligne **Iris Plaza**. L'entreprise a découvert un fichier suspect dans un service cloud tiers utilisé par Iris Plaza, confirmé qu'un tiers avait obtenu un accès non autorisé, puis suspendu la boutique et les systèmes associés par précaution le 28 octobre. Elle a signalé l'incident à la Commission japonaise de protection des informations personnelles et à la police le lendemain.\n\n## Ce qui a été exposé\n\nLe service cloud concerné contenait des dossiers clients pouvant inclure les noms complets, adresses postales, numéros de téléphone, adresses e-mail, le sexe et les dates de naissance, ainsi que les mots de passe de certains utilisateurs. Iris Ohyama estime que la fuite concerne environ **5,8 millions de membres actuels et anciens** de la boutique Iris Plaza et **1,9 million de non-membres** supplémentaires, soit un total potentiel de 7,7 millions de personnes, tout en soulignant que les chiffres exacts restent à confirmer. Les mots de passe des membres inscrits actifs étaient stockés sous forme chiffrée, aucun mot de passe n'était conservé pour les anciens membres, et aucune information de carte bancaire n'était enregistrée dans le service concerné.\n\n## Pourquoi c'est important\n\nMême sans données de carte de paiement, la combinaison des noms, coordonnées et dates de naissance suffit largement à alimenter des campagnes ciblées d'hameçonnage et d'ingénierie sociale visant une très large base de clients. Iris Ohyama n'a pas identifié les auteurs et affirme n'avoir reçu aucune communication directe de leur part. Au 5 novembre, elle n'avait constaté aucun signalement d'utilisation abusive des informations exposées ni de pertes financières liées à la fuite, et son enquête se poursuivait.\n\nL'entreprise a exhorté ses clients à se méfier des e-mails et messages suspects, et a conseillé à toute personne ayant réutilisé son mot de passe Iris Plaza sur d'autres services de modifier immédiatement ces identifiants.",
       "timeline": [
         {
@@ -103,5 +110,5 @@
   },
   "publishedAt": "2026-11-08T12:00:00.000Z",
   "createdAt": "2026-11-27T23:27:26.471Z",
-  "updatedAt": "2026-11-28T01:38:06.794Z"
+  "updatedAt": "2026-12-25T06:30:00.000Z"
 }

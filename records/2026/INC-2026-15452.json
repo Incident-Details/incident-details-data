@@ -19,6 +19,9 @@
   "countries": [
     "JP"
   ],
+  "figures": {
+    "peopleAffected": 14507
+  },
   "harm": {
     "data": "stolen",
     "sensitivity": "credentials",
@@ -46,19 +49,20 @@
   ],
   "references": [
     "https://www.release.tdnet.info/inbs/140120261221500200.pdf",
-    "https://basicinc.jp/"
+    "https://basicinc.jp/",
+    "https://www.release.tdnet.info/inbs/140120261224503078.pdf"
   ],
   "texts": {
     "en": {
       "title": "Basic: ferret One flaw used to take clients' integration credentials",
-      "summary": "Basic, the Tokyo company behind the ferret One marketing platform, said on 21 December 2026 that a third party had exploited a weakness in ferret One between 27 November and 17 December to obtain the credentials customers had stored to connect external services, affecting 106 customer sites so far. On 17 December the stolen credentials were used to reach some customers' external service environments and Basic's own Salesforce environment, from which emails, activity and enquiry histories and leads with personal data of customers, prospects and employees were read; Salesforce suspended Basic's connected app the same day. Basic blocked the route and released a fix on 18 December, asked customers to revoke credentials and reported to the Personal Information Protection Commission on 21 December; the number of people affected is still being established."
+      "summary": "Basic, the Tokyo company behind the ferret One marketing platform, said on 21 December 2026 that a third party had exploited a weakness in ferret One between 27 November and 17 December to obtain the credentials customers had stored to connect external services. On 17 December the stolen credentials were used to reach some customers' external service environments and Basic's own Salesforce environment; Salesforce suspended Basic's connected app the same day, and Basic released a fix on 18 December and reported to the Personal Information Protection Commission. In a second report on 24 December it put the customer sites whose integration credentials were taken at 110 (106 earlier), added settings of 23 sites' non-personal services and details of 27 customer staff stored for Salesforce integration, and said emails, activity and enquiry histories of 14,507 customers, prospects and others were read from its Salesforce environment."
     },
     "fr": {
       "title": "Basic : une faille de ferret One livre les identifiants de ses clients",
-      "summary": "Basic, la société tokyoïte qui édite la plateforme marketing ferret One, a annoncé le 21 décembre 2026 qu'un tiers avait exploité une faiblesse de ferret One entre le 27 novembre et le 17 décembre pour obtenir les identifiants que les clients y avaient enregistrés pour relier des services externes, ce qui concerne pour l'instant 106 sites clients. Le 17 décembre, ces identifiants ont servi à accéder aux environnements de services externes de certains clients et à l'environnement Salesforce de Basic, d'où ont été lus des e-mails, historiques d'activité et de demandes et des prospects contenant des données personnelles de clients, prospects et salariés ; Salesforce a suspendu le même jour l'application connectée de Basic. Basic a bloqué la voie d'accès et publié un correctif le 18 décembre, demandé aux clients de révoquer leurs identifiants et prévenu la Commission de protection des informations personnelles le 21 décembre ; le nombre de personnes touchées reste à établir."
+      "summary": "Basic, la société tokyoïte qui édite la plateforme marketing ferret One, a annoncé le 21 décembre 2026 qu'un tiers avait exploité une faiblesse de ferret One entre le 27 novembre et le 17 décembre pour obtenir les identifiants que les clients y avaient enregistrés pour relier des services externes. Le 17 décembre, ces identifiants ont servi à accéder aux environnements de services externes de certains clients et à l'environnement Salesforce de Basic ; Salesforce a suspendu le jour même l'application connectée de Basic, qui a publié un correctif le 18 décembre et prévenu la Commission de protection des informations personnelles. Dans un deuxième rapport du 24 décembre, elle porte à 110 (contre 106) les sites clients dont les identifiants d'intégration ont été pris, ajoute les paramètres de services sans données personnelles de 23 sites et les coordonnées de 27 responsables clients stockées pour l'intégration Salesforce, et indique que les e-mails, historiques d'activité et de demandes de 14 507 clients, prospects et autres personnes ont été lus dans son environnement Salesforce."
     }
   },
   "publishedAt": "2026-12-22T09:44:07.854Z",
   "createdAt": "2026-12-22T09:44:07.855Z",
-  "updatedAt": "2026-12-22T09:44:07.855Z"
+  "updatedAt": "2026-12-25T06:30:00.000Z"
 }

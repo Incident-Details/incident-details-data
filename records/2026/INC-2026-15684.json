@@ -16,7 +16,10 @@
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "administrative-services"
+  ],
+  "countries": [
+    "CH"
   ],
   "tags": [
     "ransomware",
@@ -46,19 +49,20 @@
     "ransomlook": "falcon|Adecco Group AG"
   },
   "references": [
-    "https://www.ransomlook.io/group/falcon"
+    "https://www.ransomlook.io/group/falcon",
+    "https://www.escudodigital.com/ciberseguridad/adecco-investiga-un-ciberataque-de-falcon-tras-sendas-brechas-de-datos-en-francia-y-belgica.html"
   ],
   "texts": {
     "en": {
-      "title": "Adecco Group AG ransomware attack (Falcon, 2026)",
-      "summary": "Adecco Group AG was named on the Falcon data-leak (extortion) site on 23 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Adecco Group: Falcon extortion claim, company investigating",
+      "summary": "Swiss staffing group Adecco Group AG was named on the Falcon data-leak (extortion) site on 23 December 2026, as RansomLook recorded it; the group said it held company information and threatened publication around 26 December without saying what data or which units were involved. A spokesperson told the Swiss agency AWP that the company was aware of a potential cybersecurity incident, had activated its specialist team and had seen no service disruption so far, Escudo Digital reported on 24 December; Adecco did not say whether data had been accessed or taken."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Adecco Group AG (Falcon, 2026)",
-      "summary": "Adecco Group AG a été désigné sur le site de fuite (extorsion) du groupe Falcon le 23 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Adecco Group : revendication d'extorsion de Falcon, le groupe enquête",
+      "summary": "Le groupe suisse de travail temporaire Adecco Group AG a été inscrit le 23 décembre 2026 sur le site de fuite (extorsion) du groupe Falcon, comme l'a relevé RansomLook ; le groupe affirme détenir des informations de l'entreprise et menace de les publier vers le 26 décembre, sans préciser les données ni les entités concernées. Un porte-parole a indiqué à l'agence suisse AWP que l'entreprise avait connaissance d'un potentiel incident de cybersécurité, avait mobilisé son équipe spécialisée et n'avait constaté aucune interruption de service à ce stade, selon Escudo Digital le 24 décembre ; Adecco n'a pas dit si des données avaient été consultées ou dérobées."
     }
   },
   "publishedAt": "2026-12-23T12:00:00.000Z",
   "createdAt": "2026-12-24T05:55:36.286Z",
-  "updatedAt": "2026-12-24T05:55:36.286Z"
+  "updatedAt": "2026-12-25T09:00:00.000Z"
 }
