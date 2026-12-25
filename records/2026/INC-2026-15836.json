@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15836",
+  "state": "published",
+  "source": {
+    "key": "id:2026-12-15-nonghyup-mall",
+    "hash": "359988ee71a707a73b08bd1645f6f75bacb81878dd4246c86520be2ca5828a11"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Nonghyup Mall"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51508",
+      "name": "Nonghyup Mall"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210360",
+    "https://www.nbntv.co.kr/news/articleView.html?idxno=4029380",
+    "https://apps.apple.com/us/app/id1299985508"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nonghyup Mall: customers' card and account data leaked in hack",
+      "summary": "Nonghyup Mall (NH싱씽몰), the online shop run by the e-commerce division of NongHyup Economic Holdings, a subsidiary of the National Agricultural Cooperative Federation, posted an apology on 15 December 2026 confirming that an illegal outside access to its systems on the evening of 10 December leaked some customers' personal data. The data leaked or possibly leaked include names, IDs, member numbers, phone numbers, orderers' names and addresses, account holders and account numbers, card numbers with expiry dates and CVC codes, dates of birth, passwords and agricultural-voucher details; the shop says passwords, card data and account numbers were encrypted and the decryption key was not leaked. It blocked the access, reset affected customers' passwords and reported to KISA and the Personal Information Protection Commission. The number of customers affected was not given."
+    },
+    "fr": {
+      "title": "Nonghyup Mall : données de cartes et de comptes de clients fuitées après un piratage",
+      "summary": "Nonghyup Mall (NH싱씽몰), boutique en ligne exploitée par la division e-commerce de NongHyup Economic Holdings, filiale de la Fédération nationale des coopératives agricoles de Corée, a publié le 15 décembre 2026 des excuses confirmant qu'un accès extérieur illégal à ses systèmes le soir du 10 décembre avait fait fuiter des données personnelles d'une partie de ses clients. Les données fuitées ou susceptibles de l'être comprennent noms, identifiants, numéros de membre, téléphones, noms et adresses des acheteurs, titulaires et numéros de comptes, numéros de carte avec date d'expiration et code CVC, dates de naissance, mots de passe et données de bons alimentaires ; la boutique indique que mots de passe, données de carte et numéros de compte étaient chiffrés et que la clé de déchiffrement n'a pas fuité. Elle a bloqué l'accès, réinitialisé les mots de passe des clients touchés et alerté la KISA et la Commission de protection des informations personnelles. Le nombre de clients touchés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T16:11:25.660Z",
+  "createdAt": "2026-12-25T16:11:25.660Z",
+  "updatedAt": "2026-12-25T16:11:25.660Z"
+}

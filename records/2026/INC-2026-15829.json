@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-15829",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-katschbergbahnen",
+    "hash": "3094240bdb777ad4ad4e2b70a20267d72e2716cd8158f52263e293e399d7500d"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-12-01",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "AT"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Katschbergbahnen"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51503",
+      "name": "Katschbergbahnen"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51102",
+      "name": "e-Liberty"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15432",
+      "createdAt": "2026-12-25T16:11:23.998Z"
+    }
+  ],
+  "references": [
+    "https://planetski.eu/2026/12/12/cyber-attack-on-some-salzburg-ski-companies/",
+    "https://fuitesinfos.fr/article/2026-12-09-e-liberty"
+  ],
+  "texts": {
+    "en": {
+      "title": "Katschberg lifts: named among e-Liberty clients hit by its breach",
+      "summary": "The Katschberg lift operator in Carinthia is named by PlanetSKI and Fuites Infos, citing Austrian media from 9 December 2026, among the ski-area clients affected when attackers copied part of an e-Liberty backup holding data of its business clients on the night of 1 to 2 December. Data held for online ski-pass buyers include names, contact details and ticket orders. The operator has not published a notice, and the number of customers concerned is not known."
+    },
+    "fr": {
+      "title": "Remontées du Katschberg : citées parmi les clients d'e-Liberty touchés",
+      "summary": "L'exploitant des remontées du Katschberg, en Carinthie, est cité par PlanetSKI et Fuites Infos, d'après la presse autrichienne du 9 décembre 2026, parmi les domaines clients touchés lorsque des attaquants ont copié dans la nuit du 1er au 2 décembre une partie d'une sauvegarde d'e-Liberty contenant des données de ses clients professionnels. Les données des acheteurs de forfaits en ligne comprennent noms, coordonnées et commandes. L'exploitant n'a publié aucune notification et le nombre de clients concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-25T16:11:23.993Z",
+  "createdAt": "2026-12-25T16:11:23.994Z",
+  "updatedAt": "2026-12-25T16:11:23.994Z"
+}

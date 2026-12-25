@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15830",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-compagnie-du-mont-blanc",
+    "hash": "07562902ed9a718b356428ca1143b323f7d60d2f914fe3ea938fc17495651441"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-02",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Compagnie du Mont-Blanc"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51504",
+      "name": "Compagnie du Mont-Blanc"
+    }
+  ],
+  "references": [
+    "https://www.the-ski-guru.com/2026/12/15/chamonix-les-saisies-data-warnings/",
+    "https://fuitesinfos.fr/article/2026-12-09-e-liberty"
+  ],
+  "texts": {
+    "en": {
+      "title": "Compagnie du Mont-Blanc: Chamonix ski-pass customers' data at risk at two suppliers",
+      "summary": "Mont-Blanc Natural Resort, the Compagnie du Mont-Blanc brand that runs the Chamonix ski areas, alerted customers on 11 December 2026 after unauthorised access was detected at two of its IT suppliers on 2 and 8 December. Names, email addresses, phone numbers, pass numbers and information on gift cards and credits may have been accessed or copied; bank details and passwords were not affected and ski passes remain valid. It did not name the suppliers, and the press link to the e-Liberty attack of the same week is unconfirmed. The number of customers concerned is not known."
+    },
+    "fr": {
+      "title": "Compagnie du Mont-Blanc : des données de clients des forfaits de Chamonix exposées chez deux prestataires",
+      "summary": "Mont-Blanc Natural Resort, marque de la Compagnie du Mont-Blanc qui exploite les domaines de Chamonix, a alerté ses clients le 11 décembre 2026 après la détection d'accès non autorisés chez deux de ses prestataires informatiques les 2 et 8 décembre. Noms, adresses e-mail, téléphones, numéros de forfaits et informations sur les cartes cadeaux et avoirs ont pu être consultés ou copiés ; les coordonnées bancaires et les mots de passe ne sont pas touchés et les forfaits restent valables. Elle n'a pas nommé ces prestataires, et le lien avec l'attaque d'e-Liberty de la même semaine n'est pas confirmé. Le nombre de clients concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-25T16:11:24.079Z",
+  "createdAt": "2026-12-25T16:11:24.080Z",
+  "updatedAt": "2026-12-25T16:11:24.080Z"
+}

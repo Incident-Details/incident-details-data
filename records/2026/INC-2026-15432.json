@@ -2,13 +2,13 @@
   "id": "INC-2026-15432",
   "state": "published",
   "source": {
-    "key": "id:2026-12-20-e-liberty",
-    "hash": "10f0db3c29e02b7a50e8b77bf5bb2e39aa26b4a4b14f4fde47d8c4c5bfda2fa9"
+    "key": "id:2026-12-09-e-liberty",
+    "hash": "4db4e255c8248c290dc2a96cd755bad6078acaef4449196d6f4df928ab178043"
   },
   "eventKey": "chain:id-2026-12-20-e-liberty",
-  "disclosedOn": "2026-12-20",
+  "disclosedOn": "2026-12-09",
   "occurredOn": "2026-12-01",
-  "confirmedOn": "2026-12-20",
+  "confirmedOn": "2026-12-09",
   "classification": {
     "confidence": "confirmed",
     "impact": "data-theft"
@@ -17,6 +17,8 @@
     "information"
   ],
   "countries": [
+    "CH",
+    "AT",
     "FR"
   ],
   "harm": {
@@ -36,22 +38,50 @@
       "role": "affected",
       "ref": "ORG-51103",
       "name": "Remontées mécaniques de La Clusaz"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51145",
+      "name": "Société des 3 Vallées"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51500",
+      "name": "Bad Kleinkirchheimer Bergbahnen"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51501",
+      "name": "Domaines skiables des Saisies"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51502",
+      "name": "SECMH"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51503",
+      "name": "Katschbergbahnen"
     }
   ],
   "references": [
+    "https://fuitesinfos.fr/article/2026-12-09-e-liberty",
+    "https://planetski.eu/2026/12/12/cyber-attack-on-some-salzburg-ski-companies/",
+    "https://erfolg.com/skipass-online-gekauft-datenklau-trifft-kaerntner-skigebiete/",
     "https://www.cyberattaque.org/la-clusaz-les-donnees-des-skieurs-exposees-apres-une-cyberattaque/"
   ],
   "texts": {
     "en": {
-      "title": "e-Liberty: ski-pass sales provider's customer database accessed",
-      "summary": "e-Liberty, a Swiss-founded provider of online and kiosk ski-pass sales used by many European ski areas, was hit by a cyberattack on the night of 1 to 2 December 2026 in which an unauthorised person reached a customer database, according to a notice sent by the La Clusaz ski lifts and reported by Cyberattaque.org on 20 December 2026. The data that may have been viewed and copied are names, email addresses, phone numbers, postal addresses, order histories and ski-pass numbers; no bank data was stored there. Cyberattaque.org reports that several French and foreign resorts are concerned; their number and the number of skiers affected are not known."
+      "title": "e-Liberty: part of a backup with ski-pass buyers' data copied",
+      "summary": "e-Liberty, the Neuchâtel-based group that runs online and kiosk ski-pass sales for ski areas in Europe and Canada, was attacked on the night of 1 to 2 December 2026. According to Austrian press reports from 9 December, the attackers reached a backup copy holding data of about 200 of its business clients, mainly ski areas and leisure sites, at its Salzburg company e-Liberty GmbH, and copied part of it; e-Liberty filed a police complaint and suspects artificial intelligence was used. The data concerned are names, email and postal addresses, phone numbers, order histories and ski-pass numbers; bank data were not stored there. Clients that told their customers include Bad Kleinkirchheim in Austria and La Clusaz, Les Saisies, Les Contamines-Montjoie and the Courchevel and Méribel areas in France. e-Liberty has published no statement, and the number of skiers affected is not known."
     },
     "fr": {
-      "title": "e-Liberty : la base clients du prestataire de vente de forfaits de ski consultée",
-      "summary": "e-Liberty, prestataire fondé en Suisse de vente en ligne et en borne de forfaits de ski utilisé par de nombreux domaines européens, a subi une cyberattaque dans la nuit du 1er au 2 décembre 2026 au cours de laquelle une personne non autorisée a accédé à une base de données clients, selon une notification des remontées mécaniques de La Clusaz rapportée par Cyberattaque.org le 20 décembre 2026. Les données susceptibles d'avoir été consultées et copiées sont les noms, e-mails, téléphones, adresses postales, historiques de commandes et numéros de forfaits ; aucune donnée bancaire n'y était stockée. Selon Cyberattaque.org, plusieurs stations françaises et étrangères sont concernées ; leur nombre et celui des skieurs touchés ne sont pas connus."
+      "title": "e-Liberty : une partie d'une sauvegarde contenant des données d'acheteurs de forfaits copiée",
+      "summary": "e-Liberty, groupe basé à Neuchâtel qui gère la vente en ligne et en borne de forfaits de ski pour des domaines en Europe et au Canada, a été attaqué dans la nuit du 1er au 2 décembre 2026. Selon la presse autrichienne du 9 décembre, les attaquants ont atteint, dans sa société salzbourgeoise e-Liberty GmbH, une copie de sauvegarde contenant des données d'environ 200 de ses clients professionnels, surtout des stations et des sites de loisirs, et en ont copié une partie ; e-Liberty a porté plainte et soupçonne l'usage d'une intelligence artificielle. Les données concernées sont noms, adresses e-mail et postales, téléphones, historiques de commandes et numéros de forfaits ; aucune donnée bancaire n'y était stockée. Parmi les clients qui ont prévenu leurs clients figurent Bad Kleinkirchheim en Autriche et, en France, La Clusaz, Les Saisies, Les Contamines-Montjoie ainsi que Courchevel et Méribel. e-Liberty n'a publié aucun communiqué et le nombre de skieurs touchés n'est pas connu."
     }
   },
   "publishedAt": "2026-12-22T09:44:06.299Z",
   "createdAt": "2026-12-22T09:44:06.299Z",
-  "updatedAt": "2026-12-22T09:44:06.299Z"
+  "updatedAt": "2026-12-25T16:11:23.857Z"
 }

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15835",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-27-longrun-planning",
+    "hash": "5e64d5b763187e3365e71dafa11e4ca78886ae8a5c7d3bf7588bae3911d9320d"
+  },
+  "disclosedOn": "2026-11-27",
+  "occurredOn": "2026-11-26",
+  "confirmedOn": "2026-11-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Longrun Planning"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51507",
+      "name": "Longrun Planning"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/21/57107.html",
+    "https://longrun.biz/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Longrun Planning: all members' data of the Confetti ticketing service leaked",
+      "summary": "Longrun Planning, which runs the Confetti (カンフェティ) ticket-sales service, announced on 27 November 2026 that a third party had gained unauthorised access to the Confetti servers, after it noticed suspicious access to its systems on 26 November, and that member data had leaked. For all members, including former members, email addresses, login IDs, names, phone numbers, postcodes and dates of birth leaked or may have leaked; for some members, addresses, gender and partial card numbers with brand, expiry date and cardholder name; and for some Confetti card members, passwords. In its third report on 7 December the company said it had resumed the service and was contacting the members concerned; the number of people affected was not given."
+    },
+    "fr": {
+      "title": "Longrun Planning : les données de tous les membres du service de billetterie Confetti ont fuité",
+      "summary": "Longrun Planning, qui exploite le service de vente de billets Confetti (カンフェティ), a annoncé le 27 novembre 2026 qu'un tiers avait accédé sans autorisation aux serveurs de Confetti, après avoir constaté le 26 novembre des accès suspects à ses systèmes, et que des données de membres avaient fuité. Pour tous les membres, anciens compris, adresses e-mail, identifiants, noms, téléphones, codes postaux et dates de naissance ont fuité ou pu fuiter ; pour une partie des membres, adresses, sexe et numéros de carte partiels avec marque, date d'expiration et titulaire ; et pour une partie des titulaires de la carte Confetti, mots de passe. Dans son troisième rapport du 7 décembre, l'entreprise a indiqué avoir rouvert le service et contacter les membres concernés ; le nombre de personnes touchées n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T16:11:25.587Z",
+  "createdAt": "2026-12-25T16:11:25.587Z",
+  "updatedAt": "2026-12-25T16:11:25.587Z"
+}

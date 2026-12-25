@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15833",
+  "state": "published",
+  "source": {
+    "key": "id:2026-10-01-starts-publishing",
+    "hash": "f7847cc1ffd9fa1c79476bb3b0bf7122d40486c57be60be79762013e7af6d6fe"
+  },
+  "disclosedOn": "2026-10-01",
+  "occurredOn": "2026-09-26",
+  "confirmedOn": "2026-10-01",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 442779
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Starts Publishing"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51505",
+      "name": "Starts Publishing"
+    }
+  ],
+  "references": [
+    "https://ascii.jp/en/elem/000/004/439/4439488/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Starts Publishing: up to 442,779 OZmall members' details possibly viewed",
+      "summary": "Starts Publishing, which runs the OZmall booking and lifestyle site, said its system department detected a large volume of unauthorised access to its servers on 26 September 2026; it suspended the pages concerned and reported to the Personal Information Protection Commission on 28 September. In its second report on 1 October it said the email addresses of up to 442,779 members and some former members, and for some of them names and prefectures, may have been viewed, revising the first report's figure of 447,610. There is no evidence that phone numbers or full addresses were viewed, and card data, handled by an external payment system, were not involved."
+    },
+    "fr": {
+      "title": "Starts Publishing : les données de 442 779 membres d'OZmall au plus ont pu être consultées",
+      "summary": "Starts Publishing, qui exploite le site de réservation et de style de vie OZmall, a indiqué que son service informatique avait détecté le 26 septembre 2026 un grand volume d'accès non autorisés à ses serveurs ; il a suspendu les pages concernées et a alerté la Commission de protection des informations personnelles le 28 septembre. Dans son deuxième rapport du 1er octobre, il a précisé que les adresses e-mail de 442 779 membres et anciens membres au plus, et pour certains leurs noms et préfectures, avaient pu être consultées, chiffre révisé par rapport aux 447 610 du premier rapport. Rien n'indique que des téléphones ou adresses complètes aient été consultés, et les données de carte, gérées par un prestataire de paiement externe, ne sont pas concernées."
+    }
+  },
+  "publishedAt": "2026-12-25T16:11:25.398Z",
+  "createdAt": "2026-12-25T16:11:25.399Z",
+  "updatedAt": "2026-12-25T16:11:25.399Z"
+}

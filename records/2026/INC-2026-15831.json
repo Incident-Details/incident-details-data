@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-15831",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-domaines-skiables-des-saisies",
+    "hash": "08e222746f47c56ba083458cf489f8bbe119db0ca1cb98cb4973af3116c757ef"
+  },
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-12-01",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Domaines skiables des Saisies"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51501",
+      "name": "Domaines skiables des Saisies"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51102",
+      "name": "e-Liberty"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15432",
+      "createdAt": "2026-12-25T16:11:24.224Z"
+    }
+  ],
+  "references": [
+    "https://www.the-ski-guru.com/2026/12/15/chamonix-les-saisies-data-warnings/",
+    "https://fuitesinfos.fr/article/2026-12-09-e-liberty"
+  ],
+  "texts": {
+    "en": {
+      "title": "Les Saisies: ski-pass customers' data at risk at e-Liberty",
+      "summary": "The Domaines skiables des Saisies, which runs the Les Saisies ski area in Savoie, notified customers on 14 December 2026 that an intruder had reached the systems of e-Liberty, its online ski-pass provider, on the night of 1 to 2 December and may have copied customer information. The data potentially involved are names, postal and email addresses, phone numbers, pass holders' dates of birth, order history and amounts, and customer-account details including pass numbers; bank data were not affected. It advised customers to change their password on its website and informed the CNIL. The number of customers concerned is not known."
+    },
+    "fr": {
+      "title": "Les Saisies : des données de clients des forfaits exposées chez e-Liberty",
+      "summary": "Les Domaines skiables des Saisies, en Savoie, ont informé leurs clients le 14 décembre 2026 qu'un intrus avait accédé dans la nuit du 1er au 2 décembre aux systèmes d'e-Liberty, leur prestataire de vente de forfaits en ligne, et avait pu copier des informations clients. Sont potentiellement concernés les noms, adresses postales et e-mail, téléphones, dates de naissance des porteurs de forfaits, historiques et montants des commandes et informations des comptes clients, numéros de forfaits compris ; les données bancaires ne sont pas touchées. Le domaine conseille de changer de mot de passe sur son site et a informé la CNIL. Le nombre de clients concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-25T16:11:24.218Z",
+  "createdAt": "2026-12-25T16:11:24.219Z",
+  "updatedAt": "2026-12-25T16:11:24.219Z"
+}

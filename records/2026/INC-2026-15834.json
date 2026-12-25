@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15834",
+  "state": "published",
+  "source": {
+    "key": "id:2026-11-22-hankan",
+    "hash": "82d9fdc1a89f618736001d1ce9add24583009320668f26d1e2a543c5ca3e08d4"
+  },
+  "disclosedOn": "2026-11-22",
+  "occurredOn": "2026-11-20",
+  "confirmedOn": "2026-11-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Hankan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51506",
+      "name": "Hankan"
+    }
+  ],
+  "references": [
+    "https://hankan.kr/notice?article=14",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210351"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hankan: event-rental platform's database and decryption settings taken",
+      "summary": "Hankan, a Korean platform for renting event and exhibition equipment, said in a notice of 22 November 2026 that an outside party exploited a server configuration error on 20 November to take its database, together with the settings file used to decrypt protected data; the first confirmed leaks were at about 13:20 (vendor service) and 14:24 (shop), and it learned of them at about 19:40. Members' email addresses, names, phone numbers, one-way hashed passwords and business registration numbers, order details with contacts, installation addresses and floor plans, refund account numbers and vendors' settlement account numbers were exposed, and two members' resident registration numbers were in uploaded documents. Hankan blocked all existing passwords and reported to the Personal Information Protection Commission and KISA. The number of people affected was not given."
+    },
+    "fr": {
+      "title": "Hankan : la base de données et la configuration de déchiffrement d'une plateforme de location dérobées",
+      "summary": "Hankan, plateforme coréenne de location de matériel pour événements et salons, a indiqué dans un avis du 22 novembre 2026 qu'un tiers avait exploité une erreur de configuration de serveur le 20 novembre pour emporter sa base de données ainsi que le fichier de configuration servant à déchiffrer les données protégées ; les premières fuites confirmées datent d'environ 13 h 20 (service des vendeurs) et 14 h 24 (boutique), et elle en a eu connaissance vers 19 h 40. Adresses e-mail, noms, téléphones, mots de passe hachés et numéros d'entreprise des membres, détails des commandes avec contacts, adresses d'installation et plans, numéros de compte de remboursement et comptes de règlement des vendeurs ont été exposés, et les numéros d'identité de deux membres figuraient dans des documents déposés. Hankan a bloqué tous les anciens mots de passe et alerté la Commission de protection des informations personnelles et la KISA. Le nombre de personnes touchées n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-25T16:11:25.506Z",
+  "createdAt": "2026-12-25T16:11:25.507Z",
+  "updatedAt": "2026-12-25T16:11:25.507Z"
+}

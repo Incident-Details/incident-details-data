@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-15828",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-bad-kleinkirchheimer-bergbahnen",
+    "hash": "e3ae84d3995d26897391d95e51c0fbaaf9d377d65bb21781eb4f9ae59dfb06e2"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-12-01",
+  "confirmedOn": "2026-12-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "AT"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Bad Kleinkirchheimer Bergbahnen"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51500",
+      "name": "Bad Kleinkirchheimer Bergbahnen"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51102",
+      "name": "e-Liberty"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15432",
+      "createdAt": "2026-12-25T16:11:23.165Z"
+    }
+  ],
+  "references": [
+    "https://planetski.eu/2026/12/12/cyber-attack-on-some-salzburg-ski-companies/",
+    "https://erfolg.com/skipass-online-gekauft-datenklau-trifft-kaerntner-skigebiete/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bad Kleinkirchheim lifts: online ticket buyers' data at risk at e-Liberty",
+      "summary": "The Bad Kleinkirchheim mountain railways in Carinthia emailed customers about a security incident at e-Liberty, the IT provider behind their online ticket shop, after attackers copied part of a backup holding data of e-Liberty's business clients on the night of 1 to 2 December 2026, Austrian media reported from 9 December. Names, contact details and ticket-order information may be affected; the company says its own webshop was not compromised and payment data and passwords were not affected. The number of customers concerned is not known."
+    },
+    "fr": {
+      "title": "Remontées de Bad Kleinkirchheim : des données d'acheteurs en ligne exposées chez e-Liberty",
+      "summary": "Les remontées mécaniques de Bad Kleinkirchheim, en Carinthie, ont informé leurs clients par e-mail d'un incident de sécurité chez e-Liberty, prestataire de leur billetterie en ligne, après que des attaquants ont copié dans la nuit du 1er au 2 décembre 2026 une partie d'une sauvegarde contenant des données des clients professionnels d'e-Liberty, selon la presse autrichienne à partir du 9 décembre. Noms, coordonnées et informations de commande de billets peuvent être concernés ; l'entreprise indique que sa boutique n'a pas été compromise et que les données de paiement et les mots de passe ne sont pas touchés. Le nombre de clients concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-25T16:11:23.142Z",
+  "createdAt": "2026-12-25T16:11:23.143Z",
+  "updatedAt": "2026-12-25T16:11:23.143Z"
+}

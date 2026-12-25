@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-15832",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-secmh",
+    "hash": "9a4f99476f9692a0abd80ffc69451e31a701c2b8add8f0da1fda12250a7f18c6"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-01",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "SECMH"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51502",
+      "name": "SECMH"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51102",
+      "name": "e-Liberty"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15432",
+      "createdAt": "2026-12-25T16:11:24.370Z"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/les-contamines-montjoie-les-donnees-des-skieurs-menacees-par-une-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Les Contamines-Montjoie: skiers' data at risk at e-Liberty",
+      "summary": "SECMH, which runs the Les Contamines-Montjoie ski area in Haute-Savoie, emailed customers that an unauthorised person reached the systems of e-Liberty, the provider of its online ski-pass shop, on 2 December 2026, Cyberattaque.org reported on 25 December. Names, email and postal addresses, phone numbers and order histories with products, dates and amounts may have been viewed or copied; bank data are not concerned because payments go through another provider. SECMH saw no fraudulent use so far, advised customers to change their password and notified the CNIL. The number of customers concerned is not known."
+    },
+    "fr": {
+      "title": "Les Contamines-Montjoie : des données de skieurs exposées chez e-Liberty",
+      "summary": "La SECMH, qui exploite le domaine skiable des Contamines-Montjoie en Haute-Savoie, a informé ses clients par e-mail qu'une personne non autorisée avait accédé le 2 décembre 2026 aux systèmes d'e-Liberty, prestataire de sa boutique en ligne de forfaits, a rapporté Cyberattaque.org le 25 décembre. Noms, adresses e-mail et postales, téléphones et historiques de commandes (produits, dates, montants) ont pu être consultés ou copiés ; les données bancaires ne sont pas concernées car les paiements passent par un autre prestataire. La SECMH dit n'avoir constaté aucune utilisation frauduleuse, conseille de changer de mot de passe et a notifié la CNIL. Le nombre de clients concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-25T16:11:24.365Z",
+  "createdAt": "2026-12-25T16:11:24.365Z",
+  "updatedAt": "2026-12-25T16:11:24.365Z"
+}
