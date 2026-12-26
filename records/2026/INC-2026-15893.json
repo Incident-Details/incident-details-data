@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15893",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:domarconstructiondevelopmentandinbarhotelyehudandarad",
+    "hash": "730abbf142b10b3aae594ade6a8adf98f2c87f84d8d90a082afff8362a36a12c"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51575",
+      "name": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad ransomware attack (Rhysida, 2026)",
+      "summary": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad was named on the Rhysida data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad (Rhysida, 2026)",
+      "summary": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:26.931Z",
+  "updatedAt": "2026-12-26T05:51:26.931Z"
+}

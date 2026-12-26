@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15876",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-evernode",
+    "hash": "02631c2087da277f7094b3a15dbfe5d30adb4f1741c9daf4eb28a783b1288e7e"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Evernode"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51557",
+      "name": "Evernode"
+    }
+  ],
+  "references": [
+    "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBER1hNQ1VLeGZXdV9OM1ZIV1Vmb0YtUjVZRFdWX2ZqNm1vWEZoRW4tR0FISHlRZkFMdkhHUWxCeDZHMVMzT3lIWlN5eFNPYkFhQ3VjeWg0TExSZU0xbmVYTjItSmJGVjd0aG9ma204bw?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQczNSV2lMQTBxeDQ5RS1TVUJBUm04R3pka0ZubHpWOERNeHk0Vm9qME1XZWVidkJRM195bTJWb1MzU2lCMnBuZkVpcWNwbjVjbUtDeDhxa1JkYkxFNlFrWHBZV2Y5YWFjVjdmWDJmaDZYd21LZlBoX1RKRVRBY1JhZjBEcFFoTkFwY3N6NGFmLTdCT01nb1pYUTZDb0VtVHZ6VmFVdm1Bbw?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBxcmI5WWwxZEs4eGdOd3RGaTBUUm93UjU2TWRBNUNQVy1sdXhxSDh2Nk9lZHptR0hfREFIU25Mc0RwOFc5dTRhRDJJNWFWUmlFVnJtMlJUQXc3MzhsZHhMa1FlV0NFSDhWZUdRWXBvX1NCZXJoa2tCcQ?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHRVpibDhpVEc0bEV4UHBaajREWEwyQ3I0Z0JwYzNydXBQbm13VVIzVnRwWVFaTEpYNkdTVkF4dV9RT3htRjZ3QVNLQXQ2amVuWjRDaHdSbEEzVHlDc1d0ZjR4bEtyUFdPMmg4QjVRSQ?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Evernode: host keys stolen, tokens drained, network to relaunch",
+      "summary": "Evernode, a decentralised hosting network built on the Xahau ledger, said on X on 24 December 2026 that an attacker had obtained private keys stored on its host servers and used them to move about 210,000 EVR and 592,000 XAH out of 2,044 host accounts, then exploited its registry to trigger unauthorized payouts of about 2.68 million EVR in roughly four hours, Cointelegraph reported. Cointelegraph valued the first drain at about $48,000. Evernode told holders not to buy EVR, asked an exchange to suspend trading, and said it would shut down and relaunch with new code and a new token based on a snapshot of balances taken before the attack."
+    },
+    "fr": {
+      "title": "Evernode : clés d'hôtes volées, jetons siphonnés, réseau relancé",
+      "summary": "Evernode, réseau d'hébergement décentralisé bâti sur le registre Xahau, a indiqué sur X le 24 décembre 2026 qu'un attaquant avait obtenu des clés privées stockées sur ses serveurs hôtes et s'en était servi pour sortir environ 210 000 EVR et 592 000 XAH de 2 044 comptes d'hôtes, puis avait exploité son registre pour déclencher en quatre heures environ des versements non autorisés d'environ 2,68 millions d'EVR, a rapporté Cointelegraph. Cointelegraph a évalué le premier détournement à environ 48 000 dollars. Evernode a demandé aux détenteurs de ne pas acheter d'EVR, a prié une plateforme d'échange de suspendre les transactions et annoncé sa fermeture puis une relance avec un nouveau code et un nouveau jeton fondé sur un instantané des soldes antérieur à l'attaque."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:54.749Z",
+  "createdAt": "2026-12-26T05:50:54.749Z",
+  "updatedAt": "2026-12-26T05:50:54.749Z"
+}

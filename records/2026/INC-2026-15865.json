@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15865",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-kentucky-fried-chicken-japan",
+    "hash": "634efe480beef2b3699d61f664edeaecf4f1971460e16687bacd6b4283b6b1bf"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "responseStatus": "ongoing",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 17450000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Kentucky Fried Chicken Japan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51545",
+      "name": "Kentucky Fried Chicken Japan"
+    }
+  ],
+  "references": [
+    "https://www.kfc.co.jp/notices/5fVyQ8CSOOJSgO4T7r2qVP",
+    "https://www.itmedia.co.jp/news/article/2612/24/2000004360/",
+    "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "KFC Japan: app member data taken via outside analytics service",
+      "summary": "Kentucky Fried Chicken Japan said in a notice on 23 December 2026 that a third party accessed a cloud data-analysis service run by an outside provider on 18 December, and that on 19 December it found customer data had been extracted. Up to about 17.45 million KFC app member records are in the scope of its review, which it stresses is not a confirmed count: member numbers, names, phone numbers, dates of birth, some email addresses, KFC prepaid card numbers with their PINs and linked Ponta and V point IDs. It says it holds no credit card numbers or app passwords, has suspended some KFC card functions, reported to the Personal Information Protection Commission, and is still checking whether employee data was also taken; the provider is not named."
+    },
+    "fr": {
+      "title": "KFC Japon : données des membres de l'appli volées via un prestataire",
+      "summary": "Kentucky Fried Chicken Japan a indiqué dans un avis du 23 décembre 2026 qu'un tiers avait accédé le 18 décembre à un service d'analyse de données en nuage exploité par un prestataire externe, et constaté le 19 décembre que des données clients avaient été extraites. Jusqu'à environ 17,45 millions de fiches de membres de l'appli KFC entrent dans le périmètre de son examen, qui n'est pas, souligne-t-elle, un nombre confirmé : numéro de membre, nom, téléphone, date de naissance, parfois l'e-mail, numéro et code PIN de la carte prépayée KFC et identifiants Ponta et V liés. Elle dit ne détenir ni numéros de carte bancaire ni mots de passe de l'appli, a suspendu certaines fonctions de la carte KFC, a prévenu la Commission de protection des informations personnelles et vérifie encore si des données d'employés ont aussi été prises ; le prestataire n'est pas nommé."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:53.628Z",
+  "createdAt": "2026-12-26T05:50:53.628Z",
+  "updatedAt": "2026-12-26T05:50:53.628Z"
+}

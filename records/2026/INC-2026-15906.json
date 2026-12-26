@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15906",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:lickingheightslocalschooldistrict",
+    "hash": "dac4d0dbf06441e69d5180385c1d4523ba9276078110211ff36cf8650973d990"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "education"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Licking Heights Local School District"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51588",
+      "name": "Licking Heights Local School District"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Licking Heights Local School District"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Licking Heights Local School District ransomware attack (TheGentlemen, 2026)",
+      "summary": "Licking Heights Local School District was named on the TheGentlemen data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Licking Heights Local School District (TheGentlemen, 2026)",
+      "summary": "Licking Heights Local School District a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:28.114Z",
+  "updatedAt": "2026-12-26T05:51:28.114Z"
+}

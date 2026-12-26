@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15922",
+  "state": "published",
+  "source": {
+    "key": "rl:rooklocker:niitkdfirstpart",
+    "hash": "54197f31f33d63cfa993c0181e4a8c16ec0e25e0e0f0424f4cfd1ab0edb39545"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rooklocker"
+  ],
+  "victim": {
+    "name": "NIITKD - First part"
+  },
+  "actorNames": [
+    "Rooklocker"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51604",
+      "name": "NIITKD - First part"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01643",
+      "name": "Rooklocker",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rooklocker|NIITKD - First part"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rooklocker"
+  ],
+  "texts": {
+    "en": {
+      "title": "NIITKD - First part ransomware attack (Rooklocker, 2026)",
+      "summary": "NIITKD - First part was named on the Rooklocker data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre NIITKD - First part (Rooklocker, 2026)",
+      "summary": "NIITKD - First part a été désigné sur le site de fuite (extorsion) du groupe Rooklocker le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:29.202Z",
+  "updatedAt": "2026-12-26T05:51:29.202Z"
+}

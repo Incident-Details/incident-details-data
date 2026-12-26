@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15882",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-coinbase",
+    "hash": "13e7b3b070d48b3fafbf8f8405d1636424086bd4070efde924303e0e4302cadb"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "victim": {
+    "name": "Coinbase"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-08104",
+      "name": "Coinbase"
+    }
+  ],
+  "references": [
+    "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+    "https://unwire.hk/2026/12/26/coinbase-christmas-deposit-bug-funds-theft/life-tech/crypto-blockchain/?utm_source=rss&utm_medium=rss&utm_campaign=coinbase-christmas-deposit-bug-funds-theft",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWmtFeEhKdnNwRjFDS182SzhKTXVLbVNRV0hGQUd2MEktVmlVdHhNbEswa0NPQS1UOUJuVXJTbUM4LXduQjZ2enNtR3IyWGt3RVlSZEhFbGZXVHl4ZTdwUU5CSkFGNGVtc2QtSUtxMXcwczBVSVhGaHREdFNVMjg4Y3ljNGlDZEVWVzJpRkxwZ0VfYWszUDFjYjBjN1RjNjhaM2FfTW5vUFBpUHlS0gGyAUFVX3lxTE5tdEVUdGlDNFNrZ1JmSVMwa3NPdTA4U1ZZZ1hSaFFiLXRUMGF2TUtQRFQwdFlFa2pKc19RSDlRMTVqLVUwVWFVRUxhU2o0VVR1blZKMXM0LVJmUTIzSGJxUHZ6VUtJZFFuMHZMZzhqOXgxWGpTaTduakdiczJxNTI1MkhETEYzNHY5NWZwblBNX05DOGsyQnBOaXNiX1BhNUxqYy13dGIzZEpDVlA1NkM1aEE?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNemx0c1NOTmphaTRwbU5JQmRrMGVEZENhQk1wWmRtWHJGUmdHYlJHcjNBaklQNWowWXR4QWp2TXhOdkMyZEhQMDVxeXdpcVY2NnVpNWdjNU5LX3JjbTk3aEV2aXVnWUwwOHE0SnN6NHR4RWRRRm9zR0F1U3ZVWTdkenVCODhHbEFfS2ludUtNTEVDaDZi?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Coinbase: deposit-processing bug exploited to take company funds",
+      "summary": "Coinbase said on X on 25 December 2026 that an attacker had exploited a bug in its deposit processing to take a small amount of the company's own cash, that the flaw was fixed, that there was no access to its systems or customer accounts and that customer funds were not affected; its chief information security officer Jeff Lunglhofer said the bug was detected that morning. On-chain analyst MLM flagged about $80 million in withdrawals over several hours, mostly USDC, and Lookonchain put the figure at $85.6 million, Cointelegraph and Unwire reported; Coinbase has not disclosed its loss or confirmed that these withdrawals are linked. The company said it is pursuing those responsible and working to recover the funds."
+    },
+    "fr": {
+      "title": "Coinbase : une faille du traitement des dépôts exploitée pour prendre des fonds",
+      "summary": "Coinbase a indiqué sur X le 25 décembre 2026 qu'un attaquant avait exploité un bogue de son traitement des dépôts pour s'emparer d'une petite partie de la trésorerie de l'entreprise, que la faille était corrigée, qu'il n'y avait eu aucun accès à ses systèmes ni aux comptes clients et que les fonds des clients n'étaient pas touchés ; son responsable de la sécurité des systèmes d'information, Jeff Lunglhofer, a précisé que le bogue avait été détecté le matin même. L'analyste on-chain MLM a relevé environ 80 millions de dollars de retraits en quelques heures, surtout en USDC, et Lookonchain a avancé 85,6 millions, ont rapporté Cointelegraph et Unwire ; Coinbase n'a ni chiffré sa perte ni confirmé le lien avec ces retraits. L'entreprise dit poursuivre les responsables et chercher à récupérer les fonds."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:55.487Z",
+  "createdAt": "2026-12-26T05:50:55.487Z",
+  "updatedAt": "2026-12-26T05:50:55.487Z"
+}

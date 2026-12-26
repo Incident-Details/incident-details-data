@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-15858",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-aikan",
+    "hash": "8f1e37dbc62ee9bc408b40453cf78902d4dc3735621302427a07536d7ec695b0"
+  },
+  "eventKey": "chain:id-2026-11-18-flatchr",
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-11-15",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Aïkan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-02896",
+      "name": "Aïkan"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-48838",
+      "name": "Flatchr"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13416",
+      "source": "https://frenchbreaches.com/alertes/aikan-cyberattaque-flatchr-fuite-donnees-candidats-recrutement-mxykvow1apczf9wfqti",
+      "createdAt": "2026-12-26T05:50:52.892Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/aikan-cyberattaque-flatchr-fuite-donnees-candidats-recrutement-mxykvow1apczf9wfqti"
+  ],
+  "texts": {
+    "en": {
+      "title": "Aïkan: job candidates' records exposed at Flatchr",
+      "summary": "Aïkan, a French company that manages insurance claims for insurers and brokers, told job candidates that an attacker used the candidate search tool of its recruitment software provider Flatchr for about twenty minutes on the night of 15 to 16 November 2026, FrenchBreaches reported on 22 December. Aïkan cannot tell which records were viewed and treats every candidate as concerned: names, email addresses, phone numbers, work history, training and skills, profile links, position sought and recruitment stage, and cover-letter text typed into forms. It says CV files, attachments, photos, postal addresses, passwords and bank details were not involved; no number of candidates has been given."
+    },
+    "fr": {
+      "title": "Aïkan : des fiches de candidats exposées chez Flatchr",
+      "summary": "Aïkan, société française de gestion de sinistres pour des assureurs et des courtiers, a informé des candidats qu'un attaquant avait utilisé pendant une vingtaine de minutes l'outil de recherche de candidats de son prestataire de recrutement Flatchr dans la nuit du 15 au 16 novembre 2026, a rapporté FrenchBreaches le 22 décembre. Aïkan ne peut pas déterminer quelles fiches ont été consultées et considère tous les candidats comme concernés : noms, e-mails, téléphones, parcours professionnel, formations et compétences, liens vers des profils, poste visé et étape du recrutement, et texte de lettre de motivation saisi en ligne. Selon elle, les CV, pièces jointes, photos, adresses postales, mots de passe et données bancaires ne sont pas concernés ; aucun nombre de candidats n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:52.886Z",
+  "createdAt": "2026-12-26T05:50:52.887Z",
+  "updatedAt": "2026-12-26T05:50:52.887Z"
+}

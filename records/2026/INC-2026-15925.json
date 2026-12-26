@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15925",
+  "state": "published",
+  "source": {
+    "key": "rl:pear:bigstartransportation",
+    "hash": "d4eb2cf92e2432c7efd44a18dfd76bde7fe7f34014d7aa56b8abd9a9b5ee1ea4"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "pear"
+  ],
+  "victim": {
+    "name": "Big Star Transportation"
+  },
+  "actorNames": [
+    "PEAR"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51607",
+      "name": "Big Star Transportation"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00252",
+      "name": "PEAR",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "pear|Big Star Transportation"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/pear"
+  ],
+  "texts": {
+    "en": {
+      "title": "Big Star Transportation ransomware attack (PEAR, 2026)",
+      "summary": "Big Star Transportation was named on the PEAR data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Big Star Transportation (PEAR, 2026)",
+      "summary": "Big Star Transportation a été désigné sur le site de fuite (extorsion) du groupe PEAR le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:29.407Z",
+  "updatedAt": "2026-12-26T05:51:29.407Z"
+}

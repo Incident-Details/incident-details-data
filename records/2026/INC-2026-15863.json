@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15863",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-inassur",
+    "hash": "94095ec5bad46160db510c0c540419b4a10633078e474a7596e9824003c915f8"
+  },
+  "disclosedOn": "2026-12-23",
+  "claim": {
+    "claimedOn": "2026-12-23"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Inassur"
+  },
+  "actorNames": [
+    "Guerre"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51542",
+      "name": "Inassur"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01640",
+      "name": "Guerre",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/ma-garantie-auto-visee-par-une-cyberattaque-les-donnees-des-automobilistes-exposees/"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc29tZmd3WENSdjJISEJHVFJybk0xbHdJMnowMWk3X054b3dyMlIwcE91MW9wYWQ2TG9WUWtTQjdUMHVXUUEwMlNjTDNyTkdlY0ZXVnkxLXBDb2M1ZDFKRzkxdTUzcWFfeUFPemtjbWlDMkRSTVVnT2ZSdWloY1BuZmdmU3F6TkxNR0U5aWZWV3dxQ0c5Q2p5Q20zQmc5WDdlQkhVaTdCU29HOWpxUDhnR19vdw?oc=5",
+    "https://www.cyberattaque.org/ma-garantie-auto-visee-par-une-cyberattaque-les-donnees-des-automobilistes-exposees/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ma Garantie Auto: hacker claims files from broker Inassur",
+      "summary": "A hacker using the alias Guerre claimed on 23 December 2026 to hold more than 160,000 records from Ma Garantie Auto, a used-car breakdown warranty sold by the broker Inassur, including an SQL extract tied to an Inassur subdomain, Cyberattaque.org reported. A sample it obtained holds email addresses, phone numbers, licence plates, VINs and vehicle details, and a claims file with contract and claim numbers, garages, failures, coverage decisions and amounts. Neither Inassur nor the insurer Seyna had commented; the number of distinct customers and the origin of the data are unknown."
+    },
+    "fr": {
+      "title": "Ma Garantie Auto : un pirate revendique des fichiers du courtier Inassur",
+      "summary": "Un pirate se faisant appeler Guerre a affirmé le 23 décembre 2026 détenir plus de 160 000 lignes de Ma Garantie Auto, garantie panne mécanique pour véhicules d'occasion vendue par le courtier Inassur, dont un extrait SQL lié à un sous-domaine d'Inassur, a rapporté Cyberattaque.org. Un échantillon qu'il a obtenu contient e-mails, téléphones, plaques d'immatriculation, numéros VIN et caractéristiques des véhicules, ainsi qu'un fichier de sinistres avec numéros de contrat et de dossier, garages, pannes, décisions de prise en charge et montants. Ni Inassur ni l'assureur Seyna ne s'étaient exprimés ; le nombre de clients distincts et l'origine des données ne sont pas connus."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:53.391Z",
+  "createdAt": "2026-12-26T05:50:53.391Z",
+  "updatedAt": "2026-12-26T05:50:53.391Z"
+}

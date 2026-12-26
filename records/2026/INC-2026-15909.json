@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15909",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:luederlarkinhunter",
+    "hash": "3d0aea7c18b3324a0a1567632fe1ebf9f0cca64bad527efa6052645459c85398"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Lueder Larkin Hunter"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51591",
+      "name": "Lueder Larkin Hunter"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Lueder Larkin Hunter"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lueder Larkin Hunter ransomware attack (TheGentlemen, 2026)",
+      "summary": "Lueder Larkin Hunter was named on the TheGentlemen data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Lueder Larkin Hunter (TheGentlemen, 2026)",
+      "summary": "Lueder Larkin Hunter a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:28.318Z",
+  "updatedAt": "2026-12-26T05:51:28.318Z"
+}

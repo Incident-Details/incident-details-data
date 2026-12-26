@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15901",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:venteclifesystems",
+    "hash": "411b369f13ac23a8e61a445fee811411fe2e43a80b201d4db981f601eef3c819"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Ventec Life Systems"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51583",
+      "name": "Ventec Life Systems"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Ventec Life Systems"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ventec Life Systems ransomware attack (Rhysida, 2026)",
+      "summary": "Ventec Life Systems was named on the Rhysida data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Ventec Life Systems (Rhysida, 2026)",
+      "summary": "Ventec Life Systems a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:27.741Z",
+  "updatedAt": "2026-12-26T05:51:27.741Z"
+}

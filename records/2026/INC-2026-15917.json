@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-15917",
+  "state": "published",
+  "source": {
+    "key": "rl:memory-hole:agerit",
+    "hash": "1f172a9c1bd0fecdc403ec20c6b0e654171bdad997fa4886c47a0557069ddfd5"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "CZ"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "memoryhole"
+  ],
+  "victim": {
+    "name": "agerit.cz"
+  },
+  "actorNames": [
+    "Memory Hole"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51599",
+      "name": "agerit.cz"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01627",
+      "name": "Memory Hole",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "memory hole|agerit.cz"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/memory%20hole"
+  ],
+  "texts": {
+    "en": {
+      "title": "agerit.cz ransomware attack (Memory Hole, 2026)",
+      "summary": "agerit.cz was named on the Memory Hole data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre agerit.cz (Memory Hole, 2026)",
+      "summary": "agerit.cz a été désigné sur le site de fuite (extorsion) du groupe Memory Hole le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:28.861Z",
+  "updatedAt": "2026-12-26T05:51:53.664Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15930",
+  "state": "published",
+  "source": {
+    "key": "rl:everest:hamiltoninsurancegroup",
+    "hash": "c6a29eab6132d103edf306222211a3f0c35012c18e02d8aa256597cfc82161ad"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "everest"
+  ],
+  "victim": {
+    "name": "Hamilton Insurance Group"
+  },
+  "actorNames": [
+    "Everest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51612",
+      "name": "Hamilton Insurance Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00200",
+      "name": "Everest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "everest|Hamilton Insurance Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/everest"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hamilton Insurance Group ransomware attack (Everest, 2026)",
+      "summary": "Hamilton Insurance Group was named on the Everest data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Hamilton Insurance Group (Everest, 2026)",
+      "summary": "Hamilton Insurance Group a été désigné sur le site de fuite (extorsion) du groupe Everest le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:29.766Z",
+  "updatedAt": "2026-12-26T05:51:29.766Z"
+}

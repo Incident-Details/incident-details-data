@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-15855",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-toyoko-inn",
+    "hash": "f959e66cb2b6054397cdee26eb37129c88f299ffb3c3e6a207a6f5a0b57b3330"
+  },
+  "disclosedOn": "2026-12-17",
+  "occurredOn": "2026-12-05",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "JP",
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Toyoko Inn"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51534",
+      "name": "Toyoko Inn"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51526",
+      "name": "ActiValues"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210489",
+    "https://activalues.com/articles/news/personal-information-incident-202612-01"
+  ],
+  "texts": {
+    "en": {
+      "title": "Toyoko Inn: guest enquiry data exposed at form provider ActiValues",
+      "summary": "Japanese hotel chain Toyoko Inn said on its Korean website on 17 December 2026 that personal data of guests may have leaked after unauthorised access, confirmed on 5 December, to a system run by its contractor ActiValues, DailySecu reported. Guests who used the check-in time change, payment error report or foreign-language enquiry services between 13 April and 5 December 2026 may have had their names, phone numbers, emails and enquiry content exposed; Toyoko Inn has not given a number. ActiValues, whose talkappi form service was hit, attributes the access to a program flaw and says 210 companies and 629 facilities are concerned."
+    },
+    "fr": {
+      "title": "Toyoko Inn : demandes de clients exposées chez le prestataire ActiValues",
+      "summary": "La chaîne hôtelière japonaise Toyoko Inn a indiqué sur son site coréen le 17 décembre 2026 que des données de clients avaient pu fuiter après un accès non autorisé, constaté le 5 décembre, à un système exploité par son sous-traitant ActiValues, a rapporté DailySecu. Les clients ayant utilisé entre le 13 avril et le 5 décembre 2026 les services de changement d'heure d'arrivée, de signalement d'erreur de paiement ou de demande en langue étrangère ont pu voir exposés leur nom, téléphone, e-mail et le contenu de leur demande ; Toyoko Inn n'a pas donné de chiffre. ActiValues, dont le service de formulaires talkappi a été touché, attribue l'accès à un défaut de programme et fait état de 210 entreprises et 629 établissements concernés."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:52.471Z",
+  "createdAt": "2026-12-26T05:50:52.471Z",
+  "updatedAt": "2026-12-26T05:50:52.471Z"
+}

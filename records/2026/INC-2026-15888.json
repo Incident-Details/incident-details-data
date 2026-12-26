@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15888",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-snappi",
+    "hash": "dfa2a370dc2a2625d184c00432376c5adad528b925347f1f1071bc7ab9434f26"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "GR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Snappi"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51571",
+      "name": "Snappi"
+    }
+  ],
+  "references": [
+    "https://www.insider.gr/epiheiriseis/438188/snappi-kybernoepithesi-stin-psifiaki-trapeza-endehetai-na-ehoyn-epireastei"
+  ],
+  "texts": {
+    "en": {
+      "title": "Snappi: digital bank says data of 20,737 customers may be affected",
+      "summary": "Greek digital bank Snappi announced on 25 December 2026 that it had suffered a cybersecurity breach on 24 December and that, on its investigation so far, data of 20,737 customers may have been affected, Insider.gr reported. Depending on the customer, the data may include full name, tax number, contact details, address or date of birth, and account, transaction, loan or card details, in a few cases an ID or passport number, and sometimes data of people who sent money to Snappi customers; Snappi says passwords, PINs, card security codes and readable full card numbers were not included. It says its services work normally, it has no sign that customers' money was affected, it informed the competent regulators and the customers concerned, and it is working with outside security experts."
+    },
+    "fr": {
+      "title": "Snappi : la banque numérique dit que 20 737 clients peuvent être touchés",
+      "summary": "La banque numérique grecque Snappi a annoncé le 25 décembre 2026 avoir subi une violation de sécurité le 24 décembre et que, selon son enquête à ce stade, les données de 20 737 clients pourraient être concernées, a rapporté Insider.gr. Selon les clients, il peut s'agir du nom complet, du numéro fiscal, des coordonnées, de l'adresse ou de la date de naissance, de données de compte, de transactions, de prêt ou de carte, dans quelques cas d'un numéro de carte d'identité ou de passeport, et parfois de données de personnes ayant envoyé de l'argent à des clients de Snappi ; la banque affirme que mots de passe, codes PIN, cryptogrammes et numéros de carte complets lisibles n'en font pas partie. Elle indique que ses services fonctionnent normalement, qu'aucun indice ne montre que l'argent des clients a été touché, qu'elle a informé les régulateurs compétents et les clients concernés, et qu'elle travaille avec des experts en sécurité externes."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:55.940Z",
+  "createdAt": "2026-12-26T05:50:55.941Z",
+  "updatedAt": "2026-12-26T05:50:55.941Z"
+}

@@ -1,0 +1,79 @@
+{
+  "id": "INC-2026-15872",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-antai",
+    "hash": "99f55f04eccd4763efa1aed3a4c36bf193db8570b097bf9928c69000b7a8c94a"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 2731067
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "financial",
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Agence nationale de traitement automatisé des infractions"
+  },
+  "actorNames": [
+    "Angel_Batista"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51553",
+      "name": "Agence nationale de traitement automatisé des infractions"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01589",
+      "name": "Angel_Batista",
+      "basis": "self-claimed",
+      "source": "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/"
+    }
+  ],
+  "references": [
+    "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/",
+    "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS1I5WlJPeUI1NHp4Y1d4bVV4dzBEeFMxRVExVVp2RUZpUVNnaWR6VVJaZ2N0bWIxQlZhSWY3aDMxS1psaGMwQ0h1TjMtVUtvWEJhYTdsNmRvN0d5azcyNzF2NmNVdEJ4dWhqc2M4dFdYcmJqMGFkTWQwZ0REcWhFRmFqeGdISWRUNEpF?oc=5",
+    "https://news.google.com/rss/articles/CBMixwJBVV95cUxQb1dzVllpc3BidGdwd09VOUV6THoxdTR4ZHEyQ29jaU1UYjNPTWVNWGxvc0ExdjNrOVhGM0gxV1VWcFZKY3h6eW9SRTVqR2NFVGtxUUM5QmV2UVJoWjhWRTN6aURHT0R4c3hxNzJMalBFVnBqbFFnQUFWQWlUSEQwY2tBeHIzd3U5QzhXbjduX0ZDTm1oQmVhNXBvX2NhM2lJTExYRFdfZUdPYllQZG5PQm9jSXd6czh5bUN1bjJOUUF2M2dja29zbkc5S3NacU1faVhfSFdldnZ4S1lPanlRVkpFSUMwNUdFT05DRkRNSkNYNUJLaUFZbmlXTjRQUnIyVUxaZGM5Y3VmODJjNWpPcE9oLUlha1owYzYtTXBPZUpqSVBfOVFOeDJwY1IyZkFoZk56cFBaS2JSbVVhdUM0b2Zmck5peEE?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbk8tdEdnUXc2VGtudlU3dXk2Ukh6VHB4WEEteVd0N244UGZaQnhsS3Y1LTRVSFdHVHJxb2tMVXRlTWh0SVBNdlhjZnY1djJyRUlFRWlmdGNMUUUwcmdFdVg4cXNTRnJ0am56OWw0cF9fc05TYTFGcXgtYTVRdjJmam81YnJNTFpxRG10TnFDR0JUVUZWZFNyZzdXcDIwaXRsVjZGUnd4Zw?oc=5",
+    "https://frenchbreaches.com/alertes/amendes-gouv-fr-antai-piratage-fuite-donnees-contraventions-my1nmgwwq8p34lcet4",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQczJBRlFLamtTVTF5bkFiNldrTkF0M0VvM3BaYzFuM3pIVkgyajdNYkdJd2tFTXA4R2NXOU9DeE5RM1ljY214UlRoZWY4QmJ3dDV6b2tSeU1hVnVGeC0tV2JpNDgtTmxoZG0wUlJtUnBVeGFjQ1JfaTRob1J5Z04yalJneUVaeWF1Z2UtbDRvNzAzcU5JOUd3VUQzdUxQUWhqMHFRZGdYOUNyT040N1Q4ei03SQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaE9tTjMtMWZkUmJWRXJWUHNyTFdheDZMUzJrOEJJbWxWWGFHSERUUkViZmZUbHA5eG9vZzNKM081d19XbkFmSGFVck5FdTVBT2JhSGItSy1WQXhsR0FHM19WbGNJVUVEbjVQNTRaQVFQbWVxUlp3NDFrVkhBbGhyTDR3czRLRnBEaENQci10MWt3T2VYWWwyUFI2cXk5cGNkY1pxX2RSWV83azcwQS1yV3N0bG1BQk5Cb1RIUzBFRzMzRU50bzluQ0JGZ2tSLXNtYlViR2NwQUZ4WU9hV29FVEpTMElKU1h4U3ctN1VvNA?oc=5",
+    "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+    "https://www.cyberattaque.org/cyberattaque-antai-2-7-millions-de-contraventions-diffusees-sur-le-darkweb/"
+  ],
+  "texts": {
+    "en": {
+      "title": "ANTAI: data on 2.7 million traffic fines posted on a crime forum",
+      "summary": "A hacker calling himself Angel_Batista posted on 24 December 2026 an archive he says comes from amendes.gouv.fr, the French fine-payment portal; FrenchBreaches counted 2,731,067 distinct fine references dated 2005 to 19 December 2026, with amounts, payment histories, transaction references and, in about 1.1 million cases, partly masked card numbers, card type and expiry date, but no names or full card numbers. The Interior Ministry suspended online payment as a precaution, said the data were hosted by a payment provider of the ANTAI and that no personal data were concerned at that stage; the Paris prosecutor opened an investigation and said ANSSI confirmed the compromise, Le Monde Informatique reported. The hacker's claim of billions more records is unverified."
+    },
+    "fr": {
+      "title": "ANTAI : les données de 2,7 millions d'amendes diffusées sur un forum",
+      "summary": "Un pirate se faisant appeler Angel_Batista a diffusé le 24 décembre 2026 une archive qu'il dit issue d'amendes.gouv.fr, le portail de paiement des amendes ; FrenchBreaches y a compté 2 731 067 références d'amendes distinctes datées de 2005 au 19 décembre 2026, avec montants, historiques de paiement, références de transactions et, pour environ 1,1 million de dossiers, numéro de carte partiellement masqué, type et date d'expiration, mais ni noms ni numéros de carte complets. Le ministère de l'Intérieur a suspendu le paiement en ligne par précaution, indiqué que les données étaient hébergées chez un prestataire de télépaiement de l'ANTAI et qu'aucune donnée personnelle n'était concernée à ce stade ; le parquet de Paris a ouvert une enquête et indiqué que l'ANSSI avait confirmé la compromission, selon Le Monde Informatique. L'affirmation du pirate sur des milliards d'autres lignes n'est pas vérifiée."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:54.418Z",
+  "createdAt": "2026-12-26T05:50:54.418Z",
+  "updatedAt": "2026-12-26T05:50:54.418Z"
+}

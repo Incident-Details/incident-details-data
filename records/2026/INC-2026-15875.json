@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15875",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-dias",
+    "hash": "bf23efeae72f10a7996182c73e1480de3b4c587ba3054b7334f1424c47fb7e6a"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "GR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "DIAS"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51556",
+      "name": "DIAS"
+    }
+  ],
+  "references": [
+    "https://www.insider.gr/eidiseis/438100/kybernoepithesi-sto-systima-dias-kanonika-oi-synallages",
+    "https://www.athensvoice.gr/epikairotita/ellada/1005720/kuvernoepithesi-sti-dias-sto-stohastro-prosopika-dedomena-politon/"
+  ],
+  "texts": {
+    "en": {
+      "title": "DIAS: small leak of names, tax numbers and IBANs after cyberattack",
+      "summary": "DIAS, the company that runs Greece's interbank payment system, announced on 24 December 2026 that it had detected on the morning of 21 December a cyberattack carried out with artificial-intelligence tools and had contained it quickly, Insider.gr reported. DIAS described a limited leak of personal data: full names, mobile phone numbers, tax identification numbers (AFM) and IBANs; it said payment services were working normally, that no money was lost or diverted and no account balances changed, and that it does not hold bank accounts itself. It gave no number of people affected and said its investigation continues."
+    },
+    "fr": {
+      "title": "DIAS : fuite limitée de noms, numéros fiscaux et IBAN après une cyberattaque",
+      "summary": "DIAS, la société qui exploite le système grec de paiements interbancaires, a annoncé le 24 décembre 2026 avoir détecté le matin du 21 décembre une cyberattaque menée avec des outils d'intelligence artificielle et l'avoir rapidement contenue, a rapporté Insider.gr. DIAS fait état d'une fuite limitée de données personnelles : nom complet, numéro de téléphone mobile, numéro d'identification fiscale (AFM) et IBAN ; elle affirme que les services de paiement fonctionnent normalement, qu'aucune somme n'a été perdue ou détournée, qu'aucun solde n'a été modifié et qu'elle ne détient elle-même aucun compte bancaire. Elle n'a pas donné de nombre de personnes concernées et indique que son enquête se poursuit."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:54.667Z",
+  "createdAt": "2026-12-26T05:50:54.668Z",
+  "updatedAt": "2026-12-26T05:50:54.668Z"
+}

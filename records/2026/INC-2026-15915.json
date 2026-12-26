@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15915",
+  "state": "published",
+  "source": {
+    "key": "rl:memory-hole:tangramint",
+    "hash": "a0e7cb9660ef0ce7b41b3caf75250265b133a56e0a942031eaf13faf044fbcfe"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "memoryhole"
+  ],
+  "victim": {
+    "name": "tangramint.com"
+  },
+  "actorNames": [
+    "Memory Hole"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51597",
+      "name": "tangramint.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01627",
+      "name": "Memory Hole",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "memory hole|tangramint.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/memory%20hole"
+  ],
+  "texts": {
+    "en": {
+      "title": "tangramint.com ransomware attack (Memory Hole, 2026)",
+      "summary": "tangramint.com was named on the Memory Hole data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre tangramint.com (Memory Hole, 2026)",
+      "summary": "tangramint.com a été désigné sur le site de fuite (extorsion) du groupe Memory Hole le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:28.724Z",
+  "updatedAt": "2026-12-26T05:51:28.724Z"
+}

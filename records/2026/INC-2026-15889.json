@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15889",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-suez",
+    "hash": "7841d66a989bdbfd3129d0e73903f5a3a1ae3872b0023ef737251f605934b28e"
+  },
+  "disclosedOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Suez"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51572",
+      "name": "Suez"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHZSSGY0bWJSeXVLdXRBVUEwaXBMRjhBcXRMdzF2WFd2WS1Xa2toSTFxVTlDMXpJdTh0TFJTQ3FkRWlTQVgyVGVEVkVwZW83WjkwTXFHNU02VEh4WjFIUExOUkdhYlZSV1loeTJZTlRWMFcxelZYbDBnUHI4RXFETWtodm1EWC1QOGc?oc=5",
+    "https://frenchbreaches.com/alertes/suez-cyberattaque-piratage-17-sites-eau-france-my2cqsirax8e1yqzv8h",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUmxENjV1cWFWbkFEclZPLXFoU2lSZDRRVnQ0cGhLUjFZbFlfb2s4OE5vS1Q5LTRFOG43Z0JEc0RSOFdpZnRYN1BUSVVhNHZqdUZvYTBtcXpUVTEzLVRabWItUkVZVV9ZRFh5LWtUWG5JdnBFY2xsYVp3VHVrZm9IZ2p1LUx4TzRUQWRXVnNpRm1WS2c3SnRWQlBORm1oTEFZcGhvQlpVeHRBR3Rf?oc=5",
+    "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+    "https://www.cyberattaque.org/cyberattaque-de-suez-les-services-en-ligne-paralyses-dans-de-nombreuses-villes/",
+    "https://frenchbreaches.com/blog/cyberattaque-suez-liste-villes-sites-eau-concernes"
+  ],
+  "texts": {
+    "en": {
+      "title": "Suez: water customers' online portals suspended after a cyberattack",
+      "summary": "Suez said on its websites that it temporarily suspended access to them after a cyberattack, leaving customers of many French water and sanitation services unable since 24 December 2026 to view or pay bills, submit meter readings or manage their accounts online, Cyberattaque.org and Le Monde Informatique reported. FrenchBreaches counted 27 portals unavailable on 26 December, including Tout sur mon eau and services in Calais, Dunkirk, Orléans, Dijon, Toulouse and Avignon. No disruption of drinking water and no theft of personal data had been confirmed; customer service centres stayed open and Suez has not described the attack."
+    },
+    "fr": {
+      "title": "Suez : les portails en ligne des abonnés à l'eau suspendus après une cyberattaque",
+      "summary": "Suez a indiqué sur ses sites avoir temporairement suspendu leur accès à la suite d'une cyberattaque, privant depuis le 24 décembre 2026 les abonnés de nombreux services d'eau et d'assainissement en France de la consultation ou du paiement de leurs factures, de la relève de compteur et de la gestion de leur compte en ligne, ont rapporté Cyberattaque.org et Le Monde Informatique. FrenchBreaches a compté 27 portails indisponibles le 26 décembre, dont Tout sur mon eau et des services de Calais, Dunkerque, Orléans, Dijon, Toulouse et Avignon. Aucune perturbation de la distribution d'eau potable ni aucun vol de données personnelles n'avait été confirmé ; les centres de service client restent ouverts et Suez n'a pas détaillé l'attaque."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:56.016Z",
+  "createdAt": "2026-12-26T05:50:56.016Z",
+  "updatedAt": "2026-12-26T05:50:56.016Z"
+}

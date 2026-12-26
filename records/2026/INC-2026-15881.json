@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15881",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-seoul-national-university-hospital",
+    "hash": "91da3b5a336f2aca4ee98d7fb2f988b52336fc319c4b76dd681a4af4d905883a"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-12",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Seoul National University Hospital"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51565",
+      "name": "Seoul National University Hospital"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51566",
+      "name": "Korea Payment Networks"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148241",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210490"
+  ],
+  "texts": {
+    "en": {
+      "title": "Seoul National University Hospital: card data leaked at payment vendor",
+      "summary": "Seoul National University Hospital said in a notice on 24 December 2026 that patient payment data leaked after an outsider accessed SmartRPA, the merchant service system of its outsourced card-payment provider Korea Payment Networks (KPN), on 12 December; KPN told the hospital on 23 December, BoanNews reported. For payments made at the hospital from January to March and in August 2026, some patient numbers and masked, encrypted card numbers were exposed, and for 2014 payments card numbers and expiry dates; the hospital says security codes and medical information were not included. It is notifying those affected by text message and has not given a count; KPN shut down the web service."
+    },
+    "fr": {
+      "title": "Hôpital universitaire national de Séoul : données de carte divulguées chez un prestataire",
+      "summary": "L'hôpital universitaire national de Séoul a indiqué dans un avis du 24 décembre 2026 que des données de paiement de patients avaient fuité après l'accès d'un tiers, le 12 décembre, à SmartRPA, le système de services aux commerçants de son prestataire de paiement par carte Korea Payment Networks (KPN) ; KPN l'a prévenu le 23 décembre, a rapporté BoanNews. Pour les paiements effectués à l'hôpital de janvier à mars et en août 2026, des numéros de patients et des numéros de carte masqués et chiffrés ont été exposés, et pour ceux de 2014 les numéros et dates d'expiration des cartes ; l'hôpital précise que les codes de sécurité et les informations médicales n'en font pas partie. Il prévient les personnes concernées par SMS et n'a donné aucun chiffre ; KPN a arrêté le service web."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:55.412Z",
+  "createdAt": "2026-12-26T05:50:55.413Z",
+  "updatedAt": "2026-12-26T05:50:55.413Z"
+}

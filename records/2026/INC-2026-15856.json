@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15856",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-institut-national-de-la-consommation",
+    "hash": "182988cc4357213151a2b2b4eeeca336b60b3f613254c75b21cb4d316783c41c"
+  },
+  "eventKey": "chain:id-2026-12-18-opper",
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Institut national de la consommation"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51535",
+      "name": "Institut national de la consommation"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51035",
+      "name": "Opper"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15390",
+      "source": "https://frenchbreaches.com/alertes/60-millions-consommateurs-cyberattaque-fuite-donnees-abonnes-opper-mxykr4glim6l1tc074c",
+      "createdAt": "2026-12-26T05:50:52.633Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/60-millions-consommateurs-cyberattaque-fuite-donnees-abonnes-opper-mxykr4glim6l1tc074c",
+    "https://frenchbreaches.com/blog/opper-cyberattaque-fuite-donnees-abonnes-presse-francaise"
+  ],
+  "texts": {
+    "en": {
+      "title": "60 Millions de consommateurs: subscriber data hit at its provider",
+      "summary": "The Institut national de la consommation, publisher of the consumer magazine 60 Millions de consommateurs, emailed subscribers on 21 December 2026 that its subscription-management provider was hit by a cyberattack on 18 December, giving unauthorised access to some subscribers' names, postal and email addresses and phone numbers, according to the notice published by FrenchBreaches. The institute says bank details and subscriptions are not affected and all subscriber passwords were reset as a precaution. It did not name the provider; FrenchBreaches identifies it as Opper, whose platform was attacked the same day, and no number of people concerned has been given."
+    },
+    "fr": {
+      "title": "60 Millions de consommateurs : des données d'abonnés touchées chez son prestataire",
+      "summary": "L'Institut national de la consommation, éditeur du magazine 60 Millions de consommateurs, a écrit à ses abonnés le 21 décembre 2026 que son prestataire de gestion des abonnements avait subi une cyberattaque le 18 décembre, permettant un accès non autorisé aux noms, adresses postales et e-mail et numéros de téléphone d'une partie des abonnés, selon la notification publiée par FrenchBreaches. L'institut indique que les données bancaires et les abonnements ne sont pas concernés et que tous les mots de passe des abonnés ont été réinitialisés par précaution. Il ne nomme pas le prestataire ; FrenchBreaches l'identifie comme Opper, dont la plateforme a été attaquée le même jour, et aucun nombre de personnes concernées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:52.627Z",
+  "createdAt": "2026-12-26T05:50:52.628Z",
+  "updatedAt": "2026-12-26T05:50:52.628Z"
+}

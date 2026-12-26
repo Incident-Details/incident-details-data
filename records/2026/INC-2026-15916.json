@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15916",
+  "state": "published",
+  "source": {
+    "key": "rl:memory-hole:biodiffusione",
+    "hash": "3c376b0d09a350429926d6af95476b626b18dfc883fdb500c613013921f3d67e"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "memoryhole"
+  ],
+  "victim": {
+    "name": "biodiffusione.net"
+  },
+  "actorNames": [
+    "Memory Hole"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51598",
+      "name": "biodiffusione.net"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01627",
+      "name": "Memory Hole",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "memory hole|biodiffusione.net"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/memory%20hole"
+  ],
+  "texts": {
+    "en": {
+      "title": "biodiffusione.net ransomware attack (Memory Hole, 2026)",
+      "summary": "biodiffusione.net was named on the Memory Hole data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre biodiffusione.net (Memory Hole, 2026)",
+      "summary": "biodiffusione.net a été désigné sur le site de fuite (extorsion) du groupe Memory Hole le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:28.793Z",
+  "updatedAt": "2026-12-26T05:51:28.793Z"
+}

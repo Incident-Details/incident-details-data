@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15891",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:instacart",
+    "hash": "19980222eea95b7455392c039858420bc2aa4ebbc019581aebd0eb5f9a4a90de"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "Instacart"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-21023",
+      "name": "Instacart"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|Instacart"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "Instacart ransomware attack (Emperador, 2026)",
+      "summary": "Instacart was named on the Emperador data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Instacart (Emperador, 2026)",
+      "summary": "Instacart a été désigné sur le site de fuite (extorsion) du groupe Emperador le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:26.718Z",
+  "updatedAt": "2026-12-26T05:51:26.718Z"
+}

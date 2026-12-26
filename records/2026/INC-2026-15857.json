@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15857",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-nexi",
+    "hash": "08dc3766da0fdc5bbf7e2ff92043e07283475a300ea44ebd799dd220f7527714"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "IT"
+  ],
+  "figures": {
+    "recordsAffected": 42000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Nexi"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51536",
+      "name": "Nexi"
+    }
+  ],
+  "references": [
+    "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
+    "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali",
+    "https://en.ilsole24ore.com/art/nexi-has-detected-unauthorised-access-to-one-of-our-systems-AJO0GvwC",
+    "https://www.cybersecurity360.it/nuove-minacce/attacco-ad-a2a-a-natale-chiariamo-le-conseguenze/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nexi: payment card data taken from one of its systems",
+      "summary": "Italian payments group Nexi published a notice on 21 December 2026 saying it had detected unauthorised access to one of its systems on 10 December and had established with a high degree of certainty that payment transaction data, including card details, had been taken; in a limited number of cases card security codes (CVV) were included, and in fewer cases contact details. In a clarification on 25 December reported by Il Sole 24 Ore, Nexi put the scope at card data from about 42,000 transactions and said it had informed the Italian data protection authority, the card networks and affected customers. Nexi has not said how the intruders got in or who they are."
+    },
+    "fr": {
+      "title": "Nexi : des données de cartes de paiement dérobées dans l'un de ses systèmes",
+      "summary": "Le groupe italien de paiement Nexi a publié le 21 décembre 2026 un avis indiquant avoir détecté le 10 décembre un accès non autorisé à l'un de ses systèmes et établi avec un haut degré de certitude que des données de transactions de paiement, dont des données de cartes, avaient été dérobées ; dans un nombre limité de cas, le cryptogramme (CVV) était inclus, et dans moins de cas encore des coordonnées. Dans une précision du 25 décembre rapportée par Il Sole 24 Ore, Nexi a chiffré l'ampleur à des données de cartes liées à environ 42 000 transactions et indiqué avoir informé l'autorité italienne de protection des données, les réseaux de cartes et les clients concernés. Nexi n'a dit ni comment les intrus sont entrés ni qui ils sont."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:52.731Z",
+  "createdAt": "2026-12-26T05:50:52.732Z",
+  "updatedAt": "2026-12-26T05:50:52.732Z"
+}

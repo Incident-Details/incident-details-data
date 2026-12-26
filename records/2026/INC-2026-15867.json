@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15867",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-mgen",
+    "hash": "68238a943e2101fb9c8b0318d46d9495ac43bbd420bf0ac7997ba47679e189ce"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "MGEN"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51547",
+      "name": "MGEN"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWmtyd0cxNkk1OXlabkZ1NDZfRHY5c1BpeEw5VUFXdHpZQUpzWDZmMUpxeGFyM2hiMkhyYVBNRzlRYVU5MS10eExuT2ZkMU5Ca0RYX1ExWHRpRDNxMnBBTXlBTmFQSlRrYjNhMDR3NFNlQ0xUQWpQNEJyNjdFbnhMMTA3UEVTTWtnSDEtTlRGVjlLM25MUDNMWFRZQ1RhNmJjNTdncnVhTjVRNlZjb2Y4?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeU1kTHJkc1lwTnQzb29Ib3I2NVRXVzlzMVNHWGMwNlNURUx2MWl2NXNuNFZ4R2xHMVZxLU9qeHZuYWtNR0t5NGwtTkR0eUpUaVhVd09ZMUtYUG91SGEzb0pSZl9IM204R2VtZ0RRdURlYjMwOXg2NmV0c1U0UzRpNzQ4VTExTGtGUy1LU0lFVVF3QVdDZkc0T3VxckR5M2FXbDg0aFVucE9IMmxU?oc=5",
+    "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+    "https://www.cyberattaque.org/cyberattaque-contre-la-mgen-les-donnees-sensibles-de-ses-adherents-compromises/"
+  ],
+  "texts": {
+    "en": {
+      "title": "MGEN: a few hundred member accounts accessed by intruders",
+      "summary": "French health mutual MGEN told members that it identified on 20 December 2026 a targeted attack in which intruders got around some security controls and reached personal areas, with a few hundred accounts potentially compromised, Cyberattaque.org reported on 24 December. Identity and contact details, social security numbers, contract and bank details and some benefit and reimbursement information may have been accessed, and beneficiaries attached to the accounts may also be concerned. MGEN says it cut the fraudulent access, strengthened authentication and notified the CNIL; it has not said whether data were copied."
+    },
+    "fr": {
+      "title": "MGEN : quelques centaines de comptes d'adhérents consultés par des intrus",
+      "summary": "La mutuelle MGEN a informé des adhérents avoir identifié le 20 décembre 2026 une attaque ciblée au cours de laquelle des intrus ont contourné certains dispositifs de sécurité et atteint des espaces personnels, quelques centaines de comptes étant potentiellement compromis, a rapporté Cyberattaque.org le 24 décembre. Données d'identité et de contact, numéros de sécurité sociale, informations de contrat et bancaires et une partie des prestations et remboursements ont pu être consultés, et des ayants droit rattachés aux comptes peuvent aussi être concernés. La MGEN indique avoir coupé les accès frauduleux, renforcé l'authentification et notifié la CNIL ; elle n'a pas précisé si des données ont été copiées."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:53.862Z",
+  "createdAt": "2026-12-26T05:50:53.862Z",
+  "updatedAt": "2026-12-26T05:50:53.862Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15861",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-endesa-energia",
+    "hash": "9ab6570422a255e4dfd520dc1936f03c13ef4ad1480d6dd4ce4427b978847961"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Endesa Energía"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51539",
+      "name": "Endesa Energía"
+    }
+  ],
+  "references": [
+    "https://www.eldiario.es/tecnologia/endesa-denuncia-ciberataque-proveedores-robo-datos-numeros-telefono-clientes_1_13757707.html",
+    "https://www.escudodigital.com/ciberseguridad/endesa-vuelve-a-sufrir-un-ciberataque-que-expone-los-dni-y-datos-personales-de-sus-clientes.html",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSHJjcVJvdi0yR2xXR19PRjVVWVM3R05HSjF1azNSd0NPNW13TTRRV2g3bWhGc3Zlb2JQc1dkUDF4dUNvd3FDajhXdmlaYWEzOWdzODdqSFBjSThiVkFoMGdZTUgyR09sLWFYZUZSZFpjVVo4WHFWTk9vUElVZUhSaExZOF80WXpiOWdqRGIwVHk5LTE0VTVKWQ?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Endesa Energía: customer data stolen at an e-signature provider",
+      "summary": "Spanish electricity retailer Endesa Energía began emailing customers on 23 December 2026 to say that an outside attack on the technology provider that handles its digital contract signing by email and SMS had led to the extraction of customers' personal data, Escudo Digital and the EFE agency reported. Endesa says names, surnames, phone numbers, email addresses and national ID (DNI) numbers were taken, including for customers of its regulated-market retailer Energía XXI, but no bank details; it learned of the incident on 9 December, notified the Spanish data protection agency (AEPD), and says its own systems were not affected and it has seen no fraudulent use. It has not named the provider or said how many customers are affected."
+    },
+    "fr": {
+      "title": "Endesa Energía : données clients volées chez un prestataire de signature électronique",
+      "summary": "Le fournisseur d'électricité espagnol Endesa Energía a commencé le 23 décembre 2026 à prévenir ses clients par e-mail qu'une attaque extérieure contre le prestataire technologique chargé de la signature numérique de ses contrats par e-mail et SMS avait permis d'extraire des données personnelles de clients, ont rapporté Escudo Digital et l'agence EFE. Selon Endesa, les noms, prénoms, numéros de téléphone, adresses e-mail et numéros de carte d'identité (DNI) ont été dérobés, y compris pour des clients de sa filiale au tarif réglementé Energía XXI, mais pas de données bancaires ; l'entreprise a appris l'incident le 9 décembre, l'a notifié à l'agence espagnole de protection des données (AEPD) et affirme que ses propres systèmes n'ont pas été touchés et qu'aucun usage frauduleux n'a été constaté. Elle n'a nommé ni le prestataire ni le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:53.146Z",
+  "createdAt": "2026-12-26T05:50:53.146Z",
+  "updatedAt": "2026-12-26T05:50:53.146Z"
+}

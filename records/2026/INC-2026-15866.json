@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-15866",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-koces",
+    "hash": "1170220a9bdd14c957eb0f46649df62db198bdb6ef534e309455df334f4cf937"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-12",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "KOCES"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51544",
+      "name": "KOCES"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51546",
+      "name": "Seoul Baek Hospital"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210469",
+    "https://www.boannews.com/news/articleView.html?idxno=148203"
+  ],
+  "texts": {
+    "en": {
+      "title": "KOCES: payment settlement system hacked, card numbers leaked",
+      "summary": "Korean card payment processor KOCES (Korea Credit Card Payment) said an outsider took over an administrator account of SmartRPA, a payment and settlement system for some merchants that it owns and Hanwoori IT runs for it, on 12 December 2026, and that it noticed on 16 December, DailySecu reported on 23 December. Customer numbers, names, encrypted card numbers and mobile numbers used for cash receipts leaked, and a decryption function was run; expiry dates and CVCs are not among the confirmed items, and patient numbers and names of medical institutions using the service, including a Seoul Baek Hospital system, were also exposed. KOCES reported to the FSS, the PIPC and KISA on 17 December, deleted the account and blocked overseas access; it says its VAN network was not affected and has not given a count."
+    },
+    "fr": {
+      "title": "KOCES : système de règlement des paiements piraté, numéros de carte divulgués",
+      "summary": "Le prestataire coréen de paiement par carte KOCES (Korea Credit Card Payment) a indiqué qu'un tiers avait pris le contrôle le 12 décembre 2026 d'un compte administrateur de SmartRPA, un système de paiement et de règlement pour certains commerçants qu'il possède et que Hanwoori IT exploite pour lui, et qu'il s'en était aperçu le 16 décembre, a rapporté DailySecu le 23 décembre. Numéros de client, noms, numéros de carte chiffrés et numéros de mobile servant aux reçus de caisse ont fuité, et une fonction de déchiffrement a été exécutée ; dates d'expiration et CVC ne figurent pas parmi les éléments confirmés, et les numéros et noms de patients d'établissements de santé clients, dont un système lié au Seoul Baek Hospital, ont aussi été exposés. KOCES a prévenu le FSS, la PIPC et la KISA le 17 décembre, supprimé le compte et bloqué les accès depuis l'étranger ; il affirme que son réseau VAN n'a pas été touché et n'a donné aucun chiffre."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:53.780Z",
+  "createdAt": "2026-12-26T05:50:53.780Z",
+  "updatedAt": "2026-12-26T05:50:53.780Z"
+}

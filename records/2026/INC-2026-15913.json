@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15913",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:bluestone",
+    "hash": "508f5eca46ab11ed3ed774b5f9ae10e4b8a3f458fb56a2eff20aee5e292bac95"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Blue Stone"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51595",
+      "name": "Blue Stone"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Blue Stone"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Blue Stone ransomware attack (TheGentlemen, 2026)",
+      "summary": "Blue Stone was named on the TheGentlemen data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Blue Stone (TheGentlemen, 2026)",
+      "summary": "Blue Stone a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:28.589Z",
+  "updatedAt": "2026-12-26T05:51:28.589Z"
+}

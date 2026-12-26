@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15896",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:gskintek",
+    "hash": "70508b491708ea0a0cbf8c9099e1127271bac0f659875a6a4185869bd68bad55"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "GSK InTek Co., Ltd"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51578",
+      "name": "GSK InTek Co., Ltd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|GSK InTek Co., Ltd"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "GSK InTek Co., Ltd ransomware attack (Qilin, 2026)",
+      "summary": "GSK InTek Co., Ltd was named on the Qilin data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre GSK InTek Co., Ltd (Qilin, 2026)",
+      "summary": "GSK InTek Co., Ltd a été désigné sur le site de fuite (extorsion) du groupe Qilin le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:27.183Z",
+  "updatedAt": "2026-12-26T05:51:27.183Z"
+}

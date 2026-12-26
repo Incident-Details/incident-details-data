@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15854",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-moneris-solutions",
+    "hash": "6ef9591e987f804426f7ea9fbde83b5c3253bd04bc5c68a086126a45179212f8"
+  },
+  "disclosedOn": "2026-12-14",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Moneris Solutions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-40030",
+      "name": "Moneris Solutions"
+    }
+  ],
+  "references": [
+    "https://status.moneris.com/",
+    "https://ca.finance.yahoo.com/news/dozens-businesses-affected-moneris-data-220256275.html",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSzdFY2ozNGs3ZzEzYWpETVdjUzZRbm9CZ3NqSXlxR185aEhWdG12VDFXVFdqZWZrbGZkUGx4UlJhYjN4a0VDV3NuMUhRem1YTWFtcU5aWjYyV0tOWGYza2pYUGhmbF81U3VpaDJqWW1fWlJJYlpPeXNLdzBvQ29NR2lKTXlHOEFXV1hIb2JHZm1zNTBsSllDZmFhNGtRZmNGT1dhY3ZfRzRmdEtXdXZn?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SUXI4Y0VzbWJHUHVyRlRtNEt2SzdGbG91WFFMNHE5SzRCVDV0a3ByTnl6MTFJWFFvX0pPeGxOdnNub0V3TDBaek5nMkVsenRXcGhVZlNuYWdiQ1lQWDhB?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUWs5ZkYyTE1YTkEtNVJBMkh0S015b2JzTFRvNXlySGcxZkJxOHVBV3VaSXdlZnZibC1idmxtYTZFQmJ3dkFUY2xjdkNzWGZ2WGtCUGxUV1cyeUNMVzNYWjRZRGp5Y2NKVGphQmRSSGllQ2lhN2RWUmxqQXhHUWZfUVdhRmZxZDVjUXFkc2c2ZGhCdw?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcnY1eDEtSVB3ZTlFTkdUcTNVV1pvR0Nyekd2QXNQdWlkRHYyNnFFcWFVQTVmcFc2eTJFemMyZ1NnRlRFbVh0ZG5kTlR6R2xXOHRjcnlySlVWZHgtSktaYmMyWVRpXzFtWTVMcThfYTZjVi1OZmRYZmJqX0E2LUVJcWVyVWN5QXNIczhNVXpSYzJTNHpDSUd6QTFxdw?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Moneris: merchant portal breached, some card data taken",
+      "summary": "Canadian payment processor Moneris said on its status page on 14 December 2026 that it had found unauthorized access to a limited number of its applications and took several portals offline as a precaution; on 16 and 18 December it said the access was confined to its Merchant Resource Centre and order management systems, and that payment and batch processing were not affected. A Moneris spokesperson later said certain merchant information and a very limited amount of consumer payment card and contact information were accessed and obtained by an unauthorized third party, the Financial Post reported on 24 December. The Canadian Federation of Independent Business said it had received several dozen complaints from businesses unable to process refunds, online or keyed-in sales, and asked for compensation; no count of affected merchants or cardholders has been given."
+    },
+    "fr": {
+      "title": "Moneris : portail marchand piraté, des données de cartes dérobées",
+      "summary": "Le processeur de paiements canadien Moneris a indiqué sur sa page d'état le 14 décembre 2026 avoir détecté un accès non autorisé à un nombre limité de ses applications et mis plusieurs portails hors ligne par précaution ; les 16 et 18 décembre, il a précisé que l'accès se limitait à son Centre de ressources pour les commerçants et à ses systèmes de gestion des commandes, et que le traitement des paiements et des lots n'était pas touché. Un porte-parole de Moneris a ensuite déclaré que certaines informations sur des commerçants et une quantité très limitée de données de cartes de paiement et de coordonnées de consommateurs avaient été consultées et obtenues par un tiers non autorisé, a rapporté le Financial Post le 24 décembre. La Fédération canadienne de l'entreprise indépendante dit avoir reçu plusieurs dizaines de plaintes de commerces incapables de traiter remboursements, ventes en ligne ou saisies manuellement, et réclame une indemnisation ; aucun nombre de commerçants ou de titulaires de cartes touchés n'a été donné."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:52.315Z",
+  "createdAt": "2026-12-26T05:50:52.316Z",
+  "updatedAt": "2026-12-26T05:50:52.316Z"
+}

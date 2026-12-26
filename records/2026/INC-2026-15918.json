@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-15918",
+  "state": "published",
+  "source": {
+    "key": "rl:memory-hole:elber",
+    "hash": "1df122e1c066262c326a621122c8d8c697ee4056eb7040fffa2beae0fca5a786"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "memoryhole"
+  ],
+  "victim": {
+    "name": "elber.ind.br"
+  },
+  "actorNames": [
+    "Memory Hole"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51600",
+      "name": "elber.ind.br"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01627",
+      "name": "Memory Hole",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "memory hole|elber.ind.br"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/memory%20hole"
+  ],
+  "texts": {
+    "en": {
+      "title": "elber.ind.br ransomware attack (Memory Hole, 2026)",
+      "summary": "elber.ind.br was named on the Memory Hole data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre elber.ind.br (Memory Hole, 2026)",
+      "summary": "elber.ind.br a été désigné sur le site de fuite (extorsion) du groupe Memory Hole le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:28.929Z",
+  "updatedAt": "2026-12-26T05:51:53.670Z"
+}

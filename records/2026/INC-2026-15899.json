@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15899",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:centrumusuglogistycznych",
+    "hash": "eb47e5e802ef5a97e5104d744c6f4b628a2e960027dd8265f962254e4ceddb5d"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Centrum Usług Logistycznych"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51581",
+      "name": "Centrum Usług Logistycznych"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Centrum Usług Logistycznych"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Centrum Usług Logistycznych ransomware attack (Qilin, 2026)",
+      "summary": "Centrum Usług Logistycznych was named on the Qilin data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Centrum Usług Logistycznych (Qilin, 2026)",
+      "summary": "Centrum Usług Logistycznych a été désigné sur le site de fuite (extorsion) du groupe Qilin le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:27.573Z",
+  "updatedAt": "2026-12-26T05:51:27.573Z"
+}

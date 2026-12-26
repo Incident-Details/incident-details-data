@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15883",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-fujicco",
+    "hash": "e634ebf3a454e13ea5de77b2965d6fd347550c2f2b40ac0980c41d42b1124cdf"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 2434597
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Fujicco"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51567",
+      "name": "Fujicco"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261225503636.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fujicco: 2.43 million mail-order customer records leaked",
+      "summary": "Japanese food maker Fujicco said in a TDnet filing on 25 December 2026 that on 20 December a malicious file on its mail-order site's server was used to operate the customer database it shares with its core business, which also holds telephone orders. It judges 2,434,597 records to have leaked, a count of records rather than people, with names, addresses, dates of birth, phone and fax numbers, emails and order details; card numbers (stored masked and encrypted), login IDs, hashed passwords and customer notes were read, with 150 card records viewed, but no exfiltration of them was found. It removed the file on 21 December, closed the site on 22 December and reported to the Personal Information Protection Commission on 24 December; the entry route is under investigation."
+    },
+    "fr": {
+      "title": "Fujicco : 2,43 millions de fiches clients de vente par correspondance divulguées",
+      "summary": "Le fabricant alimentaire japonais Fujicco a indiqué dans une déclaration TDnet du 25 décembre 2026 que le 20 décembre un fichier malveillant placé sur le serveur de son site de vente par correspondance avait servi à manipuler la base clients partagée avec son activité principale, qui contient aussi les commandes par téléphone. Il estime à 2 434 597 le nombre de fiches divulguées, un nombre d'enregistrements et non de personnes, avec nom, adresse, date de naissance, téléphone et fax, e-mail et détails de commande ; numéros de carte (stockés masqués et chiffrés), identifiants, mots de passe hachés et notes clients ont été consultés, dont 150 fiches de carte, sans trace de sortie. Il a supprimé le fichier le 21 décembre, fermé le site le 22 et prévenu la Commission de protection des informations personnelles le 24 ; la voie d'entrée fait l'objet d'une enquête."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:55.561Z",
+  "createdAt": "2026-12-26T05:50:55.561Z",
+  "updatedAt": "2026-12-26T05:50:55.561Z"
+}

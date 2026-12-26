@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15911",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:rdlogic",
+    "hash": "62c9d24c63ddc7f9633ac9a94590a77b44e7ed0bfb3907d6f23c18cd4ca62c2c"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "RD Logic"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51593",
+      "name": "RD Logic"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|RD Logic"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "RD Logic ransomware attack (TheGentlemen, 2026)",
+      "summary": "RD Logic was named on the TheGentlemen data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre RD Logic (TheGentlemen, 2026)",
+      "summary": "RD Logic a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:28.453Z",
+  "updatedAt": "2026-12-26T05:51:28.453Z"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "INC-2026-15877",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-fundacion-grupo-social",
+    "hash": "082265966bd33795c41ff5ae87c7c642d47d6d9118abb243b6ecac7daab5df4a"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-22",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "management",
+    "finance"
+  ],
+  "countries": [
+    "CO"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "Fundación Grupo Social"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51558",
+      "name": "Fundación Grupo Social"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51559",
+      "name": "Banco Caja Social"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51560",
+      "name": "Colmena Seguros"
+    }
+  ],
+  "references": [
+    "https://www.infobae.com/colombia/2026/12/25/banco-caja-social-y-colmena-seguros-sufrieron-un-incidente-de-ciberseguridad-accedieron-a-algunas-bases-que-contenian-datos-de-clientes/",
+    "https://www.eltiempo.com/economia/finanzas-personales/banco-caja-social-y-colmena-fueron-victimas-de-ciberataque-el-incidente-incluyo-acceso-no-autorizado-a-bases-que-contenian-algunos-datos-3611911",
+    "https://www.cablenoticias.com/noticias/banco-caja-social-y-colmena-seguros-reportaron-un-ciberataque-detectado-el-22-de-diciembre-en-sistemas-de-la-fundacion-grupo-social",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRzQ5QV92RDNPSzNSN0FRUjJGMkZMQTRwUURCMzJJQXR2NHktcGpSWHFBOHZMdk5LNEo4NWpkTGJnV09fTGZRX3NKWlJfMGtRclM1RENZdm8wems5aWlGZHdwZGtRLV9TUTJNTHN6YlNETjR2Mk1pN3JMbXNOdHhpRk5PclJJcTFDeHEwRURucy1zT01Ga2oxUmlHNEh0aV81LWkteWVyWVRobVZ5dHfSAa4BQVVfeXFMTjdFTTNtdHBjR2owa1czc3czSWxhMHQzdjBvQUNQRF9Uek9WWDNSOHRJZTVsdExNMFlGZldsTVpOUFJMUWM1V1JBTTJQVktaSXFxbEszQWUxS1N5UnRXbmlnZ3pwTkR6aVMyRWJXaEswRXNvWjZDRWc5YjR0ZkxBMUpqUkNqejVPa0lVQXJWalFCX25xQTdzMGtBNjdnTi1MY1hRanN6LWlRd2FZcE93?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yRGVnZmtPQnNqS3VYRUFxSkxNbnZ2SDh3YkZnZk9GWWc0Y2oxN2ZsU3VhTEx2Z0h1N05ocnpjb1dZRThCLTl0aUlCMlgxUlRULUlLVE9EYm9zeVBOcnc0Q250czlLYjBheENzTVFvR0pIWkU?oc=5",
+    "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNT2FXUVBwU2FGeC1wcmVIRjU0V1FfZWVfV3BxdXFYdkVIaGo1U2I2MXB6Skk5TmhGMy1NQkwtbE5Kcm1OcXY3ZC11Nl9KTjRaSVkwbkxVdVhRY1VUTWlnTDlfamtndXp2OGhlbEd2R2Z2Q2lid2tqUl9Zd1R5LS1xSDEzNlBSd21XSDdMeDY5RDlTdXV3anNxTElBZmVHX0ZWUlhDZ1M4d3JvOGJ4UnA4SlhVdk5EaldFWm5FZzdTamhoWF82T3JSWjg5Tl9ZeHhhT0pGUkg1d2xzaF9pajNPcmc4TkNkb1pEV0loMdIB8gFBVV95cUxNZzQ3UFJ0enh1c2NhU3ViMGl2c2NRN2F0U0xFMVcyMmttcXBoeHQ1WnU3WTJULWdYcFZ5Q2xoaFlFRkFwdUNTYjEyU1ZacUFHYUxsaEtqX3NNVlZETG5FQ2hSR3hlbk1UYy1HME5qLUV6cFhnYU91TWhjM0VCa3lzQ2txVjdiUENUaXpkTFZYTGwzaVByNmZnWEtJNXhtbGdoTC05Z0t2bkQxWmhJVDRSQzBWNVZaWGl2UzZOcDBmcFhKSDNOeEdkdHIteWg5Z3o1TV92WG83UFRSVUJsSi1yT1ZSSjY0MkV5N2dKWjMyenBGdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbjZPeFRCZ0JzbThFWVp6VndONm4xYkhDZllrb0JmeUxJNmUySldsNGZmYVR4cVdGUmFVbGlRZjJKSWJjcnRrT1dtUDdXUklKdlN6UnRnWkVqczVtNjN0YnpvMnM0bEFCQ1hlUTF0X2NpV2dSdmtGTnRZdVdvQUZCUDVCN3dGTUlEeUpoakJJamczVGtCTGduQ2ZZejg2dnhsaWhSbDRDWDdBNVRnVVg4YWJrRzNTUmxM0gHMAUFVX3lxTFBXYlRDZDJjbnJ3V2ItLXJic21ocTZCVDlJOWEwZ25Pd3BMaWdady0tSzU5ZC1vWGMtdE9DLUZRaGc5OTRsUFVfVG5uM3V6ZEpjc2FsWjI0ZkN2bkJXb1ZIS3pMS0lJWFN6REp3djJNenZ0RWNwUTVxN2kzUUVBNWZ6X3RVSFFlN3VhZlF0RlVUdWwzZGhPZHFacFhUR1RKUEFpY1E4d0tjQ0E1dFlFaFhGMXN1VXQ3VWtVZmlNNHFtTzFQZE84LVV1blNLRg?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxOczFKQmN6eVVTZHNiaF8wdVU1Vnp6eE8wRU01TW94dnhaSXdjZGFQdWFLdkFSRUJZbUpzQXpPV19vdGphSG5YOE1ha1ZVWS10UVpwNnRKc0Z5SU9MT1F1TjZaWVpqZFFqd3RmeV81ZzVabDhCWklRTWxnNldWdTdaNk50WTd2YzBwRjhsSkdoWU1EVkpqWGpvcDVQOGdoMUVwWGlIVXJhSlFQWGU5M3V3RzN3ekpFSGljRk94MVhwZzdQbkNVX1o3WkdJWHBuTkXSAdwBQVVfeXFMUGw1OHBkTWxuVnktN1huczktVlc3X1FBWFZuUW9sS0N1ZFU3bHhqbEMtWDAxNTNEWl92WENSdUVON1dGVEZzTktaajkxeUVucVlLd1pGd1BVeWNFUFJERkJmenJFX1lNNEI5T0lydkVxVVNmdG00bjFDUWNNYVhPLVZhakkzX1JMLWxrRmNubEZOMF9fTVhHVE9BemFNbjVRa2ZONDJkbE9ZQXUtZmp0X1BhQU1ETlpRNDdDVWUxQkR0dFd3NVFYeGJPdW05bmttU2Mwc3BoS0dZMTdaNw?oc=5",
+    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOOFBwWkpCVzlRZS05Y3JvVXBSTnAyZ2hqUkw4NXZZUUJ0TGVjLTloNnEwRDBrODZKa1lUVzZJWUVDbXRFNHJTRWJJbENGUkpySmhfd2lFUFNEVXd4TWhJc0FjejJaVmplZ3Rkb0ptTWV5eWxGT0RYTXN5aXU4M0RPbUpHYmZlWF9aSUdBc0xHTHJlY2dhV0FlZnY2ajdQQkx4NWs5TzlVWlFzQ0JHM1VXSkpJclJza1V2c0V6c0hnSU9XWF95bW1rZGhGcHk5MGlncUVaVjgyeV83SEg4WUZXNk9DNk00Mk5pallSMW94LXlpOEU0VHZWUVN3?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeGVFMmlGNy1pNTNvd3ZQMDc0clFFd04zQTlPaDcyeWtrSFZnSWVfR2J6NWZCQUdsV2lweXpNMjVkc3ljN0pyNXctVm13SXRVUFFnX1Q2UjRsdkR5T0ptcm5XVTEtY2JxbGZvcE0wbGdSM1dXNy0xd0FYSm5VVHhIa2F6MWFsS1ladnNOSnMxblBWY014N1hWYXdXdkJMQXN1RXRlM3lDaTFSVzjSAbABQVVfeXFMTXNteWdBQ1ZMdE50V05BWVdXd0p6NnNfX1dQOUl4OFZodUpWZFd0VUlfc0VPd1pnMVVCTnRsZElpa0Y1ekxUNzRfTnlTWVZrUWNnU3g4cGpaQWM4VEFzSGc1a0plSTRfLUhQT2F5Vm9hV21kUUhVUWJrNjAzMmRCWFVLVW02OUtOTmVPOUVtZ2pzNWYzbzVEYWRmTWdQdG8zTkxqRFZnZnFsMU1lMEtGWHc?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcXY5WUZqdHJHWmY0Wi1kMVJpcjBZRllES3BMRkpMZ1lwSUdLbXJEWFhULUZLbFVzQTJZckZTR1dHUWxTbW55T1V2dFJHSktNYXlHRVVYR0pmem92Qlc0MV9aaXJoYzF3bm0wSlB5bkc0UEZKWnRuenZGYlhUS3BFRHNTcDE5QV94cWozdG1kcW5GX1AwWlUxLVJqanlMXzVPbVEyVHRtN0ltdGo0QXVmSE1wc1dYS2lPMzNUSUEtcld4bTZ0?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxOOGJLQ3RBWl8tY0xPcW5MOGdhbHYwaXN3aUtqMFVEb2JqYjlLc2RneXBlN0kwb3FkYlRMMkpESy01WXNuRF9aVlAydVpWWVc1aHZCZFI2TWp5bUQ4MGMzVWV6TkRWSDRnbVBuRUxRTTBDd2xKUUNGTEJHUlhRZW1NN3hSZG1LdGhoc3l1a1JDVjRiT0w0OGZEQkNjSmtzUXlrdnYzV3NITzl2bWF2UGwxNmRDTExtSlFNcjkweHVqX0tja250WVgwQVRjUUx2VEnSAdQBQVVfeXFMTWMweWEtS3RRNTJpaVk1V19QSjZJcE1mUHQtN0RpSkZta0paZ2tUeWs4LTk0MzMwaTNqUWlrbUhSNmZ5UmhoZUtNak5qTE5jNmpwakZDM3hITW10OUduY2RXX2pMaFo4SW1uNlduRUhOVWQ1bTVaSl9RSDMyTHNhRkZrTDYtNjA3a3pzcnJHNkk2OTFCWV9UVDFYNWRMWi1oakszSVZ3T2VsaXptNHpjMWFCdkl0bU5xOWxkWkpkYk5aelREQmtXdWxiZzduZzEwVVBFNjM?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSlVlUWVVRFI2UHFZVF93R29RQjctT2xwTUhxOWdhT0NfcWVhQ1lQd1RKMFdqQk1SelZLX3pHOUxmMlBXTEd2V0hTV0duVG5MMzZQODdrNGE1R2VGSDVnaVFuWXMydjAyd1NuSjJUdVRhbVVodEprd0xWR0w1V0loOUFId3ZTTnl5bWFFdUp6cGZRQmhCc2EzQldxMnhzUXE4QzFSY3k1ZzJITUhL0gGyAUFVX3lxTE03M3p3MzRzcUhYRHlNYW9pemlrcjFfbThISC00dlNnWmJhbTU1ckxjSUZScWp0OTFoUTY1VjcyTTZZZ0Q0NUlpaERfZkJwMnVKZkdoNmlqNmtya2QyWXR1NGV3aFc3T2MwS3FaZFR3Q2hXRll0empYeTdSNzVVRXg5MVJzd1g0NVljNzBtLUJzWWdxM255NXZNbTFCdWJWZ1hLdjA0YW5oU0dNNGRKdldTeGc?oc=5",
+    "https://news.google.com/rss/articles/CBMipAJBVV95cUxQYXAzV1VDQWxNY2xhWWRNdWMzRWxESTZnOVdCWUNuTHNqOEZ5a2NyUzhyNTVWZzhqWHZsZFpocThDX3JQX0U2YlhOWEwxMjFBZjR3SEFkZXVRNzVNdWxVSEVYOXpkY3VaZTN1bndGUXo2TDdxekpMOUgtblhpM1g1Z0x4cHIteFBJdno1Nk52SWp4YmJRSHREc2ROeUN2N2NFZklQOF8xblZocU9xNTZUdl9SVVdydUZFS0pUTW04TVhxMkYyZnNwZTRRRHZvVUdOX1dubzJqY1QwYnZOc1lvT3ZqSDZ4aFI1UW9IQWYtd3R4QkZfQWFBT0taNjhiNHlscURqSlNxaFlOYnlVQno2SVl2Y2FnNER1RkdpZkNaWnNYRUo20gGqAkFVX3lxTE5SU0dtWUNraU5Ma3EyMU5BZ21vU2ZkQ2xyMHJESC01YmVjbDBwSi1TYU55UDNFWkJHZVFoMEZNd2dTM1U2aFJsZThabUMyNjBPekIwaEtwaU1HVlY4cm1qUlA1SW05aGpEYWs1NVB4NFBnY2JrWEs1TmdGdmR6UUxYYzdCSHFnbk5nWE9uUVd2ZWpoejBQZE5rVHk5RjJKVTJCZkVJWkxTUmJ3bnhqd19ISnpoaUVSazNKZHF0MTVIV3JjclFpZjVqMnhNczczM2dMZHdSTS1QWG9SVzVSN2Y0Q1FOZVNmc0xtbEN4Q25rSmF0MmlqSFBiSmQwTjRHY25DZ3RDbmlJeDhaYmZlcFdpNTFyaVpic0dDTXEtbF91dGk5bm9JcjJwNUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZFhQOFVlSWUwalIyS2E4Z1l2Yzhib0t4ZFcyVUIybW9qSjRHMFczd0x5cVpMd3FYTDlMazVibV9OVEp2dkpyTzhYU1JpMHhJQUxuRG85eVdENnU3V3U3M2ExbEF1Z0t1bV9ReXIyZWtuMl9wMG9XODVMZzVqM1NKZ0Q4MmdpekdOb3pNREo3UVBaeVRZV3lURmJ1RWJ1dTc1ak0zejFKY1RNZnF2a2VVYkctbGdwVk5JSVJpamJaN3JKMEVPX0Rwbw?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmRiSzRHaS16ZVNGX09RcnhsdW1JWV95WU9qYW51aG9DMFBoc2JSazJ4Nl9ZcEo0VDVobHFmb3dIQVZjcWRtNHpaZVM0YVFXek4tQzRIcUNZT0tUODF3cWM5bjhTbXZncFgwRkZ3QTRQV21hLWhFQVVmRDZOdldsd0pLaTM?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fundación Grupo Social: Banco Caja Social and Colmena client data reached",
+      "summary": "Colombia's Fundación Grupo Social said in a statement on 24 December 2026 that a cybersecurity incident detected on 22 December included unauthorized access to databases of the organisation containing some data on customers of its companies Banco Caja Social and Colmena Seguros, El Tiempo and Infobae reported. It said operations, credentials and customer passwords were not compromised, that the two companies' products and channels were working normally, and that the incident had been reported to the relevant authorities. The foundation has not said what kind of data was involved or how many customers are affected."
+    },
+    "fr": {
+      "title": "Fundación Grupo Social : données de clients de Banco Caja Social et Colmena atteintes",
+      "summary": "La Fundación Grupo Social, en Colombie, a indiqué dans un communiqué du 24 décembre 2026 qu'un incident de cybersécurité détecté le 22 décembre avait comporté un accès non autorisé à des bases de l'organisation contenant certaines données de clients de ses sociétés Banco Caja Social et Colmena Seguros, ont rapporté El Tiempo et Infobae. Elle affirme que les opérations, les identifiants et les mots de passe des clients n'ont pas été compromis, que les produits et canaux des deux sociétés fonctionnent normalement et que l'incident a été signalé aux autorités compétentes. La fondation n'a précisé ni la nature des données ni le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:54.970Z",
+  "createdAt": "2026-12-26T05:50:54.970Z",
+  "updatedAt": "2026-12-26T05:50:54.970Z"
+}

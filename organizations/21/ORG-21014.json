@@ -3,6 +3,29 @@
   "kind": "organization",
   "slug": "kfc",
   "name": "KFC",
+  "description": "American fast food restaurant chain specializing in fried chicken",
+  "externalIds": {
+    "wikidata": "Q524757"
+  },
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-10239",
+      "source": "https://www.wikidata.org/wiki/Q524757",
+      "createdAt": "2026-12-26T05:57:13.588Z"
+    }
+  ],
+  "registry": [
+    {
+      "registry": "wikidata",
+      "identifier": "Q524757",
+      "legalName": "KFC",
+      "country": "US",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2026-12-26T05:57:11.475Z"
+    }
+  ],
   "createdAt": "2026-12-01T13:29:52.361Z",
-  "updatedAt": "2026-12-01T13:29:52.361Z"
+  "updatedAt": "2026-12-26T05:57:11.472Z"
 }

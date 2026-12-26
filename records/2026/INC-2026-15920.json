@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15920",
+  "state": "published",
+  "source": {
+    "key": "rl:ammit:workmateitvis",
+    "hash": "687a7f7f3c28f9de01d6671e6dcbb6b8a9438fd8a7cfb4a9e7ac87835b338986"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ammit"
+  ],
+  "victim": {
+    "name": "Workmate + ITVis"
+  },
+  "actorNames": [
+    "Ammit"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51602",
+      "name": "Workmate + ITVis"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01642",
+      "name": "Ammit",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ammit|Workmate + ITVis"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ammit"
+  ],
+  "texts": {
+    "en": {
+      "title": "Workmate + ITVis ransomware attack (Ammit, 2026)",
+      "summary": "Workmate + ITVis was named on the Ammit data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Workmate + ITVis (Ammit, 2026)",
+      "summary": "Workmate + ITVis a été désigné sur le site de fuite (extorsion) du groupe Ammit le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:29.066Z",
+  "updatedAt": "2026-12-26T05:51:29.066Z"
+}

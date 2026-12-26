@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15851",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-united-arrows",
+    "hash": "184a1ecdbf0fc6bd795fccc41a538d9588596096a66267f364665824ec49c436"
+  },
+  "disclosedOn": "2026-12-07",
+  "occurredOn": "2026-12-05",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 5420000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "United Arrows"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51525",
+      "name": "United Arrows"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194600",
+    "https://www.itmedia.co.jp/news/article/2612/23/2000004320/"
+  ],
+  "texts": {
+    "en": {
+      "title": "United Arrows: data of about 5.42 million online-store customers taken",
+      "summary": "Japanese apparel retailer United Arrows said that on 5 and 6 December 2026 an outsider got around the access restrictions of its business systems and took data from its online-store management and analytics systems, after a contractor managing the systems flagged a possible compromise; it first disclosed a possible leak on 7 December. In a follow-up reported by Security NEXT on 23 December, it put the people affected at about 5.42 million: about 2.67 million in the management system, with names, addresses, phone numbers, dates of birth, emails, hashed passwords and partial card details (holder name, expiry, part of the number), and about 4.11 million member records in the analytics system, with browsing and purchase histories and device data, 1.36 million appearing in both. It reported to the Personal Information Protection Commission and is emailing customers."
+    },
+    "fr": {
+      "title": "United Arrows : données d'environ 5,42 millions de clients en ligne volées",
+      "summary": "Le distributeur japonais de vêtements United Arrows a indiqué que les 5 et 6 décembre 2026 un tiers avait contourné les restrictions d'accès de ses systèmes de gestion et pris des données de ses systèmes de gestion et d'analyse de la boutique en ligne, après qu'un prestataire chargé de ces systèmes eut signalé une possible compromission ; il avait d'abord annoncé une fuite possible le 7 décembre. Dans une mise à jour rapportée par Security NEXT le 23 décembre, il chiffre les personnes touchées à environ 5,42 millions : environ 2,67 millions dans le système de gestion, avec nom, adresse, téléphone, date de naissance, e-mail, mot de passe haché et données partielles de carte (titulaire, expiration, partie du numéro), et environ 4,11 millions de fiches de membres dans le système d'analyse, avec historiques de navigation et d'achat et données d'appareil, 1,36 million figurant dans les deux. Il a prévenu la Commission de protection des informations personnelles et contacte les clients par e-mail."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:51.584Z",
+  "createdAt": "2026-12-26T05:50:51.585Z",
+  "updatedAt": "2026-12-26T05:50:51.585Z"
+}

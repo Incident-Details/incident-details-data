@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15908",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:citrusgrandehotelpattaya",
+    "hash": "f6009e422bdf74447874d71aabf38d8ace7f95eb6e1adb656899a6350b06e0a1"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Citrus Grande Hotel Pattaya"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51590",
+      "name": "Citrus Grande Hotel Pattaya"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Citrus Grande Hotel Pattaya"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Citrus Grande Hotel Pattaya ransomware attack (TheGentlemen, 2026)",
+      "summary": "Citrus Grande Hotel Pattaya was named on the TheGentlemen data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Citrus Grande Hotel Pattaya (TheGentlemen, 2026)",
+      "summary": "Citrus Grande Hotel Pattaya a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:28.250Z",
+  "updatedAt": "2026-12-26T05:51:28.250Z"
+}

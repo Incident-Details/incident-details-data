@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15921",
+  "state": "published",
+  "source": {
+    "key": "rl:rooklocker:rtk",
+    "hash": "1869c4b2394e7c96e716831a1ed13367cd10fabcb0c4b9cf5d0d2868df5beb0a"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rooklocker"
+  ],
+  "victim": {
+    "name": "LLC RTK"
+  },
+  "actorNames": [
+    "Rooklocker"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51603",
+      "name": "LLC RTK"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01643",
+      "name": "Rooklocker",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rooklocker|LLC RTK (РТК)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rooklocker"
+  ],
+  "texts": {
+    "en": {
+      "title": "LLC RTK ransomware attack (Rooklocker, 2026)",
+      "summary": "LLC RTK was named on the Rooklocker data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre LLC RTK (Rooklocker, 2026)",
+      "summary": "LLC RTK a été désigné sur le site de fuite (extorsion) du groupe Rooklocker le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:29.135Z",
+  "updatedAt": "2026-12-26T05:51:29.135Z"
+}

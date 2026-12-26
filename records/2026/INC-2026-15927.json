@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15927",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:esmt",
+    "hash": "b0c6513cb7ac281fc0ea6404334b2891bb8d46d6e8f7c3fe97ee18f483ec5612"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "ESMT"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51609",
+      "name": "ESMT"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|ESMT (https://www.esmt.com.tw/en)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "ESMT ransomware attack (Qilin, 2026)",
+      "summary": "ESMT was named on the Qilin data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ESMT (Qilin, 2026)",
+      "summary": "ESMT a été désigné sur le site de fuite (extorsion) du groupe Qilin le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:29.541Z",
+  "updatedAt": "2026-12-26T05:51:29.541Z"
+}

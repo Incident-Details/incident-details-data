@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-15880",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-railaway",
+    "hash": "52ed98cb653a60429a14a83f8e6f76cf143204f9b62e53b725aab17acb645dd5"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "figures": {
+    "peopleAffected": 31000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "RailAway"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51563",
+      "name": "RailAway"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/schweiz/digital/308146254-sicherheitsluecke-bei-railaway-31-000-kunden-betroffen",
+    "https://frenchbreaches.com/alertes/railaway-cff-cyberattaque-piratage-fuite-donnees-31000-clients-my3de31y3ung37vgmd1",
+    "https://www.swissinfo.ch/ger/datenleck-bei-railaway-trifft-rund-31%27000-kunden/92593997",
+    "https://www.nau.ch/news/schweiz/datenleck-bei-railaway-trifft-rund-31000-kunden-67219219"
+  ],
+  "texts": {
+    "en": {
+      "title": "RailAway: webshop data of about 31,000 customers downloaded",
+      "summary": "Swiss Federal Railways (SBB) said on 24 December 2026 that unknown parties had exploited a security flaw at a technology partner of RailAway, its leisure-travel subsidiary, and downloaded the addresses and dates of birth of about 31,000 RailAway webshop customers, the Keystone-SDA agency reported. According to SBB, passwords and payment information were not affected, purchases through SBB Mobile or the regular SBB ticket shop were not involved, the flaw was closed at once, the authorities were informed and affected customers were contacted directly. The technology partner has not been named."
+    },
+    "fr": {
+      "title": "RailAway : données d'environ 31 000 clients de la boutique en ligne téléchargées",
+      "summary": "Les Chemins de fer fédéraux suisses (CFF) ont indiqué le 24 décembre 2026 que des inconnus avaient exploité une faille de sécurité chez un partenaire technologique de RailAway, leur filiale de voyages de loisirs, et téléchargé les adresses et dates de naissance d'environ 31 000 clients de la boutique en ligne de RailAway, a rapporté l'agence Keystone-ATS. Selon les CFF, mots de passe et données de paiement n'ont pas été touchés, les achats via SBB Mobile ou la billetterie habituelle des CFF ne sont pas concernés, la faille a été aussitôt corrigée, les autorités ont été informées et les clients touchés contactés directement. Le partenaire technologique n'a pas été nommé."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:55.203Z",
+  "createdAt": "2026-12-26T05:50:55.204Z",
+  "updatedAt": "2026-12-26T05:50:55.204Z"
+}

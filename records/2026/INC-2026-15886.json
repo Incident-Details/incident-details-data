@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15886",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-naver-cloud",
+    "hash": "237a86706aae25af209a70e2dd97a8f17be258b5985ce064d9a61ec14a810111"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-22",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "NAVER Cloud"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49570",
+      "name": "NAVER Cloud"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210496",
+    "https://www.boannews.com/news/articleView.html?idxno=148245",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210498"
+  ],
+  "texts": {
+    "en": {
+      "title": "Naver Cloud: public-sector Kubernetes service breached",
+      "summary": "Naver Cloud said on 25 December 2026 that an outside attacker had made abnormal access attempts on its Managed Kubernetes Service in the cloud it runs for public institutions, exposing the email addresses and phone numbers of some customers' administrator accounts, BoanNews reported; it said no end users of public services were harmed. KISA, which is investigating, told DailySecu the incident occurred on 22 December. Naver Cloud blocked outside access, discarded administrator credentials, reported to the Personal Information Protection Commission and KISA, and on 25 December disabled temporary STS keys for all its private, financial and public customers and restricted some account APIs; the cause and scale are still under investigation."
+    },
+    "fr": {
+      "title": "Naver Cloud : son service Kubernetes pour le secteur public piraté",
+      "summary": "Naver Cloud a indiqué le 25 décembre 2026 qu'un attaquant extérieur avait tenté des accès anormaux à son service Kubernetes géré dans le nuage qu'elle exploite pour les institutions publiques, exposant les adresses e-mail et numéros de téléphone de comptes administrateurs de certains clients, a rapporté BoanNews ; elle affirme qu'aucun usager final des services publics n'a été touché. La KISA, qui enquête, a indiqué à DailySecu que l'incident s'est produit le 22 décembre. Naver Cloud a bloqué les accès extérieurs, révoqué les identifiants d'administration, prévenu la Commission de protection des informations personnelles et la KISA, puis désactivé le 25 décembre les clés temporaires STS de tous ses clients privés, financiers et publics et restreint certaines API de gestion de comptes ; la cause et l'ampleur restent à l'étude."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:55.789Z",
+  "createdAt": "2026-12-26T05:50:55.789Z",
+  "updatedAt": "2026-12-26T05:50:55.789Z"
+}

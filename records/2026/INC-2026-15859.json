@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15859",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-myschoolworx",
+    "hash": "757616dc7e2b5b65428b0ab94e64f3b965cbf26d8652dfd7077fb59a0c233c9f"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "MySchoolWorx"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51537",
+      "name": "MySchoolWorx"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/myschoolworx-enrollment-portal-cyberattack/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "MySchoolWorx: student data stolen from school enrollment portal",
+      "summary": "Florida school software provider MySchoolWorx said it discovered on 23 November 2026 that data had been stolen from its new-student enrollment portal and disabled it the next day; a Massachusetts breach filing of 22 December lists 255 affected residents, and its notice of 23 December says the enrollment software has been permanently retired, DysruptionHub reported. The data includes names, addresses, birth dates, student Social Security numbers and limited medical information, plus parents' email addresses and initial portal passwords where entered. The company reset parent passwords, notified the FBI and said it found no theft from other systems; no nationwide total has been given."
+    },
+    "fr": {
+      "title": "MySchoolWorx : données d'élèves volées sur un portail d'inscription",
+      "summary": "L'éditeur floridien de logiciels scolaires MySchoolWorx a indiqué avoir découvert le 23 novembre 2026 un vol de données sur son portail d'inscription des nouveaux élèves, désactivé le lendemain ; une déclaration au Massachusetts du 22 décembre fait état de 255 résidents touchés, et son avis du 23 décembre annonce l'abandon définitif du logiciel d'inscription, a rapporté DysruptionHub. Les données comprennent noms, adresses, dates de naissance, numéros de sécurité sociale des élèves et quelques informations médicales, ainsi que l'adresse électronique des parents et leur mot de passe initial lorsqu'ils figuraient sur les formulaires. L'entreprise a réinitialisé les mots de passe des parents, prévenu le FBI et dit n'avoir trouvé aucun vol dans ses autres systèmes ; aucun total national n'a été donné."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:52.986Z",
+  "createdAt": "2026-12-26T05:50:52.987Z",
+  "updatedAt": "2026-12-26T05:50:52.987Z"
+}

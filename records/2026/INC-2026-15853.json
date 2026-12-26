@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15853",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-lunar",
+    "hash": "65b3f795ed4f69abf41b88fc2c981495485227a503e3bdb549dce69d5eb0e760"
+  },
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-12-11",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "DK",
+    "NO",
+    "SE"
+  ],
+  "figures": {
+    "peopleAffected": 2467
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Lunar"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51533",
+      "name": "Lunar"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.dk/art/298287/hackerangreb-mod-lunar-kan-vaere-stoerre-end-antaget?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS",
+    "https://www.kristeligt-dagblad.dk/kunder-hos-onlinebank-har-faaet-laekket-personfoelsomme-oplysninger"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lunar: ID documents of Danish customers leaked in a hack",
+      "summary": "Danish online bank Lunar told the newspaper Børsen that an attacker had gained access to one of its internal systems on 11 December 2026, the Ritzau agency reported on 14 December: images of driving licences and health insurance cards used to identify 1,126 Danish customers were leaked, and contact details of 1,341 more customers in Denmark, Norway and Sweden were compromised. Lunar said the attackers did not reach customer accounts, that it reported the case to the police, the Danish Data Protection Agency and the Financial Supervisory Authority, and that it did not know who was behind it. On 23 December Computerworld reported, citing Børsen, that Lunar's 17 December filing to the data protection agency also lists payslips, contracts and account statements, and that Lunar confirmed more people, including third parties, may be affected."
+    },
+    "fr": {
+      "title": "Lunar : des pièces d'identité de clients danois divulguées après un piratage",
+      "summary": "La banque en ligne danoise Lunar a indiqué au quotidien Børsen qu'un attaquant avait accédé à l'un de ses systèmes internes le 11 décembre 2026, a rapporté l'agence Ritzau le 14 décembre : des images de permis de conduire et de cartes d'assurance maladie servant à identifier 1 126 clients danois ont fuité, et les coordonnées de 1 341 autres clients au Danemark, en Norvège et en Suède ont été compromises. Lunar a affirmé que les attaquants n'avaient pas atteint les comptes des clients, qu'elle avait porté plainte et prévenu l'autorité danoise de protection des données et l'autorité de surveillance financière, et qu'elle ignorait qui était derrière l'attaque. Le 23 décembre, Computerworld a rapporté, citant Børsen, que la notification de Lunar du 17 décembre à l'autorité de protection des données mentionne aussi des fiches de paie, des contrats et des relevés de compte, et que Lunar a confirmé que davantage de personnes, dont des tiers, pourraient être concernées."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:52.232Z",
+  "createdAt": "2026-12-26T05:50:52.233Z",
+  "updatedAt": "2026-12-26T05:50:52.233Z"
+}

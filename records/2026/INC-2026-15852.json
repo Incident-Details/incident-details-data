@@ -1,0 +1,89 @@
+{
+  "id": "INC-2026-15852",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-08-activalues",
+    "hash": "c95e2274b21f780c2be0730794ffc7e5d4565b180e2d6185af57a6577861ad68"
+  },
+  "disclosedOn": "2026-12-08",
+  "occurredOn": "2026-12-05",
+  "confirmedOn": "2026-12-08",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "downstreamOrgs": 210
+  },
+  "victim": {
+    "name": "ActiValues"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51526",
+      "name": "ActiValues"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51527",
+      "name": "Mampei Hotel"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51528",
+      "name": "Tokyo Dome Hotel"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51529",
+      "name": "Spa Resort Hawaiians"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51530",
+      "name": "Tokyu Resorts & Stay"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51531",
+      "name": "ANA Crowne Plaza Hiroshima"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51532",
+      "name": "Prince Hotels"
+    }
+  ],
+  "references": [
+    "https://activalues.com/articles/news/personal-information-incident-202612-01",
+    "https://smartscope.blog/en/blog/talkappi-unauthorized-access-629-facilities-affected-form-data-2026/"
+  ],
+  "texts": {
+    "en": {
+      "title": "ActiValues: talkappi hotel form data of 629 facilities exposed",
+      "summary": "ActiValues, the Japanese provider of the talkappi enquiry and order forms used by hotels, said on 8 December 2026 that on the morning of 5 December a third party exploited a flaw in the program restricting access to submitted forms and could display what guests had entered: names, phone numbers, emails, addresses and form answers. The access lasted from 7:35 to 9:19 and the flaw was fixed the same morning; ActiValues says its servers were not intruded and it has not confirmed that data was saved. It reported to the Personal Information Protection Commission on 7 December and on 23 December put the scope at 210 companies and 629 facilities, among them, according to the hotels' own notices and the press, Toyoko Inn, Prince Hotels, Tokyo Dome Hotel and ANA Crowne Plaza Hiroshima."
+    },
+    "fr": {
+      "title": "ActiValues : formulaires hôteliers talkappi de 629 établissements exposés",
+      "summary": "ActiValues, l'éditeur japonais des formulaires de demande et de commande talkappi utilisés par les hôtels, a indiqué le 8 décembre 2026 que le matin du 5 décembre un tiers avait exploité une faille du programme limitant l'accès aux formulaires envoyés et pu afficher ce que les clients avaient saisi : nom, téléphone, e-mail, adresse et réponses. L'accès a duré de 7 h 35 à 9 h 19 et la faille a été corrigée dans la matinée ; ActiValues affirme que ses serveurs n'ont pas été pénétrés et n'a pas confirmé l'enregistrement des données. Elle a prévenu la Commission de protection des informations personnelles le 7 décembre et, le 23 décembre, chiffré le périmètre à 210 entreprises et 629 établissements, dont, selon les avis des hôtels et la presse, Toyoko Inn, Prince Hotels, le Tokyo Dome Hotel et l'ANA Crowne Plaza d'Hiroshima."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:52.142Z",
+  "createdAt": "2026-12-26T05:50:52.143Z",
+  "updatedAt": "2026-12-26T05:50:52.143Z"
+}

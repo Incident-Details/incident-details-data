@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15897",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:avantialabs",
+    "hash": "4310a03ee666d15130eaf7ace0a8661232ff67c2477edd74433eca35971e1e7b"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Avantia Labs, Inc"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51579",
+      "name": "Avantia Labs, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Avantia Labs, Inc."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Avantia Labs, Inc ransomware attack (Qilin, 2026)",
+      "summary": "Avantia Labs, Inc was named on the Qilin data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Avantia Labs, Inc (Qilin, 2026)",
+      "summary": "Avantia Labs, Inc a été désigné sur le site de fuite (extorsion) du groupe Qilin le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:27.268Z",
+  "updatedAt": "2026-12-26T05:51:27.268Z"
+}

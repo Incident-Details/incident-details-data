@@ -3,6 +3,29 @@
   "kind": "organization",
   "slug": "jet2",
   "name": "Jet2",
+  "description": "British low cost airline",
+  "externalIds": {
+    "wikidata": "Q1140807"
+  },
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-51614",
+      "source": "https://www.wikidata.org/wiki/Q1140807",
+      "createdAt": "2026-12-26T05:55:22.650Z"
+    }
+  ],
+  "registry": [
+    {
+      "registry": "wikidata",
+      "identifier": "Q1140807",
+      "legalName": "Jet2.com",
+      "country": "GB",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2026-12-26T05:55:20.484Z"
+    }
+  ],
   "createdAt": "2026-12-13T20:56:04.014Z",
-  "updatedAt": "2026-12-13T20:56:04.014Z"
+  "updatedAt": "2026-12-26T05:55:20.481Z"
 }

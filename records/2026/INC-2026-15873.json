@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15873",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-bank-of-india",
+    "hash": "37e0854595b81019620e23ab7ad9b90509dca0b75d0aa9f08dd6fb7fce20728f"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Bank of India"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51554",
+      "name": "Bank of India"
+    }
+  ],
+  "references": [
+    "https://lapaasvoice.com/bank-of-india-cyber-incident-retail-and-corporate-fund-transfers-suspended/",
+    "https://psuwatch.com/newsupdates/bank-of-india-suspends-digital-banking-services-amid-cyberattack-attempts"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bank of India suspends online fund transfers after a cyber incident",
+      "summary": "In a stock-exchange disclosure dated 24 December 2026, Bank of India reported a cybersecurity incident in which login credentials of some customers are suspected to have been compromised, and said it had taken protective measures while its assessment continued. Fund transfers and beneficiary additions were suspended on its retail and corporate internet banking and its mobile banking, and QR payments were paused, according to the bank's notices reported by the press. The bank said preliminary findings showed no material impact on its domestic operations; it gave no number of affected customers."
+    },
+    "fr": {
+      "title": "Bank of India suspend ses virements en ligne après un incident cyber",
+      "summary": "Dans une déclaration boursière datée du 24 décembre 2026, Bank of India a fait état d'un incident de cybersécurité au cours duquel les identifiants de connexion de certains clients pourraient avoir été compromis, et indiqué avoir pris des mesures de protection pendant la poursuite de son analyse. Les virements et l'ajout de bénéficiaires ont été suspendus sur ses services de banque en ligne pour particuliers et entreprises et sur son application mobile, et les paiements par QR code interrompus, selon les avis de la banque relayés par la presse. La banque a déclaré que les premiers constats ne montraient pas d'impact significatif sur ses activités en Inde ; elle n'a donné aucun nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:54.499Z",
+  "createdAt": "2026-12-26T05:50:54.499Z",
+  "updatedAt": "2026-12-26T05:50:54.499Z"
+}

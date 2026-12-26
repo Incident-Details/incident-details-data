@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15860",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-vaudoise-assurances",
+    "hash": "de61050fc44bf77f7235e30f5f8031efada59a22f2584e7f6bbe711d5c1ac8c3"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Vaudoise Assurances"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51538",
+      "name": "Vaudoise Assurances"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMFRCbVJ0WWVXbVM1VnAzaXo2RVNZUTM5ck5lRWg0T0tLZU9MQ3J4ZEVRVGUyZGhGUkZOM1VPQkc3dzFIVmU5TjRKRWN3RjlmYWVBdmJ3NTZnOXJ1RXJEaXZjY1FxNVRHT19vNDFTblp5cmRtVVNpQmtwVFp5RXIzR1B5Y0RvTzVMbHAzMUlLNUVnbVRkcTlmZkUxbTJaZ0dUUzY5Ny1KSkExWGpmV2c?oc=5",
+    "https://www.webdisclosure.com/article/data-breach-at-vaudoise-assurances-personal-information-exposed-yGYDM53j22c",
+    "https://www.bluewin.ch/fr/infos/suisse/cyberattaque-contre-la-vaudoise-l-assureur-met-en-garde-contre-l-usurpation-d-identite-li.3725520"
+  ],
+  "texts": {
+    "en": {
+      "title": "Vaudoise Assurances: customer data stolen through a connected app",
+      "summary": "Swiss insurer Vaudoise Assurances announced on 22 December 2026 that cybercriminals had stolen personal data, mainly contact details of customers and of people who had reported a claim and, to a lesser extent, some information from claim reports; it discovered the incident on 10 December, disabled the access concerned and is notifying the people affected by letter. According to the Keystone-ATS report carried by blue News, the attackers used AI agents and went through an application connected to the insurer's systems, Vaudoise informed the authorities, and no customer-portal passwords were taken. The insurer has not given a number of people affected."
+    },
+    "fr": {
+      "title": "Vaudoise Assurances : données de clients volées via une application connectée",
+      "summary": "L'assureur suisse Vaudoise Assurances a annoncé le 22 décembre 2026 que des cybercriminels avaient dérobé des données personnelles, surtout des coordonnées de clients et de personnes ayant déclaré un sinistre et, dans une moindre mesure, certaines informations tirées de déclarations de sinistre ; il a découvert l'incident le 10 décembre, désactivé les accès concernés et prévient les personnes touchées par courrier. Selon la dépêche Keystone-ATS reprise par blue News, les attaquants ont utilisé des agents d'intelligence artificielle et sont passés par une application connectée aux systèmes de l'assureur, la Vaudoise a informé les autorités et aucun mot de passe de l'espace client n'a été dérobé. L'assureur n'a pas donné de nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:53.066Z",
+  "createdAt": "2026-12-26T05:50:53.067Z",
+  "updatedAt": "2026-12-26T05:50:53.067Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15892",
+  "state": "published",
+  "source": {
+    "key": "rl:inc-ransom:mantinaquarriesandmantinaconcrete",
+    "hash": "b506b5d1c403738a2e97f8009baf6bed0f03376fd381b93161607547261265ca"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "incransom"
+  ],
+  "victim": {
+    "name": "Mantina Quarries and Mantina Concrete"
+  },
+  "actorNames": [
+    "INC Ransom"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51574",
+      "name": "Mantina Quarries and Mantina Concrete"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00195",
+      "name": "INC Ransom",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "inc ransom|Mantina Quarries and Mantina Concrete"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/inc%20ransom"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mantina Quarries and Mantina Concrete ransomware attack (Inc Ransom, 2026)",
+      "summary": "Mantina Quarries and Mantina Concrete was named on the Inc Ransom data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mantina Quarries and Mantina Concrete (Inc Ransom, 2026)",
+      "summary": "Mantina Quarries and Mantina Concrete a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:26.843Z",
+  "updatedAt": "2026-12-26T05:51:26.843Z"
+}

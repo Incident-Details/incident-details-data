@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15868",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-prefeitura-do-recife",
+    "hash": "925627d32edbdb89137bf77abd318d5b0c7bb31b51a4f748270290d1cee3dfdd"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-19",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Prefeitura do Recife"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51549",
+      "name": "Prefeitura do Recife"
+    }
+  ],
+  "references": [
+    "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11732416-prefeitura-do-recife-sofre-ataque-hacker-contra-sistema-de-gestao-da-saude.html",
+    "https://jamildo.com/saude-publica/prefeitura-do-recife-confirma-ataque-hacker-em-sistema-de-saude-consultas-e-exames-mantidos-mas-dados-podem-ter-sido-expostos.html",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb3RKM1IyWHd5cGZFMEkyYjRvX3kxbDMtLXFhdHJjamlfY09oM0NTaXZKNl9adHN3aThnVEpaVV9tQzFzTVl1VDlDNVRWNDFGMm8tOVY4LUlnX1pReUttUTU3SEhqY3lJaEVTa2xDclVqMEx0MUtNMDhNWWI2Z1hwYjQtUm9QVV85d1RBVGwwRnppTXNIT0h1R2ZtdmZwbXU2QnprM3pPXzVySnPSAa8BQVVfeXFMUGtjU0w4RnhLLURxTjBHM19Scmh3M0pRLVduYXdlQkhPcUk1Q3NCOVVpSFJNM3RrclhDNy1Nc1Z0OE1jZHlyRVdNLWJvZ1dXOXo0VXZ0SmxIZ00tYW9YbDVIa3RMVm8tNW5KaEtHenRyZ2pQVnF5QXotcGNSNWE3UnNOQklWa3NnTXpMcGlQNXUzS2xBdDNRRmE2cnNfeFA1eDA0Y01kRy1HWk9ITE90bw?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWDZSR2JSWFJrb3FtSnBIWGdpUHYwdXBLQzVmRloteVg1LTBTaXp6UlhncFlIYnZPa1NWTFQxQV9LRnFnU2FmQ2pUN3dPV0hrQlJDc3c4N1pUZzJWenAwWDRCUGx6ZkstemRTbXBSQlhNeHFScjZjbTVsOVBSaDlIR2ZUeXVxSVhEU1lhQVVCM1lfdVJxbGExQi1PekxjM0VCMENMZHVYNFdFVXJKSHdpRkxGWk03dkpoRk40Y1l5dlRicmlBSldqM0dVXzJwOTFDemlJbWR6VXE?oc=5",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZ1BMTllTS0FsdmRpNFU3NDZtaU10TVY4clZZaVBzb255SE9wVGkxMnFwNVZHcmJGczJvdjJ2OFQ4azcwTjFtemsza0doazdxVS1zUlBaTEFMR3ZnN3ZoMTlIR0JKRjFTSkd2UmFjdTJFa0ZGeVdkRXVGQUVmNXBVOU44WVRqUGJXMFVGeHVnYW1ZR1NfUzdibUoxdDhkOE5DWENOUVIzSWFDUnZfMk5DN292Zm5LWjZfMjhJc2YyN2NEVk5GR0ZJMl9XdmhzMHFWWlpkalFnVk5iX3dKRWc?oc=5",
+    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUHl5Tk5UdUdVOHJSMUNXRUp4b1ZJT2tYZExJQmtEbXpBbGlUUjBNT1Z4UjlWZk1haEZxcjYyMW5TS2NmOFBUMC14S2VOZW1YUHNQYzJZS011SjhsR3N4RGo1a3FoMjJLcFg1Wm9oYVBYWHNjd3c4a2xhOTVmcDRESGF0dS1uSVFYWTlOWU5sbFVubndCS1BLY1dqVURtWmpkVXdrWTUyLU5zbUlLYkd3MDRtRURXLUN5M0YyczRsYTlsTC1KdS00T1g5SU5IR1pOdzJzMGFHUkZEU05oc0s4cGI4RVp5ZWw0ZTFQTHRtVGRsQjNaMHRV0gH8AUFVX3lxTE1oUmZvRDk2TWhnaW1CQU1NUDc1b3dxRUd3TmIxWndFQmxYNHVualJkVFNjS0luVEh2MmgyRERmc0ZQQ3FaNDVPUnhJblRsWGt3R1ZMa3hEZ1FJQXFSZ1l2eGs0UThZZ0R3MnFJZDFBMzJPaTJ2eUE0X1RvaXNnTThqQ29NZXZzV3I1UFlEZ1RVNFBzNjMwUUFtdGU4U3gtZ2VTdFVZOHdjUTRpazg3eGZCNTBJZ1hmRzV2SG5fNElJVW0xME8wOS10NHg0MkFWR2Vqam1pS1lreHRGdEI4eVM5aFJMczhpVGU1N3ZfZU9ZUkg5Z1pyRmdOa0Mtbg?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Recife: patient registration data copied from health booking system",
+      "summary": "The city of Recife, Brazil, said on 23 December 2026 that its Absens system, which manages appointments and tests in the municipal health network, was attacked on 19 December, when signs of copying of patient registration records were found, Diario de Pernambuco reported. The data may include full names, SUS health card numbers, mothers' names and in some cases CPF tax numbers and other personal details; the city said medical records, diagnoses and consultation records were not reached and health services continued. The city's IT company Emprel and the system's developer, Beyond Company, blocked the access and changed passwords (Blog do Jamildo); patients were notified and the case was reported to the data protection authority ANPD; no count of affected patients has been given."
+    },
+    "fr": {
+      "title": "Recife : données d'inscription de patients copiées dans un système de santé",
+      "summary": "La ville de Recife, au Brésil, a indiqué le 23 décembre 2026 que son système Absens, qui gère les rendez-vous et examens du réseau de santé municipal, avait été attaqué le 19 décembre, date à laquelle des signes de copie des fiches d'inscription de patients ont été relevés, a rapporté le Diario de Pernambuco. Les données peuvent comprendre nom complet, numéro de carte SUS, nom de la mère et parfois numéro fiscal CPF et d'autres informations personnelles ; la ville affirme que dossiers médicaux, diagnostics et comptes rendus de consultation n'ont pas été atteints et que les soins ont continué. L'entreprise informatique municipale Emprel et le développeur du système, Beyond Company, ont bloqué l'accès et changé les mots de passe (Blog do Jamildo) ; les patients ont été prévenus et l'autorité de protection des données ANPD a été saisie ; aucun nombre de patients touchés n'a été donné."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:54.016Z",
+  "createdAt": "2026-12-26T05:50:54.017Z",
+  "updatedAt": "2026-12-26T05:50:54.017Z"
+}

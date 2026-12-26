@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15871",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-akm-distribution",
+    "hash": "dee02c28f5206829747b9024764ffb7a82d67c18edbaf5e327b7cddd7fe70880"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "AKM Distribution"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51552",
+      "name": "AKM Distribution"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#ankama-shop-2026-12-24",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxONTgwaGZNN1lDT2F1MWlLekN6MFp2ay0yY1dnV2V3YUhmck1YVndzYUtubEI4aU5QS1pNdXBUNVVha19sa1MxbHNxeWxRMWVUWGM3d1Jwa09SZFRKWWtaMHU1QlcxaG81RFdyT0IzOGhMUk1rdThhX0lwSHBkam1ueXJzU0wwNWhmamdmWWFPRWR2OE1wZTU3eTZwN2R4dw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaFVhWF95bV84dmJieUhjSklhUWNPbk1QblB5VnY1a28tNl9BbjVsR3NLYmdnUVp0RmlLQ2VCRURtWjNpTTY0U3ZieVExaDJBNjZpbmhaM1daS3FONmNvMi0tQmJZLWZzQ3RLLXlvaU5EdldHczU5MXA5TkRDTjYwUnhPMFVRbUtfaDUxNlZJaWJ1QkNxbDVjaXQ2M3JhUkhGbU01dF9sX1g?oc=5",
+    "https://bonjourlafuite.eu.org/img/ankama-2.png",
+    "https://www.cyberattaque.org/ankama-nouvelle-fuite-de-donnees-chez-le-createur-de-dofus-et-wakfu/",
+    "https://www.ankama-shop.com/en/content/13-privacy-policy"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ankama Shop: customers' contact and order details accessed",
+      "summary": "Ankama emailed customers of its online store Ankama Shop, run by its group company AKM Distribution, on 24 December 2026 that an unauthorised third party had accessed account data: names, postal and email addresses, phone numbers and the list of items bought. Ankama says bank details and passwords were not involved, and that it closed the shop on detection and moved it to a new, more secure server before reopening it. It has not given the number of customers, the date of the intrusion or how it happened; Cyberattaque.org notes no link has been established with Ankama's April 2026 breach."
+    },
+    "fr": {
+      "title": "Ankama Shop : coordonnées et commandes de clients consultées",
+      "summary": "Ankama a écrit le 24 décembre 2026 aux clients de sa boutique en ligne Ankama Shop, exploitée par AKM Distribution, société de son groupe, qu'un tiers non autorisé avait accédé à des données de compte : noms, adresses postales et e-mail, numéros de téléphone et liste des articles achetés. Ankama indique que les coordonnées bancaires et les mots de passe ne sont pas concernés, et qu'elle a fermé la boutique dès la détection puis l'a migrée vers un nouveau serveur plus sécurisé avant de la rouvrir. Elle n'a précisé ni le nombre de clients, ni la date ou le mode de l'intrusion ; Cyberattaque.org relève qu'aucun lien n'est établi avec la fuite d'avril 2026 chez Ankama."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:54.260Z",
+  "createdAt": "2026-12-26T05:50:54.261Z",
+  "updatedAt": "2026-12-26T05:50:54.261Z"
+}

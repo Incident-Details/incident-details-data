@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-15864",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-international-st-marys-hospital",
+    "hash": "b9cbde75d1c5bdffae0d2a5f28dfa3dce29cbe2f7f6555ec3756f39d990f4db5"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-12",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "International St. Mary's Hospital"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51543",
+      "name": "International St. Mary's Hospital"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51544",
+      "name": "KOCES"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210486"
+  ],
+  "texts": {
+    "en": {
+      "title": "International St. Mary's Hospital: patient numbers leaked at KOCES",
+      "summary": "Catholic Kwandong University International St. Mary's Hospital in Incheon said in a notice dated 23 December 2026 that patient data leaked when its card-payment and cash-receipt provider KOCES had its SmartRPA merchant system accessed without authorisation on 12 December, DailySecu reported. The hospital disclosed only patient numbers as leaked, for some patients who paid by card or cash receipt between July 2020 and December 2025, and said card expiry dates, security codes, medical information and account credentials were not included; KOCES told it on 21 December. The number of patients and whether card numbers were involved have not been disclosed."
+    },
+    "fr": {
+      "title": "Hôpital International St. Mary's : numéros de patients divulgués chez KOCES",
+      "summary": "L'hôpital International St. Mary's de l'université catholique Kwandong, à Incheon, a indiqué dans un avis daté du 23 décembre 2026 que des données de patients avaient fuité lorsque son prestataire de paiement par carte et de reçus de caisse KOCES a subi le 12 décembre un accès non autorisé à son système SmartRPA, a rapporté DailySecu. L'hôpital ne fait état que de numéros de patients, pour une partie de ceux qui ont payé par carte ou reçu de caisse entre juillet 2020 et décembre 2025, et précise que dates d'expiration, codes de sécurité, informations médicales et identifiants de compte n'en font pas partie ; KOCES l'a prévenu le 21 décembre. Le nombre de patients et la présence éventuelle de numéros de carte n'ont pas été communiqués."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:53.546Z",
+  "createdAt": "2026-12-26T05:50:53.547Z",
+  "updatedAt": "2026-12-26T05:50:53.547Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15890",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-yonsei-university",
+    "hash": "b1e43253f348706b90214296f94a3e57949a79d344b2c733b6e13ddd0321593b"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Yonsei University"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51573",
+      "name": "Yonsei University"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210495",
+    "https://www.boannews.com/news/articleView.html?idxno=148242",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210499"
+  ],
+  "texts": {
+    "en": {
+      "title": "Yonsei University: intrusion and extortion emails take sites offline",
+      "summary": "Yonsei University in Seoul detected an intrusion into its servers on the afternoon of 24 December 2026 and restricted outside access to its information systems, leaving its main website and academic information system largely unavailable on 25 December, BoanNews and DailySecu reported. The university received threatening emails demanding money; the press describes a suspected ransomware attack, which has not been confirmed, and some members' data may have leaked. It notified the Ministry of Education's cyber safety centre and KISA and asked the police to investigate. The incident follows an October breach of its portal; no link with the Naver Cloud incident of 22 December has been established."
+    },
+    "fr": {
+      "title": "Université Yonsei : intrusion et e-mails d'extorsion, sites hors ligne",
+      "summary": "L'université Yonsei, à Séoul, a détecté une intrusion dans ses serveurs l'après-midi du 24 décembre 2026 et restreint l'accès extérieur à ses systèmes d'information ; son site principal et son système d'information académique étaient en grande partie inaccessibles le 25 décembre, ont rapporté BoanNews et DailySecu. L'université a reçu des e-mails de menace réclamant de l'argent ; la presse évoque une attaque par rançongiciel présumée, non confirmée, et des données de membres pourraient avoir fuité. Elle a prévenu le centre de cybersécurité du ministère de l'Éducation et la KISA et demandé une enquête à la police. L'incident suit une intrusion dans son portail en octobre ; aucun lien avec l'incident de Naver Cloud du 22 décembre n'est établi."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:56.089Z",
+  "createdAt": "2026-12-26T05:50:56.089Z",
+  "updatedAt": "2026-12-26T05:50:56.089Z"
+}

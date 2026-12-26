@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15862",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-gl-events",
+    "hash": "baadd25e7bb34d04c38e1d989e746e24ae3d4be72ac7bd86e5e93715365f5cc5"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "GL events"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51541",
+      "name": "GL events"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#gl-events-2026-12-23",
+    "https://bonjourlafuite.eu.org/img/gl-events.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "GL events: customer database linked to its client area extracted",
+      "summary": "Event organiser GL events told customers, in a notice published by Bonjour la fuite on 23 December 2026, that it learned that day that an attacker had reached databases behind its Espace Client service and was able to extract data on people who took part in events organised or hosted by group companies: names, email addresses, phone numbers, company and job title, and language. GL events says no bank details were compromised; it suspended the client area's e-commerce and registration functions, notified the CNIL and filed a complaint. The number of people concerned has not been given."
+    },
+    "fr": {
+      "title": "GL events : extraction d'une base de données liée à son espace client",
+      "summary": "L'organisateur d'événements GL events a informé ses clients, dans un message publié par Bonjour la fuite le 23 décembre 2026, avoir appris ce jour-là qu'un attaquant avait accédé à des bases de données de sa solution Espace Client et pu extraire des données de participants à des événements organisés ou accueillis par des sociétés du groupe : nom et prénom, e-mail, téléphone, entreprise et fonction, langue. GL events affirme qu'aucune donnée bancaire n'a été compromise ; il a suspendu les fonctions d'e-commerce et d'inscription de l'espace client, notifié la CNIL et porté plainte. Le nombre de personnes concernées n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:53.301Z",
+  "createdAt": "2026-12-26T05:50:53.301Z",
+  "updatedAt": "2026-12-26T05:50:53.301Z"
+}

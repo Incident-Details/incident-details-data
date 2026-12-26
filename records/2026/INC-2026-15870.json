@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15870",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-a2a",
+    "hash": "cd7b0be88614e9fb56ed267a755fc83747e7c72beedbdcd2e8b8cf3d8440a851"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "IT"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "A2A"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51551",
+      "name": "A2A"
+    }
+  ],
+  "references": [
+    "https://www.cybersecurity360.it/nuove-minacce/attacco-ad-a2a-a-natale-chiariamo-le-conseguenze/",
+    "https://www.giornaledibrescia.it/economia/attacco-hacker-a2a-non-raggiungibili-sito-area-clienti-app-tjebxwfw",
+    "https://www.quibrescia.it/cronaca/2026/12/25/attacco-hacker-ad-a2a-inaccessibili-sito-area-clienti-e-app-mya2a/857297/"
+  ],
+  "texts": {
+    "en": {
+      "title": "A2A: website, customer area and app down after attempted attack",
+      "summary": "Italian multi-utility A2A's website, online customer area and MyA2A app became unavailable on the evening of 24 December 2026; the company attributed the outage to an attempted cyberattack, apologised and said it was checking the situation to restore the services, Cybersecurity360 reported, citing A2A's notice and local press. As of 25 December A2A had given no timeline, had not described the nature of the attack and had not said whether customer data was involved; no effect on energy supply had been reported."
+    },
+    "fr": {
+      "title": "A2A : site, espace client et application hors service après une tentative d'attaque",
+      "summary": "Le site, l'espace client en ligne et l'application MyA2A de la multi-utility italienne A2A sont devenus inaccessibles le soir du 24 décembre 2026 ; l'entreprise a attribué la panne à une tentative de cyberattaque, s'est excusée et a dit vérifier la situation pour rétablir les services, a rapporté Cybersecurity360 en citant l'avis d'A2A et la presse locale. Au 25 décembre, A2A n'avait donné ni délai, ni nature de l'attaque, ni indication sur d'éventuelles données de clients touchées ; aucun effet sur la fourniture d'énergie n'avait été signalé."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:54.180Z",
+  "createdAt": "2026-12-26T05:50:54.180Z",
+  "updatedAt": "2026-12-26T05:50:54.180Z"
+}

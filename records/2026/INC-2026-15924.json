@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15924",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:publicisgroupe",
+    "hash": "a50ed78a4d57962cc2762257a5ff2d9fd570d1ce72d6c97d74b96ba236d2f125"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Publicis Groupe"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51606",
+      "name": "Publicis Groupe"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Publicis Groupe"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Publicis Groupe ransomware attack (n0n, 2026)",
+      "summary": "Publicis Groupe was named on the n0n data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Publicis Groupe (n0n, 2026)",
+      "summary": "Publicis Groupe a été désigné sur le site de fuite (extorsion) du groupe n0n le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:29.340Z",
+  "updatedAt": "2026-12-26T05:51:29.340Z"
+}

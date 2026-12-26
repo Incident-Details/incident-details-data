@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15898",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:aluminumblanking",
+    "hash": "445b9ca33f9c47ab0ce14b1693d74c9c0817834d5d0a166fe1b878b21af786ea"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Aluminum Blanking Company"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51580",
+      "name": "Aluminum Blanking Company"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Aluminum Blanking Company"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Aluminum Blanking Company ransomware attack (Qilin, 2026)",
+      "summary": "Aluminum Blanking Company was named on the Qilin data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Aluminum Blanking Company (Qilin, 2026)",
+      "summary": "Aluminum Blanking Company a été désigné sur le site de fuite (extorsion) du groupe Qilin le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:27.352Z",
+  "updatedAt": "2026-12-26T05:51:27.352Z"
+}

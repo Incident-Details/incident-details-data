@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15884",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-iberia",
+    "hash": "69c712dd934a8a9a17274cebcc844d2c2884ed2b72d80cedea3cd1f7c8cb9a8e"
+  },
+  "disclosedOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Iberia"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51568",
+      "name": "Iberia"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVzBLaDJmQjJQbmlwQVUtU0d3TFgxVy1pZFBManhnaEo4T2FxMl9JS2FxZjlZQ0hmcnJISWE0UjdhejRWWlNqWnA0Q3FCdk1McFNrbms0V0ttaGhpZ3ZwdGZmNnBoVFFLTU44aWVCOENPTG12cy03MW1zZmhDQlBNV1lnOHRtRVk1V2NNdU9yR1RsNlpyWi1fR1ZrUWcteW9QTkZraGZXVlN3NHp1Mm56UnJ0N0Q5ZEdOTmo3dA?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcWo3dHMwOW1ENFpTTkl1Mlh4WllkdnZNYXd4MW14dWtCUWdXTzlTdkt1NE9lc2tIck41djc4MmVDR2VNT2lTaTExZUpDVUFrSVZSSVgtb3pHZzkxdmN3UHNWZENpaHhfbElGdEJBOS1rV3JNQnVQU01GaDRJRjN5YVdjUXU3S0VrWm9jMjYwcHhGM3o4Y3JfOEQyVHNfalZiNXlCQ0lleTF3blpxVVZya19iYTJaWHYzRGxhVjF0dVFFUDlHZUJUX3Eta2Mxdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc3JJOFUwUGtzdTYzWXFRVjJ3U2E3alEyNEp4eVgxaElWMDdKQUhTcnR3MnVOMHJ6cW5oR1RDVDdaV3diZlV0UnhYUUt5eXdwYmJCaGMwWTEwZVhrcm9sNzkwUDJ0ekUyZVplZzBUTjNLYXk2YUU1VHo3b21INmtYVGE1bldpLXZFX280cVdYa0czZUZHRUN2RVhhdlhhT1U5TVlkekFCNTZ0VWlIbHB3OUdzeGdIMFNMdVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUHNvVWVONlJyWFZmVkdHRDFoRkVSNmRmaThjak1XRzBNTUdmOU85aWVsdmxXU3hfTmJBNHJ3RVAtVFRHX1RLX0JkQ0RnLU9wcVpMNmV3VFlTX0dXTnhONEVwNE1veW9FazVlU0RMbEN1U3kySExHa2xmeGxRd0tnZ2tkTkdqclNXbTkwU3FYLXowMGNsaEFxWDN0NzltS3FZRmxuNXZCVF9lRG1JTXBFUG5Ea3hiU1pzTzdYMWlYVDNBWmfSAdcBQVVfeXFMTWVxSFgwZ25FM1luUzZXd1BITi1QalRKNHFhZUsyZloxR0p0M1hoS3lIOEVYM1h3RzViV3BtdFRmTWFfdm1WSlV2blNaQVg3VmpZQTg5UjBLbjlVSFg5bGRiR1dPUXN4TUxRNTlLVVVtYzFZb3UyS2dFcXlhclcwSDAwbFFpUmpmNTZwTEMtWHFRa0Z4MHRBUjBSVVhNeE00ZGhrRDlYSzE5a2RCQTN6YnZNMHdWM2tqc2Z3ZVVFM1ozbDFWcDRHZFlKNmV5TkZCcEI2SUtTYms?oc=5",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTTEzRW5qT2E0bnRURTcxN2RDdzJQUWswTzZKMFBFY1lhWmRXWUNKeW42RHJ4U3U1Q2ZtUTZneTUyWDZsejlSeFF0dHJ3bnc3bF9kbWxCLVg4OTUyQVlPSV9xTG1xamdadk5ocVVIbDRhSnZ3SmRQTG5ULXI4emV1dWdrMWoxWEtiTDE4czgzUDVRREFXRWREMERuR1I3dVFaNUFhQm1OeVVtUlYzb3puQUd2SFVJQmhJQUlNTUpiMVVWYndTQ2hwUXQtbjdmcmRKMGg2UzRiYUtyQVpHV1FFU2VuQXbSAfgBQVVfeXFMTU9aalppNk00ekNJdmJEU254OFpTdU1SQmhud2NIRnFFSmpQN242UGU2OWdkWHVVZ0U0QTVVMTdGWUZsMWtRVHZvcTFfRDV5QjVXUlRSdHZNSDE0MUpaZUZUWGhRZDRpTFlYYkNwNFlBdE1fS1BJOXZCcHBycEFqRDdMeERMaEpkU3JjenBOdnNBeFRCRC1mVDJLSlBlUWp5ajVETGotcEwwWXUybU1vd3FvcmJVaE9BN0VYV2xPWnJWaTNWQ3NiN1U2UlNJZHB0dEc0a25LOVZjZjdKSkFNZVFzSmZNWThRMVBaYlJ4OXMyaHk5VVd2VVM?oc=5",
+    "https://www.infobae.com/espana/agencias/2026/12/25/iberia-comunica-a-sus-clientes-un-ciberataque-al-sistema-de-gestion-de-equipaje-extraviado/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Iberia: lost-baggage system accessed, passenger data exposed",
+      "summary": "Spanish airline Iberia told customers on 25 December 2026 that an unauthorised party had accessed its system for handling lost baggage, compromising names, email addresses, phone numbers, passenger identifiers, ticket numbers, flight origins and destinations, baggage delivery addresses and baggage tags, Infobae reported. Iberia said that, on what it knew so far, login credentials, passwords and bank card data were not affected, and that it had informed the data protection authority; company sources described the number of affected customers as very limited without giving a figure. This is distinct from the Iberia data theft disclosed in November 2025."
+    },
+    "fr": {
+      "title": "Iberia : intrusion dans le système des bagages perdus, données de passagers exposées",
+      "summary": "La compagnie aérienne espagnole Iberia a informé ses clients le 25 décembre 2026 qu'un tiers non autorisé avait accédé à son système de gestion des bagages égarés, compromettant noms, adresses e-mail, numéros de téléphone, identifiants de passager, numéros de billet, origines et destinations des vols, adresses de livraison des bagages et étiquettes de bagages, a rapporté Infobae. Selon Iberia, en l'état de ses informations, ni les identifiants de connexion, ni les mots de passe, ni les données de carte bancaire ne sont touchés, et l'autorité de protection des données a été informée ; des sources de la compagnie qualifient de très limité le nombre de clients concernés, sans donner de chiffre. Cet incident est distinct du vol de données révélé par Iberia en novembre 2025."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:55.637Z",
+  "createdAt": "2026-12-26T05:50:55.637Z",
+  "updatedAt": "2026-12-26T05:50:55.637Z"
+}

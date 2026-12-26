@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15887",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-pointclickcare",
+    "hash": "15b94918bfdd257f70fca2a5b7b0c1ba7e7db969b43c8652e9cb4b61100bb85e"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CA",
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "PointClickCare"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51570",
+      "name": "PointClickCare"
+    }
+  ],
+  "references": [
+    "https://status.pointclickcare.com/pages/incident/5294ba94eb31165352000040/6b2e45621c9a31195ed83157",
+    "https://dysruptionhub.com/pointclickcare-senior-care-records-outage/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "PointClickCare takes its senior-care health record platform offline",
+      "summary": "Toronto-based PointClickCare said on its status page on 25 December 2026 that it had shut down its electronic health record platform as a precaution after detecting suspicious activity, and urged long-term care facilities to activate their downtime procedures, DysruptionHub reported. The outage, which began early that morning, affected resident records, medication administration software, pharmacy connections and sign-in in the United States and Canada, and the company warned of an extended interruption. It has not said what the activity was, whether any data was accessed, or how many customers were affected."
+    },
+    "fr": {
+      "title": "PointClickCare met hors ligne sa plateforme de dossiers de santé",
+      "summary": "PointClickCare, basée à Toronto, a indiqué sur sa page d'état le 25 décembre 2026 avoir arrêté par précaution sa plateforme de dossiers de santé électroniques après avoir détecté une activité suspecte, et invité les établissements de soins de longue durée à appliquer leurs procédures de fonctionnement dégradé, a rapporté DysruptionHub. La panne, commencée tôt ce matin-là, a touché les dossiers des résidents, le logiciel d'administration des médicaments, les liaisons avec les pharmacies et la connexion aux États-Unis et au Canada, et l'entreprise a prévenu d'une interruption prolongée. Elle n'a précisé ni la nature de l'activité, ni si des données ont été consultées, ni le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:55.866Z",
+  "createdAt": "2026-12-26T05:50:55.866Z",
+  "updatedAt": "2026-12-26T05:50:55.866Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15894",
+  "state": "published",
+  "source": {
+    "key": "rl:the-cabal:comcastsample",
+    "hash": "5d24397ab43b1b3ffc927ae97c2c7f5f8c837aa4e9c10e53582ab5dc182ecdb3"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thecabal"
+  ],
+  "victim": {
+    "name": "Comcast - Sample"
+  },
+  "actorNames": [
+    "The Cabal"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51576",
+      "name": "Comcast - Sample"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01586",
+      "name": "The Cabal",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the cabal|Comcast - Sample"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20cabal"
+  ],
+  "texts": {
+    "en": {
+      "title": "Comcast - Sample ransomware attack (The Cabal, 2026)",
+      "summary": "Comcast - Sample was named on the The Cabal data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Comcast - Sample (The Cabal, 2026)",
+      "summary": "Comcast - Sample a été désigné sur le site de fuite (extorsion) du groupe The Cabal le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:27.015Z",
+  "updatedAt": "2026-12-26T05:51:27.015Z"
+}

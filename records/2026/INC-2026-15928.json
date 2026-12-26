@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15928",
+  "state": "published",
+  "source": {
+    "key": "rl:ammit:venturasecurities",
+    "hash": "55f015aaa3b1c01c486a17d8e302a2397053bd392ed656cf58e073e8663c9b79"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "ammit"
+  ],
+  "victim": {
+    "name": "Ventura Securities Limited"
+  },
+  "actorNames": [
+    "Ammit"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51610",
+      "name": "Ventura Securities Limited"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01642",
+      "name": "Ammit",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "ammit|Ventura Securities Limited"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/ammit"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ventura Securities Limited ransomware attack (Ammit, 2026)",
+      "summary": "Ventura Securities Limited was named on the Ammit data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Ventura Securities Limited (Ammit, 2026)",
+      "summary": "Ventura Securities Limited a été désigné sur le site de fuite (extorsion) du groupe Ammit le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-25T12:00:00.000Z",
+  "createdAt": "2026-12-26T05:51:29.613Z",
+  "updatedAt": "2026-12-26T05:51:29.613Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-15878",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-maty",
+    "hash": "ac655eaf08e5cb1026bc1703833188aef3bff581eb52661c79c85d878073f8af"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft",
+    "motive": "financial"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Maty"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51561",
+      "name": "Maty"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/"
+    }
+  ],
+  "references": [
+    "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQR0dTdkMtNHlqLVo0UHhZaGJwUV8xZlJaeVBNOUtjSTRQcXlkRU96REFtQ0hxQUl2VWd5YXZ6RmZlWE50dk1mUGN5MWpmTzB4ZnN6S3NPVjMxYjZvb0lfMU9FR0FrVnZwUExyMzJSekFrc2hnQTZSdllHcWJBTjNGbnJKcUN5THA2VHF0ak15WklJeVc1R2gzM0hmbw?oc=5",
+    "https://www.cyberattaque.org/maty-pres-de-2-millions-de-clients-du-bijoutier-francais-en-fuite/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Maty: customer database of the jeweller offered for sale",
+      "summary": "A seller calling themselves Chimera offered for sale on a cybercrime forum on 24 December 2026 a database they attribute to maty.com, the French jewellery retailer founded in Besançon, claiming about 2 million records on 1,981,291 people, ZATAZ and Cyberattaque.org reported. A free sample of about 1,000 records examined by Cyberattaque.org holds names, titles, dates of birth, email addresses, phone numbers, postal addresses and marketing preferences, but no passwords, bank details or orders. Maty had not commented; the origin, age and size of the data are unverified."
+    },
+    "fr": {
+      "title": "Maty : la base clients du bijoutier mise en vente",
+      "summary": "Un vendeur se faisant appeler Chimera a mis en vente sur un forum cybercriminel le 24 décembre 2026 une base qu'il attribue à maty.com, le bijoutier français fondé à Besançon, revendiquant environ 2 millions de lignes sur 1 981 291 personnes, ont rapporté ZATAZ et Cyberattaque.org. Un échantillon gratuit d'environ 1 000 fiches examiné par Cyberattaque.org contient noms, civilités, dates de naissance, e-mails, téléphones, adresses postales et préférences marketing, mais ni mots de passe, ni données bancaires, ni commandes. Maty ne s'était pas exprimé ; l'origine, l'ancienneté et l'ampleur des données ne sont pas vérifiées."
+    }
+  },
+  "publishedAt": "2026-12-26T05:50:55.050Z",
+  "createdAt": "2026-12-26T05:50:55.050Z",
+  "updatedAt": "2026-12-26T05:50:55.050Z"
+}

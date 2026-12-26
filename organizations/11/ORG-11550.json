@@ -3,6 +3,29 @@
   "kind": "organization",
   "slug": "insomniac-games",
   "name": "Insomniac Games",
+  "description": "American video game developer",
+  "externalIds": {
+    "wikidata": "Q1141245"
+  },
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-51613",
+      "source": "https://www.wikidata.org/wiki/Q1141245",
+      "createdAt": "2026-12-26T05:53:15.400Z"
+    }
+  ],
+  "registry": [
+    {
+      "registry": "wikidata",
+      "identifier": "Q1141245",
+      "legalName": "Insomniac Games",
+      "country": "US",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2026-12-26T05:53:13.231Z"
+    }
+  ],
   "createdAt": "2026-11-28T17:00:05.924Z",
-  "updatedAt": "2026-11-28T17:00:05.924Z"
+  "updatedAt": "2026-12-26T05:53:13.229Z"
 }
