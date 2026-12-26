@@ -18,7 +18,12 @@
   "countries": [
     "JP"
   ],
+  "figures": {
+    "peopleAffected": 300000
+  },
   "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
     "disrupted": true,
     "service": "halted",
     "reach": "national"
@@ -35,19 +40,27 @@
   ],
   "references": [
     "https://piyolog.hatenadiary.jp/entry/2026/12/22/215554",
-    "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news082.html"
+    "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news082.html",
+    "https://scan.netsecurity.ne.jp/article/2026/12/25/57172.html",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcnZGZV9lYmludVViZVd1YnppUGlqbXI5WkR1bDktWW1mZjZPZTBSWTB5ZDJHT3JQUVhTU1ZXTlZja1E1TW9oSlktYzdfaVZ0M09CR1dXa3hqOENmeTM2SXZsTDBBa2QxZGdRTzNvWDFpMl9sSi1VTk41a0hKTnlXLURDNmMwdU5XaXNNNFJEOUR4WWVvWGxKdm92VDc?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZmlISFlMNXF2RXpxVVpEWjlDdU5mOTFSbmZnQzFELURxWk5vX2VXdVRxVXI1YXJPLXhsa0lXR3ptNVRJRW1INU1LOTdUemFTdzBvX2JxLWRYb3BVRGJMNlp5RkpVZFpKV1IxTjRsdG1RbHlsUDJMUEtFQkdwVmVLZGw0eTNUaHVRR3RacU9fT29LczRRZEJySk44M2p0OURHeUM0OWw4MWd5dXp2Z1Rja3M4VUFITTFDS0xyZg?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb3dOcTNvQXA3UGtSSlJRU1ptUDVyTmptaml6ZGF5QVFGMlZyVGVZUFI5ODBNeC1uWEJucTg1ZEdzU0p3MjQwMnRmd1ZPdEp1Y1JFdzBnZE1YUVlQSXBoa2NwRUhTV0g2VFFYUldBbHVJTExrQTFXUTBuSlZlY05HeGNpUUJuWW1xUHdMRlVWbkVNZ3BlbXNQVTBGdzEtMFhlQ3l0NlpEYzZPNzQ?oc=5",
+    "https://www.insider.gr/eidiseis/438178/iaponia-stohos-kybernoepithesis-egine-i-kentriki-diadiktyaki-pyli-ton-dimosion",
+    "https://www.rte.ie/news/world/2026/1225/1604033-japan-data-breach/",
+    "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3155106/japonijoje-per-kibernetine-ataka-galejo-nuteketi-300-tukst-zmoniu-duomenys",
+    "https://zive.aktuality.sk/clanok/15AnHHq/po-kybernetickom-utoku-v-japonsku-unikli-udaje-300-tisic-ludi/"
   ],
   "texts": {
     "en": {
-      "title": "Digital Agency of Japan: Mynaportal e-application systems shut after intrusion",
-      "summary": "Japan's Digital Minister said at a press conference on 22 December 2026 that the Digital Agency had detected unauthorised access on 19 December to two systems reached through the Mynaportal citizen portal, the electronic application system for local governments and the one-stop company-registration service, and had shut both down and cut their outside connections the same day. Online procedures such as moving-house notifications, passport and pension applications and public-benefit account registration, and several Mynaportal APIs used by private software, were unavailable; the cause, scope and whether personal data left are under investigation."
+      "title": "Digital Agency of Japan: Mynaportal e-application breach may hit 300,000",
+      "summary": "Japan's Digital Minister said at a press conference on 22 December 2026 that the Digital Agency had detected unauthorised access on 19 December to two systems reached through the Mynaportal citizen portal, the electronic application system for local governments and the one-stop company-registration service, and had shut both down and cut their outside connections the same day. Online procedures such as moving-house notifications, passport and pension applications and public-benefit account registration, and several Mynaportal APIs used by private software, were unavailable; the cause, scope and whether personal data left are under investigation. On 25 December the Digital Agency said personal data of about 300,000 people, mainly from applications left unfinished, may have leaked: names and addresses, emails and phone numbers, My Number for about 9,000 people and bank account numbers for about 11,000, with no balances, ScanNetSecurity reported; it will notify those concerned and aims to restore the services in January."
     },
     "fr": {
-      "title": "Agence numérique du Japon : systèmes de demande en ligne de Mynaportal coupés après une intrusion",
-      "summary": "Le ministre japonais du Numérique a déclaré en conférence de presse le 22 décembre 2026 que l'Agence numérique avait détecté le 19 décembre un accès non autorisé à deux systèmes accessibles par le portail citoyen Mynaportal, le système de demandes électroniques aux collectivités et le guichet unique de création d'entreprise, et les avait arrêtés et coupés de l'extérieur le jour même. Des démarches en ligne comme les déclarations de déménagement, les demandes de passeport et de pension ou l'enregistrement du compte de versement des aides publiques, ainsi que plusieurs API de Mynaportal utilisées par des logiciels privés, sont indisponibles ; la cause, l'étendue et une éventuelle fuite de données personnelles font l'objet d'une enquête."
+      "title": "Agence numérique du Japon : l'intrusion dans Mynaportal pourrait toucher 300 000 personnes",
+      "summary": "Le ministre japonais du Numérique a déclaré en conférence de presse le 22 décembre 2026 que l'Agence numérique avait détecté le 19 décembre un accès non autorisé à deux systèmes accessibles par le portail citoyen Mynaportal, le système de demandes électroniques aux collectivités et le guichet unique de création d'entreprise, et les avait arrêtés et coupés de l'extérieur le jour même. Des démarches en ligne comme les déclarations de déménagement, les demandes de passeport et de pension ou l'enregistrement du compte de versement des aides publiques, ainsi que plusieurs API de Mynaportal utilisées par des logiciels privés, sont indisponibles ; la cause, l'étendue et une éventuelle fuite de données personnelles font l'objet d'une enquête. Le 25 décembre, l'Agence numérique a indiqué que les données personnelles d'environ 300 000 personnes, surtout issues de demandes non finalisées, avaient pu fuiter : noms et adresses, e-mails et téléphones, numéro My Number pour environ 9 000 personnes et numéros de compte bancaire pour environ 11 000, sans les soldes, a rapporté ScanNetSecurity ; elle préviendra les personnes concernées et vise un rétablissement des services en janvier."
     }
   },
   "publishedAt": "2026-12-23T05:50:53.182Z",
   "createdAt": "2026-12-23T05:50:53.183Z",
-  "updatedAt": "2026-12-23T05:50:53.183Z"
+  "updatedAt": "2026-12-26T05:44:02.000Z"
 }

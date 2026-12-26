@@ -10,6 +10,7 @@
   "confirmedOn": "2026-12-22",
   "classification": {
     "confidence": "confirmed",
+    "impact": "data-theft",
     "responseStatus": "ongoing"
   },
   "sectors": [
@@ -18,6 +19,9 @@
   "countries": [
     "CL"
   ],
+  "harm": {
+    "data": "published"
+  },
   "victim": {
     "name": "Anglo American Chile"
   },
@@ -40,19 +44,22 @@
   ],
   "references": [
     "https://www.24horas.cl/actualidad/nacional/posible-filtracion-datos-anglo-american",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWF6aW1vTVJELWs2aE83RHhJanZHZm5ZdnBPWjZtWTFPMk41X0JxR0hDZVRQUEJkaUNEcmtnWlFqRFVEUjhXVE9CeUJrNkxZN2lQc25zYnhHejE0VVJZUjl1THFxVUtQRUhQWWszdzhnOG1wNkg5bjYyWTdLbm1zMVpVbjQ1MFhZekHSAY8BQVVfeXFMT19tTU42Y3ZHdDFhc0syLTFNYURaaXl5ZHRhSnpMVzZiU1FRVHlFa2s3My1NLTRuallTRWEyYUR4TVVSYlBVbzliXzE5ZFdhTVE5dnZ4dzB3MnlDcmZDNi1hQW16bHBhWk03OUxTLTN4LUFXQ2pxTUYxclNVY2ttMWhYdnpYNE1TbWgwQzh3a2M?oc=5"
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdWF6aW1vTVJELWs2aE83RHhJanZHZm5ZdnBPWjZtWTFPMk41X0JxR0hDZVRQUEJkaUNEcmtnWlFqRFVEUjhXVE9CeUJrNkxZN2lQc25zYnhHejE0VVJZUjl1THFxVUtQRUhQWWszdzhnOG1wNkg5bjYyWTdLbm1zMVpVbjQ1MFhZekHSAY8BQVVfeXFMT19tTU42Y3ZHdDFhc0syLTFNYURaaXl5ZHRhSnpMVzZiU1FRVHlFa2s3My1NLTRuallTRWEyYUR4TVVSYlBVbzliXzE5ZFdhTVE5dnZ4dzB3MnlDcmZDNi1hQW16bHBhWk03OUxTLTN4LUFXQ2pxTUYxclNVY2ttMWhYdnpYNE1TbWgwQzh3a2M?oc=5",
+    "https://reportea.cl/2026/12/24/no-solo-el-mapocho-hackeo-a-anglo-american-expone-episodio-de-rebalse-de-mas-de-400-000-litros-de-agua-contaminada-en-colina/",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV1g5ZGR4N3ktcW9EWWJhNjI0dkVHMnRlaHZDMHU2ZDNaT1VnQk93QlU3Y0lseEIwa2d4WE4xbEJNWFRjWGNyY2dtRG9NUW5jeFRZTDExLXpmUC1yNzQ3WUR6WEpRMkN4eTRfVVBzVTN5dlpHMTVZSHNjSmpEclZTNEg4NGQyay1oaGJXWXI2Nko2WHlEQkRGSkpHdFY3TWJRcWpTLVg3ZUlwYXVSbkk1VXVGTkd5cl9jTmF1eFhIb29ramlJc2U0QkpZcFlfNHFaY2FDcEhycDUyR05Q?oc=5",
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa2pXV1B4NzZaRUNCaUtZTVJlVzNMZFlycVdieEFYNDFLRUxpdDdDc2VUUVpzS0RaRHpZV0xRdzVsRFItN2k3ZWF2c3NMSEtqemVMcVlLTmVoeXBzbzJJZTJuSDJublJ2T2JfSy1US09GaTBrZ3ZvemxiX0FlQk5aZnRDcHo2Xy1aakZSVTNJMmIzdFR1RTNxU0pjNGs5V1Bmc3lzUW92alJHdzZsU1N2dDA0bkQwdEZ3alRVckEzeTFFTzNvSUdvSGJraDhZRGRzd1Y5NkV2bDBnY2RBWi1UYUJLcDJLQQ?oc=5"
   ],
   "texts": {
     "en": {
-      "title": "Anglo American Chile investigates a cybersecurity event",
-      "summary": "Anglo American confirmed to 24horas on 22 December 2026 that it is investigating a cybersecurity event that Chile's National Cybersecurity Agency (ANCI) alerted it to. The threat-intelligence platform Vecert Analyzer had issued a preventive alert about internal documents of its Los Bronces division said to be leaked by an actor it calls Korruptex: security and contract documents, contractor lists and partial screenshots of an operational system, possibly with national ID numbers, phone numbers, emails and handwritten signatures. Vecert could not verify an intrusion or how the documents were obtained, and the company's confirmation does not establish that data was leaked or its systems breached."
+      "title": "Anglo American Chile: Los Bronces documents published after a hack",
+      "summary": "Anglo American confirmed to 24horas on 22 December 2026 that it is investigating a cybersecurity event that Chile's National Cybersecurity Agency (ANCI) alerted it to, after the threat-intelligence platform Vecert Analyzer warned that internal documents of its Los Bronces division were being leaked by an actor it calls Korruptex. On 24 December the outlet Reportea said it had accessed and reviewed more than 8,200 internal documents from Los Bronces, about 14.5 GB mostly dated 2018 to 2026, put online by Korruptex with a statement circulated on Telegram; among them is an internal report on a 2019 overflow of about 408,000 litres of water into the Colina river. Anglo American did not answer Reportea's questions and has not confirmed that its systems were breached or that the documents are genuine."
     },
     "fr": {
-      "title": "Anglo American Chile enquête sur un événement de cybersécurité",
-      "summary": "Anglo American a confirmé à 24horas le 22 décembre 2026 enquêter sur un événement de cybersécurité que l'Agence nationale de cybersécurité chilienne (ANCI) lui a signalé. La plateforme de veille Vecert Analyzer avait émis une alerte préventive sur des documents internes de sa division Los Bronces qui auraient été divulgués par un acteur qu'elle nomme Korruptex : documents de sécurité et contrats, listes de sous-traitants et captures partielles d'un système opérationnel, avec peut-être des numéros d'identité, téléphones, adresses électroniques et signatures manuscrites. Vecert n'a pu vérifier ni intrusion ni la manière dont les documents ont été obtenus, et la confirmation de l'entreprise n'établit ni fuite de données ni compromission de ses systèmes."
+      "title": "Anglo American Chile : des documents de Los Bronces publiés après un piratage",
+      "summary": "Anglo American a confirmé à 24horas le 22 décembre 2026 enquêter sur un événement de cybersécurité que l'Agence nationale de cybersécurité chilienne (ANCI) lui a signalé, après que la plateforme de veille Vecert Analyzer a averti que des documents internes de sa division Los Bronces étaient divulgués par un acteur qu'elle nomme Korruptex. Le 24 décembre, le média Reportea a indiqué avoir consulté plus de 8 200 documents internes de Los Bronces, environ 14,5 Go datés pour la plupart de 2018 à 2026, mis en ligne par Korruptex avec un message diffusé sur Telegram ; parmi eux figure un rapport interne sur un débordement d'environ 408 000 litres d'eau vers le río Colina en 2019. Anglo American n'a pas répondu aux questions de Reportea et n'a confirmé ni l'intrusion dans ses systèmes ni l'authenticité des documents."
     }
   },
   "publishedAt": "2026-12-24T05:54:38.646Z",
   "createdAt": "2026-12-24T05:54:38.647Z",
-  "updatedAt": "2026-12-24T05:54:38.647Z"
+  "updatedAt": "2026-12-26T05:43:53.000Z"
 }

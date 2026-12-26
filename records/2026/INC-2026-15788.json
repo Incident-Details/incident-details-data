@@ -37,19 +37,20 @@
     }
   ],
   "references": [
-    "https://www.release.tdnet.info/inbs/140120261224502901.pdf"
+    "https://www.release.tdnet.info/inbs/140120261224502901.pdf",
+    "https://www.release.tdnet.info/inbs/140120261225504065.pdf"
   ],
   "texts": {
     "en": {
       "title": "FIXER: cloud.config report tool and GaiXer AI service accessed",
-      "summary": "FIXER said in a TDnet filing on 24 December 2026 that a misconfigured operations-report tool of its cloud.config managed service let a third party read and retrieve reports between 17 and 21 December, which can include clients' Azure configuration and connection details and staff email addresses but, it says, no passwords or keys; reports and projects were also registered or changed, and credentials were misused to log into some Azure environments between 18 and 21 December. Separately, an outsider logged into its GaiXer generative-AI cloud service with a self-registered account and took a user list with employees' emails and test data from a development environment. FIXER found the issue on 22 December, stopped the tool and is still counting affected clients."
+      "summary": "FIXER said in a TDnet filing on 24 December 2026 that a misconfigured operations-report tool of its cloud.config managed service let a third party read and retrieve reports between 17 and 21 December, which can include clients' Azure configuration and connection details and staff email addresses but, it says, no passwords or keys; reports and projects were also registered or changed, and credentials were misused to log into some Azure environments between 18 and 21 December. Separately, an outsider logged into its GaiXer generative-AI cloud service with a self-registered account and took a user list with employees' emails and test data from a development environment. FIXER found the issue on 22 December, stopped the tool and is still counting affected clients. In a second filing on 25 December, FIXER said the GaiXer development-environment user list taken held 1,002 entries, 84 with employees' emails and 918 test records, that no client data had been found leaked from GaiXer, and that it had not established whether the Azure logins were linked to the report-tool breach."
     },
     "fr": {
       "title": "FIXER : outil de rapports cloud.config et service d'IA GaiXer piratés",
-      "summary": "FIXER a indiqué dans une déclaration TDnet du 24 décembre 2026 qu'un outil de rapports d'exploitation mal configuré de son service géré cloud.config a permis à un tiers de consulter et récupérer des rapports entre le 17 et le 21 décembre ; ils peuvent contenir la configuration et les informations de connexion des environnements Azure de clients et des adresses e-mail de responsables, mais, selon l'entreprise, ni mot de passe ni clé. Des rapports et projets ont aussi été créés ou modifiés, et des identifiants ont servi à se connecter à certains environnements Azure entre le 18 et le 21 décembre. Par ailleurs, un intrus s'est connecté à son service d'IA générative GaiXer avec un compte créé par lui et a pris dans un environnement de développement une liste d'utilisateurs avec des e-mails d'employés et des données de test. FIXER a découvert l'incident le 22 décembre, arrêté l'outil et recense encore les clients touchés."
+      "summary": "FIXER a indiqué dans une déclaration TDnet du 24 décembre 2026 qu'un outil de rapports d'exploitation mal configuré de son service géré cloud.config a permis à un tiers de consulter et récupérer des rapports entre le 17 et le 21 décembre ; ils peuvent contenir la configuration et les informations de connexion d'environnements Azure de clients et des e-mails de responsables, mais ni mot de passe ni clé selon l'entreprise. Des rapports et projets ont aussi été créés ou modifiés, et des identifiants ont servi à se connecter à certains environnements Azure entre le 18 et le 21 décembre. Par ailleurs, un intrus s'est connecté à son service d'IA générative GaiXer avec un compte créé par lui et a pris dans un environnement de développement une liste d'utilisateurs avec des e-mails d'employés et des données de test. FIXER a découvert l'incident le 22 décembre, arrêté l'outil et recense encore les clients touchés. Le 25 décembre, FIXER a précisé que cette liste comptait 1 002 entrées (84 avec e-mails d'employés, 918 de test), qu'aucune fuite de données clients de GaiXer n'était constatée et qu'aucun lien n'était établi entre les connexions Azure et l'outil de rapports."
     }
   },
   "publishedAt": "2026-12-25T05:52:28.438Z",
   "createdAt": "2026-12-25T05:52:28.438Z",
-  "updatedAt": "2026-12-25T05:52:28.438Z"
+  "updatedAt": "2026-12-26T05:44:02.000Z"
 }
