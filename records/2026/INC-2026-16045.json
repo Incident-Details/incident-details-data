@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16045",
+  "state": "published",
+  "source": {
+    "key": "rl:interlock:aticofakhreldingroup",
+    "hash": "5c6b64e9825c882efede7f6b5cbcd8c37bf4d9c4e1582aa1530848da09e223da"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "interlock"
+  ],
+  "victim": {
+    "name": "ATICO-Fakhreldin Group"
+  },
+  "actorNames": [
+    "Interlock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51746",
+      "name": "ATICO-Fakhreldin Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01335",
+      "name": "Interlock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "interlock|ATICO-Fakhreldin Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/interlock"
+  ],
+  "texts": {
+    "en": {
+      "title": "ATICO-Fakhreldin Group ransomware attack (Interlock, 2026)",
+      "summary": "ATICO-Fakhreldin Group was named on the Interlock data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ATICO-Fakhreldin Group (Interlock, 2026)",
+      "summary": "ATICO-Fakhreldin Group a été désigné sur le site de fuite (extorsion) du groupe Interlock le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:11.575Z",
+  "updatedAt": "2026-12-27T05:55:11.575Z"
+}

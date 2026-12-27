@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15963",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-daewon-entertainment",
+    "hash": "2253ad0a9ecdc6e1b9ce7f19302f5b98b2f991e09446120e8f8e3eff706782db"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Daewon Entertainment"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51659",
+      "name": "Daewon Entertainment"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210493",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210492"
+  ],
+  "texts": {
+    "en": {
+      "title": "Daewon Entertainment: Channel J admin page left open for 45 hours",
+      "summary": "Daewon Entertainment, which runs the Japanese-content TV channel Channel J in South Korea, posted an apology on 24 December 2026 saying the admin page of the channel's website had been reachable from outside for about 45 hours, from about 1pm on 21 December to 10am on 23 December, because administrator authentication failed while the site's login method was being changed, DailySecu reported. Members' names, dates of birth, gender, phone numbers, addresses and email addresses could have been viewed; the company is checking access logs to see whether anyone did, and has not given a number of members. It reported the incident to the Personal Information Protection Commission on 24 December and postponed a planned deletion of member data until the investigation ends."
+    },
+    "fr": {
+      "title": "Daewon Entertainment : la page d'administration de Channel J ouverte 45 heures",
+      "summary": "Daewon Entertainment, qui exploite en Corée du Sud la chaîne de télévision de contenus japonais Channel J, a publié le 24 décembre 2026 des excuses indiquant que la page d'administration du site de la chaîne avait été accessible de l'extérieur pendant environ 45 heures, du 21 décembre vers 13 h au 23 décembre à 10 h, l'authentification des administrateurs ayant cessé de fonctionner lors d'un changement du mode de connexion, selon DailySecu. Noms, dates de naissance, sexe, téléphones, adresses et e-mails des membres pouvaient être consultés ; l'entreprise examine les journaux d'accès pour savoir si quelqu'un l'a fait et n'a pas donné de nombre de membres. Elle a signalé l'incident à la Commission de protection des informations personnelles le 24 décembre et reporté la suppression prévue des données des membres jusqu'à la fin de l'enquête."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:36.530Z",
+  "createdAt": "2026-12-27T05:54:36.530Z",
+  "updatedAt": "2026-12-27T05:54:36.530Z"
+}

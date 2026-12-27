@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15949",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-xacte",
+    "hash": "5742d137535f07a8bfb2b3f4392337a5390c8a0996e4585dda401eacc32dc058"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Xacte"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51636",
+      "name": "Xacte"
+    }
+  ],
+  "references": [
+    "https://www.beloud.com/news/153793973",
+    "https://www.newslocker.com/en-ca/region/brossard/cyberincident-chez-xacte-des-mdecins-craignent-pour-les-donnes-de-leurs-patients/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Xacte: Quebec doctors' billing platform offline after cyber incident",
+      "summary": "Xacte, a web platform used by more than 9,000 Quebec doctors to bill the provincial health insurer RAMQ, has been unavailable since 15 December 2026 after what the supplier called a cybersecurity incident, the Montreal Gazette reported; Xacte said it had suspended access as a precaution. Doctors told the paper their payments were delayed and raised concerns about sensitive patient data, including health insurance numbers, while Le Journal de Québec reported on 22 December that physicians feared for the confidentiality of their patients' records. Xacte has not said what kind of attack it was, whether data was taken or whether a ransom was demanded."
+    },
+    "fr": {
+      "title": "Xacte : la plateforme de facturation des médecins québécois hors service",
+      "summary": "Xacte, plateforme web utilisée par plus de 9 000 médecins du Québec pour facturer la RAMQ, est inaccessible depuis le 15 décembre 2026 à la suite de ce que le fournisseur a qualifié d'incident de cybersécurité, a rapporté le Montreal Gazette ; Xacte dit avoir suspendu l'accès par précaution. Des médecins ont fait état au quotidien de retards de paiement et d'inquiétudes pour des données sensibles de patients, dont les numéros d'assurance maladie, et Le Journal de Québec a rapporté le 22 décembre que des médecins craignaient pour la confidentialité des dossiers de leurs patients. Xacte n'a précisé ni la nature de l'attaque, ni si des données ont été dérobées, ni si une rançon a été exigée."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:34.866Z",
+  "createdAt": "2026-12-27T05:54:34.867Z",
+  "updatedAt": "2026-12-27T05:54:34.867Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16010",
+  "state": "published",
+  "source": {
+    "key": "rl:silentvault:bwigroup",
+    "hash": "3538bf143522398c71b8b1f3e36d3c5c42d6d0c69e8604473cef50ab99ce5042"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "silentvault"
+  ],
+  "victim": {
+    "name": "BWI Group"
+  },
+  "actorNames": [
+    "SilentVault"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51713",
+      "name": "BWI Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01647",
+      "name": "SilentVault",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "silentvault|BWI Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/silentvault"
+  ],
+  "texts": {
+    "en": {
+      "title": "BWI Group ransomware attack (SilentVault, 2026)",
+      "summary": "BWI Group was named on the SilentVault data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre BWI Group (SilentVault, 2026)",
+      "summary": "BWI Group a été désigné sur le site de fuite (extorsion) du groupe SilentVault le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:09.218Z",
+  "updatedAt": "2026-12-27T05:55:09.218Z"
+}

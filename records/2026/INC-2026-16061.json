@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16061",
+  "state": "published",
+  "source": {
+    "key": "rl:takeover:pelayoseguros",
+    "hash": "972d67bb0e185db297e4e59a0a76089dc4f653f7588862c7dc721d2d69b90dc1"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "takeover"
+  ],
+  "victim": {
+    "name": "Pelayo Seguros"
+  },
+  "actorNames": [
+    "Takeover"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51761",
+      "name": "Pelayo Seguros"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01628",
+      "name": "Takeover",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "takeover|Pelayo Seguros"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/takeover"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pelayo Seguros ransomware attack (Takeover, 2026)",
+      "summary": "Pelayo Seguros was named on the Takeover data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Pelayo Seguros (Takeover, 2026)",
+      "summary": "Pelayo Seguros a été désigné sur le site de fuite (extorsion) du groupe Takeover le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:12.757Z",
+  "updatedAt": "2026-12-27T05:55:12.757Z"
+}

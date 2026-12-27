@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15986",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-nexity",
+    "hash": "838011d5349bf9f4879eb1f976fc73110a9da043e85d699a832b13e6c0f169c8"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Nexity"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51672",
+      "name": "Nexity"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51671",
+      "name": "Kaliti"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/nexity-les-donnees-des-acheteurs-de-logements-derobees-lors-dune-cyberattaque/",
+    "https://bonjourlafuite.eu.org/#nexity-2026-12-21",
+    "https://bonjourlafuite.eu.org/img/nexity.png",
+    "https://frenchbreaches.com/alertes/kaliti-piratage-fuite-donnees-acheteurs-logements-immobilier-my1m6k1findjzem8uzd"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nexity: home buyers' logins copied at provider Kaliti",
+      "summary": "French property group Nexity emailed home buyers on 25 December 2026 that an unauthorised person had accessed an old database of Kaliti, the platform it uses for construction follow-up, handover and after-sales requests, and extracted email addresses, login identifiers, passwords stored in encrypted form and technical connection data, some of it including names, Cyberattaque.org reported. Kaliti detected the intrusion on the evening of 21 December and cut access within an hour; Nexity says no data was altered or deleted and no account misused, treats the passwords as potentially compromised, notified the CNIL and is filing criminal complaints. The number of buyers affected has not been given."
+    },
+    "fr": {
+      "title": "Nexity : des identifiants d'acquéreurs copiés chez le prestataire Kaliti",
+      "summary": "Le groupe immobilier Nexity a écrit le 25 décembre 2026 à ses acquéreurs qu'une personne non autorisée avait accédé à une ancienne base de données de Kaliti, la plateforme qu'il utilise pour le suivi des chantiers, la livraison et le service après-vente, et en avait extrait adresses e-mail, identifiants, mots de passe stockés sous forme chiffrée et données techniques de connexion, comprenant parfois des noms, a rapporté Cyberattaque.org. Kaliti a détecté l'intrusion le 21 décembre au soir et coupé l'accès en moins d'une heure ; Nexity affirme qu'aucune donnée n'a été modifiée ou supprimée ni aucun compte utilisé frauduleusement, considère les mots de passe comme potentiellement compromis, a notifié la CNIL et porte plainte. Le nombre d'acquéreurs concernés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:38.976Z",
+  "createdAt": "2026-12-27T05:54:38.976Z",
+  "updatedAt": "2026-12-27T05:54:38.976Z"
+}

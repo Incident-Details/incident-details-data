@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16089",
+  "state": "published",
+  "source": {
+    "key": "rl:exodus:webshellconcursosufmtbr",
+    "hash": "d7d5660e6b358730dec0bf9b6dcf352925c41f5f04ca1fca53f46f88bfc96b98"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "exodus"
+  ],
+  "victim": {
+    "name": "WEBSHELL CONCURSOS UFMT BR"
+  },
+  "actorNames": [
+    "Exodus"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51789",
+      "name": "WEBSHELL CONCURSOS UFMT BR"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01652",
+      "name": "Exodus",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "exodus|WEBSHELL CONCURSOS UFMT BR"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/exodus"
+  ],
+  "texts": {
+    "en": {
+      "title": "WEBSHELL CONCURSOS UFMT BR ransomware attack (Exodus, 2026)",
+      "summary": "WEBSHELL CONCURSOS UFMT BR was named on the Exodus data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre WEBSHELL CONCURSOS UFMT BR (Exodus, 2026)",
+      "summary": "WEBSHELL CONCURSOS UFMT BR a été désigné sur le site de fuite (extorsion) du groupe Exodus le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:14.622Z",
+  "updatedAt": "2026-12-27T05:55:14.622Z"
+}

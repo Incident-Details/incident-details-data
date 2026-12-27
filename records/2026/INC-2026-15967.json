@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15967",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-gemeente-oldenzaal",
+    "hash": "7baa4d559e2c5c19ae447e7931f7bcd5b437c07cef57b487ab88a497afd8020f"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-503"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Gemeente Oldenzaal"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51664",
+      "name": "Gemeente Oldenzaal"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/967315/Datalek+Oldenzaal+raakt+burgerservicenummers+duizenden+inwoners?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Oldenzaal: residents' citizen service numbers visible to others",
+      "summary": "The Dutch municipality of Oldenzaal said that, for about a month, residents' names, sex, dates of birth and citizen service numbers (BSN) were visible to others because of an error made while changing a digital system, Security.NL reported on 24 December 2026. The municipality shut off access once the error was found, reported the leak to the Dutch Data Protection Authority and said it had no indication of misuse but could not rule it out. Security.NL's headline speaks of thousands of residents; the municipality has not given a figure."
+    },
+    "fr": {
+      "title": "Oldenzaal : des numéros d'identification d'habitants visibles par des tiers",
+      "summary": "La commune néerlandaise d'Oldenzaal a indiqué que, pendant environ un mois, les noms, sexe, dates de naissance et numéros de service du citoyen (BSN) d'habitants avaient été visibles par d'autres personnes à la suite d'une erreur lors de la modification d'un système numérique, selon Security.NL le 24 décembre 2026. La commune a coupé l'accès dès la découverte de l'erreur, signalé la fuite à l'Autorité néerlandaise de protection des données et dit n'avoir aucun indice d'abus sans pouvoir l'exclure. Le titre de Security.NL évoque des milliers d'habitants ; la commune n'a pas donné de chiffre."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:36.926Z",
+  "createdAt": "2026-12-27T05:54:36.927Z",
+  "updatedAt": "2026-12-27T05:54:36.927Z"
+}

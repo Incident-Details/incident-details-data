@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16086",
+  "state": "published",
+  "source": {
+    "key": "rl:exodus:poderjudicialdebajacalifornia",
+    "hash": "bef6d013b1570d9b5b5f1aae27aef28719d70120742c49ad5edee90a0a2ae78d"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "exodus"
+  ],
+  "victim": {
+    "name": "Poder Judicial de baja california"
+  },
+  "actorNames": [
+    "Exodus"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51786",
+      "name": "Poder Judicial de baja california"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01652",
+      "name": "Exodus",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "exodus|Poder Judicial de baja california"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/exodus"
+  ],
+  "texts": {
+    "en": {
+      "title": "Poder Judicial de baja california ransomware attack (Exodus, 2026)",
+      "summary": "Poder Judicial de baja california was named on the Exodus data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Poder Judicial de baja california (Exodus, 2026)",
+      "summary": "Poder Judicial de baja california a été désigné sur le site de fuite (extorsion) du groupe Exodus le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:14.422Z",
+  "updatedAt": "2026-12-27T05:55:14.422Z"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-16002",
+  "state": "published",
+  "source": {
+    "key": "rl:lockbit5:ctrg",
+    "hash": "a9614309694a07cd2a90f654e35c392839cce6f63bb066f8687ffbb72875a516"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "MZ"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "lockbit5"
+  ],
+  "victim": {
+    "name": "ctrg.co.mz"
+  },
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51705",
+      "name": "ctrg.co.mz"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "lockbit5|ctrg.co.mz"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/lockbit5"
+  ],
+  "texts": {
+    "en": {
+      "title": "ctrg.co.mz ransomware attack (LockBit, 2026)",
+      "summary": "ctrg.co.mz was named on the LockBit data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ctrg.co.mz (LockBit, 2026)",
+      "summary": "ctrg.co.mz a été désigné sur le site de fuite (extorsion) du groupe LockBit le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:08.675Z",
+  "updatedAt": "2026-12-27T05:55:35.744Z"
+}

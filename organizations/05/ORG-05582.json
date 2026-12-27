@@ -3,6 +3,10 @@
   "kind": "organization",
   "slug": "ernest-health",
   "name": "Ernest Health",
+  "description": "Medical organization with hospitals throughout the US",
+  "externalIds": {
+    "wikidata": "Q110933001"
+  },
   "registry": [
     {
       "registry": "wikidata",
@@ -10,8 +14,16 @@
       "status": "none",
       "note": "the organisation's country is not on record",
       "checkedAt": "2026-12-21T05:53:19.866Z"
+    },
+    {
+      "registry": "wikidata",
+      "identifier": "Q110933001",
+      "legalName": "Ernest Health",
+      "status": "accepted",
+      "note": "parent organisation of a matched party",
+      "checkedAt": "2026-12-27T06:03:17.556Z"
     }
   ],
   "createdAt": "2026-11-28T16:55:51.355Z",
-  "updatedAt": "2026-11-28T16:55:51.355Z"
+  "updatedAt": "2026-12-27T06:04:18.069Z"
 }

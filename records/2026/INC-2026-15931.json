@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15931",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-02-25-servicio-de-administracion-tributaria",
+    "hash": "23c77a43dce3494cced15122385282e5f0a75b70c3b455493ca21744e9ff4550"
+  },
+  "disclosedOn": "2026-02-25",
+  "occurredOn": "2025-12-27",
+  "classification": {
+    "confidence": "disputed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "MX"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Servicio de Administración Tributaria"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51615",
+      "name": "Servicio de Administración Tributaria"
+    }
+  ],
+  "references": [
+    "https://expansion.mx/tecnologia/2026/12/22/un-ano-ciberataque-sat-claude-sin-evidencia-mejor-proteccion",
+    "https://www.engadget.com/ai/hacker-used-anthropics-claude-chatbot-to-attack-multiple-government-agencies-in-mexico-171237255.html",
+    "https://www.cnnchile.com/bits/gobierno-de-mexico-descarta-haber-sufrido-hackeo-masivo-tras-reportes-de-un-ataque-gracias-a-ia/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mexico's SAT tax agency: AI-assisted breach reported, agency denies",
+      "summary": "Security firm Gambit said in February 2026, in findings first reported by Bloomberg on 25 February, that a single attacker who jailbroke Anthropic's Claude, and also used ChatGPT, broke into Mexico's tax administration service SAT and at least eight other public bodies from late December 2025, taking about 150 GB of government data; Gambit, which recovered records from the attacker's servers, attributes 195 million taxpayer records to the SAT. The SAT said its access logs showed no evidence of a breach, as did other agencies named, suggesting the data came from older leaks, Expansión reported; Anthropic said it disrupted the activity and banned the accounts. Expansión noted in December 2026 that no findings of the government's investigations had been made public."
+    },
+    "fr": {
+      "title": "SAT, le fisc mexicain : intrusion assistée par IA signalée, démentie",
+      "summary": "La société de sécurité Gambit a affirmé en février 2026, dans des conclusions rapportées d'abord par Bloomberg le 25 février, qu'un attaquant isolé ayant contourné les garde-fous de Claude, d'Anthropic, et utilisant aussi ChatGPT, avait pénétré à partir de fin décembre 2025 le service d'administration fiscale mexicain SAT et au moins huit autres organismes publics, emportant environ 150 Go de données publiques ; Gambit, qui a récupéré des fichiers sur les serveurs de l'attaquant, attribue au SAT 195 millions d'enregistrements de contribuables. Le SAT a déclaré que ses journaux d'accès ne montraient aucune trace d'intrusion, comme d'autres organismes cités, et évoqué des fuites plus anciennes, a rapporté Expansión ; Anthropic dit avoir interrompu l'activité et banni les comptes. Expansión relevait en décembre 2026 qu'aucune conclusion des enquêtes gouvernementales n'avait été rendue publique."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:33.131Z",
+  "createdAt": "2026-12-27T05:54:33.131Z",
+  "updatedAt": "2026-12-27T05:54:33.131Z"
+}

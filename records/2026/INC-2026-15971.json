@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15971",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-ids-trust",
+    "hash": "9af115f4d90e8867c2c3f3402fc8ddfd6ad846e7ec7d1fed43c41f14b2d56717"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "IDS&Trust"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51669",
+      "name": "IDS&Trust"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210474"
+  ],
+  "texts": {
+    "en": {
+      "title": "IDS&Trust: ERP system breach may expose staff and partner data",
+      "summary": "IDS&Trust, an IT solutions company in the Daewoong Pharmaceutical group, said in a notice on its website, reported by DailySecu on 24 December 2026, that it found signs of an intrusion into its enterprise resource planning system on 11 December. Names, employee numbers, departments, employment dates, email addresses and phone numbers of current and former staff, and contact details of partner and client staff, may have been leaked; the number of people and whether data left the company are not confirmed. The company isolated the infected server, rebuilt it and reported to KISA; the entry point and whether ransomware was involved are still under investigation, and no harm to other group companies has been found, according to the report."
+    },
+    "fr": {
+      "title": "IDS&Trust : intrusion dans l'ERP, données du personnel et de partenaires exposées",
+      "summary": "IDS&Trust, société de solutions informatiques du groupe Daewoong Pharmaceutical, a indiqué dans un avis sur son site, relayé par DailySecu le 24 décembre 2026, avoir découvert le 11 décembre des signes d'intrusion dans son progiciel de gestion intégré (ERP). Les noms, matricules, services, dates d'emploi, adresses e-mail et numéros de téléphone d'employés actuels et anciens, ainsi que les coordonnées de contacts chez des partenaires et clients, pourraient avoir fuité ; le nombre de personnes et une éventuelle sortie des données ne sont pas confirmés. L'entreprise a isolé le serveur infecté, l'a reconstruit et a prévenu la KISA ; le point d'entrée et l'éventuelle implication d'un rançongiciel sont encore à l'étude, et aucun dommage n'a été constaté dans les autres sociétés du groupe, selon l'article."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:37.262Z",
+  "createdAt": "2026-12-27T05:54:37.263Z",
+  "updatedAt": "2026-12-27T05:54:37.263Z"
+}

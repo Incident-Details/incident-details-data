@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15965",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-flexispot",
+    "hash": "0dde632c03be93d4630536f59e271ded20d8075c289475bad9427f44152c86d7"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR",
+    "PL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "FlexiSpot"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51662",
+      "name": "FlexiSpot"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/flexispot-cyberattaque-piratage-cartes-bancaires-clients-my2w191lv0dsyqub",
+    "https://www.cyberattaque.org/vol-de-cartes-bancaires-des-centaines-de-sites-pieges-par-des-hackers/",
+    "https://sekurak.pl/wyciek-danych-%e2%9d%8c-kart-platniczych-ze-sklepu-flexispot-numer-data-waznosci-cvv/"
+  ],
+  "texts": {
+    "en": {
+      "title": "FlexiSpot: payment page of French web shop tampered, card data at risk",
+      "summary": "Ergonomic-furniture seller FlexiSpot told customers on 25 December 2026 that it had detected an unauthorised change to the payment-page configuration of its French online shop, FrenchBreaches reported after reviewing the notice. Names, email addresses, phone numbers, delivery and billing addresses and card numbers with expiry dates and security codes may have been exposed; FlexiSpot says it removed the malicious code, fixed the flaw, opened an investigation with its payment providers and notified the data protection authority, and advised customers to contact their bank. Sekurak had reported on 24 December that customers of its Polish shop were notified of the same leak of card data; FlexiSpot has not said how long the code was active or how many customers are affected."
+    },
+    "fr": {
+      "title": "FlexiSpot : la page de paiement de sa boutique française modifiée, des cartes menacées",
+      "summary": "Le vendeur de mobilier ergonomique FlexiSpot a informé ses clients le 25 décembre 2026 avoir détecté une modification non autorisée de la configuration de la page de paiement de sa boutique en ligne française, a rapporté FrenchBreaches après avoir consulté la notification. Noms, adresses e-mail, numéros de téléphone, adresses de livraison et de facturation ainsi que numéros de carte avec date d'expiration et cryptogramme ont pu être exposés ; FlexiSpot dit avoir supprimé le code malveillant, corrigé la faille, ouvert une enquête avec ses prestataires de paiement et notifié l'autorité de protection des données, et invite ses clients à contacter leur banque. Sekurak avait signalé dès le 24 décembre que les clients de sa boutique polonaise avaient été prévenus de la même fuite de données de carte ; FlexiSpot n'a précisé ni la durée de la compromission ni le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:36.790Z",
+  "createdAt": "2026-12-27T05:54:36.790Z",
+  "updatedAt": "2026-12-27T05:54:36.790Z"
+}

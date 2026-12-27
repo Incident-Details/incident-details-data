@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16071",
+  "state": "published",
+  "source": {
+    "key": "rl:osiris2026:doshermemorialhospital",
+    "hash": "f1dfea5932d596e8c6b7b0f2f04d3836298c8a60eeb1ba725fdce345e9a7ebb8"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "osiris2026"
+  ],
+  "victim": {
+    "name": "Dosher Memorial Hospital"
+  },
+  "actorNames": [
+    "Osiris"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51771",
+      "name": "Dosher Memorial Hospital"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01389",
+      "name": "Osiris",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "osiris2026|Dosher Memorial Hospital"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/osiris2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dosher Memorial Hospital ransomware attack (Osiris, 2026)",
+      "summary": "Dosher Memorial Hospital was named on the Osiris data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Dosher Memorial Hospital (Osiris, 2026)",
+      "summary": "Dosher Memorial Hospital a été désigné sur le site de fuite (extorsion) du groupe Osiris le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:13.430Z",
+  "updatedAt": "2026-12-27T05:55:13.430Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15992",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-dayuse",
+    "hash": "76e9e5b39610077b5664f67739c51c7c85a1944e847bd2e5faceb284d819141a"
+  },
+  "disclosedOn": "2026-12-26",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Dayuse"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51695",
+      "name": "Dayuse"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/dayuse-ses-donnees-volees-pour-pieger-les-clients-dhotel-sur-whatsapp/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dayuse: booking data stolen and used in WhatsApp scams",
+      "summary": "French day-use hotel booking platform Dayuse confirmed to customers by email that an unauthorised party used access to its booking management tool to take a small share of its data, Cyberattaque.org reported on 26 December 2026 after obtaining the message. Names, phone numbers and details of upcoming stays booked from 17 December are concerned, while bank data, passwords and earlier bookings are not, according to Dayuse; fraudsters posing as hotels have been sending WhatsApp messages citing real bookings and asking for online payment. Dayuse says it blocked the access and fixed the flaw and that bookings remain valid; it has not said how many customers are affected or when the intrusion occurred."
+    },
+    "fr": {
+      "title": "Dayuse : des données de réservation volées puis exploitées dans des arnaques WhatsApp",
+      "summary": "La plateforme française de réservation d'hôtels en journée Dayuse a confirmé à ses clients par e-mail qu'un tiers avait exploité un accès non autorisé à son outil de gestion des réservations pour récupérer une faible partie de ses données, a rapporté Cyberattaque.org le 26 décembre 2026 après avoir obtenu le message. Sont concernés les noms, numéros de téléphone et détails des séjours à venir réservés à partir du 17 décembre, mais pas les données bancaires, les mots de passe ni les réservations antérieures, selon Dayuse ; des escrocs se faisant passer pour des hôtels envoient des messages WhatsApp citant de vraies réservations et réclamant un paiement en ligne. Dayuse dit avoir bloqué l'accès et corrigé la faille, et assure que les réservations restent valables ; elle n'a précisé ni le nombre de clients touchés ni la date de l'intrusion."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:39.486Z",
+  "createdAt": "2026-12-27T05:54:39.486Z",
+  "updatedAt": "2026-12-27T05:54:39.486Z"
+}

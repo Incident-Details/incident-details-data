@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16043",
+  "state": "published",
+  "source": {
+    "key": "rl:interlock:dequeenpublicschool",
+    "hash": "4ada82acd09f4bdf419e5439aff659d438ef551a5ee14aaac4cf8afa094678c6"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "education"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "interlock"
+  ],
+  "victim": {
+    "name": "DeQueen Public School"
+  },
+  "actorNames": [
+    "Interlock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51744",
+      "name": "DeQueen Public School"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01335",
+      "name": "Interlock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "interlock|DeQueen Public School"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/interlock"
+  ],
+  "texts": {
+    "en": {
+      "title": "DeQueen Public School ransomware attack (Interlock, 2026)",
+      "summary": "DeQueen Public School was named on the Interlock data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre DeQueen Public School (Interlock, 2026)",
+      "summary": "DeQueen Public School a été désigné sur le site de fuite (extorsion) du groupe Interlock le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:11.444Z",
+  "updatedAt": "2026-12-27T05:55:11.444Z"
+}

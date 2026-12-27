@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15944",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-instituto-nacional-de-transporte-terrestre",
+    "hash": "77c65459620fab1cc9e1c57382b2bdbe7052bcca4a32f3f18da2966c620b517f"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "VE"
+  ],
+  "harm": {
+    "data": "none",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Instituto Nacional de Transporte Terrestre"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51630",
+      "name": "Instituto Nacional de Transporte Terrestre"
+    }
+  ],
+  "references": [
+    "https://eldiario.com/2026/12/23/ciberataque-intt-datos-protegidos/",
+    "https://prensamercosur.org/2026/12/23/paraguay-intt-sufre-un-ciberataque-pero-descarta-vulneracion-de-datos-de-usuarios/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Venezuela's INTT land transport agency: platform hit by cyberattack",
+      "summary": "Venezuela's land transport institute INTT said late on 22 December 2026 that its technology platform had been the target of a cyberattack and that its technical team was working to restore systems and bring the service back, El Diario reported. The institute said its checks showed no access to or damage to its database and that citizens' records were intact. It has not said which services were interrupted, how the attack happened or who was behind it."
+    },
+    "fr": {
+      "title": "INTT, l'institut vénézuélien des transports terrestres, visé par une cyberattaque",
+      "summary": "L'institut vénézuélien des transports terrestres INTT a annoncé tard le 22 décembre 2026 que sa plateforme technologique avait été la cible d'une cyberattaque et que son équipe technique travaillait à rétablir les systèmes et à relancer le service, a rapporté El Diario. L'institut affirme que ses vérifications n'ont montré aucun accès ni aucune atteinte à sa base de données et que les dossiers des citoyens sont intacts. Il n'a précisé ni les services interrompus, ni la manière dont l'attaque s'est produite, ni ses auteurs."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:34.392Z",
+  "createdAt": "2026-12-27T05:54:34.393Z",
+  "updatedAt": "2026-12-27T05:54:34.393Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16024",
+  "state": "published",
+  "source": {
+    "key": "rl:gunra:ambassadortourstravels",
+    "hash": "ccdef6873d70158dbcd3699e37294dff8ce79b980a341ade2c3c7935d162bdaf"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "gunra"
+  ],
+  "victim": {
+    "name": "AMBASSADOR TOURS & TRAVELS"
+  },
+  "actorNames": [
+    "Gunra"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51725",
+      "name": "AMBASSADOR TOURS & TRAVELS"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01351",
+      "name": "Gunra",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "gunra|AMBASSADOR TOURS &amp; TRAVELS"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/gunra"
+  ],
+  "texts": {
+    "en": {
+      "title": "AMBASSADOR TOURS & TRAVELS ransomware attack (Gunra, 2026)",
+      "summary": "AMBASSADOR TOURS & TRAVELS was named on the Gunra data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre AMBASSADOR TOURS & TRAVELS (Gunra, 2026)",
+      "summary": "AMBASSADOR TOURS & TRAVELS a été désigné sur le site de fuite (extorsion) du groupe Gunra le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:10.172Z",
+  "updatedAt": "2026-12-27T05:55:10.172Z"
+}

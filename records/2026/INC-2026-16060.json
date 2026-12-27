@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16060",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:fibaholdingas",
+    "hash": "22777ea675284e1a746c8bf40b207abbd6c99b0d66437668063509a70313564a"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Fiba Holding A.Ş"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51760",
+      "name": "Fiba Holding A.Ş"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Fiba Holding A.Ş."
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fiba Holding A.Ş ransomware attack (Qilin, 2026)",
+      "summary": "Fiba Holding A.Ş was named on the Qilin data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Fiba Holding A.Ş (Qilin, 2026)",
+      "summary": "Fiba Holding A.Ş a été désigné sur le site de fuite (extorsion) du groupe Qilin le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:12.690Z",
+  "updatedAt": "2026-12-27T05:55:12.690Z"
+}

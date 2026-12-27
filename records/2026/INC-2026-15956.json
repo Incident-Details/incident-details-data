@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15956",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-melbourne-dental-clinic",
+    "hash": "b3032c16e21bd510cca1290456ff8251a4d158faf2cb90ce60cc0fe4b4a4b03f"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "insider",
+    "responseStatus": "contained",
+    "actorType": "insider",
+    "causes": [
+      "ICE-601"
+    ]
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Melbourne Dental Clinic"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51650",
+      "name": "Melbourne Dental Clinic"
+    }
+  ],
+  "references": [
+    "https://www.abc.net.au/news/2026-12-24/melbourne-university-dental-clinic-data-breach-victoria/107534284"
+  ],
+  "texts": {
+    "en": {
+      "title": "Melbourne Dental Clinic: patient data copied by two former staff",
+      "summary": "The Melbourne Dental Clinic in Carlton, a teaching clinic and subsidiary of the University of Melbourne, emailed patients on 23 December 2026 that two former employees had copied patient information and removed it from its systems in November, ABC News reported; the clinic said it was not a cyber attack. Chief executive Andrina Romano apologised and said the information had been contained; what was taken is still under review, and the clinic said there was no suggestion the data was meant for sale or crime. The clinic reported the breach to the Office of the Australian Information Commissioner, which confirmed the notification; the university said its own systems were not compromised."
+    },
+    "fr": {
+      "title": "Melbourne Dental Clinic : des données de patients copiées par deux ex-salariés",
+      "summary": "La Melbourne Dental Clinic de Carlton, clinique d'enseignement et filiale de l'université de Melbourne, a informé ses patients par e-mail le 23 décembre 2026 que deux anciens salariés avaient copié des informations de patients et les avaient sorties de ses systèmes en novembre, selon ABC News ; la clinique précise qu'il ne s'agit pas d'une cyberattaque. Sa directrice générale, Andrina Romano, a présenté ses excuses et assuré que les informations avaient été récupérées ; la nature des données emportées est encore à l'examen, et la clinique dit que rien n'indique qu'elles étaient destinées à la vente ou à un usage criminel. La clinique a signalé la fuite au Commissariat australien à l'information, qui a confirmé la notification ; l'université affirme que ses propres systèmes n'ont pas été compromis."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:35.849Z",
+  "createdAt": "2026-12-27T05:54:35.849Z",
+  "updatedAt": "2026-12-27T05:54:35.849Z"
+}

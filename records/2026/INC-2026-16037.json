@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16037",
+  "state": "published",
+  "source": {
+    "key": "rl:safepay:distrihb",
+    "hash": "3785024e9457d9f98f7eb1b0be3b21daf9f93cc9fcc7cd4a319ba41646b66062"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "safepay"
+  ],
+  "victim": {
+    "name": "distrihb.com.co"
+  },
+  "actorNames": [
+    "SafePay"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51738",
+      "name": "distrihb.com.co"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00202",
+      "name": "SafePay",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "safepay|distrihb.com.co"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/safepay"
+  ],
+  "texts": {
+    "en": {
+      "title": "distrihb.com.co ransomware attack (SafePay, 2026)",
+      "summary": "distrihb.com.co was named on the SafePay data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre distrihb.com.co (SafePay, 2026)",
+      "summary": "distrihb.com.co a été désigné sur le site de fuite (extorsion) du groupe SafePay le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:11.044Z",
+  "updatedAt": "2026-12-27T05:55:11.044Z"
+}

@@ -3,6 +3,29 @@
   "kind": "organization",
   "slug": "lakeland-community-college",
   "name": "Lakeland Community College",
+  "description": "College in Lake County, Ohio, U.S.",
+  "externalIds": {
+    "wikidata": "Q6478788"
+  },
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-51802",
+      "source": "https://www.wikidata.org/wiki/Q6478788",
+      "createdAt": "2026-12-27T06:04:13.594Z"
+    }
+  ],
+  "registry": [
+    {
+      "registry": "wikidata",
+      "identifier": "Q6478788",
+      "legalName": "Lakeland Community College",
+      "country": "US",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2026-12-27T06:04:11.415Z"
+    }
+  ],
   "createdAt": "2026-11-28T16:55:56.815Z",
-  "updatedAt": "2026-11-28T16:55:56.815Z"
+  "updatedAt": "2026-12-27T06:04:11.413Z"
 }

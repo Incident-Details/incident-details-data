@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15943",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-india-meteorological-department",
+    "hash": "2d029c574076cf8ef86bf42acf8877c03458955104667c2543431b71f9a06033"
+  },
+  "disclosedOn": "2026-12-21",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "harm": {
+    "integrity": "altered",
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "India Meteorological Department"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51628",
+      "name": "India Meteorological Department"
+    }
+  ],
+  "references": [
+    "https://theprint.in/india/imd-website-facing-cyberattacks-since-past-week/3133553/",
+    "https://www.siasat.com/imd-hyderabad-website-hacked-page-redirects-to-online-slots-site-3605147/"
+  ],
+  "texts": {
+    "en": {
+      "title": "India Meteorological Department: website disrupted by repeated attacks",
+      "summary": "The India Meteorological Department's website was hit by cyberattacks over about a week in December 2026, Director General Mrutyunjay Mohapatra told PTI on 22 December, saying one attack took place on 21 December; the site was put under maintenance with some features unavailable, and the department said the incident was contained, no data loss was reported and most services, including satellite, radar and forecast products, were back. On 21 December Siasat Daily reported that the IMD Hyderabad page redirected visitors to a Thai-language online slots site, which officials then called a technical glitch. The incident was reported to CERT-In; no one has been named as responsible."
+    },
+    "fr": {
+      "title": "Département météorologique de l'Inde : site perturbé par des attaques répétées",
+      "summary": "Le site du Département météorologique de l'Inde (IMD) a subi des cyberattaques pendant environ une semaine en décembre 2026, a déclaré son directeur général Mrutyunjay Mohapatra à PTI le 22 décembre, précisant qu'une attaque avait eu lieu le 21 décembre ; le site a été mis en maintenance avec certaines fonctions indisponibles, et le département affirme que l'incident est maîtrisé, qu'aucune perte de données n'a été signalée et que la plupart des services, dont les produits satellite, radar et de prévision, sont rétablis. Le 21 décembre, Siasat Daily a rapporté que la page de l'IMD Hyderabad redirigeait vers un site de machines à sous en ligne en thaï, ce que des responsables ont alors qualifié de problème technique. L'incident a été signalé au CERT-In ; aucun responsable n'a été désigné."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:34.261Z",
+  "createdAt": "2026-12-27T05:54:34.261Z",
+  "updatedAt": "2026-12-27T05:54:34.261Z"
+}

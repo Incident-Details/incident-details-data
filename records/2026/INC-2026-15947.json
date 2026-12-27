@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-15947",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-real-sociedad",
+    "hash": "edb58691d1d55eb1a053ee857527a534d6d575bf0c12a1ee7c79db78a5d33775"
+  },
+  "eventKey": "chain:laliga-2026-11-23",
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-11-13",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Real Sociedad"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51633",
+      "name": "Real Sociedad"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03562",
+      "name": "LaLiga"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00834",
+      "source": "https://www.escudodigital.com/ciberseguridad/ciberataque-laliga-suma-dos-nuevas-victimas-real-sociedad-malaga-cf.html",
+      "createdAt": "2026-12-27T05:54:34.662Z"
+    }
+  ],
+  "references": [
+    "https://www.escudodigital.com/ciberseguridad/ciberataque-laliga-suma-dos-nuevas-victimas-real-sociedad-malaga-cf.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Real Sociedad: season-ticket holders' data taken in LaLiga breach",
+      "summary": "Spanish football club Real Sociedad emailed affected season-ticket holders on 22 December 2026 to say their data had been reached in the intrusion into a LaLiga fan platform run by its technology provider Sports Reinvention Entertainment Group, accessed between 13 and 16 November, Escudo Digital reported. The club said names, national ID numbers, phone numbers, email and postal addresses, user identifiers, sex and country of residence were affected, but not passwords or bank details, and that it had no sign of the data being published or used for fraud. It learned of the breach on 20 November and has not said how many fans are affected."
+    },
+    "fr": {
+      "title": "Real Sociedad : données d'abonnés dérobées dans la brèche de LaLiga",
+      "summary": "Le club de football espagnol Real Sociedad a écrit le 22 décembre 2026 aux abonnés concernés pour les informer que leurs données avaient été atteintes lors de l'intrusion, entre le 13 et le 16 novembre, dans une plateforme de LaLiga pour les supporters exploitée par son prestataire technique Sports Reinvention Entertainment Group, a rapporté Escudo Digital. Le club indique que les noms, numéros de DNI, téléphones, adresses e-mail et postales, identifiants d'utilisateur, sexe et pays de résidence sont concernés, mais pas les mots de passe ni les données bancaires, et qu'il ne constate ni publication ni usage frauduleux des données. Il a appris la brèche le 20 novembre et n'a pas précisé le nombre de supporters touchés."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:34.658Z",
+  "createdAt": "2026-12-27T05:54:34.658Z",
+  "updatedAt": "2026-12-27T05:54:34.658Z"
+}

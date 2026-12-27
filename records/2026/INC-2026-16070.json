@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16070",
+  "state": "published",
+  "source": {
+    "key": "rl:redwire:bluecrossblueshieldofnorthdakota",
+    "hash": "2a46bc3126a227b77bfd486c2a9d984b88b2ab0eb719074c839f2aa048b4eda3"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redwire"
+  ],
+  "victim": {
+    "name": "Blue Cross Blue Shield of North Dakota"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51770",
+      "name": "Blue Cross Blue Shield of North Dakota"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redwire|Blue Cross Blue Shield of North Dakota"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redwire"
+  ],
+  "texts": {
+    "en": {
+      "title": "Blue Cross Blue Shield of North Dakota ransomware attack (Redwire, 2026)",
+      "summary": "Blue Cross Blue Shield of North Dakota was named on the Redwire data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Blue Cross Blue Shield of North Dakota (Redwire, 2026)",
+      "summary": "Blue Cross Blue Shield of North Dakota a été désigné sur le site de fuite (extorsion) du groupe Redwire le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:13.364Z",
+  "updatedAt": "2026-12-27T05:55:13.364Z"
+}

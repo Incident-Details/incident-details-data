@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-15995",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-mr-bricolage",
+    "hash": "ff7a2e6b715559a1995fc2c9cb845969a358b2f885c9159a309a7408a760d0f9"
+  },
+  "disclosedOn": "2026-12-26",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Mr.Bricolage"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51699",
+      "name": "Mr.Bricolage"
+    }
+  ],
+  "references": [
+    "https://fuitesinfos.fr/article/2026-12-26-mr-bricolage"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mr.Bricolage: customer-account data reached at an IT provider",
+      "summary": "French DIY retailer Mr.Bricolage emailed customers about a security incident in which, on 18 December 2026, an unauthorised party accessed a database of customer-account information held by one of its IT providers, Fuites Infos reported on 26 December. Names, dates of birth, postal addresses, phone numbers, email addresses, purchase histories and loyalty-card numbers are concerned at least, while bank data, PIN codes and account passwords are not, according to the retailer. Mr.Bricolage says access was blocked, the incident is contained and the CNIL was informed; it has not named the provider, said whether data was copied or given a number of customers."
+    },
+    "fr": {
+      "title": "Mr.Bricolage : des données de comptes clients atteintes chez un prestataire",
+      "summary": "L'enseigne de bricolage Mr.Bricolage a écrit à ses clients au sujet d'un incident de sécurité au cours duquel, le 18 décembre 2026, un tiers non autorisé a accédé à une base de données de comptes clients hébergée chez l'un de ses prestataires informatiques, a rapporté Fuites Infos le 26 décembre. Sont concernés au minimum les noms, dates de naissance, adresses postales, numéros de téléphone, adresses e-mail, historiques d'achat et numéros de carte de fidélité, mais pas les données bancaires, codes secrets ni mots de passe des comptes, selon l'enseigne. Mr.Bricolage affirme que les accès ont été bloqués, que l'incident est maîtrisé et que la CNIL a été prévenue ; elle n'a nommé ni le prestataire, ni précisé si les données ont été copiées, ni donné de nombre de clients."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:39.752Z",
+  "createdAt": "2026-12-27T05:54:39.752Z",
+  "updatedAt": "2026-12-27T05:54:39.752Z"
+}

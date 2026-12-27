@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16075",
+  "state": "published",
+  "source": {
+    "key": "rl:vantacore:sngp",
+    "hash": "a98fc507fca0e5e2b26d7a1de67a4c8f7536dc32047e3109d154f1a485d278a1"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vantacore"
+  ],
+  "victim": {
+    "name": "sngp.com"
+  },
+  "actorNames": [
+    "Vantacore"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51775",
+      "name": "sngp.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01648",
+      "name": "Vantacore",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vantacore|Sngp.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vantacore"
+  ],
+  "texts": {
+    "en": {
+      "title": "sngp.com ransomware attack (Vantacore, 2026)",
+      "summary": "sngp.com was named on the Vantacore data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre sngp.com (Vantacore, 2026)",
+      "summary": "sngp.com a été désigné sur le site de fuite (extorsion) du groupe Vantacore le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:13.694Z",
+  "updatedAt": "2026-12-27T05:55:13.694Z"
+}

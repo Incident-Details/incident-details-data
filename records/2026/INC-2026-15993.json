@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15993",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-gobierno-de-guadalajara",
+    "hash": "0c4c946a7366ee59d84929db3c3909bd50598bb2f1567e3c42158f8da0c1cd0f"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "victimResponse": "denied",
+    "responseOn": "2026-12-26",
+    "responseSource": "https://www.informador.mx/jalisco/guadalajara-descarta-afectaciones-en-sus-sistemas-tras-supuesta-filtracion-de-datos-20261226-0060.html",
+    "checkedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "disputed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "MX"
+  ],
+  "victim": {
+    "name": "Gobierno de Guadalajara"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51696",
+      "name": "Gobierno de Guadalajara"
+    }
+  ],
+  "references": [
+    "https://www.informador.mx/jalisco/guadalajara-descarta-afectaciones-en-sus-sistemas-tras-supuesta-filtracion-de-datos-20261226-0060.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Guadalajara city government: claimed data leak, city says old records",
+      "summary": "A social media post attributed to a threat actor claimed in December 2026 to offer about 1.6 GB of databases from the municipal government of Guadalajara, Mexico, including more than 100,000 user accounts with emails and passwords and over 17,000 employee records; these figures are the attacker's claim. The city's Directorate of Government Innovation said on 26 December that no impact had been detected on its current systems or operations and that, according to preliminary findings, the data comes from old records of platforms no longer in use, El Informador reported; a technical review is continuing."
+    },
+    "fr": {
+      "title": "Ville de Guadalajara : fuite de données revendiquée, d'anciens fichiers selon la mairie",
+      "summary": "Une publication sur les réseaux sociaux attribuée à un acteur malveillant a affirmé en décembre 2026 proposer environ 1,6 Go de bases de données de la municipalité de Guadalajara, au Mexique, dont plus de 100 000 comptes d'utilisateurs avec e-mails et mots de passe et plus de 17 000 fiches d'employés ; ces chiffres sont ceux de l'attaquant. La direction de l'innovation gouvernementale de la ville a déclaré le 26 décembre n'avoir détecté aucune atteinte à ses systèmes ni à son fonctionnement actuels et que, selon les premières constatations, les données proviennent d'anciens fichiers de plateformes qui ne sont plus utilisées, a rapporté El Informador ; un examen technique se poursuit."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:39.553Z",
+  "createdAt": "2026-12-27T05:54:39.554Z",
+  "updatedAt": "2026-12-27T05:54:39.554Z"
+}

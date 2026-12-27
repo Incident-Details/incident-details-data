@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-15981",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-bemove",
+    "hash": "fae2190ec3e7c2eb74d3b0e28f2d6dd4380f5eeafce71925653b46a2ab431396"
+  },
+  "disclosedOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "Bemove"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51683",
+      "name": "Bemove"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51640",
+      "name": "Basware"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/bemove-filiale-du-groupe-figaro-touchee-par-une-cyberattaque-chez-son-prestataire-de-facturation-electronique/",
+    "https://www.leto.legal/news/basware-cyberattaque-facturation-electronique-europabank-bemove-2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bemove: partners' invoice data exposed in the Basware attack",
+      "summary": "Bemove, the Figaro group subsidiary behind comparison and consumer-service sites such as Ariase, DegroupTest and Resilier.com, told its partners by email that it was hit by the attack on Basware, the provider it uses to validate supplier invoices, Cyberattaque.org reported on 25 December 2026 after obtaining the message. Partner staff's business contact details, invoice and order information and bank details appearing on those documents may have been exposed; Bemove suspended its access to the platform, detected the incident on 21 December and urged partners to check any request to change bank details. It has not said how many partners are concerned or whether data was taken, and nothing indicates its websites' user data or the Figaro group's systems were reached."
+    },
+    "fr": {
+      "title": "Bemove : des données de facturation de partenaires exposées dans l'attaque contre Basware",
+      "summary": "Bemove, filiale du groupe Figaro qui édite des comparateurs et services aux consommateurs comme Ariase, DegroupTest ou Resilier.com, a informé ses partenaires par e-mail qu'elle était touchée par l'attaque contre Basware, le prestataire qu'elle utilise pour valider les factures fournisseurs, a rapporté Cyberattaque.org le 25 décembre 2026 après avoir obtenu le message. Les coordonnées professionnelles de salariés de partenaires, les informations de factures et de commandes et les coordonnées bancaires figurant sur ces documents ont pu être exposées ; Bemove a suspendu son accès à la plateforme, détecté l'incident le 21 décembre et invité ses partenaires à vérifier toute demande de changement de RIB. Elle n'a précisé ni le nombre de partenaires concernés ni si des données ont été dérobées, et rien n'indique que les données des utilisateurs de ses sites ou les systèmes du groupe Figaro aient été atteints."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:38.379Z",
+  "createdAt": "2026-12-27T05:54:38.379Z",
+  "updatedAt": "2026-12-27T05:54:38.379Z"
+}

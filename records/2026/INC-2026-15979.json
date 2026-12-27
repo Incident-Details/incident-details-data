@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-15979",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-tony-kealys",
+    "hash": "f5bba07ac9f8db3de48b9c373ca87d8bbcd27e186690e79e4b5bfaab3bfc3e53"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "IE",
+    "GB"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Tony Kealys"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51681",
+      "name": "Tony Kealys"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://www.rte.ie/news/business/2026/1224/1604005-tony-kealys-data-breach/",
+      "createdAt": "2026-12-27T05:54:38.181Z"
+    }
+  ],
+  "references": [
+    "https://www.rte.ie/news/business/2026/1224/1604005-tony-kealys-data-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tony Kealys: customer order data taken in the Yotpo breach",
+      "summary": "Tony Kealys, an Irish pram and nursery retailer with stores in Dublin, Cork and Belfast, said an unauthorised third party downloaded customer information from an internal system of its provider Yotpo on 17 December 2026, RTÉ reported on 24 December. Names, email addresses, phone numbers, order IDs, order dates and product names were involved; the retailer said it had no evidence its own websites, accounts or checkout were accessed and no indication that passwords or card details were affected. It reported the incident to the authorities in Ireland and the UK; no number of affected customers has been given."
+    },
+    "fr": {
+      "title": "Tony Kealys : des données de commandes clients dérobées chez Yotpo",
+      "summary": "Tony Kealys, enseigne irlandaise de poussettes et d'articles de puériculture présente à Dublin, Cork et Belfast, a indiqué qu'un tiers non autorisé avait téléchargé le 17 décembre 2026 des informations clients depuis un système interne de son prestataire Yotpo, selon RTÉ le 24 décembre. Sont concernés noms, adresses e-mail, numéros de téléphone, numéros et dates de commande et noms de produits ; l'enseigne dit n'avoir aucune preuve d'accès à ses propres sites, comptes ou paiements, ni d'indice que mots de passe ou cartes bancaires soient touchés. Elle a signalé l'incident aux autorités irlandaises et britanniques ; aucun nombre de clients touchés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:38.177Z",
+  "createdAt": "2026-12-27T05:54:38.177Z",
+  "updatedAt": "2026-12-27T05:54:38.177Z"
+}

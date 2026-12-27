@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16015",
+  "state": "published",
+  "source": {
+    "key": "rl:silentvault:anchorglasscontainer",
+    "hash": "7fb21bc0e7e4197564dce2b11090adf306d177c2f264708b9e1a88a182deb4c6"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "silentvault"
+  ],
+  "victim": {
+    "name": "Anchor Glass Container Corporation"
+  },
+  "actorNames": [
+    "SilentVault"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51716",
+      "name": "Anchor Glass Container Corporation"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01647",
+      "name": "SilentVault",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "silentvault|Anchor Glass Container Corporation"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/silentvault"
+  ],
+  "texts": {
+    "en": {
+      "title": "Anchor Glass Container Corporation ransomware attack (SilentVault, 2026)",
+      "summary": "Anchor Glass Container Corporation was named on the SilentVault data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Anchor Glass Container Corporation (SilentVault, 2026)",
+      "summary": "Anchor Glass Container Corporation a été désigné sur le site de fuite (extorsion) du groupe SilentVault le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:09.557Z",
+  "updatedAt": "2026-12-27T05:55:09.557Z"
+}

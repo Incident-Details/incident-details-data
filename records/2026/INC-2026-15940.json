@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15940",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-finetrack",
+    "hash": "a2d83e248d43f12e3208a854c4d8c95d9bed082c5b4e595ab9d4ed3699ffefe7"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-12-01",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "finetrack"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51625",
+      "name": "finetrack"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/25/57164.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "finetrack: 2016 media mailing list taken from brand website",
+      "summary": "Japanese outdoor clothing maker finetrack announced on 15 December 2026 that its brand website finetrack.com had been accessed without authorisation, ScanNetSecurity reported. Its server management company reported attempted unauthorised logins on 1 December; an outside security firm found heavy attacks from several overseas computers and traces of files in the site's public area being downloaded, and on 2 December the company confirmed these included a 2016 mailing list of media contacts, which it then removed. The number of people affected and the entry point were not given."
+    },
+    "fr": {
+      "title": "finetrack : une liste de diffusion presse de 2016 dérobée sur son site de marque",
+      "summary": "Le fabricant japonais de vêtements d'extérieur finetrack a annoncé le 15 décembre 2026 que son site de marque finetrack.com avait fait l'objet d'un accès non autorisé, selon ScanNetSecurity. Son hébergeur a signalé le 1er décembre des tentatives de connexion illicites ; un cabinet de sécurité externe a relevé de nombreuses attaques depuis plusieurs ordinateurs à l'étranger et des traces de téléchargement de fichiers de la zone publique du site, et l'entreprise a confirmé le 2 décembre qu'il s'agissait notamment d'une liste de diffusion de contacts presse datant de 2016, qu'elle a ensuite supprimée. Le nombre de personnes concernées et le point d'entrée n'ont pas été précisés."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:34.055Z",
+  "createdAt": "2026-12-27T05:54:34.055Z",
+  "updatedAt": "2026-12-27T05:54:34.055Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16038",
+  "state": "published",
+  "source": {
+    "key": "rl:safepay:mfrc",
+    "hash": "6f51c5277aa772c9913921a1494cf840aa1693e291aa9e94f5dc9e8534bd151a"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "safepay"
+  ],
+  "victim": {
+    "name": "mfrc.org"
+  },
+  "actorNames": [
+    "SafePay"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51739",
+      "name": "mfrc.org"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00202",
+      "name": "SafePay",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "safepay|mfrc.org"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/safepay"
+  ],
+  "texts": {
+    "en": {
+      "title": "mfrc.org ransomware attack (SafePay, 2026)",
+      "summary": "mfrc.org was named on the SafePay data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre mfrc.org (SafePay, 2026)",
+      "summary": "mfrc.org a été désigné sur le site de fuite (extorsion) du groupe SafePay le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:11.112Z",
+  "updatedAt": "2026-12-27T05:55:11.112Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16046",
+  "state": "published",
+  "source": {
+    "key": "rl:redwire:regence",
+    "hash": "820c1932d31440115b0e3f694e482fc981a6505172f0f728295d138b33faf0cd"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redwire"
+  ],
+  "victim": {
+    "name": "Regence"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-05451",
+      "name": "Regence"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redwire|Regence"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redwire"
+  ],
+  "texts": {
+    "en": {
+      "title": "Regence ransomware attack (Redwire, 2026)",
+      "summary": "Regence was named on the Redwire data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Regence (Redwire, 2026)",
+      "summary": "Regence a été désigné sur le site de fuite (extorsion) du groupe Redwire le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:11.643Z",
+  "updatedAt": "2026-12-27T05:55:11.643Z"
+}

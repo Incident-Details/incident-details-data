@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16092",
+  "state": "published",
+  "source": {
+    "key": "rl:exodus:siaccgunamwebshell",
+    "hash": "1d134a9dcd815cd40f144cf044d706f6b9a1ff031552fb8aad9a823ef287029e"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "exodus"
+  ],
+  "victim": {
+    "name": "SIA CCG UNAM WEBSHELL"
+  },
+  "actorNames": [
+    "Exodus"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51792",
+      "name": "SIA CCG UNAM WEBSHELL"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01652",
+      "name": "Exodus",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "exodus|SIA CCG UNAM WEBSHELL"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/exodus"
+  ],
+  "texts": {
+    "en": {
+      "title": "SIA CCG UNAM WEBSHELL ransomware attack (Exodus, 2026)",
+      "summary": "SIA CCG UNAM WEBSHELL was named on the Exodus data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre SIA CCG UNAM WEBSHELL (Exodus, 2026)",
+      "summary": "SIA CCG UNAM WEBSHELL a été désigné sur le site de fuite (extorsion) du groupe Exodus le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:14.823Z",
+  "updatedAt": "2026-12-27T05:55:14.823Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-15976",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-supre",
+    "hash": "a25abbb9d166f3ce486e0d8af40597c775f3befd1333e8947d32f430c7f2c348"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-11-10",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-402"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Supré"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51677",
+      "name": "Supré"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51678",
+      "name": "SkyGlue"
+    }
+  ],
+  "references": [
+    "https://beinsure.com/news/supre-data-breach-exposes-credit-card-details-of-32462-online-shoppers/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Supré: online shoppers' card details skimmed for six weeks",
+      "summary": "Australian fashion retailer Supré said malicious code delivered through an outside website analytics service showed a fake payment window at its online checkout, capturing payment card and personal details from about 10 November until 24 December 2026, when it disabled the service, according to Beinsure and other reports citing the company. Supré apologised, said internal and independent specialists had verified the site now runs securely, contacted affected customers and notified the Office of the Australian Information Commissioner and the Australian Cyber Security Centre. Reports put the number of affected shoppers at about 32,000 and name the analytics tool as SkyGlue; Supré has not named the provider in the statements seen."
+    },
+    "fr": {
+      "title": "Supré : les cartes bancaires de clients en ligne siphonnées pendant six semaines",
+      "summary": "L'enseigne de mode australienne Supré a indiqué qu'un code malveillant introduit via un service extérieur d'analyse d'audience affichait une fausse fenêtre de paiement sur sa boutique en ligne, captant données de carte et données personnelles du 10 novembre environ jusqu'au 24 décembre 2026, date à laquelle elle a désactivé ce service, selon Beinsure et d'autres médias citant l'entreprise. Supré a présenté ses excuses, assuré que des spécialistes internes et indépendants avaient vérifié la sécurité du site, contacté les clients touchés et prévenu le Commissariat australien à l'information et l'Australian Cyber Security Centre. Les médias évoquent environ 32 000 clients touchés et désignent l'outil d'analyse comme étant SkyGlue ; Supré ne nomme pas le prestataire dans les déclarations consultées."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:37.911Z",
+  "createdAt": "2026-12-27T05:54:37.912Z",
+  "updatedAt": "2026-12-27T05:54:37.912Z"
+}

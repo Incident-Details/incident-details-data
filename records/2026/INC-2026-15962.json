@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15962",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-credibom",
+    "hash": "f4be9469de08617050472e56cd5933193f1fe59bcf1261277acd773c2dcfeb6b"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "PT"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "Credibom"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51657",
+      "name": "Credibom"
+    }
+  ],
+  "references": [
+    "https://eco.sapo.pt/2026/12/24/ciberataque-a-plataforma-externa-do-credibom-expoe-informacao-de-clientes/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Credibom: customer data reached through an outside provider's platform",
+      "summary": "Portuguese consumer-credit bank Credibom, wholly owned by Crédit Agricole Personal Finance & Mobility, said on its website and in replies to Lusa on 24 December 2026 that a cyberattack on 17 December on an external platform run by a service provider gave unauthorised access to customers' personal data. The bank said it found no access to its own systems, that services run normally, that affected customers and the competent authorities had been informed, and warned of fraudulent contacts or payment requests in its name. It has not named the provider, listed the data involved or given a count."
+    },
+    "fr": {
+      "title": "Credibom : données de clients atteintes via la plateforme d'un prestataire",
+      "summary": "La banque portugaise de crédit à la consommation Credibom, détenue à 100 % par Crédit Agricole Personal Finance & Mobility, a indiqué sur son site et dans des réponses à Lusa le 24 décembre 2026 qu'une cyberattaque survenue le 17 décembre contre une plateforme externe exploitée par un prestataire avait permis un accès non autorisé à des données personnelles de clients. La banque affirme n'avoir constaté aucun accès à ses propres systèmes, que ses services fonctionnent normalement, que les clients concernés et les autorités compétentes ont été informés, et met en garde contre des contacts ou demandes de paiement frauduleux en son nom. Elle n'a nommé ni le prestataire ni les données concernées, ni donné de nombre."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:36.400Z",
+  "createdAt": "2026-12-27T05:54:36.400Z",
+  "updatedAt": "2026-12-27T05:54:36.400Z"
+}

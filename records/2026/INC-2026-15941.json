@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-15941",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-payments-japan-association",
+    "hash": "0f394b15bbe7e22e542ace01b1ea453ae2eb15bc7664ccc2c44aaa0cf5a1200f"
+  },
+  "disclosedOn": "2026-12-18",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "ongoing",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 65139
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Payments Japan Association"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51626",
+      "name": "Payments Japan Association"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/25/57166.html",
+    "https://www.soumu.go.jp/menu_news/s-news/01gyosei07_02000190.html",
+    "https://www.sbbit.jp/article/cont1/189442"
+  ],
+  "texts": {
+    "en": {
+      "title": "Payments Japan Association: Mynapoint secretariat system breached",
+      "summary": "Japan's Ministry of Internal Affairs and Communications said on 18 December 2026 that personal data had leaked from a system run by the Payments Japan Association as secretariat of the second phase of the Mynapoint programme. According to SBBit, the association detected the access on 8 December and shut the system down; a third party had created a user account and abused a permission-setting flaw to gain administrator rights. As of 17 December, 57,795 inquiry records, 5,929 payment-service change applications and contact details of 450 payment operators' staff, 494 local-government staff and 471 secretariat workers were confirmed leaked, and over 160,000 further files may be affected; My Number data were not held."
+    },
+    "fr": {
+      "title": "Payments Japan Association : le système du secrétariat Mynapoint piraté",
+      "summary": "Le ministère japonais des Affaires intérieures et des Communications a indiqué le 18 décembre 2026 que des données personnelles avaient fuité d'un système géré par la Payments Japan Association en tant que secrétariat de la deuxième phase du programme Mynapoint. Selon SBBit, l'association a détecté l'accès le 8 décembre et arrêté le système ; un tiers avait créé un compte utilisateur et exploité une erreur de paramétrage des droits pour obtenir des privilèges d'administrateur. Au 17 décembre, la fuite de 57 795 fiches de demandes de renseignements, de 5 929 demandes de changement de service de paiement et des coordonnées de 450 employés d'opérateurs de paiement, 494 agents de collectivités et 471 membres du secrétariat était confirmée, et plus de 160 000 autres fichiers pourraient être concernés ; aucune donnée My Number n'était détenue."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:34.123Z",
+  "createdAt": "2026-12-27T05:54:34.124Z",
+  "updatedAt": "2026-12-27T05:54:34.124Z"
+}

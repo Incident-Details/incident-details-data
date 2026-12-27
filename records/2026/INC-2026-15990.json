@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15990",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-banque-centrale-du-luxembourg",
+    "hash": "0fe09cff23e5494d7ff6c0ee7dea0fcea824a9b0db7fe8cf7bfb535e044ac4cf"
+  },
+  "disclosedOn": "2026-12-26",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "LU"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Banque centrale du Luxembourg"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51693",
+      "name": "Banque centrale du Luxembourg"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#banque-centrale-du-luxembourg-2026-12-26",
+    "https://bonjourlafuite.eu.org/img/banque-centrale-luxembourg.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Banque centrale du Luxembourg: coin-shop customers' data exposed at provider",
+      "summary": "The Banque centrale du Luxembourg told customers of its online shop for numismatic products, in a notice listed by Bonjour la fuite on 26 December 2026, that an outside service provider managing their user data had suffered a security incident. Names, postal and email addresses, phone numbers and, for those who ordered online, login identifiers and passwords may have been affected; the bank suspended the shop as a precaution, is notifying the authorities and says the provider told it the incident was contained. The provider has not been named and no number of people affected has been given."
+    },
+    "fr": {
+      "title": "Banque centrale du Luxembourg : données de clients de la boutique numismatique exposées",
+      "summary": "La Banque centrale du Luxembourg a informé les clients de sa boutique en ligne de produits numismatiques, dans un avis relayé par Bonjour la fuite le 26 décembre 2026, qu'un prestataire externe gérant leurs données d'utilisateur avait subi un incident de sécurité. Noms, adresses postales et e-mail, numéros de téléphone et, pour ceux qui ont commandé en ligne, identifiants et mots de passe ont pu être touchés ; la banque a suspendu la boutique par précaution, notifie les autorités compétentes et indique que le prestataire lui a assuré que l'incident était maîtrisé. Le prestataire n'a pas été nommé et aucun nombre de personnes concernées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:39.349Z",
+  "createdAt": "2026-12-27T05:54:39.349Z",
+  "updatedAt": "2026-12-27T05:54:39.349Z"
+}

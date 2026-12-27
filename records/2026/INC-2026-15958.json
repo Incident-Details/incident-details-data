@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-15958",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-watcha",
+    "hash": "b14ca38c71ab808857930addce7166fab6b41722df8de2a2b36d6fae1e0e5383"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 1289,
+    "peopleAffected": 694
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Watcha"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51653",
+      "name": "Watcha"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148226"
+  ],
+  "texts": {
+    "en": {
+      "title": "Watcha: gift purchase data of 694 members taken",
+      "summary": "South Korean streaming platform Watcha said in a notice on 23 December 2026 that an outside attack on 21 December exposed 1,289 gift purchases sent by 694 members, including card messages, content codes, payment method type and amount, and the account details of one further member, BoanNews reported. According to the report, the attacker abused a flaw in the gift lookup feature and got into that member's account by entering TV login verification codes millions of times. Watcha said it blocked the account used, hardened the TV login process, fixed the flaw and reported the incident to KISA on 22 December."
+    },
+    "fr": {
+      "title": "Watcha : données d'achats de cadeaux de 694 membres dérobées",
+      "summary": "La plateforme sud-coréenne de streaming Watcha a indiqué dans un avis du 23 décembre 2026 qu'une attaque extérieure survenue le 21 décembre avait exposé 1 289 achats de cadeaux envoyés par 694 membres, avec messages de carte, codes de contenu, type et montant du paiement, ainsi que les données de compte d'un autre membre, selon BoanNews. D'après l'article, l'attaquant a exploité une faille de la fonction de consultation des cadeaux et est entré dans le compte de ce membre en saisissant des millions de fois des codes de vérification de connexion TV. Watcha dit avoir bloqué le compte utilisé, renforcé la connexion TV, corrigé la faille et signalé l'incident à la KISA le 22 décembre."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:36.050Z",
+  "createdAt": "2026-12-27T05:54:36.050Z",
+  "updatedAt": "2026-12-27T05:54:36.050Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15957",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-niigata-college-of-nursing",
+    "hash": "067e46c18d9b1ae4bb5e8808018671a676529725577f24b89330b725a2c4f93a"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Niigata College of Nursing"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51652",
+      "name": "Niigata College of Nursing"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/193765"
+  ],
+  "texts": {
+    "en": {
+      "title": "Niigata College of Nursing: campus network intrusion may expose data",
+      "summary": "Niigata College of Nursing, a prefectural university in Japan, said its maintenance contractor reported signs of an intrusion into the campus network on 30 November 2026, Security NEXT reported on 23 December. Names, addresses, contact details, dates of birth, ID numbers and grades of students and graduates, and personal details and salary amounts of current and former staff, as well as details of guarantors and outside researchers, may have leaked; the university said it is still checking whether data actually left and has not given a number. It blocked the attack source, disabled its VPN, changed passwords and reported to Niigata Prefecture and the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "Niigata College of Nursing : intrusion dans le réseau du campus, données exposées",
+      "summary": "Le Niigata College of Nursing, université préfectorale japonaise, a indiqué que son prestataire de maintenance avait signalé le 30 novembre 2026 des signes d'intrusion dans le réseau du campus, a rapporté Security NEXT le 23 décembre. Noms, adresses, coordonnées, dates de naissance, matricules et notes d'étudiants et diplômés, données personnelles et montants de salaire d'employés actuels et anciens, ainsi que des données de garants et de chercheurs extérieurs, pourraient avoir fuité ; l'université dit vérifier encore si des données sont sorties et n'a pas donné de nombre. Elle a bloqué la source de l'attaque, désactivé son VPN, changé les mots de passe et prévenu la préfecture de Niigata et la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:35.980Z",
+  "createdAt": "2026-12-27T05:54:35.980Z",
+  "updatedAt": "2026-12-27T05:54:35.980Z"
+}

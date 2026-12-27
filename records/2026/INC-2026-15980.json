@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15980",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-ville-de-lyon",
+    "hash": "d26dba3a07cd27f20ad28f4a000e1a9a2bc39822f5a5c8d17282be443e12800a"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Ville de Lyon"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51682",
+      "name": "Ville de Lyon"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#ville-de-lyon-2026-12-24",
+    "https://bonjourlafuite.eu.org/img/lyon.png",
+    "https://www.cyberattaque.org/lyon-une-cyberattaque-expose-les-donnees-personnelles-des-automobilistes/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Lyon: residential-parking users' data hit at a provider",
+      "summary": "The City of Lyon emailed residential-parking permit holders on 24 December 2026 that the provider running the service had suffered a cyberattack that made it unavailable until that day, and that files of personal data hosted by the provider were affected. Identity, contact and location data and some socio-economic fields are concerned, but no financial or bank data; the city says it has no evidence of publication or misuse, assumes unauthorised access may have occurred, notified the CNIL and ANSSI and advised users to change their passwords. The provider is not named in the notice; Cyberattaque.org suggests it may be Extenso, whose breach hit Versailles, without confirmation, and no count of affected drivers has been given."
+    },
+    "fr": {
+      "title": "Lyon : des données d'usagers du stationnement résidentiel touchées chez un prestataire",
+      "summary": "La Ville de Lyon a écrit le 24 décembre 2026 aux titulaires d'un abonnement de stationnement résidentiel que le prestataire gérant ce service avait subi une attaque informatique qui l'a rendu indisponible jusqu'à ce jour, et que des fichiers de données personnelles hébergés chez lui étaient touchés. Sont concernés des données d'identité, des coordonnées, des données de localisation et certains champs socio-économiques, mais aucune donnée financière ou bancaire ; la ville dit n'avoir aucun élément indiquant une diffusion ou une utilisation frauduleuse, considère qu'un accès non autorisé a pu avoir lieu, a notifié la CNIL et l'ANSSI et conseille de changer de mot de passe. Le prestataire n'est pas nommé dans l'avis ; Cyberattaque.org avance qu'il pourrait s'agir d'Extenso, dont l'incident a touché Versailles, sans confirmation, et aucun nombre d'automobilistes concernés n'a été donné."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:38.252Z",
+  "createdAt": "2026-12-27T05:54:38.252Z",
+  "updatedAt": "2026-12-27T05:54:38.252Z"
+}

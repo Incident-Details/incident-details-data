@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15991",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-blackboard",
+    "hash": "000cf4a88dd90eb188ba6148b9060f240d2641453dca1a2778bc4ed93dabd375"
+  },
+  "disclosedOn": "2026-12-26",
+  "occurredOn": "2026-12-26",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US",
+    "BE"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "global"
+  },
+  "victim": {
+    "name": "Blackboard"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51694",
+      "name": "Blackboard"
+    }
+  ],
+  "references": [
+    "https://casrai.org/news/blackboard-lms-offline-worldwide-security-incident-2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Blackboard takes its learning platform offline worldwide",
+      "summary": "Blackboard said on its status page on 26 December 2026 that it had taken its Blackboard LMS offline as a precaution while it investigated a security incident affecting the global SaaS service, CASRAI reported; the notice gave no cause, no return date and did not mention data theft or an attacker. In Belgium, KU Leuven's Toledo portal, the University of Antwerp, Hasselt University and several university colleges lost access to course materials during the study weeks before exams. Blackboard, a standalone company again since February 2026, says its LMS is used by more than 980 institutions in over 70 countries."
+    },
+    "fr": {
+      "title": "Blackboard met sa plateforme d'enseignement hors ligne dans le monde entier",
+      "summary": "Blackboard a indiqué sur sa page d'état le 26 décembre 2026 avoir mis hors ligne par précaution sa plateforme Blackboard LMS le temps d'enquêter sur un incident de sécurité touchant son service SaaS mondial, selon CASRAI ; l'avis ne précisait ni cause ni date de retour et ne mentionnait ni vol de données ni attaquant. En Belgique, le portail Toledo de la KU Leuven, l'université d'Anvers, l'université de Hasselt et plusieurs hautes écoles ont perdu l'accès aux supports de cours pendant les semaines d'étude précédant les examens. Blackboard, redevenue une entreprise indépendante en février 2026, affirme que sa plateforme est utilisée par plus de 980 établissements dans plus de 70 pays."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:39.416Z",
+  "createdAt": "2026-12-27T05:54:39.416Z",
+  "updatedAt": "2026-12-27T05:54:39.416Z"
+}

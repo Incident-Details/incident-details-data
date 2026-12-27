@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15994",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-louvre-hotels-group",
+    "hash": "b18edc75e4f338f3e55b6834e96cce637225a78d1be30e24256569fcc70e2db8"
+  },
+  "disclosedOn": "2026-12-26",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Louvre Hotels Group"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51697",
+      "name": "Louvre Hotels Group"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/campanile-les-donnees-de-reservation-de-ses-clients-compromises-lors-dune-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Louvre Hotels Group: Campanile guests' booking data read by intruder",
+      "summary": "Louvre Hotels Group, owner of the Campanile hotel chain, emailed Campanile customers that an unauthorised third party had been able to read booking data through the chain's reservation look-up service, an incident reported to the group on 18 December 2026, Cyberattaque.org reported on 26 December after obtaining the message. Names, email addresses, the hotel booked and arrival and departure dates are concerned, details that could help fraudsters pose as hotels; the group says it has taken steps to limit the consequences and presents data exfiltration as a possibility if fraudulent access is confirmed. The number of customers, the period covered and how the intrusion happened have not been disclosed, and nothing shows the group's other brands are affected."
+    },
+    "fr": {
+      "title": "Louvre Hotels Group : des données de réservation de clients Campanile consultées",
+      "summary": "Louvre Hotels Group, propriétaire de la chaîne Campanile, a écrit aux clients de Campanile qu'un tiers non autorisé avait pu accéder en lecture à des données de réservation via le service de consultation des réservations de l'enseigne, un incident signalé au groupe le 18 décembre 2026, a rapporté Cyberattaque.org le 26 décembre après avoir obtenu le message. Sont concernés les noms, adresses e-mail, l'hôtel réservé et les dates d'arrivée et de départ, des informations utiles à des escrocs se faisant passer pour des hôtels ; le groupe dit avoir pris des mesures pour en limiter les conséquences et présente l'exfiltration comme une possibilité si la consultation frauduleuse est confirmée. Le nombre de clients, la période couverte et le mode d'intrusion n'ont pas été communiqués, et rien n'indique que les autres enseignes du groupe soient touchées."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:39.622Z",
+  "createdAt": "2026-12-27T05:54:39.622Z",
+  "updatedAt": "2026-12-27T05:54:39.622Z"
+}

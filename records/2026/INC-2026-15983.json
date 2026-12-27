@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-15983",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-l-essor-de-la-gendarmerie",
+    "hash": "7e65319d0e5657746aabbd7194a569075a34a2f72b7cd553c213dbd567d24888"
+  },
+  "eventKey": "chain:id-2026-12-18-opper",
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "L'Essor de la Gendarmerie"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51686",
+      "name": "L'Essor de la Gendarmerie"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51035",
+      "name": "Opper"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15390",
+      "source": "https://bonjourlafuite.eu.org/img/essor-gendarmerie.png",
+      "createdAt": "2026-12-27T05:54:38.643Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#l-essor-de-la-gendarmerie-2026-12-25",
+    "https://bonjourlafuite.eu.org/img/essor-gendarmerie.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "L'Essor de la Gendarmerie: subscriber data exposed in the Opper attack",
+      "summary": "L'Essor de la Gendarmerie, the gendarmerie-focused magazine, told subscribers in a notice listed by Bonjour la fuite on 25 December 2026 that a security incident occurred between 17 and 19 December at Opper, the publisher of the subscription software it and many other press publishers use. Names, postal and email addresses, phone numbers where given, and subscription and payment details may have been viewed or extracted; Opper blocked the unauthorised access, renewed its access keys, strengthened monitoring and notified the CNIL. No number of affected subscribers has been given."
+    },
+    "fr": {
+      "title": "L'Essor de la Gendarmerie : des données d'abonnés exposées lors de l'attaque contre Opper",
+      "summary": "Le magazine L'Essor de la Gendarmerie a informé ses abonnés, dans un avis relayé par Bonjour la fuite le 25 décembre 2026, qu'un incident de sécurité était survenu entre le 17 et le 19 décembre chez Opper, l'éditeur du logiciel de gestion des abonnements qu'il utilise comme de nombreux autres éditeurs de presse. Noms, adresses postales et e-mail, numéros de téléphone s'ils étaient renseignés et informations d'abonnement et de règlement ont pu être consultés ou extraits ; Opper a bloqué les accès non autorisés, renouvelé ses clés d'accès, renforcé sa surveillance et notifié la CNIL. Aucun nombre d'abonnés touchés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:38.639Z",
+  "createdAt": "2026-12-27T05:54:38.639Z",
+  "updatedAt": "2026-12-27T05:54:38.639Z"
+}

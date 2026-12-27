@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15938",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-14-yodobashi-camera",
+    "hash": "14fc48fa1d77c1f602063d369359a562a7a8d3bda8d2baf7e9a30d4b0f54d7c2"
+  },
+  "disclosedOn": "2026-12-14",
+  "occurredOn": "2026-11-18",
+  "confirmedOn": "2026-12-14",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Yodobashi Camera"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51623",
+      "name": "Yodobashi Camera"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/25/57163.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Yodobashi Camera: customer email addresses leaked from a managed system",
+      "summary": "Japanese electronics retailer Yodobashi Camera announced on 14 December 2026 that a third party had accessed a system it manages without authorisation between 18 November and 6 December, and that email addresses of some customers were confirmed to have leaked, ScanNetSecurity reported. The company said it identified the access on 10 December, suspended the system and blocked the access, and later warned that many phishing emails were imitating its notices about the incident. The number of customers, the system and the cause have not been disclosed."
+    },
+    "fr": {
+      "title": "Yodobashi Camera : fuite d'adresses e-mail de clients d'un système géré",
+      "summary": "Le distributeur japonais d'électronique Yodobashi Camera a annoncé le 14 décembre 2026 qu'un tiers avait accédé sans autorisation, entre le 18 novembre et le 6 décembre, à un système qu'il gère, et que la fuite d'adresses e-mail de certains clients était confirmée, selon ScanNetSecurity. L'entreprise dit avoir identifié l'accès le 10 décembre, suspendu le système et bloqué l'accès, puis a averti que de nombreux e-mails d'hameçonnage imitaient ses avis sur l'incident. Le nombre de clients, le système et la cause n'ont pas été communiqués."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:33.917Z",
+  "createdAt": "2026-12-27T05:54:33.917Z",
+  "updatedAt": "2026-12-27T05:54:33.917Z"
+}

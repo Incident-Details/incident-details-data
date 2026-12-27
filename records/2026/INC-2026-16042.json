@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-16042",
+  "state": "published",
+  "source": {
+    "key": "rl:safepay:alfagroup",
+    "hash": "7b07dfea63505d67951758287cfedaeb8c87e4e0111091d244cdcdecdf44e8f3"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "IT"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "safepay"
+  ],
+  "victim": {
+    "name": "alfagroup.it"
+  },
+  "actorNames": [
+    "SafePay"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51743",
+      "name": "alfagroup.it"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00202",
+      "name": "SafePay",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "safepay|alfagroup.it"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/safepay"
+  ],
+  "texts": {
+    "en": {
+      "title": "alfagroup.it ransomware attack (SafePay, 2026)",
+      "summary": "alfagroup.it was named on the SafePay data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre alfagroup.it (SafePay, 2026)",
+      "summary": "alfagroup.it a été désigné sur le site de fuite (extorsion) du groupe SafePay le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:11.378Z",
+  "updatedAt": "2026-12-27T05:55:35.745Z"
+}

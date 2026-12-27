@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15978",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-tech-studio",
+    "hash": "9c020f9f68f0224496461845faabd2e7659f123ac680a826ee84aa685fe87167"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial",
+    "responseStatus": "resolved"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Tech-Studio"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51680",
+      "name": "Tech-Studio"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/wigilijny-atak-hakerski-na-polskie-parafie-sprawca-zada-okupu",
+    "https://www.rmf24.pl/fakty/polska/news-hakerski-atak-na-koscielne-strony-w-wigilie-cyberprzestepcy-,nIdn,1031718"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tech-Studio: dozens of Polish parish websites locked for ransom",
+      "summary": "On Christmas Eve 2026, several dozen websites of Polish parishes and church institutions, mostly in Silesia and all hosted on one server, were locked with a message demanding 0.5 bitcoin, Niebezpiecznik found, as reported by CyberDefence24 and RMF24. The attacker claimed to have encrypted parish data, including parishioners' details, staff phone numbers and the eParafia database; Tech-Studio, the company that manages the sites, confirmed unauthorised access to some hosting accounts but said no non-public personal data had leaked, that the server held no parish registers, and that all affected sites were restored on the evening of 25 December. CERT Polska is helping the parishes; no group has been named."
+    },
+    "fr": {
+      "title": "Tech-Studio : des dizaines de sites de paroisses polonaises bloqués contre rançon",
+      "summary": "La veille de Noël 2026, plusieurs dizaines de sites de paroisses et d'institutions religieuses polonaises, surtout en Silésie et tous hébergés sur un même serveur, ont été bloqués par un message exigeant 0,5 bitcoin, a constaté Niebezpiecznik, selon CyberDefence24 et RMF24. L'attaquant affirmait avoir chiffré les données des paroisses, dont celles des fidèles, les numéros du personnel et la base eParafia ; Tech-Studio, la société qui gère ces sites, a confirmé un accès non autorisé à certains comptes d'hébergement mais assure qu'aucune donnée personnelle non publique n'a fuité, que le serveur ne contenait aucun registre paroissial et que tous les sites touchés ont été rétablis le soir du 25 décembre. Le CERT Polska accompagne les paroisses ; aucun groupe n'a été nommé."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:38.048Z",
+  "createdAt": "2026-12-27T05:54:38.048Z",
+  "updatedAt": "2026-12-27T05:54:38.048Z"
+}

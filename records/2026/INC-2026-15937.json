@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15937",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-statistics-bureau-of-japan",
+    "hash": "ca7d7fbeb68dbaede5e92546a90fac947527c205dbb3796fd05b9c4480cbaf49"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-11-18",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 2274
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Statistics Bureau of Japan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51621",
+      "name": "Statistics Bureau of Japan"
+    }
+  ],
+  "references": [
+    "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261211.pdf",
+    "https://scan.netsecurity.ne.jp/article/2026/12/24/57155.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Statistics Bureau of Japan: 2,274 e-Micro accounts leaked",
+      "summary": "The Statistics Bureau of Japan's Ministry of Internal Affairs and Communications said on 11 December 2026 that a third party had exploited a vulnerability in the authentication software of e-Micro, its online system for requests to use statistical survey microdata, between 18 and 22 November. The National Statistics Center, which operates the system, reported signs of intrusion on 1 December and the service was stopped that day. The bureau confirmed that 2,274 account records with names, email addresses and affiliations leaked, two of them with address, date of birth and phone number; it said passwords and survey data were not affected and that it would contact those concerned."
+    },
+    "fr": {
+      "title": "Bureau des statistiques du Japon : 2 274 comptes e-Micro divulgués",
+      "summary": "Le Bureau des statistiques du ministère japonais des Affaires intérieures et des Communications a indiqué le 11 décembre 2026 qu'un tiers avait exploité, entre le 18 et le 22 novembre, une vulnérabilité du logiciel d'authentification d'e-Micro, son système en ligne de demandes d'accès aux microdonnées d'enquêtes statistiques. Le Centre national de la statistique, qui exploite le système, a signalé des signes d'intrusion le 1er décembre et le service a été arrêté le jour même. Le Bureau a confirmé la fuite de 2 274 fiches de compte avec noms, adresses e-mail et affiliations, dont deux avec adresse, date de naissance et téléphone ; il affirme que les mots de passe et les données d'enquête n'ont pas été touchés et qu'il contactera les personnes concernées."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:33.786Z",
+  "createdAt": "2026-12-27T05:54:33.786Z",
+  "updatedAt": "2026-12-27T05:54:33.786Z"
+}

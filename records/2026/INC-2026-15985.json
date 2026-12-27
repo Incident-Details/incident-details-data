@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15985",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-my-little-box",
+    "hash": "81dd699594f1f208e0b843befd948b38182f90e743c3bf315f63c9ffbff5f99c"
+  },
+  "disclosedOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "My Little Box"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51688",
+      "name": "My Little Box"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/my-little-box-ferme-son-site-apres-une-cyberattaque-les-mots-de-passe-de-ses-clientes-compromis/"
+  ],
+  "texts": {
+    "en": {
+      "title": "My Little Box: subscribers' emails and passwords affected, site shut",
+      "summary": "French beauty subscription box My Little Box, owned by IEVA Group, told customers that an unauthorised person accessed its IT systems, discovered on 23 December 2026, and that their email addresses and passwords, stored in a form it calls encrypted, were affected, Cyberattaque.org reported on 25 December after obtaining the email. The company says it keeps no card numbers, has suspended its website, which showed a maintenance page, will require new passwords on reopening, engaged outside experts, filed a complaint and notified the CNIL. It has not said how many accounts are affected, whether data was taken or how the intrusion happened."
+    },
+    "fr": {
+      "title": "My Little Box : e-mails et mots de passe d'abonnées touchés, site fermé",
+      "summary": "La box beauté française My Little Box, propriété d'IEVA Group, a informé ses clientes qu'une personne non autorisée avait accédé à ses systèmes informatiques, ce qu'elle a découvert le 23 décembre 2026, et que leur adresse e-mail et leur mot de passe, stocké sous une forme qu'elle dit cryptée, étaient concernés, a rapporté Cyberattaque.org le 25 décembre après avoir obtenu l'e-mail. L'entreprise affirme ne conserver aucun numéro de carte, a suspendu son site, qui affichait une page de maintenance, imposera un nouveau mot de passe à la réouverture, a fait appel à des experts, porté plainte et notifié la CNIL. Elle n'a précisé ni le nombre de comptes touchés, ni si des données ont été dérobées, ni l'origine de l'intrusion."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:38.787Z",
+  "createdAt": "2026-12-27T05:54:38.787Z",
+  "updatedAt": "2026-12-27T05:54:38.787Z"
+}

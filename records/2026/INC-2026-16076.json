@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16076",
+  "state": "published",
+  "source": {
+    "key": "rl:vantacore:comandor",
+    "hash": "5fd527f43505e6770d66d8666447fcf3dd367cf7b8cff8cbed19c93bd82f7337"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vantacore"
+  ],
+  "victim": {
+    "name": "Comandor"
+  },
+  "actorNames": [
+    "Vantacore"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51776",
+      "name": "Comandor"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01648",
+      "name": "Vantacore",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vantacore|Comandor"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vantacore"
+  ],
+  "texts": {
+    "en": {
+      "title": "Comandor ransomware attack (Vantacore, 2026)",
+      "summary": "Comandor was named on the Vantacore data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Comandor (Vantacore, 2026)",
+      "summary": "Comandor a été désigné sur le site de fuite (extorsion) du groupe Vantacore le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:13.761Z",
+  "updatedAt": "2026-12-27T05:55:13.761Z"
+}

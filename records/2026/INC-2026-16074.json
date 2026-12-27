@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16074",
+  "state": "published",
+  "source": {
+    "key": "rl:vantacore:sinteknn",
+    "hash": "54f4797b1b47eca176476e09d88aecc4e383fff17cd177b2624e13276e775580"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vantacore"
+  ],
+  "victim": {
+    "name": "Sintek-NN"
+  },
+  "actorNames": [
+    "Vantacore"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51774",
+      "name": "Sintek-NN"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01648",
+      "name": "Vantacore",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vantacore|Sintek-NN"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vantacore"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sintek-NN ransomware attack (Vantacore, 2026)",
+      "summary": "Sintek-NN was named on the Vantacore data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Sintek-NN (Vantacore, 2026)",
+      "summary": "Sintek-NN a été désigné sur le site de fuite (extorsion) du groupe Vantacore le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:13.629Z",
+  "updatedAt": "2026-12-27T05:55:13.629Z"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "INC-2026-15952",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-basware",
+    "hash": "6610affb5445aca5074ba7cd285ed9a667868ccdf90c2d46d9b0ad601647e2a1"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-18",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FI",
+    "FR",
+    "BE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Basware"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51640",
+      "name": "Basware"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51641",
+      "name": "Ramirent"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51642",
+      "name": "Provincia"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51643",
+      "name": "Groupe Atlantic"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51644",
+      "name": "Engie Belgium"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51645",
+      "name": "Lahti"
+    }
+  ],
+  "references": [
+    "https://yle.fi/a/74-20263866",
+    "https://www.cyberattaque.org/basware-pirate-une-cyberattaque-frappe-un-geant-mondial-de-la-facturation-electronique/",
+    "https://www.rtbf.be/article/cyberattaque-de-basware-un-geant-mondial-de-la-facturation-electronique-partenaire-d-europabank-11834547",
+    "https://www.cyberattaque.org/bemove-filiale-du-groupe-figaro-touchee-par-une-cyberattaque-chez-son-prestataire-de-facturation-electronique/",
+    "https://www.leto.legal/news/basware-cyberattaque-facturation-electronique-europabank-bemove-2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Basware: e-invoicing platform breached, clients' invoice flows disrupted",
+      "summary": "Finnish e-invoicing provider Basware suffered an intrusion that clients began disclosing on 23 December 2026: equipment-rental firm Ramirent said Basware had informed it of unauthorised access to customer data, possibly including invoicing and user-account information, Yle reported, and Basware had not commented publicly. According to Cyberattaque.org the intrusion began around 18 December and was detected on 21 December; clients including Atlantic, Engie Belgium, the Finnish city of Lahti, Europabank and Bemove reported suspended connections or delayed invoice processing and warned partners of possible fake-invoice and bank-detail fraud. Whether data was taken, how many clients are affected and who is behind the attack are not known."
+    },
+    "fr": {
+      "title": "Basware : la plateforme de facturation électronique piratée, les flux de factures perturbés",
+      "summary": "Le prestataire finlandais de facturation électronique Basware a subi une intrusion que ses clients ont commencé à révéler le 23 décembre 2026 : le loueur de matériel Ramirent a indiqué que Basware l'avait informé d'un accès non autorisé à des données clients, pouvant inclure des informations de facturation et de comptes utilisateurs, a rapporté Yle, Basware ne s'étant pas exprimé publiquement. Selon Cyberattaque.org, l'intrusion aurait débuté vers le 18 décembre et été détectée le 21 ; des clients comme Atlantic, Engie Belgique, la ville finlandaise de Lahti, Europabank et Bemove ont fait état de connexions suspendues ou de retards de traitement des factures et mis en garde leurs partenaires contre les fraudes aux fausses factures et au changement de RIB. On ignore si des données ont été dérobées, combien de clients sont touchés et qui est derrière l'attaque."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:35.444Z",
+  "createdAt": "2026-12-27T05:54:35.444Z",
+  "updatedAt": "2026-12-27T05:54:35.444Z"
+}

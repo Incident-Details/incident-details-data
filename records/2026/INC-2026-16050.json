@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-16050",
+  "state": "published",
+  "source": {
+    "key": "rl:safepay:kokensha",
+    "hash": "e825cf50ba7ca612b1d6d5b2fe7eb6a34a1d38790aa2c7ad29ccf25d59f83ba6"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "safepay"
+  ],
+  "victim": {
+    "name": "kokensha.jp"
+  },
+  "actorNames": [
+    "SafePay"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51750",
+      "name": "kokensha.jp"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00202",
+      "name": "SafePay",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "safepay|kokensha.jp"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/safepay"
+  ],
+  "texts": {
+    "en": {
+      "title": "kokensha.jp ransomware attack (SafePay, 2026)",
+      "summary": "kokensha.jp was named on the SafePay data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre kokensha.jp (SafePay, 2026)",
+      "summary": "kokensha.jp a été désigné sur le site de fuite (extorsion) du groupe SafePay le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:11.914Z",
+  "updatedAt": "2026-12-27T05:55:35.746Z"
+}

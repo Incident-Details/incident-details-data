@@ -3,6 +3,10 @@
   "kind": "organization",
   "slug": "university-of-southern-california",
   "name": "University of Southern California",
+  "description": "Private university in Los Angeles, California, United States",
+  "externalIds": {
+    "wikidata": "Q4614"
+  },
   "registry": [
     {
       "registry": "wikidata",
@@ -10,8 +14,16 @@
       "status": "none",
       "note": "the organisation's country is not on record",
       "checkedAt": "2026-12-07T05:53:08.803Z"
+    },
+    {
+      "registry": "wikidata",
+      "identifier": "Q4614",
+      "legalName": "University of Southern California",
+      "status": "accepted",
+      "note": "parent organisation of a matched party",
+      "checkedAt": "2026-12-27T05:57:13.004Z"
     }
   ],
   "createdAt": "2026-11-28T16:55:01.149Z",
-  "updatedAt": "2026-11-28T16:55:01.149Z"
+  "updatedAt": "2026-12-27T06:04:18.068Z"
 }

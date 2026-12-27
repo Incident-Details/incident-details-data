@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-15950",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-zerotier",
+    "hash": "807e85dd85aca31173bd29e8aef2e2192f9dca7bbfdff01f2616ea49829db1ec"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "ZeroTier"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51637",
+      "name": "ZeroTier"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51638",
+      "name": "Cloud 9 Computing Group"
+    }
+  ],
+  "references": [
+    "https://borncity.com/blog/2026/12/25/cyberangriff-auf-us-anbieter-zerotier-21-12-2026/",
+    "https://dysruptionhub.com/zerotier-cyberattack-cloud-9-remote-access/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "ZeroTier: intruders reach internal network, databases and billing data",
+      "summary": "ZeroTier, the San Francisco maker of virtual-networking software, said it detected unauthorised access to its systems on 21 December 2026; its preliminary investigation found access to its internal network, databases and limited billing data between 18 and 22 December, and possibly its code repositories, according to its notice as reported by Günter Born's blog and DysruptionHub. Administrator names and emails, network and device details and password hashes may have been accessed, and the intruder may have reached hosted controller keys, which ZeroTier said it had no evidence were taken; it disabled dashboard sign-in until 22 December, rotated keys, patched the exploited vulnerabilities and advised customers to move to new networks. Florida IT provider Cloud 9 Computing Group cut its ZeroTier connections after the notice, leaving some of its customers without remote access on 26 December, DysruptionHub reported."
+    },
+    "fr": {
+      "title": "ZeroTier : réseau interne, bases de données et données de facturation atteints",
+      "summary": "ZeroTier, éditeur californien de logiciels de réseaux virtuels, a indiqué avoir détecté le 21 décembre 2026 un accès non autorisé à ses systèmes ; son enquête préliminaire fait état d'un accès à son réseau interne, à ses bases de données et à des données de facturation limitées entre le 18 et le 22 décembre, et peut-être à ses dépôts de code, selon son avis cité par le blog de Günter Born et DysruptionHub. Noms et e-mails d'administrateurs, détails de réseaux et d'appareils et empreintes de mots de passe ont pu être consultés, et l'intrus a pu atteindre les clés de contrôleur hébergées, dont ZeroTier dit n'avoir aucune preuve de vol ; l'entreprise a coupé la connexion aux tableaux de bord jusqu'au 22 décembre, renouvelé ses clés, corrigé les failles exploitées et conseillé à ses clients de migrer vers de nouveaux réseaux. Le prestataire informatique floridien Cloud 9 Computing Group a coupé ses liaisons ZeroTier après l'avis, privant certains de ses clients d'accès à distance le 26 décembre, selon DysruptionHub."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:34.996Z",
+  "createdAt": "2026-12-27T05:54:34.996Z",
+  "updatedAt": "2026-12-27T05:54:34.996Z"
+}

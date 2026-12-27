@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15974",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-shachihata",
+    "hash": "689e2243062445d8541223bb2dbfc5f1c2f4ca120169b046a23bd7e2fe62b6e9"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-19",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Shachihata"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51675",
+      "name": "Shachihata"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194651"
+  ],
+  "texts": {
+    "en": {
+      "title": "Shachihata: official online shop breached, customer data may have leaked",
+      "summary": "Japanese stamp and stationery maker Shachihata detected on 19 December 2026 that its Shachihata Official Shop mail-order site had been compromised, took it offline and found on 21 December that a third party's access may have led to a leak of customer data, Security NEXT reported on 24 December. Names, addresses, phone numbers, dates of birth, gender, email addresses, member numbers and order details may be involved; the scope is still under investigation and no secondary harm had been confirmed. The company said it would contact affected customers once they are identified."
+    },
+    "fr": {
+      "title": "Shachihata : la boutique en ligne officielle piratée, des données clients exposées",
+      "summary": "Le fabricant japonais de tampons et de papeterie Shachihata a détecté le 19 décembre 2026 la compromission de son site de vente par correspondance Shachihata Official Shop, l'a mis hors ligne et a établi le 21 décembre que l'accès d'un tiers avait pu entraîner une fuite de données clients, a rapporté Security NEXT le 24 décembre. Noms, adresses, téléphones, dates de naissance, sexe, adresses e-mail, numéros de membre et détails des commandes pourraient être concernés ; l'ampleur est encore à l'étude et aucun préjudice secondaire n'avait été constaté. L'entreprise contactera les clients touchés dès qu'ils seront identifiés."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:37.714Z",
+  "createdAt": "2026-12-27T05:54:37.714Z",
+  "updatedAt": "2026-12-27T05:54:37.714Z"
+}

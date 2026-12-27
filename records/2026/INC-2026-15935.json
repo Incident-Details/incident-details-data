@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15935",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-kansas-department-of-transportation",
+    "hash": "a7dbeca3530b483d3cc3115d5d0ae23bdc95c9e1aa154a97aa9553648aba7981"
+  },
+  "disclosedOn": "2026-12-11",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Kansas Department of Transportation"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51619",
+      "name": "Kansas Department of Transportation"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/kansas-kandrive-attempted-cyberattack/?utm_source=rss",
+    "https://www.wibw.com/2026/12/22/kdot-says-kandrive-live-video-is-unavailable-amid-security-review/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kansas DOT: KanDrive live traffic video down after intrusion attempt",
+      "summary": "The Kansas Department of Transportation said it detected and blocked an unauthorised attempt to access the video server behind KanDrive, its road-conditions website, on the evening of 10 December 2026, and warned users of service interruptions, WIBW reported. KDOT rebuilt and updated the server as a precaution while the Kansas Information Security Office reviewed it; as of 22 December live camera video was still unavailable, while still images and road alerts kept working, and no restoration date had been given, according to WIBW and DysruptionHub. KDOT has not said how the attempt was made, and state officials have not linked it to the attack on the Kansas Department of Labor."
+    },
+    "fr": {
+      "title": "Kansas DOT : la vidéo en direct de KanDrive coupée après une tentative d'intrusion",
+      "summary": "Le département des Transports du Kansas (KDOT) a indiqué avoir détecté et bloqué, le soir du 10 décembre 2026, une tentative d'accès non autorisé au serveur vidéo de KanDrive, son site d'information routière, et averti les usagers d'interruptions de service, selon WIBW. Le KDOT a reconstruit et mis à jour le serveur par précaution pendant que le Bureau de la sécurité de l'information du Kansas l'examinait ; au 22 décembre, la vidéo en direct des caméras restait indisponible, les images fixes et les alertes routières fonctionnant toujours, sans date de rétablissement, d'après WIBW et DysruptionHub. Le KDOT n'a pas dit comment la tentative a eu lieu, et les autorités de l'État ne l'ont pas reliée à l'attaque contre le département du Travail du Kansas."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:33.645Z",
+  "createdAt": "2026-12-27T05:54:33.646Z",
+  "updatedAt": "2026-12-27T05:54:33.646Z"
+}

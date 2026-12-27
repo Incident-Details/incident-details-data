@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15954",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-gofit",
+    "hash": "9e10d51b32f48459d309adaba30f8dff7747e4e0820763de0846f928caa8b061"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-19",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "PT"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "GoFit"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51647",
+      "name": "GoFit"
+    }
+  ],
+  "references": [
+    "https://tek.sapo.pt/noticias/computadores/artigos/cgd-continua-em-baixo-endesa-ginasios-gofit-ikea-e-mais-empresas-nao-escapam-a-onda-de-ciberataques/",
+    "https://www.noticiasaominuto.com/tech/3104292/ginasio-gofit-sofre-ciberataque-que-permitiu-acesso-a-dados-pessoais"
+  ],
+  "texts": {
+    "en": {
+      "title": "GoFit: gym chain's customer data accessed in cyberattack",
+      "summary": "GoFit, a Madrid-based gym chain owned by the Ingesport group with clubs in Spain, Italy and Portugal, told customers that a cyberattack on 19 December 2026 gave access to personal data including home addresses, mobile numbers, email addresses and dates of birth, Lusa reported on 23 December; some reports also mention citizen card details. The company said it blocked the access, stepped up monitoring, activated its incident response plan and notified Portugal's data protection authority, the CNPD. It has not said how many customers are affected or how the attackers got in."
+    },
+    "fr": {
+      "title": "GoFit : des données de clients d'une chaîne de salles de sport consultées",
+      "summary": "GoFit, chaîne de salles de sport basée à Madrid et détenue par le groupe Ingesport, présente en Espagne, en Italie et au Portugal, a informé ses clients qu'une cyberattaque survenue le 19 décembre 2026 avait permis d'accéder à des données personnelles, dont adresses, numéros de mobile, adresses e-mail et dates de naissance, a rapporté Lusa le 23 décembre ; certains articles évoquent aussi des données de cartes d'identité. L'entreprise dit avoir bloqué l'accès, renforcé la surveillance, activé son plan de réponse aux incidents et prévenu l'autorité portugaise de protection des données, la CNPD. Elle n'a précisé ni le nombre de clients touchés ni la manière dont les attaquants sont entrés."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:35.582Z",
+  "createdAt": "2026-12-27T05:54:35.583Z",
+  "updatedAt": "2026-12-27T05:54:35.583Z"
+}

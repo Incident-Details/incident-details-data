@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-16049",
+  "state": "published",
+  "source": {
+    "key": "rl:safepay:gerstgraser",
+    "hash": "54902b86939acf00771e404bec1955b5322612091ea0c6582f112be0d2cba66d"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "safepay"
+  ],
+  "victim": {
+    "name": "gerstgraser.de"
+  },
+  "actorNames": [
+    "SafePay"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51749",
+      "name": "gerstgraser.de"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00202",
+      "name": "SafePay",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "safepay|gerstgraser.de"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/safepay"
+  ],
+  "texts": {
+    "en": {
+      "title": "gerstgraser.de ransomware attack (SafePay, 2026)",
+      "summary": "gerstgraser.de was named on the SafePay data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre gerstgraser.de (SafePay, 2026)",
+      "summary": "gerstgraser.de a été désigné sur le site de fuite (extorsion) du groupe SafePay le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:11.846Z",
+  "updatedAt": "2026-12-27T05:55:35.746Z"
+}

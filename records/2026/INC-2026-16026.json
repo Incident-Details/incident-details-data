@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16026",
+  "state": "published",
+  "source": {
+    "key": "rl:gunra:bloklandcoldstores",
+    "hash": "fa36cabe8869f71eb846b141b21fdfa746c0056d7169c58ba7ff65378f176bb8"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "gunra"
+  ],
+  "victim": {
+    "name": "Blokland Coldstores"
+  },
+  "actorNames": [
+    "Gunra"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51727",
+      "name": "Blokland Coldstores"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01351",
+      "name": "Gunra",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "gunra|Blokland Coldstores"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/gunra"
+  ],
+  "texts": {
+    "en": {
+      "title": "Blokland Coldstores ransomware attack (Gunra, 2026)",
+      "summary": "Blokland Coldstores was named on the Gunra data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Blokland Coldstores (Gunra, 2026)",
+      "summary": "Blokland Coldstores a été désigné sur le site de fuite (extorsion) du groupe Gunra le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:10.308Z",
+  "updatedAt": "2026-12-27T05:55:10.308Z"
+}

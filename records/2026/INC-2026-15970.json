@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-15970",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-heymondo",
+    "hash": "a2971903a64fc37cf0a0ef013d6b2f45424d572ce2d453febff0fa1645d131a0"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "ES",
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Heymondo"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51668",
+      "name": "Heymondo"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/une-cyberattaque-chez-heymondo-expose-les-numeros-de-passeport-de-ses-clients/",
+    "https://bonjourlafuite.eu.org/#heymondo-2026-12-24",
+    "https://bonjourlafuite.eu.org/img/heymondo.png",
+    "https://www.leto.legal/news/heymondo-cyberattaque-rapports-numeros-passeport-clients-2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Heymondo: customer reports with passport numbers downloaded",
+      "summary": "Travel insurance broker Heymondo, the brand of Barcelona-based Smart Insurance Correduría de Seguros, told French customers by email that it learned on 19 December 2026 that unauthorised third parties had accessed and downloaded internal reports holding names, email addresses and identity card or passport numbers, Cyberattaque.org reported on 24 December after obtaining the message. Heymondo says card data, held by its payment provider, and passwords are not concerned, that it blocked the access and reported the breach to the Spanish data protection agency AEPD on 22 December, and that it has seen no publication or misuse so far. It has not said how many customers are affected or how the intruders got in."
+    },
+    "fr": {
+      "title": "Heymondo : des rapports clients contenant des numéros de passeport téléchargés",
+      "summary": "Le courtier en assurance voyage Heymondo, marque de la société barcelonaise Smart Insurance Correduría de Seguros, a informé ses clients français par e-mail avoir appris le 19 décembre 2026 que des tiers non autorisés avaient consulté et téléchargé des rapports internes contenant noms, adresses e-mail et numéros de carte d'identité ou de passeport, a rapporté Cyberattaque.org le 24 décembre après avoir obtenu le message. Heymondo affirme que les données de carte bancaire, détenues par son prestataire de paiement, et les mots de passe ne sont pas concernés, qu'il a bloqué l'accès et notifié l'autorité espagnole de protection des données (AEPD) le 22 décembre, et qu'aucune diffusion ni utilisation frauduleuse n'a été constatée à ce stade. Il n'a précisé ni le nombre de clients touchés ni la façon dont les intrus sont entrés."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:37.194Z",
+  "createdAt": "2026-12-27T05:54:37.195Z",
+  "updatedAt": "2026-12-27T05:54:37.195Z"
+}

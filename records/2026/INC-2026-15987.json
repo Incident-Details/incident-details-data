@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15987",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-rogers-communications",
+    "hash": "496cc991df0dd302b020f8563b0c033b7d8a6455086248f8624bfc423e494bda"
+  },
+  "disclosedOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Rogers Communications"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51690",
+      "name": "Rogers Communications"
+    }
+  ],
+  "references": [
+    "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rogers: internet and TV customers' details accessed via staff system",
+      "summary": "Rogers Communications told some internet and TV customers in Ontario, New Brunswick and Newfoundland and Labrador that a third party had gained unauthorised access to an internal system employees use to serve customers, Global News reported on 26 December 2026. Names, addresses, email addresses, phone numbers and account numbers may have been accessed; Rogers said the platform holds no financial information or passwords. The company said it identified the incident on 20 December through proactive monitoring and has engaged law enforcement; it has not said how many customers are affected. It is separate from the breach Rogers and Fido disclosed in March 2026."
+    },
+    "fr": {
+      "title": "Rogers : données de clients Internet et télé consultées via un outil interne",
+      "summary": "Rogers Communications a prévenu des clients Internet et télévision de l'Ontario, du Nouveau-Brunswick et de Terre-Neuve-et-Labrador qu'un tiers avait accédé sans autorisation à un système interne utilisé par ses employés pour servir la clientèle, selon Global News le 26 décembre 2026. Noms, adresses, adresses e-mail, numéros de téléphone et numéros de compte ont pu être consultés ; Rogers précise que la plateforme ne contient ni informations financières ni mots de passe. L'entreprise dit avoir détecté l'incident le 20 décembre grâce à sa surveillance proactive et avoir saisi les forces de l'ordre ; elle n'a pas dit combien de clients sont touchés. L'incident est distinct de la fuite annoncée par Rogers et Fido en mars 2026."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:39.043Z",
+  "createdAt": "2026-12-27T05:54:39.044Z",
+  "updatedAt": "2026-12-27T05:54:39.044Z"
+}

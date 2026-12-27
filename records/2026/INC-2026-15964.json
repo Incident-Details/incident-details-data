@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-15964",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-europabank",
+    "hash": "b4b67c368cb75df8b04113a6e6291f3bb08db535c995049e54bda823735c5b5c"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "figures": {
+    "peopleAffected": 20000
+  },
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "Europabank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51660",
+      "name": "Europabank"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51640",
+      "name": "Basware"
+    }
+  ],
+  "references": [
+    "https://www.rtbf.be/article/cyberattaque-de-basware-un-geant-mondial-de-la-facturation-electronique-partenaire-d-europabank-11834547",
+    "https://www.leto.legal/news/basware-cyberattaque-facturation-electronique-europabank-bemove-2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Europabank: data of 20,000 invoiced customers at risk at Basware",
+      "summary": "Belgian bank Europabank, part of the Crelan group, said on 24 December 2026 that its external invoicing partner Basware, which sends its electronic invoices through Peppol mainly for leasing and renting, had suffered a security incident that began on 15 December, and that it learned on 23 December that the environment processing its data was also hit, RTBF reported. Data of about 20,000 customers who had received invoices in the past may have been accessed; the bank says its own systems and customers' accounts were not affected, cut its connections with Basware and warned customers against fake invoices and changed account numbers. Investigations into whether data was actually taken are continuing."
+    },
+    "fr": {
+      "title": "Europabank : données de 20 000 clients facturés menacées chez Basware",
+      "summary": "La banque belge Europabank, filiale du groupe Crelan, a indiqué le 24 décembre 2026 que son partenaire externe de facturation Basware, qui envoie ses factures électroniques via Peppol notamment pour le leasing et la location, avait subi un incident de sécurité ayant débuté le 15 décembre, et qu'elle avait appris le 23 décembre que l'environnement traitant ses données était également touché, a rapporté la RTBF. Les données d'environ 20 000 clients ayant reçu des factures par le passé ont pu être consultées ; la banque affirme que ses propres systèmes et les comptes des clients ne sont pas touchés, a coupé ses connexions avec Basware et met en garde contre les fausses factures et les changements de numéro de compte. Les investigations se poursuivent pour savoir si des données ont effectivement été dérobées."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:36.659Z",
+  "createdAt": "2026-12-27T05:54:36.659Z",
+  "updatedAt": "2026-12-27T05:54:36.659Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16096",
+  "state": "published",
+  "source": {
+    "key": "rl:exodus:gnpaseguradoramexicana",
+    "hash": "93df05528dabfdda763d9cac0681a692572c08c539be8542cbb34f9c386c4561"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "exodus"
+  ],
+  "victim": {
+    "name": "GNP Aseguradora mexicana"
+  },
+  "actorNames": [
+    "Exodus"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51796",
+      "name": "GNP Aseguradora mexicana"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01652",
+      "name": "Exodus",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "exodus|GNP Aseguradora mexicana"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/exodus"
+  ],
+  "texts": {
+    "en": {
+      "title": "GNP Aseguradora mexicana ransomware attack (Exodus, 2026)",
+      "summary": "GNP Aseguradora mexicana was named on the Exodus data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre GNP Aseguradora mexicana (Exodus, 2026)",
+      "summary": "GNP Aseguradora mexicana a été désigné sur le site de fuite (extorsion) du groupe Exodus le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:15.091Z",
+  "updatedAt": "2026-12-27T05:55:15.091Z"
+}

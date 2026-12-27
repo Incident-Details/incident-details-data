@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16041",
+  "state": "published",
+  "source": {
+    "key": "rl:safepay:comarcadelaranda",
+    "hash": "c8b1ce1a3db758a38969e35e80d21bc10227eafe8de3aa905817d37eeedaed2d"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "safepay"
+  ],
+  "victim": {
+    "name": "comarcadelaranda.com"
+  },
+  "actorNames": [
+    "SafePay"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51742",
+      "name": "comarcadelaranda.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00202",
+      "name": "SafePay",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "safepay|comarcadelaranda.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/safepay"
+  ],
+  "texts": {
+    "en": {
+      "title": "comarcadelaranda.com ransomware attack (SafePay, 2026)",
+      "summary": "comarcadelaranda.com was named on the SafePay data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre comarcadelaranda.com (SafePay, 2026)",
+      "summary": "comarcadelaranda.com a été désigné sur le site de fuite (extorsion) du groupe SafePay le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:11.311Z",
+  "updatedAt": "2026-12-27T05:55:11.311Z"
+}

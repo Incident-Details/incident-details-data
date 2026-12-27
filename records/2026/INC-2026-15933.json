@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-15933",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-gmo-globalsign-holdings",
+    "hash": "1f14bf06c7ede5a686abc8e7accde5f89f10b31adc1ad3ec2fe9039cd7aced59"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-12-07",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "GMO GlobalSign Holdings"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51617",
+      "name": "GMO GlobalSign Holdings"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/wadax-bygmo",
+      "name": "WADAX byGMO"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/25/57160.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "GMO GlobalSign Holdings: WADAX hosting servers breached, data taken",
+      "summary": "GMO GlobalSign Holdings announced on 10 December 2026 that it had detected unauthorised access on 7 December to some servers of the Anshin WP Server plan of its WADAX byGMO rental server service, ScanNetSecurity reported. Investigators found malicious programs planted on some customers' websites, and the attackers had obtained server administrator rights and taken data out, including customer information; the company attributed this to a shortcoming in its server management. It stopped the affected servers, changed administrator passwords and blocked the route used; the number of customers and sites affected was not given."
+    },
+    "fr": {
+      "title": "GMO GlobalSign Holdings : serveurs d'hébergement WADAX piratés, données dérobées",
+      "summary": "GMO GlobalSign Holdings a annoncé le 10 décembre 2026 avoir détecté le 7 décembre un accès non autorisé à certains serveurs de l'offre Anshin WP Server de son service d'hébergement WADAX byGMO, selon ScanNetSecurity. Les enquêteurs ont trouvé des programmes malveillants implantés sur des sites de certains clients, et les attaquants avaient obtenu des droits d'administrateur des serveurs et sorti des données, dont des informations clients ; l'entreprise l'impute à une lacune dans sa gestion des serveurs. Elle a arrêté les serveurs touchés, changé les mots de passe d'administration et bloqué la voie utilisée ; le nombre de clients et de sites touchés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:33.505Z",
+  "createdAt": "2026-12-27T05:54:33.505Z",
+  "updatedAt": "2026-12-27T05:54:33.505Z"
+}

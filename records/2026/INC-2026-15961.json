@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-15961",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-bpac-clinical-solutions",
+    "hash": "d3db47c226a4a3a557ec69cd5dd0fbadcfba94756f160014de3da88838b4bf13"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "NZ"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "BPAC Clinical Solutions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51656",
+      "name": "BPAC Clinical Solutions"
+    }
+  ],
+  "references": [
+    "https://www.rnz.co.nz/news/business/3340223/more-government-organisations-healthcare-provider-hit-by-cyber-attacks"
+  ],
+  "texts": {
+    "en": {
+      "title": "BPAC Clinical Solutions takes clinical software offline after an attack",
+      "summary": "BPAC Clinical Solutions, a New Zealand private health technology provider whose clinical software doctors and nurses use to manage patient referrals and treatment, detected malicious activity and took some of its services offline as a precaution, RNZ reported on 24 December 2026. The services were restored by 9.15am on 24 December. The company said it was working with cyber security specialists and was still determining whether any information had been accessed."
+    },
+    "fr": {
+      "title": "BPAC Clinical Solutions coupe des logiciels cliniques après une attaque",
+      "summary": "BPAC Clinical Solutions, prestataire privé néo-zélandais de technologies de santé dont les logiciels cliniques servent aux médecins et infirmiers à gérer orientations et traitements des patients, a détecté une activité malveillante et mis hors ligne par précaution une partie de ses services, a rapporté RNZ le 24 décembre 2026. Les services étaient rétablis le 24 décembre à 9 h 15. L'entreprise dit travailler avec des spécialistes en cybersécurité et chercher encore à savoir si des informations ont été consultées."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:36.325Z",
+  "createdAt": "2026-12-27T05:54:36.326Z",
+  "updatedAt": "2026-12-27T05:54:36.326Z"
+}

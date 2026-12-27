@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16081",
+  "state": "published",
+  "source": {
+    "key": "rl:team13:chempartner",
+    "hash": "37c786b1bdd16b7bd4e63e2f7b85ab34a6a361a7b0a168c2df19b5e4bdf8343c"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "team13"
+  ],
+  "victim": {
+    "name": "ChemPartner"
+  },
+  "actorNames": [
+    "Team13"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51781",
+      "name": "ChemPartner"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01651",
+      "name": "Team13",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "team13|ChemPartner"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/team13"
+  ],
+  "texts": {
+    "en": {
+      "title": "ChemPartner ransomware attack (Team13, 2026)",
+      "summary": "ChemPartner was named on the Team13 data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ChemPartner (Team13, 2026)",
+      "summary": "ChemPartner a été désigné sur le site de fuite (extorsion) du groupe Team13 le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:14.091Z",
+  "updatedAt": "2026-12-27T05:55:14.091Z"
+}

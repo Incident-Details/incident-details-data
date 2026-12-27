@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15982",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-eksi-sozluk",
+    "hash": "693b54d6503c4f5b70f9f9d115b7793764957f5b9f688deeb7759e66b6888c9a"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "TR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Ekşi Sözlük"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51685",
+      "name": "Ekşi Sözlük"
+    }
+  ],
+  "references": [
+    "https://www.webtekno.com/eksi-sozluk-yeni-veri-sizintisi-yasandi-h231218.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ekşi Sözlük: user data and support requests accessed",
+      "summary": "Turkish collaborative dictionary Ekşi Sözlük announced that attackers, possibly using AI, exploited a vulnerability to take over a staff member's working session from 04:03 on 21 December 2026 until access was cut at 00:55 on 22 December, Webtekno reported. Depending on the user, email addresses, usernames, birth dates, registration and login dates, IP addresses from the past 12 months, some support requests with attachments since 30 October and some reported private messages were reached; passwords, payment data and deleted content were not, and there was no direct access to servers or the database, the platform said. It closed the flaws, reset staff passwords, is notifying affected users and informed the data protection authority KVKK and the Cyber Security Presidency."
+    },
+    "fr": {
+      "title": "Ekşi Sözlük : données d'utilisateurs et demandes d'assistance consultées",
+      "summary": "Le dictionnaire collaboratif turc Ekşi Sözlük a annoncé que des attaquants, peut-être aidés par l'IA, avaient exploité une faille pour prendre le contrôle de la session de travail d'un membre du personnel du 21 décembre 2026 à 4 h 03 jusqu'à la coupure de l'accès le 22 décembre à 0 h 55, selon Webtekno. Selon les utilisateurs, ont été atteints adresses e-mail, pseudonymes, dates de naissance, dates d'inscription et de connexion, adresses IP des douze derniers mois, certaines demandes d'assistance avec pièces jointes depuis le 30 octobre et certains messages privés signalés ; mots de passe, données de paiement et contenus supprimés ne l'ont pas été, et il n'y a pas eu d'accès direct aux serveurs ni à la base de données, selon la plateforme. Elle a corrigé les failles, réinitialisé les mots de passe du personnel, prévient les utilisateurs concernés et a informé l'autorité de protection des données KVKK et la Présidence de la cybersécurité."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:38.510Z",
+  "createdAt": "2026-12-27T05:54:38.510Z",
+  "updatedAt": "2026-12-27T05:54:38.510Z"
+}

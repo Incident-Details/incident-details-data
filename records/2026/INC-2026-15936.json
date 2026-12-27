@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15936",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-showa-womens-university",
+    "hash": "88c9e1e419c1ca73fac50f2eb905de26eecb00b6729a1b412884f995482c2155"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial",
+    "responseStatus": "ongoing",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Showa Women's University"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51620",
+      "name": "Showa Women's University"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/24/57154.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Showa Women's University: ransomware damages campus IT systems",
+      "summary": "Showa Women's University in Tokyo said on 11 December 2026 that a system failure it reported on 9 December was found to be damage to its campus information infrastructure apparently caused by ransomware, ScanNetSecurity reported. The DNS server for its domain and systems for authentication, files, administration and teaching were affected, and the university said personal data on an affected server may have leaked; whether data was taken, lost or altered was still being investigated. Its website and email have since been restored and teaching has continued."
+    },
+    "fr": {
+      "title": "Université féminine Showa : un rançongiciel endommage le système informatique",
+      "summary": "L'université féminine Showa, à Tokyo, a indiqué le 11 décembre 2026 que la panne informatique signalée le 9 décembre s'était révélée être un endommagement de son infrastructure informatique de campus, apparemment causé par un rançongiciel, a rapporté ScanNetSecurity. Le serveur DNS de son domaine et les systèmes d'authentification, de fichiers, de gestion et d'enseignement ont été touchés, et l'université dit que des données personnelles d'un serveur atteint pourraient avoir fuité ; une éventuelle exfiltration, perte ou altération était encore à l'étude. Son site et sa messagerie ont depuis été rétablis et les cours se poursuivent."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:33.715Z",
+  "createdAt": "2026-12-27T05:54:33.716Z",
+  "updatedAt": "2026-12-27T05:54:33.716Z"
+}

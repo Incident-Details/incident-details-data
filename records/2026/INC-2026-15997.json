@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15997",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-university-of-arizona",
+    "hash": "687073379538bfe81d2f2b886b161c67ac06a87629179b630151359f635fbe89"
+  },
+  "disclosedOn": "2026-12-26",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "University of Arizona"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51700",
+      "name": "University of Arizona"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/university-of-arizona-cybersecurity-incident/?utm_source=rss",
+    "https://it.arizona.edu/incident"
+  ],
+  "texts": {
+    "en": {
+      "title": "University of Arizona: NetID sign-in cut after a cybersecurity incident",
+      "summary": "The University of Arizona said on 26 December 2026 that it was responding to a cybersecurity incident that occurred on 24 December and had, as a precaution, temporarily removed access to systems that need a NetID and password, including Microsoft 365, UAccess, EDGE Learning, Brightspace and Box. It asked users to report suspicious emails and unexpected Duo prompts and gave no restoration date. DysruptionHub reported that campus login had been listed as unavailable from 11 a.m. on 24 December; the university has not said what caused the incident or whether data was affected."
+    },
+    "fr": {
+      "title": "Université de l'Arizona : connexions NetID coupées après un incident cyber",
+      "summary": "L'université de l'Arizona a indiqué le 26 décembre 2026 faire face à un incident de cybersécurité survenu le 24 décembre et avoir, par précaution, temporairement coupé l'accès aux systèmes exigeant un identifiant NetID et un mot de passe, dont Microsoft 365, UAccess, EDGE Learning, Brightspace et Box. Elle demande de signaler les e-mails suspects et les demandes Duo inattendues et n'a pas donné de date de rétablissement. Selon DysruptionHub, la connexion au campus apparaissait indisponible depuis 11 h le 24 décembre ; l'université n'a dit ni ce qui a causé l'incident ni si des données ont été touchées."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:39.888Z",
+  "createdAt": "2026-12-27T05:54:39.888Z",
+  "updatedAt": "2026-12-27T05:54:39.888Z"
+}

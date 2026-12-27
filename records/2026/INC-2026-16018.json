@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16018",
+  "state": "published",
+  "source": {
+    "key": "rl:black-nevas:bpinternational",
+    "hash": "08ab2b08b54d96947074ad9b92af2a651ceca5eb28182e5d3556b5da2ba323ac"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "blacknevas"
+  ],
+  "victim": {
+    "name": "B P International"
+  },
+  "actorNames": [
+    "Black Nevas"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51719",
+      "name": "B P International"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01358",
+      "name": "Black Nevas",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "black nevas|B P International"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/black%20nevas"
+  ],
+  "texts": {
+    "en": {
+      "title": "B P International ransomware attack (Black Nevas, 2026)",
+      "summary": "B P International was named on the Black Nevas data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre B P International (Black Nevas, 2026)",
+      "summary": "B P International a été désigné sur le site de fuite (extorsion) du groupe Black Nevas le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:09.766Z",
+  "updatedAt": "2026-12-27T05:55:09.766Z"
+}

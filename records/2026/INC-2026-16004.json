@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16004",
+  "state": "published",
+  "source": {
+    "key": "rl:lockbit5:edkmonline",
+    "hash": "bf457e061c19383cb909cc5481fa10f96ad2e85fb3c1717241014d5eb0adde72"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "lockbit5"
+  ],
+  "victim": {
+    "name": "edkmonline.com"
+  },
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51707",
+      "name": "edkmonline.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "lockbit5|edkmonline.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/lockbit5"
+  ],
+  "texts": {
+    "en": {
+      "title": "edkmonline.com ransomware attack (LockBit, 2026)",
+      "summary": "edkmonline.com was named on the LockBit data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre edkmonline.com (LockBit, 2026)",
+      "summary": "edkmonline.com a été désigné sur le site de fuite (extorsion) du groupe LockBit le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:08.809Z",
+  "updatedAt": "2026-12-27T05:55:08.809Z"
+}

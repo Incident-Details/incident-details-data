@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16007",
+  "state": "published",
+  "source": {
+    "key": "rl:takahashi:rheemmanufacturing",
+    "hash": "5cea5f24a5b2fae2fa0ad414cad45ff96e45297f62e6c746e6ae1f9a48763534"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "takahashi"
+  ],
+  "victim": {
+    "name": "Rheem Manufacturing Company"
+  },
+  "actorNames": [
+    "Takahashi"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51710",
+      "name": "Rheem Manufacturing Company"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01472",
+      "name": "Takahashi",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "takahashi|Rheem Manufacturing Company"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/takahashi"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rheem Manufacturing Company ransomware attack (Takahashi, 2026)",
+      "summary": "Rheem Manufacturing Company was named on the Takahashi data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Rheem Manufacturing Company (Takahashi, 2026)",
+      "summary": "Rheem Manufacturing Company a été désigné sur le site de fuite (extorsion) du groupe Takahashi le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:09.009Z",
+  "updatedAt": "2026-12-27T05:55:09.009Z"
+}

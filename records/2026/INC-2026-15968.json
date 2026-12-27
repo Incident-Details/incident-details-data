@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15968",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-health-and-life",
+    "hash": "9030ab9942b14c22d022631fd1687f24ea641eecc84f123ae246e8999ad0448a"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-22",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Health and Life"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51665",
+      "name": "Health and Life"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/wirtschaft/schweiz/496618544-online-shops-mcdrogerie-und-benu-ch-melden-datenabfluss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Health and Life: McDrogerie and Benu.ch shop customer data copied",
+      "summary": "Health and Life AG, part of Phoenix Pharma Switzerland and behind the online drugstores McDrogerie.ch and Benu.ch, emailed customers on 24 December 2026 that unauthorised access on the Tuesday before had copied names, addresses, email addresses, phone numbers and order details, watson reported, citing Keystone-SDA. The company said card data was not involved because the shops do not store it, that it had closed the security gap and added protections, and that the authorities had been informed. No number of affected customers has been given."
+    },
+    "fr": {
+      "title": "Health and Life : données de clients de McDrogerie et Benu.ch copiées",
+      "summary": "Health and Life AG, filiale de Phoenix Pharma Suisse qui exploite les drogueries en ligne McDrogerie.ch et Benu.ch, a informé ses clients par e-mail le 24 décembre 2026 qu'un accès non autorisé survenu le mardi précédent avait permis de copier noms, adresses, adresses e-mail, numéros de téléphone et détails de commandes, selon watson, citant Keystone-ATS. L'entreprise précise que les données de carte ne sont pas concernées, les boutiques ne les conservant pas, qu'elle a comblé la faille et renforcé ses protections et que les autorités ont été informées. Aucun nombre de clients touchés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:36.995Z",
+  "createdAt": "2026-12-27T05:54:36.996Z",
+  "updatedAt": "2026-12-27T05:54:36.996Z"
+}

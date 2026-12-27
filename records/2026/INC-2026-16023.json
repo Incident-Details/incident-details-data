@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16023",
+  "state": "published",
+  "source": {
+    "key": "rl:gunra:teutobauelemente",
+    "hash": "c7dac6c081ed009fd887894f777d8aa69605ab569cc3a75eecf902ed8c264d6d"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "gunra"
+  ],
+  "victim": {
+    "name": "Teuto Bauelemente GmbH"
+  },
+  "actorNames": [
+    "Gunra"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51724",
+      "name": "Teuto Bauelemente GmbH"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01351",
+      "name": "Gunra",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "gunra|Teuto Bauelemente GmbH"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/gunra"
+  ],
+  "texts": {
+    "en": {
+      "title": "Teuto Bauelemente GmbH ransomware attack (Gunra, 2026)",
+      "summary": "Teuto Bauelemente GmbH was named on the Gunra data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Teuto Bauelemente GmbH (Gunra, 2026)",
+      "summary": "Teuto Bauelemente GmbH a été désigné sur le site de fuite (extorsion) du groupe Gunra le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:10.107Z",
+  "updatedAt": "2026-12-27T05:55:10.107Z"
+}

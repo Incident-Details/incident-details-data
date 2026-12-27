@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16022",
+  "state": "published",
+  "source": {
+    "key": "rl:gunra:uknowbooks",
+    "hash": "300b10c69b84b21a4ee76e3c9f0a810140ca8181e53e140fe8686638fd08508b"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "gunra"
+  ],
+  "victim": {
+    "name": "Uknowbooks"
+  },
+  "actorNames": [
+    "Gunra"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51723",
+      "name": "Uknowbooks"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01351",
+      "name": "Gunra",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "gunra|Uknowbooks"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/gunra"
+  ],
+  "texts": {
+    "en": {
+      "title": "Uknowbooks ransomware attack (Gunra, 2026)",
+      "summary": "Uknowbooks was named on the Gunra data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Uknowbooks (Gunra, 2026)",
+      "summary": "Uknowbooks a été désigné sur le site de fuite (extorsion) du groupe Gunra le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:10.039Z",
+  "updatedAt": "2026-12-27T05:55:10.039Z"
+}

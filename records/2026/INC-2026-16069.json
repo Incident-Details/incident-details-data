@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16069",
+  "state": "published",
+  "source": {
+    "key": "rl:redwire:eatingrecoverycenter",
+    "hash": "fef542ea3d235bb863f7b6b4683e4fbdd0cb880532416e8adefbd646bb12cbcf"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redwire"
+  ],
+  "victim": {
+    "name": "Eating Recovery Center"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51769",
+      "name": "Eating Recovery Center"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redwire|Eating Recovery Center"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redwire"
+  ],
+  "texts": {
+    "en": {
+      "title": "Eating Recovery Center ransomware attack (Redwire, 2026)",
+      "summary": "Eating Recovery Center was named on the Redwire data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Eating Recovery Center (Redwire, 2026)",
+      "summary": "Eating Recovery Center a été désigné sur le site de fuite (extorsion) du groupe Redwire le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:13.298Z",
+  "updatedAt": "2026-12-27T05:55:13.298Z"
+}

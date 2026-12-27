@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-16053",
+  "state": "published",
+  "source": {
+    "key": "rl:safepay:hauglandgruppen",
+    "hash": "167cc655eb3fc717cec0bb8ecc943db5a7f5e1c9eb904b05ca7111b88387e8cb"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "NO"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "safepay"
+  ],
+  "victim": {
+    "name": "hauglandgruppen.no"
+  },
+  "actorNames": [
+    "SafePay"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51753",
+      "name": "hauglandgruppen.no"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00202",
+      "name": "SafePay",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "safepay|hauglandgruppen.no"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/safepay"
+  ],
+  "texts": {
+    "en": {
+      "title": "hauglandgruppen.no ransomware attack (SafePay, 2026)",
+      "summary": "hauglandgruppen.no was named on the SafePay data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre hauglandgruppen.no (SafePay, 2026)",
+      "summary": "hauglandgruppen.no a été désigné sur le site de fuite (extorsion) du groupe SafePay le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:12.118Z",
+  "updatedAt": "2026-12-27T05:55:35.747Z"
+}

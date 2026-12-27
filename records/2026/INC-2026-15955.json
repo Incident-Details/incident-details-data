@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-15955",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-malaga-cf",
+    "hash": "1b8fbcfde9acef588291dadec47e80ebd339e78de8900940fb66061d123a53dd"
+  },
+  "eventKey": "chain:laliga-2026-11-23",
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-11-13",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Málaga CF"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51649",
+      "name": "Málaga CF"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03562",
+      "name": "LaLiga"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00834",
+      "source": "https://www.escudodigital.com/ciberseguridad/ciberataque-laliga-suma-dos-nuevas-victimas-real-sociedad-malaga-cf.html",
+      "createdAt": "2026-12-27T05:54:35.778Z"
+    }
+  ],
+  "references": [
+    "https://www.escudodigital.com/ciberseguridad/ciberataque-laliga-suma-dos-nuevas-victimas-real-sociedad-malaga-cf.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Málaga CF: members' data reached in LaLiga platform breach",
+      "summary": "Málaga CF's court-appointed administrator José María Muñoz confirmed that the club's members were affected by the November 2026 intrusion into a LaLiga fan platform run by a technology provider, said internal measures had been taken and that the Spanish data protection agency AEPD had been informed, Escudo Digital reported on 23 December. The head of the club's small shareholders' association said LaLiga had emailed him that his bank details were compromised, which the club has not confirmed, and criticised the club for taking over a month to tell members. No count has been given."
+    },
+    "fr": {
+      "title": "Málaga CF : données de membres atteintes dans la brèche de LaLiga",
+      "summary": "L'administrateur judiciaire du Málaga CF, José María Muñoz, a confirmé que des membres du club étaient touchés par l'intrusion de novembre 2026 dans une plateforme de LaLiga pour les supporters exploitée par un prestataire technique, indiqué que des mesures internes avaient été prises et que l'agence espagnole de protection des données AEPD avait été informée, a rapporté Escudo Digital le 23 décembre. Le président de l'association des petits actionnaires du club affirme que LaLiga lui a écrit que ses données bancaires étaient compromises, ce que le club n'a pas confirmé, et reproche au club d'avoir mis plus d'un mois à prévenir les membres. Aucun nombre n'a été donné."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:35.774Z",
+  "createdAt": "2026-12-27T05:54:35.775Z",
+  "updatedAt": "2026-12-27T05:54:35.775Z"
+}

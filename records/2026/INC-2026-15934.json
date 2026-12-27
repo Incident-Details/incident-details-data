@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-15934",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-aq-life",
+    "hash": "a0fbb0eca288c591315da4a1f946bbe7a6f4f1b327c5e72bb350833e84973dd5"
+  },
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "AQ Life"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51618",
+      "name": "AQ Life"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/egg-navi",
+      "name": "EGG-NAVI"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-net-framework",
+      "name": "Microsoft .NET Framework",
+      "enriched": true
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-142748"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/25/57168.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "AQ Life: EGG-NAVI billing server breached through NemesIIS flaw",
+      "summary": "AQ Life, the Japanese company behind the EGG-NAVI web billing service, said on 11 December 2026, with a second report on 13 December, that it confirmed unauthorised outside access to the EGG-NAVI server on 10 December and found records showing that files containing customers' personal data had been sent out, ScanNetSecurity reported. A first analysis by an outside forensic firm attributed the intrusion to exploitation of the Microsoft vulnerability CVE-2026-142748, known as NemesIIS, disclosed by Microsoft on 9 December. The number of people and the kinds of data involved have not been reported."
+    },
+    "fr": {
+      "title": "AQ Life : le serveur de facturation EGG-NAVI piraté via la faille NemesIIS",
+      "summary": "AQ Life, la société japonaise qui exploite le service de facturation en ligne EGG-NAVI, a indiqué le 11 décembre 2026, puis dans un deuxième rapport le 13 décembre, avoir constaté le 10 décembre un accès extérieur non autorisé au serveur d'EGG-NAVI et trouvé des traces d'envoi vers l'extérieur de fichiers contenant des données personnelles de clients, selon ScanNetSecurity. Une première analyse d'un cabinet d'investigation externe attribue l'intrusion à l'exploitation de la vulnérabilité Microsoft CVE-2026-142748, dite NemesIIS, publiée par Microsoft le 9 décembre. Le nombre de personnes et les types de données concernés n'ont pas été communiqués."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:33.576Z",
+  "createdAt": "2026-12-27T05:54:33.576Z",
+  "updatedAt": "2026-12-27T05:54:33.576Z"
+}

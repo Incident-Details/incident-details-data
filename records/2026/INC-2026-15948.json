@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15948",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-secta9ine",
+    "hash": "8112315f802bb6a2801d5c766e2d9f5f3e9767f4fab3d955786fa2036c206c24"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-11-06",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Secta9ine"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51634",
+      "name": "Secta9ine"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210444",
+    "https://newspim.com/news/view/20261223000841"
+  ],
+  "texts": {
+    "en": {
+      "title": "Secta9ine: further personal and account data leaked from payment service",
+      "summary": "Secta9ine, the IT and marketing affiliate of South Korea's SPC Group, posted an apology on 22 December 2026 saying that while investigating a breach of merchant administrator accounts on 6 November it had found on 20 December that more personal data of customers of its payment gateway service had leaked, DailySecu and Newspim reported. The 14 items now listed include resident registration numbers, account numbers, masked card numbers, card expiry dates, contact details, IP addresses and merchant account passwords; the company said card PINs and CVC codes were not found to be leaked. The number of people affected and the cause have not been disclosed; the company said it is cooperating with the authorities."
+    },
+    "fr": {
+      "title": "Secta9ine : nouvelle fuite de données personnelles et de comptes d'un service de paiement",
+      "summary": "Secta9ine, filiale informatique et marketing du groupe sud-coréen SPC, a publié le 22 décembre 2026 un message d'excuses indiquant qu'en enquêtant sur une compromission de comptes administrateurs de commerçants survenue le 6 novembre, elle avait constaté le 20 décembre une fuite supplémentaire de données personnelles de clients de son service de passerelle de paiement, selon DailySecu et Newspim. Les 14 éléments désormais listés comprennent numéros d'enregistrement de résident, numéros de compte, numéros de carte masqués, dates d'expiration, coordonnées, adresses IP et mots de passe de comptes commerçants ; l'entreprise affirme que les codes PIN et CVC des cartes n'ont pas fuité. Le nombre de personnes touchées et la cause n'ont pas été communiqués ; l'entreprise dit coopérer avec les autorités."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:34.737Z",
+  "createdAt": "2026-12-27T05:54:34.737Z",
+  "updatedAt": "2026-12-27T05:54:34.737Z"
+}

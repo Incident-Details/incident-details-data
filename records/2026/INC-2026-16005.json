@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-16005",
+  "state": "published",
+  "source": {
+    "key": "rl:lockbit5:akgun",
+    "hash": "3f9c9a26ed1cea107c942c52559a31a6c8ac670dfc3c673e1009536cf428f9ec"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "TR"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "lockbit5"
+  ],
+  "victim": {
+    "name": "akgun.com.tr"
+  },
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51708",
+      "name": "akgun.com.tr"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "lockbit5|akgun.com.tr"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/lockbit5"
+  ],
+  "texts": {
+    "en": {
+      "title": "akgun.com.tr ransomware attack (LockBit, 2026)",
+      "summary": "akgun.com.tr was named on the LockBit data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre akgun.com.tr (LockBit, 2026)",
+      "summary": "akgun.com.tr a été désigné sur le site de fuite (extorsion) du groupe LockBit le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:08.874Z",
+  "updatedAt": "2026-12-27T05:55:35.734Z"
+}

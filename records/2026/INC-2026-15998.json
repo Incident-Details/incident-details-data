@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-15998",
+  "state": "published",
+  "source": {
+    "key": "rl:sanguis:rolandberger",
+    "hash": "b072208708c7131e1b979412e6af7e2bcd864034497c7f2558b92afd29e82b32"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "sanguis"
+  ],
+  "victim": {
+    "name": "ROLAND BERGER"
+  },
+  "actorNames": [
+    "Sanguis"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51701",
+      "name": "ROLAND BERGER"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01625",
+      "name": "Sanguis",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "sanguis|ROLAND BERGER"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/sanguis"
+  ],
+  "texts": {
+    "en": {
+      "title": "ROLAND BERGER ransomware attack (Sanguis, 2026)",
+      "summary": "ROLAND BERGER was named on the Sanguis data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ROLAND BERGER (Sanguis, 2026)",
+      "summary": "ROLAND BERGER a été désigné sur le site de fuite (extorsion) du groupe Sanguis le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:08.389Z",
+  "updatedAt": "2026-12-27T05:55:08.389Z"
+}

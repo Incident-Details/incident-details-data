@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15996",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-sklavenitis",
+    "hash": "e84c46d0ed0b72782646612f8a3dc4f381f2c0525005e9ab8c2b499139a76082"
+  },
+  "disclosedOn": "2026-12-26",
+  "occurredOn": "2026-12-24",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "GR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Sklavenitis"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51096",
+      "name": "Sklavenitis"
+    }
+  ],
+  "references": [
+    "https://www.insider.gr/epiheiriseis/438271/nea-kybernoepithesi-stin-alysida-soyper-market-sklabeniti"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sklavenitis: e-shop customers' contact details accessed",
+      "summary": "Greek supermarket chain Sklavenitis suffered a second cyberattack in a few days on Christmas Eve 2026, in which hackers gained unauthorised access to part of its online-store customers' data, namely full names, phone numbers and email addresses, Insider.gr reported on 26 December citing company sources and ERT. According to those sources, access was limited, card and payment data were not reached and central IT systems were not affected; the company took the e-shop offline as a precaution, notified customers and is working with specialist firms. It follows the 18 December incident in which data of 700 employees was taken; no link between the two has been stated."
+    },
+    "fr": {
+      "title": "Sklavenitis : coordonnées de clients de la boutique en ligne consultées",
+      "summary": "La chaîne de supermarchés grecque Sklavenitis a subi la veille de Noël 2026 une deuxième cyberattaque en quelques jours, des pirates ayant accédé sans autorisation à une partie des données des clients de sa boutique en ligne, à savoir noms complets, numéros de téléphone et adresses e-mail, selon Insider.gr le 26 décembre, citant des sources de l'entreprise et l'ERT. D'après ces sources, l'accès était limité, les données de carte et de paiement n'ont pas été atteintes et les systèmes informatiques centraux ne sont pas touchés ; l'entreprise a mis la boutique en ligne hors service par précaution, prévenu les clients et travaille avec des sociétés spécialisées. L'attaque fait suite à l'incident du 18 décembre, lors duquel des données de 700 salariés avaient été dérobées ; aucun lien entre les deux n'a été établi."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:39.820Z",
+  "createdAt": "2026-12-27T05:54:39.821Z",
+  "updatedAt": "2026-12-27T05:54:39.821Z"
+}

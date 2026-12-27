@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16072",
+  "state": "published",
+  "source": {
+    "key": "rl:vantacore:asco",
+    "hash": "420a767e3c6092288fca38c97cfdd325280f6a4620ee88d2ca1373761810de0f"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vantacore"
+  ],
+  "victim": {
+    "name": "ASCO"
+  },
+  "actorNames": [
+    "Vantacore"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51772",
+      "name": "ASCO"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01648",
+      "name": "Vantacore",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vantacore|ASCO"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vantacore"
+  ],
+  "texts": {
+    "en": {
+      "title": "ASCO ransomware attack (Vantacore, 2026)",
+      "summary": "ASCO was named on the Vantacore data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ASCO (Vantacore, 2026)",
+      "summary": "ASCO a été désigné sur le site de fuite (extorsion) du groupe Vantacore le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:13.498Z",
+  "updatedAt": "2026-12-27T05:55:13.498Z"
+}

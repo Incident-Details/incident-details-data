@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16085",
+  "state": "published",
+  "source": {
+    "key": "rl:exodus:cfdipuebladefacement",
+    "hash": "b7cb7d299fa91897065cc82e2241f13024e5e5f0a67c2100b19df84d1c3d9cc1"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "exodus"
+  ],
+  "victim": {
+    "name": "CFDI PUEBLA Defacement"
+  },
+  "actorNames": [
+    "Exodus"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51785",
+      "name": "CFDI PUEBLA Defacement"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01652",
+      "name": "Exodus",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "exodus|CFDI PUEBLA Defacement"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/exodus"
+  ],
+  "texts": {
+    "en": {
+      "title": "CFDI PUEBLA Defacement ransomware attack (Exodus, 2026)",
+      "summary": "CFDI PUEBLA Defacement was named on the Exodus data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre CFDI PUEBLA Defacement (Exodus, 2026)",
+      "summary": "CFDI PUEBLA Defacement a été désigné sur le site de fuite (extorsion) du groupe Exodus le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:14.356Z",
+  "updatedAt": "2026-12-27T05:55:14.356Z"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-15973",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-klm",
+    "hash": "ab9a3e55110a884ed1dd213673344aaeeab91ddb7d5395af8aa7f7f18aed6bcd"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "KLM"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51673",
+      "name": "KLM"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51674",
+      "name": "Schijvens Corporate Fashion"
+    }
+  ],
+  "references": [
+    "https://nieuws.nl/economie/gegevens-klm-personeel-buitgemaakt-door-hack-bij-leverancier",
+    "https://frenchbreaches.com/alertes/klm-air-france-cyberattaque-piratage-fuite-donnees-salaries-my3wqk5vrg1tizmtlvj"
+  ],
+  "texts": {
+    "en": {
+      "title": "KLM: staff data stolen at its uniform supplier",
+      "summary": "KLM confirmed on 24 December 2026 a security incident in the online ordering system of a supplier of its company clothing, after De Telegraaf reported, from internal messages, that employees' names, addresses, job titles, order histories and clothing sizes had been stolen, according to the ANP report carried by Nieuws.nl. KLM says its own systems were not involved, that the supplier took immediate measures, and it asked staff to reset their Aravel passwords as a precaution; FrenchBreaches identifies the supplier as the Dutch uniform maker Schijvens Corporate Fashion and says about 30,000 employees were asked to reset passwords, which is not the number whose data was taken. No count of affected staff has been given."
+    },
+    "fr": {
+      "title": "KLM : des données de salariés volées chez son fournisseur d'uniformes",
+      "summary": "KLM a confirmé le 24 décembre 2026 un incident de sécurité touchant le système de commande en ligne d'un fournisseur de ses vêtements de travail, après que De Telegraaf a rapporté, sur la foi de messages internes, le vol des noms, adresses, fonctions, historiques de commande et tailles de vêtements de salariés, selon la dépêche ANP reprise par Nieuws.nl. KLM affirme que ses propres systèmes ne sont pas concernés et que le fournisseur a pris des mesures immédiates, et a demandé à son personnel de réinitialiser par précaution son mot de passe Aravel ; FrenchBreaches identifie le fournisseur comme le fabricant néerlandais d'uniformes Schijvens Corporate Fashion et indique qu'environ 30 000 salariés ont été invités à changer de mot de passe, ce qui ne correspond pas au nombre de personnes dont les données ont été prises. Aucun nombre de salariés touchés n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:37.583Z",
+  "createdAt": "2026-12-27T05:54:37.584Z",
+  "updatedAt": "2026-12-27T05:54:37.584Z"
+}

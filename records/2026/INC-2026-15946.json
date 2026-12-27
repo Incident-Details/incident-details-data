@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15946",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-paribu",
+    "hash": "c42345ad02cb3872a030df2239aa00b162d089e4a968e69824c03ff2c32ff306"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "TR"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Paribu"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51632",
+      "name": "Paribu"
+    }
+  ],
+  "references": [
+    "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident",
+    "https://cryptobriefing.com/paribu-restores-withdrawals-hot-wallet-theft/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Paribu: Turkish crypto exchange's hot wallets drained",
+      "summary": "Turkish cryptocurrency exchange Paribu confirmed unauthorised withdrawals from its hot wallets on 22 December 2026, which founder and CEO Yasin Oral called small-scale; it told Cointelegraph that a very small share of customer funds was affected and that it would cover all losses itself. Deposits and withdrawals were suspended, deposits reopened about five hours later and withdrawals were being restored network by network. Crypto Briefing reported that 39 unauthorised transactions drained nearly $13.6 million in twelve minutes; Paribu has given no loss figure or cause."
+    },
+    "fr": {
+      "title": "Paribu : les portefeuilles chauds d'une plateforme crypto turque vidés",
+      "summary": "La plateforme turque de cryptomonnaies Paribu a confirmé le 22 décembre 2026 des retraits non autorisés depuis ses portefeuilles chauds, que son fondateur et PDG Yasin Oral a qualifiés de faible ampleur ; elle a indiqué à Cointelegraph qu'une très faible part des fonds des clients était touchée et qu'elle couvrirait elle-même toutes les pertes. Dépôts et retraits ont été suspendus, les dépôts ont repris environ cinq heures plus tard et les retraits étaient rétablis réseau par réseau. Crypto Briefing a rapporté que 39 transactions non autorisées avaient siphonné près de 13,6 millions de dollars en douze minutes ; Paribu n'a donné ni montant des pertes ni cause."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:34.530Z",
+  "createdAt": "2026-12-27T05:54:34.530Z",
+  "updatedAt": "2026-12-27T05:54:34.530Z"
+}

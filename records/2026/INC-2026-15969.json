@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15969",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-hellofresh",
+    "hash": "18338753e2641b915b40ccc23e6f88a0e87d0f4e93b48ca63b2ad4c459621df2"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "CA",
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "HelloFresh"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51667",
+      "name": "HelloFresh"
+    }
+  ],
+  "references": [
+    "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+    "https://lalibre.be/economie/entreprises-startup/2026/12/24/les-clients-francais-dhellofresh-cibles-par-une-cyberattaque-et-les-clients-belges-VGWWHNM2BZBZZCKVJPDDI7JUII"
+  ],
+  "texts": {
+    "en": {
+      "title": "HelloFresh: customer data accessed with AI-powered methods",
+      "summary": "Meal-kit company HelloFresh said in a statement on 24 December 2026 that it became aware on 21 December that unauthorised actors had used AI-powered methods to access some customer information across all its brands, Global News reported. Names, order information, email addresses, phone numbers and mailing and billing addresses may be concerned; full payment details and passwords are not, the company says. HelloFresh secured the systems, is investigating with cybersecurity experts and notifying affected customers directly, and says deliveries are unaffected; La Libre reported that customers in France were notified, and the number affected has not been given."
+    },
+    "fr": {
+      "title": "HelloFresh : des données clients consultées à l'aide de méthodes fondées sur l'IA",
+      "summary": "Le spécialiste des box repas HelloFresh a indiqué dans un communiqué du 24 décembre 2026 avoir appris le 21 décembre que des acteurs non autorisés avaient utilisé des méthodes fondées sur l'intelligence artificielle pour accéder à certaines informations clients de toutes ses marques, a rapporté Global News. Noms, informations de commande, adresses e-mail, numéros de téléphone et adresses postales et de facturation peuvent être concernés ; les données de paiement complètes et les mots de passe ne le sont pas, selon l'entreprise. HelloFresh a sécurisé ses systèmes, enquête avec des experts en cybersécurité et prévient directement les clients touchés, et assure que les livraisons ne sont pas affectées ; La Libre rapporte que des clients en France ont été notifiés, et aucun nombre de personnes touchées n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:37.125Z",
+  "createdAt": "2026-12-27T05:54:37.125Z",
+  "updatedAt": "2026-12-27T05:54:37.125Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16031",
+  "state": "published",
+  "source": {
+    "key": "rl:nitrogen:dwfinepack",
+    "hash": "526ba21e24f11ae4087b59c7ceb23b0a971234675504ba88449c788f6dadb5f9"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "nitrogen"
+  ],
+  "victim": {
+    "name": "D&W Fine Pack"
+  },
+  "actorNames": [
+    "Nitrogen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51732",
+      "name": "D&W Fine Pack"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00214",
+      "name": "Nitrogen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "nitrogen|D&W Fine Pack"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/nitrogen"
+  ],
+  "texts": {
+    "en": {
+      "title": "D&W Fine Pack ransomware attack (Nitrogen, 2026)",
+      "summary": "D&W Fine Pack was named on the Nitrogen data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre D&W Fine Pack (Nitrogen, 2026)",
+      "summary": "D&W Fine Pack a été désigné sur le site de fuite (extorsion) du groupe Nitrogen le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:10.648Z",
+  "updatedAt": "2026-12-27T05:55:10.648Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16033",
+  "state": "published",
+  "source": {
+    "key": "rl:nitrogen:urologicspecialists",
+    "hash": "bd0e382619663a8ca4f3ded4eabd9b36a7c9919e309c4840be031157f4855999"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "nitrogen"
+  ],
+  "victim": {
+    "name": "Urologic Specialists"
+  },
+  "actorNames": [
+    "Nitrogen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51734",
+      "name": "Urologic Specialists"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00214",
+      "name": "Nitrogen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "nitrogen|Urologic Specialists"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/nitrogen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Urologic Specialists ransomware attack (Nitrogen, 2026)",
+      "summary": "Urologic Specialists was named on the Nitrogen data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Urologic Specialists (Nitrogen, 2026)",
+      "summary": "Urologic Specialists a été désigné sur le site de fuite (extorsion) du groupe Nitrogen le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:10.778Z",
+  "updatedAt": "2026-12-27T05:55:10.778Z"
+}

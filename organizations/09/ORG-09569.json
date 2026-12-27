@@ -3,6 +3,29 @@
   "kind": "organization",
   "slug": "keck-medicine-of-usc",
   "name": "Keck Medicine of USC",
+  "description": "Medical school of University of Southern California",
+  "externalIds": {
+    "wikidata": "Q4119822"
+  },
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-03931",
+      "source": "https://www.wikidata.org/wiki/Q4119822",
+      "createdAt": "2026-12-27T05:57:13.002Z"
+    }
+  ],
+  "registry": [
+    {
+      "registry": "wikidata",
+      "identifier": "Q4119822",
+      "legalName": "Keck School of Medicine of USC",
+      "country": "US",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2026-12-27T05:57:10.817Z"
+    }
+  ],
   "createdAt": "2026-11-28T16:58:34.609Z",
-  "updatedAt": "2026-11-28T16:58:34.609Z"
+  "updatedAt": "2026-12-27T05:57:10.816Z"
 }

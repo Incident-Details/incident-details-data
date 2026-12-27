@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-15975",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-spendesk",
+    "hash": "67941aa9d8f31f599bc1a3b5fb2e95cd46a37f41b522ddd9e9cfc0dddc3932e1"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-13",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Spendesk"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51676",
+      "name": "Spendesk"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/spendesk-victime-dune-cyberattaque-les-donnees-bancaires-et-financieres-des-entreprises-menacees/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Spendesk: client companies' IBANs and balances exposed",
+      "summary": "French spend-management fintech Spendesk confirmed to Cyberattaque.org, which reported it on 24 December 2026, that an unauthorised third party accessed a tool it uses to produce aggregated spending statistics for client companies on 13 December between 09:29 and 17:00 UTC. Names, email addresses, IBANs, account balances and aggregated spending figures may have been exposed; Spendesk says card numbers, individual transactions and transfers were not, and that its core banking system and client funds were not reached. It notified clients from 15 December, widened the notice after finding a larger scope on 17 December, disabled the tool, filed complaints and notified the CNIL; the number of companies affected and whether data was taken are not known."
+    },
+    "fr": {
+      "title": "Spendesk : IBAN et soldes d'entreprises clientes exposés",
+      "summary": "La fintech française de gestion des dépenses Spendesk a confirmé à Cyberattaque.org, qui l'a rapporté le 24 décembre 2026, qu'un tiers non autorisé avait accédé le 13 décembre, entre 9 h 29 et 17 h UTC, à un outil servant à produire des statistiques de dépenses agrégées pour ses entreprises clientes. Noms, adresses e-mail, IBAN, soldes de comptes et statistiques de dépenses agrégées ont pu être exposés ; Spendesk affirme que les numéros de carte, les transactions individuelles et les virements ne le sont pas, et que son système bancaire central et les fonds des clients n'ont pas été atteints. Elle a prévenu ses clients dès le 15 décembre, élargi la notification après avoir identifié un périmètre plus large le 17 décembre, désactivé l'outil, porté plainte et notifié la CNIL ; le nombre d'entreprises touchées et l'éventuelle exfiltration ne sont pas connus."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:37.782Z",
+  "createdAt": "2026-12-27T05:54:37.783Z",
+  "updatedAt": "2026-12-27T05:54:37.783Z"
+}

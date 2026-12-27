@@ -1,0 +1,49 @@
+{
+  "id": "INC-2026-15942",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-20-doge-gay",
+    "hash": "585df37ae5c396edf9bb720c8b91e55f29bf67022ea14aa9faa94880c64ea800"
+  },
+  "disclosedOn": "2026-12-20",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "DOGE.GAY"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51627",
+      "name": "DOGE.GAY"
+    }
+  ],
+  "references": [
+    "https://www.spendnode.io/blog/dogecoin-warns-users-off-hacked-third-party-doge-bridge/"
+  ],
+  "texts": {
+    "en": {
+      "title": "DOGE.GAY: cross-chain Dogecoin bridge drained by fake-token minting",
+      "summary": "An attacker exploited DOGE.GAY, an independent bridge issuing wrapped Dogecoin on Ethereum and BNB Chain, on 20 December 2026, minting vast amounts of unbacked wrapped tokens, selling part of them and taking native DOGE from the bridge's reserves; press reports based on blockchain data put the attacker's proceeds at about $4.9 million. The operator first said its Dogecoin could not be drained, then acknowledged that some native DOGE had been stolen, shut the bridge down and offered manual repayment to holders of bridged tokens, saying most of the funds taken from liquidity pools were its own. Dogecoin warned users off the bridge on 23 December; how the attacker obtained the ability to mint has not been explained."
+    },
+    "fr": {
+      "title": "DOGE.GAY : un pont Dogecoin vidé par l'émission de faux jetons",
+      "summary": "Un attaquant a exploité le 20 décembre 2026 DOGE.GAY, un pont indépendant émettant du Dogecoin « enveloppé » sur Ethereum et BNB Chain, en créant d'énormes quantités de jetons sans contrepartie, en en revendant une partie et en prélevant du DOGE natif dans les réserves du pont ; des articles fondés sur les données de la blockchain chiffrent le gain de l'attaquant à environ 4,9 millions de dollars. L'opérateur a d'abord affirmé que ses Dogecoin ne pouvaient pas être siphonnés, puis reconnu le vol d'une partie du DOGE natif, fermé le pont et proposé un remboursement manuel aux détenteurs de jetons, précisant que l'essentiel des fonds pris dans les pools de liquidité lui appartenait. Dogecoin a mis les utilisateurs en garde le 23 décembre ; la manière dont l'attaquant a obtenu la capacité d'émettre des jetons n'a pas été expliquée."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:34.192Z",
+  "createdAt": "2026-12-27T05:54:34.193Z",
+  "updatedAt": "2026-12-27T05:54:34.193Z"
+}

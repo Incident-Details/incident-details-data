@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16059",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:citim",
+    "hash": "d544f8aa3774364061cac5600accd073fa4c4a31dd2a2ed2571d2b2b689c6c08"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "CITIM"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51759",
+      "name": "CITIM"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|CITIM (Clef pour l'intégration au travail des immigrants)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "CITIM ransomware attack (Qilin, 2026)",
+      "summary": "CITIM was named on the Qilin data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre CITIM (Qilin, 2026)",
+      "summary": "CITIM a été désigné sur le site de fuite (extorsion) du groupe Qilin le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:12.622Z",
+  "updatedAt": "2026-12-27T05:55:12.622Z"
+}

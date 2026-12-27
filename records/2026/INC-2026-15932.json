@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15932",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-16-hankoya-com",
+    "hash": "e542c7838bda5de58b2929e885a0bc1cfb42563932a9b1e96aa476b9d3e2d9fd"
+  },
+  "disclosedOn": "2026-11-16",
+  "occurredOn": "2026-11-12",
+  "confirmedOn": "2026-11-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 8220
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Hankoya.com"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51616",
+      "name": "Hankoya.com"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/25/57162.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hankoya.com: 8,220 payment card records leaked in website intrusion",
+      "summary": "Japanese online seal and stamp retailer Hankoya.com confirmed on 12 November 2026 that a third party had accessed its website and related systems, cut the connections and suspended all services on the site that day, ScanNetSecurity reported. After a first report on 16 November and a second on 19 November warning that customer data including card details might have leaked, its fourth report on 14 December put the leak at 8,220 card records and said no leak of seal impression data had been confirmed. The cause has not been reported."
+    },
+    "fr": {
+      "title": "Hankoya.com : 8 220 données de cartes de paiement dérobées lors d'une intrusion",
+      "summary": "Le vendeur japonais en ligne de sceaux et tampons Hankoya.com a constaté le 12 novembre 2026 qu'un tiers avait accédé à son site et à des systèmes associés, a coupé les connexions et suspendu le jour même tous les services du site, selon ScanNetSecurity. Après un premier rapport le 16 novembre et un deuxième le 19 novembre avertissant d'une possible fuite de données clients dont des données de cartes, son quatrième rapport, le 14 décembre, a chiffré la fuite à 8 220 données de cartes et indiqué qu'aucune fuite d'empreintes de sceaux n'avait été constatée. La cause n'a pas été communiquée."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:33.234Z",
+  "createdAt": "2026-12-27T05:54:33.235Z",
+  "updatedAt": "2026-12-27T05:54:33.235Z"
+}

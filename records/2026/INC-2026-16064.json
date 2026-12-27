@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16064",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:heinrichklocker",
+    "hash": "007c15d41dc276f34349d2e87c20e2faf84cb5d6094056ec9b3c8b87e50900b0"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Heinrich Klöcker GmbH & Co. KG"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51764",
+      "name": "Heinrich Klöcker GmbH & Co. KG"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Heinrich Klöcker GmbH & Co. KG"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Heinrich Klöcker GmbH & Co. KG ransomware attack (Qilin, 2026)",
+      "summary": "Heinrich Klöcker GmbH & Co. KG was named on the Qilin data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Heinrich Klöcker GmbH & Co. KG (Qilin, 2026)",
+      "summary": "Heinrich Klöcker GmbH & Co. KG a été désigné sur le site de fuite (extorsion) du groupe Qilin le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:12.957Z",
+  "updatedAt": "2026-12-27T05:55:12.957Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15951",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-zilliz",
+    "hash": "bd47543ecc1e36e8ed9f296b8ef272346fc73438f9f2dcc18703b67f23444bb6"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Zilliz"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51639",
+      "name": "Zilliz"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/pymilvus",
+      "name": "PyMilvus"
+    }
+  ],
+  "references": [
+    "https://milvus.io/blog/pymilvus-3-0-6-security-advisory.md",
+    "https://www.csoonline.com/article/4264866/pymilvus-release-hijacked-to-target-cloud-and-ai-developer-credentials.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Zilliz: PyMilvus release pipeline hijacked to ship a credential stealer",
+      "summary": "The Milvus team said in a security advisory that on 22 December 2026 an unauthorised party used a PyMilvus CI account to publish two malicious releases of the Python SDK for Zilliz's open-source Milvus vector database: version 3.0.6 on PyPI, online for under 40 minutes, and 3.1.0rc122 on TestPyPI; it removed both and rotated the account's credentials by 08:02 UTC. CSO Online, citing Socket, StepSecurity and Upwind, reported that the code was pushed through the project's automation account and aimed at cloud, Kubernetes, Git and Vault credentials. The Milvus team said it found no evidence that any data was sent out, because the code failed before transmitting; how the account was taken over has not been stated."
+    },
+    "fr": {
+      "title": "Zilliz : la chaîne de publication de PyMilvus détournée pour diffuser un voleur d'identifiants",
+      "summary": "L'équipe Milvus a indiqué dans un avis de sécurité que le 22 décembre 2026, un tiers non autorisé avait utilisé un compte d'intégration continue de PyMilvus pour publier deux versions malveillantes du SDK Python de la base de données vectorielle open source Milvus de Zilliz : la version 3.0.6 sur PyPI, restée en ligne moins de 40 minutes, et la 3.1.0rc122 sur TestPyPI ; elle les a retirées et a renouvelé les identifiants du compte avant 8 h 02 UTC. CSO Online, citant Socket, StepSecurity et Upwind, rapporte que le code a été poussé via le compte d'automatisation du projet et visait des identifiants de cloud, Kubernetes, Git et Vault. Selon l'équipe Milvus, rien n'indique que des données aient été envoyées, le code échouant avant toute transmission ; la manière dont le compte a été pris n'a pas été précisée."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:35.068Z",
+  "createdAt": "2026-12-27T05:54:35.069Z",
+  "updatedAt": "2026-12-27T05:54:35.069Z"
+}

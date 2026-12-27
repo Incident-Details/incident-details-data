@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-15939",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-densan-system",
+    "hash": "8973594c539fb000c20402a3cc22d66919c75035bf235cc4e083b42c8e5573f2"
+  },
+  "disclosedOn": "2026-12-15",
+  "occurredOn": "2026-12-10",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "misconfiguration",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "Densan System"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51624",
+      "name": "Densan System"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/25/57165.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Densan System: payment gateway server accessed through a configuration flaw",
+      "summary": "Japanese IT and payment services company Densan System announced on 15 December 2026 that a gateway server linking it to other companies' payment services had been accessed from outside on 10 and 11 December, ScanNetSecurity reported. Personal data of some users and information on some merchants may have been viewed or taken, which the company has not confirmed. Its investigation found a flaw in the server's security settings; it said it blocked further access on 11 December and has not given numbers."
+    },
+    "fr": {
+      "title": "Densan System : un serveur de passerelle de paiement accédé via une erreur de configuration",
+      "summary": "La société japonaise de services informatiques et de paiement Densan System a annoncé le 15 décembre 2026 qu'un serveur de passerelle la reliant aux services de paiement d'autres entreprises avait fait l'objet d'accès extérieurs les 10 et 11 décembre, selon ScanNetSecurity. Des données personnelles de certains utilisateurs et des informations sur certains commerçants pourraient avoir été consultées ou dérobées, ce que l'entreprise n'a pas confirmé. Son enquête a mis au jour un défaut des paramètres de sécurité du serveur ; elle dit avoir bloqué tout nouvel accès le 11 décembre et n'a pas donné de chiffres."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:33.985Z",
+  "createdAt": "2026-12-27T05:54:33.986Z",
+  "updatedAt": "2026-12-27T05:54:33.986Z"
+}

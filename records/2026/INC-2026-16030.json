@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16030",
+  "state": "published",
+  "source": {
+    "key": "rl:nitrogen:unitedbaycommunitycreditunion",
+    "hash": "bb7fc35e1abd29fc64e99480da235a6c6ad73b36556b595305e143ff6f25bafe"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "nitrogen"
+  ],
+  "victim": {
+    "name": "United Bay Community Credit Union"
+  },
+  "actorNames": [
+    "Nitrogen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51731",
+      "name": "United Bay Community Credit Union"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00214",
+      "name": "Nitrogen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "nitrogen|United Bay Community Credit Union"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/nitrogen"
+  ],
+  "texts": {
+    "en": {
+      "title": "United Bay Community Credit Union ransomware attack (Nitrogen, 2026)",
+      "summary": "United Bay Community Credit Union was named on the Nitrogen data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre United Bay Community Credit Union (Nitrogen, 2026)",
+      "summary": "United Bay Community Credit Union a été désigné sur le site de fuite (extorsion) du groupe Nitrogen le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:10.581Z",
+  "updatedAt": "2026-12-27T05:55:10.581Z"
+}

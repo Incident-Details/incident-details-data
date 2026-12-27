@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-15972",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-kaliti",
+    "hash": "6d04bd84f30099ace2d758decdda26600b500cfa1d8cdda3eb3ec35ba768f7a6"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-21",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Kaliti"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51671",
+      "name": "Kaliti"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51672",
+      "name": "Nexity"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/kaliti-piratage-fuite-donnees-acheteurs-logements-immobilier-my1m6k1findjzem8uzd",
+    "https://www.cyberattaque.org/nexity-les-donnees-des-acheteurs-de-logements-derobees-lors-dune-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kaliti: database of property-handover platform partly extracted",
+      "summary": "Kaliti, a French software publisher whose platform property developers and social landlords use to track construction, handover and defect reports, told clients that an unauthorised person accessed one of its databases late on 21 December 2026 and extracted part of it, with access cut the same evening, according to FrenchBreaches, which reported the notice on 24 December. Its client Nexity told home buyers that email addresses, login identifiers, passwords stored in encrypted form and technical connection data were copied from an old Kaliti database, Cyberattaque.org reported. Kaliti, which claims more than 150,000 users, has not said how many accounts or which other clients are affected."
+    },
+    "fr": {
+      "title": "Kaliti : une base de la plateforme de livraison de logements en partie extraite",
+      "summary": "Kaliti, éditeur français d'une plateforme utilisée par les promoteurs et bailleurs sociaux pour suivre les chantiers, les livraisons et les réserves, a informé ses clients qu'une personne non autorisée avait accédé tard le 21 décembre 2026 à l'une de ses bases de données et en avait extrait une partie, l'accès ayant été coupé le soir même, selon FrenchBreaches, qui a relayé la notification le 24 décembre. Son client Nexity a indiqué aux acquéreurs que des adresses e-mail, identifiants, mots de passe stockés sous forme chiffrée et données techniques de connexion avaient été copiés depuis une ancienne base Kaliti, a rapporté Cyberattaque.org. Kaliti, qui revendique plus de 150 000 utilisateurs, n'a précisé ni le nombre de comptes touchés ni les autres clients concernés."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:37.453Z",
+  "createdAt": "2026-12-27T05:54:37.454Z",
+  "updatedAt": "2026-12-27T05:54:37.454Z"
+}

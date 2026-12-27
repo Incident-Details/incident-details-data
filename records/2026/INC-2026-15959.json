@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-15959",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-aeroports-de-la-cote-d-azur",
+    "hash": "1b92782a4bbb94d3cbd7275e6d8391d604f98f6a698ad71e0ac5c8902992278c"
+  },
+  "eventKey": "chain:id-2026-12-22-isoskele",
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Aéroports de la Côte d'Azur"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51654",
+      "name": "Aéroports de la Côte d'Azur"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51304",
+      "name": "Isoskèle"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15603",
+      "source": "https://www.nice.aeroport.fr/actualites/information-relative-a-une-violation-de-donnees-personnelles-chez-un-prestataire-externe",
+      "createdAt": "2026-12-27T05:54:36.184Z"
+    }
+  ],
+  "references": [
+    "https://www.nice.aeroport.fr/actualites/information-relative-a-une-violation-de-donnees-personnelles-chez-un-prestataire-externe",
+    "https://www.cyberattaque.org/laeroport-de-nice-confirme-une-fuite-de-donnees-apres-une-cyberattaque/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Aéroports de la Côte d'Azur: customers' data exposed at Isoskèle",
+      "summary": "Aéroports de la Côte d'Azur, operator of Nice Côte d'Azur airport, said in a notice on its website on 24 December 2026 that its provider Isoskèle, a La Poste group subsidiary that supports some of its online customer services, had been hit by a cyberattack on its own systems and that personal data of some customers who subscribed to those services had been accessed without authorisation. Depending on the service, names, dates of birth, email and postal addresses, phone numbers and customer reference numbers may be concerned; the provider says no bank data is. The airport says its own systems were not affected, suspended all data exchanges with Isoskèle, renewed access credentials, notified the CNIL and informed ANSSI; the people concerned are still being identified."
+    },
+    "fr": {
+      "title": "Aéroports de la Côte d'Azur : des données de clients exposées chez Isoskèle",
+      "summary": "Aéroports de la Côte d'Azur, exploitant de l'aéroport Nice Côte d'Azur, a indiqué dans un avis publié sur son site le 24 décembre 2026 que son prestataire Isoskèle, filiale du groupe La Poste qui assure une partie de ses services en ligne aux clients, avait subi une cyberattaque visant ses propres systèmes et que des données personnelles de certains clients abonnés à ces services avaient fait l'objet d'un accès non autorisé. Selon le service, les noms, dates de naissance, adresses e-mail et postales, numéros de téléphone et références client peuvent être concernés ; le prestataire affirme qu'aucune donnée bancaire ne l'est. L'aéroport assure que ses propres systèmes n'ont pas été touchés, a suspendu tout échange de données avec Isoskèle, renouvelé les accès, notifié la CNIL et informé l'ANSSI ; les personnes concernées sont en cours d'identification."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:36.180Z",
+  "createdAt": "2026-12-27T05:54:36.180Z",
+  "updatedAt": "2026-12-27T05:54:36.180Z"
+}

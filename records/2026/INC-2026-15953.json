@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-15953",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-cleverreach",
+    "hash": "a96a8920e38a788b49a2c1c1428d52647ed160d92674aea79954aa8572c2eeeb"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "zero-day",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-202"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "CleverReach"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51646",
+      "name": "CleverReach"
+    }
+  ],
+  "references": [
+    "https://borncity.com/blog/2026/12/24/sicherheitsvorfall-bei-cleverreach-mit-datenabfluss/"
+  ],
+  "texts": {
+    "en": {
+      "title": "CleverReach: customer account data taken through a zero-day",
+      "summary": "CleverReach, a newsletter software provider based in Rastede, Germany, told customers on 23 December 2026 that unauthorised parties had entered parts of its systems in the night of 21 to 22 December by exploiting a previously unknown vulnerability and had taken personal data, according to Günter Born's blog, which quotes the notice. Depending on the account, user names, email and postal addresses, phone numbers, bcrypt password hashes, DKIM keys, REST API OAuth tokens and, in some cases, recipients' email addresses were affected; payment data and recipient names were not, the company said. CleverReach deleted all OAuth tokens, briefly suspended sending for some accounts, and reported the incident to the data protection authority and the Lower Saxony criminal police; it has not given a number of affected customers."
+    },
+    "fr": {
+      "title": "CleverReach : des données de comptes clients volées via une faille zero-day",
+      "summary": "CleverReach, éditeur allemand de logiciels d'envoi de newsletters basé à Rastede, a informé ses clients le 23 décembre 2026 que des personnes non autorisées avaient pénétré une partie de ses systèmes dans la nuit du 21 au 22 décembre en exploitant une faille jusque-là inconnue et dérobé des données personnelles, selon le blog de Günter Born, qui cite l'avis. Selon les comptes, sont concernés noms d'utilisateur, adresses e-mail et postales, numéros de téléphone, empreintes de mots de passe bcrypt, clés DKIM, jetons OAuth de l'API REST et, dans certains cas, les adresses e-mail des destinataires ; les données de paiement et les noms des destinataires ne le sont pas, d'après l'entreprise. CleverReach a supprimé tous les jetons OAuth, suspendu brièvement l'envoi pour certains comptes et signalé l'incident à l'autorité de protection des données et à la police criminelle de Basse-Saxe ; elle n'a pas donné de nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:35.513Z",
+  "createdAt": "2026-12-27T05:54:35.513Z",
+  "updatedAt": "2026-12-27T05:54:35.513Z"
+}

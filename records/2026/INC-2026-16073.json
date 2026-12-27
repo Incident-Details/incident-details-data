@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16073",
+  "state": "published",
+  "source": {
+    "key": "rl:vantacore:akom",
+    "hash": "3cd5bb311af4a7b8aa3bae7d545c6c2712990ca24d9033bb8cab28c64c83d577"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "vantacore"
+  ],
+  "victim": {
+    "name": "Akom"
+  },
+  "actorNames": [
+    "Vantacore"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51773",
+      "name": "Akom"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01648",
+      "name": "Vantacore",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "vantacore|Akom"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/vantacore"
+  ],
+  "texts": {
+    "en": {
+      "title": "Akom ransomware attack (Vantacore, 2026)",
+      "summary": "Akom was named on the Vantacore data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Akom (Vantacore, 2026)",
+      "summary": "Akom a été désigné sur le site de fuite (extorsion) du groupe Vantacore le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:13.564Z",
+  "updatedAt": "2026-12-27T05:55:13.564Z"
+}

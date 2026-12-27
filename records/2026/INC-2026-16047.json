@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16047",
+  "state": "published",
+  "source": {
+    "key": "rl:redwire:premier",
+    "hash": "5721dff24d624bbfa42b34ba4325d564df2fac7d8870c336f16bb3ecb19d4cc6"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redwire"
+  ],
+  "victim": {
+    "name": "Premier Inc"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51747",
+      "name": "Premier Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redwire|Premier Inc"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redwire"
+  ],
+  "texts": {
+    "en": {
+      "title": "Premier Inc ransomware attack (Redwire, 2026)",
+      "summary": "Premier Inc was named on the Redwire data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Premier Inc (Redwire, 2026)",
+      "summary": "Premier Inc a été désigné sur le site de fuite (extorsion) du groupe Redwire le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:11.711Z",
+  "updatedAt": "2026-12-27T05:55:11.711Z"
+}

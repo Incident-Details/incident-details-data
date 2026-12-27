@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-15989",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-ville-de-la-ciotat",
+    "hash": "16dadf91a1d29a561a62e95f3ca7b39c7291795f69083ae4055e8c47c817a862"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special",
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Ville de La Ciotat"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51692",
+      "name": "Ville de La Ciotat"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/cyberattaque-a-la-ciotat-des-cartes-didentite-et-les-donnees-des-habitants-exposees/"
+  ],
+  "texts": {
+    "en": {
+      "title": "La Ciotat: town website defaced, residents' ID documents leaked",
+      "summary": "An unidentified attacker claimed on 25 December 2026 to have taken more than 11 GB from laciotat.com, the official website of the town of La Ciotat, through a remote code execution flaw, Cyberattaque.org reported. In a copy of about 41 MB it analysed, the site found national identity cards and a passport with photos, birth data and signatures, and a file of parking-subscription requests with names, email and postal addresses and phone numbers, some from 2025; several pages of the town's domain also displayed a defacement message. The town had not confirmed the claim, the cause or the number of people affected; the 11 GB figure is the attacker's."
+    },
+    "fr": {
+      "title": "La Ciotat : site municipal défiguré, pièces d'identité d'habitants divulguées",
+      "summary": "Un attaquant non identifié a affirmé le 25 décembre 2026 avoir dérobé plus de 11 Go de données sur laciotat.com, le site officiel de la ville de La Ciotat, grâce à une faille d'exécution de code à distance, a rapporté Cyberattaque.org. Dans une copie d'environ 41 Mo qu'il a analysée, le site a trouvé des cartes nationales d'identité et un passeport avec photos, données de naissance et signatures, ainsi qu'un fichier de demandes d'abonnement de stationnement contenant noms, adresses e-mail et postales et numéros de téléphone, dont certaines datent de 2025 ; plusieurs pages du domaine de la ville affichaient en outre un message de défiguration. La ville n'avait confirmé ni la revendication, ni la cause, ni le nombre de personnes concernées ; le chiffre de 11 Go est celui de l'attaquant."
+    }
+  },
+  "publishedAt": "2026-12-27T05:54:39.180Z",
+  "createdAt": "2026-12-27T05:54:39.180Z",
+  "updatedAt": "2026-12-27T05:54:39.180Z"
+}

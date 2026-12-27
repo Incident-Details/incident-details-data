@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16093",
+  "state": "published",
+  "source": {
+    "key": "rl:exodus:docentesconaleptamaulipas",
+    "hash": "515504478664aa510d3d7fdc8fb29e771ddac0f79ce5cc381c527edae5089ca0"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "exodus"
+  ],
+  "victim": {
+    "name": "DOCENTES CONALEP TAMAULIPAS"
+  },
+  "actorNames": [
+    "Exodus"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51793",
+      "name": "DOCENTES CONALEP TAMAULIPAS"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01652",
+      "name": "Exodus",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "exodus|DOCENTES CONALEP TAMAULIPAS"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/exodus"
+  ],
+  "texts": {
+    "en": {
+      "title": "DOCENTES CONALEP TAMAULIPAS ransomware attack (Exodus, 2026)",
+      "summary": "DOCENTES CONALEP TAMAULIPAS was named on the Exodus data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre DOCENTES CONALEP TAMAULIPAS (Exodus, 2026)",
+      "summary": "DOCENTES CONALEP TAMAULIPAS a été désigné sur le site de fuite (extorsion) du groupe Exodus le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:14.890Z",
+  "updatedAt": "2026-12-27T05:55:14.890Z"
+}

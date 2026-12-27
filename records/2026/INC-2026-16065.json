@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16065",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:secoarchitecturalsystems",
+    "hash": "f94268d5ca13149c356786d4dc41a50b09d09ec709054ec034b52e0c22f25417"
+  },
+  "disclosedOn": "2026-12-26",
+  "claim": {
+    "claimedOn": "2026-12-26"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "SECO Architectural Systems"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51765",
+      "name": "SECO Architectural Systems"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|SECO Architectural Systems"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "SECO Architectural Systems ransomware attack (Qilin, 2026)",
+      "summary": "SECO Architectural Systems was named on the Qilin data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre SECO Architectural Systems (Qilin, 2026)",
+      "summary": "SECO Architectural Systems a été désigné sur le site de fuite (extorsion) du groupe Qilin le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-26T12:00:00.000Z",
+  "createdAt": "2026-12-27T05:55:13.023Z",
+  "updatedAt": "2026-12-27T05:55:13.023Z"
+}
