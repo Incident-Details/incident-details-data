@@ -12,7 +12,7 @@
   "classification": {
     "confidence": "confirmed",
     "impact": "disruption",
-    "responseStatus": "ongoing"
+    "responseStatus": "contained"
   },
   "sectors": [
     "information"
@@ -21,6 +21,9 @@
     "CA",
     "US"
   ],
+  "figures": {
+    "downtimeHours": 41
+  },
   "harm": {
     "disrupted": true
   },
@@ -40,15 +43,15 @@
   ],
   "texts": {
     "en": {
-      "title": "PointClickCare takes its senior-care health record platform offline",
-      "summary": "Toronto-based PointClickCare said on its status page on 25 December 2026 that it had shut down its electronic health record platform as a precaution after detecting suspicious activity, and urged long-term care facilities to activate their downtime procedures, DysruptionHub reported. The outage, which began early that morning, affected resident records, medication administration software, pharmacy connections and sign-in in the United States and Canada, and the company warned of an extended interruption. It has not said what the activity was, whether any data was accessed, or how many customers were affected."
+      "title": "PointClickCare: security incident takes senior-care records offline for two days",
+      "summary": "Toronto-based PointClickCare said on its status page on 25 December 2026 that it had shut down its Senior Care electronic health record platform as a precaution after detecting suspicious activity, and urged long-term care facilities in the United States and Canada to activate their downtime procedures; the outage, first posted at 5:28 a.m. Eastern time, affected resident records, medication administration, pharmacy connections and sign-in. On 26 December the company confirmed it was a security incident, said its team and outside consultants had completed security checks, and restored the platform in phases, reporting it back online at 10:49 p.m. that day. It has not said what the activity was, whether any data was accessed, or how many customers were affected."
     },
     "fr": {
-      "title": "PointClickCare met hors ligne sa plateforme de dossiers de santé",
-      "summary": "PointClickCare, basée à Toronto, a indiqué sur sa page d'état le 25 décembre 2026 avoir arrêté par précaution sa plateforme de dossiers de santé électroniques après avoir détecté une activité suspecte, et invité les établissements de soins de longue durée à appliquer leurs procédures de fonctionnement dégradé, a rapporté DysruptionHub. La panne, commencée tôt ce matin-là, a touché les dossiers des résidents, le logiciel d'administration des médicaments, les liaisons avec les pharmacies et la connexion aux États-Unis et au Canada, et l'entreprise a prévenu d'une interruption prolongée. Elle n'a précisé ni la nature de l'activité, ni si des données ont été consultées, ni le nombre de clients touchés."
+      "title": "PointClickCare : un incident de sécurité coupe deux jours ses dossiers de santé",
+      "summary": "PointClickCare, basée à Toronto, a indiqué sur sa page d'état le 25 décembre 2026 avoir arrêté par précaution sa plateforme de dossiers de santé électroniques Senior Care après avoir détecté une activité suspecte, et invité les établissements de soins de longue durée aux États-Unis et au Canada à appliquer leurs procédures de fonctionnement dégradé ; la panne, signalée dès 5 h 28 (heure de l'Est), a touché les dossiers des résidents, l'administration des médicaments, les liaisons avec les pharmacies et la connexion. Le 26 décembre, l'entreprise a confirmé qu'il s'agissait d'un incident de sécurité, indiqué que son équipe et des consultants externes avaient achevé les vérifications, puis rétabli la plateforme par étapes, la déclarant de nouveau en ligne à 22 h 49 ce jour-là. Elle n'a précisé ni la nature de l'activité, ni si des données ont été consultées, ni le nombre de clients touchés."
     }
   },
   "publishedAt": "2026-12-26T05:50:55.866Z",
   "createdAt": "2026-12-26T05:50:55.866Z",
-  "updatedAt": "2026-12-26T05:50:55.866Z"
+  "updatedAt": "2026-12-27T07:00:00.000Z"
 }

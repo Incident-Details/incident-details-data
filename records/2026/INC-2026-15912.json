@@ -5,24 +5,33 @@
     "key": "rl:the-gentlemen:groupeisautier",
     "hash": "46501e91f2aba9d253fce76fed48b1e08bffcedc9ad7e81bec349a3b0158f21e"
   },
-  "disclosedOn": "2026-12-25",
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-24",
   "claim": {
     "claimedOn": "2026-12-25"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "manufacturing"
+  ],
+  "countries": [
+    "FR"
   ],
   "tags": [
     "ransomware",
     "leak-site",
     "thegentlemen"
   ],
+  "harm": {
+    "data": "stolen",
+    "disrupted": true
+  },
   "victim": {
     "name": "Groupe Isautier"
   },
@@ -46,19 +55,21 @@
     "ransomlook": "the gentlemen|Groupe Isautier"
   },
   "references": [
-    "https://www.ransomlook.io/group/the%20gentlemen"
+    "https://www.ransomlook.io/group/the%20gentlemen",
+    "https://imazpress.com/toute-l-actu/groupe-isautier",
+    "https://frenchbreaches.com/alertes/isautier-cyberattaque-piratage-vol-donnees-reunion-my1vz4ykg7k5wakz"
   ],
   "texts": {
     "en": {
-      "title": "Groupe Isautier ransomware attack (TheGentlemen, 2026)",
-      "summary": "Groupe Isautier was named on the TheGentlemen data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Groupe Isautier: data copied in cyberattack claimed by The Gentlemen",
+      "summary": "Groupe Isautier, the rum producer based in Saint-Pierre, Réunion, was attacked on 18 December 2026 and made the attack public on 23 December; its management told Imaz Press Réunion on 24 December that technical investigations had confirmed that some data was copied without authorisation, that the authorities were informed and that it had begun notifying people who may be affected. Production continued and internal services resumed on 21 December, with no significant commercial impact reported so far. The nature and extent of the data taken have not been disclosed; the ransomware group The Gentlemen listed the company on its leak site on 25 December, as RansomLook and FrenchBreaches recorded."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Groupe Isautier (TheGentlemen, 2026)",
-      "summary": "Groupe Isautier a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Groupe Isautier : des données copiées lors d’une cyberattaque revendiquée par The Gentlemen",
+      "summary": "Le groupe Isautier, producteur de rhum basé à Saint-Pierre (La Réunion), a été attaqué le 18 décembre 2026 et a rendu l’attaque publique le 23 décembre ; sa direction a indiqué à Imaz Press Réunion le 24 décembre que les investigations techniques avaient confirmé la copie non autorisée de certaines données, que les autorités compétentes avaient été informées et que l’information des personnes potentiellement concernées avait commencé. La production a été maintenue et les services internes ont repris le 21 décembre, sans impact commercial notable à ce stade. La nature et l’ampleur des données dérobées n’ont pas été précisées ; le groupe de rançongiciel The Gentlemen a inscrit l’entreprise sur son site de fuite le 25 décembre, selon RansomLook et FrenchBreaches."
     }
   },
   "publishedAt": "2026-12-25T12:00:00.000Z",
   "createdAt": "2026-12-26T05:51:28.522Z",
-  "updatedAt": "2026-12-26T05:51:28.522Z"
+  "updatedAt": "2026-12-27T05:45:24.000Z"
 }

@@ -16,7 +16,10 @@
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "professional-services"
+  ],
+  "countries": [
+    "FR"
   ],
   "tags": [
     "ransomware",
@@ -46,19 +49,20 @@
     "ransomlook": "n0n|Publicis Groupe"
   },
   "references": [
-    "https://www.ransomlook.io/group/n0n"
+    "https://www.ransomlook.io/group/n0n",
+    "https://frenchbreaches.com/alertes/publicis-groupe-starcom-cyberattaque-fuite-donnees-publicitaires-my3b9y3teftbylevesu"
   ],
   "texts": {
     "en": {
-      "title": "Publicis Groupe ransomware attack (n0n, 2026)",
-      "summary": "Publicis Groupe was named on the n0n data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Publicis Groupe: n0n claims advertising data from its agency Starcom",
+      "summary": "The extortion group n0n listed Publicis Groupe on its leak site on 25 December 2026, naming its media agency Starcom and threatening to publish the data within about six days if no deal is reached, according to RansomLook and FrenchBreaches. The group says the files hold advertising device identifiers, hashed consumer email addresses and audience data; FrenchBreaches rated the claim credible but could not verify the data, how it was obtained or its scope. Neither Publicis nor Starcom had commented as of 25 December."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Publicis Groupe (n0n, 2026)",
-      "summary": "Publicis Groupe a été désigné sur le site de fuite (extorsion) du groupe n0n le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Publicis Groupe : n0n revendique des données publicitaires de son agence Starcom",
+      "summary": "Le groupe d’extorsion n0n a inscrit Publicis Groupe sur son site de fuite le 25 décembre 2026, en visant son agence média Starcom et en menaçant de publier les données dans un délai d’environ six jours faute d’accord, selon RansomLook et FrenchBreaches. Le groupe affirme détenir des identifiants publicitaires d’appareils, des adresses e-mail de consommateurs hachées et des données d’audience ; FrenchBreaches juge la revendication crédible mais n’a pu vérifier ni les données, ni leur provenance, ni l’ampleur de l’incident. Ni Publicis ni Starcom ne s’étaient exprimés au 25 décembre."
     }
   },
   "publishedAt": "2026-12-25T12:00:00.000Z",
   "createdAt": "2026-12-26T05:51:29.340Z",
-  "updatedAt": "2026-12-26T05:51:29.340Z"
+  "updatedAt": "2026-12-27T05:45:24.000Z"
 }
