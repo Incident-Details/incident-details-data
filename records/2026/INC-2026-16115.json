@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16115",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-hilokal",
+    "hash": "02bac619ce75c844b4d3653de51f3ee5b55ea28395cea04de603e375e125c70f"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Hilokal"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51817",
+      "name": "Hilokal"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210518"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hilokal: internal backup file taken by attacker",
+      "summary": "Hilokal, a live voice-based language-learning and exchange platform, said in an apology on its website on 24 December 2026 that an attacker accessed its systems for about five hours from 20:30 on 21 December, downloaded an internal backup file and viewed trainer applications and some member data, DailySecu reported. Members' emails, names, phone numbers, birthdays, gender, country, recent IP addresses, posts and some notes and messages leaked, and for some users encrypted passwords, PayPal account details and payout information; trainer applicants' details and cover letters were also taken. It fixed the exploited vulnerability, logged out all members and reported to KISA on 22 December and the Personal Information Protection Commission on 23 December; it has not given a count."
+    },
+    "fr": {
+      "title": "Hilokal : un fichier de sauvegarde interne dérobé",
+      "summary": "Hilokal, plateforme d'apprentissage et d'échange linguistique par la voix en direct, a indiqué dans des excuses publiées sur son site le 24 décembre 2026 qu'un attaquant avait accédé à ses systèmes pendant environ cinq heures à partir de 20 h 30 le 21 décembre, téléchargé un fichier de sauvegarde interne et consulté des candidatures de formateurs et des données de membres, a rapporté DailySecu. Les e-mails, noms, téléphones, anniversaires, genre, pays, adresses IP récentes, publications et certaines notes et messages des membres ont fuité, ainsi que, pour certains, des mots de passe chiffrés, des données de compte PayPal et des informations de versement ; les données et lettres de motivation des candidats formateurs ont aussi été prises. La société a corrigé la vulnérabilité exploitée, déconnecté tous les membres et prévenu la KISA le 22 décembre et la commission de protection des données personnelles le 23 ; elle n'a donné aucun chiffre."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:18.202Z",
+  "createdAt": "2026-12-28T05:52:18.203Z",
+  "updatedAt": "2026-12-28T05:52:18.203Z"
+}

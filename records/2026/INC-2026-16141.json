@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16141",
+  "state": "published",
+  "source": {
+    "key": "rl:mimori:bestbestkrieger",
+    "hash": "913fd383621507e4940abd4f6cf9dabaafccc9ca1253b4f740cc0b2b90d1ac6d"
+  },
+  "disclosedOn": "2026-12-27",
+  "claim": {
+    "claimedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "mimori"
+  ],
+  "victim": {
+    "name": "Best Best & Krieger LLP"
+  },
+  "actorNames": [
+    "Mimori"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51842",
+      "name": "Best Best & Krieger LLP"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01462",
+      "name": "Mimori",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "mimori|Best Best & Krieger LLP"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/mimori"
+  ],
+  "texts": {
+    "en": {
+      "title": "Best Best & Krieger LLP ransomware attack (Mimori, 2026)",
+      "summary": "Best Best & Krieger LLP was named on the Mimori data-leak (extortion) site on 27 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Best Best & Krieger LLP (Mimori, 2026)",
+      "summary": "Best Best & Krieger LLP a été désigné sur le site de fuite (extorsion) du groupe Mimori le 27 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-27T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:05.104Z",
+  "updatedAt": "2026-12-28T05:53:05.104Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16113",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-government-of-rajasthan",
+    "hash": "7b9d63c3166f8e890873a6da018cf52598be90c0ae2fbb0ec90a52d9fafc418b"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "harm": {
+    "data": "none",
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Government of Rajasthan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51815",
+      "name": "Government of Rajasthan"
+    }
+  ],
+  "references": [
+    "https://databreaches.net/2026/12/27/rajasthan-more-than-120-government-websites-shut-over-cyber-attack-threat/",
+    "https://www.digit.in/news/general/rajasthan-govt-takes-down-over-100-websites-after-suspected-ransomware-attack-all-you-need-to-know.html",
+    "https://www.ap7am.com/en/142186/rajasthan-cyberattack-over-100-govt-websites-taken-offline-data-secured"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rajasthan takes over 100 government websites offline after cyber threat",
+      "summary": "The Rajasthan state government took more than 100 websites of its departments, boards and corporations offline on 24 December 2026 as a precaution after the cybersecurity team at the Bhamashah State Data Centre spotted early signs of a suspected ransomware attack, Digit reported, citing the state's Department of Information Technology and Communication and PTI. The shutdown disrupted the land e-registration portal and the departments' e-filing system, while the e-Mitra portal and the police website kept working; sites were being restored in phases after security checks. The IT department said the early intervention had prevented any data loss; the sites taken down included 58 state department sites, 41 district administration sites and 28 of boards and corporations, AP7AM reported."
+    },
+    "fr": {
+      "title": "Rajasthan : plus de 100 sites gouvernementaux coupés après une menace cyber",
+      "summary": "Le gouvernement de l'État du Rajasthan a mis hors ligne par précaution, le 24 décembre 2026, plus de 100 sites de ses départements, offices et entreprises publiques après que l'équipe de cybersécurité du Bhamashah State Data Centre a repéré les premiers signes d'une attaque présumée par rançongiciel, selon Digit, qui cite le département des technologies de l'information de l'État et l'agence PTI. L'arrêt a perturbé le portail d'enregistrement foncier en ligne et le système de dossiers électroniques des départements, tandis que le portail e-Mitra et le site de la police fonctionnaient ; les sites étaient rétablis par étapes après vérification. Le département informatique affirme que l'intervention rapide a évité toute perte de données ; parmi les sites coupés figuraient 58 sites de départements de l'État, 41 d'administrations de district et 28 d'offices et entreprises publiques, selon AP7AM."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:18.070Z",
+  "createdAt": "2026-12-28T05:52:18.070Z",
+  "updatedAt": "2026-12-28T05:52:18.070Z"
+}

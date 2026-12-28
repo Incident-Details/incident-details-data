@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-16116",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-japan-professional-basketball-league",
+    "hash": "cc1fac12541d4b9c998f76ee039333f75ca09c5fda2318e2e589b5d42c4b0a3f"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-11-15",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 1169
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Japan Professional Basketball League"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51818",
+      "name": "Japan Professional Basketball League"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194719"
+  ],
+  "texts": {
+    "en": {
+      "title": "B.League: data of 1,169 club and partner staff taken from system",
+      "summary": "The Japan Professional Basketball League (B.League) disclosed that a system it uses for application work with its clubs and business partners was broken into on 15 and 16 November 2026 through a vulnerability in a program built by its contractor, Security NEXT reported on 25 December. Account details and application data were sent out on 7 and 8 December; the league found the intrusion on 11 December and stopped the system. Names, email addresses and company names of 1,169 people at 93 clubs and partners leaked, as did application data with names, addresses, phone numbers and departments; the league reported to the Personal Information Protection Commission on 14 December and will restart the system once it is confirmed safe."
+    },
+    "fr": {
+      "title": "B.League : données de 1 169 personnes de clubs et partenaires dérobées",
+      "summary": "La ligue japonaise de basket professionnel (B.League) a fait savoir qu'un système servant aux démarches de demande avec ses clubs et partenaires avait été pénétré les 15 et 16 novembre 2026 par une faille d'un programme développé par son sous-traitant, a rapporté Security NEXT le 25 décembre. Des informations de compte et des données de demande ont été exfiltrées les 7 et 8 décembre ; la ligue a découvert l'intrusion le 11 décembre et arrêté le système. Les noms, adresses e-mail et noms d'entreprise de 1 169 personnes de 93 clubs et partenaires ont fuité, ainsi que des données de demande comportant noms, adresses, numéros de téléphone et services ; la ligue a prévenu la Commission de protection des informations personnelles le 14 décembre et relancera le système une fois sa sécurité vérifiée."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:18.267Z",
+  "createdAt": "2026-12-28T05:52:18.268Z",
+  "updatedAt": "2026-12-28T05:52:18.268Z"
+}

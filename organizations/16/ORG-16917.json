@@ -4,6 +4,29 @@
   "slug": "geisinger",
   "name": "Geisinger",
   "country": "US",
+  "description": "Healthcare organization based in Pennsylvania, United States",
+  "externalIds": {
+    "wikidata": "Q5530225"
+  },
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-51872",
+      "source": "https://www.wikidata.org/wiki/Q5530225",
+      "createdAt": "2026-12-28T05:54:18.021Z"
+    }
+  ],
+  "registry": [
+    {
+      "registry": "wikidata",
+      "identifier": "Q5530225",
+      "legalName": "Geisinger Health",
+      "country": "US",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2026-12-28T05:54:15.864Z"
+    }
+  ],
   "createdAt": "2026-11-28T20:23:12.964Z",
-  "updatedAt": "2026-11-28T20:23:12.964Z"
+  "updatedAt": "2026-12-28T05:54:15.862Z"
 }

@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-16120",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-achmea",
+    "hash": "3a86896c67573c72fddfb59daf48e2c1054e7e9c8a9435f29d471bfe08b6f52f"
+  },
+  "eventKey": "chain:id-2026-12-25-serrala",
+  "disclosedOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Achmea"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51823",
+      "name": "Achmea"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51824",
+      "name": "Serrala"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-16126",
+      "source": "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek?channel=rss",
+      "createdAt": "2026-12-28T05:52:27.868Z"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek?channel=rss",
+    "https://nos.nl/l/2645329"
+  ],
+  "texts": {
+    "en": {
+      "title": "Achmea: insured customers' payment data exposed at supplier Serrala",
+      "summary": "Dutch insurer Achmea said in December 2026 that a breach at its payment-link supplier Serrala exposed payment confirmations of customers of Zilveren Kruis (87,000), Centraal Beheer (48,000), FBTO (44,000), De Friesland (9,000) and a Christian health insurer (1,600), Security.NL reported on 26 December; NOS put the group total at about 200,000. The data includes email addresses, amounts paid, policy numbers and payment references; Achmea said Serrala closed the gap shortly after the incident and that almost all affected customers have been informed."
+    },
+    "fr": {
+      "title": "Achmea : données de paiement d'assurés exposées chez le prestataire Serrala",
+      "summary": "L'assureur néerlandais Achmea a indiqué en décembre 2026 qu'une faille chez Serrala, son prestataire de liens de paiement, avait exposé des confirmations de paiement de clients de Zilveren Kruis (87 000), Centraal Beheer (48 000), FBTO (44 000), De Friesland (9 000) et d'un assureur santé chrétien (1 600), a rapporté Security.NL le 26 décembre ; la NOS évalue le total du groupe à environ 200 000. Les données comprennent adresses e-mail, montants payés, numéros de police et références de paiement ; Achmea précise que Serrala a comblé la faille peu après l'incident et que presque tous les clients concernés ont été prévenus."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:18.654Z",
+  "createdAt": "2026-12-28T05:52:18.654Z",
+  "updatedAt": "2026-12-28T05:52:27.887Z"
+}

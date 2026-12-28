@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16122",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-foodstuffs",
+    "hash": "4e8c283d675db4ac606fe8fcc137d6f20a2fc2d1c9289d70009c207ad9748046"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "NZ"
+  ],
+  "harm": {
+    "data": "none",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Foodstuffs"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51826",
+      "name": "Foodstuffs"
+    }
+  ],
+  "references": [
+    "https://www.rnz.co.nz/news/science-and-technology/3364960/supermarket-website-outages-leave-shoppers-with-disabilities-struggling-to-access-groceries",
+    "https://www.1news.co.nz/2026/12/25/new-world-paknsave-websites-down-over-attempted-cyber-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Foodstuffs takes New World and Pak'nSave websites offline",
+      "summary": "Foodstuffs, the owner of the New World, Pak'nSave and Four Square supermarkets in New Zealand, told 1News on 25 December 2026 that on the afternoon and evening of 24 December it had detected malicious activity attempting to breach its digital infrastructure, and that it had disabled its customer websites as a precaution; a spokesperson said no customer data had been breached or lost. RNZ reported on 26 December that the sites were still down with no date for their return: online orders could not be placed or changed, some orders placed before 4pm on 24 December could not be fulfilled, and Club+ balances and personalised offers were unavailable, while stores, checkouts and the supply chain were working as normal."
+    },
+    "fr": {
+      "title": "Foodstuffs met hors ligne les sites de New World et Pak'nSave",
+      "summary": "Foodstuffs, propriétaire des supermarchés New World, Pak'nSave et Four Square en Nouvelle-Zélande, a indiqué à 1News le 25 décembre 2026 avoir détecté l'après-midi et le soir du 24 décembre des activités malveillantes visant à pénétrer son infrastructure numérique, et avoir désactivé ses sites clients par précaution ; un porte-parole a affirmé qu'aucune donnée client n'avait été compromise ni perdue. RNZ a rapporté le 26 décembre que les sites restaient inaccessibles sans date de retour : impossible de passer ou de modifier une commande en ligne, certaines commandes passées avant 16 h le 24 décembre ne pouvaient être honorées et les soldes et offres personnalisées Club+ n'étaient pas consultables, tandis que les magasins, les caisses et la chaîne d'approvisionnement fonctionnaient normalement."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:18.847Z",
+  "createdAt": "2026-12-28T05:52:18.848Z",
+  "updatedAt": "2026-12-28T05:52:18.848Z"
+}

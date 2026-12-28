@@ -3,6 +3,29 @@
   "kind": "organization",
   "slug": "lexisnexis",
   "name": "LexisNexis",
+  "description": "Corporation providing computer-assisted legal research, as well as business research and risk management services",
+  "externalIds": {
+    "wikidata": "Q683146"
+  },
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-51873",
+      "source": "https://www.wikidata.org/wiki/Q683146",
+      "createdAt": "2026-12-28T05:56:12.165Z"
+    }
+  ],
+  "registry": [
+    {
+      "registry": "wikidata",
+      "identifier": "Q683146",
+      "legalName": "LexisNexis",
+      "country": "US",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2026-12-28T05:56:10.034Z"
+    }
+  ],
   "createdAt": "2026-12-01T13:34:00.695Z",
-  "updatedAt": "2026-12-01T13:34:00.695Z"
+  "updatedAt": "2026-12-28T05:56:10.029Z"
 }

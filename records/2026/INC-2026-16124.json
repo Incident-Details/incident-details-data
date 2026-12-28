@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-16124",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-japan-golf-association",
+    "hash": "ecdffa4f930fa0dbf1966f4794f5e597d40bb95b8c50351741ec902f81b30952"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-01",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 12400
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Japan Golf Association"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51828",
+      "name": "Japan Golf Association"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148247",
+    "https://www.jga.or.jp/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Japan Golf Association: data of 12,400 players taken from its server",
+      "summary": "The Japan Golf Association said in a notice on 25 December 2026 that a third party had accessed its website server and, on 1 and 2 December, obtained the personal data of about 12,400 professional and amateur players registered in its competition management system. A security firm alerted it on 10 December, after which it took the website offline and changed credentials; it reported to Japan's Personal Information Protection Commission on 14 December. The data includes names, dates of birth, addresses, phone numbers, emails and member IDs, and for some players the bank account used for prize money; the association says card details and passwords were not involved."
+    },
+    "fr": {
+      "title": "Fédération japonaise de golf : données de 12 400 joueurs dérobées",
+      "summary": "La Japan Golf Association a indiqué dans un avis du 25 décembre 2026 qu'un tiers avait accédé au serveur de son site web et obtenu, les 1er et 2 décembre, les données personnelles d'environ 12 400 joueurs professionnels et amateurs inscrits dans son système de gestion des compétitions. Une société de sécurité l'a alertée le 10 décembre ; elle a alors mis son site hors ligne et changé les identifiants, puis a informé la commission japonaise de protection des données personnelles le 14 décembre. Les données comprennent noms, dates de naissance, adresses, téléphones, e-mails et identifiants de membre, et pour certains joueurs le compte bancaire servant au versement des gains ; l'association précise que les données de carte et les mots de passe ne sont pas concernés."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:18.980Z",
+  "createdAt": "2026-12-28T05:52:18.981Z",
+  "updatedAt": "2026-12-28T05:52:18.981Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16135",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-new-zealand-police",
+    "hash": "478945809bc82a4bd02bc8d3f084efc7a6ff02277fdf123f9e47f6327f12297f"
+  },
+  "disclosedOn": "2026-12-27",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "NZ"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "New Zealand Police"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51837",
+      "name": "New Zealand Police"
+    }
+  ],
+  "references": [
+    "https://www.rnz.co.nz/news/crime-and-justice/3372393/hackers-retrieve-information-in-attack-on-police-system"
+  ],
+  "texts": {
+    "en": {
+      "title": "New Zealand Police: attackers took data from an intelligence system",
+      "summary": "New Zealand Police's chief information officer told RNZ, which reported it on 27 December 2026, that suspicious activity was noticed on Christmas Eve on one of the force's externally provided systems, and that the vendor and the police Cyber Security Centre shut the system down and contained the attack. Police believe they stopped it early but that the attackers managed to retrieve some information, the nature of which is being established; core operational systems were not affected. RNZ understands the system is RIOD, the Real-time Intelligence Operational Deployment tool used for event and emergency management and intelligence sharing; the vendor was not named."
+    },
+    "fr": {
+      "title": "Police néo-zélandaise : des données prises dans un système de renseignement",
+      "summary": "Le directeur des systèmes d'information de la police néo-zélandaise a déclaré à RNZ, qui l'a rapporté le 27 décembre 2026, qu'une activité suspecte avait été repérée la veille de Noël sur l'un des systèmes fournis à la police par un prestataire, et que celui-ci et le centre de cybersécurité de la police avaient arrêté le système et contenu l'attaque. La police pense l'avoir stoppée tôt, mais estime que les attaquants ont pu récupérer certaines informations, dont la nature reste à établir ; les systèmes opérationnels centraux n'ont pas été touchés. Selon RNZ, il s'agit de RIOD, l'outil de renseignement et de déploiement en temps réel servant à la gestion des événements et des urgences ; le prestataire n'a pas été nommé."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:19.771Z",
+  "createdAt": "2026-12-28T05:52:19.772Z",
+  "updatedAt": "2026-12-28T05:52:19.772Z"
+}

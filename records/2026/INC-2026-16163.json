@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16163",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:avmed",
+    "hash": "395145b6e85ddf924b87fbc4fe7e8e3c53d4680015970626265601df0ae9a708"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "AvMed"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49607",
+      "name": "AvMed"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|AvMed"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "AvMed ransomware attack (n0n, 2026)",
+      "summary": "AvMed was named on the n0n data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre AvMed (n0n, 2026)",
+      "summary": "AvMed a été désigné sur le site de fuite (extorsion) du groupe n0n le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:06.636Z",
+  "updatedAt": "2026-12-28T05:53:06.636Z"
+}

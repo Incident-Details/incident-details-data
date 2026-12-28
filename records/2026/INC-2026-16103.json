@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-16103",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-10-animate",
+    "hash": "fbf34f2dc269be376b8699cc93521ad20f62975b765d20b453fccc6385e3027e"
+  },
+  "disclosedOn": "2026-12-10",
+  "occurredOn": "2026-11-17",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 6163
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Animate"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51804",
+      "name": "Animate"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194060",
+    "https://www.animate.co.jp/news/56435/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Animate: online-shop shipping files with 6,163 customer records taken",
+      "summary": "Animate said in a notice on 10 December 2026 that files on its Animate online-shop system that should not have been reachable from outside had been viewed by a third party from 17 November, and that on 6 and 7 December files with personal data were taken; it blocked outside access to them on 7 December. The nine customer files held 2017 to 2021 shipping data, 6,163 records with names, addresses, phone numbers, email addresses and items bought according to Security NEXT, and other files held employee numbers, email addresses and store numbers of current and former staff (3,710 records for former staff). The company says no card data or passwords were included and no secondary harm had been seen; it is reviewing external-access settings on all its servers."
+    },
+    "fr": {
+      "title": "Animate : fichiers d'expédition de 6 163 clients dérobés sur la boutique",
+      "summary": "Animate a indiqué dans un avis du 10 décembre 2026 que des fichiers de son système de vente en ligne Animate, qui n'auraient pas dû être accessibles de l'extérieur, avaient été consultés par un tiers à partir du 17 novembre, et que des fichiers contenant des données personnelles avaient été récupérés les 6 et 7 décembre ; elle a bloqué l'accès extérieur le 7 décembre. Les neuf fichiers clients contenaient des données d'expédition de 2017 à 2021, soit 6 163 enregistrements avec noms, adresses, téléphones, e-mails et articles achetés selon Security NEXT, et d'autres fichiers les numéros d'employé, e-mails et numéros de magasin de salariés actuels et anciens (3 710 enregistrements pour les anciens). L'entreprise affirme qu'aucune donnée de carte ni mot de passe n'en faisait partie et qu'aucun préjudice secondaire n'a été constaté ; elle vérifie les réglages d'accès externe de tous ses serveurs."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:17.194Z",
+  "createdAt": "2026-12-28T05:52:17.195Z",
+  "updatedAt": "2026-12-28T05:52:17.195Z"
+}

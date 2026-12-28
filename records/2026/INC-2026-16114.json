@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-16114",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-gwangju-institute-of-science-and-technology",
+    "hash": "19c49d835420c58f87c75f82df50bffb0c9a964720b396168c008c3467a1a883"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 329
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Gwangju Institute of Science and Technology"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51816",
+      "name": "Gwangju Institute of Science and Technology"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210497",
+    "https://www.boannews.com/news/articleView.html?idxno=148249"
+  ],
+  "texts": {
+    "en": {
+      "title": "GIST: member database of its AI computing platform copied",
+      "summary": "The Gwangju Institute of Science and Technology (GIST) said on its website on 24 December 2026 that an outsider accessed OpenHPC, the AI platform of its supercomputing centre, for about 30 minutes on the evening of 20 December and copied the database holding member data, as DailySecu and BoanNews reported. Names, IDs, password hashes, phone numbers, emails and affiliations of 329 current and former members are involved; whether the copy left the platform is still under investigation. GIST noticed the intrusion on 21 December, disabled suspicious accounts, changed admin credentials and server keys, cut the whole affected system off the network on 22 December and reported to the Personal Information Protection Commission; the service stays down until checks are complete."
+    },
+    "fr": {
+      "title": "GIST : base des membres de sa plateforme de calcul IA copiée",
+      "summary": "Le Gwangju Institute of Science and Technology (GIST) a indiqué sur son site le 24 décembre 2026 qu'un tiers avait accédé pendant une trentaine de minutes, le soir du 20 décembre, à OpenHPC, la plateforme d'IA de son centre de supercalcul, et copié la base contenant les données des membres, ont rapporté DailySecu et BoanNews. Sont concernés les noms, identifiants, empreintes de mots de passe, téléphones, e-mails et affiliations de 329 membres actuels et anciens ; on ignore encore si la copie a quitté la plateforme. Le GIST a repéré l'intrusion le 21 décembre, désactivé les comptes suspects, changé les identifiants d'administration et les clés des serveurs, coupé du réseau tout le système touché le 22 décembre et prévenu la commission de protection des données personnelles ; le service reste arrêté jusqu'à la fin des vérifications."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:18.137Z",
+  "createdAt": "2026-12-28T05:52:18.137Z",
+  "updatedAt": "2026-12-28T05:52:18.137Z"
+}

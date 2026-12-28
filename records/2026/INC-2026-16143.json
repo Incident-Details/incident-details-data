@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16143",
+  "state": "published",
+  "source": {
+    "key": "rl:mimori:grsm",
+    "hash": "3db48603c83f2dbfd7c49a0f8cf5e95faf17c2e53b890f7bf4723d7136de3e03"
+  },
+  "disclosedOn": "2026-12-27",
+  "claim": {
+    "claimedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "mimori"
+  ],
+  "victim": {
+    "name": "GRSM"
+  },
+  "actorNames": [
+    "Mimori"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51844",
+      "name": "GRSM"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01462",
+      "name": "Mimori",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "mimori|GRSM"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/mimori"
+  ],
+  "texts": {
+    "en": {
+      "title": "GRSM ransomware attack (Mimori, 2026)",
+      "summary": "GRSM was named on the Mimori data-leak (extortion) site on 27 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre GRSM (Mimori, 2026)",
+      "summary": "GRSM a été désigné sur le site de fuite (extorsion) du groupe Mimori le 27 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-27T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:05.244Z",
+  "updatedAt": "2026-12-28T05:53:05.244Z"
+}

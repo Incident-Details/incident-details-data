@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-16111",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-clickeat",
+    "hash": "829803b60f125e6e56b4a1c3a5dc4299c74b2afc968ed2f9a03f391862e611a9"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Clickeat"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51812",
+      "name": "Clickeat"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://frenchbreaches.com/alertes/click-eat-piratage-fuite-donnees-clients-restaurants-commandes-mxy3lykyuso7wimiii"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/click-eat-piratage-fuite-donnees-clients-restaurants-commandes-mxy3lykyuso7wimiii",
+    "https://www.cyberattaque.org/clickeat-les-donnees-de-pres-dun-million-de-clients-de-restaurants-en-fuite/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Clickeat: restaurant ordering platform's customer orders stolen",
+      "summary": "A seller using the alias Chimera put a database said to come from Clickeat, a French online-ordering platform for restaurants, up for sale on a crime forum on 24 December 2026. Clickeat told FrenchBreaches on 25 December that an unauthorised party had used stolen login credentials of a restaurant account to reach order histories going back to early 2023, that no banking data or passwords were taken and that it had notified the CNIL. The seller claims about 974,000 consumer records and 1.6 million orders; Cyberattaque.org's sample held names, emails, phone numbers and order details, and the full volume has not been verified."
+    },
+    "fr": {
+      "title": "Clickeat : les commandes de clients de la plateforme de restauration volées",
+      "summary": "Un vendeur se présentant sous le pseudonyme Chimera a mis en vente sur un forum cybercriminel, le 24 décembre 2026, une base de données présentée comme issue de Clickeat, plateforme française de commande en ligne pour les restaurants. Clickeat a indiqué à FrenchBreaches le 25 décembre qu'un tiers non autorisé avait utilisé les identifiants volés d'un compte restaurateur pour accéder à des historiques de commandes remontant à début 2023, qu'aucune donnée bancaire ni aucun mot de passe n'avait été dérobé et qu'elle avait prévenu la CNIL. Le vendeur revendique environ 974 000 fiches de consommateurs et 1,6 million de commandes ; l'échantillon examiné par Cyberattaque.org contenait noms, e-mails, téléphones et détails de commandes, et le volume total n'a pas été vérifié."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:17.874Z",
+  "createdAt": "2026-12-28T05:52:17.875Z",
+  "updatedAt": "2026-12-28T05:52:17.875Z"
+}

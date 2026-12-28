@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-16130",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-donio",
+    "hash": "c481122b8b35ed93499966e2d2641c3e8f98148f5f2be1f206df8821067a3ae0"
+  },
+  "disclosedOn": "2026-12-26",
+  "occurredOn": "2026-12-23",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "SK"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "Donio"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51832",
+      "name": "Donio"
+    }
+  ],
+  "references": [
+    "https://zive.aktuality.sk/clanok/cl3YWiN/posielali-ste-peniaze-cez-donio-vasich-udajov-sa-mohli-zmocnit-hackeri/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Donio: donors' payment data exposed at its payment-gateway provider",
+      "summary": "Slovak crowdfunding platform Donio told donors that on 23 December 2026 an attacker exploited a login flaw in the portal of its payment-gateway provider, which it did not name, and gained access to the accounts of some of the provider's clients including Donio, where payment overviews could be viewed or downloaded, Živé.sk reported on 26 December. Part of the payment-card data and email addresses may have been exposed, but not full card numbers or CVV codes; the provider shut access and fixed the flaw the same day, says it recorded no financial losses, and Donio says its own systems were not affected. Payers on other websites using the provider were also hit."
+    },
+    "fr": {
+      "title": "Donio : données de paiement de donateurs exposées chez son prestataire de paiement",
+      "summary": "La plateforme slovaque de financement participatif Donio a informé ses donateurs que le 23 décembre 2026 un attaquant avait exploité une faille de connexion au portail de son prestataire de passerelle de paiement, qu'elle ne nomme pas, et accédé aux comptes de certains clients de ce prestataire, dont Donio, où des relevés de paiements pouvaient être consultés ou téléchargés, a rapporté Živé.sk le 26 décembre. Une partie des données de carte et des adresses e-mail a pu être exposée, mais ni les numéros complets ni les codes CVV ; le prestataire a coupé l'accès et corrigé la faille le jour même et dit n'avoir constaté aucune perte financière, et Donio affirme que ses propres systèmes ne sont pas touchés. Des payeurs d'autres sites utilisant ce prestataire sont aussi concernés."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:19.437Z",
+  "createdAt": "2026-12-28T05:52:19.438Z",
+  "updatedAt": "2026-12-28T05:52:19.438Z"
+}

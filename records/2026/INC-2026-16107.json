@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16107",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-on-that-ass",
+    "hash": "6fdaf9f3c6af4dc50209cc080479f2ae8f055ec39f30747a1bf4667c92816100"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "On That Ass"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51807",
+      "name": "On That Ass"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#on-that-ass-2026-12-22",
+    "https://bonjourlafuite.eu.org/img/on-that-ass.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "On That Ass: unauthorised access to customer database",
+      "summary": "Dutch clothing brand On That Ass told customers in an email, listed by Bonjour la fuite on 22 December 2026, that an unauthorised third party gained access to personal data in its customer database on 22 December. Bonjour la fuite lists names, email addresses, phone numbers and encrypted passwords as concerned. The company says it temporarily took its website and customer accounts offline, tightened security, is reporting the incident to the Dutch Data Protection Authority and will file a police report; it has not said how many customers are affected."
+    },
+    "fr": {
+      "title": "On That Ass : accès non autorisé à la base de données clients",
+      "summary": "La marque de vêtements néerlandaise On That Ass a informé ses clients dans un e-mail, relayé par Bonjour la fuite le 22 décembre 2026, qu'un tiers non autorisé avait accédé le 22 décembre à des données personnelles de sa base clients. Selon Bonjour la fuite, les noms, adresses e-mail, numéros de téléphone et mots de passe chiffrés sont concernés. L'entreprise dit avoir temporairement désactivé son site et les comptes clients, renforcé sa sécurité, signaler l'incident à l'Autorité néerlandaise de protection des données et porter plainte ; elle n'a pas indiqué le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:17.468Z",
+  "createdAt": "2026-12-28T05:52:17.469Z",
+  "updatedAt": "2026-12-28T05:52:17.469Z"
+}

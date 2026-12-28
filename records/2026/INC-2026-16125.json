@@ -1,0 +1,73 @@
+{
+  "id": "INC-2026-16125",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-menzis",
+    "hash": "2b1193be17e107ca6826f995a90376619f90c1b235ed4fcc52fddb582a347ad6"
+  },
+  "eventKey": "chain:id-2026-12-25-serrala",
+  "disclosedOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "figures": {
+    "peopleAffected": 115000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Menzis"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51829",
+      "name": "Menzis"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51824",
+      "name": "Serrala"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-16126",
+      "source": "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek?channel=rss",
+      "createdAt": "2026-12-28T05:52:28.195Z"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek?channel=rss",
+    "https://nos.nl/l/2645329"
+  ],
+  "texts": {
+    "en": {
+      "title": "Menzis: 115,000 insured customers' payment data exposed at Serrala",
+      "summary": "Dutch health insurer Menzis said in December 2026 that data of about 115,000 customers was compromised in the hack of its payment-link supplier Serrala, Security.NL and NOS reported on 25 December. Email addresses and payment data of customers who pay by emailed payment link are concerned; Menzis says bank account numbers, card details and medical data are not known to be affected."
+    },
+    "fr": {
+      "title": "Menzis : données de paiement de 115 000 assurés exposées chez Serrala",
+      "summary": "L'assureur santé néerlandais Menzis a indiqué en décembre 2026 que les données d'environ 115 000 clients avaient été compromises lors du piratage de Serrala, son prestataire de liens de paiement, ont rapporté Security.NL et la NOS le 25 décembre. Les adresses e-mail et données de paiement des clients réglant par lien envoyé par e-mail sont concernées ; selon Menzis, les numéros de compte, données de carte et données médicales ne sont pas touchés à sa connaissance."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:19.106Z",
+  "createdAt": "2026-12-28T05:52:19.107Z",
+  "updatedAt": "2026-12-28T05:52:28.209Z"
+}

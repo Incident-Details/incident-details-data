@@ -5,8 +5,10 @@
   "name": "LinkedIn",
   "legalName": "LINKEDIN CORPORATION",
   "country": "US",
+  "description": "American social networking website for people in professional occupations",
   "externalIds": {
-    "lei": "5493001S6ND3ULAKYF67"
+    "lei": "5493001S6ND3ULAKYF67",
+    "wikidata": "Q213660"
   },
   "relations": [
     {
@@ -25,8 +27,17 @@
       "status": "accepted",
       "note": "exact legal name, same country, only candidate",
       "checkedAt": "2026-11-28T01:01:29.719Z"
+    },
+    {
+      "registry": "wikidata",
+      "identifier": "Q213660",
+      "legalName": "LinkedIn",
+      "country": "US",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2026-12-28T05:59:05.290Z"
     }
   ],
   "createdAt": "2026-11-27T23:25:54.550Z",
-  "updatedAt": "2026-11-28T01:01:29.715Z"
+  "updatedAt": "2026-12-28T05:59:05.288Z"
 }

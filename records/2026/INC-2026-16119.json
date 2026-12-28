@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-16119",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-samsung-electronics-benelux",
+    "hash": "8d44669b199e6224e1eb6898b0806d5c5534f843a4f052aaf5cb059a6bfb5cb5"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "NL",
+    "BE",
+    "LU"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Samsung Electronics Benelux"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51821",
+      "name": "Samsung Electronics Benelux"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX3JWS1RVWVBXRFRuNTBsODQ0dVFDbHVSWWw5MnZBeW51V1l5SC1VU04wUFRFZTFJNzJZbGlBUVdjMGZkWFNyWmFpNE9lTWE4M2xsa1hrRzhNUDdNNDhpMWNnUVV4V0Q2QzVleVVpSm5laDNpaGVyUGJKMVBkOGlnd0tKZC1USWNMS2JIRl83WDhldTBLWXZIcTZ3ckh0eE9mNFU4NW93RE5qeGh3emtIOVh3?oc=5",
+    "https://frenchbreaches.com/en/alertes/samsung-benelux-hack-data-leak-galaxy-s25-customers-my1mlvu97ob1bi6l8fi"
+  ],
+  "texts": {
+    "en": {
+      "title": "Samsung Benelux: pre-order customers' data exposed via a hacked IT provider",
+      "summary": "Samsung Electronics Benelux told customers by email in December 2026 that an unauthorised third party had reached part of its IT environment through a hacked external IT provider, which it did not name, FrenchBreaches reported on 24 December. Names, email addresses, phone numbers, delivery addresses, payment method, transaction IDs, product details and trade-in device information of customers who pre-ordered on its online store, reportedly in January 2025, may be concerned; Samsung says passwords and full banking details were not. It reported the incident to the Dutch data protection authority and has not said how many customers are affected."
+    },
+    "fr": {
+      "title": "Samsung Benelux : données de clients en précommande exposées via un prestataire piraté",
+      "summary": "Samsung Electronics Benelux a informé ses clients par e-mail en décembre 2026 qu'un tiers non autorisé avait atteint une partie de son environnement informatique par l'intermédiaire d'un prestataire informatique externe piraté, qu'il ne nomme pas, a rapporté FrenchBreaches le 24 décembre. Les noms, adresses e-mail, numéros de téléphone, adresses de livraison, moyens de paiement, identifiants de transaction, détails des produits et informations sur les appareils repris de clients ayant précommandé sur sa boutique en ligne, selon les informations en janvier 2025, peuvent être concernés ; Samsung assure que les mots de passe et les coordonnées bancaires complètes ne le sont pas. L'entreprise a signalé l'incident à l'autorité néerlandaise de protection des données et n'a pas indiqué le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:18.469Z",
+  "createdAt": "2026-12-28T05:52:18.470Z",
+  "updatedAt": "2026-12-28T05:52:18.470Z"
+}

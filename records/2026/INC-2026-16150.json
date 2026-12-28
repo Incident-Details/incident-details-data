@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16150",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:carlislehighschool",
+    "hash": "cc2ebc4b5978ef45b954ebd6739196ebe4e1a244ed1a7f33449300186e25bec1"
+  },
+  "disclosedOn": "2026-12-27",
+  "claim": {
+    "claimedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "education"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Carlisle High School"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51850",
+      "name": "Carlisle High School"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Carlisle High School"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Carlisle High School ransomware attack (Rhysida, 2026)",
+      "summary": "Carlisle High School was named on the Rhysida data-leak (extortion) site on 27 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Carlisle High School (Rhysida, 2026)",
+      "summary": "Carlisle High School a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 27 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-27T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:05.733Z",
+  "updatedAt": "2026-12-28T05:53:05.733Z"
+}

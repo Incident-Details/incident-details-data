@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-16137",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-registro-civil-ecuador",
+    "hash": "45804a3257df26c3048990cadd534c8a29f2086a67b86bfced1b5e106fb57663"
+  },
+  "disclosedOn": "2026-12-27",
+  "occurredOn": "2026-12-26",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "EC"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Registro Civil del Ecuador"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51838",
+      "name": "Registro Civil del Ecuador"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRnZmdEczN0IzRTlTR0dmSG53aGlEb0I1czJvWDhqTzdfVldyeGViZ2tBeF9aNF9iLUhQS3Ftb1Z2Z2VRY2lNTXpuLTFaV1RfMkY5Vy1WLVZBM2ZDOEt4a0hwbHFYTkNPcGk5ZzJ3ZjZ2VWpjdUR2cVJNYUdzM2U0SlZwdkxTeG45NXZBRk94YzF6QQ?oc=5",
+    "https://www.elcomercio.com/actualidad/ecuador/registro-civil-ataque-cibernetico-cedulas/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ecuador's Civil Registry halts ID cards and passports after cyberattack",
+      "summary": "Ecuador's civil registry, the Dirección General de Registro Civil, Identificación y Cedulación, said in a communiqué and on X on 27 December 2026 that it had activated emergency protocols after a cyberattack in the early hours of 26 December, deployed technical teams to assess the damage and recover its platforms, and filed a complaint with the prosecutor's office, El Comercio reported. Issuing of identity cards and passports and other registry services were suspended nationwide and at consulates abroad, and its online agency was disabled; birth and death registrations continued, and expired identity cards were extended until 31 January 2027. An account called Dark Web Intelligence claimed access to millions of citizens' biometric records, which the registry has not confirmed; it has not said whether data was taken."
+    },
+    "fr": {
+      "title": "Équateur : l'état civil suspend cartes d'identité et passeports après une cyberattaque",
+      "summary": "L'état civil équatorien, la Dirección General de Registro Civil, Identificación y Cedulación, a annoncé dans un communiqué et sur X le 27 décembre 2026 avoir activé des protocoles d'urgence après une cyberattaque survenue aux premières heures du 26 décembre, déployé des équipes techniques pour évaluer les dégâts et rétablir ses plateformes, et porté plainte auprès du parquet, selon El Comercio. La délivrance des cartes d'identité et des passeports et d'autres services ont été suspendus dans tout le pays et dans les consulats, et son agence en ligne a été désactivée ; les déclarations de naissance et de décès continuent et les cartes d'identité expirées restent valables jusqu'au 31 janvier 2027. Un compte nommé Dark Web Intelligence a affirmé avoir accédé à des millions de données biométriques de citoyens, ce que l'institution n'a pas confirmé ; elle n'a pas dit si des données ont été prises."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:19.907Z",
+  "createdAt": "2026-12-28T05:52:19.907Z",
+  "updatedAt": "2026-12-28T05:52:19.907Z"
+}

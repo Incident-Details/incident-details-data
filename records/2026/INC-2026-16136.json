@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-16136",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-orion",
+    "hash": "3bb60adf6a61a5b30413917d329fd5a2ec1e178a34fb3ec76dac797f4a63593d"
+  },
+  "disclosedOn": "2026-12-27",
+  "occurredOn": "2026-12-23",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 2440
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "ORION"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-23862",
+      "name": "ORION"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148252",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210522"
+  ],
+  "texts": {
+    "en": {
+      "title": "Orion: supplier portal breached, 2,440 personal records leaked",
+      "summary": "South Korean confectionery maker Orion said on 27 December 2026 that an outside attack on its supplier collaboration portal and some internal systems between 23 and 24 December leaked 2,440 items of personal data, including 65 employee contacts, as BoanNews reported. According to its notice, reported by DailySecu, an unauthorised party downloaded attachments and viewed posts submitted for supplier registration, bids, new business proposals and dealer applications, exposing items such as names, resident registration (national identity) numbers, driver's licence and passport numbers, bank account numbers, addresses and career details. Orion isolated the servers, revoked misused cloud access permissions, reported the incident on 24 December and is notifying those affected; it has not said how the access was obtained."
+    },
+    "fr": {
+      "title": "Orion : portail fournisseurs piraté, 2 440 données personnelles divulguées",
+      "summary": "Le confiseur sud-coréen Orion a indiqué le 27 décembre 2026 qu'une attaque extérieure contre son portail de collaboration avec les fournisseurs et certains systèmes internes, entre le 23 et le 24 décembre, avait divulgué 2 440 données personnelles, dont les coordonnées de 65 salariés, a rapporté BoanNews. Selon son avis, cité par DailySecu, un tiers non autorisé a téléchargé des pièces jointes et consulté des messages déposés pour l'enregistrement de fournisseurs, les appels d'offres, les propositions commerciales et les candidatures de distributeurs, exposant notamment noms, numéros d'enregistrement de résident (identifiant national), numéros de permis de conduire et de passeport, numéros de compte bancaire, adresses et parcours professionnels. Orion a isolé les serveurs, retiré des droits d'accès au cloud détournés, signalé l'incident le 24 décembre et prévient les personnes concernées ; il n'a pas dit comment ces accès ont été obtenus."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:19.837Z",
+  "createdAt": "2026-12-28T05:52:19.838Z",
+  "updatedAt": "2026-12-28T05:52:19.838Z"
+}

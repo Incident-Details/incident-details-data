@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-16128",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-sumitomo-life",
+    "hash": "9aea269b2274129df957b8ff4e6a867a63ec1b6eb2e1c90a48904e86055030cc"
+  },
+  "disclosedOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 29000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Sumitomo Life"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51831",
+      "name": "Sumitomo Life"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210508",
+    "https://www.sumitomolife.co.jp/news/detail/newsrelease_261225.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sumitomo Life: Vitality points site breached at contractor",
+      "summary": "Sumitomo Life said on 25 December 2026 that a third party gained unauthorised access, at the contractor that develops and maintains it, to the login function of the dedicated site for Vitality health-programme coins, found on 20 December. Member numbers, coin balances and exchange histories, including gift codes, of about 29,000 current and former members leaked, and coins of about 9,000 of them were fraudulently exchanged for electronic gift vouchers; the insurer says all those coins have been restored and that the site held no names, addresses, phone numbers or card details. It shut the site the same day and says insurance contracts and other Vitality services were not affected; it did not name the contractor."
+    },
+    "fr": {
+      "title": "Sumitomo Life : site de points Vitality piraté chez un prestataire",
+      "summary": "Sumitomo Life a indiqué le 25 décembre 2026 qu'un tiers avait accédé sans autorisation, chez le prestataire qui le développe et le maintient, à la fonction de connexion du site dédié aux points du programme de santé Vitality, ce qui a été constaté le 20 décembre. Les numéros de membre, soldes de points et historiques d'échange, codes cadeaux compris, d'environ 29 000 membres actuels et anciens ont fuité, et les points d'environ 9 000 d'entre eux ont été frauduleusement échangés contre des bons d'achat électroniques ; l'assureur affirme que tous ces points ont été rétablis et que le site ne contenait ni noms, ni adresses, ni téléphones, ni données de carte. Il a fermé le site le jour même et précise que les contrats d'assurance et les autres services Vitality ne sont pas touchés ; il n'a pas nommé le prestataire."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:19.305Z",
+  "createdAt": "2026-12-28T05:52:19.305Z",
+  "updatedAt": "2026-12-28T05:52:19.305Z"
+}

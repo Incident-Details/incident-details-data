@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16126",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-serrala",
+    "hash": "31946348b1a31587d1a2184162b2fa599f474173c6c110fe4839322eb041961d"
+  },
+  "eventKey": "chain:id-2026-12-25-serrala",
+  "disclosedOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "downstreamOrgs": 3
+  },
+  "victim": {
+    "name": "Serrala"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51824",
+      "name": "Serrala"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek?channel=rss",
+    "https://nos.nl/l/2645329"
+  ],
+  "texts": {
+    "en": {
+      "title": "Serrala: payment-link provider breach exposes Dutch insurers' customers",
+      "summary": "Payment software provider Serrala, which sends emailed payment links for insurers, suffered a security breach that it reported to its clients on 23 December 2026, NOS reported. Achmea, Menzis and DELA warned from 25 December that unauthorised persons could see payment data of about 350,000 of their customers who pay by emailed link: email addresses, amounts, customer and policy numbers and payment references. Serrala said it had no indication that bank account or card numbers were viewed, and Achmea said the supplier closed the gap shortly after the incident; how the breach happened has not been disclosed."
+    },
+    "fr": {
+      "title": "Serrala : une faille chez le prestataire de liens de paiement expose des assurés néerlandais",
+      "summary": "Le prestataire de logiciels de paiement Serrala, qui envoie des liens de paiement par e-mail pour des assureurs, a subi une faille de sécurité qu'il a signalée à ses clients le 23 décembre 2026, a rapporté la NOS. Achmea, Menzis et DELA ont averti à partir du 25 décembre que des personnes non autorisées avaient pu voir les données de paiement d'environ 350 000 de leurs clients payant par lien : adresses e-mail, montants, numéros de client et de police et références de paiement. Serrala dit n'avoir aucun indice que des numéros de compte ou de carte aient été consultés, et Achmea affirme que le fournisseur a comblé la faille peu après l'incident ; le mode d'intrusion n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:19.172Z",
+  "createdAt": "2026-12-28T05:52:19.172Z",
+  "updatedAt": "2026-12-28T05:52:28.201Z"
+}

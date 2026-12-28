@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16152",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:dbesl",
+    "hash": "78962d8db551c006293a7526566bf3c45966cf318c5f83348b55c940aa5b321b"
+  },
+  "disclosedOn": "2026-12-27",
+  "claim": {
+    "claimedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "DBESL"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51852",
+      "name": "DBESL"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|DBESL"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "DBESL ransomware attack (Emperador, 2026)",
+      "summary": "DBESL was named on the Emperador data-leak (extortion) site on 27 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre DBESL (Emperador, 2026)",
+      "summary": "DBESL a été désigné sur le site de fuite (extorsion) du groupe Emperador le 27 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-27T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:05.873Z",
+  "updatedAt": "2026-12-28T05:53:05.873Z"
+}

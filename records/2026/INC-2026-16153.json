@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16153",
+  "state": "published",
+  "source": {
+    "key": "rl:m3rx:aeonsemi",
+    "hash": "44dd7746ca44304c4e67d6939a52532392ef8eeaa0a676c655386c26b0f8a919"
+  },
+  "disclosedOn": "2026-12-27",
+  "claim": {
+    "claimedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "m3rx"
+  ],
+  "victim": {
+    "name": "aeonsemi.com"
+  },
+  "actorNames": [
+    "M3RX"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51853",
+      "name": "aeonsemi.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01417",
+      "name": "M3RX",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "m3rx|aeonsemi.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/m3rx"
+  ],
+  "texts": {
+    "en": {
+      "title": "aeonsemi.com ransomware attack (M3RX, 2026)",
+      "summary": "aeonsemi.com was named on the M3RX data-leak (extortion) site on 27 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre aeonsemi.com (M3RX, 2026)",
+      "summary": "aeonsemi.com a été désigné sur le site de fuite (extorsion) du groupe M3RX le 27 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-27T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:05.943Z",
+  "updatedAt": "2026-12-28T05:53:05.943Z"
+}

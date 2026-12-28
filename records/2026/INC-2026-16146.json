@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16146",
+  "state": "published",
+  "source": {
+    "key": "rl:mimori:tigeranalytics",
+    "hash": "c0c38317fccae75223e37b9dbe4bbc7743b1d0b18c0734f249c4bbd5743fa97b"
+  },
+  "disclosedOn": "2026-12-27",
+  "claim": {
+    "claimedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "mimori"
+  ],
+  "victim": {
+    "name": "Tiger Analytics"
+  },
+  "actorNames": [
+    "Mimori"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51846",
+      "name": "Tiger Analytics"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01462",
+      "name": "Mimori",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "mimori|Tiger Analytics"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/mimori"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tiger Analytics ransomware attack (Mimori, 2026)",
+      "summary": "Tiger Analytics was named on the Mimori data-leak (extortion) site on 27 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Tiger Analytics (Mimori, 2026)",
+      "summary": "Tiger Analytics a été désigné sur le site de fuite (extorsion) du groupe Mimori le 27 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-27T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:05.449Z",
+  "updatedAt": "2026-12-28T05:53:05.449Z"
+}

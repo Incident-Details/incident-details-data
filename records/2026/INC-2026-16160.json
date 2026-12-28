@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16160",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:teaditnorthamerica",
+    "hash": "9a435338d3e9f8580f9c1e08f14517a8dad28ed6b72120324c65878228a46d8c"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Teadit North America"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51860",
+      "name": "Teadit North America"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Teadit North America"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Teadit North America ransomware attack (TheGentlemen, 2026)",
+      "summary": "Teadit North America was named on the TheGentlemen data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Teadit North America (TheGentlemen, 2026)",
+      "summary": "Teadit North America a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:06.430Z",
+  "updatedAt": "2026-12-28T05:53:06.430Z"
+}

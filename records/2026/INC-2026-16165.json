@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16165",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:antidotehealthplanofarizona",
+    "hash": "d06e9e067e638aee787ea1ed25fdc6b525f6e48102ffe568ff25aafc5934a4b9"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Antidote Health Plan of Arizona"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51863",
+      "name": "Antidote Health Plan of Arizona"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Antidote Health Plan of Arizona"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Antidote Health Plan of Arizona ransomware attack (n0n, 2026)",
+      "summary": "Antidote Health Plan of Arizona was named on the n0n data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Antidote Health Plan of Arizona (n0n, 2026)",
+      "summary": "Antidote Health Plan of Arizona a été désigné sur le site de fuite (extorsion) du groupe n0n le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:06.776Z",
+  "updatedAt": "2026-12-28T05:53:06.776Z"
+}

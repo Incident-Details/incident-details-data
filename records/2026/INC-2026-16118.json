@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16118",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-jungwon-university",
+    "hash": "9534eed089d5c663d4db495cb8bb74121dce93699bfc1f76833dc86002063c83"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Jungwon University"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51820",
+      "name": "Jungwon University"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148246",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210502"
+  ],
+  "texts": {
+    "en": {
+      "title": "Jungwon University: academic database queried by outsider",
+      "summary": "Jungwon University in South Korea said in a notice signed by its president on 24 December 2026 that while reviewing access logs of its academic database at 10:37 on 22 December it found records of personal data being queried from an outside server, as BoanNews and DailySecu reported. Data presumed leaked includes names, resident registration (national identity) numbers, phone numbers, emails, addresses, bank account numbers, guardians' details, photos, IDs and passwords. It blocked the attacker's IP, is investigating with the logs and reported to the Ministry of Education and the Personal Information Protection Commission; it has not given a count, the entry point or whether the passwords were encrypted."
+    },
+    "fr": {
+      "title": "Université Jungwon : base de données académique consultée par un tiers",
+      "summary": "L'université Jungwon, en Corée du Sud, a indiqué dans un avis signé par son président le 24 décembre 2026 qu'en vérifiant les journaux d'accès de sa base de données académique, le 22 décembre à 10 h 37, elle avait trouvé des traces de consultation de données personnelles depuis un serveur extérieur, ont rapporté BoanNews et DailySecu. Les données présumées divulguées comprennent noms, numéros d'enregistrement de résident (identifiant national), téléphones, e-mails, adresses, numéros de compte bancaire, coordonnées des tuteurs, photos, identifiants et mots de passe. Elle a bloqué l'adresse IP de l'attaquant, enquête à partir des journaux et a prévenu le ministère de l'Éducation et la commission de protection des données personnelles ; elle n'a donné ni nombre de personnes, ni point d'entrée, ni précision sur le chiffrement des mots de passe."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:18.402Z",
+  "createdAt": "2026-12-28T05:52:18.402Z",
+  "updatedAt": "2026-12-28T05:52:18.402Z"
+}

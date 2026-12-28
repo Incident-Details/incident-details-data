@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16172",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:aaanortheast",
+    "hash": "0585e75be076b7d11a20c5fa170c5b3eb415a90cbbb7531917fa3de66a4679f2"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "AAA Northeast"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51867",
+      "name": "AAA Northeast"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|AAA Northeast"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "AAA Northeast ransomware attack (n0n, 2026)",
+      "summary": "AAA Northeast was named on the n0n data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre AAA Northeast (n0n, 2026)",
+      "summary": "AAA Northeast a été désigné sur le site de fuite (extorsion) du groupe n0n le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:07.269Z",
+  "updatedAt": "2026-12-28T05:53:07.269Z"
+}

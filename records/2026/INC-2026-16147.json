@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16147",
+  "state": "published",
+  "source": {
+    "key": "rl:everstake:aliribio",
+    "hash": "f1c01be81082fee106add19698de4e8ea85bee5298a500da9155dd10362af4b5"
+  },
+  "disclosedOn": "2026-12-27",
+  "claim": {
+    "claimedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "everstake"
+  ],
+  "victim": {
+    "name": "aliribio.com"
+  },
+  "actorNames": [
+    "Everstake"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51847",
+      "name": "aliribio.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01463",
+      "name": "Everstake",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "everstake|aliribio.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/everstake"
+  ],
+  "texts": {
+    "en": {
+      "title": "aliribio.com ransomware attack (Everstake, 2026)",
+      "summary": "aliribio.com was named on the Everstake data-leak (extortion) site on 27 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre aliribio.com (Everstake, 2026)",
+      "summary": "aliribio.com a été désigné sur le site de fuite (extorsion) du groupe Everstake le 27 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-27T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:05.519Z",
+  "updatedAt": "2026-12-28T05:53:05.519Z"
+}

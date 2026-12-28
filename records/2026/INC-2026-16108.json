@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-16108",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-thirdwave",
+    "hash": "966a7071640db26da26785caaf1dc9e06f949717b8ab9abdfedfe0c4df399367"
+  },
+  "disclosedOn": "2026-12-23",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 7275328
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Thirdwave"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51808",
+      "name": "Thirdwave"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194653",
+    "https://www.itmedia.co.jp/news/article/2612/24/2000004366/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Thirdwave: data of 7.27 million Dospara customers possibly leaked",
+      "summary": "Thirdwave, which runs the Dospara PC shops, said on 23 December 2026 that its systems were breached on 18 and 19 December; it found traces from 21 to 23 December, cut the systems off, and found signs that a third party had viewed data they hold, which may include customers' personal data, ITmedia and Security NEXT reported. Up to 7,275,328 people registered or served from 16 June 2000 to 19 December 2026 are concerned: Dospara members, buyers, quote requesters, safety-service and used-goods customers, with names, addresses, phone numbers, email addresses, dates of birth, bank account details and purchase records. The company says card data, login passwords and ID documents were not included and no misuse had been seen; it says the case is separate from the Yotpo breach it announced on 16 December."
+    },
+    "fr": {
+      "title": "Thirdwave : données de 7,27 millions de clients Dospara peut-être divulguées",
+      "summary": "Thirdwave, qui exploite les magasins informatiques Dospara, a annoncé le 23 décembre 2026 que ses systèmes avaient été pénétrés les 18 et 19 décembre ; elle en a trouvé les traces du 21 au 23 décembre, a isolé les systèmes et relevé des signes de consultation par un tiers de données qu'ils contiennent, pouvant inclure des données personnelles de clients, selon ITmedia et Security NEXT. Jusqu'à 7 275 328 personnes inscrites ou servies du 16 juin 2000 au 19 décembre 2026 sont concernées : membres Dospara, acheteurs, demandeurs de devis, clients des services de garantie et d'occasion, avec noms, adresses, téléphones, e-mails, dates de naissance, coordonnées bancaires et historiques d'achat. L'entreprise affirme que les données de carte, mots de passe et pièces d'identité n'en font pas partie et qu'aucun abus n'a été constaté ; elle distingue l'affaire de la fuite chez Yotpo annoncée le 16 décembre."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:17.536Z",
+  "createdAt": "2026-12-28T05:52:17.536Z",
+  "updatedAt": "2026-12-28T05:52:17.536Z"
+}

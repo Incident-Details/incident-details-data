@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16158",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:abacosystems",
+    "hash": "05aeca05743da6f58eb47fa80e0fc770e99aff78f7a681d543ed5948d1032ccc"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Abaco Systems"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51858",
+      "name": "Abaco Systems"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Abaco Systems"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Abaco Systems ransomware attack (TheGentlemen, 2026)",
+      "summary": "Abaco Systems was named on the TheGentlemen data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Abaco Systems (TheGentlemen, 2026)",
+      "summary": "Abaco Systems a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:06.292Z",
+  "updatedAt": "2026-12-28T05:53:06.292Z"
+}

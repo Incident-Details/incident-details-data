@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16117",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-jka",
+    "hash": "5fecc35a5b767e28211c728f027dbe60b46e0af5eaf03b562d79d4ed6784748b"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "JKA"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51819",
+      "name": "JKA"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194711",
+    "https://www.itmedia.co.jp/news/article/2612/24/2000004368/"
+  ],
+  "texts": {
+    "en": {
+      "title": "JKA: keirin racing system hacked, all races postponed",
+      "summary": "JKA, the public-interest foundation that runs keirin cycle racing in Japan, said on 24 December 2026 that some servers of 2022VIS, the vehicle information system at the core of keirin, had been accessed from outside, and that customer data of KEIRIN.JP members using the official CTC betting service may have leaked; the scope is under investigation with the system's builder, ITmedia reported. All eight meetings set for 24 December were postponed to the next day, and Security NEXT reported that three were later cancelled and others postponed again. KEIRIN.JP was shut, and for Mizuho Bank users settlement of the 23 December midnight races and account transfers from that evening and 24 December were not completed."
+    },
+    "fr": {
+      "title": "JKA : système du keirin piraté, toutes les courses reportées",
+      "summary": "JKA, la fondation d'intérêt public qui organise les courses cyclistes de keirin au Japon, a annoncé le 24 décembre 2026 que des serveurs de 2022VIS, le système d'information central du keirin, avaient fait l'objet d'un accès extérieur, et que des données de clients de KEIRIN.JP utilisant le service officiel de paris CTC pouvaient avoir fuité ; l'étendue est en cours d'examen avec le constructeur du système, selon ITmedia. Les huit réunions prévues le 24 décembre ont été reportées au lendemain, et Security NEXT rapporte que trois ont ensuite été annulées et d'autres de nouveau reportées. KEIRIN.JP a été arrêté et, pour les clients de Mizuho Bank, le règlement des courses de minuit du 23 décembre et les virements depuis ce soir-là et le 24 décembre n'ont pas abouti."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:18.335Z",
+  "createdAt": "2026-12-28T05:52:18.335Z",
+  "updatedAt": "2026-12-28T05:52:18.335Z"
+}

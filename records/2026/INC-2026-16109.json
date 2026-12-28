@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-16109",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-ana-x",
+    "hash": "c486b90c60044e18835e948ea1375d5265369e3a05857a8df93a2d6a059c8ac1"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 24800
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "ANA X"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51809",
+      "name": "ANA X"
+    }
+  ],
+  "references": [
+    "https://unwire.hk/2026/12/26/ana-x-casio-livepocket-janpara-data-breaches/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=ana-x-casio-livepocket-janpara-data-breaches",
+    "https://www.travelvoice.jp/20261224-161094",
+    "https://www.aviationwire.jp/archives/357240"
+  ],
+  "texts": {
+    "en": {
+      "title": "ANA X: passport numbers of 24,800 overseas-tour customers taken",
+      "summary": "ANA X and its parent ANA Holdings said on 24 December 2026 that the system used for the ANA Travellers overseas tours had been accessed by a third party and booking data of about 24,800 customers who applied from 24 August 2023 to 8 December 2026 leaked, Aviation Wire and Travel Voice reported. On 7 December its development and maintenance contractor reported a software vulnerability and the site was shut; on 8 December the contractor found server access and data sent out. Names, dates of birth, addresses, phone numbers, email addresses, passport and ticket numbers and itineraries leaked, plus membership numbers and encrypted four-digit phone passwords of about 14,800 ANA Mileage Club members, since reset; card data and web passwords were not affected. All tour booking services were still suspended."
+    },
+    "fr": {
+      "title": "ANA X : numéros de passeport de 24 800 clients de circuits dérobés",
+      "summary": "ANA X et sa maison mère ANA Holdings ont annoncé le 24 décembre 2026 qu'un tiers avait accédé au système des circuits à l'étranger ANA Travellers et que des données de réservation d'environ 24 800 clients inscrits entre le 24 août 2023 et le 8 décembre 2026 avaient fuité, selon Aviation Wire et Travel Voice. Le 7 décembre, son sous-traitant de développement et de maintenance a signalé une faille logicielle et le site a été arrêté ; le 8 décembre, il a constaté un accès aux serveurs et une sortie de données. Noms, dates de naissance, adresses, téléphones, e-mails, numéros de passeport et de billet et itinéraires ont fuité, ainsi que les numéros de membre et mots de passe téléphoniques chiffrés à quatre chiffres d'environ 14 800 membres ANA Mileage Club, depuis réinitialisés ; les données de carte et mots de passe web ne sont pas concernés. Tous les services de réservation de circuits restaient suspendus."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:17.605Z",
+  "createdAt": "2026-12-28T05:52:17.605Z",
+  "updatedAt": "2026-12-28T05:52:17.605Z"
+}

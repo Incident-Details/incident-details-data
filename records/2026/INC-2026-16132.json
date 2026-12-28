@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16132",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-busan-transportation-corporation",
+    "hash": "7cf51c053acf2a0780604ec65ac88ca516cd7107a3756eb64a1429ed20763641"
+  },
+  "disclosedOn": "2026-12-27",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Busan Transportation Corporation"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51834",
+      "name": "Busan Transportation Corporation"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148251"
+  ],
+  "texts": {
+    "en": {
+      "title": "Busan Transportation Corporation: suspected data leak from metro app",
+      "summary": "Busan Transportation Corporation, which runs the Busan metro, said on 27 December 2026 that it had found signs on 23 December of unlawful outside access to the Busan Metro mobile app, and that users' personal data may have leaked, BoanNews reported. Items possibly involved are names, dates of birth, IDs, phone numbers, emails, connecting information (CI) identifiers and passwords; it says its website was not harmed. It isolated the network, is investigating the cause and scope, and will notify users individually if a leak is confirmed."
+    },
+    "fr": {
+      "title": "Busan Transportation Corporation : fuite de données présumée via l'appli du métro",
+      "summary": "Busan Transportation Corporation, qui exploite le métro de Busan, a indiqué le 27 décembre 2026 avoir relevé le 23 décembre des signes d'accès extérieur illicite à l'application mobile du métro et que des données personnelles d'utilisateurs pourraient avoir fuité, a rapporté BoanNews. Les éléments possiblement concernés sont les noms, dates de naissance, identifiants, téléphones, e-mails, identifiants de liaison (CI) et mots de passe ; la société affirme que son site web n'a pas été touché. Elle a isolé le réseau, enquête sur la cause et l'ampleur et préviendra individuellement les utilisateurs si une fuite est confirmée."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:19.571Z",
+  "createdAt": "2026-12-28T05:52:19.571Z",
+  "updatedAt": "2026-12-28T05:52:19.571Z"
+}

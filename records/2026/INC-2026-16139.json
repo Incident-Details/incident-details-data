@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16139",
+  "state": "published",
+  "source": {
+    "key": "rl:mimori:steptoejohnson",
+    "hash": "0e5c2465253bba2b97e7b3567cbce758d8ca79160566575f8b385103e1a863c5"
+  },
+  "disclosedOn": "2026-12-27",
+  "claim": {
+    "claimedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "mimori"
+  ],
+  "victim": {
+    "name": "Steptoe & Johnson"
+  },
+  "actorNames": [
+    "Mimori"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51840",
+      "name": "Steptoe & Johnson"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01462",
+      "name": "Mimori",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "mimori|Steptoe & Johnson"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/mimori"
+  ],
+  "texts": {
+    "en": {
+      "title": "Steptoe & Johnson ransomware attack (Mimori, 2026)",
+      "summary": "Steptoe & Johnson was named on the Mimori data-leak (extortion) site on 27 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Steptoe & Johnson (Mimori, 2026)",
+      "summary": "Steptoe & Johnson a été désigné sur le site de fuite (extorsion) du groupe Mimori le 27 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-27T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:04.964Z",
+  "updatedAt": "2026-12-28T05:53:04.964Z"
+}

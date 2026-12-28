@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16169",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:bigdirektgesund",
+    "hash": "be15334f390669829759279cd2e409874fe910f0157c90a8d65ae1bd2d97cdde"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "BIG direkt gesund"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51866",
+      "name": "BIG direkt gesund"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|BIG direkt gesund (Actimonda BKK)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "BIG direkt gesund ransomware attack (n0n, 2026)",
+      "summary": "BIG direkt gesund was named on the n0n data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre BIG direkt gesund (n0n, 2026)",
+      "summary": "BIG direkt gesund a été désigné sur le site de fuite (extorsion) du groupe n0n le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:07.057Z",
+  "updatedAt": "2026-12-28T05:53:07.057Z"
+}

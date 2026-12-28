@@ -1,0 +1,73 @@
+{
+  "id": "INC-2026-16121",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-dela",
+    "hash": "bb805888b3a8e24034897ffcfa4ac37244bc4836fcb2654227dd8a1cb520af3f"
+  },
+  "eventKey": "chain:id-2026-12-25-serrala",
+  "disclosedOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "figures": {
+    "peopleAffected": 35000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "DELA"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51825",
+      "name": "DELA"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51824",
+      "name": "Serrala"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-16126",
+      "source": "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek?channel=rss",
+      "createdAt": "2026-12-28T05:52:28.033Z"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/967502/Achmea%2C+Menzis+en+DELA+waarschuwen+350_000+klanten+voor+datalek?channel=rss",
+    "https://nos.nl/l/2645329"
+  ],
+  "texts": {
+    "en": {
+      "title": "DELA: funeral insurer's customer payment data exposed at Serrala",
+      "summary": "Dutch funeral insurer DELA said on 25 December 2026 that customer data was part of the breach at its payment-link supplier Serrala: email addresses, payment amounts and dates, recipient names and payment references. Security.NL, citing DELA, gave 37,000 customers, while NOS reported about 35,000; DELA warned that the payment details could be used to deceive customers."
+    },
+    "fr": {
+      "title": "DELA : données de paiement de clients de l'assureur obsèques exposées chez Serrala",
+      "summary": "L'assureur obsèques néerlandais DELA a indiqué le 25 décembre 2026 que des données de clients faisaient partie de la faille chez Serrala, son prestataire de liens de paiement : adresses e-mail, montants et dates de paiement, noms des bénéficiaires et références de paiement. Security.NL, citant DELA, parle de 37 000 clients, la NOS d'environ 35 000 ; DELA prévient que ces données de paiement pourraient servir à tromper les clients."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:18.780Z",
+  "createdAt": "2026-12-28T05:52:18.780Z",
+  "updatedAt": "2026-12-28T05:52:28.049Z"
+}

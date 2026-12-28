@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-16138",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-vodafone-uk",
+    "hash": "64b6a63ac94d308a276cee95d8d34a8d2c7220be7ccfc0c5c0cec38c432f5aa1"
+  },
+  "disclosedOn": "2026-12-27",
+  "occurredOn": "2026-12-22",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "GB"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Vodafone UK"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51839",
+      "name": "Vodafone UK"
+    }
+  ],
+  "references": [
+    "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+    "https://securityaffairs.com/206666/data-breach/vodafone-uk-contacts-25000-customers-after-cyberattack.html",
+    "https://techtrendske.co.ke/2026/12/27/vodafone-uk-confirms-cyberattack-exposed-customer-data/",
+    "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "https://www.derstandard.at/story/3000000356012/vodafone-vor-weihnachten-von-cyberangriff-getroffen?ref=rss",
+    "https://www.insider.gr/epiheiriseis/438332/bretania-stohos-kybernoepithesis-i-vodafone"
+  ],
+  "texts": {
+    "en": {
+      "title": "Vodafone UK: customer data accessed in 22 December cyberattack",
+      "summary": "Vodafone said on 27 December 2026 that an unauthorised third party had accessed limited parts of its UK digital environment on 22 December and viewed limited information about some customers, which it says varies from one customer to another; it took the affected systems offline, says communication services were not affected and has seen no further suspicious activity. According to PA, fewer than 25,000 customers are affected; Vodafone began emailing them on 27 December and notified UK authorities and regulators. Customers who shared the emails said they mentioned contact details and, for some, bank account numbers and sort codes. No attacker has been named."
+    },
+    "fr": {
+      "title": "Vodafone UK : des données clients consultées lors d'une cyberattaque le 22 décembre",
+      "summary": "Vodafone a indiqué le 27 décembre 2026 qu'un tiers non autorisé avait accédé le 22 décembre à des parties limitées de son environnement numérique au Royaume-Uni et consulté des informations limitées sur certains clients, variables selon les clients ; l'opérateur a mis hors ligne les systèmes concernés, affirme que les services de communication n'ont pas été touchés et n'a constaté aucune autre activité suspecte. Selon l'agence PA, moins de 25 000 clients sont concernés ; Vodafone a commencé à les prévenir par courriel le 27 décembre et a informé les autorités et régulateurs britanniques. Des clients ayant partagé ces courriels disent qu'ils mentionnaient leurs coordonnées et, pour certains, leurs numéros de compte bancaire et codes guichet. Aucun attaquant n'a été nommé."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:19.977Z",
+  "createdAt": "2026-12-28T05:52:19.977Z",
+  "updatedAt": "2026-12-28T05:52:19.977Z"
+}

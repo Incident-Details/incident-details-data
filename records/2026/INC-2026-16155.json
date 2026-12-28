@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16155",
+  "state": "published",
+  "source": {
+    "key": "rl:bravox:allkdentalgroupofmenifee",
+    "hash": "d1d80e4d045e57060769b41051517f1ae28af42b7633fbbb42eab60de465af02"
+  },
+  "disclosedOn": "2026-12-27",
+  "claim": {
+    "claimedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bravox"
+  ],
+  "victim": {
+    "name": "All K Dental Group of Menifee"
+  },
+  "actorNames": [
+    "BravoX"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51855",
+      "name": "All K Dental Group of Menifee"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01394",
+      "name": "BravoX",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bravox|All K Dental Group of Menifee 🇺🇸"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bravox"
+  ],
+  "texts": {
+    "en": {
+      "title": "All K Dental Group of Menifee ransomware attack (BravoX, 2026)",
+      "summary": "All K Dental Group of Menifee was named on the BravoX data-leak (extortion) site on 27 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre All K Dental Group of Menifee (BravoX, 2026)",
+      "summary": "All K Dental Group of Menifee a été désigné sur le site de fuite (extorsion) du groupe BravoX le 27 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-27T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:06.082Z",
+  "updatedAt": "2026-12-28T05:53:06.082Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16140",
+  "state": "published",
+  "source": {
+    "key": "rl:mimori:apexgroup",
+    "hash": "a18abf2c21a99d50d97af77ab9ca1a016aac5e7d066232e3bf4f8b347502a819"
+  },
+  "disclosedOn": "2026-12-27",
+  "claim": {
+    "claimedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "mimori"
+  ],
+  "victim": {
+    "name": "Apex Group"
+  },
+  "actorNames": [
+    "Mimori"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51841",
+      "name": "Apex Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01462",
+      "name": "Mimori",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "mimori|Apex Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/mimori"
+  ],
+  "texts": {
+    "en": {
+      "title": "Apex Group ransomware attack (Mimori, 2026)",
+      "summary": "Apex Group was named on the Mimori data-leak (extortion) site on 27 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Apex Group (Mimori, 2026)",
+      "summary": "Apex Group a été désigné sur le site de fuite (extorsion) du groupe Mimori le 27 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-27T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:05.035Z",
+  "updatedAt": "2026-12-28T05:53:05.035Z"
+}

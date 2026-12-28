@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-16105",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-korea-payment-networks",
+    "hash": "9520a4523847dfd2d205dbbc973fc2abf804abef53fb894dc51e38747649cc19"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-12",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 354537
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Korea Payment Networks"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51566",
+      "name": "Korea Payment Networks"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210544"
+  ],
+  "texts": {
+    "en": {
+      "title": "Korea Payment Networks: 354,537 card transaction records leaked",
+      "summary": "Korea Payment Networks (KPN), a payment services company linking merchants and financial institutions, said in a notice on its website on 21 December 2026 that unauthorised outside access to SmartRPA, its merchant relay system, lasted from 06:58 on 12 December to 17:27 on 13 December and leaked personal and credit data, DailySecu reported. It found the intrusion on 19 December, shut the web service and reported to the authorities. The 354,537 leaked transaction records, 275,751 from January to March and August 2026 and 78,786 from 2014, include card numbers and expiry dates; KPN says the 2026 data was masked and hashed and the 2014 cards have expired, and it has not given the entry point or the number of cardholders or merchants affected."
+    },
+    "fr": {
+      "title": "Korea Payment Networks : 354 537 transactions par carte divulguées",
+      "summary": "Korea Payment Networks (KPN), société de services de paiement reliant commerçants et établissements financiers, a indiqué dans un avis publié sur son site le 21 décembre 2026 qu'un accès extérieur non autorisé à SmartRPA, son système de relais pour les commerçants, avait duré de 6 h 58 le 12 décembre à 17 h 27 le 13 décembre et divulgué des données personnelles et de crédit, a rapporté DailySecu. Elle a découvert l'intrusion le 19 décembre, arrêté le service web et prévenu les autorités. Les 354 537 enregistrements de transactions divulgués, 275 751 de janvier à mars et d'août 2026 et 78 786 de 2014, comprennent numéros et dates d'expiration de cartes ; KPN affirme que les données de 2026 étaient masquées et hachées et que les cartes de 2014 ont expiré, et n'a précisé ni le point d'entrée ni le nombre de porteurs ou de commerçants concernés."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:17.333Z",
+  "createdAt": "2026-12-28T05:52:17.333Z",
+  "updatedAt": "2026-12-28T05:52:17.333Z"
+}

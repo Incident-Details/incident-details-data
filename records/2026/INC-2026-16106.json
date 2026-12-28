@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-16106",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-nineview",
+    "hash": "cfefb49e2b7b9c7d33557fdd625ce02b009fdfac687a355f5ac04e6de267cb97"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 7017
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Nineview"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51806",
+      "name": "Nineview"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210503"
+  ],
+  "texts": {
+    "en": {
+      "title": "Nineview: Najuda School members' data taken via site flaw",
+      "summary": "Nineview, which runs the online stock and finance education platform Najuda School, said in a notice on 21 December 2026 that between 22:35 on 17 December and 11:00 on 18 December an attacker exploited a vulnerability in the course board search function of its website to query the member database, DailySecu reported. Data of 7,017 members leaked, including names, IDs, nicknames, emails, dates of birth and membership details, and 7,055 phone numbers of 6,787 members collected for cash receipts; the company says passwords, card and bank details were not involved and it holds no resident registration numbers. It fixed the flaw, reviewed 198 similar pieces of site code, changed database passwords and reported to the authorities."
+    },
+    "fr": {
+      "title": "Nineview : données des membres de Najuda School prises via une faille",
+      "summary": "Nineview, qui exploite la plateforme en ligne d'éducation boursière et financière Najuda School, a indiqué dans un avis du 21 décembre 2026 qu'entre 22 h 35 le 17 décembre et 11 h le 18 décembre un attaquant avait exploité une vulnérabilité de la fonction de recherche du forum des cours de son site pour interroger la base des membres, a rapporté DailySecu. Les données de 7 017 membres ont fuité, dont noms, identifiants, pseudonymes, e-mails, dates de naissance et informations d'adhésion, ainsi que 7 055 numéros de téléphone de 6 787 membres collectés pour des reçus de paiement ; la société affirme que mots de passe, données de carte et coordonnées bancaires ne sont pas concernés et qu'elle ne conserve pas de numéros d'enregistrement de résident. Elle a corrigé la faille, vérifié 198 parties similaires du code de son site, changé les mots de passe de la base et prévenu les autorités."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:17.401Z",
+  "createdAt": "2026-12-28T05:52:17.401Z",
+  "updatedAt": "2026-12-28T05:52:17.401Z"
+}

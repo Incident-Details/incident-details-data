@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16104",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-15-apptegy",
+    "hash": "ac6032baa8f3478ec0220ae46a98384a5c8fb665ddcac0b60651a85f64dff183"
+  },
+  "disclosedOn": "2026-12-15",
+  "confirmedOn": "2026-12-15",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "Apptegy"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51805",
+      "name": "Apptegy"
+    }
+  ],
+  "references": [
+    "https://databreaches.net/2026/12/26/charles-county-schools-apptegy-hack-touched-web-forms-used-by-school/",
+    "https://www.mysuncoast.com/2026/12/17/desoto-county-school-district-says-2-website-forms-affected-by-apptegy-security-incident/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Apptegy: outsider reaches web forms on school district websites",
+      "summary": "School website provider Apptegy found unauthorised activity by an outside party on 10 December 2026, contained it and secured its systems, according to a notice the School District of DeSoto County in Florida sent to families on 15 December, WWSB reported; the district said its Begin Enrollment Process and Contact Us forms were affected. Charles County Public Schools in Maryland said an outside party had got into the forms section of its Apptegy-run website platform and that none of the 16 submissions it reviewed contained personally identifiable information, as reported via DataBreaches.net. Apptegy has not said how many schools or people are affected, how the access happened or what data was taken."
+    },
+    "fr": {
+      "title": "Apptegy : un tiers accède aux formulaires de sites de districts scolaires",
+      "summary": "Le prestataire de sites web scolaires Apptegy a détecté le 10 décembre 2026 une activité non autorisée d'un tiers, l'a contenue et a sécurisé ses systèmes, selon un avis envoyé le 15 décembre aux familles par le district scolaire du comté de DeSoto, en Floride, rapporté par WWSB ; le district indique que ses formulaires d'inscription et de contact étaient concernés. Les écoles publiques du comté de Charles, dans le Maryland, ont indiqué qu'un tiers avait pénétré dans la section des formulaires de leur site géré par Apptegy et qu'aucune des 16 soumissions examinées ne contenait de données personnelles identifiantes, selon DataBreaches.net. Apptegy n'a précisé ni le nombre d'écoles ou de personnes touchées, ni le mode d'accès, ni les données prises."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:17.263Z",
+  "createdAt": "2026-12-28T05:52:17.264Z",
+  "updatedAt": "2026-12-28T05:52:17.264Z"
+}

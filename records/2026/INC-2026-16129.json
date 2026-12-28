@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16129",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-yoji-katsudo-kenkyukai",
+    "hash": "ede62e0302292fab08d9c42a0a25371ab783488fbef1440a15b3430d3db3abc5"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-09",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Yoji Katsudo Kenkyukai"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50722",
+      "name": "Yoji Katsudo Kenkyukai"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261225504099.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Yoji Katsudo Kenkyukai: COSMONET customer site shut after attacks",
+      "summary": "Yoji Katsudo Kenkyukai said in a TDnet filing on 25 December 2026 that on 14 December it found suspicious entries in the logs of COSMONET, its website for customers, and that attack requests apparently exploiting a weakness in the web server software had been sent from 9 to 14 December. It shut the site on 14 December and says it found no direct sign that the attack succeeded, but cannot fully rule out a compromise or a leak of data because some information, such as outbound traffic, could not be checked. The site was still offline with no restart date; the company says the case is separate from the website defacement it reported on 17 December, and that any link to the network intrusion it reported in October and November is not known."
+    },
+    "fr": {
+      "title": "Yoji Katsudo Kenkyukai : le site client COSMONET coupé après des attaques",
+      "summary": "Yoji Katsudo Kenkyukai a indiqué dans une publication TDnet du 25 décembre 2026 avoir relevé le 14 décembre des entrées suspectes dans les journaux de COSMONET, son site destiné aux clients, et que des requêtes d'attaque exploitant apparemment une faille du logiciel du serveur web avaient été envoyées du 9 au 14 décembre. Elle a arrêté le site le 14 décembre et dit n'avoir trouvé aucun signe direct de réussite de l'attaque, sans pouvoir exclure totalement une compromission ou une fuite de données, certaines informations comme le trafic sortant n'ayant pu être vérifiées. Le site restait hors ligne sans date de reprise ; l'entreprise précise que l'affaire est distincte de la défiguration de son site signalée le 17 décembre, et qu'un éventuel lien avec l'intrusion réseau signalée en octobre et novembre n'est pas établi."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:19.369Z",
+  "createdAt": "2026-12-28T05:52:19.370Z",
+  "updatedAt": "2026-12-28T05:52:19.370Z"
+}

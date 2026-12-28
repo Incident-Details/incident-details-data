@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16167",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:medcenterhealth",
+    "hash": "06f2af8c92ba7ec9c06e8cfd85ea166d7e56b0e4b9da98f234433caf4447d984"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Med Center Health"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51864",
+      "name": "Med Center Health"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Med Center Health"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Med Center Health ransomware attack (n0n, 2026)",
+      "summary": "Med Center Health was named on the n0n data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Med Center Health (n0n, 2026)",
+      "summary": "Med Center Health a été désigné sur le site de fuite (extorsion) du groupe n0n le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:06.913Z",
+  "updatedAt": "2026-12-28T05:53:06.913Z"
+}

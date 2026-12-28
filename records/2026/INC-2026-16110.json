@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16110",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-benesse-corporation",
+    "hash": "d8ba7ef415a874888645dd2f0592005d498dd7ff8dff2b758d51b15d9a3c5f71"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Benesse Corporation"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51811",
+      "name": "Benesse Corporation"
+    }
+  ],
+  "references": [
+    "https://piyolog.hatenadiary.jp/entry/2026/12/27/011149",
+    "https://scan.netsecurity.ne.jp/article/2026/12/28/57178.html",
+    "https://company.benesse.co.jp/notice/post.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Benesse halts all its digital learning services after intrusion",
+      "summary": "Benesse Corporation said on 24 December 2026 that it had detected unauthorised access to some of its member sites that day and was stopping all its digital services for individuals and for schools to check their safety; it gave no detail on the sites, the way in or any leak. Piyolog's summary of the notices shows the Shinkenzemi and Kodomo Challenge home-study services, Classi, the tetoru parent-contact tool used in more than 6,000 schools, Miraiseed, GTEC and school administration services were suspended, with schools and local authorities switching to paper or phone. Benesse said on 25 December that services would stay down until about 5 January, and its group company EDUCOM briefly stopped four services as a precaution."
+    },
+    "fr": {
+      "title": "Benesse arrête tous ses services éducatifs numériques après une intrusion",
+      "summary": "Benesse Corporation a annoncé le 24 décembre 2026 avoir détecté le jour même un accès non autorisé à certains de ses sites membres et arrêter tous ses services numériques destinés aux particuliers et aux écoles pour en vérifier la sécurité ; elle n'a rien précisé des sites visés, du mode d'entrée ni d'une éventuelle fuite. La synthèse des avis par Piyolog montre que les services d'apprentissage à domicile Shinkenzemi et Kodomo Challenge, Classi, l'outil de liaison avec les parents tetoru utilisé dans plus de 6 000 écoles, Miraiseed, GTEC et des services d'administration scolaire ont été suspendus, écoles et collectivités se rabattant sur le papier ou le téléphone. Benesse a indiqué le 25 décembre que les services resteraient coupés jusque vers le 5 janvier, et sa filiale EDUCOM a brièvement arrêté quatre services par précaution."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:17.733Z",
+  "createdAt": "2026-12-28T05:52:17.734Z",
+  "updatedAt": "2026-12-28T05:52:17.734Z"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "INC-2026-16123",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-gr-pneus",
+    "hash": "86ee990c2c16cb028c90a0a86f3906e8d4549a753cac88eface8c4556b772cf1"
+  },
+  "disclosedOn": "2026-12-25",
+  "claim": {
+    "claimedOn": "2026-12-25"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "victim": {
+    "name": "GR Pneus"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51827",
+      "name": "GR Pneus"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/gr-pneus-cyberattaque-fuite-donnees-clients-paypal-my3m7dsmqtm7c24v9ok"
+  ],
+  "texts": {
+    "en": {
+      "title": "GR Pneus: online tyre shop's customer database offered for sale",
+      "summary": "A seller on a cybercrime forum offered for USD 250 on 25 December 2026 a database said to come from GR Pneus, a French online tyre retailer based in Morhange, together with administrator access and login details for payment, Google and parcel services, FrenchBreaches reported. The seller claims about 1,900 customer records with names, addresses, dates of birth, orders, masked card numbers and hashed passwords; FrenchBreaches rated the claim credible but unverified, and GR Pneus had made no statement."
+    },
+    "fr": {
+      "title": "GR Pneus : la base clients du vendeur de pneus en ligne mise en vente",
+      "summary": "Un vendeur a proposé sur un forum cybercriminel, le 25 décembre 2026, pour 250 dollars, une base de données présentée comme issue de GR Pneus, vendeur de pneus en ligne installé à Morhange, ainsi qu'un accès administrateur et des identifiants de services de paiement, Google et livraison de colis, a rapporté FrenchBreaches. Le vendeur revendique environ 1 900 fiches clients avec noms, adresses, dates de naissance, commandes, numéros de carte masqués et mots de passe hachés ; FrenchBreaches juge la revendication crédible mais non vérifiée, et GR Pneus ne s'était pas exprimé."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:18.914Z",
+  "createdAt": "2026-12-28T05:52:18.914Z",
+  "updatedAt": "2026-12-28T05:52:18.914Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16166",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:centrastatehealthcaresystem",
+    "hash": "b1bc5da25273ca4a155c41ea54e62b66846ebcf877d03c539aeb46d7743a9ded"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "CentraState Healthcare System"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-17700",
+      "name": "CentraState Healthcare System"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|CentraState Healthcare System"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "CentraState Healthcare System ransomware attack (n0n, 2026)",
+      "summary": "CentraState Healthcare System was named on the n0n data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre CentraState Healthcare System (n0n, 2026)",
+      "summary": "CentraState Healthcare System a été désigné sur le site de fuite (extorsion) du groupe n0n le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:06.844Z",
+  "updatedAt": "2026-12-28T05:53:06.844Z"
+}

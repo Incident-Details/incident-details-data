@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16154",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:bedfordswanhotelandthermal",
+    "hash": "986b463b2f2cf46537d7863b1b7d3b4cb484ce0c07acac946dfb0a337feba015"
+  },
+  "disclosedOn": "2026-12-27",
+  "claim": {
+    "claimedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Bedford Swan Hotel and Thermal Spa"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51854",
+      "name": "Bedford Swan Hotel and Thermal Spa"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Bedford Swan Hotel and Thermal Spa"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bedford Swan Hotel and Thermal Spa ransomware attack (Rhysida, 2026)",
+      "summary": "Bedford Swan Hotel and Thermal Spa was named on the Rhysida data-leak (extortion) site on 27 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Bedford Swan Hotel and Thermal Spa (Rhysida, 2026)",
+      "summary": "Bedford Swan Hotel and Thermal Spa a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 27 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-27T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:06.012Z",
+  "updatedAt": "2026-12-28T05:53:06.012Z"
+}

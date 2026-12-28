@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16151",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:stceceliainterparochialcatholicschool",
+    "hash": "0d7101c41e0c84f09725d5c57f31d6593982e485e7c4dad1e2042b02f5745cc8"
+  },
+  "disclosedOn": "2026-12-27",
+  "claim": {
+    "claimedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "education"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "St Cecelia Interparochial Catholic School"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51851",
+      "name": "St Cecelia Interparochial Catholic School"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|St Cecelia Interparochial Catholic School"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "St Cecelia Interparochial Catholic School ransomware attack (Rhysida, 2026)",
+      "summary": "St Cecelia Interparochial Catholic School was named on the Rhysida data-leak (extortion) site on 27 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre St Cecelia Interparochial Catholic School (Rhysida, 2026)",
+      "summary": "St Cecelia Interparochial Catholic School a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 27 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-27T12:00:00.000Z",
+  "createdAt": "2026-12-28T05:53:05.802Z",
+  "updatedAt": "2026-12-28T05:53:05.802Z"
+}

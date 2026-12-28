@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16112",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-dk-techin",
+    "hash": "f3ac9db42b57f964980a2f78199dba0213f3809a3404b4ecd3b4e01625ac962a"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "DK Techin"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51813",
+      "name": "DK Techin"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210500"
+  ],
+  "texts": {
+    "en": {
+      "title": "DK Techin: admin passwords leaked from public-service systems",
+      "summary": "DK Techin, the IT solutions subsidiary of Kakao, said in a notice on its website on 24 December 2026 that unlawful outside access to the demo version of its Smart Civil Administration service and to the administrator system of its Smart Village Broadcast service leaked personal data, found on 21 December, DailySecu reported. Users' names, dates of birth, phone numbers, KakaoTalk channel identifiers and regions leaked from the demo service, and administrators' names, IDs, emails, phone numbers, departments, positions and passwords from the broadcast system. It blocked the access path and advised administrators to change passwords; it has not given the date of the attack, the method, a count or whether the passwords were encrypted."
+    },
+    "fr": {
+      "title": "DK Techin : mots de passe d'administrateurs de services publics divulgués",
+      "summary": "DK Techin, filiale de solutions informatiques de Kakao, a indiqué dans un avis publié sur son site le 24 décembre 2026 qu'un accès extérieur illicite à la version de démonstration de son service Smart Civil Administration et au système d'administration de son service Smart Village Broadcast avait divulgué des données personnelles, ce qui a été constaté le 21 décembre, a rapporté DailySecu. Les noms, dates de naissance, téléphones, identifiants de canal KakaoTalk et régions des utilisateurs ont fuité du service de démonstration, et les noms, identifiants, e-mails, téléphones, services, fonctions et mots de passe des administrateurs du système de diffusion. Elle a bloqué la voie d'accès et invité les administrateurs à changer leurs mots de passe ; elle n'a précisé ni la date de l'attaque, ni la méthode, ni le nombre de personnes, ni si les mots de passe étaient chiffrés."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:17.941Z",
+  "createdAt": "2026-12-28T05:52:17.942Z",
+  "updatedAt": "2026-12-28T05:52:17.942Z"
+}

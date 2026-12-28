@@ -1,0 +1,74 @@
+{
+  "id": "INC-2026-16102",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-09-thai-airways",
+    "hash": "62638d6db40040c93a91817a5d5ae024fcd2bd36cdd0f6ed2977700f9d93797e"
+  },
+  "eventKey": "chain:origin-amadeus",
+  "disclosedOn": "2026-11-09",
+  "confirmedOn": "2026-11-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "TH"
+  ],
+  "figures": {
+    "recordsAffected": 60529
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Thai Airways"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51803",
+      "name": "Thai Airways"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-03674",
+      "name": "Amadeus"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-00863",
+      "source": "https://www.nationthailand.com/news/general/40073323",
+      "createdAt": "2026-12-28T05:52:17.104Z"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV0MzTndkbFdib2gtR0hrQ21Va0VPc1NrN2twS005TFY3UTl4ZXFSNDdiYmI3UG9lSUxKSV9tZDBGRHFHWllNT2ZUUmhhYUkzNzE0Q0hrNHNrLTlVLXBYNEZReGU1V3VxUmRYRmYxMkxPWGVQTkdVTGtCTlF2Y3VEdzNuWHZtWUZfU2pOSEpzeUlqc2FhTnBOZGRra0Vad1VZU294V1VkSWd3ODhnNzFhSjh1SnJKdmk0Z0RpWUktY2ttdkgxTy1UYW9B0gHkAUFVX3lxTFB2U2ZKY0N6SXNPTWtCOUlEYWhaQWI0Q25mUDItbEUydW1nY1phZjZCS0oyZ3l3VkVKQk1KclZoUEVVaGlMT1RpNUpJM0FLY2ZiQ25SZUdxeER0d0lvWWJzQ0htZ1ZKVk9KWEVMMHE2OEZMcDVETm9ReUczSFI3VHJpRVdrbnV1bEZpcUkwTHVfWHpNREpuczRCUklGcVFvOUNXa08yS3F5Q3lORTJmaERtbm80OUxLSEtFdFh6bEg4dDlWQkhzUEQtd05QMmpzSlV2UTlrc25Rdmh0R0dtT0ZPN19rVg?oc=5",
+    "https://infobae.com/tecno/2026/12/24/tres-meses-despues-el-ciberataque-a-amadeus-ya-supera-los-900000-registros-comprometidos",
+    "https://www.nationthailand.com/news/general/40073323"
+  ],
+  "texts": {
+    "en": {
+      "title": "Thai Airways: 60,529 passenger records reached in Amadeus breach",
+      "summary": "Thai Airways said in a statement on 9 November 2026 that Amadeus, the provider of its passenger service system, had notified it of a cybersecurity incident involving unauthorised access to booking data held in Amadeus' system between 10 August 2023 and 23 September 2026, The Nation reported. Initial checks indicated about 60,529 passenger records may be affected, with about 376 further records; the data may include names, booking references, travel dates, routes and cabin class, and in some records contact details, passport numbers, nationality and frequent-flyer numbers, but not credit card data. The airline said its own systems were not affected, that it had told the relevant regulators and would contact passengers individually; Amadeus revoked the login credentials used and reset affected passwords. Infobae counted Thai Airways among the airlines whose disclosures add up to about 900,000 records in the Amadeus breach."
+    },
+    "fr": {
+      "title": "Thai Airways : 60 529 dossiers de passagers atteints via Amadeus",
+      "summary": "Thai Airways a indiqué le 9 novembre 2026 qu'Amadeus, fournisseur de son système de réservation, l'avait informée d'un incident de cybersécurité portant sur un accès non autorisé à des données de réservation stockées chez Amadeus entre le 10 août 2023 et le 23 septembre 2026, selon The Nation. Les premières vérifications font état d'environ 60 529 dossiers de passagers potentiellement touchés, plus environ 376 autres ; les données peuvent comprendre noms, références de réservation, dates, trajets et classe, et pour certains dossiers coordonnées, numéros de passeport, nationalité et numéros de fidélité, mais pas les cartes bancaires. La compagnie dit que ses propres systèmes n'ont pas été touchés, qu'elle a prévenu les autorités compétentes et contactera les passagers ; Amadeus a révoqué les identifiants utilisés et réinitialisé les mots de passe. Infobae range Thai Airways parmi les compagnies dont les annonces totalisent environ 900 000 dossiers."
+    }
+  },
+  "publishedAt": "2026-12-28T05:52:17.087Z",
+  "createdAt": "2026-12-28T05:52:17.088Z",
+  "updatedAt": "2026-12-28T05:52:17.088Z"
+}
