@@ -6,23 +6,34 @@
     "hash": "b125922ef559ed376eae6c69530e1f33487a140d390e0e6a96d9222f00fa1f93"
   },
   "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-26",
   "claim": {
-    "claimedOn": "2026-12-24"
+    "claimedOn": "2026-12-24",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-26",
+    "responseSource": "https://www.financialafrik.com/2026/12/27/boad-cyberattaque-rancongiciel-divulgation-donnees/",
+    "checkedOn": "2026-12-28"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "finance"
+  ],
+  "countries": [
+    "TG"
   ],
   "tags": [
     "ransomware",
     "leak-site",
     "lockbit5"
   ],
+  "harm": {
+    "data": "stolen"
+  },
   "victim": {
     "name": "boad.org"
   },
@@ -46,19 +57,21 @@
     "ransomlook": "lockbit5|boad.org"
   },
   "references": [
-    "https://www.ransomlook.io/group/lockbit5"
+    "https://www.ransomlook.io/group/lockbit5",
+    "https://www.financialafrik.com/2026/12/27/boad-cyberattaque-rancongiciel-divulgation-donnees/",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLVRqTER4N2d6cnROeXg4LVZIRUlRTDV3dzNoNFJXdk5EU2N5XzA5ZWo0cjg1MEJxUVdva0JhNGxUMjdIUkxRbWpKaGdXS0c2Q0pqcXRLQWl4TG5LUXIzTGQxMnUtWW8zdHRialV4TS1WcHpiNlB5SVQzelhXSEFKOUxMZjlQYlo4ZTRfY0UtX2NqXzlPR0FkRA?oc=5"
   ],
   "texts": {
     "en": {
-      "title": "boad.org ransomware attack (LockBit, 2026)",
-      "summary": "boad.org was named on the LockBit data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "West African Development Bank (BOAD) confirms LockBit-claimed ransomware attack",
+      "summary": "The LockBit extortion group listed boad.org, the West African Development Bank (BOAD), on its leak site on 24 December 2026, as RansomLook recorded. In a press release issued in Lomé on 26 December, the bank said it had identified a ransomware attack together with an unauthorised disclosure of data seen on external sources, Financial Afrik reported; it said it had taken protective measures, put critical systems under reinforced monitoring to keep essential activities running and contacted the competent authorities. The bank did not name the attackers or say what data, or how much, was disclosed."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre boad.org (LockBit, 2026)",
-      "summary": "boad.org a été désigné sur le site de fuite (extorsion) du groupe LockBit le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "La Banque ouest-africaine de développement (BOAD) confirme une attaque par rançongiciel revendiquée par LockBit",
+      "summary": "Le groupe d'extorsion LockBit a inscrit boad.org, la Banque ouest-africaine de développement (BOAD), sur son site de fuite le 24 décembre 2026, selon RansomLook. Dans un communiqué publié à Lomé le 26 décembre, la banque a indiqué avoir identifié une cyberattaque par rançongiciel accompagnée d'une divulgation non autorisée de données constatée sur des sources externes, a rapporté Financial Afrik ; elle dit avoir pris des mesures conservatoires, placé ses systèmes critiques sous surveillance renforcée pour maintenir ses activités essentielles et engagé des démarches auprès des autorités compétentes. La banque n'a ni nommé les auteurs ni précisé la nature ou le volume des données divulguées."
     }
   },
   "publishedAt": "2026-12-24T12:00:00.000Z",
   "createdAt": "2026-12-25T05:53:15.627Z",
-  "updatedAt": "2026-12-25T05:53:15.627Z"
+  "updatedAt": "2026-12-28T06:00:00.000Z"
 }

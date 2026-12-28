@@ -6,8 +6,9 @@
     "hash": "b42bcf74548bc2f4e61066e0e4fc4b7d38afabff125b019d2cd3ae8452d81108"
   },
   "disclosedOn": "2026-10-20",
+  "confirmedOn": "2026-10-20",
   "classification": {
-    "confidence": "reported",
+    "confidence": "confirmed",
     "impact": "disruption",
     "vector": "supply-chain",
     "responseStatus": "ongoing"
@@ -28,6 +29,9 @@
     "malware",
     "japan"
   ],
+  "harm": {
+    "disrupted": true
+  },
   "rated": "PB:U/PS:1/OB:L/OS:2/SB:N/SS:0/H:P-PRI1+O-SEC2+O-FUN1",
   "victim": {
     "name": "Onamae Desktop Cloud",
@@ -48,13 +52,14 @@
     "cyberbreaches": "onamae-desktop-cloud-2026-10-20"
   },
   "references": [
-    "https://www.bleepingcomputer.com/news/security/japans-onamae-desktop-cloud-hacked-up-to-27-000-servers-affected/"
+    "https://www.bleepingcomputer.com/news/security/japans-onamae-desktop-cloud-hacked-up-to-27-000-servers-affected/",
+    "https://scan.netsecurity.ne.jp/article/2026/12/28/57180.html"
   ],
   "texts": {
     "en": {
       "title": "Onamae Desktop Cloud hacked, malware planted on up to 27,000 customer servers",
-      "summary": "GMO Internet's Japanese VPS service Onamae Desktop Cloud said an attacker installed malicious programs in customer environments, forcing it to shut down as many as 26,739 servers with no restart date.",
-      "body": "On **20 October 2026**, **Onamae Desktop Cloud** — a Japanese virtual private server (VPS) service operated by Onamae.com, the domain registrar and hosting arm of GMO Internet Group — confirmed that an unauthorized third party had installed **malicious programs** inside some customers' server environments. The service is marketed for running automated foreign-exchange trading bots around the clock, including MetaTrader 4 instances, so many affected machines were left running unattended.\n\nAfter detecting the intrusion, the company began **progressively shutting down customer servers** at 04:00 local time on **21 October 2026** and suspended every Desktop Cloud plan, warning that there was no estimated time for service to resume. According to reporting, as many as **26,739 customer servers** were affected by the shutdown.\n\n## What was exposed\n\nThe company said data stored on the affected servers may have been exposed, but it had not confirmed any misuse or leak. Payment details such as credit card numbers were reportedly held on separate infrastructure and were not affected. Onamae urged any customer who had stored passwords, API keys, or other secrets on a Desktop Cloud server to rotate them as soon as possible, and cautioned that it would never ask for a password or card details by email or phone — a warning aimed at the phishing that typically follows an incident of this scale.\n\n## A provider compromise cascading to tenants\n\nThe intrusion sits in the uncomfortable middle ground of hosting security: an attacker who reaches a provider's control plane can plant code directly on the virtual machines its customers rely on, turning a single platform compromise into malware on thousands of downstream systems. GMO had not disclosed how the attackers gained access, named any threat actor, or set a recovery timeline, and said it would provide further updates as its investigation continued.",
+      "summary": "GMO Internet's Japanese VPS service Onamae Desktop Cloud said an attacker installed malicious programs in customer environments, forcing it to shut down as many as 26,739 servers with no restart date. On 24 December GMO Internet ended the service for good; ScanNetSecurity reported that, because its investigation found traces of malicious programs in customers' areas, it will not as a rule return or copy the data stored on the servers.",
+      "body": "On **20 October 2026**, **Onamae Desktop Cloud** — a Japanese virtual private server (VPS) service operated by Onamae.com, the domain registrar and hosting arm of GMO Internet Group — confirmed that an unauthorized third party had installed **malicious programs** inside some customers' server environments. The service is marketed for running automated foreign-exchange trading bots around the clock, including MetaTrader 4 instances, so many affected machines were left running unattended.\n\nAfter detecting the intrusion, the company began **progressively shutting down customer servers** at 04:00 local time on **21 October 2026** and suspended every Desktop Cloud plan, warning that there was no estimated time for service to resume. According to reporting, as many as **26,739 customer servers** were affected by the shutdown.\n\n## What was exposed\n\nThe company said data stored on the affected servers may have been exposed, but it had not confirmed any misuse or leak. Payment details such as credit card numbers were reportedly held on separate infrastructure and were not affected. Onamae urged any customer who had stored passwords, API keys, or other secrets on a Desktop Cloud server to rotate them as soon as possible, and cautioned that it would never ask for a password or card details by email or phone — a warning aimed at the phishing that typically follows an incident of this scale.\n\n## A provider compromise cascading to tenants\n\nThe intrusion sits in the uncomfortable middle ground of hosting security: an attacker who reaches a provider's control plane can plant code directly on the virtual machines its customers rely on, turning a single platform compromise into malware on thousands of downstream systems. GMO had not disclosed how the attackers gained access, named any threat actor, or set a recovery timeline, and said it would provide further updates as its investigation continued.\n\n## Service ended\n\nOn **24 December 2026** GMO Internet announced that it was ending Onamae Desktop Cloud as of that day, having decided against a restart for its users' safety, ScanNetSecurity reported. Its investigation found traces of malicious programs placed in customers' areas, so as a rule it will not return, offer for download or copy the data held on the servers, which it says could harm customers' own computers and networks. Customers who switch are offered ConoHa Windows Server RDS free for six months, without migration of their old data.",
       "timeline": [
         {
           "date": "2026-10-20",
@@ -63,13 +68,17 @@
         {
           "date": "2026-10-21",
           "event": "At 04:00 local time the company begins progressively shutting down customer servers and suspends all Desktop Cloud plans, with no estimated restart date."
+        },
+        {
+          "date": "2026-12-24",
+          "event": "GMO Internet ends the service and says customer data on the servers will not be returned."
         }
       ]
     },
     "fr": {
       "title": "Onamae Desktop Cloud piraté : un maliciel installé sur près de 27 000 serveurs clients",
-      "summary": "Le service de VPS japonais Onamae Desktop Cloud, de GMO Internet, a indiqué qu'un attaquant avait installé des programmes malveillants dans les environnements de ses clients, l'obligeant à arrêter jusqu'à 26 739 serveurs sans date de reprise.",
-      "body": "Le **20 octobre 2026**, **Onamae Desktop Cloud** — un service de serveurs privés virtuels (VPS) japonais exploité par Onamae.com, la branche d'enregistrement de domaines et d'hébergement de GMO Internet Group — a confirmé qu'un tiers non autorisé avait installé des **programmes malveillants** dans les environnements serveurs de certains clients. Le service est commercialisé pour faire tourner en continu des robots de trading automatisé sur le marché des changes, dont des instances MetaTrader 4, de sorte que de nombreuses machines concernées fonctionnaient sans surveillance.\n\nAprès avoir détecté l'intrusion, l'entreprise a commencé à **arrêter progressivement les serveurs clients** à 04h00 heure locale le **21 octobre 2026** et a suspendu l'ensemble des forfaits Desktop Cloud, en prévenant qu'aucune date de reprise du service n'était estimée. Selon les informations rapportées, jusqu'à **26 739 serveurs clients** ont été touchés par cet arrêt.\n\n## Ce qui a été exposé\n\nL'entreprise a indiqué que les données stockées sur les serveurs concernés pouvaient avoir été exposées, mais qu'elle n'avait confirmé aucun usage abusif ni aucune fuite. Les informations de paiement, comme les numéros de carte bancaire, étaient conservées sur une infrastructure distincte et n'auraient pas été affectées. Onamae a exhorté tout client ayant stocké des mots de passe, des clés d'API ou d'autres secrets sur un serveur Desktop Cloud à les renouveler au plus vite, et a averti qu'elle ne demanderait jamais de mot de passe ni de coordonnées bancaires par courriel ou par téléphone — une mise en garde visant l'hameçonnage qui suit généralement un incident de cette ampleur.\n\n## Une compromission du fournisseur qui se propage aux locataires\n\nL'intrusion se situe dans la zone grise de la sécurité de l'hébergement : un attaquant qui atteint le plan de contrôle d'un fournisseur peut implanter du code directement sur les machines virtuelles dont dépendent ses clients, transformant la compromission d'une seule plateforme en maliciel sur des milliers de systèmes en aval. GMO n'avait ni précisé comment les attaquants avaient obtenu l'accès, ni nommé d'auteur, ni fixé de calendrier de rétablissement, indiquant qu'elle fournirait de nouvelles informations au fil de son enquête.",
+      "summary": "Le service de VPS japonais Onamae Desktop Cloud, de GMO Internet, a indiqué qu'un attaquant avait installé des programmes malveillants dans les environnements de ses clients, l'obligeant à arrêter jusqu'à 26 739 serveurs sans date de reprise. Le 24 décembre, GMO Internet a mis fin définitivement au service ; selon ScanNetSecurity, son enquête ayant trouvé des traces de programmes malveillants dans les espaces des clients, elle ne restituera ni ne copiera en principe les données stockées sur les serveurs.",
+      "body": "Le **20 octobre 2026**, **Onamae Desktop Cloud** — un service de serveurs privés virtuels (VPS) japonais exploité par Onamae.com, la branche d'enregistrement de domaines et d'hébergement de GMO Internet Group — a confirmé qu'un tiers non autorisé avait installé des **programmes malveillants** dans les environnements serveurs de certains clients. Le service est commercialisé pour faire tourner en continu des robots de trading automatisé sur le marché des changes, dont des instances MetaTrader 4, de sorte que de nombreuses machines concernées fonctionnaient sans surveillance.\n\nAprès avoir détecté l'intrusion, l'entreprise a commencé à **arrêter progressivement les serveurs clients** à 04h00 heure locale le **21 octobre 2026** et a suspendu l'ensemble des forfaits Desktop Cloud, en prévenant qu'aucune date de reprise du service n'était estimée. Selon les informations rapportées, jusqu'à **26 739 serveurs clients** ont été touchés par cet arrêt.\n\n## Ce qui a été exposé\n\nL'entreprise a indiqué que les données stockées sur les serveurs concernés pouvaient avoir été exposées, mais qu'elle n'avait confirmé aucun usage abusif ni aucune fuite. Les informations de paiement, comme les numéros de carte bancaire, étaient conservées sur une infrastructure distincte et n'auraient pas été affectées. Onamae a exhorté tout client ayant stocké des mots de passe, des clés d'API ou d'autres secrets sur un serveur Desktop Cloud à les renouveler au plus vite, et a averti qu'elle ne demanderait jamais de mot de passe ni de coordonnées bancaires par courriel ou par téléphone — une mise en garde visant l'hameçonnage qui suit généralement un incident de cette ampleur.\n\n## Une compromission du fournisseur qui se propage aux locataires\n\nL'intrusion se situe dans la zone grise de la sécurité de l'hébergement : un attaquant qui atteint le plan de contrôle d'un fournisseur peut implanter du code directement sur les machines virtuelles dont dépendent ses clients, transformant la compromission d'une seule plateforme en maliciel sur des milliers de systèmes en aval. GMO n'avait ni précisé comment les attaquants avaient obtenu l'accès, ni nommé d'auteur, ni fixé de calendrier de rétablissement, indiquant qu'elle fournirait de nouvelles informations au fil de son enquête.\n\n## Fin du service\n\nLe **24 décembre 2026**, GMO Internet a annoncé mettre fin à Onamae Desktop Cloud le jour même, renonçant à une reprise pour la sécurité de ses utilisateurs, a rapporté ScanNetSecurity. Son enquête a relevé des traces de programmes malveillants dans les espaces des clients ; elle ne restituera donc en principe ni ne proposera au téléchargement ou à la copie les données des serveurs, qui pourraient selon elle nuire aux ordinateurs et réseaux des clients. Les clients qui migrent se voient proposer ConoHa Windows Server RDS gratuitement pendant six mois, sans transfert de leurs anciennes données.",
       "timeline": [
         {
           "date": "2026-10-20",
@@ -78,11 +87,15 @@
         {
           "date": "2026-10-21",
           "event": "À 04h00 heure locale, l'entreprise commence à arrêter progressivement les serveurs clients et suspend tous les forfaits Desktop Cloud, sans date de reprise estimée."
+        },
+        {
+          "date": "2026-12-24",
+          "event": "GMO Internet met fin au service et indique que les données des clients sur les serveurs ne seront pas restituées."
         }
       ]
     }
   },
   "publishedAt": "2026-10-20T12:00:00.000Z",
   "createdAt": "2026-11-27T23:27:25.161Z",
-  "updatedAt": "2026-11-30T21:01:03.062Z"
+  "updatedAt": "2026-12-28T05:47:55.000Z"
 }
