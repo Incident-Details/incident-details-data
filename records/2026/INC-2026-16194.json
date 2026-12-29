@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-16194",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-foodcare",
+    "hash": "00e0c884691a2dcec7185309641b624be9e82b913e3a0ca4f0f642eaa0f03855"
+  },
+  "disclosedOn": "2026-12-27",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Foodcare"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51889",
+      "name": "Foodcare"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51881",
+      "name": "Fleetune"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210526",
+    "https://www.fleetune.com/notice"
+  ],
+  "texts": {
+    "en": {
+      "title": "Foodcare: baby-food customers' delivery details taken at Fleetune",
+      "summary": "Foodcare, a South Korean baby-food maker, said in an apology notice reported by Daily Secu on 27 December 2026 that an unauthorised party accessed the system of its transport-management provider Fleetune for about 38 minutes on the afternoon of 24 December and downloaded delivery-app error logs from February 2025 to August 2026 containing its customers' data. The items include delivery addresses and, for some customers, names, ordered products, delivery notes, what appear to be building entry codes or ways to enter without one, and kiosk or barrier numbers; Foodcare says phone numbers, emails, passwords and payment data were not among them, and it did not give the number of customers. Fleetune's own notice confirms the intrusion through a flaw in a lookup function and its report to KISA and the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "Foodcare : coordonnées de livraison de clients volées chez Fleetune",
+      "summary": "Foodcare, fabricant sud-coréen d'aliments pour bébés, a indiqué dans un avis d'excuses relayé par Daily Secu le 27 décembre 2026 qu'un tiers non autorisé avait accédé pendant environ 38 minutes, l'après-midi du 24 décembre, au système de son prestataire de gestion du transport Fleetune et téléchargé des journaux d'erreurs de l'application de livraison de février 2025 à août 2026 contenant des données de ses clients. Il s'agit des adresses de livraison et, pour certains clients, des noms, produits commandés, notes de livraison, de ce qui semble être des codes d'entrée d'immeuble ou des moyens d'entrer sans code, et de numéros de borne ou de barrière ; Foodcare précise que téléphones, e-mails, mots de passe et données de paiement n'en font pas partie et n'a pas donné le nombre de clients. L'avis de Fleetune confirme l'intrusion via une faille d'une fonction de consultation et son signalement à la KISA et à la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:21.981Z",
+  "createdAt": "2026-12-29T05:51:21.982Z",
+  "updatedAt": "2026-12-29T05:51:21.982Z"
+}

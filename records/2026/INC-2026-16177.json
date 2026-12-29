@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-16177",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-expert",
+    "hash": "fb8ca33af145848ffe0720212d7e528d4601d4a52e820c53164a7a77f10d3745"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-13",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Expert"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51875",
+      "name": "Expert"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/chapro",
+      "name": "Chapro"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/28/57176.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Expert: retired Chapro system breached, customers' AI API keys misused",
+      "summary": "Japanese company Expert (エキスパート) said on 16 December 2026, according to ScanNetSecurity, that an outsider had accessed its old Chapro service, already discontinued and shut down, between 13 and 14 December. It confirmed that registration data of some sales agents leaked and said past users' names, email and postal addresses and some AI service API keys they had registered may also have leaked. Third parties used some customers' API keys, running up unexpected usage charges that Expert says it will refund in full; its current Chapro AI service, a separate system, was not affected. No count or cause has been given."
+    },
+    "fr": {
+      "title": "Expert : son ancien système Chapro piraté, des clés d'API de clients détournées",
+      "summary": "La société japonaise Expert (エキスパート) a indiqué le 16 décembre 2026, selon ScanNetSecurity, qu'un tiers avait accédé entre le 13 et le 14 décembre à son ancien service Chapro, déjà abandonné et arrêté. Elle a confirmé la fuite des données d'inscription de certains agents commerciaux et indiqué que les noms, adresses électroniques et postales d'anciens utilisateurs ainsi que certaines clés d'API de services d'IA qu'ils avaient enregistrées avaient pu fuiter aussi. Des tiers ont utilisé les clés d'API de certains clients, provoquant des frais d'utilisation imprévus qu'Expert promet de rembourser intégralement ; son service actuel Chapro AI, un système distinct, n'est pas touché. Aucun nombre ni cause n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:19.981Z",
+  "createdAt": "2026-12-29T05:51:19.982Z",
+  "updatedAt": "2026-12-29T05:51:19.982Z"
+}

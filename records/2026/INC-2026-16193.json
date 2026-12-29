@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-16193",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-electrolux",
+    "hash": "6019421bb59abd430d517a53afa14ed35f3528182a4192997fd0e89f7af833c0"
+  },
+  "disclosedOn": "2026-12-27",
+  "occurredOn": "2026-09-01",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "motive": "financial",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "figures": {
+    "peopleAffected": 18000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Electrolux"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-29992",
+      "name": "Electrolux"
+    }
+  ],
+  "references": [
+    "https://www.khaleejtimes.com/world/electrolux-cyberattack-australian-online-stores-impact-18000-customers",
+    "https://itwire.com/business-it-news/security/electrolux-restores-australian-online-stores-as-18-000-shoppers-face-potential-card-breach",
+    "https://thenightly.com.au/australia/electrolux-data-breach-credit-card-details-of-18000-westinghouse-aeg-and-beefeater-customers-feared-stolen-c-23343936",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZUdRbWc2QmNtbnAxNHE5WTdTTDdLbU9vNkhPd1RmcVlpYWgyRFAxTE9oRVkwMTVYWnNubkNobDNiMFN5WXRCRURGb2phLVNOemR1emN0S2VSRWpBekNkWGllRmNIRHlmNUs5WWdsVzJvbHlDTjlfczJRMTU0UGF0Rlg1U3JHUzBqdXNrczZWMkp5UkJWNTlKNHdscEhkRlBaUmhubHZ3SDlONWZWM3RyOFhCamVRVzFwNGV4Qm4weG9GdFFPQnpnelZIMzVySENTbXRPV1I2cmhScHBsTENZ?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeUNBYXQzRkI1TUEtOV94cXNxb1BYTkJqOXFKVkY4c1NXTjROV3ZaRnBSRG9fZWRsWWVlVXQwdXZfT1hyVzZVVHUwUG9oLVIzbEJUWDBZZThqM1VoNXpESDNwdGhzZmpzQWtLbENFRmlYM0NObUdnQ1RQMndyNm0tYWtOckpGM3J4NzVDMmJqVWFqRmxSaEZZSExYaU55OEI4eTJ5WkVBdmx0UlRsOHlYeFNzRzBRaGhSYVF4U2Rnd2MwMk13ZV9YVDh1aXpCa3c?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdjFVN3MzaWNFaGJKYWpIWTFFOVZfa0tOZ3J4RHJLOXBUUEVRRUg4OTJ2MkdHYVE2bVZKb0pYaXZGaTQ0VUVvZHh2TFBrdENPV3MzdGxRbHBWenpXTE54OWk3UHdrQXRoa2VGdUk2SnJWQURRSTFULVBWaVpQS0gzclo2VUJseElLU1k5SXYwdkF4c1dYVU5WTUUzejNVUHI1d1lqZXZqRy1XNGdnVmVBY1hxNUg?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zRHNhcDRHYlJLT1JWaDdVLXctUTNCaWNjY3dZQVFac1BGazk3eUtSakRPUVExejluWmZ4TlUwa0llZ0k4SUcxMWFuYXZIZlZHWl81QWhydlE1SjJTZjhjREgteFBjWDlPd0pQd1VVSlRnYTFCaDh3?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3lWWjlsNVJzUTRTZDBXZkNpVXV6YlhwOHV4bGpld2c4Wkpra3dvTVZiQUc5MmFFOXpiWlVSdFNzeWI0Qjdpcl9JeVNNU05yNklXQWh3dFVTMjV3YUNDeGQyNGNzUVFaTkJSNmRLSTVUU0FCQnBWNmg5YVZGY0U3WEZPcDFOYkQ3enNfTzM2TG8tZDJYVEMtOW01RHBzUkduMXlhWHcyM1N2N1dfT05paV9nNVJ5ME9PVEIzaTVvRjVzUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYzJ4SWtQMVYwdHcxb1VGektQS3MxMXM2am9vZ0Z5X3RlSG1mLV9yZ0hDTFA2NzVsY1d6Z3dyVXc2ZjNxYW0wcXJabmNEd2pCUV9OMEV6amRvR2NfQUlDS0ktVHk1Q3RucnU0NjlfRWNYNHMwZ2dfXzEwaURjWlZKRlhuSUNPTlM2ZzRDVnppdW9MWjBfTW90cU5nNm9SMzVjMUNDSmd0dl9DT01oR1YxUjBjdW1LU2ZDcGVxWUF1MWtRT1ptWHk3VjNPTFpvamVadW9yNXB1WVFkeFgwZHFtU25B?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Electrolux: card-skimming script on five Australian online stores",
+      "summary": "Electrolux Group said on 27 December 2026 that a malicious script had been placed without authorisation on five of its Australian online stores, mostly selling spare parts and accessories (Electrolux, Westinghouse, AEG Australia, BeefEater BBQ and Unilux), using access held by one of its third-party suppliers, Reuters reported. The script sent shoppers to an unauthorised form asking for names, email and postal addresses, phone numbers and credit card details; the company says data could have been collected between 1 September and 25 December and that about 18,000 customers may be affected. Electrolux suspended online payments on 25 December, says it fixed the issue on 26 December, added security measures and found no evidence that its central systems or databases were compromised (iTWire); it has not named the supplier or the attacker."
+    },
+    "fr": {
+      "title": "Electrolux : un script de vol de cartes sur cinq boutiques en ligne australiennes",
+      "summary": "Le groupe Electrolux a indiqué le 27 décembre 2026 qu'un script malveillant avait été installé sans autorisation sur cinq de ses boutiques en ligne australiennes, qui vendent surtout des pièces détachées et des accessoires (Electrolux, Westinghouse, AEG Australia, BeefEater BBQ et Unilux), au moyen d'un accès détenu par l'un de ses fournisseurs, selon Reuters. Le script renvoyait les clients vers un formulaire frauduleux demandant nom, adresses électronique et postale, téléphone et données de carte bancaire ; l'entreprise estime que des données ont pu être collectées entre le 1er septembre et le 25 décembre et qu'environ 18 000 clients pourraient être concernés. Electrolux a suspendu les paiements en ligne le 25 décembre, affirme avoir corrigé le problème le 26 décembre, renforcé sa sécurité et n'avoir trouvé aucun signe de compromission de ses systèmes ou bases de données centraux (iTWire) ; elle n'a nommé ni le fournisseur ni l'attaquant."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:21.799Z",
+  "createdAt": "2026-12-29T05:51:21.799Z",
+  "updatedAt": "2026-12-29T05:51:21.799Z"
+}

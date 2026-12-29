@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-16196",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-h-e-b-mexico",
+    "hash": "d6c3b1758bf0128aa7358edd38fc44493f9746b1fe8f341e8d3e818dec26d002"
+  },
+  "disclosedOn": "2026-12-27",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "MX"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "H-E-B México"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51891",
+      "name": "H-E-B México"
+    }
+  ],
+  "references": [
+    "https://hebmexico.com.mx/2026/12/27/comuniado-oficial-plataforma-de-compras-en-linea/",
+    "https://www.xataka.com.mx/seguridad/h-e-b-suspende-sus-compras-linea-detectar-acceso-no-autorizado-estos-datos-clientes-involucrados",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdS1sVHA0cllMdzVzMUxNV25xZEQxMmlhdk45dFdId0tlWnZhTC1IN3lfUFhCQkJNdHlrNGRQbGRuYzhLQnJneDVWZW11dVJXMzEtR0NUM0JJbHhGejdVVHU1Y3ptS01UTldoOG1nM1k5LTMxWlYtUWlKcTllbm1iS2pzZGd4Z2NBajNJ?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZUpKRm9DTGphUDRud1dUSlE2dVBWdDVFRW91Tk5sM3NTZ21hVDlOMzc3eG9CNy1ldUU4YUVJTnBldGFCY19wTHlMdC04RVJVb2tCSU5GdG1FNVQ1WDctYXU2cW9PWUo5VTJlMTJHODZFNUdTOW4tZzQ1enVYbEJ5VGJkeXNyaTR4T0VHUDF4aVNaS0U?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaWtjM2NHTzVvMnRWOXVXT3AwV2hlbmgxVGp6Y0kybUJHRk1GYmdEVm1NWjNoY28xeHR6SUNvYXJsSzdrVERMeGFjcmNZNmRFWVRMRl9ZcU1kVlAwRmxqQmJUYnA3ZFlmSzZBWTZKdEZPYW1zbjNQbl9xbXM4dHUtVEo4VDBPQkhzWVU1dEdNa1RHOW15Vi1LLWZaR0FrVmQ3Q1E?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMWsyMzVYcHM2NGNlQVdzclRwMGRDdm5RYzQ1d2E4WGl4ZmZueWNVUU50dEpQRnNHZHVTOW0tLXQyV0xONWR3TXR3aDViOHd1Q1JPU3JaQmowcnYxekE1X1U2WVROWFk0b3YyZi1vYXVKTkd1dUpzelVkQ0IySV9QRg?oc=5",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONFJkWEJzbkZocnVCSjItQUVMMkRYNUxzUmV1Qkt5QUFTbDJQME1SM3ZPM0k0UFQ4QTlFdzc5WXZFSWFUWEdvTm82bjJxNHJYZEl4b0YyRW1vNVpvZnFJMG5jS2JVZEdwZUYydGJIOHBXRGNDNFJzVlhxZmw3SDZnT2pTMU52Y1E3VlJxSGlxVlh6NTg2RkljQnE3cDRucGVOYndDQ1VBb0VuMF9vbkRnVk1ja0YzdnZtaVNKZk5ERXZadDJZblg5XzcwMUh5YWNvVDR4Sm9EazdpelhHVmVnZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX00wVmxNTTFXNDFlbDhNVTRBeE1ZM2F5NFBJTnE5VXJtZXJGa1ZsS2Q4MzBUMjBWQUxYR3FyVHYwVG5pUmNFUG1peHNPbjhFRF9ZRTNxRU9ORXNLSXl6WXAtdHFPTk9oTEZtUzhXSWZ1RkFzUlVfaVd0am1LU1JUcEJnR1ZOOHVkd3poZ0JQQjhmTktoMXVnVzJwbGx2MTVCbXlMQ1NYZWdmZw?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcUNtclhzZmx4aGEtOGs2NF94amJKQmFfZkJmUlIyQjdqTzhjMnRna0V6UnYyMXZfZTNqWEg2cGk5YUM3QkhYbHd3N0RhVEE3M21sVVNZbFFzQ2JlNXktZzlYUFBoM3ZaaW9ELXpXZU10YXBzWmxGRlpJVGpmNVR1TkZRaXdudEFUbFVVbjN0cXRGXzV2UGQxMzU2WFFJd1NscC1haVhMOW1tSTlpelc1SU05QWNJODRENmhXTDhR?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSlJKdDc5QzAtVHV5RFhfdEp2THNzZG9VU3pGNVRYQTRDOUlST1d2YXhLb2RRTGxLMG5pWFlkdXRuck9ZemJ5NGlsZkg1UVlOQllZOWpZUlEwbElHQ2J3Vk5TeDhXNWhxMmZLZ2JnbEk3Qzd1X19TUy1LY21lNXZOVVNHLWYxMGN4T3l6aEJzSHFYbFRWTE83NDF1bDI4WDNrTDdlTlhZTHgxX25ObUYzYw?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "H-E-B México pauses online shopping after unauthorised access to orders",
+      "summary": "H-E-B México said in a statement dated 27 December 2026 that on 24 December it had identified unauthorised access to some orders on its online shopping platform for H-E-B and Mi Tienda del Ahorro, involving certain customers' names, email addresses, phone numbers, delivery addresses and order history. It says payment methods and account credentials were not affected and that it does not store payment data, being PCI-DSS certified. The company paused its apps and websites as a precaution, is investigating with outside specialists, applied a security update and emailed affected users; stores stayed open. It has not said how many customers are concerned or who was behind the access."
+    },
+    "fr": {
+      "title": "H-E-B México suspend ses ventes en ligne après un accès non autorisé à des commandes",
+      "summary": "H-E-B México a indiqué dans un communiqué daté du 27 décembre 2026 avoir identifié le 24 décembre un accès non autorisé à certaines commandes de sa plateforme d'achat en ligne pour H-E-B et Mi Tienda del Ahorro, touchant les nom, adresse électronique, téléphone, adresse de livraison et historique de commandes de certains clients. L'entreprise affirme que les moyens de paiement et les identifiants de compte ne sont pas concernés et qu'elle ne conserve pas de données de paiement, étant certifiée PCI-DSS. Elle a suspendu par précaution ses applications et sites, enquête avec des spécialistes externes, a appliqué une mise à jour de sécurité et prévenu par courriel les utilisateurs concernés ; les magasins restent ouverts. Elle n'a précisé ni le nombre de clients touchés ni l'auteur de l'accès."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:22.171Z",
+  "createdAt": "2026-12-29T05:51:22.172Z",
+  "updatedAt": "2026-12-29T05:51:22.172Z"
+}

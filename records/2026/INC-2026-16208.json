@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-16208",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-ejercito-argentino",
+    "hash": "103dea43d7f6b4ca6f22d8a3f6d03876a031d850ca5c36b9c372d451acc3f159"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-16",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "AR"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Ejército Argentino"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-28283",
+      "name": "Ejército Argentino"
+    }
+  ],
+  "references": [
+    "https://noticiasargentinas.com/politica/denuncian-un-presunto-ciberataque-contra-correos-del-ministro-de-defensa-y-altos-mandos-del-ejercito_a6b32ed92d32a7efb3f4d59fc",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE85TzAzOHlhQUkzeDZhNHRJNXRXVW5JVHBEVHdCYTFadkJaTFJHbXlwdmRMaGQzMjNnRjB0Wl9tQkhWMGNBNUFTZ0dicXZTMUkxWEM2ampETUNXVTJ1TWtrQ29UZkVGVElsbHctMVhHaU13V2JpY0d1TmtQakc?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ2c3ZUNVUVJfU05ZYUJwdHVYVTluNG5UYkpfam9JME9YVm1UbFA2M282WWJxUmphaWFyMzBnNGlIcGY2OFN5RnB3UUc0RnpLcE5mXzlKUzAtbXJQTlZPRVkzYXZWN3JVRjl6S2ZtZFZsUGVSSVhlbWhUTFhjczdWQTNWMGRFbU9Cem9oZnhhd3l2d19hZ011RWNRTER0aUhiMVBzUmNHVnY2T0txMy0zQWNVODFZSW56T1ZwLXpWem1UY1VGVTRrbjdCVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcm1EV0RhYUtfZ2NINDE2dzNwNFFZYV9YeFljdTNzQkRPZTY5bUtVcElhZlNFVjN6cXU4YTNhSlB4RUVaM0dIOHctaURoQ0tlYzdvZFRVdzh2RDZQaGdXM0pmcFdOY05WS2VGUGprUDAyZDh4bTlvS2RKWHpHM3ByVmRsTEI0S3E2eTFZaEEtWlA3U0tWaDZudlhZY3VpRjF0a19pZDVkQllZU1ZBRm9EbzJLWWNTa3I5TjZuT2RSRWdqMkQxMEVSN0dnNA?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE00d2JfaEdmNVpVc3FWWWV3WGR0WEw0QnJUajZEM3JBdGZaNHA0ZTF4c1BLN3pON01yNGdxYlE0ckdNZ2dNSmxBMlVEeGJwaTFBWW9HLUxhUzRTMjhEUEwzcGdGclpQeWVvcTVoY2J2RDZhMGRjU0ZibnIwal9KUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPXzlXUlVaTUpFNnRjbThHcDRkRU8wcjJsUUNWQmJBcmpOZFR6MERhc3Y1MkxtMk05TzEwdDFMR3JWREM2YWUxZ1gtRDhVUEQ5OG5WVmVwd012OV9OZnY1emxfS2hiN2w5Sm55LWlpNFhNanhPX2JnYjQyTDd1V0tMMnBNc1lWNVBPcDlaLUpxdHI0UXBWVkxoMWc4SlFEQkJXaER6cmlsVEtMWTNBSWkyRExpU0FOTTVhZ0JZ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVHp0bnRkV1BUR0dndTl2NjBnc0N2TnZMRldvYkF0bWFpM3h5Y0lKTllnc0QyNHd2cVloNU1HanpMUnE4Y2dNR0JCMjUyUktCZmtOOFBCTnpvdHJqZ2ZIY2M1dEhVUEtyV2ZsaDRBZzQwSTM4dlh0M0tFdUJ5U21TSHZadXZhSEFETmdJaTFmZUlLUnlPT0kyQm51RGRnQkN6WWVXbkQtZFBMcmhCS1g1RFNwT3FqWmtpZE5ZMmR5NS1HczA?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CNlBxMjFHZk1WNXNWTFUwSzljTVViRWxLenhTd0tINFoyc18zU0VHU3dpVzNyVFlrN3RXTjNIWFM3b3Jsek9VX1dKQjY3bnBxRUZYb0FVckR2NFZHQ0E?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQzJJNGpHYlZrYUxic2FFamlyNHUxUFc4RXJyUXRBbjYtdHIxd0lPbjBvRUF1VklvRklKVEpOWE1jZ2NzM0otcC1KbUtVbXJ3S0E3LTM5U0ZqZk45bnlHWXJzSnJHbzdLbnBOVUFNcmtkV0xITmxOWURfNGRIZ08zREpwTEpRRHpOcnh1TVlLTlNKYmM?oc=5",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcjZMLUFHdk14enZNWkFoWVhpamJQNEx0RUxJc1B1aGdDUVJxaElpNzUxbURKczVjRml2T09VTXUxdGduTkRneV8tVS1Tc1lEd2dfTGtzOVRCOFlLMTlDNGdiNDhFR1gxbmNMQW10M2tYc0hVRFRlUXI3NEFUeFc3VC1PQ0hSckZsYnBud0tsWEoybTlJWFFZclpVMlhlOW9jQm1vU2Vyb3ZZNXlDR0pILU9qSmxDOTdVZGpSeDNlbFBia2Y4bXRRZDB2ZDBrajBWV2t1TjB0UUlHS0ozN2fSAfgBQVVfeXFMT0tnOTJzbjdFV01SSlpNQWpFcEd0aWpmNlRTSC1QMUVmVGtDclBoSlJlT0VTYUg4SThGcHhXSzNFRzVlYWcyaUFSejVkakJFdkhHOU5SX2x3Q1dPVkNxVjBVWmx3aHg0YWRsV0hOU1ZRaW1jdzdQUEkwYmxPZ2h0eXBabWV5VTZqTDZTOGlNZFpTS055Um9zSGx3UFhWc1RGdnQ0ZUFodHRUWUpPN3hOcEZEeXRSOS16MFFzNElxek92X2FoTHl1aDJfRXZveE5RVFl1R1NYWU9NVHVQUGhlMDBkTFVtMWRJNWg1R1o3U1FWdEkyeURiUEw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRWlPSUtyaDRiWF9XZGxlOFZiaFpCRUdfVU5wX1ZKVk9JT2VlU3RPVzA0anEtSTBDZUhob3VNdDJ6a0RseThyenJ0VVd1OXFjdDJBckp6SGVsQk41LW1abmY5R2JZOHBOckI3QjhPSmx3dFZwNnlacV81bVZVTGJQbnFKdWVxa05QaWhEYkZ2WnhCcXRTQWdrUGNQTkFmbHVVbzk1SDBHZk5TeEdON3RQS3BkMmRwbWlPR1VCdmNQczU?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Argentine Army: mail accounts of defence minister and generals breached",
+      "summary": "Intruders reached the institutional email accounts of Defence Minister Carlos Presti and senior officers including Army chief Oscar Zarich, according to internal reports and military sources cited by Clarín and relayed by Noticias Argentinas on 28 December 2026. The intrusion reportedly began on 16 December with one senior officer's mailbox and widened on 23 and 24 December, using seven accounts with valid credentials through the Army's VPN remote-access portal from a connection located in France; an internal report puts the data transferred from the mail server at about 20 GB. The seven accounts were disabled and the VPN portal closed; accounts on social media claimed 19 GB of data including some 144,000 personnel records, a claim that has not been verified, and neither the Army nor the ministry had issued an official statement."
+    },
+    "fr": {
+      "title": "Armée argentine : les messageries du ministre de la Défense et de généraux piratées",
+      "summary": "Des intrus ont accédé aux comptes de messagerie institutionnels du ministre de la Défense Carlos Presti et de hauts gradés, dont le chef de l'armée de terre Oscar Zarich, selon des rapports internes et des sources militaires citées par Clarín et reprises par Noticias Argentinas le 28 décembre 2026. L'intrusion aurait commencé le 16 décembre par la boîte d'un officier supérieur et se serait étendue les 23 et 24 décembre, au moyen de sept comptes aux identifiants valides passant par le portail d'accès à distance VPN de l'armée, depuis une connexion située en France ; un rapport interne évalue à environ 20 Go les données transférées depuis le serveur de messagerie. Les sept comptes ont été désactivés et le portail VPN fermé ; des comptes sur les réseaux sociaux ont revendiqué 19 Go de données, dont quelque 144 000 fiches de personnel, une affirmation non vérifiée, et ni l'armée ni le ministère n'avaient publié de communiqué officiel."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:23.651Z",
+  "createdAt": "2026-12-29T05:51:23.651Z",
+  "updatedAt": "2026-12-29T05:51:23.651Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16236",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:spectruminsurancegroup",
+    "hash": "fada0b9be63354f58313952b785d8aba0d310ed6e1e0c3229bde38b597e300e1"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "Spectrum Insurance Group"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51929",
+      "name": "Spectrum Insurance Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|Spectrum Insurance Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Spectrum Insurance Group ransomware attack (Wasp, 2026)",
+      "summary": "Spectrum Insurance Group was named on the Wasp data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Spectrum Insurance Group (Wasp, 2026)",
+      "summary": "Spectrum Insurance Group a été désigné sur le site de fuite (extorsion) du groupe Wasp le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:10.122Z",
+  "updatedAt": "2026-12-29T05:52:10.122Z"
+}

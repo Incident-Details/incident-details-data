@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16227",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:tennesseeaquarium",
+    "hash": "afe698dc2e8d51be7fd25bf00c04608f40a766e65599c14e1ca16d52d34ac1eb"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "Tennessee Aquarium"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51920",
+      "name": "Tennessee Aquarium"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|Tennessee Aquarium"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tennessee Aquarium ransomware attack (Wasp, 2026)",
+      "summary": "Tennessee Aquarium was named on the Wasp data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Tennessee Aquarium (Wasp, 2026)",
+      "summary": "Tennessee Aquarium a été désigné sur le site de fuite (extorsion) du groupe Wasp le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:09.244Z",
+  "updatedAt": "2026-12-29T05:52:09.244Z"
+}

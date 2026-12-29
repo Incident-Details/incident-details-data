@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16179",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-en-japan",
+    "hash": "b6ec504e13c1bf44457b25c597a08cc171c18ffd255a37c8d27f94c088685399"
+  },
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "credential-abuse"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "en Japan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51877",
+      "name": "en Japan"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/28/57177.html",
+    "https://corp.en-japan.com/newsrelease/2026/46720.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "en Japan: old job-site user data at risk after dev environment break-in",
+      "summary": "Japanese recruitment company en (エン) said on 17 December 2026 that an outsider had used authentication credentials to enter its development environment, which it confirmed on 7 December, and that old personal data left there after testing may have leaked. It lists 23,371 user records (names, addresses, phone numbers, emails) and 1,722 company records from its former job site [en] Challenge! Hataraku (2011-2012), 71 records with work histories and 198,967 undeliverable email addresses from en Haken and enbaito. It revoked the credentials, blocked outside access, reported to the Personal Information Protection Commission and says it will no longer use production data in development."
+    },
+    "fr": {
+      "title": "en Japan : d'anciennes données d'un site d'emploi exposées par une intrusion",
+      "summary": "La société japonaise de recrutement en (エン) a indiqué le 17 décembre 2026 qu'un tiers avait utilisé des identifiants pour pénétrer dans son environnement de développement, ce qu'elle a constaté le 7 décembre, et que d'anciennes données personnelles laissées là après des tests avaient pu fuiter. Elle recense 23 371 fiches d'utilisateurs (noms, adresses, téléphones, courriels) et 1 722 fiches d'entreprises de son ancien site d'emploi [en] Challenge! Hataraku (2011-2012), 71 fiches avec parcours professionnel et 198 967 adresses électroniques en échec de distribution issues d'en Haken et d'enbaito. Elle a révoqué les identifiants, bloqué l'accès extérieur, informé la Commission de protection des informations personnelles et affirme ne plus utiliser de données de production en développement."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:20.177Z",
+  "createdAt": "2026-12-29T05:51:20.178Z",
+  "updatedAt": "2026-12-29T05:51:20.178Z"
+}

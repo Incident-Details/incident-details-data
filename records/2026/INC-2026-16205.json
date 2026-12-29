@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-16205",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-campus-france",
+    "hash": "928f729993f6e09aecf67cfc04862a3de27723fe0a482244574b960556ac77bd"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Campus France"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03190",
+      "name": "Campus France"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/campus-france-alumni-cyberattaque/",
+    "https://frenchbreaches.com/alertes/campus-france-alumni-cyberattaque-fuite-donnees-my7oghi2xfkkncps79",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUTGdpTmFJVXJEQTVoaERhTF9oX1VudGtEQm5MUHV2bXdHNUpLUFRtUGhGMUo4UnRxQmJYTXNsY29CVEVtby10SHpwcDRZTmx6T3Rsb0t5RDNNd3p3WmlMVVlLY1BHWkpiUFdwaWFRVUk?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxORlhiTGRlU2wteXpwd2F0bFBfOVNnRk9SbEVZODM4TXc3S19WQjlIY0F5UlR5UGFlQUJFblFRN3RaZDZYbVA4bVlpV1pGSlo0cmY5QjNaOVVwUFpWN2w2b3hlcU1qVjFaU29VckwyN2Z5MnhTaUhFVUZyM200NDZQWWpNZTU2TWZtc0NNZHZ2LWU4RDJWdWZRLXNpS0l0ZHV5TkJr?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Campus France: France Alumni members' data reached at an IT provider",
+      "summary": "Campus France confirmed in a security notice dated 28 December 2026 that France Alumni, its international network of former students in France, was attacked between 17 and 20 December through one of its IT service providers, Cyberattaque.org reported. Titles, names, birth details, email addresses, phone numbers, professional information, membership data, some photos, login IDs and hashed passwords may be concerned; no bank data has been identified. The platform was taken offline on 19 December and restored on 28 December, and the CNIL was notified on 23 December. Campus France has not named the provider or given a count; the network had about 687,000 members in July 2026."
+    },
+    "fr": {
+      "title": "Campus France : données des membres de France Alumni atteintes chez un prestataire",
+      "summary": "Campus France a confirmé dans une notice de sécurité datée du 28 décembre 2026 que France Alumni, son réseau international d'anciens étudiants en France, avait été attaqué entre le 17 et le 20 décembre par l'intermédiaire de l'un de ses prestataires informatiques, selon Cyberattaque.org. Peuvent être concernés la civilité, les noms, les informations de naissance, adresses e-mail, numéros de téléphone, informations professionnelles, données d'adhésion, certaines photos, identifiants et mots de passe hachés ; aucune donnée bancaire n'a été identifiée. La plateforme a été coupée le 19 décembre puis rétablie le 28 décembre, et la CNIL notifiée le 23 décembre. Campus France n'a ni nommé le prestataire ni donné de chiffre ; le réseau comptait environ 687 000 membres en juillet 2026."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:23.366Z",
+  "createdAt": "2026-12-29T05:51:23.367Z",
+  "updatedAt": "2026-12-29T05:51:23.367Z"
+}

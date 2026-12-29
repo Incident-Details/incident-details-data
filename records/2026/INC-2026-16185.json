@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16185",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-hotel-grand-tetras",
+    "hash": "2b1e99095e949bce73c26f5a2d7a2dbecd5efe0dffa9dc723ef291e18e8e8b8b"
+  },
+  "disclosedOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Hôtel Grand Tétras"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51883",
+      "name": "Hôtel Grand Tétras"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#hotel-grand-tetras-2026-12-25",
+    "https://bonjourlafuite.eu.org/img/hotel-grand-tetras.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hôtel Grand Tétras: guests' booking data leaked at a provider",
+      "summary": "Hôtel Grand Tétras told guests by email, in a notice published by the tracker Bonjour la fuite on 25 December 2026, that a computer security incident had recently hit one of its technical providers and led to a leak of personal data. Names, email addresses, phone numbers and some details of guests' bookings and stays may be concerned; the hotel warns that the data could be used in fake emails, SMS or WhatsApp messages asking guests to confirm a booking or make a payment. It has not named the provider or said how many guests are affected."
+    },
+    "fr": {
+      "title": "Hôtel Grand Tétras : fuite de données de réservation chez un prestataire",
+      "summary": "L'Hôtel Grand Tétras a informé ses clients par courriel, dans un message publié par le site de suivi Bonjour la fuite le 25 décembre 2026, qu'un incident de sécurité informatique avait récemment touché l'un de ses prestataires techniques et entraîné une fuite de données personnelles. Peuvent être concernés les noms, adresses e-mail, numéros de téléphone et certaines informations sur les réservations et séjours ; l'hôtel prévient que ces données pourraient servir à de faux e-mails, SMS ou messages WhatsApp invitant à confirmer une réservation ou à effectuer un paiement. Il n'a ni nommé le prestataire ni indiqué combien de clients sont touchés."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:20.858Z",
+  "createdAt": "2026-12-29T05:51:20.859Z",
+  "updatedAt": "2026-12-29T05:51:20.859Z"
+}

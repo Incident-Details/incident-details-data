@@ -4,6 +4,13 @@
   "slug": "sephora",
   "name": "Sephora",
   "country": "AU",
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-51897",
+      "createdAt": "2026-12-29T05:51:22.906Z"
+    }
+  ],
   "createdAt": "2026-11-27T23:25:58.483Z",
   "updatedAt": "2026-11-27T23:25:58.483Z"
 }

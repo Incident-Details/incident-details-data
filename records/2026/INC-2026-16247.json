@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16247",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:siliconwareprecisionindustries",
+    "hash": "e58b814f423fa8ff76a1df92f7cdbab536584fb9aa5fdb83812b29b1e2430f7e"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Siliconware Precision Industries"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51940",
+      "name": "Siliconware Precision Industries"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Siliconware Precision Industries"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Siliconware Precision Industries ransomware attack (TheGentlemen, 2026)",
+      "summary": "Siliconware Precision Industries was named on the TheGentlemen data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Siliconware Precision Industries (TheGentlemen, 2026)",
+      "summary": "Siliconware Precision Industries a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:11.215Z",
+  "updatedAt": "2026-12-29T05:52:11.215Z"
+}

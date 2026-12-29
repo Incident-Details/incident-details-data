@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16220",
+  "state": "published",
+  "source": {
+    "key": "rl:payload:bmbgesellschaftfurmaterialprufungmbh",
+    "hash": "a2b45385e00c270f8a5c18b59ffaedd9fcc25e0f6b7974a10555c35a2798c668"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "payload"
+  ],
+  "victim": {
+    "name": "BMB Gesellschaft für Materialprüfung mbH"
+  },
+  "actorNames": [
+    "Payload"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51913",
+      "name": "BMB Gesellschaft für Materialprüfung mbH"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01398",
+      "name": "Payload",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "payload|BMB Gesellschaft für Materialprüfung mbH"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/payload"
+  ],
+  "texts": {
+    "en": {
+      "title": "BMB Gesellschaft für Materialprüfung mbH ransomware attack (Payload, 2026)",
+      "summary": "BMB Gesellschaft für Materialprüfung mbH was named on the Payload data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre BMB Gesellschaft für Materialprüfung mbH (Payload, 2026)",
+      "summary": "BMB Gesellschaft für Materialprüfung mbH a été désigné sur le site de fuite (extorsion) du groupe Payload le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:08.563Z",
+  "updatedAt": "2026-12-29T05:52:08.563Z"
+}

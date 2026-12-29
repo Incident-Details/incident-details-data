@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16237",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:craighospital",
+    "hash": "0ba18ba06ee0b771fd70445173ea05cfbdcedffac95cc198b92cbbd6a2a5a8c6"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "Craig Hospital"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51930",
+      "name": "Craig Hospital"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|Craig Hospital"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Craig Hospital ransomware attack (Wasp, 2026)",
+      "summary": "Craig Hospital was named on the Wasp data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Craig Hospital (Wasp, 2026)",
+      "summary": "Craig Hospital a été désigné sur le site de fuite (extorsion) du groupe Wasp le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:10.219Z",
+  "updatedAt": "2026-12-29T05:52:10.219Z"
+}

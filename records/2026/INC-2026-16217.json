@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16217",
+  "state": "published",
+  "source": {
+    "key": "rl:payload:remasa",
+    "hash": "6c529b0345a6c69c6b99543eb5aed4c26823011dde8c167566456a8c86baca1b"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "payload"
+  ],
+  "victim": {
+    "name": "REMASA"
+  },
+  "actorNames": [
+    "Payload"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51910",
+      "name": "REMASA"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01398",
+      "name": "Payload",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "payload|REMASA"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/payload"
+  ],
+  "texts": {
+    "en": {
+      "title": "REMASA ransomware attack (Payload, 2026)",
+      "summary": "REMASA was named on the Payload data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre REMASA (Payload, 2026)",
+      "summary": "REMASA a été désigné sur le site de fuite (extorsion) du groupe Payload le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:08.270Z",
+  "updatedAt": "2026-12-29T05:52:08.270Z"
+}

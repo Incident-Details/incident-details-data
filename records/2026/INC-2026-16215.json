@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16215",
+  "state": "published",
+  "source": {
+    "key": "rl:payload:qsinformatica",
+    "hash": "0d02f00a26b968cfba679389b2f7d2115fec625b2f4d148dc4dc1eea532d65d5"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "payload"
+  ],
+  "victim": {
+    "name": "QS Informatica"
+  },
+  "actorNames": [
+    "Payload"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51909",
+      "name": "QS Informatica"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01398",
+      "name": "Payload",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "payload|QS Informatica"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/payload"
+  ],
+  "texts": {
+    "en": {
+      "title": "QS Informatica ransomware attack (Payload, 2026)",
+      "summary": "QS Informatica was named on the Payload data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre QS Informatica (Payload, 2026)",
+      "summary": "QS Informatica a été désigné sur le site de fuite (extorsion) du groupe Payload le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:08.054Z",
+  "updatedAt": "2026-12-29T05:52:08.054Z"
+}

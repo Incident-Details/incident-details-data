@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-16199",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-mistral-ai",
+    "hash": "6fe0a2e9ce23ae00f2d34a552f5def7f8a4ad6adb84979c5258d744d51294cf9"
+  },
+  "disclosedOn": "2026-12-27",
+  "occurredOn": "2026-11-03",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Mistral AI"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03255",
+      "name": "Mistral AI"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/mistral-vibe",
+      "name": "Mistral Vibe"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/cyberattaque-mistral-ai-confirme-une-intrusion-dans-vibe/",
+    "https://www.lalibre.be/dernieres-depeches/2026/12/27/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-RZYPTXRLSBCMHHQGRK4VVK7GBQ/",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-mistral-ai-zagrozone-dane-uzytkownikow",
+    "https://www.golem.de/news/ki-mistral-erleidet-hackerangriff-auf-sandboxes-von-kunden-2612-216771.html",
+    "https://www.computerworld.dk/art/298301/mistral-hacket-kundernes-kode-og-adgangskoder-kan-vaere-kopieret?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mistral AI: intruder reached Vibe sandboxes in early November",
+      "summary": "Mistral AI told some users of its Vibe coding and work agents in a notice sent on 24 December 2026, first reported by Cyberattaque.org on 27 December, that an unidentified third party had accessed a limited number of Vibe sandboxes created on 3 and 4 November. The notice says source code, including from linked GitHub projects, uploaded files, conversation histories and any credentials, API keys or tokens in those sandboxes may have been exposed, and that Mistral cannot confirm exactly what each held or what was copied; it advises users to revoke and replace such secrets. Mistral told AFP on 27 December that the access was contained within a few hours, that the stolen system credentials were revoked and the affected sandboxes decommissioned. It has not said how the intruder got in or how many users are affected."
+    },
+    "fr": {
+      "title": "Mistral AI : un intrus a atteint des sandboxes Vibe début novembre",
+      "summary": "Mistral AI a informé certains utilisateurs de ses agents Vibe dans un avis envoyé le 24 décembre 2026, révélé par Cyberattaque.org le 27 décembre, qu'un tiers non identifié avait accédé à un nombre limité de sandboxes Vibe créées les 3 et 4 novembre. Selon l'avis, le code source, y compris celui de projets GitHub liés, les fichiers déposés, l'historique des conversations et les identifiants, clés d'API ou jetons présents dans ces sandboxes ont pu être exposés, et Mistral ne peut confirmer précisément ce que contenait chacune ni ce qui a été copié ; l'entreprise conseille de révoquer et remplacer ces secrets. Mistral a déclaré à l'AFP le 27 décembre que l'accès avait été contenu en quelques heures, que les identifiants système volés avaient été révoqués et les sandboxes concernées supprimées. Elle n'a dit ni comment l'intrus est entré ni combien d'utilisateurs sont touchés."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:22.543Z",
+  "createdAt": "2026-12-29T05:51:22.544Z",
+  "updatedAt": "2026-12-29T05:51:22.544Z"
+}

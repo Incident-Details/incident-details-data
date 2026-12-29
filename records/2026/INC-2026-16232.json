@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16232",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:washoecounty",
+    "hash": "7fd8bf6e960a7ec04fc47166aa4a0b59ba16853c99d287a7f1136faf932c3851"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "Washoe County"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51925",
+      "name": "Washoe County"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|Washoe County"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Washoe County ransomware attack (Wasp, 2026)",
+      "summary": "Washoe County was named on the Wasp data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Washoe County (Wasp, 2026)",
+      "summary": "Washoe County a été désigné sur le site de fuite (extorsion) du groupe Wasp le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:09.735Z",
+  "updatedAt": "2026-12-29T05:52:09.735Z"
+}

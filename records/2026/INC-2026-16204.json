@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16204",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-zikida",
+    "hash": "3534a9ef6f56d07e8753fbb913e8b7ce429099befbc5112df15250670ebcf563"
+  },
+  "disclosedOn": "2026-12-27",
+  "occurredOn": "2026-12-23",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Zikida"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51901",
+      "name": "Zikida"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210527",
+    "https://www.zikida.com/index2.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Zikida: privacy-services firm's cloud system breached, data leaked",
+      "summary": "Zikida, a South Korean company providing personal-data protection services, said in an apology notice on its website, reported by Daily Secu on 27 December 2026, that an outsider gained unauthorised access to a system it runs in a cloud environment at around 02:15 on 23 December, that it noticed at about 16:00 that day, and that names, email addresses and mobile numbers leaked, the items varying by person. It shut the system down, blocked the access path, is analysing logs and the vulnerability, reviewed access rights and reported the breach and the leak to the authorities. It has not said how many people are affected, which cloud provider it uses or how the attacker got in."
+    },
+    "fr": {
+      "title": "Zikida : le système cloud d'une société de protection des données piraté",
+      "summary": "Zikida, société sud-coréenne de services de protection des données personnelles, a indiqué dans un avis d'excuses publié sur son site, relayé par Daily Secu le 27 décembre 2026, qu'un tiers avait accédé sans autorisation vers 2 h 15 le 23 décembre à un système qu'elle exploite dans un environnement cloud, qu'elle s'en est aperçue vers 16 h le même jour et que des noms, adresses e-mail et numéros de mobile avaient fuité, les éléments variant selon les personnes. Elle a arrêté le système, bloqué la voie d'accès, analyse les journaux et la vulnérabilité, revu les droits d'accès et signalé l'incident et la fuite aux autorités. Elle n'a précisé ni le nombre de personnes touchées, ni son fournisseur cloud, ni la manière dont l'attaquant est entré."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:23.273Z",
+  "createdAt": "2026-12-29T05:51:23.273Z",
+  "updatedAt": "2026-12-29T05:51:23.273Z"
+}

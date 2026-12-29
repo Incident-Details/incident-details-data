@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16226",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:workerscompensationboardofmanitoba",
+    "hash": "c6af0a758dbe0f45f6f3ef80fc56c804972ca112dfab59f3b0a7be4d79170255"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "Workers Compensation Board of Manitoba"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51919",
+      "name": "Workers Compensation Board of Manitoba"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|Workers Compensation Board of Manitoba"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Workers Compensation Board of Manitoba ransomware attack (Wasp, 2026)",
+      "summary": "Workers Compensation Board of Manitoba was named on the Wasp data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Workers Compensation Board of Manitoba (Wasp, 2026)",
+      "summary": "Workers Compensation Board of Manitoba a été désigné sur le site de fuite (extorsion) du groupe Wasp le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:09.148Z",
+  "updatedAt": "2026-12-29T05:52:09.148Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-16183",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-fleetune",
+    "hash": "f1c5e8488cafc5263a0f49702fecbd1827603999731d8f14e5cecc0f27eecba5"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Fleetune"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51881",
+      "name": "Fleetune"
+    }
+  ],
+  "references": [
+    "https://www.fleetune.com/notice",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210526"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fleetune: delivery-platform flaw used to download customer data",
+      "summary": "Fleetune, a South Korean transport-management and delivery software company, said in a notice first posted on 24 December 2026 and updated on 28 December that an unauthorised outsider exploited a flaw in a lookup function of its system between 14:52 and 15:34 on 24 December and downloaded personal data. Depending on the person, the data include members' IDs, names, contacts and payment records, enquirers' details, drivers' phone numbers and locations, and, from error logs of its delivery app, addresses and delivery notes of some food deliveries between February 2025 and August 2026 (some with building entry codes) and of some international parcels (some with personal customs clearance codes); it says no passwords were found to have leaked. Fleetune blocked the path, attacking IPs and foreign access, fixed the flaw, reported to KISA and the Personal Information Protection Commission and notified people individually where it could; client Foodcare told its customers their data was affected, Daily Secu reported."
+    },
+    "fr": {
+      "title": "Fleetune : une faille de sa plateforme de livraison exploitée pour voler des données",
+      "summary": "Fleetune, éditeur sud-coréen de logiciels de gestion du transport et des livraisons, a indiqué dans un avis publié le 24 décembre 2026 et mis à jour le 28 décembre qu'un tiers non autorisé avait exploité une faille d'une fonction de consultation de son système entre 14 h 52 et 15 h 34 le 24 décembre et téléchargé des données personnelles. Selon les personnes, il s'agit des identifiants, noms, coordonnées et historiques de paiement des membres, des coordonnées de personnes ayant fait une demande, des téléphones et positions de livreurs et, tirés des journaux d'erreurs de son appli de livraison, des adresses et notes de livraison d'une partie des livraisons alimentaires de février 2025 à août 2026 (parfois avec des codes d'entrée d'immeuble) et de colis internationaux (parfois avec des codes personnels de dédouanement) ; aucune fuite de mot de passe n'a été constatée selon elle. Fleetune a bloqué l'accès, les IP de l'attaque et les accès étrangers, corrigé la faille, prévenu la KISA et la Commission de protection des informations personnelles et averti les personnes joignables ; son client Foodcare a informé ses clients que leurs données étaient concernées, selon Daily Secu."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:20.663Z",
+  "createdAt": "2026-12-29T05:51:20.663Z",
+  "updatedAt": "2026-12-29T05:51:20.663Z"
+}

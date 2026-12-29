@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16245",
+  "state": "published",
+  "source": {
+    "key": "rl:play:viewit",
+    "hash": "07f0a4f13d89233f64f2114eb5926dd04fdf45eaf1ad0acf17c826fcf41a6770"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "Viewit"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51938",
+      "name": "Viewit"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|Viewit"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "Viewit ransomware attack (Play, 2026)",
+      "summary": "Viewit was named on the Play data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Viewit (Play, 2026)",
+      "summary": "Viewit a été désigné sur le site de fuite (extorsion) du groupe Play le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:11.003Z",
+  "updatedAt": "2026-12-29T05:52:11.003Z"
+}

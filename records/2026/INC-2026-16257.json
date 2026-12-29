@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16257",
+  "state": "published",
+  "source": {
+    "key": "rl:bavacai:zebushareandwealthmanagementsprivate",
+    "hash": "d73f8e24c0a251ca929cb86f89fec9d30dc34d80951943e9dc358fc5c7e3ab83"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bavacai"
+  ],
+  "victim": {
+    "name": "Zebu Share And Wealth Managements Private Limited"
+  },
+  "actorNames": [
+    "Bavacai"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51948",
+      "name": "Zebu Share And Wealth Managements Private Limited"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01419",
+      "name": "Bavacai",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bavacai|Zebu Share And Wealth Managements Private Limited"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bavacai"
+  ],
+  "texts": {
+    "en": {
+      "title": "Zebu Share And Wealth Managements Private Limited ransomware attack (Bavacai, 2026)",
+      "summary": "Zebu Share And Wealth Managements Private Limited was named on the Bavacai data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Zebu Share And Wealth Managements Private Limited (Bavacai, 2026)",
+      "summary": "Zebu Share And Wealth Managements Private Limited a été désigné sur le site de fuite (extorsion) du groupe Bavacai le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:12.191Z",
+  "updatedAt": "2026-12-29T05:52:12.191Z"
+}

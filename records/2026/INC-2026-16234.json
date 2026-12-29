@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16234",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:franklincountymunicipalcourtclerk",
+    "hash": "18507f772fc6286f26a883fa597293714b9fe283e3f30f53088e41e3b75192b5"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "Franklin County Municipal Court Clerk"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51927",
+      "name": "Franklin County Municipal Court Clerk"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|Franklin County Municipal Court Clerk"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Franklin County Municipal Court Clerk ransomware attack (Wasp, 2026)",
+      "summary": "Franklin County Municipal Court Clerk was named on the Wasp data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Franklin County Municipal Court Clerk (Wasp, 2026)",
+      "summary": "Franklin County Municipal Court Clerk a été désigné sur le site de fuite (extorsion) du groupe Wasp le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:09.928Z",
+  "updatedAt": "2026-12-29T05:52:09.928Z"
+}

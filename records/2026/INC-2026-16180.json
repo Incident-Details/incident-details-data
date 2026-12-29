@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-16180",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-17-millet",
+    "hash": "2fb18b7b4d53d68abba00082931fe2b0f5a4a22f779b825cf1f126c7bb928811"
+  },
+  "eventKey": "chain:id-2026-12-10-yotpo",
+  "disclosedOn": "2026-12-17",
+  "confirmedOn": "2026-12-17",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Millet"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51878",
+      "name": "Millet"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50122",
+      "name": "Yotpo"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14449",
+      "source": "https://bonjourlafuite.eu.org/img/millet.png",
+      "createdAt": "2026-12-29T05:51:20.364Z"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVGJGcGZFcl9QOU1tVHZTTTlFcm9QOU5leUo5Z2hLaFdYU2V5UGpLQmtTNFI2NmM1R21tWXpjd2tRd3NGZ0M1Y0JtOW05OXgzMjhtWFAtN2JrenZnNmdoTlk2X0twcjc0NXd5OGhQM0p0V1F3aFNVMU1YdVJxQWhwSmlIRVQ4QUtpWDhPb0xtSldnTmRQcy1qTDBVRzNCQzRIRE1PRQ?oc=5",
+    "https://bonjourlafuite.eu.org/#millet-2026-12-17",
+    "https://bonjourlafuite.eu.org/img/millet.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Millet: customer contact details taken in the Yotpo breach",
+      "summary": "Mountain-equipment brand Millet told customers by email, published by the tracker Bonjour la fuite on 17 December 2026, that on 13 December it learned that Yotpo, its technical partner for collecting reviews, had suffered a security incident in which personal data of some of its customers were downloaded without authorisation from the account of a Yotpo agent. Names, phone numbers and email addresses may have been viewed; Millet says bank details and customer-account data, including passwords, were not compromised. It has not said how many customers are concerned."
+    },
+    "fr": {
+      "title": "Millet : coordonnées de clients dérobées lors de l'intrusion chez Yotpo",
+      "summary": "La marque d'équipement de montagne Millet a informé ses clients par courriel, publié par le site de suivi Bonjour la fuite le 17 décembre 2026, avoir appris le 13 décembre que Yotpo, son partenaire technique pour la collecte d'avis, avait subi un incident de sécurité au cours duquel des données personnelles de certains de ses clients avaient été téléchargées sans autorisation depuis le compte d'un agent de Yotpo. Les noms, numéros de téléphone et adresses e-mail ont pu être consultés ; Millet précise que les coordonnées bancaires et les données des comptes clients, mots de passe compris, n'ont pas été compromises. Elle n'a pas indiqué combien de clients sont concernés."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:20.358Z",
+  "createdAt": "2026-12-29T05:51:20.358Z",
+  "updatedAt": "2026-12-29T05:51:20.358Z"
+}

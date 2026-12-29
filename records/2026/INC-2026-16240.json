@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16240",
+  "state": "published",
+  "source": {
+    "key": "rl:hyflock:samsungdatapublicpartsamples",
+    "hash": "ab1ee50bd9bc415189f26bb97e0e5c9ae4d8c95ff1ff53a64beba24a917dc89f"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "hyflock"
+  ],
+  "victim": {
+    "name": "samsung data public part samples"
+  },
+  "actorNames": [
+    "Hyflock"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51933",
+      "name": "samsung data public part samples"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01459",
+      "name": "Hyflock",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "hyflock|samsung data public part samples"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/hyflock"
+  ],
+  "texts": {
+    "en": {
+      "title": "samsung data public part samples ransomware attack (Hyflock, 2026)",
+      "summary": "samsung data public part samples was named on the Hyflock data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre samsung data public part samples (Hyflock, 2026)",
+      "summary": "samsung data public part samples a été désigné sur le site de fuite (extorsion) du groupe Hyflock le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:10.513Z",
+  "updatedAt": "2026-12-29T05:52:10.513Z"
+}

@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-16195",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-fpo",
+    "hash": "a430a6d372af206fe1436b1e14827ed6bdd7e973581fcee7751ba4501e6e199c"
+  },
+  "disclosedOn": "2026-12-27",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "AT"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Freiheitliche Partei Österreichs"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51890",
+      "name": "Freiheitliche Partei Österreichs"
+    }
+  ],
+  "references": [
+    "https://www.derstandard.at/story/3000000356004/fpoe-wurde-indirekt-opfer-von-hacker-angriff?ref=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "FPÖ: newsletter subscribers' emails exposed at a cloud provider",
+      "summary": "Austria's Freedom Party (FPÖ) said in a press release reported by Der Standard on 27 December 2026 that, as a customer, it had been told that an internationally active cloud provider where it stored its newsletter data had suffered a hacker attack, and that subscribers' email addresses could have been taken. The party said passwords and its own IT systems were definitely not affected. The provider has not been named, and no dates or numbers have been given."
+    },
+    "fr": {
+      "title": "FPÖ : e-mails d'abonnés à la lettre d'information exposés chez un hébergeur cloud",
+      "summary": "Le Parti de la liberté d'Autriche (FPÖ) a indiqué dans un communiqué relayé par Der Standard le 27 décembre 2026 avoir été informé, en tant que client, qu'un fournisseur cloud international auquel il confiait les données de sa lettre d'information avait subi une attaque informatique, et que les adresses e-mail des abonnés avaient pu être dérobées. Le parti affirme que les mots de passe et ses propres systèmes informatiques ne sont pas touchés. Le fournisseur n'a pas été nommé et aucune date ni aucun chiffre n'ont été donnés."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:22.077Z",
+  "createdAt": "2026-12-29T05:51:22.077Z",
+  "updatedAt": "2026-12-29T05:51:22.077Z"
+}

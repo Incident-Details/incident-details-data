@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-16189",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-la-poste-mobile",
+    "hash": "9bbf6c75ca50a6f0dc08cc05c775aa0ce961026373f05b0c3fae7764c81320a5"
+  },
+  "eventKey": "chain:rl-the-gentlemen-infflux",
+  "disclosedOn": "2026-12-26",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "La Poste Mobile"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00871",
+      "name": "La Poste Mobile"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-31906",
+      "name": "Infflux"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-11912",
+      "source": "https://www.cyberattaque.org/la-poste-mobile-les-donnees-de-ses-clients-compromises-apres-une-cyberattaque/",
+      "createdAt": "2026-12-29T05:51:21.329Z"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/la-poste-mobile-les-donnees-de-ses-clients-compromises-apres-une-cyberattaque/",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSzRwUXY3dmJ0cE9Yc3d6UzFTVHNqX2tvYWRIM21YYmhoaGxNTDIzNGtxbEdXRkk2OWZMckNZWHN6d1FJbHJEOUs3TUdoUVRtTHlGaG5PcTJYNWQ4V2ZZYVlYdVlNN0JFb041alJMRFdsNHM2SzkzYmZqdVF4QVFZWDFxZHFaYXFGdkFWS01MWGxzQnRHb3kwNDF1TXZTVkpNNS1rMW8xcklvNWM?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "La Poste Mobile: customer order data exposed at logistics provider Infflux",
+      "summary": "Mobile operator La Poste Mobile told customers on 26 December 2026 that it had been informed of a security incident at Infflux, one of the providers handling the logistics of its orders, Cyberattaque.org reported after seeing the notice. Names, delivery addresses, email addresses, phone numbers and information on the content of orders are concerned; the operator says no bank or payment data or passwords are involved, that corrective measures were taken, the CNIL was notified and a complaint filed. It has not said how many customers are affected. Infflux was claimed by the group The Gentlemen in November; no link with this incident has been established."
+    },
+    "fr": {
+      "title": "La Poste Mobile : données de commandes exposées chez le prestataire logistique Infflux",
+      "summary": "L'opérateur La Poste Mobile a informé ses clients le 26 décembre 2026 avoir été prévenu d'un incident de sécurité chez Infflux, l'un des prestataires assurant la logistique de ses commandes, selon Cyberattaque.org, qui a consulté la notification. Sont concernés les noms, adresses de livraison, adresses e-mail, numéros de téléphone et des informations sur le contenu des commandes ; l'opérateur affirme qu'aucune donnée bancaire ou de paiement ni aucun mot de passe n'est en cause, que des mesures correctives ont été prises, la CNIL notifiée et une plainte déposée. Il n'a pas indiqué combien de clients sont touchés. Infflux avait été revendiqué en novembre par le groupe The Gentlemen, sans lien établi avec cet incident."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:21.324Z",
+  "createdAt": "2026-12-29T05:51:21.324Z",
+  "updatedAt": "2026-12-29T05:51:21.324Z"
+}

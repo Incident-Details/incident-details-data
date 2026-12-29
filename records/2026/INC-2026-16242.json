@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16242",
+  "state": "published",
+  "source": {
+    "key": "rl:play:backerlandscaping",
+    "hash": "a3d587e7cd116c0a2edc3890d07e2cce7d6477b43a8848593eb219df31c1aad2"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "Backer Landscaping"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51935",
+      "name": "Backer Landscaping"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|Backer Landscaping"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "Backer Landscaping ransomware attack (Play, 2026)",
+      "summary": "Backer Landscaping was named on the Play data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Backer Landscaping (Play, 2026)",
+      "summary": "Backer Landscaping a été désigné sur le site de fuite (extorsion) du groupe Play le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:10.708Z",
+  "updatedAt": "2026-12-29T05:52:10.708Z"
+}

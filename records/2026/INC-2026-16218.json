@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16218",
+  "state": "published",
+  "source": {
+    "key": "rl:payload:silbersiepeimmobilien",
+    "hash": "1cb4f34de8ae07ed553834f68b893ed8f5fe385264593dae58abc6651b510058"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "payload"
+  ],
+  "victim": {
+    "name": "Silbersiepe Immobilien"
+  },
+  "actorNames": [
+    "Payload"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51911",
+      "name": "Silbersiepe Immobilien"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01398",
+      "name": "Payload",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "payload|Silbersiepe Immobilien"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/payload"
+  ],
+  "texts": {
+    "en": {
+      "title": "Silbersiepe Immobilien ransomware attack (Payload, 2026)",
+      "summary": "Silbersiepe Immobilien was named on the Payload data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Silbersiepe Immobilien (Payload, 2026)",
+      "summary": "Silbersiepe Immobilien a été désigné sur le site de fuite (extorsion) du groupe Payload le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:08.369Z",
+  "updatedAt": "2026-12-29T05:52:08.369Z"
+}

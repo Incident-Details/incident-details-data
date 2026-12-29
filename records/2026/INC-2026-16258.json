@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-16258",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:stoneridgeinsurance",
+    "hash": "c5f7e4dc823557339e88d3ecfd0e809b7b54b176cbeeba45964fb2d565da3840"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "stoneridgeinsurance.ca"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51949",
+      "name": "stoneridgeinsurance.ca"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|stoneridgeinsurance.ca"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "stoneridgeinsurance.ca ransomware attack (Brain Cipher, 2026)",
+      "summary": "stoneridgeinsurance.ca was named on the Brain Cipher data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre stoneridgeinsurance.ca (Brain Cipher, 2026)",
+      "summary": "stoneridgeinsurance.ca a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:12.289Z",
+  "updatedAt": "2026-12-29T05:52:40.468Z"
+}

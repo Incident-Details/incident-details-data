@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16243",
+  "state": "published",
+  "source": {
+    "key": "rl:play:lawofficesejs",
+    "hash": "98ad266595828cd950d34bde5919b0207be3b6934634c9ab79136ae59010d9dc"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "play"
+  ],
+  "victim": {
+    "name": "Law Offices EJS"
+  },
+  "actorNames": [
+    "Play"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51936",
+      "name": "Law Offices EJS"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00153",
+      "name": "Play",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "play|Law Offices EJS"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/play"
+  ],
+  "texts": {
+    "en": {
+      "title": "Law Offices EJS ransomware attack (Play, 2026)",
+      "summary": "Law Offices EJS was named on the Play data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Law Offices EJS (Play, 2026)",
+      "summary": "Law Offices EJS a été désigné sur le site de fuite (extorsion) du groupe Play le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:10.806Z",
+  "updatedAt": "2026-12-29T05:52:10.806Z"
+}

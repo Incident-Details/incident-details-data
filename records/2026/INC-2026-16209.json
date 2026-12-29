@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16209",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-fnac-espana",
+    "hash": "2384d924e40ceb22c604c1883a8c87ff81769441e9229e55d4f05fb86d0c8ba6"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Fnac España"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51903",
+      "name": "Fnac España"
+    }
+  ],
+  "references": [
+    "https://www.escudodigital.com/ciberseguridad/fnac-brecha-datos-clientes.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fnac España: customer profile data exposed through a website API",
+      "summary": "Fnac España confirmed a security incident in which an unauthorised third party accessed an API of fnac.es and obtained profile data of some customers: names, gender, email address, date of birth, member number and favourite store, Escudo Digital reported on 28 December 2026. The company says no passwords or bank details were involved, that it blocked access to the API, strengthened its systems, notified the Spanish data protection agency (AEPD) and considers the incident under control; it warned customers about phishing using the data. It has not said how many customers are affected or who was behind it; the article notes that Fnac Darty in France reported a similar incident days earlier, with no confirmed link between the two."
+    },
+    "fr": {
+      "title": "Fnac España : des données de profil clients exposées via une API du site",
+      "summary": "Fnac España a confirmé un incident de sécurité au cours duquel un tiers non autorisé a accédé à une API de fnac.es et obtenu des données de profil de certains clients : nom, genre, adresse électronique, date de naissance, numéro d'adhérent et magasin favori, selon Escudo Digital le 28 décembre 2026. L'entreprise affirme qu'aucun mot de passe ni donnée bancaire n'est concerné, qu'elle a bloqué l'accès à l'API, renforcé ses systèmes, informé l'autorité espagnole de protection des données (AEPD) et que l'incident est maîtrisé ; elle a mis en garde ses clients contre l'hameçonnage. Elle n'a précisé ni le nombre de clients touchés ni l'auteur ; l'article rappelle que Fnac Darty a signalé en France un incident semblable quelques jours plus tôt, sans lien confirmé entre les deux."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:23.746Z",
+  "createdAt": "2026-12-29T05:51:23.747Z",
+  "updatedAt": "2026-12-29T05:51:23.747Z"
+}

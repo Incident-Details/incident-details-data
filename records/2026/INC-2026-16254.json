@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16254",
+  "state": "published",
+  "source": {
+    "key": "rl:atlas:alkemeinsuranceservices",
+    "hash": "365ae8118b0d62bd03988e7f2eef326de2a1ea7ad1c7fbaefe86caf15655ae6e"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "atlas"
+  ],
+  "victim": {
+    "name": "Alkeme Insurance Services"
+  },
+  "actorNames": [
+    "Atlas"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51945",
+      "name": "Alkeme Insurance Services"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01655",
+      "name": "Atlas",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "atlas|Alkeme Insurance Services"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/atlas"
+  ],
+  "texts": {
+    "en": {
+      "title": "Alkeme Insurance Services ransomware attack (Atlas, 2026)",
+      "summary": "Alkeme Insurance Services was named on the Atlas data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Alkeme Insurance Services (Atlas, 2026)",
+      "summary": "Alkeme Insurance Services a été désigné sur le site de fuite (extorsion) du groupe Atlas le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:11.898Z",
+  "updatedAt": "2026-12-29T05:52:11.898Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16219",
+  "state": "published",
+  "source": {
+    "key": "rl:payload:nipal",
+    "hash": "c1148ec927b8b9a6b4a1465f8072d83f0926c0709ce0d0098d03eeae2a27c8b3"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "payload"
+  ],
+  "victim": {
+    "name": "NIPAL"
+  },
+  "actorNames": [
+    "Payload"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51912",
+      "name": "NIPAL"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01398",
+      "name": "Payload",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "payload|NIPAL"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/payload"
+  ],
+  "texts": {
+    "en": {
+      "title": "NIPAL ransomware attack (Payload, 2026)",
+      "summary": "NIPAL was named on the Payload data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre NIPAL (Payload, 2026)",
+      "summary": "NIPAL a été désigné sur le site de fuite (extorsion) du groupe Payload le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:08.466Z",
+  "updatedAt": "2026-12-29T05:52:08.466Z"
+}

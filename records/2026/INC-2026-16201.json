@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-16201",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-sephora",
+    "hash": "2567860a2b053ee772e663a65dc88f8485cc1419112f1e38d1ccccfd87f925a3"
+  },
+  "disclosedOn": "2026-12-27",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Sephora"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-00350",
+      "name": "Sephora"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/cyberattaque-sephora-confirme-une-fuite-de-donnees-concernant-ses-clients-francais/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sephora: French customers' data hit at an external IT provider",
+      "summary": "Sephora, the LVMH-owned cosmetics retailer, began emailing some French customers on 27 December 2026 about a cybersecurity incident at an external technical provider it had engaged to standardise information in customer files, Cyberattaque.org reported. Names, dates of birth, loyalty numbers, mobile numbers, email and postal addresses may be concerned; Sephora says bank details, passwords and loyalty point balances were not, and that its own systems, website and app were not affected. It has not named the provider, said when the intrusion happened or given a number of customers."
+    },
+    "fr": {
+      "title": "Sephora : données de clients français touchées chez un prestataire informatique",
+      "summary": "Sephora, l'enseigne de cosmétiques du groupe LVMH, a commencé le 27 décembre 2026 à prévenir par e-mail une partie de ses clients français d'un incident de cybersécurité chez un prestataire technique externe chargé d'harmoniser des informations des fichiers clients, selon Cyberattaque.org. Les noms, dates de naissance, numéros de fidélité, numéros de mobile, adresses e-mail et postales peuvent être concernés ; Sephora affirme que les coordonnées bancaires, mots de passe et soldes de points de fidélité ne le sont pas, et que ses propres systèmes, son site et son application n'ont pas été touchés. L'enseigne n'a ni nommé le prestataire, ni daté l'intrusion, ni donné de nombre de clients."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:22.816Z",
+  "createdAt": "2026-12-29T05:51:22.817Z",
+  "updatedAt": "2026-12-29T05:51:22.817Z"
+}

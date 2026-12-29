@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-16210",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-gobierno-del-estado-de-puebla",
+    "hash": "10fb32e7a33b9d6e563bd23134e20bb54b1ebddcb966e0911e91ae9ef61d1cf8"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28",
+    "victimResponse": "denied",
+    "responseOn": "2026-12-28",
+    "responseSource": "https://capitalpuebla.com/2026/12/28/niega-gobierno-de-puebla-hackeo-a-sus-sistemas-tras-alertas-de-presunta-filtracion-de-datos/",
+    "checkedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "disputed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "MX"
+  ],
+  "victim": {
+    "name": "Gobierno del Estado de Puebla"
+  },
+  "actorNames": [
+    "Exiliados"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51904",
+      "name": "Gobierno del Estado de Puebla"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01653",
+      "name": "Exiliados",
+      "basis": "self-claimed",
+      "source": "https://capitalpuebla.com/2026/12/28/niega-gobierno-de-puebla-hackeo-a-sus-sistemas-tras-alertas-de-presunta-filtracion-de-datos/"
+    }
+  ],
+  "references": [
+    "https://capitalpuebla.com/2026/12/28/niega-gobierno-de-puebla-hackeo-a-sus-sistemas-tras-alertas-de-presunta-filtracion-de-datos/",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbjdUaUtHVmdoQlpCSHdKbzFpYmZhc3A5Y0tVYVlRLWE4Y1RpR2RPNzdGcHNmeEtkNDdkQkFiTi1WcDh1ZExUUVdLWGwzVmVjbVhFclFDV3BHMzN2YU9hOWJTeUhxU3ExakV1aDJOQ284TjJNbVViSXc2Qk9xTzFLR0MySjBuTWNHdnNoLTNsVHY?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWDJya09VWDkwWjVCcVBTampTc1NGam5TcmJFQ3UtTkRVaVh6RGItM1Z5cUV6T2pIZ0p4S0dGM01uaUgtWm1fSVJ3dlYtSUVvVC1RWVJJZ25NYkFVR0ZTRWVENVpxU0sySi16WEU0S2ZfNnExcTJOb3Y5V0hQSFVzSXZHUkdSd29fenlmTzJ1cDkyWUp5VnhWbFRiZ0RPdjZoelAyaUFYWk5MS2VYNGtaT2tWWEdScFZicUN3eDFfcXlrSFVFX0ZzWFJKOGwzMldpbnc?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Puebla state government denies hack after staff data offered for sale",
+      "summary": "The Exiliados group claimed on X to have stolen information on Puebla state public servants, and a user linked to it offered on a criminal forum a database said to hold state workers' tax IDs, phone numbers, addresses, positions and salaries, Capital Puebla reported on 28 December 2026; the offer gave no volume or method. Cabinet coordinator José Luis García Parra said that day there was no evidence the state's technology infrastructure had been breached: analysis of a sample found 21 asset declarations from November 2026 and four filing receipts, and officials are checking whether they came from an internal platform or from versions open to public consultation. A review of web application firewall logs and servers, also prompted by a separate claim against the CFDI invoicing portal, found no malicious files."
+    },
+    "fr": {
+      "title": "Puebla : le gouvernement de l'État dément un piratage après la mise en vente de données",
+      "summary": "Le groupe Exiliados a affirmé sur X avoir volé des informations sur des fonctionnaires de l'État de Puebla, et un utilisateur qui lui est lié a proposé sur un forum criminel une base présentée comme contenant les identifiants fiscaux, téléphones, adresses, postes et salaires d'agents de l'État, selon Capital Puebla le 28 décembre 2026 ; l'annonce ne précisait ni volume ni méthode. Le coordinateur du cabinet, José Luis García Parra, a déclaré le même jour qu'aucun élément ne montrait une intrusion dans l'infrastructure technologique de l'État : l'analyse d'un échantillon a mis au jour 21 déclarations de patrimoine de novembre 2026 et quatre accusés de dépôt, dont l'origine, plateforme interne ou versions ouvertes à la consultation publique, est en cours de vérification. Un examen des journaux du pare-feu applicatif et des serveurs, mené aussi après une autre revendication visant le portail de facturation CFDI, n'a trouvé aucun fichier malveillant."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:23.934Z",
+  "createdAt": "2026-12-29T05:51:23.935Z",
+  "updatedAt": "2026-12-29T05:51:23.935Z"
+}

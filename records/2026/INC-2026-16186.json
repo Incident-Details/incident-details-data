@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-16186",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-zurich-life-japan",
+    "hash": "d2e0660f3064e15cba72b962632ddcde33a2079bdf8063a778ed48536bfbf332"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Zurich Life Japan"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51884",
+      "name": "Zurich Life Japan"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/28/57179.html",
+    "https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225"
+  ],
+  "texts": {
+    "en": {
+      "title": "Zurich Life Japan: up to 1.5 million customer and agent records leaked",
+      "summary": "Japanese life insurer Zurich Life (チューリッヒ生命) said on 25 December 2026 that a third party had gained unauthorised access to its systems, detected on 22 December, and that up to 1.5 million records (a count of records, not people) had leaked: policy and customer numbers, names, dates of birth, phone numbers, addresses and email addresses of current and former policyholders, insureds, beneficiaries and applicants, and agent codes and registration numbers of sales agents. It says bank account and card data, My Number and health information were not included. It shut its customer site Z-Life and agent portal Z-Navi on 22 December and reported to the police; ScanNetSecurity reports the access lasted from the evening of 21 December to the afternoon of 22 December. The cause is under investigation."
+    },
+    "fr": {
+      "title": "Zurich Life Japon : jusqu'à 1,5 million de dossiers de clients et d'agents ont fuité",
+      "summary": "L'assureur vie japonais Zurich Life (チューリッヒ生命) a annoncé le 25 décembre 2026 qu'un tiers avait accédé sans autorisation à ses systèmes, ce qu'elle a détecté le 22 décembre, et que jusqu'à 1,5 million d'enregistrements (un nombre d'enregistrements, pas de personnes) avaient fuité : numéros de contrat et de client, noms, dates de naissance, numéros de téléphone, adresses postales et électroniques d'assurés, de bénéficiaires, d'anciens clients et de demandeurs, ainsi que codes et numéros d'enregistrement d'agents commerciaux. Elle affirme que les données bancaires et de carte, le numéro My Number et les informations de santé ne sont pas concernés. Elle a fermé son espace client Z-Life et son portail d'agents Z-Navi le 22 décembre et a porté plainte ; selon ScanNetSecurity, l'accès a duré du soir du 21 décembre à l'après-midi du 22 décembre. La cause fait l'objet d'une enquête."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:20.955Z",
+  "createdAt": "2026-12-29T05:51:20.956Z",
+  "updatedAt": "2026-12-29T05:51:20.956Z"
+}

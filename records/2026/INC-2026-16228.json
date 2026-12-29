@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16228",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:ilsole24ore",
+    "hash": "3c5c965f52713f72122c63d1eb4f3e4aa87a03d9e6b29c91a646ec912b1ee1e7"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "Il Sole 24 Ore"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51921",
+      "name": "Il Sole 24 Ore"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|Il Sole 24 Ore"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Il Sole 24 Ore ransomware attack (Wasp, 2026)",
+      "summary": "Il Sole 24 Ore was named on the Wasp data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Il Sole 24 Ore (Wasp, 2026)",
+      "summary": "Il Sole 24 Ore a été désigné sur le site de fuite (extorsion) du groupe Wasp le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:09.343Z",
+  "updatedAt": "2026-12-29T05:52:09.343Z"
+}

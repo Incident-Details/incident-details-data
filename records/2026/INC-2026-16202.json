@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16202",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-sky-labs",
+    "hash": "3b60ccdbd26597b10a7934c90484a40a2d3cc779d2204c519dd1750a76b40f59"
+  },
+  "disclosedOn": "2026-12-27",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 343
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Sky Labs"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51898",
+      "name": "Sky Labs"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210525"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sky Labs: 343 patient reports leaked from medical-device maker",
+      "summary": "Sky Labs, a South Korean maker of ring-type wearable blood-pressure monitors (CART BP), said in an apology notice reported by Daily Secu on 27 December 2026 that routine security monitoring on 23 December found that data had leaked through abnormal outside access, and that 343 patient reports were taken. It says the reports do not contain patient names and cannot on their own identify a person or a medical institution, but it is checking for possible secondary harm. It blocked the access, patched the vulnerability involved and reported to KISA; the point of entry, the vulnerability and the health data in the reports have not been disclosed."
+    },
+    "fr": {
+      "title": "Sky Labs : 343 rapports de patients volés chez un fabricant de dispositifs médicaux",
+      "summary": "Sky Labs, fabricant sud-coréen de tensiomètres portables en forme de bague (CART BP), a indiqué dans un avis d'excuses relayé par Daily Secu le 27 décembre 2026 qu'une surveillance de sécurité de routine avait révélé le 23 décembre une fuite de données due à un accès extérieur anormal, et que 343 rapports de patients avaient été dérobés. Selon elle, ces rapports ne contiennent pas le nom des patients et ne permettent pas à eux seuls d'identifier une personne ou un établissement de santé, mais elle vérifie l'éventualité de préjudices secondaires. Elle a bloqué l'accès, corrigé la vulnérabilité en cause et prévenu la KISA ; le point d'entrée, la vulnérabilité et les données de santé contenues dans les rapports n'ont pas été rendus publics."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:22.997Z",
+  "createdAt": "2026-12-29T05:51:22.998Z",
+  "updatedAt": "2026-12-29T05:51:22.998Z"
+}

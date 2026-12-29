@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16211",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-instytut-lacznosci",
+    "hash": "74d61a52f20bd307aec1142001504068f028dca81b7b4c0550336d9f82ed6cd6"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-09-15",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Instytut Łączności – Państwowy Instytut Badawczy"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51905",
+      "name": "Instytut Łączności – Państwowy Instytut Badawczy"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-dane-pracownikow-i-kontrahentow-instytutu-lacznosci"
+  ],
+  "texts": {
+    "en": {
+      "title": "Instytut Łączności: staff and contractor data hit at an IT supplier",
+      "summary": "Poland's National Institute of Telecommunications (Instytut Łączności – PIB), a state research institute supervised by the digital affairs minister, said in a data breach notice published at the end of December 2026 that the supplier maintaining its financial and accounting system was attacked on 15 September and that, three days later, the attacker encrypted data including a copy of the institute's accounting database, CyberDefence24 reported on 28 December. The institute cannot rule out that the data were read or copied: names, home addresses, tax numbers, employment details, work logins, bank account numbers and pay records from 2014 to 2025 of current and former staff, and contact, invoice and payment data of contractors, clients and tenants. It notified the data protection authority UODO and CSIRT NASK; the supplier has not been named."
+    },
+    "fr": {
+      "title": "Instytut Łączności : données d'agents et de cocontractants touchées chez un prestataire",
+      "summary": "L'Institut national des télécommunications polonais (Instytut Łączności – PIB), institut de recherche public placé sous la tutelle du ministre du Numérique, a indiqué dans une notice de violation de données publiée fin décembre 2026 que le prestataire chargé de son système financier et comptable avait été attaqué le 15 septembre et que, trois jours plus tard, l'attaquant avait chiffré des données, dont une copie de la base comptable de l'institut, selon CyberDefence24 le 28 décembre. L'institut ne peut exclure que ces données aient été lues ou copiées : noms, adresses personnelles, numéros fiscaux, informations d'emploi, identifiants professionnels, numéros de compte bancaire et historiques de paie de 2014 à 2025 des agents actuels et anciens, ainsi que les coordonnées et données de facturation et de paiement de cocontractants, clients et locataires. Il a notifié l'autorité de protection des données UODO et le CSIRT NASK ; le prestataire n'a pas été nommé."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:24.031Z",
+  "createdAt": "2026-12-29T05:51:24.031Z",
+  "updatedAt": "2026-12-29T05:51:24.031Z"
+}

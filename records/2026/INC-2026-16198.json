@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-16198",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-maybank-singapore",
+    "hash": "ffeee2fa8063623969cf2ee4f3313371ad06db08f971ed18ee34bd8a69cf5087"
+  },
+  "disclosedOn": "2026-12-27",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "motive": "financial",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "figures": {
+    "peopleAffected": 1160
+  },
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Maybank Singapore"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51894",
+      "name": "Maybank Singapore"
+    }
+  ],
+  "references": [
+    "https://www.cnnindonesia.com/teknologi/20261228074643-185-1443477/maybank-singapura-kena-serangan-siber-dana-nasabah-rp32-m-raib",
+    "https://www.cnnindonesia.com/teknologi/20261228115049-185-1443570/maybank-singapura-kena-serangan-siber-layanan-di-ri-tak-terdampak",
+    "https://www.cnbcindonesia.com/tech/20261228095904-37-797625/internet-banking-maybank-bobol-duit-1160-nasabah-singapura-dicuri",
+    "https://www.cnbcindonesia.com/tech/20261228182727-37-797878/bank-di-singapura-tak-bisa-diakses-kena-hack",
+    "https://www.cnbcindonesia.com/tech/20261228144722-37-797766/nasib-nasabah-setelah-bank-dibobol-hacker-rampok-uang-rp-32-miliar",
+    "https://www.blognone.com/node/152500",
+    "https://mustsharenews.com/maybank-cyberattack/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Maybank Singapore: S$227,000 taken from 138 web-banking customers",
+      "summary": "Maybank said it detected unusual activity and transactions in some individual customers' accounts on its Maybank2u SG web banking platform on 24 December 2026 and restricted access to the platform from 25 December. It later said about 1,160 customers had unauthorised activity in their accounts, 138 of whom had unauthorised fund transfers totalling S$227,000, which it will reimburse. The mobile app, cards and ATMs stayed available but transfer limits were cut; Maybank is investigating with the Monetary Authority of Singapore, the Cyber Security Agency and the police, and MAS said it was closely following up. Maybank has not said how the accounts were accessed; Maybank Indonesia said its own systems were not affected."
+    },
+    "fr": {
+      "title": "Maybank Singapour : 227 000 dollars singapouriens soustraits à 138 clients",
+      "summary": "Maybank a indiqué avoir détecté le 24 décembre 2026 des activités et transactions inhabituelles sur les comptes de certains particuliers dans sa banque en ligne Maybank2u SG, dont elle a restreint l'accès à partir du 25 décembre. Elle a ensuite précisé qu'environ 1 160 clients avaient subi des opérations non autorisées sur leurs comptes, dont 138 des virements non autorisés totalisant 227 000 dollars singapouriens, qu'elle remboursera. L'application mobile, les cartes et les distributeurs sont restés disponibles mais les plafonds de virement ont été abaissés ; Maybank enquête avec l'Autorité monétaire de Singapour, la Cyber Security Agency et la police, et la MAS dit suivre l'affaire de près. Maybank n'a pas dit comment les comptes ont été atteints ; Maybank Indonésie affirme que ses propres systèmes ne sont pas touchés."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:22.448Z",
+  "createdAt": "2026-12-29T05:51:22.449Z",
+  "updatedAt": "2026-12-29T05:51:22.449Z"
+}

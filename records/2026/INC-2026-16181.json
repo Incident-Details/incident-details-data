@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16181",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-adesso",
+    "hash": "7af86ee7e7d79527709f38df832b056713c61063db36c2e3bd2d7a6c57a6527b"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "adesso"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51879",
+      "name": "adesso"
+    }
+  ],
+  "references": [
+    "https://www.adesso.de/de/news/presse/adesso-informiert-ueber-sicherheitsvorfall-im-zusammenhang-mit-projekt-tools.jsp",
+    "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html",
+    "https://borncity.com/blog/2026/12/27/it-dienstleister-adesso-opfer-eines-cyberangriffs-dezember-2026/"
+  ],
+  "texts": {
+    "en": {
+      "title": "adesso: cyberattack on project tools of its Mobile Solutions unit",
+      "summary": "German IT consultancy adesso said on 24 December 2026 that its internal IT had detected a cyberattack on 21 December on applications of its Mobile Solutions business unit, with log analysis pointing to first activity on 18 December. The affected systems are the Atlassian tools Jira and Confluence, run for the unit by an external provider, and Aurum, adesso's in-house tool for setting up project environments and managing access rights; adesso took Aurum offline, deactivated the affected Atlassian accounts and shut down Jira and Confluence. It says it does not yet know which data were accessed or taken, is investigating with an outside security firm, has informed the authorities (the BSI, the North Rhine-Westphalia LKA and data protection commissioner, a spokesperson told heise) and is notifying affected customers and employees. No attacker has been named."
+    },
+    "fr": {
+      "title": "adesso : cyberattaque contre les outils de projet de son unité Mobile Solutions",
+      "summary": "La société allemande de conseil informatique adesso a annoncé le 24 décembre 2026 que son service informatique avait détecté le 21 décembre une cyberattaque visant des applications de son unité Mobile Solutions, l'analyse des journaux faisant remonter les premières activités au 18 décembre. Sont touchés les outils Atlassian Jira et Confluence, exploités pour l'unité par un prestataire externe, et Aurum, l'outil interne d'adesso servant à créer les environnements de projet et à gérer les droits d'accès ; adesso a mis Aurum hors ligne, désactivé les comptes Atlassian concernés et arrêté Jira et Confluence. L'entreprise dit ne pas savoir encore quelles données ont été consultées ou emportées, enquête avec une société de sécurité extérieure, a informé les autorités (le BSI, l'office régional de police criminelle et la commissaire à la protection des données de Rhénanie-du-Nord-Westphalie, selon un porte-parole cité par heise) et prévient les clients et salariés concernés. Aucun attaquant n'a été nommé."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:20.466Z",
+  "createdAt": "2026-12-29T05:51:20.467Z",
+  "updatedAt": "2026-12-29T05:51:20.467Z"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-16176",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-11-kyowon-property",
+    "hash": "da1cbc09df2cb5005af197a92bb9dd81b296f9da4b74ac70c9c69a82e5595d52"
+  },
+  "eventKey": "chain:id-2026-12-03-spectra",
+  "disclosedOn": "2026-12-11",
+  "confirmedOn": "2026-12-11",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "responseStatus": "ongoing",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Kyowon Property"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51874",
+      "name": "Kyowon Property"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49032",
+      "name": "Spectra"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13584",
+      "source": "https://www.kyowonwells.com/Customer/NoticeView?nttId=532411",
+      "createdAt": "2026-12-29T05:51:19.836Z"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210529",
+    "https://www.kyowonwells.com/Customer/NoticeView?nttId=532411"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kyowon Wells: chat-support customers' names exposed in Spectra hack",
+      "summary": "Kyowon Property, which runs the Kyowon Wells home-appliance rental brand, said in a notice on 11 December 2026 that the systems of Spectra, the customer-consultation solution provider it had used, showed signs of having been hacked, and that customers who used its official Kakao chat support may be affected; the item concerned is their names, which it says were encrypted. It was told by Spectra on 9 December, is checking the scope with Spectra and says whether data actually leaked is still being established. Daily Secu reported the notice on 27 December; Spectra had reported unauthorised access to its servers to KISA earlier in December."
+    },
+    "fr": {
+      "title": "Kyowon Wells : noms de clients du chat exposés après le piratage de Spectra",
+      "summary": "Kyowon Property, qui exploite la marque de location d'électroménager Kyowon Wells, a indiqué dans un avis du 11 décembre 2026 que les systèmes de Spectra, le fournisseur de solution de relation client qu'elle utilisait, présentaient des signes de piratage et que les clients ayant utilisé son assistance officielle par chat Kakao pouvaient être concernés ; l'élément en cause est leur nom, chiffré selon elle. Elle a été prévenue par Spectra le 9 décembre, vérifie l'étendue avec Spectra et indique que la réalité de la fuite reste à établir. Daily Secu a relayé l'avis le 27 décembre ; Spectra avait signalé à la KISA un accès non autorisé à ses serveurs plus tôt en décembre."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:19.815Z",
+  "createdAt": "2026-12-29T05:51:19.816Z",
+  "updatedAt": "2026-12-29T05:51:19.816Z"
+}

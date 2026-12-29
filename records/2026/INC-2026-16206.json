@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-16206",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-dgfip-cadastre",
+    "hash": "14727729da3ac6b4de226cdfec8c34b43f3f65be3cbe6f39d32f869a7d306ca3"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true,
+    "service": "halted",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Direction Générale des Finances Publiques"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-02925",
+      "name": "Direction Générale des Finances Publiques"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/le-cadastre-francais-de-nouveau-pirate-bercy-confirme-un-vol-de-donnees/",
+    "https://frenchbreaches.com/alertes/dgfip-cyberattaque-cadastre-gouv-fr-vol-donnees-my7phxa07irze1ohmj8"
+  ],
+  "texts": {
+    "en": {
+      "title": "DGFiP: data stolen from the cadastre.gouv.fr portal",
+      "summary": "France's finance ministry confirmed on 28 December 2026 an intrusion into the cadastre portal cadastre.gouv.fr leading to data theft, Cyberattaque.org reported. Tax directorate DGFiP's teams detected it in the night of 23 to 24 December and suspended access to the portal on 24 December; user accounts, parcel and property data and information on owners may be concerned, and the ministry says personal and professional spaces on impots.gouv.fr are not affected. DGFiP reported the incident to ANSSI, plans to file a complaint and will inform those affected; no figures have been given. It follows two intrusions in summer 2026 and a CNIL formal notice to the ministry published on 10 December."
+    },
+    "fr": {
+      "title": "DGFiP : vol de données sur le portail cadastre.gouv.fr",
+      "summary": "Le ministère de l'Économie et des Finances a confirmé le 28 décembre 2026 une intrusion sur le portail cadastre.gouv.fr ayant conduit à un vol de données, selon Cyberattaque.org. Les équipes de la DGFiP l'ont détectée dans la nuit du 23 au 24 décembre et ont suspendu l'accès au portail le 24 décembre ; peuvent être concernés des comptes utilisateurs, des données parcellaires et immobilières et des informations sur les propriétaires, les espaces particulier et professionnel d'impots.gouv.fr n'étant pas touchés selon le ministère. La DGFiP a signalé l'incident à l'ANSSI, prévoit de porter plainte et informera les personnes concernées ; aucun chiffre n'a été communiqué. L'incident fait suite à deux intrusions à l'été 2026 et à une mise en demeure du ministère par la CNIL publiée le 10 décembre."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:23.459Z",
+  "createdAt": "2026-12-29T05:51:23.459Z",
+  "updatedAt": "2026-12-29T05:51:23.459Z"
+}

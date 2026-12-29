@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-16212",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-le-temps",
+    "hash": "fb216d83b2f3b1e388cb6d64b04e77767f9dfafb3c02437b2896967eff168b6d"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-27",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Le Temps"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51906",
+      "name": "Le Temps"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/le-quotidien-suisse-le-temps-confirme-une-cyberattaque/",
+    "https://frenchbreaches.com/alertes/le-temps-cyberattaque-fuite-donnees-abonnes-my7baq9can7bhthwrf",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRWgzX09ZS2N3MjBkUGRyOUJJZUl5TzJSaUQ0NGdPbDVYbDFPejhRWUNFMzBqVnNlVTVRX1ByNzVqMG00SHc1MFRnSW1OaFRLMm04QmhsNDBpd3I3dEVSTE1IWEpsMXJOdExsTnFsVmtuS0tHODFtTUh6SXFqaFBEYjBiVm5UcGpVM09mWg?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYkZST05CdnlqOUE0NG1QQ2RKQkFzZFpjV2hXYWlkMDhRcHRTT1A3R1JhUkpmV2NLdzhmNFY5aTh6cjVQd2NDQi04ak5ZQVk1d291T0dGYXA3RjFkUUlpNUZaTks3QTc3TVIwanRPa2xyVlI1TllBTEhXUlJxVTVxa1NMU3dTMm5GQWJmRDczV2doTzBy?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Le Temps: readers' names and emails compromised in website attack",
+      "summary": "Geneva-based daily Le Temps emailed readers on 28 December 2026 that a cyberattack had hit its website letemps.ch on the morning of 27 December and compromised personal data, namely first and last names and email addresses, Cyberattaque.org reported after obtaining the message. The newspaper says it fixed the security flaw once found, informed the competent authorities and warned of phishing messages posing as Le Temps about subscriptions or payments. It has not said how many people are affected or described the flaw."
+    },
+    "fr": {
+      "title": "Le Temps : noms et e-mails de lecteurs compromis lors d'une attaque du site",
+      "summary": "Le quotidien genevois Le Temps a informé ses lecteurs par courriel le 28 décembre 2026 qu'une cyberattaque avait visé son site letemps.ch le matin du 27 décembre et compromis des données personnelles, à savoir les noms, prénoms et adresses e-mail, selon Cyberattaque.org, qui s'est procuré le message. Le journal dit avoir corrigé la faille dès sa découverte, informé les autorités compétentes et met en garde contre des messages d'hameçonnage se faisant passer pour Le Temps au sujet d'abonnements ou de paiements. Il n'a ni indiqué le nombre de personnes touchées ni décrit la faille."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:24.125Z",
+  "createdAt": "2026-12-29T05:51:24.126Z",
+  "updatedAt": "2026-12-29T05:51:24.126Z"
+}

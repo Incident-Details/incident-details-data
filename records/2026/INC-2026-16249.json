@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16249",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:ibm",
+    "hash": "c4a1994a83b41153eacb0d68358e81eac987f522e764efaed1afcb129a98270f"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "IBM"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49480",
+      "name": "IBM"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|IBM"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "IBM ransomware attack (TheGentlemen, 2026)",
+      "summary": "IBM was named on the TheGentlemen data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre IBM (TheGentlemen, 2026)",
+      "summary": "IBM a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:11.411Z",
+  "updatedAt": "2026-12-29T05:52:11.411Z"
+}

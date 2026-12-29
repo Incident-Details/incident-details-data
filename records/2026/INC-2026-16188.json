@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16188",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-hotel-le-quartier-bercy-square",
+    "hash": "ba97d37db9da3cef5c36fb639f14388b0b6f85c7f0c057dcb5d4d5f80c9e793e"
+  },
+  "disclosedOn": "2026-12-26",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Hôtel Le Quartier Bercy Square"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51886",
+      "name": "Hôtel Le Quartier Bercy Square"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#hotel-le-quartier-bercy-square-2026-12-26",
+    "https://bonjourlafuite.eu.org/img/hotel-bercy-square.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hôtel Le Quartier Bercy Square: guests' booking data leaked at a provider",
+      "summary": "Hôtel Le Quartier Bercy Square emailed guests on 26 December 2026, in a notice published by the tracker Bonjour la fuite, that a computer security incident had recently hit one of its technical providers and led to a leak of personal data. Names, email addresses, phone numbers and some details of guests' bookings and stays may be concerned, the hotel says, warning of fake emails, SMS or WhatsApp messages asking guests to confirm a booking or pay. It has not named the provider or said how many guests are affected."
+    },
+    "fr": {
+      "title": "Hôtel Le Quartier Bercy Square : fuite de données de réservation chez un prestataire",
+      "summary": "L'Hôtel Le Quartier Bercy Square a informé ses clients par courriel le 26 décembre 2026, dans un message publié par le site de suivi Bonjour la fuite, qu'un incident de sécurité informatique avait récemment touché l'un de ses prestataires techniques et entraîné une fuite de données personnelles. Selon l'hôtel, peuvent être concernés les noms, adresses e-mail, numéros de téléphone et certaines informations sur les réservations et séjours ; il met en garde contre de faux e-mails, SMS ou messages WhatsApp invitant à confirmer une réservation ou à payer. Il n'a ni nommé le prestataire ni indiqué combien de clients sont touchés."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:21.146Z",
+  "createdAt": "2026-12-29T05:51:21.147Z",
+  "updatedAt": "2026-12-29T05:51:21.147Z"
+}

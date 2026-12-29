@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-16182",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-eclipse-foundation",
+    "hash": "0b39fd31a3a6fd793036c57a171d32b5ea88ab7bab6b12644e74a3a8e6f8e60b"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials",
+    "integrity": "altered",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Eclipse Foundation"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51880",
+      "name": "Eclipse Foundation"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/eclipse-temurin",
+      "name": "Eclipse Temurin"
+    }
+  ],
+  "references": [
+    "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Eclipse Adoptium: bot accounts leak CI secrets, Temurin listing altered",
+      "summary": "Eclipse Adoptium, the Eclipse Foundation project that builds the Temurin Java runtime, confirmed a security incident on 24 December 2026, said it had rotated all affected secrets and took its download API offline as a precaution. According to SafeDep and StepSecurity, workflows run under its two bot accounts printed CI secrets into public GitHub Actions logs, among them the marketplace signing key and Artifactory, Docker Hub, Jenkins, Slack and Codecov credentials, and the adoptium-bot account merged a change that, for just over four minutes, pointed the Temurin 17 Linux x64 marketplace listing at an outside host with forged valid signatures. The researchers found no altered Temurin release files; how the accounts were taken over and who did it is not known."
+    },
+    "fr": {
+      "title": "Eclipse Adoptium : des comptes robots divulguent des secrets, une fiche Temurin modifiée",
+      "summary": "Eclipse Adoptium, le projet de la Fondation Eclipse qui produit l'environnement Java Temurin, a confirmé un incident de sécurité le 24 décembre 2026, indiqué avoir renouvelé tous les secrets concernés et mis hors ligne son API de téléchargement par précaution. Selon SafeDep et StepSecurity, des workflows exécutés sous ses deux comptes robots ont affiché des secrets d'intégration continue dans des journaux publics GitHub Actions, dont la clé de signature de la place de marché et des identifiants Artifactory, Docker Hub, Jenkins, Slack et Codecov, et le compte adoptium-bot a fusionné une modification qui, pendant un peu plus de quatre minutes, a fait pointer la fiche Temurin 17 Linux x64 vers un hôte externe avec des signatures falsifiées mais valides. Les chercheurs n'ont trouvé aucun fichier de version Temurin modifié ; on ignore comment les comptes ont été pris et par qui."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:20.567Z",
+  "createdAt": "2026-12-29T05:51:20.568Z",
+  "updatedAt": "2026-12-29T05:51:20.568Z"
+}

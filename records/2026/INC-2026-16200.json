@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16200",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-plusnet",
+    "hash": "fdca384f1dc60cafdc9319bc7403b688cc5f230e1e98ed6ae2b2689bf1b7d253"
+  },
+  "disclosedOn": "2026-12-27",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Plusnet"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51895",
+      "name": "Plusnet"
+    }
+  ],
+  "references": [
+    "https://www.plusnet.de/blog/2026/12/aktueller-sicherheitsvorfall",
+    "https://borncity.com/blog/2026/12/27/sicherheitsvorfall-datenabfluss-bei-plusnet/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Plusnet: intruders take customer data from its IT infrastructure",
+      "summary": "Plusnet, a Cologne-based telecoms provider for business customers that belongs to the EnBW group, told customers in a letter reported by Borns IT- und Windows-Blog on 27 December 2026 that unauthorised persons had accessed parts of its IT infrastructure and taken data, including customer data, and that it could not rule out misuse of confidential access information. In a post on 28 December, Plusnet said the outside access had been stopped, its access and telephony services were not significantly disrupted, its One Portal was deactivated, its own security-relevant passwords and credentials were replaced, the authorities were involved and it had filed a criminal complaint. It has not said when the attack happened, which data were taken or how many customers are affected."
+    },
+    "fr": {
+      "title": "Plusnet : des intrus emportent des données clients de son infrastructure",
+      "summary": "Plusnet, opérateur de télécommunications de Cologne pour les entreprises appartenant au groupe EnBW, a indiqué à ses clients dans un courrier relayé par le blog de Günter Born le 27 décembre 2026 que des personnes non autorisées avaient accédé à des parties de son infrastructure informatique et emporté des données, dont des données clients, et qu'il ne pouvait exclure un usage abusif d'informations d'accès confidentielles. Dans un message du 28 décembre, Plusnet a précisé que l'accès extérieur avait été stoppé, que ses services d'accès et de téléphonie n'avaient pas été sensiblement perturbés, que son One Portal était désactivé, que ses propres mots de passe et identifiants sensibles avaient été remplacés, que les autorités étaient saisies et qu'il avait porté plainte. Il n'a pas dit quand l'attaque a eu lieu, quelles données ont été prises ni combien de clients sont concernés."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:22.638Z",
+  "createdAt": "2026-12-29T05:51:22.638Z",
+  "updatedAt": "2026-12-29T05:51:22.638Z"
+}

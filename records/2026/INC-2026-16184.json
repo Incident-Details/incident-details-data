@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16184",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-urzad-miasta-krakowa",
+    "hash": "bad648b426bf4df592fe502b62b082ff21fff8291a0012a90621e3f3f4a4d8ef"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-23",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Urząd Miasta Krakowa"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51882",
+      "name": "Urząd Miasta Krakowa"
+    }
+  ],
+  "references": [
+    "https://www.krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_i_dostepnosci_uslug_miejskich.html",
+    "https://sekurak.pl/chyba-najwiekszy-cyberatak-na-krakow-ever-wiekszosc-elektronicznych-uslug-magistratu-pozostaje-niedostepna/",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-urzad-miasta-krakowa-audytorzy-ostrzegali-przed-zagrozeniem"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kraków City Hall cuts off the internet after a cyberattack",
+      "summary": "Kraków City Hall (Urząd Miasta Krakowa) said it was hit by a cyberattack on 23 and 24 December 2026, identified it on the morning of 24 December and, in agreement with CSIRT NASK, disconnected its IT infrastructure from the internet. Issuing documents and decisions, payments at its cash desks, email and phone contact were limited or unavailable, civil-registry services were cut back and several mKraków app services, including the Karta Krakowska and period tickets, stopped working. In its update of 29 December the city said it had found no sign of encryption or mass destruction of data but could not rule out that residents' personal data were in what the attacker sent out; CSIRT NASK, the police and the Central Cybercrime Bureau (CBZC) are involved, and no restoration date has been given."
+    },
+    "fr": {
+      "title": "La mairie de Cracovie se coupe d'internet après une cyberattaque",
+      "summary": "La mairie de Cracovie (Urząd Miasta Krakowa) a indiqué avoir été visée par une cyberattaque les 23 et 24 décembre 2026, l'avoir détectée le matin du 24 décembre et avoir, en accord avec le CSIRT NASK, déconnecté son infrastructure informatique d'internet. La délivrance de documents et de décisions, les paiements aux guichets, le courrier électronique et le contact téléphonique ont été limités ou interrompus, l'état civil fonctionne au ralenti et plusieurs services de l'application mKraków, dont la Karta Krakowska et les abonnements de transport, ont cessé de fonctionner. Dans sa mise à jour du 29 décembre, la ville dit n'avoir constaté ni chiffrement ni destruction massive de données, mais ne peut exclure que des données personnelles d'habitants figurent parmi ce que l'attaquant a envoyé ; le CSIRT NASK, la police et le Bureau central de lutte contre la cybercriminalité (CBZC) sont mobilisés, et aucune date de rétablissement n'a été donnée."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:20.762Z",
+  "createdAt": "2026-12-29T05:51:20.763Z",
+  "updatedAt": "2026-12-29T05:51:20.763Z"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-16203",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-viva-republica",
+    "hash": "344a3ac44a76f458c502ef3410ef5614c80b06d571ebcf1a868085bd99a3f8e1"
+  },
+  "disclosedOn": "2026-12-27",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-401",
+      "ICE-104"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Viva Republica"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51899",
+      "name": "Viva Republica"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51900",
+      "name": "Nightfall AI"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210519",
+    "https://www.boannews.com/news/articleView.html?idxno=148253",
+    "https://toss.im/notices/26426"
+  ],
+  "texts": {
+    "en": {
+      "title": "Toss: staff and partner employees' data viewed via a security vendor's key",
+      "summary": "Viva Republica, the operator of Toss, said in a notice on 27 December 2026 that a breach at a security-solution provider it uses led to a secondary intrusion of its own systems: between 04:47 and 09:30 on 24 December an attacker used an access key Toss had issued to that provider to enter its internal work tools and view personal data of employees of Toss affiliates and of partner companies (names, company names, work emails, profile photos and internal numbers or account IDs). Toss says it learned of it from the provider's notice that afternoon, cut the integration, revoked the key, blocked suspect IPs and reported to the Personal Information Protection Commission and KISA, and has found no sign that the Toss app or its financial systems were breached. Daily Secu and Boan News name the provider as the US data-loss-prevention firm Nightfall AI, which Toss's notice does not, and report 4,507 people affected."
+    },
+    "fr": {
+      "title": "Toss : données de salariés et de partenaires consultées via la clé d'un prestataire",
+      "summary": "Viva Republica, l'exploitant de Toss, a indiqué dans un avis du 27 décembre 2026 que la compromission d'un fournisseur de solutions de sécurité qu'il utilise avait entraîné une intrusion secondaire dans ses propres systèmes : entre 4 h 47 et 9 h 30 le 24 décembre, un attaquant s'est servi d'une clé d'accès que Toss avait confiée à ce fournisseur pour entrer dans ses outils de travail internes et consulter des données personnelles de salariés des filiales de Toss et d'entreprises partenaires (noms, noms d'entreprise, e-mails professionnels, photos de profil et numéros internes ou identifiants de compte). Toss dit l'avoir appris par l'avis du fournisseur l'après-midi même, avoir coupé l'intégration, révoqué la clé, bloqué les IP suspectes et prévenu la Commission de protection des informations personnelles et la KISA, et n'avoir relevé aucun signe de compromission de l'application Toss ni de ses systèmes financiers. Daily Secu et Boan News désignent le fournisseur comme l'entreprise américaine de prévention des fuites de données Nightfall AI, que l'avis de Toss ne nomme pas, et font état de 4 507 personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:23.178Z",
+  "createdAt": "2026-12-29T05:51:23.178Z",
+  "updatedAt": "2026-12-29T05:51:23.178Z"
+}

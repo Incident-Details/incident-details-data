@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-16192",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-credit-saison",
+    "hash": "12af23359037ae51078688582a403bc9de706c23523b9226e1169ec353dc1daf"
+  },
+  "disclosedOn": "2026-12-27",
+  "occurredOn": "2026-11-28",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-104"
+    ]
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Credit Saison"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51888",
+      "name": "Credit Saison"
+    }
+  ],
+  "references": [
+    "https://www.saisoncard.co.jp/customer-support/information/20261227/",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTHlRSlIyUGduSk1rbXNhNFpWV1dxM3U3czBKN0dnWVUwNV9OeDUxa2xIT2lvZTdwOWlDUm85R2ZFQU12cEdsdUg3OVh1bzFWSHB6MmQ3aGcwc1FROHBaWGYwWGFjUFpySEFhTi1nTDkwREpnRWdsQTBHU05rNXB1OVFB?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Credit Saison: log data taken from an internal monitoring system",
+      "summary": "Japanese card issuer Credit Saison said on 27 December 2026 that on 24 December it had found unauthorised access to an internal system that monitors the operation of its systems, and that a third party had taken log data. It believes the intruder got in on 28 November using an embedded ID that had not been fully invalidated, added a plugin on 1 December in an apparently failed attempt to obtain cloud credentials, and retrieved logs between 17 and 21 December; the system was shut down and cut off on 24 December. Data that may have leaked includes 5,919 service and system tokens (Net Answer, SAISON ID and LINE tokens have been invalidated) and 1,562 customer identification numbers, plus a few encrypted names, addresses, email addresses and dates of birth, for Saison and UC card members; the company says the counts may overlap, that no card numbers, PINs or security codes were found to be leaked, and that it began notifying affected customers on 28 December."
+    },
+    "fr": {
+      "title": "Credit Saison : des journaux pris dans un système interne de supervision",
+      "summary": "L'émetteur de cartes japonais Credit Saison a indiqué le 27 décembre 2026 avoir constaté le 24 décembre un accès non autorisé à un système interne de supervision du fonctionnement de ses systèmes, et qu'un tiers avait pris des données de journalisation. Selon l'entreprise, l'intrus est entré le 28 novembre au moyen d'un identifiant intégré qui n'avait pas été entièrement invalidé, a ajouté un plugin le 1er décembre pour tenter, apparemment sans succès, d'obtenir des identifiants cloud, et a récupéré des journaux du 17 au 21 décembre ; le système a été arrêté et isolé le 24 décembre. Les données susceptibles d'avoir fuité comprennent 5 919 jetons de services et de systèmes (les jetons Net Answer, SAISON ID et LINE ont été invalidés) et 1 562 numéros d'identification de clients, ainsi que quelques noms, adresses, adresses électroniques et dates de naissance chiffrés, pour des titulaires de cartes Saison et UC ; l'entreprise précise que ces chiffres peuvent se recouper, qu'aucune fuite de numéros de carte, de codes PIN ou de cryptogrammes n'a été constatée, et qu'elle prévient les clients concernés depuis le 28 décembre."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:21.704Z",
+  "createdAt": "2026-12-29T05:51:21.705Z",
+  "updatedAt": "2026-12-29T05:51:21.705Z"
+}

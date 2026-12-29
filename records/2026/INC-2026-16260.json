@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16260",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:standardinsurance",
+    "hash": "975d76b30fde9fc47ad01f62bee2434590e4017cc602eccac9bcaacdbc184c9e"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "Standard Insurance Company"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-04076",
+      "name": "Standard Insurance Company"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|Standard Insurance"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Standard Insurance Company ransomware attack (Wasp, 2026)",
+      "summary": "Standard Insurance Company was named on the Wasp data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Standard Insurance Company (Wasp, 2026)",
+      "summary": "Standard Insurance Company a été désigné sur le site de fuite (extorsion) du groupe Wasp le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:12.484Z",
+  "updatedAt": "2026-12-29T05:52:12.484Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-16178",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-16-itochu-techno-solutions",
+    "hash": "6901700e5a63e23e7d3c37b9412cf74e1294a8626236a828ee5babe503e63ce2"
+  },
+  "disclosedOn": "2026-12-16",
+  "occurredOn": "2026-12-12",
+  "confirmedOn": "2026-12-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "ITOCHU Techno-Solutions"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51876",
+      "name": "ITOCHU Techno-Solutions"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/stagecrew",
+      "name": "StageCrew"
+    }
+  ],
+  "references": [
+    "https://scan.netsecurity.ne.jp/article/2026/12/28/57175.html",
+    "https://www.ctc-g.co.jp/news/release/20261216-02206.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "ITOCHU Techno-Solutions: StageCrew cloud service breached, credentials leaked",
+      "summary": "ITOCHU Techno-Solutions (CTC) said on 16 December 2026 that a suspicious IP address had accessed the environment of its StageCrew cloud service at about 4 am on 12 December and, later that day, a separate system belonging to one of the service's customers. After a monitoring alert it suspended StageCrew's AI and web services, then the whole service on 14 December; on 15 December it confirmed that some authentication credentials stored in the service had leaked, and it says customer information of current, former and trial users may also have leaked. CTC has not given a number of affected customers or a cause; it is contacting customers and asking them to change credentials, and says its other systems are separate and unaffected so far."
+    },
+    "fr": {
+      "title": "ITOCHU Techno-Solutions : le service cloud StageCrew piraté, des identifiants ont fuité",
+      "summary": "ITOCHU Techno-Solutions (CTC) a indiqué le 16 décembre 2026 qu'une adresse IP suspecte avait accédé vers 4 h le 12 décembre à l'environnement de son service cloud StageCrew puis, plus tard le même jour, au système distinct d'un client du service. Après une alerte de surveillance, elle a suspendu les services d'IA et web de StageCrew, puis tout le service le 14 décembre ; le 15 décembre, elle a confirmé la fuite d'une partie des identifiants stockés dans le service et indique que des informations de clients actuels, anciens ou en essai ont pu fuiter aussi. CTC n'a donné ni nombre de clients touchés ni cause ; elle contacte les clients en leur demandant de changer leurs identifiants et affirme que ses autres systèmes, séparés, ne sont pas touchés à ce stade."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:20.081Z",
+  "createdAt": "2026-12-29T05:51:20.082Z",
+  "updatedAt": "2026-12-29T05:51:20.082Z"
+}

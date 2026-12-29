@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16231",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:xefigrandlyon",
+    "hash": "70311b5b49d6f59ea7cadf0da0986e9d3a890946bcc4625f0b3c5066cba858e8"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "XEFI Grand Lyon SAS"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51924",
+      "name": "XEFI Grand Lyon SAS"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|XEFI Grand Lyon SAS"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "XEFI Grand Lyon SAS ransomware attack (Wasp, 2026)",
+      "summary": "XEFI Grand Lyon SAS was named on the Wasp data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre XEFI Grand Lyon SAS (Wasp, 2026)",
+      "summary": "XEFI Grand Lyon SAS a été désigné sur le site de fuite (extorsion) du groupe Wasp le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-28T12:00:00.000Z",
+  "createdAt": "2026-12-29T05:52:09.635Z",
+  "updatedAt": "2026-12-29T05:52:09.635Z"
+}

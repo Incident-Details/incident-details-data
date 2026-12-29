@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-16190",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-pan-pacific-international-holdings",
+    "hash": "9344b70d5f4c542b39fce9ad46ba390764555bdcfa65fcf5649a237ebe83de07"
+  },
+  "disclosedOn": "2026-12-26",
+  "occurredOn": "2026-10-17",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Pan Pacific International Holdings"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51063",
+      "name": "Pan Pacific International Holdings"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/majica",
+      "name": "majica"
+    }
+  ],
+  "references": [
+    "https://piyolog.hatenadiary.jp/entry/2026/12/28/005831",
+    "https://news.web.nhk/newsweb/na/nd-20261226de98193",
+    "https://www.majica-net.com/info_management_pdf/20261021131341_notice.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Pan Pacific International: majica points fraudulently granted via campaign system",
+      "summary": "Between 17 and 18 October 2026 someone sent unauthorised instructions to the system behind a majica points campaign of Don Quijote owner Pan Pacific International Holdings, granting about 45 million yen of points to some twenty accounts, of which about 18 million yen was spent in more than 30 stores, according to the press accounts gathered by piyolog. The company stopped instant point crediting early on 18 October and at the time described it as a malfunction. Tokyo's Metropolitan Police said on 26 December it had arrested nine people suspected of using the points to obtain about 3 million yen of goods, NHK reported; whoever breached the system has not been identified."
+    },
+    "fr": {
+      "title": "Pan Pacific International : des points majica attribués frauduleusement",
+      "summary": "Entre le 17 et le 18 octobre 2026, quelqu'un a envoyé des instructions non autorisées au système d'une campagne de points majica de Pan Pacific International Holdings, propriétaire des magasins Don Quijote, attribuant environ 45 millions de yens de points à une vingtaine de comptes, dont environ 18 millions ont été dépensés dans plus de 30 magasins, selon les récits de presse rassemblés par piyolog. L'entreprise a suspendu le crédit instantané des points tôt le 18 octobre et parlait alors d'un dysfonctionnement. La police métropolitaine de Tokyo a annoncé le 26 décembre l'arrestation de neuf personnes soupçonnées d'avoir utilisé ces points pour obtenir environ 3 millions de yens de marchandises, selon la NHK ; l'auteur de l'intrusion n'a pas été identifié."
+    }
+  },
+  "publishedAt": "2026-12-29T05:51:21.514Z",
+  "createdAt": "2026-12-29T05:51:21.515Z",
+  "updatedAt": "2026-12-29T05:51:21.515Z"
+}
