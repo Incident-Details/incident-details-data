@@ -6,17 +6,21 @@
     "hash": "4684ad6ca0e47b71b681959050c75fdcaf1e17d48abba64dd3be8bbc172357f8"
   },
   "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-26",
   "claim": {
     "claimedOn": "2026-12-24"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "professional-services"
+  ],
+  "countries": [
+    "FR"
   ],
   "tags": [
     "ransomware",
@@ -46,19 +50,20 @@
     "ransomlook": "anubis|Darrois Villey Maillot Brochier"
   },
   "references": [
-    "https://www.ransomlook.io/group/anubis"
+    "https://www.ransomlook.io/group/anubis",
+    "https://therecord.media/france-cyberattack-ransomware-anubis"
   ],
   "texts": {
     "en": {
-      "title": "Darrois Villey Maillot Brochier ransomware attack (Anubis, 2026)",
-      "summary": "Darrois Villey Maillot Brochier was named on the Anubis data-leak (extortion) site on 24 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Darrois Villey Maillot Brochier confirms cyberattack claimed by Anubis",
+      "summary": "The Anubis extortion group listed the Paris business law firm Darrois Villey Maillot Brochier on its leak site on 24 December 2026, as RansomLook recorded, claiming nearly one terabyte of data, including criminal-case documents, confidential contracts, financial transactions and M&A files, and threatening to publish it on 29 December; the claim has not been verified. In a cybersecurity notice on its website on 26 December, the firm confirmed it had been hit by a cyberattack, warned of people impersonating its partners, and told French media it had filed a criminal complaint and was contacting clients directly, The Record reported. The Paris prosecutor's office confirmed a criminal investigation. The firm has not confirmed that client data was taken."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Darrois Villey Maillot Brochier (Anubis, 2026)",
-      "summary": "Darrois Villey Maillot Brochier a été désigné sur le site de fuite (extorsion) du groupe Anubis le 24 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Darrois Villey Maillot Brochier confirme une cyberattaque revendiquée par Anubis",
+      "summary": "Le groupe d'extorsion Anubis a inscrit le cabinet d'avocats d'affaires parisien Darrois Villey Maillot Brochier sur son site de fuite le 24 décembre 2026, selon RansomLook, en revendiquant près d'un téraoctet de données, dont des pièces de procédures pénales, des contrats confidentiels, des transactions financières et des dossiers de fusions-acquisitions, et en menaçant de les publier le 29 décembre ; la revendication n'a pas été vérifiée. Dans un avis de cybersécurité publié sur son site le 26 décembre, le cabinet a confirmé avoir été visé par une cyberattaque, a mis en garde contre des personnes usurpant l'identité de ses associés et a indiqué à la presse française avoir porté plainte et contacter directement ses clients, selon The Record. Le parquet de Paris a confirmé qu'une enquête pénale est ouverte. Le cabinet n'a pas confirmé de vol de données de clients."
     }
   },
   "publishedAt": "2026-12-24T12:00:00.000Z",
   "createdAt": "2026-12-25T05:53:15.845Z",
-  "updatedAt": "2026-12-25T05:53:15.845Z"
+  "updatedAt": "2026-12-29T07:00:00.000Z"
 }

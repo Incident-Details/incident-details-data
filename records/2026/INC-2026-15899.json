@@ -6,23 +6,31 @@
     "hash": "eb47e5e802ef5a97e5104d744c6f4b628a2e960027dd8265f962254e4ceddb5d"
   },
   "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-23",
   "claim": {
     "claimedOn": "2026-12-25"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "public-administration"
+  ],
+  "countries": [
+    "PL"
   ],
   "tags": [
     "ransomware",
     "leak-site",
     "qilin"
   ],
+  "harm": {
+    "disrupted": true
+  },
   "victim": {
     "name": "Centrum Usług Logistycznych"
   },
@@ -46,19 +54,20 @@
     "ransomlook": "qilin|Centrum Usług Logistycznych"
   },
   "references": [
-    "https://www.ransomlook.io/group/qilin"
+    "https://www.ransomlook.io/group/qilin",
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/atak-ransomware-na-centrum-uslug-logistycznych-zaszyfrowano-dane"
   ],
   "texts": {
     "en": {
-      "title": "Centrum Usług Logistycznych ransomware attack (Qilin, 2026)",
-      "summary": "Centrum Usług Logistycznych was named on the Qilin data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Centrum Usług Logistycznych: ransomware encrypts main server",
+      "summary": "Centrum Usług Logistycznych (CUL), a state budgetary entity under Poland's interior ministry that runs hotel and training centres and the Warsaw-Babice airport, said in a statement dated 23 December 2026 that a ransomware attack on 18 December encrypted files on its main server, including accounting-system data such as company names, tax numbers, addresses, bank account numbers and transfer details, CyberDefence24 reported. On 19 December it said it could not rule out that partners' data had been disclosed; it reported the incident to CERT Polska, the data protection authority UODO and the police, and is rebuilding the accounting system on a new server. The Qilin group listed CUL on its leak site on 25 December, as RansomLook recorded; data theft has not been confirmed."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Centrum Usług Logistycznych (Qilin, 2026)",
-      "summary": "Centrum Usług Logistycznych a été désigné sur le site de fuite (extorsion) du groupe Qilin le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Centrum Usług Logistycznych : un rançongiciel chiffre son serveur principal",
+      "summary": "Centrum Usług Logistycznych (CUL), établissement budgétaire public relevant du ministère polonais de l'Intérieur, qui gère des centres d'hébergement et de formation et l'aéroport de Varsovie-Babice, a indiqué dans un communiqué daté du 23 décembre 2026 qu'une attaque par rançongiciel survenue le 18 décembre avait chiffré des fichiers de son serveur principal, dont des données du système comptable comme les noms de sociétés, numéros fiscaux, adresses, numéros de compte bancaire et détails de virements, selon CyberDefence24. Le 19 décembre, il disait ne pas pouvoir exclure une divulgation de données de partenaires ; il a signalé l'incident au CERT Polska, à l'autorité de protection des données UODO et à la police, et reconstruit le système comptable sur un nouveau serveur. Le groupe Qilin a inscrit le CUL sur son site de fuite le 25 décembre, selon RansomLook ; aucun vol de données n'est confirmé."
     }
   },
   "publishedAt": "2026-12-25T12:00:00.000Z",
   "createdAt": "2026-12-26T05:51:27.573Z",
-  "updatedAt": "2026-12-26T05:51:27.573Z"
+  "updatedAt": "2026-12-29T07:00:00.000Z"
 }

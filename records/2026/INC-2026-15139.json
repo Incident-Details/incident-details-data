@@ -28,7 +28,8 @@
   "harm": {
     "data": "stolen",
     "sensitivity": "basic",
-    "disrupted": true
+    "disrupted": true,
+    "downstreamOrgs": 9
   },
   "victim": {
     "name": "NTT West"
@@ -43,19 +44,20 @@
   "references": [
     "https://piyolog.hatenadiary.jp/entry/2026/12/15/074222",
     "https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf",
-    "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf"
+    "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf",
+    "https://scan.netsecurity.ne.jp/article/2026/12/29/57189.html"
   ],
   "texts": {
     "en": {
       "title": "NTT West: certificates of about 120,000 people leaked from university service",
-      "summary": "NTT West said on 11 December 2026 that it had judged it likely that a third party had gained unauthorised access to its Certificate Issuance Service, which lets students and graduates of universities and other schools order enrolment and graduation certificates online and print them at convenience stores, and that it had stopped the service on 10 December after finding suspicious access logs. In a second report on 17 December, NTT West said its investigation from 14 December had confirmed that a cyberattack exploited a vulnerability in the service's system and that certificates were leaked: parts of the PDF certificates, such as enrolment, graduation and transcript certificates, issued by nine universities to about 120,000 people who had used the service. It has not named the universities, which it says it will do once they are ready, or given a restart date. Several universities, among them Kindai and Nagoya, had earlier told students that their certificates might have leaked, according to the Japanese tracker piyolog."
+      "summary": "NTT West said on 11 December 2026 that it had judged it likely that a third party had gained unauthorised access to its Certificate Issuance Service, which lets students and graduates of universities and other schools order enrolment and graduation certificates online and print them at convenience stores, and that it had stopped the service on 10 December after finding suspicious access logs. In a second report on 17 December, NTT West said its investigation from 14 December had confirmed that a cyberattack exploited a vulnerability in the service's system and that certificates were leaked: parts of the PDF certificates, such as enrolment, graduation and transcript certificates, issued by nine universities to about 120,000 people who had used the service. In a third report on 23 December, NTT West named the nine universities: Aichi Gakuin, Osaka University of Economics, Kanazawa Institute of Technology, Kansai, Tokyo, Doshisha, Nagasaki, Nagoya and Rikkyo; it has given no restart date. Several universities, among them Kindai and Nagoya, had earlier told students that their certificates might have leaked, according to the Japanese tracker piyolog."
     },
     "fr": {
       "title": "NTT West : les certificats d'environ 120 000 personnes ont fuité de son service universitaire",
-      "summary": "NTT West a indiqué le 11 décembre 2026 avoir jugé probable qu'un tiers ait accédé sans autorisation à son service de délivrance de certificats, qui permet aux étudiants et diplômés d'universités et d'autres établissements de commander en ligne des certificats de scolarité ou de diplôme et de les imprimer en supérette, et avoir arrêté le service le 10 décembre après avoir repéré des journaux d'accès suspects. Dans un deuxième communiqué, le 17 décembre, NTT West a précisé que son enquête, menée à partir du 14 décembre, avait établi qu'une cyberattaque avait exploité une vulnérabilité du système du service et que des certificats avaient fuité : une partie des certificats PDF (scolarité, diplôme, relevés de notes) délivrés par neuf universités à environ 120 000 personnes ayant utilisé le service. Elle n'a pas nommé les universités, ce qu'elle fera une fois celles-ci prêtes, ni donné de date de reprise. Plusieurs universités, dont Kindai et Nagoya, avaient auparavant informé leurs étudiants d'une possible fuite de leurs certificats, selon le site de suivi japonais piyolog."
+      "summary": "NTT West a indiqué le 11 décembre 2026 avoir jugé probable qu'un tiers ait accédé sans autorisation à son service de délivrance de certificats, qui permet aux étudiants et diplômés d'universités et d'autres établissements de commander en ligne des certificats de scolarité ou de diplôme et de les imprimer en supérette, et avoir arrêté le service le 10 décembre après avoir repéré des journaux d'accès suspects. Dans un deuxième communiqué, le 17 décembre, NTT West a précisé que son enquête, menée à partir du 14 décembre, avait établi qu'une cyberattaque avait exploité une vulnérabilité du système du service et que des certificats avaient fuité : une partie des certificats PDF (scolarité, diplôme, relevés de notes) délivrés par neuf universités à environ 120 000 personnes ayant utilisé le service. Le 23 décembre (troisième communiqué), elle les a nommées : Aichi Gakuin, Osaka University of Economics, Kanazawa Institute of Technology, Kansai, Tokyo, Doshisha, Nagasaki, Nagoya et Rikkyo ; aucune date de reprise n'est fixée. Plusieurs universités, dont Kindai et Nagoya, avaient auparavant informé leurs étudiants d'une possible fuite de leurs certificats, selon le site japonais piyolog."
     }
   },
   "publishedAt": "2026-12-21T05:51:23.679Z",
   "createdAt": "2026-12-21T05:51:23.679Z",
-  "updatedAt": "2026-12-22T07:00:00.000Z"
+  "updatedAt": "2026-12-29T07:00:00.000Z"
 }

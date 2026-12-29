@@ -6,11 +6,16 @@
     "hash": "0572a8d2950e450caf3f809723c6d70d557e584de739919bbc7400eb788cf7bc"
   },
   "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
   "claim": {
-    "claimedOn": "2026-12-28"
+    "claimedOn": "2026-12-28",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-28",
+    "responseSource": "https://www.boannews.com/news/articleView.html?idxno=148270",
+    "checkedOn": "2026-12-29"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
@@ -18,11 +23,17 @@
   "sectors": [
     "manufacturing"
   ],
+  "countries": [
+    "KR"
+  ],
   "tags": [
     "ransomware",
     "leak-site",
     "incransom"
   ],
+  "harm": {
+    "data": "stolen"
+  },
   "victim": {
     "name": "GC Biopharma"
   },
@@ -46,19 +57,21 @@
     "ransomlook": "inc ransom|GC Biopharma"
   },
   "references": [
-    "https://www.ransomlook.io/group/inc%20ransom"
+    "https://www.ransomlook.io/group/inc%20ransom",
+    "https://www.boannews.com/news/articleView.html?idxno=148270",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210552"
   ],
   "texts": {
     "en": {
-      "title": "GC Biopharma ransomware attack (Inc Ransom, 2026)",
-      "summary": "GC Biopharma was named on the Inc Ransom data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "GC Biopharma confirms internal documents taken after Inc Ransom claim",
+      "summary": "The ransomware group Inc Ransom listed GC Biopharma (GC Green Cross) on its leak site on 28 December 2026, claiming to have taken 1.72 TB of data, some 2.39 million files, including drug-development, manufacturing and quality documents; it posted sample images and set a deadline of about two weeks, Boan News and Daily Secu reported. GC Biopharma said on 28 December that it had confirmed that some internal business documents leaked in an outside cyberattack, but that it has found no sign so far that personal data, core manufacturing technology or partners' confidential material were taken, and that the attackers' figures are not verified. It says it fixed the weak points at once and is investigating the scope with a security firm."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre GC Biopharma (Inc Ransom, 2026)",
-      "summary": "GC Biopharma a été désigné sur le site de fuite (extorsion) du groupe Inc Ransom le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "GC Biopharma confirme le vol de documents internes revendiqué par Inc Ransom",
+      "summary": "Le groupe de rançongiciel Inc Ransom a inscrit GC Biopharma (GC Green Cross) sur son site de fuite le 28 décembre 2026, affirmant avoir dérobé 1,72 To de données, soit environ 2,39 millions de fichiers, dont des documents de développement de médicaments, de fabrication et de qualité ; il a publié des captures en échantillon et fixé un délai d'environ deux semaines, selon Boan News et Daily Secu. GC Biopharma a déclaré le 28 décembre avoir confirmé la fuite d'une partie de ses documents internes lors d'une cyberattaque extérieure, mais n'avoir relevé à ce stade aucun signe de vol de données personnelles, de technologies de fabrication essentielles ou de documents confidentiels de partenaires, et que les chiffres des attaquants ne sont pas vérifiés. L'entreprise dit avoir aussitôt corrigé les points faibles et enquêter sur l'étendue avec une société de sécurité."
     }
   },
   "publishedAt": "2026-12-28T12:00:00.000Z",
   "createdAt": "2026-12-28T05:53:06.500Z",
-  "updatedAt": "2026-12-28T05:53:06.500Z"
+  "updatedAt": "2026-12-29T07:00:00.000Z"
 }
