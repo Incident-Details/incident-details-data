@@ -1,0 +1,72 @@
+{
+  "id": "INC-2026-16278",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-engie-belgium",
+    "hash": "380c2a8010c7e348799a4189580a58a9dcb28d44725765d189c2079e88d50e74"
+  },
+  "eventKey": "chain:id-2026-12-23-basware",
+  "disclosedOn": "2026-12-26",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Engie Belgium"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51644",
+      "name": "Engie Belgium"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51640",
+      "name": "Basware"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15952",
+      "source": "https://www.engie.be/fr/professionals/support/faq/facture/basware-securite/",
+      "createdAt": "2026-12-30T05:54:25.383Z"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa0o1R052V2RMdzZaNkZ5XzBNOWZNOUVaTTl3NFduaFdSVDZWc2pzeERHcVozU2xDcUxsYkUzZUVjMURicV90c2Q1eEdNT3VRVHBZREhCcjhCcmE4aVlhTDlKQkY4dlFVUDR5VTE0QlY3bURJLU5EQUxycGdXMDFzT29wdl94NVNLX2JlVnd0S0NsbUFIN0FyclRKb1FpbkdpaHc?oc=5",
+    "https://www.engie.be/fr/professionals/support/faq/facture/basware-securite/",
+    "https://frenchbreaches.com/blog/engie-belgique-cyberattaque-facturation-electronique-donnees-clients",
+    "https://insight.tmcnet.com/insight/data-breach-at-basware-triggers-invoice-fraud-warnings-f56420"
+  ],
+  "texts": {
+    "en": {
+      "title": "Engie Belgium: e-invoices suspended after Basware attack",
+      "summary": "Engie Belgium says on its customer-service site that a security incident occurred on 18 December 2026 at Basware, the partner that sends its electronic invoices over the Peppol network, and that Engie's own systems were not hit. As a precaution it suspended sending those invoices, restored the connection and resumed delivery on 24 December, so some invoices may arrive late; direct debits are unaffected. It says it is still examining whether customer data is concerned and urges customers to check amounts, payment references and bank account numbers on invoices received since 18 December, as TMC Insight on 26 December and FrenchBreaches on 27 December reported."
+    },
+    "fr": {
+      "title": "Engie Belgique : e-factures suspendues après l'attaque de Basware",
+      "summary": "Engie Belgique indique sur son site de service clients qu'un incident de sécurité s'est produit le 18 décembre 2026 chez Basware, le partenaire qui envoie ses factures électroniques via le réseau Peppol, et que ses propres systèmes n'ont pas été touchés. Par précaution, elle a suspendu l'envoi de ces factures, rétabli la connexion et repris les envois le 24 décembre, si bien que certaines factures peuvent arriver en retard ; les domiciliations ne sont pas affectées. Elle dit examiner encore si des données de clients sont concernées et invite à vérifier montant, communication et numéro de compte des factures reçues depuis le 18 décembre, comme l'ont rapporté TMC Insight le 26 décembre et FrenchBreaches le 27 décembre."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:25.378Z",
+  "createdAt": "2026-12-30T05:54:25.378Z",
+  "updatedAt": "2026-12-30T05:54:25.378Z"
+}

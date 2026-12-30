@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16326",
+  "state": "published",
+  "source": {
+    "key": "rl:dark-project:howardmccray",
+    "hash": "8dbe85657ec2a73d8e78a0dca7c41d473ac0a1c81c114be0ca206c1fa3e3aeef"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "darkproject"
+  ],
+  "victim": {
+    "name": "Howard McCray"
+  },
+  "actorNames": [
+    "Dark Project"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52025",
+      "name": "Howard McCray"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01435",
+      "name": "Dark Project",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "dark project|Howard McCray"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/dark%20project"
+  ],
+  "texts": {
+    "en": {
+      "title": "Howard McCray ransomware attack (Dark Project, 2026)",
+      "summary": "Howard McCray was named on the Dark Project data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Howard McCray (Dark Project, 2026)",
+      "summary": "Howard McCray a été désigné sur le site de fuite (extorsion) du groupe Dark Project le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:11.955Z",
+  "updatedAt": "2026-12-30T05:55:11.955Z"
+}

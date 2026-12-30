@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16273",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-tmaxsoft",
+    "hash": "6efb1adce217348b21d0191ebd646f87f06218fb1d3e2fd9507056b88d9ac174"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "TmaxSoft"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51963",
+      "name": "TmaxSoft"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210530",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210531"
+  ],
+  "texts": {
+    "en": {
+      "title": "TmaxSoft: staff data possibly exposed through an affiliate's system",
+      "summary": "Enterprise software firm TmaxSoft said on 24 December 2026 that an affiliate, which it did not name, told it on 22 December that an outsider had queried the database of a web service the affiliate runs through its search function from about 11 pm on 21 December, and that TmaxSoft staff names, employee numbers, company emails, mobile numbers and hashed passwords may have leaked, DailySecu reported. TmaxSoft closed the site, revoked database access, changed passwords and reported to KISA. DailySecu notes that the timing, method and data match TmaxTibero's notice about its GTIMS system, but neither company has confirmed it is the same incident."
+    },
+    "fr": {
+      "title": "TmaxSoft : données d'employés peut-être exposées via un système d'une filiale",
+      "summary": "L'éditeur de logiciels d'entreprise TmaxSoft a indiqué le 24 décembre 2026 qu'une société affiliée, qu'il ne nomme pas, l'avait informé le 22 décembre qu'un tiers avait interrogé à partir de 23 h environ le 21 décembre la base d'un service web qu'elle exploite, via sa fonction de recherche, et que les noms, matricules, e-mails professionnels, numéros de portable et mots de passe hachés d'employés de TmaxSoft ont pu fuiter, selon DailySecu. TmaxSoft a fermé le site, retiré les accès à la base, changé les mots de passe et alerté la KISA. DailySecu relève que la date, la méthode et les données coïncident avec l'avis de TmaxTibero sur son système GTIMS, mais aucune des deux sociétés n'a confirmé qu'il s'agit du même incident."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:24.628Z",
+  "createdAt": "2026-12-30T05:54:24.628Z",
+  "updatedAt": "2026-12-30T05:54:24.628Z"
+}

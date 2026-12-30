@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-16297",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-neoteem",
+    "hash": "7cbf504802a29897277486713aa301e36ad85fc1e30e80fab674237d935d1970"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Neoteem"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51988",
+      "name": "Neoteem"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/lojii",
+      "name": "Lojii"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/lojii-neoteem-cyberattaque-syndic-immobilier-fuite-donnees-my7ht19hvbkhj1i2fq"
+  ],
+  "texts": {
+    "en": {
+      "title": "Neoteem: Lojii property-software users' emails stolen",
+      "summary": "A property-management firm using Lojii told its clients on 28 December 2026 that Neoteem, the Meylan-based publisher of this software for condominium managers and letting agents, suffered a security incident in the night of 21 to 22 December, FrenchBreaches reported. According to the investigation cited in the notice, email addresses of extranet accounts used at least once were extracted, while no theft of the hashed passwords or other data was found; fraudulent messages asking tenants or owners to pay rent or charges to a new bank account have already been reported. Neoteem detected the incident on the morning of 22 December, suspended some access, filed a complaint and notified the CNIL on 23 December, and restored all services on 24 December; the number of people concerned is unknown."
+    },
+    "fr": {
+      "title": "Neoteem : adresses e-mail d'utilisateurs du logiciel Lojii dérobées",
+      "summary": "Un cabinet immobilier utilisant Lojii a informé ses clients le 28 décembre 2026 que Neoteem, éditeur installé à Meylan de ce logiciel destiné aux syndics de copropriété et gestionnaires locatifs, avait subi un incident de sécurité dans la nuit du 21 au 22 décembre, selon FrenchBreaches. D'après les investigations citées dans la notification, les adresses e-mail des comptes extranet utilisés au moins une fois ont été extraites, sans vol constaté des mots de passe hachés ni d'autres données ; des messages frauduleux demandant de payer loyers ou charges sur un nouveau RIB ont déjà été signalés. Neoteem a détecté l'incident le matin du 22 décembre, suspendu certains accès, déposé plainte et notifié la CNIL le 23 décembre, puis rétabli tous les services le 24 décembre ; le nombre de personnes concernées est inconnu."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:27.863Z",
+  "createdAt": "2026-12-30T05:54:27.864Z",
+  "updatedAt": "2026-12-30T05:54:27.864Z"
+}

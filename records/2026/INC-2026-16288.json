@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-16288",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-bank-of-valletta",
+    "hash": "c9e49f763bf6b403b87d7be60cbf8ef0b8a79f1f33d9a71c208a32e58f96ed84"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "MT"
+  ],
+  "harm": {
+    "data": "exposed",
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Bank of Valletta"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51978",
+      "name": "Bank of Valletta"
+    }
+  ],
+  "references": [
+    "https://timesofmalta.com/article/bov-announces-data-breach-suspending-services-cyberattack-fears.1139159",
+    "https://timesofmalta.com/article/bov-extends-open-hours-prioritises-salaries-cybersecurity-incident.1139216",
+    "https://timesofmalta.com/article/bov-strongly-rebuts-ransomware-claim-says-no-customer-accounts.1139219"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bank of Valletta: customer data breach, online banking suspended",
+      "summary": "Bank of Valletta (BOV) suspended some services late on 27 December 2026 over a suspected cybersecurity incident and said in a statement to the market on 28 December that the confidentiality of certain customer information had been affected, Times of Malta reported. The bank said it had found no unauthorised transactions or balance changes, no sign that credentials, PINs, passwords or transaction details were accessed, and that it was in contact with the authorities. On 29 December its internet and mobile banking were still down in Malta and abroad while its 28 branches, 94 ATMs and card terminals worked; it extended branch hours and put salary and pension payments first. That evening BOV strongly rebutted social-media claims of a ransomware attack, which spoke of a demand of up to EUR 60 million, saying neither its infrastructure nor its core banking system had been hit by ransomware. The bank has not said which data were affected or how many customers."
+    },
+    "fr": {
+      "title": "Bank of Valletta : fuite de données clients, banque en ligne suspendue",
+      "summary": "La Bank of Valletta (BOV) a suspendu certains services tard le 27 décembre 2026 en raison d'un incident de cybersécurité présumé et a indiqué dans un communiqué au marché le 28 décembre que la confidentialité de certaines informations de clients avait été atteinte, selon le Times of Malta. La banque dit n'avoir constaté ni transaction non autorisée ni modification de solde, ni indice d'accès aux identifiants, codes PIN, mots de passe ou détails de transactions, et être en contact avec les autorités. Le 29 décembre, ses services de banque en ligne et mobile restaient indisponibles à Malte et à l'étranger, tandis que ses 28 agences, 94 distributeurs et terminaux de paiement fonctionnaient ; elle a allongé les horaires des agences et donné la priorité aux salaires et pensions. Le soir même, BOV a fermement démenti des affirmations sur les réseaux sociaux évoquant un rançongiciel et une demande allant jusqu'à 60 millions d'euros, assurant que ni son infrastructure ni son système bancaire central n'avaient été touchés par un rançongiciel. La banque n'a précisé ni les données concernées ni le nombre de clients."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:26.639Z",
+  "createdAt": "2026-12-30T05:54:26.640Z",
+  "updatedAt": "2026-12-30T05:54:26.640Z"
+}

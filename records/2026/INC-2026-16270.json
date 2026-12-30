@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16270",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-evergreen-aviation-technologies",
+    "hash": "3f58be03eec0613733043279c189ca768a4f27d959cb366431cfcebe5f4e8e04"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "TW"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Evergreen Aviation Technologies"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51960",
+      "name": "Evergreen Aviation Technologies"
+    }
+  ],
+  "references": [
+    "https://www.ithome.com.tw/news/181697"
+  ],
+  "texts": {
+    "en": {
+      "title": "Evergreen Aviation Technologies: e-learning system accessed",
+      "summary": "Aircraft maintenance and parts maker Evergreen Aviation Technologies said in a stock-exchange filing on 24 December 2026 that its online learning system had been accessed abnormally, and that initial checks found employees' names and business contact details involved, iThome reported. The company isolated the system, began a forensic investigation, suspended the service and moved staff training to alternative procedures; it assesses no impact on finances or operations."
+    },
+    "fr": {
+      "title": "Evergreen Aviation Technologies : système de formation en ligne consulté",
+      "summary": "Evergreen Aviation Technologies, spécialiste de la maintenance aéronautique et de pièces, a indiqué dans une déclaration boursière du 24 décembre 2026 que son système de formation en ligne avait fait l'objet d'accès anormaux et que les premiers contrôles montrent que les noms et coordonnées professionnelles d'employés sont concernés, selon iThome. L'entreprise a isolé le système, lancé une analyse forensique, suspendu le service et organisé la formation par d'autres moyens ; elle estime l'impact financier et opérationnel nul."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:24.334Z",
+  "createdAt": "2026-12-30T05:54:24.334Z",
+  "updatedAt": "2026-12-30T05:54:24.334Z"
+}

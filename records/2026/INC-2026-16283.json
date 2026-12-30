@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16283",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-federation-wallonie-bruxelles",
+    "hash": "23a7d35f29653b6aa7723bb352786d47e93cac97bfbdaa0f9d399b926bbd5aa4"
+  },
+  "disclosedOn": "2026-12-27",
+  "occurredOn": "2026-12-27",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Fédération Wallonie-Bruxelles"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51975",
+      "name": "Fédération Wallonie-Bruxelles"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/federation-wallonie-bruxelles-cyberattaque-services-my6h35xl0qaylik59b1g"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fédération Wallonie-Bruxelles: major cyber incident disrupts services",
+      "summary": "The office of Élisabeth Degryse, minister-president of the Fédération Wallonie-Bruxelles, the French-speaking community government of Belgium in charge of education, culture, youth aid and sport, announced on the evening of 27 December 2026 that a major cybersecurity incident detected that day was affecting several of the institution's IT infrastructures, leaving some services unavailable and others disrupted, FrenchBreaches reported. Authorities quoted by the Belgian press said on 28 December that the payment of teachers and public employees was not at risk; no data theft has been confirmed. The nature of the attack, the platforms affected and the expected duration have not been disclosed."
+    },
+    "fr": {
+      "title": "Fédération Wallonie-Bruxelles : services perturbés par une cyberattaque",
+      "summary": "Le cabinet d'Élisabeth Degryse, ministre-présidente de la Fédération Wallonie-Bruxelles, compétente notamment pour l'enseignement, la culture, l'aide à la jeunesse et le sport, a annoncé le soir du 27 décembre 2026 qu'un incident majeur de cybersécurité détecté le jour même touchait plusieurs infrastructures informatiques de l'institution, certains services étant indisponibles et d'autres perturbés, selon FrenchBreaches. Des autorités citées par la presse belge ont assuré le 28 décembre que le paiement des enseignants et des agents publics n'était pas menacé ; aucun vol de données n'a été confirmé. La nature de l'attaque, les plateformes touchées et la durée des perturbations n'ont pas été précisées."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:26.055Z",
+  "createdAt": "2026-12-30T05:54:26.055Z",
+  "updatedAt": "2026-12-30T05:54:26.055Z"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-16294",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-geodis",
+    "hash": "b64d2fd64fb3494eb85d841e81c826c0e43dbd4b52b13816b4876116ba8a2c68"
+  },
+  "eventKey": "chain:id-2026-12-23-basware",
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "GEODIS"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51984",
+      "name": "GEODIS"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51640",
+      "name": "Basware"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15952",
+      "source": "https://frenchbreaches.com/alertes/geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj",
+      "createdAt": "2026-12-30T05:54:27.398Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/geodis-sncf-cyberattaque-basware-fuite-donnees-bancaires-my7gcyqibqcxkagmsvj"
+  ],
+  "texts": {
+    "en": {
+      "title": "GEODIS: partners' bank and billing data stolen at Basware",
+      "summary": "GEODIS, the transport and logistics subsidiary of the SNCF group, told its partners in a notice reported by FrenchBreaches on 28 December 2026 that a cybersecurity incident at Basware, its financial-management solutions provider, led to unauthorised access to and exfiltration of certain data, which Basware confirmed to GEODIS on 24 December. Partners' and subcontractors' contact details, bank details and billing information may be concerned; GEODIS says it has tightened monitoring and payment controls and urges partners to be wary of requests to change bank details. It has not given the extent of the leak or the number of partners affected."
+    },
+    "fr": {
+      "title": "GEODIS : données bancaires de partenaires volées chez Basware",
+      "summary": "GEODIS, filiale de transport et de logistique du groupe SNCF, a informé ses partenaires, dans une notification rapportée par FrenchBreaches le 28 décembre 2026, qu'un incident de cybersécurité chez Basware, son prestataire de solutions de gestion financière, avait entraîné un accès non autorisé à certaines données et leur exfiltration, ce que Basware lui a confirmé le 24 décembre. Les coordonnées, données bancaires et informations de facturation de partenaires et sous-traitants peuvent être concernées ; GEODIS dit avoir renforcé la surveillance et les contrôles de paiement et invite à se méfier des demandes de changement de coordonnées bancaires. Il n'a précisé ni l'étendue de la fuite ni le nombre de partenaires touchés."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:27.393Z",
+  "createdAt": "2026-12-30T05:54:27.393Z",
+  "updatedAt": "2026-12-30T05:54:27.393Z"
+}

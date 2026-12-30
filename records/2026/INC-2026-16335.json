@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16335",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:bluecrossandblueshieldofillinois",
+    "hash": "0a9e7ef2007108b37ebe54f9190f64de9f4929c0125755e1f8fd41cb63c7e38e"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Blue Cross and Blue Shield of Illinois"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52032",
+      "name": "Blue Cross and Blue Shield of Illinois"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Blue Cross and Blue Shield of Illinois"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Blue Cross and Blue Shield of Illinois ransomware attack (n0n, 2026)",
+      "summary": "Blue Cross and Blue Shield of Illinois was named on the n0n data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Blue Cross and Blue Shield of Illinois (n0n, 2026)",
+      "summary": "Blue Cross and Blue Shield of Illinois a été désigné sur le site de fuite (extorsion) du groupe n0n le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:12.838Z",
+  "updatedAt": "2026-12-30T05:55:12.838Z"
+}

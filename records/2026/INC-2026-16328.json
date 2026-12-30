@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16328",
+  "state": "published",
+  "source": {
+    "key": "rl:m3rx:blendresorts",
+    "hash": "bb1cc0149e1f6fb29425d0100c045eb7cdee5a58c3dd659411f727ca51a9f640"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "m3rx"
+  ],
+  "victim": {
+    "name": "blendresorts.com"
+  },
+  "actorNames": [
+    "M3RX"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52027",
+      "name": "blendresorts.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01417",
+      "name": "M3RX",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "m3rx|blendresorts.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/m3rx"
+  ],
+  "texts": {
+    "en": {
+      "title": "blendresorts.com ransomware attack (M3RX, 2026)",
+      "summary": "blendresorts.com was named on the M3RX data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre blendresorts.com (M3RX, 2026)",
+      "summary": "blendresorts.com a été désigné sur le site de fuite (extorsion) du groupe M3RX le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:12.154Z",
+  "updatedAt": "2026-12-30T05:55:12.154Z"
+}

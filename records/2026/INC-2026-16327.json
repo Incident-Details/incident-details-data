@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16327",
+  "state": "published",
+  "source": {
+    "key": "rl:insomnia:olivaassociatescpas",
+    "hash": "a379a8e55adb97a5c4df8abfd42099106991b7f43d32b18a6bffefc8cbef1f46"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "insomnia"
+  ],
+  "victim": {
+    "name": "Oliva & Associates CPAs"
+  },
+  "actorNames": [
+    "Insomnia"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52026",
+      "name": "Oliva & Associates CPAs"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01396",
+      "name": "Insomnia",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "insomnia|Oliva & Associates CPAs"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/insomnia"
+  ],
+  "texts": {
+    "en": {
+      "title": "Oliva & Associates CPAs ransomware attack (Insomnia, 2026)",
+      "summary": "Oliva & Associates CPAs was named on the Insomnia data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Oliva & Associates CPAs (Insomnia, 2026)",
+      "summary": "Oliva & Associates CPAs a été désigné sur le site de fuite (extorsion) du groupe Insomnia le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:12.053Z",
+  "updatedAt": "2026-12-30T05:55:12.053Z"
+}

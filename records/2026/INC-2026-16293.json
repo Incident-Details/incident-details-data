@@ -1,0 +1,46 @@
+{
+  "id": "INC-2026-16293",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-eztv",
+    "hash": "0aa890af47bf5a63aedb54042a24267407e6bf38a18834d55c19dda6fbfe61a4"
+  },
+  "disclosedOn": "2026-12-28",
+  "classification": {
+    "confidence": "reported",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "EZTV"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51983",
+      "name": "EZTV"
+    }
+  ],
+  "references": [
+    "https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "EZTV: torrent links swapped for Windows malware",
+      "summary": "The torrent site EZTV was compromised and its download links replaced with ZIP archives holding a Windows executable that can fetch a second payload, FrenchBreaches and TorrentFreak reported, as summarised by Security Affairs on 28 December 2026. Researchers who checked 500 links found 498 pointing to the malicious archives, including old episodes going back to 2016, and at least one official mirror was also affected; users first noticed bad downloads on 25 December. Only 6 of 64 antivirus engines flagged the file at first. There is no evidence so far that account data was taken, and the site's operators had made no statement."
+    },
+    "fr": {
+      "title": "EZTV : des liens torrent remplacés par un logiciel malveillant Windows",
+      "summary": "Le site de torrents EZTV a été compromis et ses liens de téléchargement remplacés par des archives ZIP contenant un exécutable Windows capable de télécharger une seconde charge, selon FrenchBreaches et TorrentFreak, cités par Security Affairs le 28 décembre 2026. Les chercheurs qui ont vérifié 500 liens en ont trouvé 498 menant aux archives malveillantes, y compris d'anciens épisodes remontant à 2016, et au moins un miroir officiel était aussi touché ; les utilisateurs ont remarqué les premiers fichiers suspects le 25 décembre. Seuls 6 antivirus sur 64 détectaient d'abord le fichier. Rien n'indique pour l'instant un vol de données de comptes, et les exploitants du site ne se sont pas exprimés."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:27.212Z",
+  "createdAt": "2026-12-30T05:54:27.212Z",
+  "updatedAt": "2026-12-30T05:54:27.212Z"
+}

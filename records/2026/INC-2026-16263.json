@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16263",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-ohiohealth",
+    "hash": "55fcf5522119ec726fd02c530627b89c8e85fef93b3efbec3b4e3b360e959408"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-07-20",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 3000000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "OhioHealth"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51953",
+      "name": "OhioHealth"
+    }
+  ],
+  "references": [
+    "https://www.hipaajournal.com/ohiohealth-data-breach/",
+    "https://www.nbc4i.com/news/local-news/ohiohealth-data-breach-names-social-security-numbers-of-3-million-possibly-accessed/amp/"
+  ],
+  "texts": {
+    "en": {
+      "title": "OhioHealth: data of about 3 million patients and providers copied",
+      "summary": "OhioHealth, the Columbus-based non-profit health system, announced on 18 December 2026 that it is notifying about 3 million patients, physicians and advanced practice providers after an unauthorised party accessed its network and that of an unnamed business associate between 20 and 24 July 2026, NBC4 and The HIPAA Journal reported. It spotted suspicious activity on 22 July and found on 2 November that personal information was involved: names, dates of birth, Social Security numbers, provider names, medical record numbers and, for some, treatment information. OhioHealth says patient care was not affected and it has seen no misuse; it offers credit monitoring. No group has claimed the attack."
+    },
+    "fr": {
+      "title": "OhioHealth : données d'environ 3 millions de patients et soignants copiées",
+      "summary": "OhioHealth, réseau hospitalier à but non lucratif de Columbus, a annoncé le 18 décembre 2026 notifier environ 3 millions de patients, médecins et praticiens après qu'un tiers non autorisé a accédé à son réseau et à celui d'un prestataire non nommé entre le 20 et le 24 juillet 2026, selon NBC4 et The HIPAA Journal. Il a repéré une activité suspecte le 22 juillet et constaté le 2 novembre que des données personnelles étaient concernées : noms, dates de naissance, numéros de sécurité sociale, noms des soignants, numéros de dossier médical et, pour certains, informations de traitement. OhioHealth dit que les soins n'ont pas été affectés et qu'aucun usage frauduleux n'a été constaté ; il offre une surveillance du crédit. Aucun groupe n'a revendiqué l'attaque."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:23.365Z",
+  "createdAt": "2026-12-30T05:54:23.366Z",
+  "updatedAt": "2026-12-30T05:54:23.366Z"
+}

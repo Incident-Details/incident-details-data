@@ -1,0 +1,74 @@
+{
+  "id": "INC-2026-16291",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-citrix",
+    "hash": "3c9d0f7a020fb82962c582b643ea6f4e3f3196c08ef0cb129e775c9b3059bf1c"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-201"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Citrix"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03640",
+      "name": "Citrix"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/apache-axis",
+      "name": "Apache Axis",
+      "enriched": true
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/citrix-endpoint-management",
+      "name": "Citrix Endpoint Management"
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-90436"
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+    "https://www.cyberattaque.org/citrix-confirme-une-cyberattaque-des-donnees-clients-et-des-cles-dacces-compromises/",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNREhUOEFtaWxqVWhYcmY5SE9oNGlGVjhLWWY5NXFERUFSMFZfSHRDUkNoVTFzZE5CLVhNRkk0MHBKY0xWczNSRmF2WlNEOC05U3hUSDJvUmZacU5hRjhwTXhiMWVIRmdjLUJJb0M4YWc0OFRiZnpKTVNnVXNaZlZrbmQyVDFTYVZEQ1h0UXhRSXJaZjQ1UTJaMFpFU19NT0I3Ny1jVTFRanN2R0QxeVhZcWhlRQ?oc=5",
+    "https://www.security.nl/posting/967774/Citrix+gehackt+via+Apache-lek%2C+gevoelige+gegevens+van+klanten+gestolen?channel=rss",
+    "https://www.escudodigital.com/ciberseguridad/citrix-brecha-datos-cem.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Citrix: Endpoint Management cloud breached, customer secrets copied",
+      "summary": "Citrix said on 28 December 2026 that on 24 December an attacker gained unauthorised access to the production environment of its Citrix Endpoint Management (CEM) cloud service and copied customer data, BleepingComputer and Cyberattaque.org reported. The attacker first breached a CEM cloud server through CVE-2026-90436, a flaw in the old Apache Axis 1.4 component that CISA had listed as exploited in November, then reached service credentials, customer databases and backups. Depending on configuration, user names, email addresses, mobile numbers, device details including location history, directory and gateway settings, credentials, tokens, certificates and keys may be affected. Citrix says it revoked the access, rebuilt the service on new servers, removed the vulnerable component, rotated its own secrets and notified affected customers, whom it urges to rotate keys and certificates and reset credentials provisioned through CEM. It has not said how many customers are affected."
+    },
+    "fr": {
+      "title": "Citrix : le cloud Endpoint Management piraté, des secrets clients copiés",
+      "summary": "Citrix a annoncé le 28 décembre 2026 qu'un attaquant avait obtenu le 24 décembre un accès non autorisé à l'environnement de production de son service cloud Citrix Endpoint Management (CEM) et copié des données de clients, selon BleepingComputer et Cyberattaque.org. L'attaquant a d'abord compromis un serveur CEM via CVE-2026-90436, une faille de l'ancien composant Apache Axis 1.4 inscrite par la CISA en novembre parmi les failles exploitées, puis atteint des identifiants du service, des bases de données clients et des sauvegardes. Selon la configuration, noms d'utilisateur, adresses e-mail, numéros de mobile, caractéristiques des appareils dont l'historique de localisation, paramètres d'annuaire et de passerelle, identifiants, jetons, certificats et clés peuvent être concernés. Citrix dit avoir révoqué l'accès, reconstruit le service sur de nouveaux serveurs, retiré le composant vulnérable, renouvelé ses propres secrets et prévenu les clients touchés, qu'il invite à renouveler clés et certificats et à réinitialiser les identifiants fournis via CEM. Il n'a pas indiqué le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:26.932Z",
+  "createdAt": "2026-12-30T05:54:26.932Z",
+  "updatedAt": "2026-12-30T05:54:26.932Z"
+}

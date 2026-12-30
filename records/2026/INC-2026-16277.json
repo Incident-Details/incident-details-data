@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16277",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-elite-semiconductor-microelectronics-technology",
+    "hash": "fe81382b0f042a7c297aa5daba819ba2e237db3c344c57a523a7ccaae9529d95"
+  },
+  "disclosedOn": "2026-12-26",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "TW"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Elite Semiconductor Microelectronics Technology"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51969",
+      "name": "Elite Semiconductor Microelectronics Technology"
+    }
+  ],
+  "references": [
+    "https://www.ithome.com.tw/news/181697",
+    "https://news.pts.org.tw/article/842026"
+  ],
+  "texts": {
+    "en": {
+      "title": "ESMT confirms data leak after a hacker group's dark-web claim",
+      "summary": "IC design company Elite Semiconductor Microelectronics Technology (ESMT) said in a stock-exchange filing on 26 December 2026 that its information systems had been attacked and that a hacker group claimed on the dark web to hold company data, iThome reported. ESMT isolated the affected systems, restricted account access and started backup and recovery; it confirmed that some data had leaked but says the content and impact are still being assessed, with no material effect on finances or operations expected. The filing as reported does not name the group. Taiwan's Ministry of Digital Affairs said it was in contact with the companies reporting incidents that week (PTS)."
+    },
+    "fr": {
+      "title": "ESMT confirme une fuite après la revendication d'un groupe de pirates",
+      "summary": "Le concepteur de circuits intégrés Elite Semiconductor Microelectronics Technology (ESMT) a indiqué dans une déclaration boursière du 26 décembre 2026 que ses systèmes d'information avaient été attaqués et qu'un groupe de pirates affirmait sur le dark web détenir des données de l'entreprise, selon iThome. ESMT a isolé les systèmes touchés, restreint les accès et lancé sauvegarde et restauration ; elle confirme la fuite d'une partie des données, dont le contenu et l'impact restent à évaluer, sans effet notable attendu sur ses finances ou son activité. La déclaration, telle que rapportée, ne nomme pas le groupe. Le ministère taïwanais des Affaires numériques s'est dit en contact avec les entreprises ayant signalé des incidents cette semaine-là (PTS)."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:25.193Z",
+  "createdAt": "2026-12-30T05:54:25.193Z",
+  "updatedAt": "2026-12-30T05:54:25.193Z"
+}

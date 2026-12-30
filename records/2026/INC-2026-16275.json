@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-16275",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-unifyr",
+    "hash": "7820ac59778156b62f99d4bb034b661440f2308991fb06e0e16fca5f1eda6328"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-22",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Unifyr"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51965",
+      "name": "Unifyr"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51966",
+      "name": "Hornetsecurity"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51967",
+      "name": "Enreach"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/unifyr-cybersecurity-incident-partner-portals/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Unifyr: partner-portal platform offline after security incident",
+      "summary": "Unifyr, a channel-software provider in Cary, North Carolina (formerly Zift Solutions), has kept its platform offline since 23 December 2026 in its US and European data centres and confirmed it is investigating a security incident, saying on 24 December that it was deliberately holding the platform down while it completed security work, DysruptionHub reported. According to Born's IT and Windows Blog, Enreach told its partners that Unifyr had reported unauthorised access to its platform and databases on 22 and 23 December; Hornetsecurity also disabled its Unifyr-run partner portal. On 28 December all 15 components were listed as down. Unifyr has not confirmed any theft of data or passwords."
+    },
+    "fr": {
+      "title": "Unifyr : plateforme de portails partenaires hors ligne après un incident",
+      "summary": "Unifyr, éditeur de logiciels de gestion des partenaires basé à Cary (Caroline du Nord), anciennement Zift Solutions, maintient sa plateforme hors ligne depuis le 23 décembre 2026 dans ses centres de données américains et européens et a confirmé enquêter sur un incident de sécurité, indiquant le 24 décembre garder volontairement la plateforme arrêtée le temps de ses travaux de sécurité, selon DysruptionHub. D'après le blog de Born, Enreach a informé ses partenaires qu'Unifyr lui avait signalé un accès non autorisé à sa plateforme et à ses bases de données les 22 et 23 décembre ; Hornetsecurity a aussi désactivé son portail partenaires géré par Unifyr. Le 28 décembre, les 15 composants étaient indiqués en panne. Unifyr n'a confirmé aucun vol de données ni de mots de passe."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:24.996Z",
+  "createdAt": "2026-12-30T05:54:24.997Z",
+  "updatedAt": "2026-12-30T05:54:24.997Z"
+}

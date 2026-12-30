@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16282",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-dnb-finans",
+    "hash": "09e2d8c611feb36c5dfe947fa7143c3f74860a9cc724dba382353d2e4c69c31c"
+  },
+  "disclosedOn": "2026-12-27",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "NO"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "DNB Finans"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51973",
+      "name": "DNB Finans"
+    }
+  ],
+  "references": [
+    "https://www.digi.no/sikkerhet/datainnbrudd-hos-dnb-kan-ha-fatt-info-om-nesten-10000-kunder/7198164",
+    "https://www.computerworld.dk/live/47/dagens-it-nyheder-28-december-2026/"
+  ],
+  "texts": {
+    "en": {
+      "title": "DNB Finans: data of nearly 10,000 vehicle-loan customers exposed",
+      "summary": "DNB Finans, the vehicle loan and leasing arm of Norway's DNB, said in a press release on 27 December 2026 that unauthorised parties may have reached information on just under 10,000 Nordic customers with vehicle loans or leases, through a portal linked to an external service, NTB reported via Digi.no. Names, national identity numbers, contact details and financing agreement details may be concerned; bank accounts, BankID, passwords and other DNB Bank products are not, the company said. The access lasted a short time and has been stopped; the Norwegian data protection authority was notified on 25 December and the case is going to the police. Computerworld, citing the Swedish outlet Realtid, said about 3,000 of those affected live outside Norway. DNB has not named the external service or said how the access was gained."
+    },
+    "fr": {
+      "title": "DNB Finans : données de près de 10 000 clients de crédit auto exposées",
+      "summary": "DNB Finans, la branche de crédit et de leasing automobile du groupe norvégien DNB, a indiqué dans un communiqué le 27 décembre 2026 que des tiers non autorisés ont pu accéder à des informations sur un peu moins de 10 000 clients nordiques ayant un crédit ou un leasing de véhicule, par un portail lié à un service externe, selon l'agence NTB reprise par Digi.no. Noms, numéros d'identité nationaux, coordonnées et détails des contrats de financement peuvent être concernés ; les comptes bancaires, BankID, les mots de passe et les autres produits de DNB Bank ne le sont pas, selon l'entreprise. L'accès a été bref et a cessé ; l'autorité norvégienne de protection des données a été avertie le 25 décembre et l'affaire sera confiée à la police. Computerworld, citant le média suédois Realtid, indique qu'environ 3 000 des personnes touchées vivent hors de Norvège. DNB n'a ni nommé le service externe ni expliqué comment l'accès a été obtenu."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:25.867Z",
+  "createdAt": "2026-12-30T05:54:25.867Z",
+  "updatedAt": "2026-12-30T05:54:25.867Z"
+}

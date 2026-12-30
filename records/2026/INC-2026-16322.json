@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16322",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:quinaultindiannation",
+    "hash": "83704bfd1b988cbfdfb6e912e36179596d3e9daa4bd4a07b775a5eb1f5ae849b"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Quinault Indian Nation"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52022",
+      "name": "Quinault Indian Nation"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Quinault Indian Nation"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Quinault Indian Nation ransomware attack (Rhysida, 2026)",
+      "summary": "Quinault Indian Nation was named on the Rhysida data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Quinault Indian Nation (Rhysida, 2026)",
+      "summary": "Quinault Indian Nation a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:11.561Z",
+  "updatedAt": "2026-12-30T05:55:11.561Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16310",
+  "state": "published",
+  "source": {
+    "key": "rl:syntax:quickfee",
+    "hash": "8d782fc25916be94dbae5fe4bd20604a99c812a319e0af77ec1f557eb97ae75c"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "syntax"
+  ],
+  "victim": {
+    "name": "QuickFee"
+  },
+  "actorNames": [
+    "Syntax"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52010",
+      "name": "QuickFee"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01623",
+      "name": "Syntax",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "syntax|QuickFee"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/syntax"
+  ],
+  "texts": {
+    "en": {
+      "title": "QuickFee ransomware attack (Syntax, 2026)",
+      "summary": "QuickFee was named on the Syntax data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre QuickFee (Syntax, 2026)",
+      "summary": "QuickFee a été désigné sur le site de fuite (extorsion) du groupe Syntax le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:10.385Z",
+  "updatedAt": "2026-12-30T05:55:10.385Z"
+}

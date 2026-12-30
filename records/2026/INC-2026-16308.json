@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16308",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:crueuniversidadesespanolas",
+    "hash": "fe120790efa92793339b97fc9cf78fb258137b0443d31b0a1894cc95922b174e"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Crue Universidades Españolas"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52008",
+      "name": "Crue Universidades Españolas"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Crue Universidades Españolas"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Crue Universidades Españolas ransomware attack (Qilin, 2026)",
+      "summary": "Crue Universidades Españolas was named on the Qilin data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Crue Universidades Españolas (Qilin, 2026)",
+      "summary": "Crue Universidades Españolas a été désigné sur le site de fuite (extorsion) du groupe Qilin le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:10.054Z",
+  "updatedAt": "2026-12-30T05:55:10.054Z"
+}

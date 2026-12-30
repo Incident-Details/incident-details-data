@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16290",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-carrefour-romania",
+    "hash": "04eea3431cc1489cb7a09a3f5c810d91e4151299299a6be76393a9cf419b5ff7"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-25",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "RO"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Carrefour România"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51980",
+      "name": "Carrefour România"
+    }
+  ],
+  "references": [
+    "https://hotnews.ro/la-ora-22-00-luni-seara-carrefour-le-a-trimis-un-mesaj-clientilor-sai-am-fost-atacati-cibernetic-in-ziua-de-craciun-ce-trebuie-sa-faca-acestia-2444272"
+  ],
+  "texts": {
+    "en": {
+      "title": "Carrefour România: customer account data hit in cloud attack",
+      "summary": "Carrefour România told customers by email on the evening of 28 December 2026 that its cloud infrastructure was targeted by a cybersecurity incident on 25 December and that personal data tied to customer accounts may have been extracted, HotNews.ro reported: names, email addresses, phone numbers, gender, birth dates and Act For Good loyalty-programme data, plus order history for a limited number of customers. The retailer, bought this year by the Pavăl brothers, owners of Dedeman, says account passwords, bank details and personal numeric codes (CNP) were not taken. It says it stopped the unauthorised access, is in contact with the data protection authority ANSPDCP and the cybersecurity directorate DNSC, and is temporarily restricting app and website accounts until passwords are reset. It has not said how many customers are concerned or how the attackers got in."
+    },
+    "fr": {
+      "title": "Carrefour România : données de comptes clients touchées dans le cloud",
+      "summary": "Carrefour România a informé ses clients par courriel le soir du 28 décembre 2026 que son infrastructure cloud avait été visée par un incident de cybersécurité le 25 décembre et que des données personnelles liées aux comptes clients avaient pu être extraites, selon HotNews.ro : noms, adresses e-mail, numéros de téléphone, genre, dates de naissance et données du programme de fidélité Act For Good, ainsi que l'historique de commandes pour un nombre limité de clients. L'enseigne, rachetée cette année par les frères Pavăl, propriétaires de Dedeman, affirme que les mots de passe, les données bancaires et les codes numériques personnels (CNP) n'ont pas été pris. Elle dit avoir stoppé l'accès non autorisé, être en contact avec l'autorité de protection des données ANSPDCP et la direction de la cybersécurité DNSC, et restreindre temporairement les comptes de l'application et du site jusqu'à la réinitialisation des mots de passe. Elle n'a indiqué ni le nombre de clients concernés ni le mode d'intrusion."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:26.834Z",
+  "createdAt": "2026-12-30T05:54:26.834Z",
+  "updatedAt": "2026-12-30T05:54:26.834Z"
+}

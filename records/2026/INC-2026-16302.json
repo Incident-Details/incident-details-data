@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-16302",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-google",
+    "hash": "0e3eecb80dba6ba31a3bddd6eea7ebb5ba5a9de8f6a5685e2b98f6e87682f197"
+  },
+  "disclosedOn": "2026-12-29",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Google"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-02659",
+      "name": "Google"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/gemini-4-carbon",
+      "name": "Gemini 4 Carbon"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen"
+    }
+  ],
+  "references": [
+    "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html",
+    "https://www.thenationalnews.com/future/technology/2026/12/29/google-hack-gemini-4-hydrogen-carbon-exfiltration/",
+    "https://www.rte.ie/news/business/2026/1230/1604293-google-says-hacker-accessed-code-from-two-ai-models/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Google: code of two Gemini 4 models copied from a testing environment",
+      "summary": "Google said in a blog post on 29 December 2026, signed by Heather Adkins (VP, Security Engineering) and Chris Betz (CISO, Google Cloud), that an attacker broke into a standalone cloud testing environment hosting Gemini models on 24 and 25 December and obtained copies of code from two of its models, Gemini 4 Hydrogen and Gemini 4 Carbon, by exploiting a vulnerability involving an employee credential. Google says it blocked the access, found no sign of model tampering, insider involvement or access to customer, user or training data, or of access to other models, and is working with law enforcement to identify the attacker. Google has not said whether model weights were taken (AFP, via RTÉ); the Wall Street Journal reported FBI involvement. No attacker has been named."
+    },
+    "fr": {
+      "title": "Google : le code de deux modèles Gemini 4 copié dans un environnement de test",
+      "summary": "Google a indiqué dans un billet de blog du 29 décembre 2026, signé par Heather Adkins (vice-présidente, ingénierie de la sécurité) et Chris Betz (RSSI de Google Cloud), qu'un attaquant s'est introduit les 24 et 25 décembre dans un environnement de test cloud isolé hébergeant des modèles Gemini et a obtenu des copies du code de deux de ses modèles, Gemini 4 Hydrogen et Gemini 4 Carbon, en exploitant une vulnérabilité liée à un identifiant d'employé. Google dit avoir bloqué l'accès, n'avoir trouvé aucun signe d'altération des modèles, d'implication interne, d'accès aux données des clients, des utilisateurs ou d'entraînement, ni d'accès à d'autres modèles, et travailler avec les forces de l'ordre pour identifier l'attaquant. Google n'a pas précisé si les poids des modèles ont été pris (AFP, via RTÉ) ; le Wall Street Journal a fait état de l'implication du FBI. Aucun attaquant n'a été nommé."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:29.196Z",
+  "createdAt": "2026-12-30T05:54:29.196Z",
+  "updatedAt": "2026-12-30T05:54:29.196Z"
+}

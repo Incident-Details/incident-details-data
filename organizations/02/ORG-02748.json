@@ -7,6 +7,10 @@
     "Mondial Relay #2"
   ],
   "country": "FR",
+  "description": "French postal service company",
+  "externalIds": {
+    "wikidata": "Q3320547"
+  },
   "names": [
     {
       "name": "Mondial Relay #2",
@@ -14,6 +18,25 @@
       "source": "merge"
     }
   ],
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-52037",
+      "source": "https://www.wikidata.org/wiki/Q3320547",
+      "createdAt": "2026-12-30T06:02:09.043Z"
+    }
+  ],
+  "registry": [
+    {
+      "registry": "wikidata",
+      "identifier": "Q3320547",
+      "legalName": "Mondial Relay",
+      "country": "FR",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2026-12-30T06:02:04.509Z"
+    }
+  ],
   "createdAt": "2026-11-27T23:27:02.129Z",
-  "updatedAt": "2026-11-28T10:38:05.414Z"
+  "updatedAt": "2026-12-30T06:02:04.506Z"
 }

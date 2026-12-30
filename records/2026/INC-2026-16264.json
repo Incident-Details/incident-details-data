@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16264",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-21-paris-saint-germain",
+    "hash": "1ed5cb22acb94f1fe1d76b941f983da6f8dcc23d36ec3bc5266377aeeaca6dd0"
+  },
+  "disclosedOn": "2026-12-21",
+  "occurredOn": "2026-11-25",
+  "confirmedOn": "2026-12-21",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Paris Saint-Germain"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51954",
+      "name": "Paris Saint-Germain"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/psg-piratage-cyberattaque-fuite-donnees-supporters-billetterie-mxxdjapjoz8bosbs57"
+  ],
+  "texts": {
+    "en": {
+      "title": "Paris Saint-Germain: ticketing-app users' data exposed",
+      "summary": "Paris Saint-Germain emailed season-ticket holders on 21 December 2026 that a cybersecurity incident dating from 25 November had hit its ticketing mobile applications and that personal data may have been exposed for several hours before the flaw was fixed: names, email and postal addresses, gender, dates of birth and phone numbers, FrenchBreaches reported. The club says passwords, bank details and tickets are not concerned and has not given a number of supporters. FC Nantes, Olympique Lyonnais, FC Lorient and Stade Rennais reported incidents from the same date; FrenchBreaches found that the PSG Tickets app is built by bFAN Sports, a Fan XP subsidiary it ties to three of those clubs, but it is not established that this provider was compromised."
+    },
+    "fr": {
+      "title": "Paris Saint-Germain : données d'abonnés exposées via ses applis",
+      "summary": "Le Paris Saint-Germain a informé ses abonnés par courriel le 21 décembre 2026 qu'un incident de cybersécurité remontant au 25 novembre avait touché ses applications mobiles de billetterie et que des données personnelles avaient pu être exposées plusieurs heures avant la correction de la faille : noms, adresses e-mail et postales, genre, dates de naissance et numéros de téléphone, selon FrenchBreaches. Le club assure que mots de passe, coordonnées bancaires et billets ne sont pas concernés et n'a pas donné de nombre de supporters. Le FC Nantes, l'Olympique Lyonnais, le FC Lorient et le Stade Rennais ont signalé des incidents à la même date ; FrenchBreaches a établi que l'application PSG Tickets est développée par bFAN Sports, filiale de Fan XP qu'il relie à trois de ces clubs, sans qu'une compromission de ce prestataire soit établie."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:23.465Z",
+  "createdAt": "2026-12-30T05:54:23.466Z",
+  "updatedAt": "2026-12-30T05:54:23.466Z"
+}

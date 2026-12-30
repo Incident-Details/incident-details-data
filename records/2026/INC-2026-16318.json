@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16318",
+  "state": "published",
+  "source": {
+    "key": "rl:shiba:dalianbjbinfotech",
+    "hash": "e61e2cbc249aedb4e1246629d93c028550cafb9c41fdfe775a05e63118ae1dcc"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "shiba"
+  ],
+  "victim": {
+    "name": "Dalian BJB Infotech Co"
+  },
+  "actorNames": [
+    "Shiba"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52018",
+      "name": "Dalian BJB Infotech Co"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01455",
+      "name": "Shiba",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "shiba|Dalian BJB Infotech Co"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/shiba"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dalian BJB Infotech Co ransomware attack (Shiba, 2026)",
+      "summary": "Dalian BJB Infotech Co was named on the Shiba data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Dalian BJB Infotech Co (Shiba, 2026)",
+      "summary": "Dalian BJB Infotech Co a été désigné sur le site de fuite (extorsion) du groupe Shiba le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:11.169Z",
+  "updatedAt": "2026-12-30T05:55:11.169Z"
+}

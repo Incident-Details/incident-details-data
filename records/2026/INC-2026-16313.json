@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16313",
+  "state": "published",
+  "source": {
+    "key": "rl:booba-team:electronicprocessingservices",
+    "hash": "49004f94ebb396322e1c54df7c2cad2b3deaa0845372ca645916bd9da3aef500"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "boobateam"
+  ],
+  "victim": {
+    "name": "ELECTRONIC PROCESSING SERVICES LLC"
+  },
+  "actorNames": [
+    "Booba Team"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52013",
+      "name": "ELECTRONIC PROCESSING SERVICES LLC"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01433",
+      "name": "Booba Team",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "booba team|ELECTRONIC PROCESSING SERVICES LLC"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/booba%20team"
+  ],
+  "texts": {
+    "en": {
+      "title": "ELECTRONIC PROCESSING SERVICES LLC ransomware attack (Booba Team, 2026)",
+      "summary": "ELECTRONIC PROCESSING SERVICES LLC was named on the Booba Team data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ELECTRONIC PROCESSING SERVICES LLC (Booba Team, 2026)",
+      "summary": "ELECTRONIC PROCESSING SERVICES LLC a été désigné sur le site de fuite (extorsion) du groupe Booba Team le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:10.679Z",
+  "updatedAt": "2026-12-30T05:55:10.679Z"
+}

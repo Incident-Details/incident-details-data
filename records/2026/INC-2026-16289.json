@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16289",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-bastion-hotels",
+    "hash": "62f9eb298faee146545d21d78926f4e93c1c95c8abf8db2b061b0512f340d627"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-22",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Bastion Hotels"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51979",
+      "name": "Bastion Hotels"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/967647/Bastion+Hotels+getroffen+door+datalek%3A+paspoortnummers+gasten+gestolen?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bastion Hotels: guests' booking data and ID numbers stolen",
+      "summary": "Dutch hotel chain Bastion Hotels said on its website that attackers took guests' names, email addresses, phone numbers, booking numbers, stay dates, prices and payment status or method in an incident on the night of 22 to 23 December 2026, and that for a small share of guests the number of their identity card, passport or driving licence was also stolen, Security.NL reported on 28 December. The chain says no payment data such as card or account numbers and no citizen service numbers (BSN) leaked; it is contacting the guests whose document numbers were taken, has reset the passwords of all accounts, and several guests have reported phishing attempts. It is Bastion's second data breach this year, after one in March. The company has not said how many guests are affected or how the attack happened."
+    },
+    "fr": {
+      "title": "Bastion Hotels : réservations et numéros de pièces d'identité volés",
+      "summary": "La chaîne hôtelière néerlandaise Bastion Hotels a indiqué sur son site que des attaquants ont pris les noms, adresses e-mail, numéros de téléphone, numéros de réservation, dates de séjour, prix et statut ou mode de paiement de clients lors d'un incident survenu dans la nuit du 22 au 23 décembre 2026, et que pour une petite partie d'entre eux le numéro de carte d'identité, de passeport ou de permis de conduire a aussi été volé, selon Security.NL le 28 décembre. La chaîne affirme qu'aucune donnée de paiement, comme les numéros de carte ou de compte, ni aucun numéro de service citoyen (BSN) n'a fuité ; elle contacte les clients dont les numéros de documents ont été pris, a réinitialisé les mots de passe de tous les comptes, et plusieurs clients ont signalé des tentatives d'hameçonnage. Il s'agit de la deuxième fuite de données de Bastion cette année, après celle de mars. L'entreprise n'a indiqué ni le nombre de clients touchés ni le déroulement de l'attaque."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:26.736Z",
+  "createdAt": "2026-12-30T05:54:26.737Z",
+  "updatedAt": "2026-12-30T05:54:26.737Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16271",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-experience-crm",
+    "hash": "fc8b2e10e0036e93663b11d5435e3efad3f5e71e208d9b43f06c58c8777b3478"
+  },
+  "disclosedOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Experience CRM"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51961",
+      "name": "Experience CRM"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/experience-crm-piratage-hotels-fuite-reservations-arnaque-whatsapp-my1lwlsqght9ya1fssj?lng=fr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Experience CRM: hotel booking data leaked from a server",
+      "summary": "Experience CRM, a French customer-relationship platform for hotels and restaurants that says it serves more than 2,000 hotels, confirmed in an email dated 24 December 2026 and obtained by FrenchBreaches that a leak had occurred on one of its servers, which it blocked once aware; its teams and providers were still establishing the scope, the establishments and the data concerned. A source told FrenchBreaches that travellers were receiving WhatsApp messages citing real booking details, with names, booking numbers and dates, hotels and phone numbers, and asking for payment under threat of cancellation. FrenchBreaches has since linked notices from several hotels to this provider; Experience CRM has not published a list of affected hotels, a number of people or the cause."
+    },
+    "fr": {
+      "title": "Experience CRM : fuite de réservations d'hôtels sur un serveur",
+      "summary": "Experience CRM, plateforme française de gestion de la relation client pour l'hôtellerie et la restauration qui dit accompagner plus de 2 000 hôtels, a confirmé dans un courriel daté du 24 décembre 2026, dont FrenchBreaches a obtenu copie, qu'une fuite avait eu lieu sur l'un de ses serveurs, bloqué dès qu'elle en a eu connaissance ; ses équipes et prestataires cherchaient encore à établir le périmètre, les établissements et les données concernés. Une source a indiqué à FrenchBreaches que des voyageurs recevaient sur WhatsApp des messages reprenant de vraies informations de réservation (noms, numéros et dates de réservation, hôtel, téléphone) et réclamant un paiement sous peine d'annulation. FrenchBreaches a depuis rattaché à ce prestataire les notifications de plusieurs hôtels ; Experience CRM n'a publié ni liste des hôtels touchés, ni nombre de personnes, ni cause."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:24.430Z",
+  "createdAt": "2026-12-30T05:54:24.430Z",
+  "updatedAt": "2026-12-30T05:54:24.430Z"
+}

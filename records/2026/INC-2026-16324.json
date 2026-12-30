@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16324",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:greatermiamiconventionvisitorsbureau",
+    "hash": "62dc5333605dd7e2008faa94aa3ee1805a748a16a69c60d5ef7f0d3a683d67a6"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Greater Miami Convention & Visitors Bureau"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52023",
+      "name": "Greater Miami Convention & Visitors Bureau"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Greater Miami Convention & Visitors Bureau"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Greater Miami Convention & Visitors Bureau ransomware attack (Rhysida, 2026)",
+      "summary": "Greater Miami Convention & Visitors Bureau was named on the Rhysida data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Greater Miami Convention & Visitors Bureau (Rhysida, 2026)",
+      "summary": "Greater Miami Convention & Visitors Bureau a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:11.754Z",
+  "updatedAt": "2026-12-30T05:55:11.754Z"
+}

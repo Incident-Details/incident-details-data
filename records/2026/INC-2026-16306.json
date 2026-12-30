@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16306",
+  "state": "published",
+  "source": {
+    "key": "rl:falcon:chewy",
+    "hash": "7ace1b554b17655c146252b440b086d82956884c0310015c96beeb52567d8ab4"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "falcon"
+  ],
+  "victim": {
+    "name": "Chewy, Inc"
+  },
+  "actorNames": [
+    "Falcon"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52006",
+      "name": "Chewy, Inc"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00262",
+      "name": "Falcon",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "falcon|Chewy, Inc"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/falcon"
+  ],
+  "texts": {
+    "en": {
+      "title": "Chewy, Inc ransomware attack (Falcon, 2026)",
+      "summary": "Chewy, Inc was named on the Falcon data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Chewy, Inc (Falcon, 2026)",
+      "summary": "Chewy, Inc a été désigné sur le site de fuite (extorsion) du groupe Falcon le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:09.857Z",
+  "updatedAt": "2026-12-30T05:55:09.857Z"
+}

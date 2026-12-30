@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16266",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-webzen",
+    "hash": "e6b1da1ae78c62fb4412c6d5519bd126594c3fd2e82873688e18ee288a129635"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Webzen"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51077",
+      "name": "Webzen"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210538"
+  ],
+  "texts": {
+    "en": {
+      "title": "Webzen: MU Online players' account IDs and emails leaked",
+      "summary": "Game publisher Webzen posted on the global MU Online website on 23 December 2026 that it had found signs of an intrusion and urged players to change passwords, then confirmed on 25 December that some players' account IDs and email addresses had leaked after unauthorised access earlier in the month, DailySecu reported. Webzen says it has found no evidence that passwords, authentication tokens or payment data were reached; it has not given the number of players affected or the entry point. The incident is separate from the MU Monarch server breach Webzen disclosed on 18 December."
+    },
+    "fr": {
+      "title": "Webzen : identifiants et e-mails de joueurs de MU Online divulgués",
+      "summary": "L'éditeur de jeux Webzen a signalé le 23 décembre 2026 sur le site mondial de MU Online des indices d'intrusion et invité les joueurs à changer de mot de passe, puis a confirmé le 25 décembre que les identifiants de compte et adresses e-mail de certains joueurs avaient fuité à la suite d'un accès non autorisé survenu plus tôt dans le mois, selon DailySecu. Webzen dit n'avoir trouvé aucune preuve d'accès aux mots de passe, jetons d'authentification ou données de paiement ; il n'a indiqué ni le nombre de joueurs touchés ni le point d'entrée. L'incident est distinct de l'intrusion sur le serveur de MU Monarch annoncée le 18 décembre."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:23.748Z",
+  "createdAt": "2026-12-30T05:54:23.748Z",
+  "updatedAt": "2026-12-30T05:54:23.748Z"
+}

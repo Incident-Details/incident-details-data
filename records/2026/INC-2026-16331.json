@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16331",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:opkyushu",
+    "hash": "3facdb33c6b022dc1f5cad1d341f58c668bc826ee3ac0e858735bd71f1dbac84"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "Co-op Kyushu"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52030",
+      "name": "Co-op Kyushu"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|Co-op Kyushu"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Co-op Kyushu ransomware attack (Wasp, 2026)",
+      "summary": "Co-op Kyushu was named on the Wasp data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Co-op Kyushu (Wasp, 2026)",
+      "summary": "Co-op Kyushu a été désigné sur le site de fuite (extorsion) du groupe Wasp le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:12.448Z",
+  "updatedAt": "2026-12-30T05:55:12.448Z"
+}

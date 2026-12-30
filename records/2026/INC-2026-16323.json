@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16323",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:vertex",
+    "hash": "70ca814e7a04f38ac8252427d6ef00efcfe9b1c6f403146cf0f0251c7082cde7"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "vertex"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50221",
+      "name": "vertex"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Vertex"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Vertex ransomware attack (Qilin, 2026)",
+      "summary": "Vertex was named on the Qilin data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Vertex (Qilin, 2026)",
+      "summary": "Vertex a été désigné sur le site de fuite (extorsion) du groupe Qilin le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:11.656Z",
+  "updatedAt": "2026-12-30T05:55:11.656Z"
+}

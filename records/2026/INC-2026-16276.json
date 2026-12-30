@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-16276",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-japan-post-bank",
+    "hash": "831f3f0789a127d3458bf2eff61bb21fa619cb4a241033ccc3f3e5ba03306eea"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 739
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Japan Post Bank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51968",
+      "name": "Japan Post Bank"
+    }
+  ],
+  "references": [
+    "https://www.jp-bank.japanpost.jp/aboutus/press/2026/pdf/pr26122501.pdf",
+    "https://www.boannews.com/news/articleView.html?idxno=148259"
+  ],
+  "texts": {
+    "en": {
+      "title": "Japan Post Bank: data of 739 international-remittance users leaked",
+      "summary": "Japan Post Bank said on 25 December 2026 that a third party had accessed the system behind its web-based international remittance service, Yucho no Kokusai Soukin, on 20 and 21 December, and that it found the intrusion on 24 December, cut external connections and suspended the service. The bank says it has so far confirmed leaks for 379 senders (romanised name, address, account number, phone number) and 360 recipients (romanised name, address, receiving bank, remittance details, account number), out of about 45,000 registered users, and that it has found no unauthorised transfers or leak of balances, PINs or passwords. It reported the case to the authorities, consulted the police and is still investigating the cause and scope."
+    },
+    "fr": {
+      "title": "Japan Post Bank : données de 739 clients du transfert international divulguées",
+      "summary": "Japan Post Bank a annoncé le 25 décembre 2026 qu'un tiers avait accédé les 20 et 21 décembre au système de son service de transfert international en ligne, Yucho no Kokusai Soukin, intrusion découverte le 24 décembre, date à laquelle la banque a coupé les connexions externes et suspendu le service. Elle dit avoir confirmé à ce stade des fuites pour 379 expéditeurs (nom en alphabet latin, adresse, numéro de compte, téléphone) et 360 bénéficiaires (nom en alphabet latin, adresse, banque destinataire, détails du virement, numéro de compte), sur environ 45 000 utilisateurs inscrits, et n'avoir constaté ni virement frauduleux ni fuite de soldes, codes PIN ou mots de passe. Elle a informé les autorités, consulté la police et poursuit l'enquête sur la cause et l'étendue de l'incident."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:25.096Z",
+  "createdAt": "2026-12-30T05:54:25.096Z",
+  "updatedAt": "2026-12-30T05:54:25.096Z"
+}

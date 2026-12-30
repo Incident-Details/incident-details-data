@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16303",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:trihealth",
+    "hash": "c5089f56930620b70ff3eeb2327f6e5e05ef999f71d0dba8c70acf11555707d9"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "TriHealth"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52003",
+      "name": "TriHealth"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|TriHealth"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "TriHealth ransomware attack (Wasp, 2026)",
+      "summary": "TriHealth was named on the Wasp data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre TriHealth (Wasp, 2026)",
+      "summary": "TriHealth a été désigné sur le site de fuite (extorsion) du groupe Wasp le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:09.560Z",
+  "updatedAt": "2026-12-30T05:55:09.560Z"
+}

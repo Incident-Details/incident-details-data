@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16325",
+  "state": "published",
+  "source": {
+    "key": "rl:dark-project:dorseytrailer",
+    "hash": "6d4672539f58de352a122d56ffb649db51d00e7d50eca2d5bf89133174173498"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "darkproject"
+  ],
+  "victim": {
+    "name": "Dorsey Trailer"
+  },
+  "actorNames": [
+    "Dark Project"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52024",
+      "name": "Dorsey Trailer"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01435",
+      "name": "Dark Project",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "dark project|Dorsey Trailer"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/dark%20project"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dorsey Trailer ransomware attack (Dark Project, 2026)",
+      "summary": "Dorsey Trailer was named on the Dark Project data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Dorsey Trailer (Dark Project, 2026)",
+      "summary": "Dorsey Trailer a été désigné sur le site de fuite (extorsion) du groupe Dark Project le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:11.854Z",
+  "updatedAt": "2026-12-30T05:55:11.854Z"
+}

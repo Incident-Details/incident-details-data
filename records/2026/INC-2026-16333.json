@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16333",
+  "state": "published",
+  "source": {
+    "key": "rl:lockbit5:studiodechiara",
+    "hash": "d20b85d54d6d0aef121a9c3b561971023416126eada7c2b3d679c7a68c61e5b1"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "lockbit5"
+  ],
+  "victim": {
+    "name": "studiodechiara.eu"
+  },
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52031",
+      "name": "studiodechiara.eu"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "lockbit5|studiodechiara.eu"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/lockbit5"
+  ],
+  "texts": {
+    "en": {
+      "title": "studiodechiara.eu ransomware attack (LockBit, 2026)",
+      "summary": "studiodechiara.eu was named on the LockBit data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre studiodechiara.eu (LockBit, 2026)",
+      "summary": "studiodechiara.eu a été désigné sur le site de fuite (extorsion) du groupe LockBit le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:12.641Z",
+  "updatedAt": "2026-12-30T05:55:12.641Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16305",
+  "state": "published",
+  "source": {
+    "key": "rl:emperador:vkdtransport",
+    "hash": "2fe27bf4aae5e6c249c1f9c8a1aaaaebdb45606625e30c90c9143fed71de3bc0"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "emperador"
+  ],
+  "victim": {
+    "name": "V.K.D. Transport Limited"
+  },
+  "actorNames": [
+    "Emperador"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52005",
+      "name": "V.K.D. Transport Limited"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01440",
+      "name": "Emperador",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "emperador|V.K.D. Transport Limited"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/emperador"
+  ],
+  "texts": {
+    "en": {
+      "title": "V.K.D. Transport Limited ransomware attack (Emperador, 2026)",
+      "summary": "V.K.D. Transport Limited was named on the Emperador data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre V.K.D. Transport Limited (Emperador, 2026)",
+      "summary": "V.K.D. Transport Limited a été désigné sur le site de fuite (extorsion) du groupe Emperador le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:09.759Z",
+  "updatedAt": "2026-12-30T05:55:09.759Z"
+}

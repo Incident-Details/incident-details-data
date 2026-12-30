@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16300",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-vision-interim",
+    "hash": "3f5fb61d582d5c23509ee0bbf3c4952186a36caf3204d8a5c101c3d5e18146dd"
+  },
+  "disclosedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-28"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Vision Intérim"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52001",
+      "name": "Vision Intérim"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/vision-interim-piratage-fuite-donnees-interimaires-my7uzqsy2dmvehom6wl"
+  ],
+  "texts": {
+    "en": {
+      "title": "Vision Intérim: hacker claims 192 GB of temp workers' files",
+      "summary": "An unnamed cybercriminal claimed on 28 December 2026 to have hacked Vision Intérim, a temporary-work agency headquartered in Choisy-le-Roi with seven branches in Île-de-France and Centre-Val de Loire, and to hold 192 GB of data, or 376,028 documents, FrenchBreaches reported. The claim lists temp workers' names, social security numbers, salaries, contact details, bank details, identity cards, driving licences, proofs of address and, it says, criminal-record extracts and medical-visit documents. FrenchBreaches examined two samples, 229 scanned-document images and a 202-row file whose fields match the claim, and found them technically consistent but could not establish their origin or the full volume. Vision Intérim had made no statement."
+    },
+    "fr": {
+      "title": "Vision Intérim : un pirate revendique 192 Go de dossiers d'intérimaires",
+      "summary": "Un cybercriminel non identifié a revendiqué le 28 décembre 2026 le piratage de Vision Intérim, agence de travail temporaire dont le siège est à Choisy-le-Roi et qui compte sept agences en Île-de-France et Centre-Val de Loire, et affirme détenir 192 Go de données, soit 376 028 documents, selon FrenchBreaches. La revendication cite noms, numéros de sécurité sociale, salaires, coordonnées, RIB et IBAN, cartes d'identité, permis de conduire, justificatifs de domicile et, selon elle, des extraits de casier judiciaire et des documents de visite médicale d'intérimaires. FrenchBreaches a examiné deux échantillons, 229 images de documents numérisés et un fichier de 202 lignes aux champs conformes à la revendication, qu'il juge techniquement cohérents sans pouvoir établir leur provenance ni le volume total. Vision Intérim ne s'était pas exprimée."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:29.004Z",
+  "createdAt": "2026-12-30T05:54:29.004Z",
+  "updatedAt": "2026-12-30T05:54:29.004Z"
+}

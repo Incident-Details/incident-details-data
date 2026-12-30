@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16329",
+  "state": "published",
+  "source": {
+    "key": "rl:2027-dataleaks:gpdgroup",
+    "hash": "b42048ce6a4152beab82c586f407d0613ca5098092d78dcec9240bfa2d9e3f05"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "2027dataleaks"
+  ],
+  "victim": {
+    "name": "gpdgroup.com"
+  },
+  "actorNames": [
+    "2027 Dataleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52028",
+      "name": "gpdgroup.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01612",
+      "name": "2027 Dataleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "2027 dataleaks|gpdgroup.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/2027%20dataleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "gpdgroup.com ransomware attack (2027 Dataleaks, 2026)",
+      "summary": "gpdgroup.com was named on the 2027 Dataleaks data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre gpdgroup.com (2027 Dataleaks, 2026)",
+      "summary": "gpdgroup.com a été désigné sur le site de fuite (extorsion) du groupe 2027 Dataleaks le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:12.252Z",
+  "updatedAt": "2026-12-30T05:55:12.252Z"
+}

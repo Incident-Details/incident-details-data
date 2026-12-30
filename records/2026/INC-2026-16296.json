@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16296",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-myhome",
+    "hash": "677399bfaf978f4bd945c3ff67f0d327ef1ae4d402bbaba61720ee8d6e9060bd"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "real-estate",
+    "information"
+  ],
+  "countries": [
+    "IE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "MyHome"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51986",
+      "name": "MyHome"
+    }
+  ],
+  "references": [
+    "https://www.rte.ie/news/business/2026/1228/1604154-myhome-website/"
+  ],
+  "texts": {
+    "en": {
+      "title": "MyHome.ie takes site down after user data used for phishing",
+      "summary": "Irish property portal MyHome.ie, owned by The Irish Times group, said on 28 December 2026 that it had notified the Data Protection Commission of a cybersecurity incident in which personal details given by users making property enquiries on the site, including names and email addresses, were accessed without authorisation and then used to send fraudulent phishing emails posing as MyHome, RTÉ reported. The company said it became aware of the incident on 26 December, took steps to stop further fraud and added security measures, and has temporarily taken its website down while its systems and controls are reviewed; it has contacted potentially affected users. It has not said how many people are affected or how the data were reached."
+    },
+    "fr": {
+      "title": "MyHome.ie ferme son site après l'usage de données pour du phishing",
+      "summary": "Le portail immobilier irlandais MyHome.ie, propriété du groupe The Irish Times, a indiqué le 28 décembre 2026 avoir notifié la Data Protection Commission d'un incident de cybersécurité au cours duquel des données personnelles fournies par des utilisateurs faisant des demandes sur des biens, dont des noms et des adresses e-mail, ont été consultées sans autorisation puis utilisées pour envoyer des courriels d'hameçonnage se faisant passer pour MyHome, selon RTÉ. L'entreprise dit avoir pris connaissance de l'incident le 26 décembre, avoir agi pour empêcher d'autres fraudes et ajouté des mesures de sécurité, et a temporairement fermé son site le temps d'examiner ses systèmes et contrôles ; elle a contacté les utilisateurs potentiellement concernés. Elle n'a indiqué ni le nombre de personnes touchées ni la manière dont les données ont été atteintes."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:27.678Z",
+  "createdAt": "2026-12-30T05:54:27.679Z",
+  "updatedAt": "2026-12-30T05:54:27.679Z"
+}

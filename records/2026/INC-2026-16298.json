@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16298",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-rhode-island-judiciary",
+    "hash": "820fbfd90106df5847fae8bd93578f4a2932d789fd5d665f1123558597b590eb"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-27",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Rhode Island Judiciary"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51989",
+      "name": "Rhode Island Judiciary"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/rhode-island-judiciary-cyber-incident/?utm_source=rss",
+    "https://turnto10.com/news/local/rhode-island-judiciary-reports-widespread-technology-outage-from-cyber-incident-weekend-clerks-office-december-28-2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rhode Island Judiciary: e-filing and website down after cyber incident",
+      "summary": "The Rhode Island Judiciary announced on 28 December 2026 a widespread technology outage caused by a cyber incident that occurred on Sunday 27 December, leaving its website, email, e-filing and public case portal unavailable, WJAR reported; court users were told to call or visit their clerk's office. A Judiciary spokesperson told The Providence Journal that internal systems were also down and that the Rhode Island State Police Fusion Center is investigating, according to DysruptionHub. No cause, data impact or restoration date has been given."
+    },
+    "fr": {
+      "title": "Justice du Rhode Island : dépôt en ligne et site coupés par une cyberattaque",
+      "summary": "L'administration judiciaire du Rhode Island a annoncé le 28 décembre 2026 une panne informatique généralisée due à un incident cyber survenu le dimanche 27 décembre, qui rend indisponibles son site, sa messagerie, le dépôt électronique et le portail public des affaires, selon WJAR ; les usagers ont été invités à appeler ou à se rendre au greffe. Un porte-parole a déclaré au Providence Journal que les systèmes internes étaient aussi coupés et que le Fusion Center de la police d'État enquête, selon DysruptionHub. Aucune cause, aucun effet sur les données ni aucune date de rétablissement n'ont été communiqués."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:27.958Z",
+  "createdAt": "2026-12-30T05:54:27.959Z",
+  "updatedAt": "2026-12-30T05:54:27.959Z"
+}

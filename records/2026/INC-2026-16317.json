@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16317",
+  "state": "published",
+  "source": {
+    "key": "rl:booba-team:montviewboulevardpresbyterianchurch",
+    "hash": "bb56950ee9a6ad25f75559a9cb1d3a6794649a8bb3ce8e1040dad5c39de3b767"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "boobateam"
+  ],
+  "victim": {
+    "name": "Montview Boulevard Presbyterian Church"
+  },
+  "actorNames": [
+    "Booba Team"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52017",
+      "name": "Montview Boulevard Presbyterian Church"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01433",
+      "name": "Booba Team",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "booba team|Montview Boulevard Presbyterian Church"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/booba%20team"
+  ],
+  "texts": {
+    "en": {
+      "title": "Montview Boulevard Presbyterian Church ransomware attack (Booba Team, 2026)",
+      "summary": "Montview Boulevard Presbyterian Church was named on the Booba Team data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Montview Boulevard Presbyterian Church (Booba Team, 2026)",
+      "summary": "Montview Boulevard Presbyterian Church a été désigné sur le site de fuite (extorsion) du groupe Booba Team le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:11.070Z",
+  "updatedAt": "2026-12-30T05:55:11.070Z"
+}

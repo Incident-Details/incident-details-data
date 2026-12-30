@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-16285",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-samsung-electronics",
+    "hash": "d5bdcc02bdd68e6a79c7080b6714d840c7c4906272786d758fbde8a5967bdda7"
+  },
+  "disclosedOn": "2026-12-27",
+  "occurredOn": "2026-12-06",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 1625
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Samsung Electronics"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51822",
+      "name": "Samsung Electronics"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148255",
+    "https://biz.newdaily.co.kr/site/data/html/2026/12/27/2026122750101.html",
+    "https://www.cnnindonesia.com/teknologi/20261228112113-185-1443559/samsung-electronis-jadi-korban-peretasan-data-karyawan-bocor",
+    "https://www.cnbcindonesia.com/tech/20261228154623-37-797791/samsung-diretas-ribuan-nomor-hp-dan-data-karyawan-dicuri-hacker"
+  ],
+  "texts": {
+    "en": {
+      "title": "Samsung Electronics: staff contact data taken via a chip supplier's hack",
+      "summary": "South Korea's Personal Information Protection Commission opened an investigation on 23 December 2026 into a leak of 1,625 items of personal data at Samsung Electronics, mostly staff contact details (975 mobile numbers, 145 of them with names, and 642 office numbers), according to material from the commission released on 27 December by an opposition lawmaker's office and reported by NewDaily and Boannews. The press says an attacker breached the source-code repository of an unnamed supplier to Samsung's Device Solutions (semiconductor) division, took certificates used to log in to Samsung systems and downloaded files from a work cloud document platform between 6 and 8 December. Samsung reportedly noticed on 9 December, reported it on 11 December, replaced the certificates and blocked external logins."
+    },
+    "fr": {
+      "title": "Samsung Electronics : contacts d'employés volés via un fournisseur de puces piraté",
+      "summary": "La Commission sud-coréenne de protection des informations personnelles (PIPC) a ouvert le 23 décembre 2026 une enquête sur la fuite de 1 625 données personnelles chez Samsung Electronics, surtout des coordonnées d'employés (975 numéros de portable, dont 145 avec le nom, et 642 numéros de bureau), selon des documents de la commission rendus publics le 27 décembre par le bureau d'un député d'opposition et rapportés par NewDaily et Boannews. D'après la presse, un attaquant a pénétré le dépôt de code source d'un fournisseur non nommé de la division semi-conducteurs (Device Solutions), y a pris des certificats de connexion aux systèmes de Samsung et a téléchargé du 6 au 8 décembre des fichiers d'une plateforme documentaire cloud. Samsung aurait détecté l'intrusion le 9 décembre, l'a signalée le 11, a remplacé les certificats et bloqué les connexions externes."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:26.256Z",
+  "createdAt": "2026-12-30T05:54:26.256Z",
+  "updatedAt": "2026-12-30T05:54:26.256Z"
+}

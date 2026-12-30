@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16295",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-jobindex",
+    "hash": "6efca79eac158eb2bcf6edc67858e32392ec8681eac7b0cd72ded46d4a6d0436"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DK"
+  ],
+  "harm": {
+    "data": "none",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Jobindex"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51985",
+      "name": "Jobindex"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.dk/live/47/dagens-it-nyheder-28-december-2026/",
+    "https://www.computerworld.dk/art/298299/laengste-nedlukning-i-26-aar-jobindex-trak-stikket-under-hacker-angreb?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS"
+  ],
+  "texts": {
+    "en": {
+      "title": "Jobindex shuts down over Christmas during hacking attempt",
+      "summary": "Danish job portal Jobindex said in a statement reported by Computerworld on 28 December 2026 that it had to close over the Christmas days because of a hacking attack in which the attackers, using AI tools, exploited a recently published flaw in a standard template module to run code on its servers. The attack set off an error message, and the company pulled the plug before any personal data could be taken; founder and chief executive Kaare Danielsen said there was no data leak and all users' and customers' data remain safe, calling it the first lengthy outage in Jobindex's 26 years. The site was later back online. Computerworld is published by Jobindex Media, wholly owned by Jobindex."
+    },
+    "fr": {
+      "title": "Jobindex fermé pendant Noël lors d'une tentative de piratage",
+      "summary": "Le portail danois d'offres d'emploi Jobindex a indiqué dans un communiqué, rapporté par Computerworld le 28 décembre 2026, avoir dû fermer pendant les jours de Noël en raison d'une attaque au cours de laquelle les pirates, s'aidant d'outils d'IA, ont exploité une faille récemment publiée d'un module de modèles standard pour exécuter du code sur ses serveurs. L'attaque a déclenché un message d'erreur et l'entreprise a tout coupé avant que des données personnelles puissent être emportées ; son fondateur et directeur général Kaare Danielsen affirme qu'il n'y a eu aucune fuite et que les données des utilisateurs et clients restent sûres, évoquant la première longue interruption en 26 ans d'existence. Le site a ensuite été rétabli. Computerworld est publié par Jobindex Media, détenu à 100 % par Jobindex."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:27.583Z",
+  "createdAt": "2026-12-30T05:54:27.583Z",
+  "updatedAt": "2026-12-30T05:54:27.583Z"
+}

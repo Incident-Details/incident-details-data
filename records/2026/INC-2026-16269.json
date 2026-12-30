@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-16269",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-equans-belux",
+    "hash": "ea1481ac4e27d799932053af4cdca05da07c20d853cb284b9666d01a77f20244"
+  },
+  "eventKey": "chain:id-2026-12-23-basware",
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-15",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "construction"
+  ],
+  "countries": [
+    "BE",
+    "LU"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Equans Belux"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51958",
+      "name": "Equans Belux"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51640",
+      "name": "Basware"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15952",
+      "source": "https://frenchbreaches.com/alertes/equans-bouygues-cyberattaque-basware-fuite-donnees-bancaires-my69c7croa2dsz8w7ce",
+      "createdAt": "2026-12-30T05:54:24.136Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/equans-bouygues-cyberattaque-basware-fuite-donnees-bancaires-my69c7croa2dsz8w7ce"
+  ],
+  "texts": {
+    "en": {
+      "title": "Equans Belux: clients' and suppliers' invoice data exposed at Basware",
+      "summary": "Equans Belux, the Belgian and Luxembourg arm of Bouygues-owned energy and technical services group Equans, said in a statement of 24 December 2026 that unauthorised access to the systems of Basware, which processes its incoming and outgoing invoices, was detected between 15 and 21 December, FrenchBreaches reported on 27 December. Company names, business contacts, email addresses, invoice references and amounts and bank details of its clients and suppliers may have been exposed, though their viewing or exfiltration is not confirmed; Equans disconnected its systems from the provider as a precaution. It has not said how many clients or suppliers are concerned."
+    },
+    "fr": {
+      "title": "Equans Belux : données de factures exposées chez Basware",
+      "summary": "Equans Belux, branche belge et luxembourgeoise du groupe de services énergétiques et techniques Equans, propriété de Bouygues, a indiqué dans un communiqué du 24 décembre 2026 que des accès non autorisés aux systèmes de Basware, qui traite ses factures entrantes et sortantes, avaient été constatés entre le 15 et le 21 décembre, selon FrenchBreaches le 27 décembre. Noms d'entreprises, coordonnées professionnelles, adresses e-mail, références et montants de factures et coordonnées bancaires de ses clients et fournisseurs ont pu être exposés, sans que leur consultation ou exfiltration soit confirmée ; Equans a déconnecté ses systèmes de ceux du prestataire par précaution. Il n'a pas indiqué combien de clients ou fournisseurs sont concernés."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:24.131Z",
+  "createdAt": "2026-12-30T05:54:24.131Z",
+  "updatedAt": "2026-12-30T05:54:24.131Z"
+}

@@ -1,0 +1,104 @@
+{
+  "id": "INC-2026-16299",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-tankbar",
+    "hash": "082e4105c691b140523edea7113b5560e3c80bdc4185d413681efe055ff005cf"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "SE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "downstreamOrgs": 10
+  },
+  "victim": {
+    "name": "Tankbar"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51990",
+      "name": "Tankbar"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51991",
+      "name": "Kinda kommun"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51992",
+      "name": "Emmaboda kommun"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51993",
+      "name": "Degerfors kommun"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51994",
+      "name": "Nyköpings kommun"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51995",
+      "name": "Arboga kommun"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51996",
+      "name": "Hallstahammars kommun"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51997",
+      "name": "Kungsörs kommun"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51998",
+      "name": "Köpings kommun"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-51999",
+      "name": "Skinnskattebergs kommun"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52000",
+      "name": "Surahammars kommun"
+    }
+  ],
+  "references": [
+    "https://computersweden.se/article/4265480/tio-svenska-kommuner-drabbade-av-dataintrang.html",
+    "https://www.svt.se/nyheter/lokalt/sormland/dataintrang-hos-it-leverantor-till-nykopings-kommun",
+    "https://www.svt.se/nyheter/lokalt/ost/kinda-kommun-drabbat-av-dataintrang"
+  ],
+  "texts": {
+    "en": {
+      "title": "Tankbar breach exposes business-register data of ten municipalities",
+      "summary": "Swedish digital agency Tankbar suffered an extensive intrusion before Christmas 2026 in which the attackers reached data from ten municipalities, among them company and personal details from Kinda, Emmaboda, Degerfors, Nyköping, Arboga, Hallstahammar, Kungsör, Köping, Skinnskatteberg and Surahammar, Computer Sweden reported on 29 December, citing Tankbar; the incident was reported to the police, the data protection authority IMY and insurers. Nyköping said on 28 December that a subcontractor of Update Systems AB, which supplies its business-register system, was breached, that the intrusion was noticed on 23 December and that company and contact details may have been exposed; the system is closed for now. Kinda said data from its former register supplier had leaked to hackers, and SVT reported that Strängnäs was also hit. The scope is not yet known."
+    },
+    "fr": {
+      "title": "Tankbar : données de registres d'entreprises de dix communes touchées",
+      "summary": "L'agence numérique suédoise Tankbar a subi avant Noël 2026 une intrusion d'ampleur au cours de laquelle les attaquants ont accédé à des données de dix communes, dont des informations sur des entreprises et des personnes de Kinda, Emmaboda, Degerfors, Nyköping, Arboga, Hallstahammar, Kungsör, Köping, Skinnskatteberg et Surahammar, selon Computer Sweden le 29 décembre, citant Tankbar ; l'incident a été signalé à la police, à l'autorité de protection des données IMY et aux assureurs. Nyköping a indiqué le 28 décembre qu'un sous-traitant d'Update Systems AB, qui fournit son système de registre des entreprises, avait été piraté, que l'intrusion avait été remarquée le 23 décembre et que des coordonnées d'entreprises et de contacts avaient pu être exposées ; le système est fermé pour l'instant. Kinda dit que des données de son ancien fournisseur de registre ont fuité vers des pirates, et SVT rapporte que Strängnäs est aussi touchée. L'ampleur n'est pas encore connue."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:28.908Z",
+  "createdAt": "2026-12-30T05:54:28.909Z",
+  "updatedAt": "2026-12-30T05:54:28.909Z"
+}

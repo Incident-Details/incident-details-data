@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16265",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-city-of-cambridge",
+    "hash": "d4e54a8815e738d5fe8486c2d2aced2372bb6f8c2856d64498bed3ee14ff4878"
+  },
+  "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "CA"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "City of Cambridge"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51955",
+      "name": "City of Cambridge"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-50136",
+      "name": "iCreate"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3NXYXJNRGhsWFdTVzU5MGd1eFNuYXR2OW9lZmk4RXp0dXBZd1R3bF9TM2lRcUUwZGVCX08zakt6R1N6dlhDVVdnb2lhSTNOSVVtRzM4UmxwNkFjN0ZLQzNFQXU5am56ZkJObFJmRUdTOTZreXRxOU9EV3FkVlBveUZiSmNFeWhMZDdMS1ROc1laVjhRaVNUaEltMHhKSEtKdXk5ekZUN2Jad2I2Smc?oc=5",
+    "https://www.ctvnews.ca/kitchener/article/cambridge-confirms-some-residents-may-be-impacted-by-icreate-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "City of Cambridge: residents' details hit in iCreate calendar breach",
+      "summary": "The City of Cambridge, Ontario, confirmed that some residents may be affected by the breach of a calendar system it uses, supplied by iCreate, CTV News Kitchener reported on 22 December 2026, more than a week after the neighbouring Region of Waterloo disclosed a breach of its own iCreate calendar. The city has not said publicly, in the coverage seen, what data was involved or how many residents are affected."
+    },
+    "fr": {
+      "title": "Ville de Cambridge : des résidents touchés par la fuite du calendrier iCreate",
+      "summary": "La ville de Cambridge (Ontario) a confirmé que certains résidents pourraient être touchés par la violation d'un système de calendrier qu'elle utilise, fourni par iCreate, a rapporté CTV News Kitchener le 22 décembre 2026, plus d'une semaine après que la Région de Waterloo voisine a révélé une violation de son propre calendrier iCreate. Dans la couverture consultée, la ville n'a pas précisé les données concernées ni le nombre de résidents touchés."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:23.651Z",
+  "createdAt": "2026-12-30T05:54:23.651Z",
+  "updatedAt": "2026-12-30T05:54:23.651Z"
+}

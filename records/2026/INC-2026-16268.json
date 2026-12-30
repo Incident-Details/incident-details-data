@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-16268",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-dataiku",
+    "hash": "eb616b5a806941fed1b9e9d2a4cc1e4c0c653cc85ff3202bcdeae2dd92ff7d21"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "exposed"
+  },
+  "victim": {
+    "name": "Dataiku"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51957",
+      "name": "Dataiku"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/dataiku-cloud",
+      "name": "Dataiku Cloud"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/dataiku-lia-francaise-confrontee-a-une-nouvelle-cyberattaque/",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOE0zYVo5ZjZZdXBBbE1zd2I1c0FndzlWbjdoN01XU0xXLW1Cb21YQ3FacWF0RGhaTXhGdGE1NUVnNDVKby1MT0ZOWlAzUGExNUlwUXBuNkJFZDRWcXhjN2M5ZF9zSlFvODNjeG5VbDN4aUpIdEVsNWllOG1KR3MwZVRGbE9wbktvSVRxcHg0VFE1dUo0?oc=5",
+    "https://frenchbreaches.com/blog/dataiku-cyberattaque-piratage-donnees-clients"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dataiku: intruder reaches some customers' Dataiku Cloud environments",
+      "summary": "Data-science and AI platform Dataiku, founded in Paris, said in a statement of 24 December 2026, published on its Japanese website, that an unauthorised party exploited a security problem in its cloud service to access some customers' Dataiku Cloud environments and part of the data in them; it detected the intrusion on 18 December, blocked the access, invalidated connections and applied a fix that day, and began notifying affected customers on 19 December, Cyberattaque.org and FrenchBreaches reported. Dataiku has not said how many customers or what data are concerned. Japanese loyalty-programme operator V Point Marketing said on 25 December that about 70,000 records it analysed on Dataiku Cloud may have leaked and that the attackers used credentials of already-authenticated sessions, according to Cyberattaque.org."
+    },
+    "fr": {
+      "title": "Dataiku : un intrus accède aux environnements Dataiku Cloud de clients",
+      "summary": "La plateforme de science des données et d'IA Dataiku, fondée à Paris, a indiqué dans un communiqué du 24 décembre 2026, publié sur son site japonais, qu'un tiers non autorisé avait exploité un problème de sécurité de son service cloud pour accéder aux environnements Dataiku Cloud de certains clients et à une partie de leurs données ; elle a détecté l'intrusion le 18 décembre, bloqué les accès, invalidé les connexions et appliqué un correctif le jour même, puis commencé à prévenir les clients concernés le 19 décembre, selon Cyberattaque.org et FrenchBreaches. Dataiku n'a précisé ni le nombre de clients ni les données concernées. L'opérateur japonais de programme de fidélité V Point Marketing a déclaré le 25 décembre qu'environ 70 000 enregistrements qu'il analysait sur Dataiku Cloud avaient pu fuiter et que les attaquants avaient utilisé des identifiants de sessions déjà authentifiées, selon Cyberattaque.org."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:23.947Z",
+  "createdAt": "2026-12-30T05:54:23.947Z",
+  "updatedAt": "2026-12-30T05:54:23.947Z"
+}

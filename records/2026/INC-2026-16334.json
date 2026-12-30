@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16334",
+  "state": "published",
+  "source": {
+    "key": "rl:n0n:bluecrossblueshieldofarizona",
+    "hash": "38808026039d1e288074c3049bc5bbd9fd40319873b521b36ecb7e2bdca9c3d5"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "n0n"
+  ],
+  "victim": {
+    "name": "Blue Cross Blue Shield of Arizona"
+  },
+  "actorNames": [
+    "n0n"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-17875",
+      "name": "Blue Cross Blue Shield of Arizona"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00281",
+      "name": "n0n",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "n0n|Blue Cross Blue Shield of Arizona"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/n0n"
+  ],
+  "texts": {
+    "en": {
+      "title": "Blue Cross Blue Shield of Arizona ransomware attack (n0n, 2026)",
+      "summary": "Blue Cross Blue Shield of Arizona was named on the n0n data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Blue Cross Blue Shield of Arizona (n0n, 2026)",
+      "summary": "Blue Cross Blue Shield of Arizona a été désigné sur le site de fuite (extorsion) du groupe n0n le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:12.739Z",
+  "updatedAt": "2026-12-30T05:55:12.739Z"
+}

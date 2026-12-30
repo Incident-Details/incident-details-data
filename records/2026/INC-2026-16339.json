@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16339",
+  "state": "published",
+  "source": {
+    "key": "rl:obsoft:commonspirit",
+    "hash": "6427416ffb47e2d67077dc747cedac089c355a74d29efa93ac1f956be7dfc8b1"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "obsoft"
+  ],
+  "victim": {
+    "name": "CommonSpirit"
+  },
+  "actorNames": [
+    "Obsoft"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52036",
+      "name": "CommonSpirit"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01646",
+      "name": "Obsoft",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "obsoft|CommonSpirit"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/obsoft"
+  ],
+  "texts": {
+    "en": {
+      "title": "CommonSpirit ransomware attack (Obsoft, 2026)",
+      "summary": "CommonSpirit was named on the Obsoft data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre CommonSpirit (Obsoft, 2026)",
+      "summary": "CommonSpirit a été désigné sur le site de fuite (extorsion) du groupe Obsoft le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:13.231Z",
+  "updatedAt": "2026-12-30T05:55:13.231Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16316",
+  "state": "published",
+  "source": {
+    "key": "rl:booba-team:greenwichhouse",
+    "hash": "a959c8fe39664de874a6876a9dad7d83371a87d5c51295ba275f250833014caf"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "boobateam"
+  ],
+  "victim": {
+    "name": "Greenwich House"
+  },
+  "actorNames": [
+    "Booba Team"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52016",
+      "name": "Greenwich House"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01433",
+      "name": "Booba Team",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "booba team|Greenwich House"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/booba%20team"
+  ],
+  "texts": {
+    "en": {
+      "title": "Greenwich House ransomware attack (Booba Team, 2026)",
+      "summary": "Greenwich House was named on the Booba Team data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Greenwich House (Booba Team, 2026)",
+      "summary": "Greenwich House a été désigné sur le site de fuite (extorsion) du groupe Booba Team le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:10.973Z",
+  "updatedAt": "2026-12-30T05:55:10.973Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16332",
+  "state": "published",
+  "source": {
+    "key": "rl:climax:fujifilm",
+    "hash": "49e25577115951b372fcb4b32dcb5e617d13613dd053aa5755064295673e696e"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "climax"
+  ],
+  "victim": {
+    "name": "FUJIFILM"
+  },
+  "actorNames": [
+    "Climax"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-21018",
+      "name": "FUJIFILM"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01466",
+      "name": "Climax",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "climax|Fujifilm"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/climax"
+  ],
+  "texts": {
+    "en": {
+      "title": "Fujifilm ransomware attack (Climax, 2026)",
+      "summary": "Fujifilm was named on the Climax data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Fujifilm (Climax, 2026)",
+      "summary": "Fujifilm a été désigné sur le site de fuite (extorsion) du groupe Climax le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:12.544Z",
+  "updatedAt": "2026-12-30T05:55:12.544Z"
+}

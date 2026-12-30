@@ -1,0 +1,48 @@
+{
+  "id": "INC-2026-16286",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-woongjin-sap-b1-help",
+    "hash": "bdba45811543512f6ecfd00a539daecc91380a95a8705249b3e9eb0072c0f4c3"
+  },
+  "disclosedOn": "2026-12-27",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "malware"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "victim": {
+    "name": "Woongjin"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51956",
+      "name": "Woongjin"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210521"
+  ],
+  "texts": {
+    "en": {
+      "title": "Woongjin: malware found on its SAP Business One support server",
+      "summary": "Woongjin said it found malware on the server of its SAP Business One Help customer-support service at about 11 am on 17 December 2026 while checking a resource overload, and warned that users' names, mobile numbers and email addresses registered with the service may have leaked, though no actual leak had been confirmed, DailySecu reported on 27 December. The company disconnected the server, removed the malware, blocked the IP addresses used and is analysing the entry point with an outside security firm. It has not said whether customers' ERP systems were affected."
+    },
+    "fr": {
+      "title": "Woongjin : logiciel malveillant sur son serveur de support SAP Business One",
+      "summary": "Woongjin a indiqué avoir découvert un logiciel malveillant sur le serveur de son service d'assistance SAP Business One Help vers 11 h le 17 décembre 2026, en examinant une surcharge de ressources, et a averti que les noms, numéros de portable et adresses e-mail enregistrés par les utilisateurs du service ont pu fuiter, sans qu'une fuite soit confirmée, selon DailySecu le 27 décembre. L'entreprise a déconnecté le serveur, supprimé le logiciel malveillant, bloqué les adresses IP utilisées et analyse le point d'entrée avec une société de sécurité externe. Elle n'a pas dit si les systèmes ERP de ses clients ont été touchés."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:26.352Z",
+  "createdAt": "2026-12-30T05:54:26.353Z",
+  "updatedAt": "2026-12-30T05:54:26.353Z"
+}

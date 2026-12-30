@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16315",
+  "state": "published",
+  "source": {
+    "key": "rl:booba-team:southwestwaterauthority",
+    "hash": "4c6524bb4a4a0a15dfe35c505d68f10785c6920e988b1cf2746e7e568d869b0f"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "utilities"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "boobateam"
+  ],
+  "victim": {
+    "name": "Southwest Water Authority"
+  },
+  "actorNames": [
+    "Booba Team"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52015",
+      "name": "Southwest Water Authority"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01433",
+      "name": "Booba Team",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "booba team|Southwest Water Authority"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/booba%20team"
+  ],
+  "texts": {
+    "en": {
+      "title": "Southwest Water Authority ransomware attack (Booba Team, 2026)",
+      "summary": "Southwest Water Authority was named on the Booba Team data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Southwest Water Authority (Booba Team, 2026)",
+      "summary": "Southwest Water Authority a été désigné sur le site de fuite (extorsion) du groupe Booba Team le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:10.876Z",
+  "updatedAt": "2026-12-30T05:55:10.876Z"
+}

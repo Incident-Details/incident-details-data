@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16274",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-tmaxtibero",
+    "hash": "b6c2f0031f735082119e04b870aea5b2fa4ca01605dd38a7071afc4d140994c2"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "TmaxTibero"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51964",
+      "name": "TmaxTibero"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210531"
+  ],
+  "texts": {
+    "en": {
+      "title": "TmaxTibero: internal work system queried, staff accounts exposed",
+      "summary": "Database software maker TmaxTibero said on 24 December 2026 that unauthorised database queries had been found in GTIMS, its internal work system, from about 11 pm on 21 December, and that names, employee numbers, company emails, mobile numbers and passwords of staff and partner-company users may have leaked, DailySecu reported from its notice. The company shut the system, revoked database access, reset passwords and reported to KISA; it says its products and customers' systems are not involved. It has not said how many people are affected."
+    },
+    "fr": {
+      "title": "TmaxTibero : système interne interrogé, comptes d'employés exposés",
+      "summary": "L'éditeur de bases de données TmaxTibero a indiqué le 24 décembre 2026 que des requêtes non autorisées sur la base de GTIMS, son système de travail interne, avaient été relevées à partir de 23 h environ le 21 décembre, et que les noms, matricules, e-mails professionnels, numéros de portable et mots de passe d'employés et d'utilisateurs de sociétés partenaires ont pu fuiter, selon DailySecu, qui a consulté son avis. L'entreprise a arrêté le système, retiré les accès à la base, changé les mots de passe et alerté la KISA ; elle affirme que ses produits et les systèmes de ses clients ne sont pas concernés. Elle n'a pas précisé le nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:24.726Z",
+  "createdAt": "2026-12-30T05:54:24.726Z",
+  "updatedAt": "2026-12-30T05:54:24.726Z"
+}

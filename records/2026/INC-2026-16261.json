@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-16261",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-09-hhaexchange",
+    "hash": "d8180fe16808f36f4cc2a1550e9a8cc5d094da20bc357f979e2f339b8bcbc364"
+  },
+  "disclosedOn": "2026-12-09",
+  "occurredOn": "2026-12-09",
+  "confirmedOn": "2026-12-10",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "resolved"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "HHAeXchange"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51951",
+      "name": "HHAeXchange"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/microsoft-net-framework",
+      "name": "Microsoft .NET Framework",
+      "enriched": true
+    }
+  ],
+  "cves": [
+    {
+      "id": "CVE-2026-142748"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/hhaexchange-cyber-incident-home-care/?utm_source=rss",
+    "https://hhaexchange.statuspage.io/incidents/bc4tfgsnv1kd"
+  ],
+  "texts": {
+    "en": {
+      "title": "HHAeXchange: home-care platform offline after NemesIIS activity",
+      "summary": "HHAeXchange, whose software home-care agencies and Medicaid programs use for visit verification, billing and payroll, took its platform offline on 9 December 2026; on 10 December its status page said unusual activity consistent with the NemesIIS vulnerability (CVE-2026-142748) had been detected on a small number of servers, which were being rebuilt while credentials were rotated, and that it had no evidence customer data was compromised. Access was restored on 11 December with processing backlogs; Texas HHSC warned providers that visit files had not been processed. DysruptionHub reported further login outages on 14 and 24 December that the company has not linked to the incident; asked about the cause, it replied \"No comment\"."
+    },
+    "fr": {
+      "title": "HHAeXchange : plateforme de soins à domicile coupée après une activité NemesIIS",
+      "summary": "HHAeXchange, dont le logiciel sert aux agences de soins à domicile et aux programmes Medicaid pour la vérification des visites, la facturation et la paie, a mis sa plateforme hors ligne le 9 décembre 2026 ; le 10 décembre, sa page d'état indiquait qu'une activité inhabituelle compatible avec la vulnérabilité NemesIIS (CVE-2026-142748) avait été détectée sur un petit nombre de serveurs, en cours de reconstruction avec rotation des identifiants, et qu'aucun élément n'indiquait une compromission des données clients. L'accès a été rétabli le 11 décembre avec des retards de traitement ; l'agence texane HHSC a averti que des fichiers de visites n'avaient pas été traités. DysruptionHub a signalé d'autres pannes de connexion les 14 et 24 décembre que l'entreprise n'a pas reliées à l'incident ; interrogée sur leur cause, elle a répondu « pas de commentaire »."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:23.129Z",
+  "createdAt": "2026-12-30T05:54:23.130Z",
+  "updatedAt": "2026-12-30T05:54:23.130Z"
+}

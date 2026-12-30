@@ -3,6 +3,13 @@
   "kind": "organization",
   "slug": "google",
   "name": "Google",
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-51386",
+      "createdAt": "2026-12-30T05:54:29.284Z"
+    }
+  ],
   "registry": [
     {
       "registry": "wikidata",

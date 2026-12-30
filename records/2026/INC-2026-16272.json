@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16272",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-kings-town-bank",
+    "hash": "9efff817747c0ab2c83835ed4b7bad4de85e446de2d9e288dc6561783fb8247d"
+  },
+  "disclosedOn": "2026-12-24",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-24",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "TW"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "King's Town Bank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51962",
+      "name": "King's Town Bank"
+    }
+  ],
+  "references": [
+    "https://www.ithome.com.tw/news/181697"
+  ],
+  "texts": {
+    "en": {
+      "title": "King's Town Bank shuts online channels after account-opening attack",
+      "summary": "King's Town Bank said in a stock-exchange filing on 24 December 2026 that early that morning its digital account-opening platform appears to have been used by hackers to open accounts outside normal procedures, iThome reported. While investigating it also found anomalies in its internet-banking programs and temporarily shut the account-opening platform, internet banking and mobile banking app. The bank says it has found no harm to customers or leak of personal data so far and has hired an outside security firm to investigate."
+    },
+    "fr": {
+      "title": "King's Town Bank ferme ses canaux en ligne après une attaque",
+      "summary": "King's Town Bank a indiqué dans une déclaration boursière du 24 décembre 2026 que, tôt ce matin-là, sa plateforme d'ouverture de compte en ligne semble avoir été utilisée par des pirates pour ouvrir des comptes hors des procédures normales, selon iThome. En enquêtant, elle a aussi relevé des anomalies dans ses programmes de banque en ligne et a fermé temporairement la plateforme d'ouverture de compte, la banque en ligne et l'application mobile. La banque dit n'avoir constaté à ce stade ni préjudice pour les clients ni fuite de données personnelles et a mandaté une société de sécurité externe."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:24.528Z",
+  "createdAt": "2026-12-30T05:54:24.528Z",
+  "updatedAt": "2026-12-30T05:54:24.528Z"
+}

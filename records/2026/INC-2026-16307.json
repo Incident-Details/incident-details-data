@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16307",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:resourceone",
+    "hash": "a047be153542d0b534e0e4f0589b8401e997d31820d13c84292e7306cb99ab6a"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Resource One"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52007",
+      "name": "Resource One"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Resource One"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Resource One ransomware attack (Qilin, 2026)",
+      "summary": "Resource One was named on the Qilin data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Resource One (Qilin, 2026)",
+      "summary": "Resource One a été désigné sur le site de fuite (extorsion) du groupe Qilin le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:09.956Z",
+  "updatedAt": "2026-12-30T05:55:09.956Z"
+}

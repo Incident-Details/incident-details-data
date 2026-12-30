@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-16287",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-alstom",
+    "hash": "e692192887b8bf408dabd4641b4fce79b5a3d7f347fb938c6f564997692c8390"
+  },
+  "eventKey": "chain:id-2026-12-23-basware",
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Alstom"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51977",
+      "name": "Alstom"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51640",
+      "name": "Basware"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15952",
+      "source": "https://frenchbreaches.com/alertes/alstom-cyberattaque-basware-fuite-donnees-bancaires-fournisseurs-my7gjlvnb4u54usb56",
+      "createdAt": "2026-12-30T05:54:26.540Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/alstom-cyberattaque-basware-fuite-donnees-bancaires-fournisseurs-my7gjlvnb4u54usb56",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX01LWTA2c3BfcmZHZmhWZWp0N1NUZUlZZk5sODJtcWxZc2R0cXFqdzd6UW1rb09VMDlOV01wOEtQSllTWFlDWG5ZSWxlSEZJRVNvNldLTmRDTWZfZ1MzYXBxY0tLMk9DcmkyNkluTHlXd09DTE9CX0hwbF9rR0ZUMGczMXM4Njl6ZXZzRjd5OG1tbzFOWnp2LW9HTEJzbnRTRUZYbmpsRnpONHdKZ0hTYXNnb3dad0l5OEE?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Alstom: suppliers' invoicing and bank data at risk at Basware",
+      "summary": "Rail manufacturer Alstom warned its suppliers, in a notice FrenchBreaches saw on 28 December 2026, that a security incident at a software publisher behind Inspire, its supplier e-invoicing portal, may have compromised supplier data such as postal and email addresses, business contacts, IBANs and bank names, invoices, orders, amounts and payment terms, while it has no evidence yet of actual exposure and its own systems were not hit; it warned of fraud attempts using real billing details. Alstom told AFP on 29 December that the provider is Basware, which FrenchBreaches had identified from Alstom's documentation. The number of suppliers concerned has not been disclosed."
+    },
+    "fr": {
+      "title": "Alstom : données bancaires de fournisseurs exposées chez Basware",
+      "summary": "Le constructeur ferroviaire Alstom a averti ses fournisseurs, dans une notification consultée par FrenchBreaches le 28 décembre 2026, qu'un incident de sécurité chez un éditeur de logiciels intervenant dans Inspire, son portail de facturation électronique fournisseurs, avait pu compromettre des données de fournisseurs comme les adresses postales et e-mail, les coordonnées professionnelles, les IBAN et noms de banque, les factures, commandes, montants et conditions de paiement, sans preuve à ce stade d'une exposition effective ; ses propres systèmes n'ont pas été touchés, et il met en garde contre des tentatives de fraude reprenant de vraies données de facturation. Alstom a confirmé à l'AFP le 29 décembre que le prestataire est Basware, que FrenchBreaches avait identifié dans sa documentation. Le nombre de fournisseurs concernés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:26.535Z",
+  "createdAt": "2026-12-30T05:54:26.535Z",
+  "updatedAt": "2026-12-30T05:54:26.535Z"
+}

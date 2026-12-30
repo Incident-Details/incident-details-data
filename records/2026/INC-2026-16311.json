@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16311",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:firstpresbyterianchurch",
+    "hash": "7d8013c7685d90fd66550fc74ded9e527bafb4ab8aa96193992fa173ce9c8e67"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "First Presbyterian Church"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52011",
+      "name": "First Presbyterian Church"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|First Presbyterian Church"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "First Presbyterian Church ransomware attack (Qilin, 2026)",
+      "summary": "First Presbyterian Church was named on the Qilin data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre First Presbyterian Church (Qilin, 2026)",
+      "summary": "First Presbyterian Church a été désigné sur le site de fuite (extorsion) du groupe Qilin le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-29T12:00:00.000Z",
+  "createdAt": "2026-12-30T05:55:10.482Z",
+  "updatedAt": "2026-12-30T05:55:10.482Z"
+}

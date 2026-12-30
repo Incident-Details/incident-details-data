@@ -1,0 +1,48 @@
+{
+  "id": "INC-2026-16279",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-freakhosting",
+    "hash": "b421441298db74836f17f90779cfb05da659cf52946d122fcd02f106fc1a46ac"
+  },
+  "disclosedOn": "2026-12-26",
+  "occurredOn": "2026-12-26",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "FreakHosting"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51970",
+      "name": "FreakHosting"
+    }
+  ],
+  "references": [
+    "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/"
+  ],
+  "texts": {
+    "en": {
+      "title": "FreakHosting: intruder copies entire customer database",
+      "summary": "Web host FreakHosting told customers in a notice on its Discord server, reported by DataBreaches.net on 27 December 2026, that someone broke into its systems on Saturday 26 December and copied its customer database, so the details of anyone who has or had an account were in it, and asked them to change their passwords. The company apologised; it has not said how many customers it has or how the intruder got in, and no attacker has been named."
+    },
+    "fr": {
+      "title": "FreakHosting : toute la base clients copiée par un intrus",
+      "summary": "L'hébergeur web FreakHosting a annoncé à ses clients, dans un message publié sur son serveur Discord et relayé par DataBreaches.net le 27 décembre 2026, qu'une personne s'est introduite dans ses systèmes le samedi 26 décembre et a copié sa base de clients, de sorte que les données de tous ceux qui ont ou ont eu un compte y figuraient, et leur a demandé de changer de mot de passe. L'entreprise a présenté ses excuses ; elle n'a indiqué ni le nombre de clients ni la manière dont l'intrus est entré, et aucun attaquant n'a été nommé."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:25.572Z",
+  "createdAt": "2026-12-30T05:54:25.572Z",
+  "updatedAt": "2026-12-30T05:54:25.572Z"
+}

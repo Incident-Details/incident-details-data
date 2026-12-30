@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-16284",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-grande-loge-de-france",
+    "hash": "908897fe1e08f83729fc7094b3500be07c7fa2f105c1f7343acb747a866ecd96"
+  },
+  "disclosedOn": "2026-12-27",
+  "confirmedOn": "2026-12-28",
+  "claim": {
+    "claimedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Grande Loge de France"
+  },
+  "actorNames": [
+    "LunarisSec"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51976",
+      "name": "Grande Loge de France"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01581",
+      "name": "LunarisSec",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/cyberattaque-contre-la-grande-loge-de-france-pres-de-38-000-documents-maconniques-en-fuite/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/cyberattaque-contre-la-grande-loge-de-france-pres-de-38-000-documents-maconniques-en-fuite/",
+    "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees"
+  ],
+  "texts": {
+    "en": {
+      "title": "Grande Loge de France: document platform hacked, files put on sale",
+      "summary": "The Grande Loge de France, a Masonic obedience of about 31,000 members, confirmed on 28 December 2026 a cyberattack on a peripheral platform run by an external provider and used to share documents between lodges and regional bodies, saying its central systems were not compromised, Cyberattaque.org and Le Monde Informatique reported. The group LunarisSec claimed the attack on 27 December, and on 28 December a forum poster offered for 450 dollars an archive of 37,905 PDF documents said to come from it. Three files Cyberattaque.org examined, dated autumn 2026, contained meeting notices and programmes, members' names and roles, lodge identifiers and personal writings; the claimed financial, property and contact data, and the full volume, have not been verified. The provider and the number of people concerned have not been named."
+    },
+    "fr": {
+      "title": "Grande Loge de France : plateforme documentaire piratée, fichiers en vente",
+      "summary": "La Grande Loge de France, obédience maçonnique d'environ 31 000 membres, a confirmé le 28 décembre 2026 une cyberattaque visant une plateforme périphérique exploitée par un prestataire externe et servant au partage de documents entre les loges et les instances régionales, en assurant que ses systèmes centraux n'ont pas été compromis, selon Cyberattaque.org et Le Monde Informatique. Le groupe LunarisSec a revendiqué l'attaque le 27 décembre, puis le 28 décembre un internaute a proposé sur un forum, pour 450 dollars, une archive de 37 905 documents PDF présentée comme en provenant. Trois fichiers examinés par Cyberattaque.org, datés de l'automne 2026, contenaient des convocations et programmes de tenues, des noms et fonctions de membres, des références de loges et des écrits personnels ; les données financières, immobilières et de contact revendiquées, ainsi que le volume total, n'ont pas été vérifiées. Ni le prestataire ni le nombre de personnes concernées n'ont été précisés."
+    }
+  },
+  "publishedAt": "2026-12-30T05:54:26.158Z",
+  "createdAt": "2026-12-30T05:54:26.158Z",
+  "updatedAt": "2026-12-30T05:54:26.158Z"
+}
