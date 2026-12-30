@@ -23,6 +23,9 @@
     "leak-site",
     "qilin"
   ],
+  "harm": {
+    "data": "published"
+  },
   "victim": {
     "name": "Onefield"
   },
@@ -46,19 +49,21 @@
     "ransomlook": "qilin|Onefield"
   },
   "references": [
-    "https://www.ransomlook.io/group/qilin"
+    "https://www.ransomlook.io/group/qilin",
+    "https://www.cyberattaque.org/onefield-des-donnees-financieres-et-accords-confidentiels-voles-apres-une-cyberattaque/",
+    "https://frenchbreaches.com/alertes/onefield-piratage-free-enedis-proxiserve-fuite-donnees-particuliers-my8irgfg8v4rq1d1b3r"
   ],
   "texts": {
     "en": {
       "title": "Onefield ransomware attack (Qilin, 2026)",
-      "summary": "Onefield was named on the Qilin data-leak (extortion) site on 27 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "summary": "Onefield was named on the Qilin data-leak (extortion) site on 27 December 2026. The record rests on the group's listing, as RansomLook recorded it. Cyberattaque.org and FrenchBreaches, which examined the 25 document captures Qilin posted, reported on 29 December that they include financial statements, budgets, organisation charts and confidentiality agreements concerning Onefield and companies of the Proxiserve group, which bought it in 2020, as well as French passport copies and customer files with private individuals' names, addresses and phone numbers; documents mention Free and Enedis. Onefield has not commented and the scope of the intrusion is not established."
     },
     "fr": {
       "title": "Attaque par rançongiciel contre Onefield (Qilin, 2026)",
-      "summary": "Onefield a été désigné sur le site de fuite (extorsion) du groupe Qilin le 27 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "summary": "Onefield a été désigné sur le site de fuite (extorsion) du groupe Qilin le 27 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée. Cyberattaque.org et FrenchBreaches, qui ont examiné les 25 captures de documents publiées par Qilin, ont indiqué le 29 décembre qu'elles comprennent des états financiers, budgets, organigrammes et accords de confidentialité concernant Onefield et des sociétés du groupe Proxiserve, qui l'a racheté en 2020, ainsi que des copies de passeports français et des fichiers clients avec noms, adresses et téléphones de particuliers ; des documents mentionnent Free et Enedis. Onefield ne s'est pas exprimé et le périmètre de l'intrusion n'est pas établi."
     }
   },
   "publishedAt": "2026-12-27T12:00:00.000Z",
   "createdAt": "2026-12-28T05:53:05.663Z",
-  "updatedAt": "2026-12-28T05:53:05.663Z"
+  "updatedAt": "2026-12-30T05:48:07.000Z"
 }

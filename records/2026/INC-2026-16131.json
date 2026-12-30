@@ -10,6 +10,7 @@
   "confirmedOn": "2026-12-26",
   "classification": {
     "confidence": "confirmed",
+    "impact": "exposure",
     "responseStatus": "ongoing"
   },
   "sectors": [
@@ -18,6 +19,13 @@
   "countries": [
     "SG"
   ],
+  "figures": {
+    "recordsAffected": 12300
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
   "victim": {
     "name": "Mount Alvernia Hospital"
   },
@@ -30,19 +38,21 @@
   ],
   "references": [
     "https://www.straitstimes.com/singapore/mount-alvernia-hospital-experiencing-it-security-incident",
-    "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371"
+    "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-it-security-incident-6737371",
+    "https://www.straitstimes.com/singapore/more-than-12000-patient-records-accessed-in-mount-alvernia-hospital-it-security-incident",
+    "https://www.channelnewsasia.com/singapore/mount-alvernia-hospital-data-breach-patient-records-6739411"
   ],
   "texts": {
     "en": {
-      "title": "Mount Alvernia Hospital investigates an IT security incident",
-      "summary": "Mount Alvernia Hospital in Singapore said in a Facebook post on 26 December 2026 that it was dealing with an IT security incident, was investigating and was taking measures to address it, The Straits Times and CNA reported. It gave no details of what happened or of whether patient data or hospital operations were affected. The Cyber Security Agency of Singapore told The Straits Times it was aware of the incident and had given the hospital remediation advice."
+      "title": "Mount Alvernia Hospital: about 12,300 patient records possibly accessed",
+      "summary": "Mount Alvernia Hospital in Singapore said in a Facebook post on 26 December 2026 that it was dealing with an IT security incident, The Straits Times and CNA reported. In a statement on 28 December it said it had learned of the breach on 24 December and that about 12,300 patient records held through an online services portal may have been accessed without authorisation, including names, phone numbers, encrypted NRIC numbers and dates of birth; it says there is no evidence that medical records or financial information were reached and that patient care and key operations were not affected. It has not said when the access took place. The hospital notified the PDPC, the police, the Cyber Security Agency (CSA) and the Ministry of Health and hired independent forensic specialists; the CSA said it had given remediation advice and the PDPC said it was seeking more information."
     },
     "fr": {
-      "title": "L'hôpital Mount Alvernia enquête sur un incident de sécurité informatique",
-      "summary": "L'hôpital Mount Alvernia, à Singapour, a indiqué dans une publication Facebook du 26 décembre 2026 qu'il faisait face à un incident de sécurité informatique, qu'il enquêtait et prenait des mesures pour y répondre, ont rapporté The Straits Times et CNA. Il n'a donné aucun détail sur ce qui s'est passé ni sur une éventuelle atteinte aux données des patients ou au fonctionnement de l'hôpital. La Cyber Security Agency de Singapour a dit au Straits Times être informée de l'incident et avoir fourni à l'hôpital des conseils de remédiation."
+      "title": "Mount Alvernia Hospital : environ 12 300 dossiers de patients peut-être consultés",
+      "summary": "Le Mount Alvernia Hospital, à Singapour, a indiqué sur Facebook le 26 décembre 2026 gérer un incident de sécurité informatique, selon The Straits Times et CNA. Dans un communiqué du 28 décembre, il a précisé avoir découvert la brèche le 24 décembre et qu'environ 12 300 dossiers de patients liés à un portail de services en ligne ont pu être consultés sans autorisation, dont noms, numéros de téléphone, numéros NRIC chiffrés et dates de naissance ; il dit n'avoir aucune preuve d'accès aux dossiers médicaux ou aux données financières et affirme que les soins et les activités essentielles n'ont pas été touchés. Il n'a pas dit quand l'accès a eu lieu. L'hôpital a prévenu la PDPC, la police, l'Agence de cybersécurité (CSA) et le ministère de la Santé et mandaté des experts forensiques indépendants ; la CSA dit lui avoir donné des conseils de remédiation et la PDPC chercher davantage d'informations."
     }
   },
   "publishedAt": "2026-12-28T05:52:19.504Z",
   "createdAt": "2026-12-28T05:52:19.504Z",
-  "updatedAt": "2026-12-28T05:52:19.504Z"
+  "updatedAt": "2026-12-30T05:45:01.000Z"
 }
