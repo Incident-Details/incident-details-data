@@ -7,8 +7,9 @@
     "hash": "f9618c91058f7eedc350866a8a0fbe4299df27b03c7da75a6d58f9aad530ba33"
   },
   "disclosedOn": "2026-12-22",
+  "confirmedOn": "2026-12-22",
   "classification": {
-    "confidence": "reported",
+    "confidence": "confirmed",
     "impact": "exposure",
     "vector": "supply-chain",
     "causes": [
@@ -22,7 +23,7 @@
     "JP"
   ],
   "figures": {
-    "recordsAffected": 119
+    "recordsAffected": 2283
   },
   "harm": {
     "data": "exposed",
@@ -44,19 +45,21 @@
     }
   ],
   "references": [
-    "https://www.release.tdnet.info/inbs/140120261223501587.pdf"
+    "https://www.release.tdnet.info/inbs/140120261223501587.pdf",
+    "https://www.hankyu-hotel.com/topics/2026/20261222",
+    "https://www.hankyu-hotel.com/topics/2026/20261229"
   ],
   "texts": {
     "en": {
-      "title": "Hankyu Hanshin Hotels: Dai-ichi Hotel Tokyo bookings exposed at NCS&A",
-      "summary": "NCS&A said in a 23 December 2026 stock-exchange filing that on 18 December it detected unauthorised access to a dedicated booking service it provides to Hankyu Hanshin Hotels, first announced on 22 December. Up to 119 reservations made through the hotel group's official site for stays at Dai-ichi Hotel Tokyo in January 2025 may have leaked, with names, addresses, phone numbers, emails, dates of birth, gender, member numbers and booking details, but no card or passport data. NCS&A noted that the hotel group's current booking site is not its system."
+      "title": "Hankyu Hanshin Hotels: bookings at two hotels exposed at NCS&A",
+      "summary": "Hankyu Hanshin Hotels said on 22 December 2026 that unauthorised access to a booking system supplied by NCS&A, detected on 18 December, may have leaked 119 reservations made through the official site for stays at Dai-ichi Hotel Tokyo in January 2025, with names, addresses, phone numbers, emails, dates of birth, gender, member numbers and booking details, but no card or passport data; NCS&A gave the same account in a stock-exchange filing on 23 December. On 29 December the hotel group added up to 2,164 reservations made through the official site of Dai-ichi Inn Ikebukuro for stays from January 2024 to December 2025, held on the same NCS&A system, with names, phone numbers and emails. Both notices say the group's current booking sites do not use that system, that no misuse is known and that the figures may change; the 2,283 total is the sum of the two notices."
     },
     "fr": {
-      "title": "Hankyu Hanshin Hotels : réservations du Dai-ichi Hotel Tokyo exposées chez NCS&A",
-      "summary": "NCS&A a indiqué dans une déclaration boursière du 23 décembre 2026 avoir détecté le 18 décembre un accès non autorisé à un service de réservation dédié qu'elle fournit à Hankyu Hanshin Hotels, annoncé le 22 décembre. Jusqu'à 119 réservations effectuées sur le site officiel du groupe hôtelier pour des séjours au Dai-ichi Hotel Tokyo en janvier 2025 ont pu fuiter, avec noms, adresses, téléphones, e-mails, dates de naissance, sexe, numéros de membre et détails de réservation, mais sans données de carte ni de passeport. NCS&A précise que le site de réservation actuel du groupe n'est pas son système."
+      "title": "Hankyu Hanshin Hotels : réservations de deux hôtels exposées chez NCS&A",
+      "summary": "Hankyu Hanshin Hotels a annoncé le 22 décembre 2026 qu'un accès non autorisé à un système de réservation fourni par NCS&A, détecté le 18 décembre, avait pu faire fuiter 119 réservations effectuées sur le site officiel pour des séjours au Dai-ichi Hotel Tokyo en janvier 2025, avec noms, adresses, téléphones, e-mails, dates de naissance, sexe, numéros de membre et détails de réservation, mais sans données de carte ni de passeport ; NCS&A a donné la même version dans une déclaration boursière du 23 décembre. Le 29 décembre, le groupe hôtelier a ajouté jusqu'à 2 164 réservations faites sur le site officiel du Dai-ichi Inn Ikebukuro pour des séjours de janvier 2024 à décembre 2025, conservées sur le même système de NCS&A, avec noms, téléphones et e-mails. Les deux avis précisent que les sites de réservation actuels du groupe n'utilisent pas ce système, qu'aucun usage frauduleux n'est connu et que les chiffres peuvent évoluer ; le total de 2 283 est la somme des deux avis."
     }
   },
   "publishedAt": "2026-12-24T05:54:39.225Z",
   "createdAt": "2026-12-24T05:54:39.225Z",
-  "updatedAt": "2026-12-24T05:54:39.225Z"
+  "updatedAt": "2026-12-31T06:00:00.000Z"
 }

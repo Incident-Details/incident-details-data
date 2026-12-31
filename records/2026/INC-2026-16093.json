@@ -7,16 +7,23 @@
   },
   "disclosedOn": "2026-12-26",
   "claim": {
-    "claimedOn": "2026-12-26"
+    "claimedOn": "2026-12-26",
+    "victimResponse": "denied",
+    "responseOn": "2026-12-29",
+    "responseSource": "https://www.hoytamaulipas.net/notas/637454/Niega-Conalep-Tamaulipas-hackeo-masivo-admite-incidente-hace-tres-meses.html",
+    "checkedOn": "2026-12-31"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "disputed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "education"
+  ],
+  "countries": [
+    "MX"
   ],
   "tags": [
     "ransomware",
@@ -46,19 +53,21 @@
     "ransomlook": "exodus|DOCENTES CONALEP TAMAULIPAS"
   },
   "references": [
-    "https://www.ransomlook.io/group/exodus"
+    "https://www.ransomlook.io/group/exodus",
+    "https://www.hoytamaulipas.net/notas/637454/Niega-Conalep-Tamaulipas-hackeo-masivo-admite-incidente-hace-tres-meses.html",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObWsyZXJWc29LNzlQTTVnbGM3NU1YbUpZNzFfOHhvQ0p1bXNWNjEwSFlJUWFrLWh5WWh6aTBQNFNhZTVVWmxzYkp3Q2hnY21PVXhMMU5FTzFQMjRXZUVpUkVGb0hxVTZlWmhqZWg3MnZRVWdweFZSVXVrX2x6ZW1mRkFjSk8yaUZ2RF9vOWxmTE9nb1d2TFdCV205eEd6UDVjX0tvcC1vdjhCLVZYUUVJbmdXMHplMjRaNTMyd0hIOExvUdIBxwFBVV95cUxNckJYZmJFVk5UZWJxSENQRERGYTF2ZXdYbWdtbzNQTU5UTHRkRXVGNUVaSlV0ZG5rclFHOF9fMmFBMHBEczFva0NjZmxUOFk3RXZtanVUdC1mUm5DclE0V3puOWh5ai1UQlVQQTRLT00xOEhTQ3Rfa1hTSDU0WERiRXhnc294WGZXUE5tQTdGNlo2NVNNLXlTQ203TjQ3VVVMZkptR3Q3cUwxdkEwLV9sOHFHUUhpSXJCYnVOZEF4MUdidGlUc0Fn?oc=5"
   ],
   "texts": {
     "en": {
-      "title": "DOCENTES CONALEP TAMAULIPAS ransomware attack (Exodus, 2026)",
-      "summary": "DOCENTES CONALEP TAMAULIPAS was named on the Exodus data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Conalep Tamaulipas denies Exodus claim, admits older incident",
+      "summary": "The Exodus extortion group named \"DOCENTES CONALEP TAMAULIPAS\" on its leak site on 26 December 2026 (as RansomLook recorded it), and Hoy Tamaulipas reported that it claimed data on 993 teachers of the Tamaulipas state technical-college system. On 29 December Conalep Tamaulipas director Fernando Arizpe Pedraza denied that this data had been breached, saying its servers had been checked and were intact. He acknowledged an incident detected about three months earlier at one campus, where a virus-infected computer may have allowed an Excel file with some employees' names, without salaries, to be taken; a hacker then demanded US$150, which was not paid, and a complaint was filed with the cyber police."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre DOCENTES CONALEP TAMAULIPAS (Exodus, 2026)",
-      "summary": "DOCENTES CONALEP TAMAULIPAS a été désigné sur le site de fuite (extorsion) du groupe Exodus le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Conalep Tamaulipas dément la revendication d'Exodus, admet un incident ancien",
+      "summary": "Le groupe d'extorsion Exodus a désigné « DOCENTES CONALEP TAMAULIPAS » sur son site de fuite le 26 décembre 2026 (relevé par RansomLook), et Hoy Tamaulipas rapporte qu'il revendiquait les données de 993 enseignants du réseau de lycées techniques de l'État de Tamaulipas. Le 29 décembre, le directeur de Conalep Tamaulipas, Fernando Arizpe Pedraza, a démenti toute atteinte à ces données, ses serveurs ayant été vérifiés et étant intacts. Il a reconnu un incident détecté environ trois mois plus tôt sur un campus : un ordinateur infecté par un virus aurait permis d'emporter un fichier Excel contenant les noms de certains employés, sans salaires ; un pirate avait alors réclamé 150 dollars, qui n'ont pas été payés, et une plainte a été déposée auprès de la cyberpolice."
     }
   },
   "publishedAt": "2026-12-26T12:00:00.000Z",
   "createdAt": "2026-12-27T05:55:14.890Z",
-  "updatedAt": "2026-12-27T05:55:14.890Z"
+  "updatedAt": "2026-12-31T06:00:00.000Z"
 }

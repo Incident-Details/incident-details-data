@@ -20,7 +20,8 @@
     "KR"
   ],
   "harm": {
-    "data": "stolen"
+    "data": "stolen",
+    "sensitivity": "basic"
   },
   "victim": {
     "name": "GetSmart"
@@ -33,19 +34,20 @@
     }
   ],
   "references": [
-    "https://www.boannews.com/news/articleView.html?idxno=148072"
+    "https://www.boannews.com/news/articleView.html?idxno=148072",
+    "https://www.boannews.com/news/articleView.html?idxno=148306"
   ],
   "texts": {
     "en": {
       "title": "GetSmart: corporate-training platform breached with leaked cloud key",
-      "summary": "GetSmart, which runs a corporate learning management and HR development platform, posted a notice on 16 December 2026 saying that an attacker had accessed admin areas of its platform from 23:17 on 13 December to 10:11 on 14 December and that personal data had leaked. It said the attacker used a cloud access key leaked on 6 December in a security incident at an outside cloud management service it used. It reported to the Personal Information Protection Commission and KISA and notified affected users; Gabia said the part linked to its Hiworks corporate training service was a development environment holding only test data."
+      "summary": "GetSmart, which runs a corporate learning management and HR development platform, posted a notice on 16 December 2026 saying that an attacker had accessed admin areas of its platform from 23:17 on 13 December to 10:11 on 14 December and that personal data had leaked. It said the attacker used a cloud access key leaked on 6 December in a security incident at an outside cloud management service it used. It reported to the Personal Information Protection Commission and KISA and notified affected users; Gabia said the part linked to its Hiworks corporate training service was a development environment holding only test data. Boan News reported on 29 December that the breach also hit GS Class, the online training platform GetSmart runs for franchisees of GS Retail's GS25 convenience stores: members' IDs, names, mobile numbers and course enrolment records were downloaded by an attacker who exploited a flaw in the platform's admin site."
     },
     "fr": {
       "title": "GetSmart : plateforme de formation piratée avec une clé cloud volée",
-      "summary": "GetSmart, qui exploite une plateforme de gestion de la formation en entreprise, a publié le 16 décembre 2026 un avis indiquant qu’un attaquant avait accédé aux espaces d’administration de la plateforme du 13 décembre à 23 h 17 au 14 décembre à 10 h 11 et que des données personnelles avaient fuité. Selon l’entreprise, l’attaquant a utilisé une clé d’accès cloud divulguée le 6 décembre lors d’un incident chez un service externe de gestion cloud qu’elle utilisait. Elle a alerté la Commission de protection des informations personnelles et la KISA et prévenu les utilisateurs ; Gabia précise que la partie liée à son service Hiworks était un environnement de développement ne contenant que des données de test."
+      "summary": "GetSmart, qui exploite une plateforme de gestion de la formation en entreprise, a publié le 16 décembre 2026 un avis indiquant qu’un attaquant avait accédé aux espaces d’administration de la plateforme du 13 décembre à 23 h 17 au 14 décembre à 10 h 11 et que des données personnelles avaient fuité. Selon l’entreprise, l’attaquant a utilisé une clé d’accès cloud divulguée le 6 décembre lors d’un incident chez un service externe de gestion cloud qu’elle utilisait. Elle a alerté la Commission de protection des informations personnelles et la KISA et prévenu les utilisateurs ; Gabia précise que la partie liée à son service Hiworks était un environnement de développement ne contenant que des données de test. Boan News a rapporté le 29 décembre que l'intrusion touchait aussi GS Class, la plateforme de formation en ligne que GetSmart exploite pour les franchisés des supérettes GS25 de GS Retail : identifiants, noms, numéros de portable et inscriptions aux cours des membres ont été téléchargés par un attaquant ayant exploité une faille du site d'administration."
     }
   },
   "publishedAt": "2026-12-22T09:43:56.171Z",
   "createdAt": "2026-12-22T09:43:56.172Z",
-  "updatedAt": "2026-12-22T09:43:56.172Z"
+  "updatedAt": "2026-12-31T06:00:00.000Z"
 }

@@ -9,7 +9,11 @@
   "classification": {
     "confidence": "confirmed",
     "impact": "data-theft",
-    "responseStatus": "contained"
+    "vector": "credential-abuse",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-101"
+    ]
   },
   "sectors": [
     "healthcare"
@@ -27,6 +31,10 @@
     "recordsAffected": 5556702,
     "peopleAffected": 5556702,
     "lossUsd": 18000000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
   },
   "rated": "PB:H/PS:3/OB:L/OS:1/SB:N/SS:0/H:P-PRI3+O-PRO1",
   "victim": {
@@ -51,12 +59,14 @@
     "https://www.hipaajournal.com/yale-new-haven-health-system-data-breach/",
     "https://www.bleepingcomputer.com/news/security/yale-new-haven-health-data-breach-affects-55-million-patients/",
     "https://www.healthcaredive.com/news/yale-new-haven-health-data-breach-5-6-million/746236/",
-    "https://www.securityweek.com/5-5-million-patients-affected-by-data-breach-at-yale-new-haven-health/"
+    "https://www.securityweek.com/5-5-million-patients-affected-by-data-breach-at-yale-new-haven-health/",
+    "https://www.hipaajournal.com/yale-new-haven-health-settlement-ny-ct-ma/",
+    "https://ag.ny.gov/press-release/2026/attorney-general-james-secures-7-million-yale-new-haven-health-failing-protect"
   ],
   "texts": {
     "en": {
       "title": "Yale New Haven Health data breach (2025)",
-      "summary": "Suspicious network activity at Yale New Haven Health led to the largest U.S. healthcare data breach of 2025: 5.5 million patients had names, contact details, dates of birth, medical record numbers, and Social Security numbers stolen. The health system later agreed to an $18 million class-action settlement.",
+      "summary": "Suspicious network activity at Yale New Haven Health led to the largest U.S. healthcare data breach of 2025: 5.5 million patients had names, contact details, dates of birth, medical record numbers, and Social Security numbers stolen. The health system later agreed to an $18 million class-action settlement. On 28 December 2026 the attorneys general of New York, Connecticut and Massachusetts announced a $7 million settlement, without admission of liability; New York said a hacker who had tried the VPN with credentials from 561 compromised accounts got in after a firewall engineer temporarily disabled some multi-factor authentication in October 2024, then encrypted 20 servers and reached patient records, and it put those affected at about 5.83 million, more than the 5,556,702 reported to HHS.",
       "body": "In March 2025, **Yale New Haven Health System** — Connecticut's largest health system, anchored at the Yale-affiliated New Haven Hospital — disclosed a data breach that ultimately affected more than **5.5 million** patients. It remained the largest U.S. healthcare data breach of 2025 by individuals affected.\n\n## What happened\n\nOn **8 March 2025**, Yale New Haven Health detected suspicious network activity and engaged **Mandiant** to investigate and contain the incident. The health system issued a public statement on its website three days later, and on **11 April 2025** filed a breach notification with the HHS Office for Civil Rights citing **5,556,702 affected individuals**.\n\nFiles stolen from the network included:\n- Names, addresses, phone numbers, email addresses\n- Dates of birth, race/ethnicity, patient type\n- Medical record numbers\n- **Social Security numbers**\n\nElectronic medical records themselves, and financial information, were not compromised — but the combination of identity data with medical record numbers is sufficient to enable medical identity fraud.\n\n## Impact\n\n- **5,556,702 patients** affected — largest U.S. healthcare data breach of 2025.\n- Class-action litigation filed within weeks.\n- Yale New Haven Health agreed to an **$18 million class-action settlement**. Settlement class members may claim up to **$5,000** for documented losses or an alternative **~$100** cash payment.\n- No specific threat actor or extortion claim has been publicly attributed.\n\n## Why it matters\n\nYale New Haven did the right operational things — engaged Mandiant fast, disclosed within three days, and notified HHS within the required window. But the size of the affected population shows how concentrated U.S. healthcare data has become: a single regional health system held over five million people's identity data, much of which (Social Security numbers, dates of birth, medical record numbers) is **immutable** and will remain a fraud risk for decades.",
       "timeline": [
         {
@@ -78,12 +88,16 @@
         {
           "date": "2026",
           "event": "Yale New Haven Health agrees to pay $18 million to resolve the class-action litigation; settlement class members may claim up to $5,000 for documented losses or ~$100 cash."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "The New York, Connecticut and Massachusetts attorneys general announce a $7 million settlement; New York traces the intrusion to multi-factor authentication temporarily disabled on the VPN in October 2024."
         }
       ]
     },
     "fr": {
       "title": "Fuite de données chez Yale New Haven Health (2025)",
-      "summary": "Une activité réseau suspecte chez Yale New Haven Health a conduit à la plus grande fuite de données de santé aux États-Unis en 2025 : 5,5 millions de patients ont vu leurs noms, coordonnées, dates de naissance, numéros de dossier médical et numéros de sécurité sociale dérobés. Le système de santé a ensuite accepté un règlement collectif de 18 millions de dollars.",
+      "summary": "Une activité réseau suspecte chez Yale New Haven Health a conduit à la plus grande fuite de données de santé aux États-Unis en 2025 : 5,5 millions de patients ont vu leurs noms, coordonnées, dates de naissance, numéros de dossier médical et numéros de sécurité sociale dérobés. Le système de santé a ensuite accepté un règlement collectif de 18 millions de dollars. Le 28 décembre 2026, les procureurs généraux de New York, du Connecticut et du Massachusetts ont annoncé un accord de 7 millions de dollars, sans reconnaissance de responsabilité ; New York indique qu'un pirate qui tentait d'accéder au VPN avec les identifiants de 561 comptes compromis y est parvenu après qu'un ingénieur pare-feu eut désactivé temporairement une partie de l'authentification multifacteur en octobre 2024, puis a chiffré 20 serveurs et atteint les dossiers des patients, et il évalue le nombre de personnes touchées à environ 5,83 millions, plus que les 5 556 702 déclarées au HHS.",
       "body": "En mars 2025, **Yale New Haven Health System** — le plus grand système de santé du Connecticut, ancré au New Haven Hospital affilié à Yale — a révélé une fuite de données qui a finalement touché plus de **5,5 millions** de patients. Elle est restée la plus grande fuite de données de santé aux États-Unis de 2025 par nombre de personnes affectées.\n\n## Ce qui s'est passé\n\nLe **8 mars 2025**, Yale New Haven Health a détecté une activité réseau suspecte et fait appel à **Mandiant** pour enquêter et contenir l'incident. Le système de santé a publié un communiqué sur son site web trois jours plus tard et, le **11 avril 2025**, a déposé une notification de fuite auprès de l'Office for Civil Rights du HHS citant **5 556 702 personnes touchées**.\n\nLes fichiers volés sur le réseau comprenaient :\n- Noms, adresses, numéros de téléphone, adresses e-mail\n- Dates de naissance, origine ethnique, type de patient\n- Numéros de dossier médical\n- **Numéros de sécurité sociale**\n\nLes dossiers médicaux électroniques eux-mêmes et les informations financières n'ont pas été compromis — mais la combinaison de données d'identité avec les numéros de dossier médical suffit à permettre la fraude à l'identité médicale.\n\n## Impact\n\n- **5 556 702 patients** touchés — la plus grande fuite de données de santé aux États-Unis de 2025.\n- Action collective engagée en quelques semaines.\n- Yale New Haven Health a accepté un **règlement collectif de 18 millions de dollars**. Les membres de la classe peuvent réclamer jusqu'à **5 000 $** pour pertes documentées ou un paiement alternatif d'environ **100 $** en espèces.\n- Aucun acteur de menace ni revendication d'extorsion spécifique n'a été publiquement attribué.\n\n## Pourquoi c'est important\n\nYale New Haven a fait les bons gestes opérationnels — engagement rapide de Mandiant, divulgation dans les trois jours et notification du HHS dans le délai requis. Mais la taille de la population touchée montre à quel point les données de santé américaines se sont concentrées : un seul système de santé régional détenait les données d'identité de plus de cinq millions de personnes, dont une grande partie (numéros de sécurité sociale, dates de naissance, numéros de dossier médical) est **immuable** et restera un risque de fraude pendant des décennies.",
       "timeline": [
         {
@@ -105,11 +119,15 @@
         {
           "date": "2026",
           "event": "Yale New Haven Health accepte de verser 18 millions de dollars pour clore le litige collectif ; les membres de la classe peuvent réclamer jusqu'à 5 000 $ pour pertes documentées ou ~100 $ en espèces."
+        },
+        {
+          "date": "2026-12-28",
+          "event": "Les procureurs généraux de New York, du Connecticut et du Massachusetts annoncent un accord de 7 millions de dollars ; New York fait remonter l'intrusion à une authentification multifacteur désactivée temporairement sur le VPN en octobre 2024."
         }
       ]
     }
   },
   "publishedAt": "2025-03-08T12:00:00.000Z",
   "createdAt": "2026-11-27T23:26:39.273Z",
-  "updatedAt": "2026-11-28T20:29:57.981Z"
+  "updatedAt": "2026-12-31T06:00:00.000Z"
 }

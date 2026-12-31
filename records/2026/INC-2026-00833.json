@@ -59,12 +59,14 @@
     "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
     "https://www.koreajoongangdaily.com/business/kepco-data-breach-exposes-personal-information-of-15-million-users/12985064",
     "https://news.sbs.co.kr/english/article.do?news_id=N1008857946",
-    "https://www.koreatimes.co.kr/business/companies/20261122/kepco-reports-another-massive-data-breach"
+    "https://www.koreatimes.co.kr/business/companies/20261122/kepco-reports-another-massive-data-breach",
+    "https://www.thestar.com.my/news/world/2026/12/24/data-breach-at-south-korean-power-corp-leads-to-leak-of-classified-military-documents",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOR1gtN0M4RHZlS2REUUI0TG4zVGJtSTl2TnlGckx0Y3BBY0tzdTlMT1lqLWgtTTNxVWxMaHhGUEJPU0pfeG1fdFJ4VFVLamN3bkFlTndicGJvSHVNay04b2xHME1VaVlTU0NKNDE0RVB0YzJjTUl2WFR6S0FBLTIybEhfN0FvVTFQbHBOcThDdDZVOENidFNOS2wxRkIwU2ZOZ0lnMzBZalAtUUEybWt1Rk1fVV9ZMWdMai05YWpBV2R3bXA1bmZ1QUNraEVEQ0dTMjZoY0VQUnRwUdIB9AFBVV95cUxPQS1sYW53emxrdVp4SW5KeW9RbGVkbF9fRDAyOWVscTF0bWF2WHM2cENjRWZjMV93NDFNZUJValN1TDFQSVAzMnFDTUtVeFdrNkFLUjNfc0Q0LWFHcGc0QjFKYU5tYjh6UTdJYWpVaXo5djRUYTVEU2M3aXZ0SFRUSEtQSEdsanVBZGFoaVJvY1kwT0VST2VIN2lIMlRCajF0VUFxdXRTc1VHQ0U0czludjRReEI3Y2RsQ19jRDRzYjAySWhHRmloWE9WbDRfd2Z0SVF1OUJmY3dMbExBZ3o3d0Y0ZVNjU2hrc2lFWExJVDFXamJx?oc=5"
   ],
   "texts": {
     "en": {
       "title": "KEPCO confirms breach exposing personal data of 1.52 million people",
-      "summary": "South Korea's state-run power utility KEPCO confirmed that personal information belonging to about 1.52 million users of its customer-service and electronic-procurement platforms was leaked, including names, contact details and bank and card data.",
+      "summary": "South Korea's state-run power utility KEPCO confirmed that personal information belonging to about 1.52 million users of its customer-service and electronic-procurement platforms was leaked, including names, contact details and bank and card data. On 24 December KEPCO acknowledged and apologised for a further consequence of the breach of 19 November: more than 460 documents tied to military work were leaked, mostly procurement bidding papers, including six sets of restricted-access blueprints from a power-facility upgrade project carried out with the Air Force (Reuters via The Star).",
       "body": "On **22 November 2026**, the **Korea Electric Power Corporation (KEPCO)** — South Korea's state-run electricity utility — confirmed a data breach that exposed the personal information of roughly **1.52 million people**. The company said records belonging to 650,487 users of its KEPCO ON customer-service platform and 869,761 users of its SRM electronic-procurement system had been leaked, the latter figure combining corporate representatives and employees of partner firms.\n\nFor the KEPCO ON platform, the exposed fields included names, identification details, phone numbers, addresses, bank names, bank account numbers, account-holder names, card issuers, card numbers, cardholder names, and electricity-charge and billing information. The breach was first signalled by the attacker rather than the utility: a threat actor using the alias **\"Noiem\"** (spelled \"Noim\" in some reports) advertised the stolen data on a hacker forum on 19 November and sent KEPCO an email claiming the theft the same day, according to the country's Personal Information Protection Commission.\n\n## Response\n\nKEPCO said it blocked external access, suspended the affected services and launched an investigation together with the National Intelligence Service, other government agencies and outside experts. The company attributed the intrusion to \"advanced technologies such as AI\" but did not disclose how the attacker gained initial access or detail the attack chain.\n\nThe incident came roughly a month after KEPCO disclosed a separate breach involving 35,528 people, including current and former employees and workers at partner companies. The per-system breakdown of affected users was reported by Korean outlets rather than stated in KEPCO's own announcement, and the scope of the latest breach remained under investigation.",
       "timeline": [
         {
@@ -74,12 +76,16 @@
         {
           "date": "2026-11-22",
           "event": "KEPCO confirms a breach affecting roughly 1.52 million people across its KEPCO ON customer platform and its SRM electronic-procurement system, blocks external access and opens an investigation."
+        },
+        {
+          "date": "2026-12-24",
+          "event": "KEPCO acknowledges that more than 460 military-related documents, including six sets of restricted-access Air Force project blueprints, were leaked in the 19 November breach, and apologises."
         }
       ]
     },
     "fr": {
       "title": "KEPCO confirme une fuite exposant les données personnelles de 1,52 million de personnes",
-      "summary": "KEPCO, la compagnie publique d'électricité sud-coréenne, a confirmé que les informations personnelles d'environ 1,52 million d'utilisateurs de ses plateformes de service client et d'achats électroniques avaient été divulguées, dont des noms, des coordonnées et des données bancaires et de cartes.",
+      "summary": "KEPCO, la compagnie publique d'électricité sud-coréenne, a confirmé que les informations personnelles d'environ 1,52 million d'utilisateurs de ses plateformes de service client et d'achats électroniques avaient été divulguées, dont des noms, des coordonnées et des données bancaires et de cartes. Le 24 décembre, KEPCO a reconnu, en présentant ses excuses, une autre conséquence de l'intrusion du 19 novembre : plus de 460 documents liés à des travaux militaires ont fuité, pour l'essentiel des dossiers d'appels d'offres, dont six jeux de plans à accès restreint d'un projet de modernisation d'installations électriques mené avec l'armée de l'air (Reuters via The Star).",
       "body": "Le **22 novembre 2026**, la **Korea Electric Power Corporation (KEPCO)** — la compagnie publique d'électricité de la Corée du Sud — a confirmé une fuite de données ayant exposé les informations personnelles d'environ **1,52 million de personnes**. L'entreprise a indiqué que les dossiers de 650 487 utilisateurs de sa plateforme de service client KEPCO ON et de 869 761 utilisateurs de son système d'achats électroniques SRM avaient été divulgués, ce dernier chiffre regroupant des représentants d'entreprises et des employés de sociétés partenaires.\n\nPour la plateforme KEPCO ON, les champs exposés comprenaient les noms, les informations d'identification, les numéros de téléphone, les adresses, les noms de banque, les numéros de compte bancaire, les noms des titulaires de compte, les émetteurs de cartes, les numéros de cartes, les noms des titulaires de cartes ainsi que les informations de facturation d'électricité. La compromission a d'abord été signalée par l'attaquant plutôt que par la compagnie : un acteur malveillant utilisant l'alias **« Noiem »** (orthographié « Noim » dans certains articles) a mis en vente les données volées sur un forum de pirates le 19 novembre et a envoyé à KEPCO un courriel revendiquant le vol le même jour, selon la Commission de protection des informations personnelles du pays.\n\n## Réponse\n\nKEPCO a déclaré avoir bloqué l'accès externe, suspendu les services concernés et lancé une enquête avec le Service national de renseignement, d'autres agences gouvernementales et des experts externes. L'entreprise a attribué l'intrusion à « des technologies avancées telles que l'IA » mais n'a pas précisé comment l'attaquant avait obtenu son accès initial ni détaillé la chaîne d'attaque.\n\nL'incident est survenu environ un mois après que KEPCO a révélé une compromission distincte touchant 35 528 personnes, dont des employés actuels et anciens et des travailleurs de sociétés partenaires. La ventilation par système des utilisateurs concernés a été rapportée par des médias coréens plutôt qu'indiquée dans l'annonce officielle de KEPCO, et l'ampleur de la dernière fuite restait en cours d'investigation.",
       "timeline": [
         {
@@ -89,11 +95,15 @@
         {
           "date": "2026-11-22",
           "event": "KEPCO confirme une compromission touchant environ 1,52 million de personnes sur sa plateforme client KEPCO ON et son système d'achats électroniques SRM, bloque l'accès externe et ouvre une enquête."
+        },
+        {
+          "date": "2026-12-24",
+          "event": "KEPCO reconnaît que plus de 460 documents liés au secteur militaire, dont six jeux de plans à accès restreint d'un projet de l'armée de l'air, ont fuité lors de l'intrusion du 19 novembre, et présente ses excuses."
         }
       ]
     }
   },
   "publishedAt": "2026-11-22T12:00:00.000Z",
   "createdAt": "2026-11-27T23:27:27.347Z",
-  "updatedAt": "2026-11-30T21:01:05.375Z"
+  "updatedAt": "2026-12-31T06:00:00.000Z"
 }

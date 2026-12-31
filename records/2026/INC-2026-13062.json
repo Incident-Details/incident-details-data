@@ -10,7 +10,7 @@
     "claimedOn": "2026-12-03"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "reported",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
@@ -23,6 +23,13 @@
     "leak-site",
     "inception"
   ],
+  "figures": {
+    "recordsAffected": 8900000
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
   "victim": {
     "name": "Vail Resorts, Inc"
   },
@@ -46,19 +53,20 @@
     "ransomlook": "inception|Vail Resorts, Inc."
   },
   "references": [
-    "https://www.ransomlook.io/group/inception"
+    "https://www.ransomlook.io/group/inception",
+    "https://www.security.nl/posting/968067/Datalek+skigigant+Vail+Resorts+raakt+gegevens+van+8%2C9+miljoen+klanten?channel=rss"
   ],
   "texts": {
     "en": {
       "title": "Vail Resorts, Inc ransomware attack (Inception, 2026)",
-      "summary": "Vail Resorts, Inc was named on the Inception data-leak (extortion) site on 3 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "summary": "Vail Resorts, Inc was named on the Inception data-leak (extortion) site on 3 December 2026, as RansomLook recorded it; the group claimed 270 GB of data. Security.NL reported on 30 December that the group has since published the data and that Have I Been Pwned added 8.9 million email addresses from it, along with names, phone numbers, postal addresses, partial card details, dates of birth, gender, survey answers and, for some customers, an estimated income band; 78% of the addresses were already known from an earlier breach. Vail Resorts has made no statement in the sources read."
     },
     "fr": {
       "title": "Attaque par rançongiciel contre Vail Resorts, Inc (Inception, 2026)",
-      "summary": "Vail Resorts, Inc a été désigné sur le site de fuite (extorsion) du groupe Inception le 3 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "summary": "Vail Resorts, Inc a été désigné sur le site de fuite (extorsion) du groupe Inception le 3 décembre 2026, tel que RansomLook l'a relevé ; le groupe revendiquait 270 Go de données. Security.NL a rapporté le 30 décembre que le groupe a depuis publié ces données et que Have I Been Pwned en a ajouté 8,9 millions d'adresses électroniques, accompagnées de noms, numéros de téléphone, adresses postales, données partielles de carte, dates de naissance, sexe, réponses à des enquêtes et, pour certains clients, une tranche de revenu estimée ; 78 % des adresses étaient déjà connues d'une fuite antérieure. Vail Resorts ne s'est pas exprimé dans les sources consultées."
     }
   },
   "publishedAt": "2026-12-03T12:00:00.000Z",
   "createdAt": "2026-12-05T13:59:52.504Z",
-  "updatedAt": "2026-12-05T13:59:52.504Z"
+  "updatedAt": "2026-12-31T06:00:00.000Z"
 }

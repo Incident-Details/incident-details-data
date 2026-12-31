@@ -23,6 +23,9 @@
     "leak-site",
     "metaencryptor"
   ],
+  "harm": {
+    "data": "published"
+  },
   "victim": {
     "name": "ICOMER Technology Co., Ltd"
   },
@@ -46,19 +49,20 @@
     "ransomlook": "metaencryptor|ICOMER Technology Co., Ltd."
   },
   "references": [
-    "https://www.ransomlook.io/group/metaencryptor"
+    "https://www.ransomlook.io/group/metaencryptor",
+    "https://www.boannews.com/news/articleView.html?idxno=148367"
   ],
   "texts": {
     "en": {
       "title": "ICOMER Technology Co., Ltd ransomware attack (Metaencryptor, 2026)",
-      "summary": "ICOMER Technology Co., Ltd was named on the Metaencryptor data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "summary": "ICOMER Technology Co., Ltd was named on the Metaencryptor data-leak (extortion) site on 14 December 2026. The record rests on the group's listing, as RansomLook recorded it. Boan News reported on 30 December that the group had since published what it took from the five Korean companies it listed that day: email backup archives, apparently of one employee at each. All five use Daou Office's email service, which was itself breached in October and November; Boan News found no confirmed link, and some of the companies said their own checks found no intrusion."
     },
     "fr": {
       "title": "Attaque par rançongiciel contre ICOMER Technology Co., Ltd (Metaencryptor, 2026)",
-      "summary": "ICOMER Technology Co., Ltd a été désigné sur le site de fuite (extorsion) du groupe Metaencryptor le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "summary": "ICOMER Technology Co., Ltd a été désigné sur le site de fuite (extorsion) du groupe Metaencryptor le 14 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée. Boan News a rapporté le 30 décembre que le groupe avait depuis publié ce qu'il disait avoir pris aux cinq entreprises coréennes listées ce jour-là : des archives de sauvegarde de messagerie, apparemment d'un employé de chacune. Les cinq utilisent le service de messagerie de Daou Office, lui-même piraté en octobre et novembre ; Boan News n'a établi aucun lien confirmé, et certaines entreprises disent n'avoir trouvé aucune intrusion lors de leurs propres vérifications."
     }
   },
   "publishedAt": "2026-12-14T12:00:00.000Z",
   "createdAt": "2026-12-19T05:48:35.516Z",
-  "updatedAt": "2026-12-19T05:48:35.516Z"
+  "updatedAt": "2026-12-31T06:00:00.000Z"
 }

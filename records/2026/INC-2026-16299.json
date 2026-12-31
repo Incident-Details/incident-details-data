@@ -21,7 +21,7 @@
   "harm": {
     "data": "stolen",
     "sensitivity": "basic",
-    "downstreamOrgs": 10
+    "downstreamOrgs": 17
   },
   "victim": {
     "name": "Tankbar"
@@ -86,19 +86,20 @@
   "references": [
     "https://computersweden.se/article/4265480/tio-svenska-kommuner-drabbade-av-dataintrang.html",
     "https://www.svt.se/nyheter/lokalt/sormland/dataintrang-hos-it-leverantor-till-nykopings-kommun",
-    "https://www.svt.se/nyheter/lokalt/ost/kinda-kommun-drabbat-av-dataintrang"
+    "https://www.svt.se/nyheter/lokalt/ost/kinda-kommun-drabbat-av-dataintrang",
+    "https://www.svt.se/nyheter/lokalt/sormland/efter-dataintranget-hos-flera-kommuner-polisens-cyberutredare-inkopplade"
   ],
   "texts": {
     "en": {
-      "title": "Tankbar breach exposes business-register data of ten municipalities",
-      "summary": "Swedish digital agency Tankbar suffered an extensive intrusion before Christmas 2026 in which the attackers reached data from ten municipalities, among them company and personal details from Kinda, Emmaboda, Degerfors, Nyköping, Arboga, Hallstahammar, Kungsör, Köping, Skinnskatteberg and Surahammar, Computer Sweden reported on 29 December, citing Tankbar; the incident was reported to the police, the data protection authority IMY and insurers. Nyköping said on 28 December that a subcontractor of Update Systems AB, which supplies its business-register system, was breached, that the intrusion was noticed on 23 December and that company and contact details may have been exposed; the system is closed for now. Kinda said data from its former register supplier had leaked to hackers, and SVT reported that Strängnäs was also hit. The scope is not yet known."
+      "title": "Tankbar breach exposes business-register data of 16 municipalities",
+      "summary": "Swedish digital agency Tankbar, which runs business-register systems for Update Systems' municipal customers, suffered an extensive intrusion before Christmas 2026 in which the attackers reached company and personal details held for municipalities, Computer Sweden reported on 29 December, citing Tankbar; the incident was reported to the police, the data protection authority IMY and insurers. Nyköping said on 28 December that the intrusion at Update Systems' subcontractor was noticed on 23 December and that company and contact details may have been exposed. SVT reported on 30 December that at least 16 municipalities are affected (Kinda, Emmaboda, Degerfors, Nyköping, Arboga, Alvesta, Fagersta, Hallstahammar, Kungsör, Köping, Skinnskatteberg, Strängnäs, Surahammar, Nykvarn, Norberg and Älmhult), as is the hunters' association Jägarnas riksförbund, and that Tankbar says police cybercrime investigators are involved while it prepares an in-depth incident report. The scope is not yet known."
     },
     "fr": {
-      "title": "Tankbar : données de registres d'entreprises de dix communes touchées",
-      "summary": "L'agence numérique suédoise Tankbar a subi avant Noël 2026 une intrusion d'ampleur au cours de laquelle les attaquants ont accédé à des données de dix communes, dont des informations sur des entreprises et des personnes de Kinda, Emmaboda, Degerfors, Nyköping, Arboga, Hallstahammar, Kungsör, Köping, Skinnskatteberg et Surahammar, selon Computer Sweden le 29 décembre, citant Tankbar ; l'incident a été signalé à la police, à l'autorité de protection des données IMY et aux assureurs. Nyköping a indiqué le 28 décembre qu'un sous-traitant d'Update Systems AB, qui fournit son système de registre des entreprises, avait été piraté, que l'intrusion avait été remarquée le 23 décembre et que des coordonnées d'entreprises et de contacts avaient pu être exposées ; le système est fermé pour l'instant. Kinda dit que des données de son ancien fournisseur de registre ont fuité vers des pirates, et SVT rapporte que Strängnäs est aussi touchée. L'ampleur n'est pas encore connue."
+      "title": "Tankbar : données du registre des entreprises de 16 communes exposées",
+      "summary": "L'agence numérique suédoise Tankbar, qui exploite des systèmes de registre des entreprises pour les communes clientes d'Update Systems, a subi avant Noël 2026 une intrusion étendue au cours de laquelle les attaquants ont atteint des données d'entreprises et de personnes détenues pour des communes, a rapporté Computer Sweden le 29 décembre en citant Tankbar ; l'incident a été signalé à la police, à l'autorité de protection des données IMY et aux assureurs. Nyköping a indiqué le 28 décembre que l'intrusion chez ce sous-traitant d'Update Systems avait été remarquée le 23 décembre et que des coordonnées d'entreprises et de contacts avaient pu être exposées. SVT a rapporté le 30 décembre qu'au moins 16 communes sont touchées (Kinda, Emmaboda, Degerfors, Nyköping, Arboga, Alvesta, Fagersta, Hallstahammar, Kungsör, Köping, Skinnskatteberg, Strängnäs, Surahammar, Nykvarn, Norberg et Älmhult), ainsi que l'association de chasseurs Jägarnas riksförbund, et que Tankbar dit avoir saisi les enquêteurs de la police spécialisés en cybercriminalité et préparer un rapport d'incident approfondi. L'ampleur reste inconnue."
     }
   },
   "publishedAt": "2026-12-30T05:54:28.908Z",
   "createdAt": "2026-12-30T05:54:28.909Z",
-  "updatedAt": "2026-12-30T05:54:28.909Z"
+  "updatedAt": "2026-12-31T06:00:00.000Z"
 }

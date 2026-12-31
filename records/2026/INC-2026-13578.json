@@ -20,7 +20,7 @@
     "AU"
   ],
   "harm": {
-    "data": "stolen",
+    "data": "published",
     "sensitivity": "special"
   },
   "victim": {
@@ -36,19 +36,21 @@
   "references": [
     "https://www.cyberdaily.au/security/14530-hacked-monash-ivf-halts-trading-after-unauthorised-data-access",
     "https://thenightly.com.au/australia/monash-ivf-data-breach-confirmation-hackers-stole-sensitive-patient-data-c-23250849",
-    "https://www.itnews.com.au/news/monash-ivf-says-hackers-used-social-engineering-to-copy-patient-data-630868"
+    "https://www.itnews.com.au/news/monash-ivf-says-hackers-used-social-engineering-to-copy-patient-data-630868",
+    "https://thenightly.com.au/business/fertility-patients-personal-and-financial-data-stolen-in-monash-ivf-cyber-attack-c-23273288",
+    "https://cryptobriefing.com/monash-ivf-stolen-patient-data-published/"
   ],
   "texts": {
     "en": {
       "title": "Monash IVF: patients' health and treatment data copied",
-      "summary": "Australian fertility provider Monash IVF Group asked the ASX for a trading halt on 3 December 2026, citing a material unauthorised data access. On 4 December it said attackers had reached its IT environment through a social-engineering attempt and a website vulnerability, detected on 1 and 2 December, and had accessed and copied, for some people, health and treatment information along with names, contact details, dates of birth, Medicare numbers and bank details. The company has not said how many patients are affected; stored embryos, eggs and sperm were not affected, and an external forensic investigation is under way."
+      "summary": "Australian fertility provider Monash IVF Group asked the ASX for a trading halt on 3 December 2026, citing a material unauthorised data access. On 4 December it said attackers had reached its IT environment through a social-engineering attempt and a website vulnerability, detected on 1 and 2 December, and had accessed and copied, for some people, health and treatment information along with names, contact details, dates of birth, Medicare numbers and bank details; stored embryos, eggs and sperm were not affected. In an investor update on 8 December, reported by The Nightly, it said patient data had been stolen, including driver's licence, passport, Medicare and Centrelink numbers, and that financial information of 53 patients, mostly bank account details, was taken. On 14 December the company said the cybercriminals had published patient data online and that it had obtained an interim injunction from the NSW Supreme Court to limit its spread (Reuters, relayed by Crypto Briefing). It has not given the total number of patients affected."
     },
     "fr": {
       "title": "Monash IVF : données de santé et de traitement de patients copiées",
-      "summary": "Le groupe australien de procréation assistée Monash IVF a demandé le 3 décembre 2026 une suspension de cotation à l’ASX en invoquant un accès non autorisé important à des données. Le 4 décembre, il a indiqué que des attaquants étaient entrés dans son environnement informatique grâce à une tentative d’ingénierie sociale et à une vulnérabilité de son site, détectées les 1er et 2 décembre, et avaient consulté et copié, pour certaines personnes, des informations de santé et de traitement ainsi que noms, coordonnées, dates de naissance, numéros Medicare et coordonnées bancaires. L’entreprise n’a pas donné le nombre de patients touchés ; les embryons, ovocytes et spermatozoïdes conservés ne sont pas concernés et une enquête technique externe est en cours."
+      "summary": "Le groupe australien de procréation assistée Monash IVF a demandé le 3 décembre 2026 une suspension de cotation à l’ASX en invoquant un accès non autorisé important à des données. Le 4 décembre, il a indiqué que des attaquants étaient entrés dans son système via une tentative d’ingénierie sociale et une vulnérabilité de son site, détectées les 1er et 2 décembre, et avaient copié, pour certaines personnes, des informations de santé et de traitement, noms, coordonnées, dates de naissance, numéros Medicare et coordonnées bancaires ; les gamètes et embryons conservés ne sont pas concernés. Le 8 décembre, selon The Nightly, il a précisé aux investisseurs que des numéros de permis, de passeport, Medicare et Centrelink avaient été volés, ainsi que les informations financières de 53 patients. Le 14 décembre, il a annoncé que les cybercriminels avaient publié des données de patients en ligne et qu’il avait obtenu une injonction provisoire de la Cour suprême de Nouvelle-Galles du Sud (Reuters, repris par Crypto Briefing). Le nombre total de patients touchés n’est pas connu."
     }
   },
   "publishedAt": "2026-12-05T17:57:41.713Z",
   "createdAt": "2026-12-05T17:57:41.713Z",
-  "updatedAt": "2026-12-05T17:57:41.713Z"
+  "updatedAt": "2026-12-31T06:00:00.000Z"
 }

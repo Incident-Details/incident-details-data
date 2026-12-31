@@ -16,10 +16,10 @@
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "construction"
   ],
   "countries": [
-    "IN"
+    "FR"
   ],
   "tags": [
     "ransomware",
@@ -49,19 +49,20 @@
     "ransomlook": "alduin|PLOMBIER.IN"
   },
   "references": [
-    "https://www.ransomlook.io/group/alduin"
+    "https://www.ransomlook.io/group/alduin",
+    "https://frenchbreaches.com/alertes/plombier-in-piratage-fuite-donnees-devis-artisans-my8xszmk0eeclwag2txj"
   ],
   "texts": {
     "en": {
       "title": "plombier.in ransomware attack (Alduin, 2026)",
-      "summary": "plombier.in was named on the Alduin data-leak (extortion) site on 29 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "summary": "plombier.in, a French plumbing-services website, was named on the Alduin data-leak (extortion) site on 29 December 2026, as RansomLook recorded it. FrenchBreaches reported the same day that the attackers say they breached \"web-core\", a platform that runs websites for local tradespeople and handles their customers' contact requests, and claim names, email addresses, phone numbers and messages from 76 quote requests, configuration files of 27 client spaces, email and administrator credentials and the platform's source code, with a countdown of about five days before publication. FrenchBreaches rates the claim credible but unconfirmed: no statement had been made, and the data and the provider's identity were not verified."
     },
     "fr": {
       "title": "Attaque par rançongiciel contre plombier.in (Alduin, 2026)",
-      "summary": "plombier.in a été désigné sur le site de fuite (extorsion) du groupe Alduin le 29 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "summary": "plombier.in, site français de services de plomberie, a été désigné sur le site de fuite (extorsion) du groupe Alduin le 29 décembre 2026, tel que RansomLook l'a relevé. FrenchBreaches a rapporté le même jour que les attaquants disent avoir piraté « web-core », une plateforme qui fait fonctionner des sites d'artisans locaux et reçoit les demandes de contact de leurs clients, et revendiquent noms, adresses électroniques, numéros de téléphone et messages de 76 demandes de devis, les fichiers de configuration de 27 espaces clients, des identifiants de messagerie et d'administration ainsi que le code source de la plateforme, avec un compte à rebours d'environ cinq jours avant publication. FrenchBreaches juge la revendication crédible mais non confirmée : aucune déclaration n'avait été faite, et ni les données ni l'identité du prestataire n'ont été vérifiées."
     }
   },
   "publishedAt": "2026-12-29T12:00:00.000Z",
   "createdAt": "2026-12-30T05:55:11.267Z",
-  "updatedAt": "2026-12-30T05:55:41.237Z"
+  "updatedAt": "2026-12-31T06:00:00.000Z"
 }

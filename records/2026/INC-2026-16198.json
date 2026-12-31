@@ -11,8 +11,13 @@
   "classification": {
     "confidence": "confirmed",
     "impact": "financial-theft",
+    "vector": "vulnerability-exploit",
     "motive": "financial",
-    "responseStatus": "ongoing"
+    "responseStatus": "ongoing",
+    "causes": [
+      "ICE-203",
+      "ICE-103"
+    ]
   },
   "sectors": [
     "finance"
@@ -45,19 +50,24 @@
     "https://www.cnbcindonesia.com/tech/20261228182727-37-797878/bank-di-singapura-tak-bisa-diakses-kena-hack",
     "https://www.cnbcindonesia.com/tech/20261228144722-37-797766/nasib-nasabah-setelah-bank-dibobol-hacker-rampok-uang-rp-32-miliar",
     "https://www.blognone.com/node/152500",
-    "https://mustsharenews.com/maybank-cyberattack/"
+    "https://mustsharenews.com/maybank-cyberattack/",
+    "https://www.straitstimes.com/singapore/maybank-has-reimbursed-customers-whose-funds-were-transferred-without-authorisation-in-cyberattack",
+    "https://www.straitstimes.com/singapore/maybank-cyberbreach-stemmed-from-weakness-in-banks-authentication-process-mas-csa",
+    "https://www.channelnewsasia.com/singapore/maybank-cyberattack-weaknesses-authentication-process-csa-mas-6743336",
+    "https://www.mas.gov.sg/news/media-releases/2026/mas-and-csa-work-with-financial-institutions-to-reinforce-cyber-defences",
+    "https://sg.news.yahoo.com/maybank-reimbursed-customers-whose-funds-030400841.html"
   ],
   "texts": {
     "en": {
       "title": "Maybank Singapore: S$227,000 taken from 138 web-banking customers",
-      "summary": "Maybank said it detected unusual activity and transactions in some individual customers' accounts on its Maybank2u SG web banking platform on 24 December 2026 and restricted access to the platform from 25 December. It later said about 1,160 customers had unauthorised activity in their accounts, 138 of whom had unauthorised fund transfers totalling S$227,000, which it will reimburse. The mobile app, cards and ATMs stayed available but transfer limits were cut; Maybank is investigating with the Monetary Authority of Singapore, the Cyber Security Agency and the police, and MAS said it was closely following up. Maybank has not said how the accounts were accessed; Maybank Indonesia said its own systems were not affected."
+      "summary": "Maybank said it detected unusual activity and transactions in some individual customers' accounts on its Maybank2u SG web banking platform on 24 December 2026 and restricted access to the platform from 25 December. It later said about 1,160 customers had unauthorised activity in their accounts, 138 of whom had unauthorised fund transfers totalling S$227,000; by 31 December it said it had reimbursed them, and affected customers must reset their credentials at a branch. In a joint statement on 30 December the Monetary Authority of Singapore and the Cyber Security Agency said the attacker exploited weaknesses specific to the authentication process of Maybank's consumer internet banking: one to initiate transactions and another to bypass the second authentication factor. Maybank has fixed them and is testing further before restoring web banking; checks by other major Singapore banks found no similar flaws. Maybank Indonesia said its own systems were not affected."
     },
     "fr": {
       "title": "Maybank Singapour : 227 000 dollars singapouriens soustraits à 138 clients",
-      "summary": "Maybank a indiqué avoir détecté le 24 décembre 2026 des activités et transactions inhabituelles sur les comptes de certains particuliers dans sa banque en ligne Maybank2u SG, dont elle a restreint l'accès à partir du 25 décembre. Elle a ensuite précisé qu'environ 1 160 clients avaient subi des opérations non autorisées sur leurs comptes, dont 138 des virements non autorisés totalisant 227 000 dollars singapouriens, qu'elle remboursera. L'application mobile, les cartes et les distributeurs sont restés disponibles mais les plafonds de virement ont été abaissés ; Maybank enquête avec l'Autorité monétaire de Singapour, la Cyber Security Agency et la police, et la MAS dit suivre l'affaire de près. Maybank n'a pas dit comment les comptes ont été atteints ; Maybank Indonésie affirme que ses propres systèmes ne sont pas touchés."
+      "summary": "Maybank a indiqué avoir détecté le 24 décembre 2026 des activités et transactions inhabituelles sur les comptes de certains particuliers dans sa banque en ligne Maybank2u SG, dont elle a restreint l'accès à partir du 25 décembre. Elle a ensuite précisé qu'environ 1 160 clients avaient subi des opérations non autorisées, dont 138 des virements non autorisés totalisant 227 000 dollars singapouriens ; au 31 décembre, elle dit les avoir remboursés, et les clients touchés doivent réinitialiser leurs identifiants en agence. Dans un communiqué commun du 30 décembre, l'Autorité monétaire de Singapour et la Cyber Security Agency indiquent que l'attaquant a exploité des faiblesses propres au processus d'authentification de la banque en ligne de Maybank : l'une pour lancer des opérations, l'autre pour contourner le second facteur d'authentification. Maybank les a corrigées et poursuit des tests avant de rétablir la banque en ligne ; les contrôles des autres grandes banques de Singapour n'ont pas révélé de failles semblables. Maybank Indonésie affirme que ses propres systèmes ne sont pas touchés."
     }
   },
   "publishedAt": "2026-12-29T05:51:22.448Z",
   "createdAt": "2026-12-29T05:51:22.449Z",
-  "updatedAt": "2026-12-29T05:51:22.449Z"
+  "updatedAt": "2026-12-31T06:00:00.000Z"
 }
