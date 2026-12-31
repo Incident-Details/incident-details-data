@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16388",
+  "state": "published",
+  "source": {
+    "key": "rl:rhysida:wallercountysheriffoffice",
+    "hash": "45158d75930f77416710571ea733b7eacc16fa1677e22cc79f1155ecee10abb4"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "rhysida"
+  ],
+  "victim": {
+    "name": "Waller County Sheriff Office"
+  },
+  "actorNames": [
+    "Rhysida"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52086",
+      "name": "Waller County Sheriff Office"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00163",
+      "name": "Rhysida",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "rhysida|Waller County Sheriff Office"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/rhysida"
+  ],
+  "texts": {
+    "en": {
+      "title": "Waller County Sheriff Office ransomware attack (Rhysida, 2026)",
+      "summary": "Waller County Sheriff Office was named on the Rhysida data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Waller County Sheriff Office (Rhysida, 2026)",
+      "summary": "Waller County Sheriff Office a été désigné sur le site de fuite (extorsion) du groupe Rhysida le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:33.401Z",
+  "updatedAt": "2026-12-31T05:52:33.401Z"
+}

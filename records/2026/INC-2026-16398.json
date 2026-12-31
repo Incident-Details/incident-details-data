@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16398",
+  "state": "published",
+  "source": {
+    "key": "rl:nullset:nabaccountingandtaxservicestexasusa",
+    "hash": "368adaa72aa14aa980fc37950ac37fa687eb9c2b788cd87d99d83ddecd278fae"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "nullset"
+  ],
+  "victim": {
+    "name": "N.A.B Accounting and Tax Services Texas USA"
+  },
+  "actorNames": [
+    "Nullset"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52095",
+      "name": "N.A.B Accounting and Tax Services Texas USA"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01661",
+      "name": "Nullset",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "nullset|N.A.B Accounting and Tax Services Texas USA"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/nullset"
+  ],
+  "texts": {
+    "en": {
+      "title": "N.A.B Accounting and Tax Services Texas USA ransomware attack (Nullset, 2026)",
+      "summary": "N.A.B Accounting and Tax Services Texas USA was named on the Nullset data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre N.A.B Accounting and Tax Services Texas USA (Nullset, 2026)",
+      "summary": "N.A.B Accounting and Tax Services Texas USA a été désigné sur le site de fuite (extorsion) du groupe Nullset le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:34.330Z",
+  "updatedAt": "2026-12-31T05:52:34.330Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16379",
+  "state": "published",
+  "source": {
+    "key": "rl:red-john:rj012sanofi",
+    "hash": "146b4f1a41e4f968f9de8d3071f0ea3a4e0380fcf532919768618941cecd042f"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redjohn"
+  ],
+  "victim": {
+    "name": "RJ-012 Sanofi"
+  },
+  "actorNames": [
+    "Red John"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52077",
+      "name": "RJ-012 Sanofi"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01659",
+      "name": "Red John",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "red john|RJ-012 Sanofi"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/red%20john"
+  ],
+  "texts": {
+    "en": {
+      "title": "RJ-012 Sanofi ransomware attack (Red John, 2026)",
+      "summary": "RJ-012 Sanofi was named on the Red John data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre RJ-012 Sanofi (Red John, 2026)",
+      "summary": "RJ-012 Sanofi a été désigné sur le site de fuite (extorsion) du groupe Red John le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:32.566Z",
+  "updatedAt": "2026-12-31T05:52:32.566Z"
+}

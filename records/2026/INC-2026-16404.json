@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16404",
+  "state": "published",
+  "source": {
+    "key": "rl:sub-rosa:wilshirelawfirm",
+    "hash": "676bb97a41756e8834d3677fca6d4c4bc32b09ab3bd405c4fb4f6dd0cb809f0a"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "subrosa"
+  ],
+  "victim": {
+    "name": "Wilshire Law Firm"
+  },
+  "actorNames": [
+    "Sub-Rosa"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52101",
+      "name": "Wilshire Law Firm"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01622",
+      "name": "Sub-Rosa",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "sub-rosa|Wilshire Law Firm"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/sub-rosa"
+  ],
+  "texts": {
+    "en": {
+      "title": "Wilshire Law Firm ransomware attack (Sub-Rosa, 2026)",
+      "summary": "Wilshire Law Firm was named on the Sub-Rosa data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Wilshire Law Firm (Sub-Rosa, 2026)",
+      "summary": "Wilshire Law Firm a été désigné sur le site de fuite (extorsion) du groupe Sub-Rosa le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:34.890Z",
+  "updatedAt": "2026-12-31T05:52:34.890Z"
+}

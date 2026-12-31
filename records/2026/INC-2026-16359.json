@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-16359",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-les-orres",
+    "hash": "5bf32d7e9fb4009b1811e30f18ea49638329953ee14f0c629e443537182bf315"
+  },
+  "eventKey": "chain:id-2026-12-20-e-liberty",
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-02",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Les Orres"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52056",
+      "name": "Les Orres"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51102",
+      "name": "e-Liberty"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15432",
+      "source": "https://frenchbreaches.com/alertes/les-orres-cyberattaque-fuite-donnees-forfaits-ski-e-liberty-my7l64p1hw7cxrfk7bd",
+      "createdAt": "2026-12-31T05:51:53.911Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/les-orres-cyberattaque-fuite-donnees-forfaits-ski-e-liberty-my7l64p1hw7cxrfk7bd"
+  ],
+  "texts": {
+    "en": {
+      "title": "Les Orres ski resort: customers' data possibly viewed at e-Liberty",
+      "summary": "The Les Orres ski resort in the Hautes-Alpes emailed its customers, in a notice FrenchBreaches saw on 28 December 2026, that an incident had occurred between 2 and 3 December on the platform of e-Liberty, the provider of its online ski-pass sales, and that an unauthorised third party may have viewed customer data. The resort lists names, email and postal addresses, phone numbers and order histories, and says bank details were not affected as they are not stored on the platform; the provider ended the incident by 4 December and a complaint was filed. The number of customers concerned has not been given."
+    },
+    "fr": {
+      "title": "Station des Orres : données de clients possiblement consultées chez e-Liberty",
+      "summary": "La station de ski des Orres (Hautes-Alpes) a informé ses clients par courriel, dans une notification que FrenchBreaches a consultée le 28 décembre 2026, qu'un incident s'était produit entre le 2 et le 3 décembre sur la plateforme d'e-Liberty, prestataire de sa vente de forfaits en ligne, et qu'un tiers non autorisé avait potentiellement consulté des données de clients. La station cite les noms, adresses électroniques et postales, numéros de téléphone et historiques de commandes, et précise que les coordonnées bancaires ne sont pas concernées car elles ne sont pas stockées sur cette plateforme ; le prestataire a mis fin à l'incident le 4 décembre et une plainte a été déposée. Le nombre de clients concernés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:53.904Z",
+  "createdAt": "2026-12-31T05:51:53.905Z",
+  "updatedAt": "2026-12-31T05:51:53.905Z"
+}

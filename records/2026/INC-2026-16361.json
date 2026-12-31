@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-16361",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-sprinting-software",
+    "hash": "e301f35f1240fb2d35d8d293ba41905e4d8b7e3f7d39562b2c1378a6dda1b328"
+  },
+  "disclosedOn": "2026-12-28",
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "DK"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Sprinting Software"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52058",
+      "name": "Sprinting Software"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52059",
+      "name": "Sunset Boulevard"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.dk/art/298296/fastfood-kaede-hacket-32-000-danske-kunder-er-ramt-af-angrebet?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sprinting Software: hack exposes a client's customer data",
+      "summary": "Sprinting Software, an IT supplier of the Danish fast-food chain Sunset Boulevard, was hacked and customer data of the chain was taken, Computerworld reported on 28 December 2026 citing Ritzau. According to the report, data on about 32,000 Sunset Boulevard customers were involved: names, email addresses, phone numbers and membership of its customer programmes. Sprinting Software has not made a statement in the sources read, and it is not known whether other clients were affected."
+    },
+    "fr": {
+      "title": "Sprinting Software : un piratage expose les données clients d'un client",
+      "summary": "Sprinting Software, fournisseur informatique de la chaîne danoise de restauration rapide Sunset Boulevard, a été piratée et des données clients de la chaîne ont été emportées, a rapporté Computerworld le 28 décembre 2026 en citant Ritzau. Selon cet article, environ 32 000 clients de Sunset Boulevard sont concernés : noms, adresses électroniques, numéros de téléphone et adhésion à ses programmes clients. Sprinting Software ne s'est pas exprimé dans les sources consultées, et l'on ignore si d'autres clients sont touchés."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:54.191Z",
+  "createdAt": "2026-12-31T05:51:54.192Z",
+  "updatedAt": "2026-12-31T05:51:54.192Z"
+}

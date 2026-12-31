@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16360",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-schronisko-pttk-murowaniec",
+    "hash": "b9486ecf2102930117c6941e5c04890b37b8e1a4730099d63165c0e7edb38ead"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Schronisko PTTK Murowaniec"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52057",
+      "name": "Schronisko PTTK Murowaniec"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-ze-schroniska-murowaniec-podejrzane-wiadomosci-na-whatsapp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Murowaniec mountain hut: guests' booking data possibly leaked",
+      "summary": "Schronisko PTTK Murowaniec, a mountain hut in the Polish Tatras, said on 28 December 2026 that a personal-data breach may have occurred after guests began receiving WhatsApp messages falsely presented as coming from the hut, CyberDefence24 reported. The hut says names, phone numbers, email addresses and reservation details may be involved, denies contacting guests this way and regards the messages as phishing aimed at banking details. It has not said where the data came from or how many guests are affected."
+    },
+    "fr": {
+      "title": "Refuge de Murowaniec : données de réservation de clients possiblement divulguées",
+      "summary": "Le Schronisko PTTK Murowaniec, refuge de montagne des Tatras polonaises, a indiqué le 28 décembre 2026 qu'une violation de données personnelles avait pu se produire après que des clients ont commencé à recevoir sur WhatsApp des messages se présentant faussement comme venant du refuge, a rapporté CyberDefence24. Le refuge indique que noms, numéros de téléphone, adresses électroniques et détails de réservation peuvent être concernés, dément contacter ses clients par ce moyen et considère ces messages comme de l'hameçonnage visant des données bancaires. Il n'a pas précisé l'origine des données ni le nombre de clients touchés."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:54.004Z",
+  "createdAt": "2026-12-31T05:51:54.004Z",
+  "updatedAt": "2026-12-31T05:51:54.004Z"
+}

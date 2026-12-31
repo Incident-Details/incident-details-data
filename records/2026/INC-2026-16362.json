@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-16362",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-sunset-boulevard",
+    "hash": "315f040af72d961b13d3afdcf846114ff1e54d9572694afd6b9d2596140da6b6"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "DK"
+  ],
+  "figures": {
+    "peopleAffected": 32000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Sunset Boulevard"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52059",
+      "name": "Sunset Boulevard"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-52058",
+      "name": "Sprinting Software"
+    }
+  ],
+  "references": [
+    "https://www.computerworld.dk/art/298296/fastfood-kaede-hacket-32-000-danske-kunder-er-ramt-af-angrebet?utm_source=RSS&utm_medium=RSS&utm_campaign=RSS"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sunset Boulevard: 32,000 customers' data taken at IT supplier",
+      "summary": "The Danish fast-food chain Sunset Boulevard has informed customers that their personal data were taken in a hack of its IT supplier Sprinting Software, Computerworld reported on 28 December 2026 citing Ritzau. About 32,000 customers are affected; the data are names, email addresses, phone numbers and details of their membership of the chain's customer programmes. The company says no payment information was involved and warns customers to watch for fake emails."
+    },
+    "fr": {
+      "title": "Sunset Boulevard : données de 32 000 clients prises chez un prestataire",
+      "summary": "La chaîne danoise de restauration rapide Sunset Boulevard a informé ses clients que leurs données personnelles avaient été emportées lors du piratage de son prestataire informatique Sprinting Software, a rapporté Computerworld le 28 décembre 2026 en citant Ritzau. Environ 32 000 clients sont concernés ; il s'agit de noms, d'adresses électroniques, de numéros de téléphone et d'informations sur leur adhésion aux programmes clients de la chaîne. L'entreprise affirme qu'aucune donnée de paiement n'est en cause et appelle ses clients à se méfier des faux courriels."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:54.364Z",
+  "createdAt": "2026-12-31T05:51:54.364Z",
+  "updatedAt": "2026-12-31T05:51:54.364Z"
+}

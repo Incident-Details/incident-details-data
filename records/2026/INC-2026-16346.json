@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-16346",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-hotel-litteraire-gustave-flaubert",
+    "hash": "9c636d83b61b39e4a058032bd2cdb8ba090a2290efbc29ddd2ea0b6dc9c5e7ef"
+  },
+  "eventKey": "chain:id-2026-12-24-experience-crm",
+  "disclosedOn": "2026-12-26",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Hôtel Littéraire Gustave Flaubert"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52045",
+      "name": "Hôtel Littéraire Gustave Flaubert"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51961",
+      "name": "Experience CRM"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-16271",
+      "source": "https://frenchbreaches.com/alertes/hotel-litteraire-gustave-flaubert-rouen-fuite-donnees-my79wyqo7ih43yzkgyk",
+      "createdAt": "2026-12-31T05:51:52.002Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/hotel-litteraire-gustave-flaubert-rouen-fuite-donnees-my79wyqo7ih43yzkgyk",
+    "https://bonjourlafuite.eu.org/#hotel-litteraire-gustave-flaubert-2026-12-28",
+    "https://frenchbreaches.com/alertes/experience-crm-piratage-hotels-fuite-reservations-arnaque-whatsapp-my1lwlsqght9ya1fssj?lng=fr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hôtel Littéraire Gustave Flaubert: guests' booking data leaked at a provider",
+      "summary": "The Hôtel Littéraire Gustave Flaubert in Rouen emailed its guests on 26 December 2026 that a security incident at one of its technical providers had led to a leak of travellers' personal data: names, email addresses, phone numbers and booking and stay details, according to FrenchBreaches, which saw the email. The hotel did not name the provider or say whether bank data were involved; FrenchBreaches links the notice to the leak that hotel CRM provider Experience CRM confirmed on 24 December. The number of guests affected is not known."
+    },
+    "fr": {
+      "title": "Hôtel Littéraire Gustave Flaubert : fuite de réservations chez un prestataire",
+      "summary": "L'Hôtel Littéraire Gustave Flaubert, à Rouen, a informé ses clients par courriel le 26 décembre 2026 qu'un incident de sécurité chez l'un de ses prestataires techniques avait entraîné une fuite de données personnelles de voyageurs : noms, adresses électroniques, numéros de téléphone et informations de réservation et de séjour, selon FrenchBreaches, qui a consulté ce courriel. L'hôtel n'a pas nommé le prestataire ni précisé si des données bancaires étaient concernées ; FrenchBreaches rattache cette notification à la fuite confirmée le 24 décembre par Experience CRM, éditeur de logiciels de relation client pour l'hôtellerie. Le nombre de clients concernés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:51.997Z",
+  "createdAt": "2026-12-31T05:51:51.998Z",
+  "updatedAt": "2026-12-31T05:51:51.998Z"
+}

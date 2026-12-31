@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-16377",
+  "state": "published",
+  "source": {
+    "key": "rl:kodot:interior",
+    "hash": "02e12f9de2f98ee59eaed0c768e99784e0724cc81548bbcdb2f9e95353b037b3"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "KH"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "kodot"
+  ],
+  "victim": {
+    "name": "interior.gov.kh"
+  },
+  "actorNames": [
+    "Kodot"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52075",
+      "name": "interior.gov.kh"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01658",
+      "name": "Kodot",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "kodot|interior.gov.kh"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/kodot"
+  ],
+  "texts": {
+    "en": {
+      "title": "interior.gov.kh ransomware attack (Kodot, 2026)",
+      "summary": "interior.gov.kh was named on the Kodot data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre interior.gov.kh (Kodot, 2026)",
+      "summary": "interior.gov.kh a été désigné sur le site de fuite (extorsion) du groupe Kodot le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:32.374Z",
+  "updatedAt": "2026-12-31T05:53:01.644Z"
+}

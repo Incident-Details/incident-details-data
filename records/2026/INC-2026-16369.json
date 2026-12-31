@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-16369",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-secretaria-de-gobierno-digital",
+    "hash": "3138fa759a0daf411b9cac2d5354c529402db5b7382b036a3d1c1c72bec9fa2f"
+  },
+  "disclosedOn": "2026-12-29",
+  "occurredOn": "2026-12-28",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "CL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "disrupted": false
+  },
+  "victim": {
+    "name": "Secretaría de Gobierno Digital"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52067",
+      "name": "Secretaría de Gobierno Digital"
+    }
+  ],
+  "references": [
+    "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/29/gobierno-digital-informa-incidente-de-ciberseguridad-y-descarta-filtracion-de-datos-personales.shtml",
+    "https://www.madboxpc.com/chile-ciberataque-claveunica-docdigital-firmagob-pisee/",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY0dTQ21NemNMenEtQUdDdC1KSnJXVjNnQlozd2U4SWpyMi1xd0dLZzN5ejlzM1JRR1NsLVRjZ1pfNVg4MGZDMm5yanZ3T0FRSTY3R0VVR3lhZjZ0eWlreUdUeXJnekJ0eDZWa1ZnVlZVUmxGT1NuR2VuLVFRVG8xY2tDc0VPYnhVSWQ1UFJrQ0NvNzN4aFpCYXdXLTVYZktZeDFGa3VyNDlWTzB5NlpZNWpZelJsQWNKU0dwRld6T0VWVGM?oc=5",
+    "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQY1lJZWdBaE5TWmJhdktWVFBsT1BrcGRXLUUyQUxyNE9PazNMZjRVLWU4a1RUdXZwR2xTd3ppOWJsMTNQRWUtendLN3JnVUNnUjZwd3BzMEtyemhiLWhMZTlKSUFkcEdFMndnMDVJdDJmYUF6RDUzZW9OY3NjTEl0LUp6Y0JINWx6RHJVZnMyZklkWW9mU1RHakNtM1ZnS2phcUQ4dExoNl9uRGlzYkN3dmZFZTh1MGh0cDJPNXp6MmNiY0RPOVdDUjBiZ1ZsN0gtODJQaGRRRGg2aTFoSlF4T0cyUUMzOXRYY0FCMG53OEpPUUtt?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ0ZWd3Q5R1J1RzRpMFdoaVBBUTRIZWlCREJhQ0tfcVJtM2lkT2VYa0ZaejFVamEwMzJsbmw1blJTcHVTeTlqVkhPWURpS3RoVmVhaXhjNXZic3JKUU5VeDRHcVhQdnpaQmNyc3JEb3dGanhiV0VMdlZGUVczbmtKVXZQTGxvNXc?oc=5",
+    "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRzE0Yl9ROW02d3B6RFhGMEpfM2V3TmtDNEVxTzJsN1hBUlE4bHRpMHVtT0NoLS1hMFpjbThTeU5MVmNZLTVOdHBDbUloMDRYS0ZJcnNHeUh3LUpYSEJkd0VhRE5EOWZfNDJjeERoQjRTUWNBWk1qd1dlU054ZnBQYm5iVDZtQW1ZLUVVR0pjU21odlV2WjNzb0RNdUU1TUFWekZNSU9YMzIwWTBYTldaSFNKYm85Z2JtUW1YZWZfS0oyb2xSUVJXUlRBRkctdlhkUkp5OVNwYjJIVkJsdjBLa2ZZUzlwZlcxbk1XQjdNRXh1M3RRZnRJ?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMGdEVlhaZXQ2cnMzZDlRYUFQR3VvUmtITHFUTVJob0xwVkRLanNOM3FMVzlJSDl4YXR2ZFFVUVdlVkYyNGZGUERjcmFDRnpMWVkzY1ZlejR1aTRDdG5jUTgzTWZOM19mQy1EMDdrSUpGaVVDc3B6TGhoNGEtYjFOT2JOTnl3NFBGYnZZdUphcnExUmpEejNBWW91bFBiSDVnRklQWFpEcUhsNXpa?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Chile's Digital Government Secretariat: ClaveÚnica code files taken",
+      "summary": "Chile's Secretaría de Gobierno Digital said in a statement on X on 29 December 2026 that on 28 December someone gained unauthorised access to an application test environment linked to the PISEE state interoperability platform and took code files and runtime components of PISEE, the ClaveÚnica digital identity, DocDigital and FirmaGob, BioBioChile reported. The secretariat said the environment holds no citizens' information, so no personal data was at risk, and that the services kept working; it revoked access and renewed the credentials and certificates of the platforms concerned, said users need not change their passwords, and said its technical review was continuing. It did not say how the access was gained or who was behind it."
+    },
+    "fr": {
+      "title": "Secrétariat chilien au gouvernement numérique : du code de ClaveÚnica dérobé",
+      "summary": "Le Secrétariat au gouvernement numérique du Chili (Secretaría de Gobierno Digital) a indiqué dans un communiqué publié sur X le 29 décembre 2026 qu'un accès non autorisé avait eu lieu le 28 décembre à un environnement de test d'applications lié à la plateforme d'interopérabilité de l'État PISEE, d'où ont été soustraits des fichiers de code et des composants d'exécution de PISEE, de l'identité numérique ClaveÚnica, de DocDigital et de FirmaGob, a rapporté BioBioChile. Le secrétariat affirme que cet environnement ne contient aucune information sur les citoyens, qu'aucune donnée personnelle n'a donc été menacée et que les services ont continué de fonctionner ; il a révoqué des accès et renouvelé les identifiants et certificats des plateformes concernées, précisé que les usagers n'ont pas à changer de mot de passe et que son examen technique se poursuit. Il n'a dit ni comment l'accès a été obtenu ni qui en est l'auteur."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:55.330Z",
+  "createdAt": "2026-12-31T05:51:55.330Z",
+  "updatedAt": "2026-12-31T05:51:55.330Z"
+}

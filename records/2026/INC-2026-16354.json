@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-16354",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-datasport",
+    "hash": "a17d03dbd035d4926f7e806fbd93b7d3d34ab3036befa466785fed7a666148f8"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Datasport"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52052",
+      "name": "Datasport"
+    }
+  ],
+  "references": [
+    "https://www.datasport.com/de/cyberangriff",
+    "https://www.escudodigital.com/ciberseguridad/datasport-brecha-datos-deportistas.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Datasport: online registrations and myDS athlete data copied",
+      "summary": "Swiss sports-timing and race-registration firm Datasport said on its website that attackers broke into its online registration platform and its myDS athlete database on the morning of 28 December 2026 and copied data. According to the company, about 100,000 online registrations were taken (names, dates of birth, sex, nationality, addresses, emails, phone numbers and entry details, with IBANs for some participants), and myDS entries on more than one million people were affected, including non-public addresses, full dates of birth, emails and mobile numbers; card data and login credentials were not affected. Datasport said it closed the gap, restored registrations on 29 December, reported the incident to the Federal Data Protection and Information Commissioner, filed a criminal complaint and hired an outside firm to review its security; it noted that attackers had reached its data before, in January 2024."
+    },
+    "fr": {
+      "title": "Datasport : inscriptions en ligne et données d'athlètes myDS copiées",
+      "summary": "La société suisse de chronométrage et d'inscription aux courses Datasport a indiqué sur son site que des attaquants s'étaient introduits le matin du 28 décembre 2026 dans sa plateforme d'inscription en ligne et dans sa base d'athlètes myDS, et y avaient copié des données. Selon l'entreprise, environ 100 000 inscriptions ont été dérobées (noms, dates de naissance, sexe, nationalité, adresses, courriels, téléphones et détails de l'inscription, avec l'IBAN de certains participants), et les fiches myDS de plus d'un million de personnes sont touchées, dont adresses non publiques, dates de naissance complètes, courriels et numéros de mobile ; les données de carte et les identifiants de connexion ne sont pas concernés. Datasport dit avoir colmaté la faille, rouvert les inscriptions le 29 décembre, signalé l'incident au Préposé fédéral à la protection des données, porté plainte et mandaté une société externe pour auditer sa sécurité ; elle rappelle que ses données avaient déjà été atteintes en janvier 2024."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:53.117Z",
+  "createdAt": "2026-12-31T05:51:53.117Z",
+  "updatedAt": "2026-12-31T05:51:53.117Z"
+}

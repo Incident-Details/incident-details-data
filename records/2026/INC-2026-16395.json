@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16395",
+  "state": "published",
+  "source": {
+    "key": "rl:brain-cipher:arnamarketing",
+    "hash": "754dd99dbfcce82a3e159ebd8193bfb58df96d487e5bf5b4f7464e81e1ad4ec6"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "braincipher"
+  ],
+  "victim": {
+    "name": "arnamarketing.com"
+  },
+  "actorNames": [
+    "Braincipher"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52092",
+      "name": "arnamarketing.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00212",
+      "name": "Braincipher",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "brain cipher|arnamarketing.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/brain%20cipher"
+  ],
+  "texts": {
+    "en": {
+      "title": "arnamarketing.com ransomware attack (Brain Cipher, 2026)",
+      "summary": "arnamarketing.com was named on the Brain Cipher data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre arnamarketing.com (Brain Cipher, 2026)",
+      "summary": "arnamarketing.com a été désigné sur le site de fuite (extorsion) du groupe Brain Cipher le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:34.051Z",
+  "updatedAt": "2026-12-31T05:52:34.051Z"
+}

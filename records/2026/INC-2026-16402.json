@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16402",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:palmbeachcounty",
+    "hash": "9f8c1b87facdb2c7adac26d55789540b9ffd02114187bf8403f51ecc92cd2ef5"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "Palm Beach County"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52099",
+      "name": "Palm Beach County"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|Palm Beach County"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Palm Beach County ransomware attack (Wasp, 2026)",
+      "summary": "Palm Beach County was named on the Wasp data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Palm Beach County (Wasp, 2026)",
+      "summary": "Palm Beach County a été désigné sur le site de fuite (extorsion) du groupe Wasp le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:34.700Z",
+  "updatedAt": "2026-12-31T05:52:34.700Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16389",
+  "state": "published",
+  "source": {
+    "key": "rl:red-john:rj016exodus",
+    "hash": "bfb2555215ddfe000d614a134cc1eb9b2a8ac086c378d1d52470d97293732137"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redjohn"
+  ],
+  "victim": {
+    "name": "RJ-016 Exodus"
+  },
+  "actorNames": [
+    "Red John"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52087",
+      "name": "RJ-016 Exodus"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01659",
+      "name": "Red John",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "red john|RJ-016 Exodus"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/red%20john"
+  ],
+  "texts": {
+    "en": {
+      "title": "RJ-016 Exodus ransomware attack (Red John, 2026)",
+      "summary": "RJ-016 Exodus was named on the Red John data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre RJ-016 Exodus (Red John, 2026)",
+      "summary": "RJ-016 Exodus a été désigné sur le site de fuite (extorsion) du groupe Red John le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:33.493Z",
+  "updatedAt": "2026-12-31T05:52:33.493Z"
+}

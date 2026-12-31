@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16374",
+  "state": "published",
+  "source": {
+    "key": "rl:majinahanashi:unis",
+    "hash": "85856e8c980d1aba61ea32f25bf9ab9943fb470fd9f2e621448a881066866761"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "majinahanashi"
+  ],
+  "victim": {
+    "name": "UNIS LLC ("
+  },
+  "actorNames": [
+    "Majinahanashi"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52072",
+      "name": "UNIS LLC ("
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01425",
+      "name": "Majinahanashi",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "majinahanashi|UNIS LLC (part 1)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/majinahanashi"
+  ],
+  "texts": {
+    "en": {
+      "title": "UNIS LLC ( ransomware attack (Majinahanashi, 2026)",
+      "summary": "UNIS LLC ( was named on the Majinahanashi data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre UNIS LLC ( (Majinahanashi, 2026)",
+      "summary": "UNIS LLC ( a été désigné sur le site de fuite (extorsion) du groupe Majinahanashi le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:32.095Z",
+  "updatedAt": "2026-12-31T05:52:32.095Z"
+}

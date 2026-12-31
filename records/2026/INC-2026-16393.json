@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16393",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:innernet",
+    "hash": "6a90b47e0a04c422decbb55e2b9e3b41fb27fce2313da36538fb74de64863f0b"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Inner Net"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52090",
+      "name": "Inner Net"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Inner Net"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Inner Net ransomware attack (Qilin, 2026)",
+      "summary": "Inner Net was named on the Qilin data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Inner Net (Qilin, 2026)",
+      "summary": "Inner Net a été désigné sur le site de fuite (extorsion) du groupe Qilin le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:33.863Z",
+  "updatedAt": "2026-12-31T05:52:33.863Z"
+}

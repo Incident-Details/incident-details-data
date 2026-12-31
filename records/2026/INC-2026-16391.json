@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16391",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:amerilodgegroup",
+    "hash": "1cd22914a58fce0e2111dbd6634b94f7e82abb52a2e38bc2fa2750aebbcf34c3"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Amerilodge Group"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52088",
+      "name": "Amerilodge Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Amerilodge Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Amerilodge Group ransomware attack (Qilin, 2026)",
+      "summary": "Amerilodge Group was named on the Qilin data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Amerilodge Group (Qilin, 2026)",
+      "summary": "Amerilodge Group a été désigné sur le site de fuite (extorsion) du groupe Qilin le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:33.678Z",
+  "updatedAt": "2026-12-31T05:52:33.678Z"
+}

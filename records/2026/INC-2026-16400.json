@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16400",
+  "state": "published",
+  "source": {
+    "key": "rl:payload:sueschachtelmanufaktur",
+    "hash": "9ee55a0ffe1be4beacc6a93b24bdb5819f8dcaa5338f420ee49236b09346ab1a"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "payload"
+  ],
+  "victim": {
+    "name": "Süße Schachtel Manufaktur"
+  },
+  "actorNames": [
+    "Payload"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52097",
+      "name": "Süße Schachtel Manufaktur"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01398",
+      "name": "Payload",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "payload|Süße Schachtel Manufaktur"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/payload"
+  ],
+  "texts": {
+    "en": {
+      "title": "Süße Schachtel Manufaktur ransomware attack (Payload, 2026)",
+      "summary": "Süße Schachtel Manufaktur was named on the Payload data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Süße Schachtel Manufaktur (Payload, 2026)",
+      "summary": "Süße Schachtel Manufaktur a été désigné sur le site de fuite (extorsion) du groupe Payload le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:34.513Z",
+  "updatedAt": "2026-12-31T05:52:34.513Z"
+}

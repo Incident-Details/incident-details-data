@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16340",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-07-wiride",
+    "hash": "8e43c7c481903a0f8d1bcbcb7f756ee442cc10da62829c9d1353dc41752d9908"
+  },
+  "disclosedOn": "2026-12-07",
+  "confirmedOn": "2026-12-07",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Wiride"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52038",
+      "name": "Wiride"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210535"
+  ],
+  "texts": {
+    "en": {
+      "title": "Wiride: Seoul Tram tour website server breached for months",
+      "summary": "Wiride (위라이드), which runs the Seoul Tram sightseeing tours, told customers on 7 December 2026 in four languages that a server check on 4 December found unauthorised files installed on its website server, the earliest traces dating from around June, Daily Secu reported. Some of the files had run on the live server; names, emails, phone numbers and encrypted passwords of all users, and addresses, bookings, refund history and enquiries of customers who used those services, may be exposed, though no download of member data has been found. The company reported to KISA on 4 December, isolated the files, is rotating keys and passwords and has not given a count or how the intruder got in."
+    },
+    "fr": {
+      "title": "Wiride : le serveur du site des visites Seoul Tram compromis depuis des mois",
+      "summary": "Wiride (위라이드), qui exploite les visites touristiques Seoul Tram, a informé ses clients le 7 décembre 2026, en quatre langues, qu'une vérification du 4 décembre avait révélé des fichiers non autorisés installés sur le serveur de son site, les premières traces remontant à juin environ, selon Daily Secu. Certains fichiers ont été exécutés sur le serveur en production ; noms, e-mails, téléphones et mots de passe chiffrés de tous les utilisateurs, ainsi qu'adresses, réservations, remboursements et demandes des clients concernés, ont pu être exposés, sans qu'aucun téléchargement de données de membres ait été constaté. L'entreprise a alerté la KISA le 4 décembre, isolé les fichiers, renouvelle clés et mots de passe, et n'a indiqué ni le nombre de personnes touchées ni la voie d'intrusion."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:51.227Z",
+  "createdAt": "2026-12-31T05:51:51.228Z",
+  "updatedAt": "2026-12-31T05:51:51.228Z"
+}

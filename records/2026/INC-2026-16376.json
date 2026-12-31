@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-16376",
+  "state": "published",
+  "source": {
+    "key": "rl:kodot:mpwt",
+    "hash": "21b1f301bfad149907061b4e25300bc39d619af12fe754342525354e4d26b5e5"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "KH"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "kodot"
+  ],
+  "victim": {
+    "name": "mpwt.gov.kh"
+  },
+  "actorNames": [
+    "Kodot"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52074",
+      "name": "mpwt.gov.kh"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01658",
+      "name": "Kodot",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "kodot|mpwt.gov.kh"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/kodot"
+  ],
+  "texts": {
+    "en": {
+      "title": "mpwt.gov.kh ransomware attack (Kodot, 2026)",
+      "summary": "mpwt.gov.kh was named on the Kodot data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre mpwt.gov.kh (Kodot, 2026)",
+      "summary": "mpwt.gov.kh a été désigné sur le site de fuite (extorsion) du groupe Kodot le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:32.282Z",
+  "updatedAt": "2026-12-31T05:53:01.643Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "INC-2026-16342",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-22-typica",
+    "hash": "bfdd136c0956a0a6a088dde5c025e100702b5f474291a3ecd1fc759241b822f3"
+  },
+  "disclosedOn": "2026-12-22",
+  "occurredOn": "2026-11-14",
+  "confirmedOn": "2026-12-22",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "wholesale"
+  ],
+  "countries": [
+    "JP",
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 2101
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "TYPICA"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52040",
+      "name": "TYPICA"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-52041",
+      "name": "Agileware"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210539"
+  ],
+  "texts": {
+    "en": {
+      "title": "TYPICA: 2,101 customer records leaked at a former IT contractor",
+      "summary": "Green-coffee trading platform TYPICA said in a notice on its Korean website on 22 December 2026 that 2,101 records of customers who used its old platform between March 2021 and September 2023 had leaked through a hack of Agileware, the Japanese firm that ran that system until the contract ended in July, Daily Secu reported. According to the notice, attackers exploited a flaw in an internet-facing Agileware test server on 14 November, took internal server credentials and reached a data store holding TYPICA data that it had asked to be deleted when the contract ended. Store and contact names, emails, phone numbers, addresses, VAT and EORI numbers are involved, but not card data or passwords; TYPICA says it reported to Japan's Personal Information Protection Commission and other regulators."
+    },
+    "fr": {
+      "title": "TYPICA : 2 101 fiches clients volées chez un ancien prestataire",
+      "summary": "La plateforme de négoce de café vert TYPICA a indiqué le 22 décembre 2026, dans un avis publié sur son site coréen, que 2 101 fiches de clients ayant utilisé son ancienne plateforme entre mars 2021 et septembre 2023 avaient fuité lors du piratage d'Agileware, la société japonaise qui exploitait ce système jusqu'à la fin du contrat en juillet, selon Daily Secu. D'après l'avis, les attaquants ont exploité le 14 novembre une faille d'un serveur de test d'Agileware exposé sur internet, récupéré des identifiants de serveurs internes et atteint un stockage contenant des données de TYPICA dont la suppression avait été demandée à la fin du contrat. Noms de boutiques et de contacts, e-mails, téléphones, adresses, numéros de TVA et EORI sont concernés, mais ni données de carte ni mots de passe ; TYPICA dit avoir alerté la Commission japonaise de protection des informations personnelles et d'autres autorités."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:51.551Z",
+  "createdAt": "2026-12-31T05:51:51.552Z",
+  "updatedAt": "2026-12-31T05:51:51.552Z"
+}

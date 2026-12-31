@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16397",
+  "state": "published",
+  "source": {
+    "key": "rl:cuckleaks:openly",
+    "hash": "bad6c0c0aca4775fdeb17a2b060ab3b252c6822998d83f141a0d43c936e91292"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "cuckleaks"
+  ],
+  "victim": {
+    "name": "Openly"
+  },
+  "actorNames": [
+    "Cuckleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52094",
+      "name": "Openly"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01660",
+      "name": "Cuckleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "cuckleaks|Openly"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/cuckleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Openly ransomware attack (Cuckleaks, 2026)",
+      "summary": "Openly was named on the Cuckleaks data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Openly (Cuckleaks, 2026)",
+      "summary": "Openly a été désigné sur le site de fuite (extorsion) du groupe Cuckleaks le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:34.235Z",
+  "updatedAt": "2026-12-31T05:52:34.235Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16371",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-30-brb",
+    "hash": "b3fe9a8fd16796ed41663edbe8860f3b0f555ced215b43b4b8d9baef3fc22919"
+  },
+  "disclosedOn": "2026-12-30",
+  "occurredOn": "2026-12-30",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "BRB"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52069",
+      "name": "BRB"
+    }
+  ],
+  "references": [
+    "https://sbtnews.sbt.com.br/noticia/brasil/brb-suspende-pix-apos-ocorrencia-de-seguranca-interna",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNZXhaNmJ4WmxacWNBRlBWcmstUGh3V3ZhYWJtamNmYjdIckUxZ25GTDhtREFJYURFSkhuczlNajJfT3drb0pSdkp6SjZhUmVUd2twcWlDNDJLTmstWTNQOXVXazlVQm96d0JFT3dRempQMlE3VDlnbWczeGxKRURSRUFnLUdYT3ZTM1pWbWxVWDI0dThjbExGZEQ3SENNZw?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "BRB suspends Pix payments after internal security incident",
+      "summary": "BRB (Banco de Brasília), the Federal District's state-controlled bank, said that a security incident confined to its internal environment on 30 December 2026 disrupted its Pix instant-payment service, which it suspended while technical teams applied its security protocols (SBT News). The bank said customers' accounts, funds and personal data were intact and that no customer lost money; it did not describe the incident as a hacker attack, though Poder360 reported it as one, and it set no date for restoring Pix. BRB said it would keep shareholders and the market informed under the securities regulator's disclosure rules."
+    },
+    "fr": {
+      "title": "BRB suspend les paiements Pix après un incident de sécurité interne",
+      "summary": "La BRB (Banco de Brasília), banque publique du District fédéral, a indiqué qu'un incident de sécurité limité à son environnement interne avait perturbé le 30 décembre 2026 son service de paiement instantané Pix, qu'elle a suspendu le temps que ses équipes techniques appliquent ses protocoles de sécurité (SBT News). Selon la banque, les comptes, les fonds et les données personnelles des clients sont intacts et aucun client n'a perdu d'argent ; elle n'a pas qualifié l'incident d'attaque informatique, contrairement à Poder360, et n'a fixé aucune date de rétablissement du Pix. La BRB dit qu'elle tiendra actionnaires et marché informés selon les règles de communication du régulateur boursier."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:55.515Z",
+  "createdAt": "2026-12-31T05:51:55.516Z",
+  "updatedAt": "2026-12-31T05:51:55.516Z"
+}

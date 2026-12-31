@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16399",
+  "state": "published",
+  "source": {
+    "key": "rl:nullset:origincranesgroup",
+    "hash": "b6de3b2f4758863d2343b7b94c00f34cb112bfd47e92f8b759b7301d66c1b667"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "nullset"
+  ],
+  "victim": {
+    "name": "Origin Cranes Group Pty Ltd"
+  },
+  "actorNames": [
+    "Nullset"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52096",
+      "name": "Origin Cranes Group Pty Ltd"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01661",
+      "name": "Nullset",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "nullset|Origin Cranes Group Pty Ltd (Australia)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/nullset"
+  ],
+  "texts": {
+    "en": {
+      "title": "Origin Cranes Group Pty Ltd ransomware attack (Nullset, 2026)",
+      "summary": "Origin Cranes Group Pty Ltd was named on the Nullset data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Origin Cranes Group Pty Ltd (Nullset, 2026)",
+      "summary": "Origin Cranes Group Pty Ltd a été désigné sur le site de fuite (extorsion) du groupe Nullset le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:34.422Z",
+  "updatedAt": "2026-12-31T05:52:34.422Z"
+}

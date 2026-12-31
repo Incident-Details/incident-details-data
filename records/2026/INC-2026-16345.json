@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16345",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-bluechips",
+    "hash": "2d91b1b94169c884e967a85b5ea31ea0405de5801593b3b83aa1895ca3e5a5e5"
+  },
+  "disclosedOn": "2026-12-26",
+  "occurredOn": "2025-09-30",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "credential-abuse",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Bluechips"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52044",
+      "name": "Bluechips"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210534"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bluechips: GiftCoin platform breached three times in 15 months",
+      "summary": "Bluechips, operator of the GiftCoin prepayment and gift platform for cafés and restaurants, said on 26 December 2026 that it had suffered three intrusions, Daily Secu reported: logins to five accounts including an admin account on 30 September 2025, when 100 GCO of points were moved; a download of a transaction file covering about 1,435 members through a former admin account on 8 November 2025; and abuse of member and store search functions on 23 December 2026, affecting up to about 930 members, possibly with duplicates. Members' nicknames, emails, phone numbers and transaction histories, and stores' details, point balances and encrypted private keys, were taken. It reported to KISA and the PIPC and added two-factor login for admins."
+    },
+    "fr": {
+      "title": "Bluechips : la plateforme GiftCoin piratée trois fois en 15 mois",
+      "summary": "Bluechips, qui exploite GiftCoin, plateforme de prépaiement et de cartes-cadeaux pour cafés et restaurants, a annoncé le 26 décembre 2026 avoir subi trois intrusions, selon Daily Secu : des connexions à cinq comptes dont un compte administrateur le 30 septembre 2025, avec un transfert de 100 GCO de points ; le téléchargement, via un ancien compte administrateur, d'un fichier de transactions concernant environ 1 435 membres le 8 novembre 2025 ; et l'abus des fonctions de recherche de membres et de commerces le 23 décembre 2026, touchant jusqu'à environ 930 membres, avec de possibles doublons. Pseudonymes, e-mails, téléphones et historiques de transactions des membres, ainsi que données, soldes de points et clés privées chiffrées des commerces, ont été dérobés. Elle a alerté la KISA et la PIPC et imposé une double authentification aux administrateurs."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:51.826Z",
+  "createdAt": "2026-12-31T05:51:51.827Z",
+  "updatedAt": "2026-12-31T05:51:51.827Z"
+}

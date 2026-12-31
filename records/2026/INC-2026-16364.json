@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-16364",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-zasilkovna",
+    "hash": "3f03bcfaac5cde510eba391201342d612516150baf362b4d67cc9ab352b93812"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "CZ"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Zásilkovna"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52061",
+      "name": "Zásilkovna"
+    }
+  ],
+  "references": [
+    "https://www.zive.cz/clanky/s-hackem-se-potyka-take-zasilkovna-varuje-pred-podvodniky-kteri-mohou-zneuzit-unikla-data/sc-3-a-245235/default.aspx",
+    "https://www.lupa.cz/aktuality/zasilkovna-hlasi-unik-zakaznickych-udaju-podvodnici-mohou-znat-jmena-e-maily-i-telefony/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Zásilkovna: parcel-locker support data exposed at a supplier",
+      "summary": "Zásilkovna, the Czech parcel-delivery company of the Packeta group, announced on 28 December 2026 that an unauthorised person had got into a system of a global supplier that it uses to handle customers' requests for help collecting parcels from its lockers, Lupa.cz reported. The intrusion was detected on 26 December; names, phone numbers, email addresses and parcel numbers of customers who asked for such help may have been obtained, which the company puts at about 0.1% of shipments. Packeta says passwords, payment data, addresses and pickup codes were not in that system, none of its own systems were breached, the access was blocked, those affected were contacted and the authorities informed; the supplier was not named."
+    },
+    "fr": {
+      "title": "Zásilkovna : données d'assistance aux consignes exposées chez un prestataire",
+      "summary": "Zásilkovna, société tchèque de livraison de colis du groupe Packeta, a annoncé le 28 décembre 2026 qu'une personne non autorisée avait pénétré dans le système d'un fournisseur mondial qu'elle utilise pour traiter les demandes d'aide au retrait de colis dans ses consignes, a rapporté Lupa.cz. L'intrusion a été détectée le 26 décembre ; les noms, numéros de téléphone, adresses électroniques et numéros de colis des clients ayant demandé cette aide ont pu être obtenus, ce que l'entreprise évalue à environ 0,1 % des envois. Packeta affirme que mots de passe, données de paiement, adresses et codes de retrait ne figuraient pas dans ce système, qu'aucun de ses propres systèmes n'a été compromis, que l'accès a été bloqué, que les personnes concernées ont été contactées et les autorités informées ; le fournisseur n'a pas été nommé."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:54.798Z",
+  "createdAt": "2026-12-31T05:51:54.799Z",
+  "updatedAt": "2026-12-31T05:51:54.799Z"
+}

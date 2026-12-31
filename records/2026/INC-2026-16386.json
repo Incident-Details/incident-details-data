@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16386",
+  "state": "published",
+  "source": {
+    "key": "rl:red-john:rj013redacted",
+    "hash": "b27aaedc5c6bb420aa1f5b37676b0047985f25381d1601ce0e046753e9d441bd"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redjohn"
+  ],
+  "victim": {
+    "name": "RJ-013 Redacted"
+  },
+  "actorNames": [
+    "Red John"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52084",
+      "name": "RJ-013 Redacted"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01659",
+      "name": "Red John",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "red john|RJ-013 Redacted"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/red%20john"
+  ],
+  "texts": {
+    "en": {
+      "title": "RJ-013 Redacted ransomware attack (Red John, 2026)",
+      "summary": "RJ-013 Redacted was named on the Red John data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre RJ-013 Redacted (Red John, 2026)",
+      "summary": "RJ-013 Redacted a été désigné sur le site de fuite (extorsion) du groupe Red John le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:33.217Z",
+  "updatedAt": "2026-12-31T05:52:33.217Z"
+}

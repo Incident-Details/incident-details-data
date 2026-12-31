@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16396",
+  "state": "published",
+  "source": {
+    "key": "rl:cuckleaks:sothebys",
+    "hash": "8dadfe967a34e6d33e7472ed29dbcd54c0a2701b6d17868c6f6430ceb7378a84"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "cuckleaks"
+  ],
+  "victim": {
+    "name": "Sotheby's"
+  },
+  "actorNames": [
+    "Cuckleaks"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52093",
+      "name": "Sotheby's"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01660",
+      "name": "Cuckleaks",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "cuckleaks|Sotheby's"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/cuckleaks"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sotheby's ransomware attack (Cuckleaks, 2026)",
+      "summary": "Sotheby's was named on the Cuckleaks data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Sotheby's (Cuckleaks, 2026)",
+      "summary": "Sotheby's a été désigné sur le site de fuite (extorsion) du groupe Cuckleaks le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:34.144Z",
+  "updatedAt": "2026-12-31T05:52:34.144Z"
+}

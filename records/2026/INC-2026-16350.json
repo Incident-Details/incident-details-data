@@ -1,0 +1,76 @@
+{
+  "id": "INC-2026-16350",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-union-sportive-de-sartrouville",
+    "hash": "caacd8014e9cecefc719b72e6049325b17bf2d9db059c4d8f21b3fbd3dec1b14"
+  },
+  "eventKey": "chain:id-2026-12-11-sportintech",
+  "disclosedOn": "2026-12-27",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Union sportive de Sartrouville"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52049",
+      "name": "Union sportive de Sartrouville"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/monclub",
+      "name": "MonClub"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49846",
+      "name": "Sportintech"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-14187",
+      "source": "https://frenchbreaches.com/alertes/union-sportive-sartrouville-piratage-fuite-donnees-my79opnu3gbczmgsdr6",
+      "createdAt": "2026-12-31T05:51:52.740Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/union-sportive-sartrouville-piratage-fuite-donnees-my79opnu3gbczmgsdr6",
+    "https://bonjourlafuite.eu.org/#union-sportive-de-sartrouville-2026-12-28",
+    "https://frenchbreaches.com/alertes/monclub-cyberattaque-fuite-donnees-clubs-sportifs-mxixc0h4slje0qrhrc9"
+  ],
+  "texts": {
+    "en": {
+      "title": "Union sportive de Sartrouville: members' data extracted via MonClub",
+      "summary": "The Union sportive de Sartrouville, a sports club in the Yvelines, emailed its members on 27 December 2026 that it had been told of a cyberattack on MonClub, the association-management software it uses, which led to unauthorised access and the extraction of some members' personal data, FrenchBreaches reported. The club lists names, email addresses, phone numbers and dates of birth, and says bank details, passwords, message contents and registration documents are not affected. MonClub, published by Sportintech, detected the unauthorised access on 7 December; the number of the club's members concerned has not been given."
+    },
+    "fr": {
+      "title": "Union sportive de Sartrouville : données d'adhérents extraites via MonClub",
+      "summary": "L'Union sportive de Sartrouville, club sportif des Yvelines, a informé ses adhérents par courriel le 27 décembre 2026 qu'elle avait été avertie d'une cyberattaque contre MonClub, le logiciel de gestion associative qu'elle utilise, ayant entraîné un accès non autorisé et l'extraction de données personnelles d'une partie des adhérents, a rapporté FrenchBreaches. Le club cite les noms, adresses électroniques, numéros de téléphone et dates de naissance, et indique que les coordonnées bancaires, les mots de passe, le contenu des échanges et les documents d'inscription ne sont pas concernés. MonClub, édité par Sportintech, a détecté l'accès non autorisé le 7 décembre ; le nombre d'adhérents du club concernés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:52.734Z",
+  "createdAt": "2026-12-31T05:51:52.735Z",
+  "updatedAt": "2026-12-31T05:51:52.735Z"
+}

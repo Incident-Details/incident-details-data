@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-16343",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-25-chaos-computer-club-veranstaltungsgesellschaft",
+    "hash": "c5759801cfd004c7a23c06ad809dc50898867363a5890a438d1ff9c4d391b153"
+  },
+  "disclosedOn": "2026-12-25",
+  "occurredOn": "2026-12-25",
+  "confirmedOn": "2026-12-25",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained",
+    "causes": [
+      "ICE-203"
+    ]
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "victim": {
+    "name": "Chaos Computer Club Veranstaltungsgesellschaft"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52042",
+      "name": "Chaos Computer Club Veranstaltungsgesellschaft"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/request-tracker",
+      "name": "Request Tracker"
+    }
+  ],
+  "references": [
+    "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+    "https://www.ccc.de/en/disclosure/2026-12-25-request-tracker-incident"
+  ],
+  "texts": {
+    "en": {
+      "title": "CCCV: ticket system abused to send fake 40C3 warnings",
+      "summary": "The Chaos Computer Club Veranstaltungsgesellschaft (CCCV), which organises the 40th Chaos Communication Congress (40C3) in Hamburg, said on 25 December 2026 that someone used an unprotected API endpoint of its Request Tracker system, together with old tickets that cleanup scripts had missed, to send false warnings urging people to stay away from the congress. According to its disclosure, the access lasted from 15:56 to 16:14 CET, messages reached 5,144 email addresses and a further 82,849 were stopped before sending. The CCCV says the endpoint could only send messages and it has found no evidence of access to correspondence, addresses or other data; the investigation continues and no one has been identified."
+    },
+    "fr": {
+      "title": "CCCV : son système de tickets détourné pour de fausses alertes sur le 40C3",
+      "summary": "La Chaos Computer Club Veranstaltungsgesellschaft (CCCV), qui organise le 40e Chaos Communication Congress (40C3) à Hambourg, a indiqué le 25 décembre 2026 qu'une personne avait utilisé un point d'accès API non protégé de son système Request Tracker, ainsi que d'anciens tickets oubliés par les scripts de nettoyage, pour envoyer de fausses alertes invitant à ne pas venir au congrès. Selon sa communication, l'accès a duré de 15 h 56 à 16 h 14 (heure d'Europe centrale), les messages ont atteint 5 144 adresses électroniques et 82 849 autres ont été bloqués avant envoi. La CCCV affirme que ce point d'accès ne permettait que l'envoi de messages et n'avoir trouvé aucune trace d'accès aux échanges, aux adresses ou à d'autres données ; l'enquête se poursuit et l'auteur n'a pas été identifié."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:51.647Z",
+  "createdAt": "2026-12-31T05:51:51.647Z",
+  "updatedAt": "2026-12-31T05:51:51.647Z"
+}

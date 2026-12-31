@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16392",
+  "state": "published",
+  "source": {
+    "key": "rl:qilin:bergerlogistik",
+    "hash": "373398dae8e308919186a9d50f7bd4e124141901a28d076c2d10ac2e00cfc2d2"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "qilin"
+  ],
+  "victim": {
+    "name": "Berger Logistik"
+  },
+  "actorNames": [
+    "Qilin"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52089",
+      "name": "Berger Logistik"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00222",
+      "name": "Qilin",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "qilin|Berger Logistik"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/qilin"
+  ],
+  "texts": {
+    "en": {
+      "title": "Berger Logistik ransomware attack (Qilin, 2026)",
+      "summary": "Berger Logistik was named on the Qilin data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Berger Logistik (Qilin, 2026)",
+      "summary": "Berger Logistik a été désigné sur le site de fuite (extorsion) du groupe Qilin le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:33.770Z",
+  "updatedAt": "2026-12-31T05:52:33.770Z"
+}

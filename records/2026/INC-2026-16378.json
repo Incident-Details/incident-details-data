@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16378",
+  "state": "published",
+  "source": {
+    "key": "rl:kodot:moveciti",
+    "hash": "b22607cf752d4c348a105e4ae275cc9dd456e10bd394492ad2f2538fd4652920"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "kodot"
+  ],
+  "victim": {
+    "name": "moveciti.com"
+  },
+  "actorNames": [
+    "Kodot"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52076",
+      "name": "moveciti.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01658",
+      "name": "Kodot",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "kodot|moveciti.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/kodot"
+  ],
+  "texts": {
+    "en": {
+      "title": "moveciti.com ransomware attack (Kodot, 2026)",
+      "summary": "moveciti.com was named on the Kodot data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre moveciti.com (Kodot, 2026)",
+      "summary": "moveciti.com a été désigné sur le site de fuite (extorsion) du groupe Kodot le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:32.471Z",
+  "updatedAt": "2026-12-31T05:52:32.471Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16401",
+  "state": "published",
+  "source": {
+    "key": "rl:payload:dieckhofftextilsysteme",
+    "hash": "cb65af2da92cf8efa7aece80c460e9066ae52249f047eba2cba4d00efa27a508"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "payload"
+  ],
+  "victim": {
+    "name": "Dieckhoff Textilsysteme"
+  },
+  "actorNames": [
+    "Payload"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52098",
+      "name": "Dieckhoff Textilsysteme"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01398",
+      "name": "Payload",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "payload|Dieckhoff Textilsysteme"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/payload"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dieckhoff Textilsysteme ransomware attack (Payload, 2026)",
+      "summary": "Dieckhoff Textilsysteme was named on the Payload data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Dieckhoff Textilsysteme (Payload, 2026)",
+      "summary": "Dieckhoff Textilsysteme a été désigné sur le site de fuite (extorsion) du groupe Payload le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:34.605Z",
+  "updatedAt": "2026-12-31T05:52:34.605Z"
+}

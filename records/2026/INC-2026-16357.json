@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16357",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-inagro",
+    "hash": "c690eca2d2d79c07781c3ed8e9e336402e7b725b3c52d16e49021e12f7b9fd16"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "agriculture"
+  ],
+  "countries": [
+    "BE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Inagro"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52054",
+      "name": "Inagro"
+    }
+  ],
+  "references": [
+    "https://vrtnws.be/p.43pWjQYYv",
+    "https://www.vrt.be/vrtnws/p.43pWjQYYv"
+  ],
+  "texts": {
+    "en": {
+      "title": "Inagro: contact details possibly exposed at its IT partner",
+      "summary": "Inagro, an agricultural and horticultural research centre in Roeselare, West Flanders, reported a cyber incident on the evening of 28 December 2026, VRT NWS reported. Its IT partner had told it of a security incident in the test environment of its mailing system, in which contact details including email addresses may have been accessible to unauthorised people. Inagro says there is no sign that the data were actually viewed or misused and asks people to watch for phishing emails in the coming weeks; the partner was not named."
+    },
+    "fr": {
+      "title": "Inagro : coordonnées possiblement exposées chez son partenaire informatique",
+      "summary": "Inagro, centre de recherche agricole et horticole de Roulers (Flandre-Occidentale), a signalé un incident informatique le soir du 28 décembre 2026, a rapporté la VRT NWS. Son partenaire informatique l'avait informé d'un incident de sécurité dans l'environnement de test de son système d'envoi de courriels, où des coordonnées, dont des adresses électroniques, ont pu être accessibles à des personnes non autorisées. Inagro indique n'avoir aucun signe que ces données aient été effectivement consultées ou utilisées et appelle à la vigilance face aux courriels d'hameçonnage dans les semaines à venir ; le partenaire n'a pas été nommé."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:53.563Z",
+  "createdAt": "2026-12-31T05:51:53.563Z",
+  "updatedAt": "2026-12-31T05:51:53.563Z"
+}

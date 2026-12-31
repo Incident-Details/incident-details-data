@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16375",
+  "state": "published",
+  "source": {
+    "key": "rl:exodus:softok2",
+    "hash": "6b88f13ed017ad73b055e3fb2184b1011790b5ed257cc3d9f2a4e63137e865ed"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "exodus"
+  ],
+  "victim": {
+    "name": "Softok2"
+  },
+  "actorNames": [
+    "Exodus"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52073",
+      "name": "Softok2"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01652",
+      "name": "Exodus",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "exodus|Softok2"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/exodus"
+  ],
+  "texts": {
+    "en": {
+      "title": "Softok2 ransomware attack (Exodus, 2026)",
+      "summary": "Softok2 was named on the Exodus data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Softok2 (Exodus, 2026)",
+      "summary": "Softok2 a été désigné sur le site de fuite (extorsion) du groupe Exodus le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:32.189Z",
+  "updatedAt": "2026-12-31T05:52:32.189Z"
+}

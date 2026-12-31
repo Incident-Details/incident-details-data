@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16341",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-18-stay-management",
+    "hash": "56ddb0a7f7ad5be96454dfcd9cf12ceabcdcc392fe02fb60ea739ef2703dd97d"
+  },
+  "disclosedOn": "2026-12-18",
+  "occurredOn": "2026-12-13",
+  "confirmedOn": "2026-12-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Stay Management"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52039",
+      "name": "Stay Management"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210528"
+  ],
+  "texts": {
+    "en": {
+      "title": "Stay Management: lodging-booking manager's reservation data at risk",
+      "summary": "Stay Management, which manages bookings and sales for lodgings across channels such as Naver, Yanolja, Yeogi Eottae and Airbnb, said in a notice on 18 December 2026 that an outsider had entered its internal management system around 11:42 on 13 December, tried to misuse an AI service and reached a system holding reservation data, Daily Secu reported. Guests' names, phone numbers (including virtual numbers), lodging names, check-in dates, amounts paid and, for some, emails and booking requests may have been exposed; the company says actual access to or export of the data has not been confirmed. It reported to KISA; the number of guests and lodgings affected and the entry route are still being investigated."
+    },
+    "fr": {
+      "title": "Stay Management : données de réservations d'hébergements menacées",
+      "summary": "Stay Management, qui gère réservations et ventes d'hébergements sur des canaux comme Naver, Yanolja, Yeogi Eottae et Airbnb, a indiqué dans un avis du 18 décembre 2026 qu'un tiers était entré vers 11 h 42 le 13 décembre dans son système de gestion interne, avait tenté d'utiliser un service d'IA de façon illégitime et atteint un système contenant des données de réservation, selon Daily Secu. Noms, téléphones (y compris numéros virtuels), nom de l'hébergement, dates d'arrivée, montants payés et, pour certains, e-mails et demandes des clients ont pu être exposés ; l'entreprise dit ne pas avoir confirmé de consultation ou d'extraction effective. Elle a alerté la KISA ; le nombre de clients et d'hébergements touchés et la voie d'entrée sont encore à l'étude."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:51.371Z",
+  "createdAt": "2026-12-31T05:51:51.372Z",
+  "updatedAt": "2026-12-31T05:51:51.372Z"
+}

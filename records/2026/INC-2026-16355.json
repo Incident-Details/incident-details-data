@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-16355",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-grand-hotel-abbatiale",
+    "hash": "51433007f030a0896b11411ebf3210baac3a41cb89b603250c59c090d2de7a33"
+  },
+  "eventKey": "chain:id-2026-12-24-experience-crm",
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Grand Hôtel Abbatiale"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52053",
+      "name": "Grand Hôtel Abbatiale"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51961",
+      "name": "Experience CRM"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-16271",
+      "source": "https://frenchbreaches.com/alertes/grand-hotel-abbatiale-benodet-cyberattaque-fuite-donnees-my79y4coevs9se9hz1k",
+      "createdAt": "2026-12-31T05:51:53.295Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/grand-hotel-abbatiale-benodet-cyberattaque-fuite-donnees-my79y4coevs9se9hz1k",
+    "https://bonjourlafuite.eu.org/#grand-hotel-abbatiale-benobet-2026-12-28",
+    "https://frenchbreaches.com/alertes/experience-crm-piratage-hotels-fuite-reservations-arnaque-whatsapp-my1lwlsqght9ya1fssj?lng=fr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Grand Hôtel Abbatiale in Bénodet: guests' data exposed at an IT provider",
+      "summary": "The Grand Hôtel Abbatiale, on the marina of Bénodet in Finistère and part of The Originals Relais network, told its guests that a security incident at an IT provider had exposed their data: names, email addresses, phone numbers and booking and stay details, according to FrenchBreaches, which reported the notice on 28 December 2026. The hotel did not name the provider; FrenchBreaches links the notice to the leak confirmed on 24 December by hotel CRM provider Experience CRM, and says nothing indicates other hotels of the network are affected. No number of guests has been given."
+    },
+    "fr": {
+      "title": "Grand Hôtel Abbatiale à Bénodet : données de clients exposées chez un prestataire",
+      "summary": "Le Grand Hôtel Abbatiale, sur le port de plaisance de Bénodet (Finistère) et membre du réseau The Originals Relais, a informé ses clients qu'un incident de sécurité chez un prestataire informatique avait exposé leurs données : noms, adresses électroniques, numéros de téléphone et informations de réservation et de séjour, selon FrenchBreaches, qui a rapporté la notification le 28 décembre 2026. L'hôtel n'a pas nommé le prestataire ; FrenchBreaches rattache la notification à la fuite confirmée le 24 décembre par Experience CRM, éditeur de logiciels de relation client pour l'hôtellerie, et précise que rien n'indique que d'autres hôtels du réseau soient touchés. Aucun nombre de clients n'a été communiqué."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:53.290Z",
+  "createdAt": "2026-12-31T05:51:53.290Z",
+  "updatedAt": "2026-12-31T05:51:53.290Z"
+}

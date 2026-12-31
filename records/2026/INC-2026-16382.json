@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16382",
+  "state": "published",
+  "source": {
+    "key": "rl:red-john:rj009chiesi",
+    "hash": "e6f0c7fc4ab44766a097e2572954e06df082b1090cc675cea41778113d63e8c3"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redjohn"
+  ],
+  "victim": {
+    "name": "RJ-009 Chiesi"
+  },
+  "actorNames": [
+    "Red John"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52080",
+      "name": "RJ-009 Chiesi"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01659",
+      "name": "Red John",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "red john|RJ-009 Chiesi"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/red%20john"
+  ],
+  "texts": {
+    "en": {
+      "title": "RJ-009 Chiesi ransomware attack (Red John, 2026)",
+      "summary": "RJ-009 Chiesi was named on the Red John data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre RJ-009 Chiesi (Red John, 2026)",
+      "summary": "RJ-009 Chiesi a été désigné sur le site de fuite (extorsion) du groupe Red John le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:32.846Z",
+  "updatedAt": "2026-12-31T05:52:32.846Z"
+}

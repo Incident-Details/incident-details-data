@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16351",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-aeon-retail",
+    "hash": "3fa4dd6ea3b24ddf00731b6b1512653b51057c99fe50d3a3d632bcdf855ac3fe"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "ongoing"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "AEON Retail"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52050",
+      "name": "AEON Retail"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194806",
+    "https://www.itmedia.co.jp/news/article/2612/28/2000004466/"
+  ],
+  "texts": {
+    "en": {
+      "title": "AEON Retail suspends its online grocery site after unauthorised access",
+      "summary": "AEON Retail said on 28 December 2026 that it had confirmed unauthorised access by a third party to its AEON Net Super online grocery site on 26 December and had suspended the site while it secures and restores its systems; the official account had announced emergency maintenance on 27 December. The company says the impact is still being investigated, that the site holds no card data, and that orders confirmed before the suspension will be delivered; no restart date has been set, ITmedia and Security NEXT reported."
+    },
+    "fr": {
+      "title": "AEON Retail suspend son site de courses en ligne après une intrusion",
+      "summary": "AEON Retail a annoncé le 28 décembre 2026 avoir constaté le 26 décembre un accès non autorisé d'un tiers à son site de courses en ligne AEON Net Super et l'avoir suspendu le temps de sécuriser et de rétablir ses systèmes ; le compte officiel avait annoncé une maintenance d'urgence le 27 décembre. L'entreprise dit que l'impact est encore à l'étude, que le site ne conserve pas de données de carte et que les commandes confirmées avant la suspension seront livrées ; aucune date de reprise n'est fixée, ont rapporté ITmedia et Security NEXT."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:52.836Z",
+  "createdAt": "2026-12-31T05:51:52.837Z",
+  "updatedAt": "2026-12-31T05:51:52.837Z"
+}

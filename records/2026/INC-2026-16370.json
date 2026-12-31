@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-16370",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-universidad-de-panama",
+    "hash": "380f95300b27f604312c38dcecf139cf8af00c453801171541a441d8549200e1"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "PA"
+  ],
+  "harm": {
+    "data": "stolen",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Universidad de Panamá"
+  },
+  "actorNames": [
+    "Darkness"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52068",
+      "name": "Universidad de Panamá"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01657",
+      "name": "Darkness",
+      "basis": "self-claimed",
+      "source": "https://www.laestrella.com.pa/panama/nacional/alertan-de-presunta-filtracion-de-datos-en-la-universidad-de-panama-BM28240001"
+    }
+  ],
+  "references": [
+    "https://www.laestrella.com.pa/panama/nacional/alertan-de-presunta-filtracion-de-datos-en-la-universidad-de-panama-BM28240001",
+    "https://www.telemetro.com/nacionales/universidad-panama-suspende-acceso-al-sistema-admision-presunta-filtracion-datos-n6102774",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSFEwRmdTZnZXRUVZUjlzaVF2cXVwTDlYRDBZYVM5TTVwbFNDN1FKRXpyN0VSeFdPNmRXODZFd0JJeUFYdFB4TDdFZWozTXBFSk05QW91MFRSUnZzLVQ1dk1xUEVkY0JicnIxeFEtY2FfcE54WjB0SVN2QzE1cF9Fa2VIVTFhazR5MC1zNXF3dkZiUjNwVnB0R0Y5YTl0eEdmYmpHVUJJalJubXlkbzNOSDRnRFBEVVhNV1dEblp4V2FjUG5wYlR1dzVpdlNHZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYXJZUVFqU0VpeGQ1ZEtsbnJmOVNmR3N1Yml3Z01EV1QyNHA2em1ocGJKR3BGMmk3LVIxQ0t6NVY5bDBTVHBkamY1b0FtcTZQaHUzYnQ3SktWblhZeU1LUi0zOUdQdjRXSWdWZVdQb242bmxDZ0J2Ul9FWU9GVWs5TGdvNkZLaDlsTlZPWWxaLVVWaHQzMEJZbjZOeHNrX01vUWdoazJGNFBwcXFzSlo3bkhuR2ZoYV9iNDdiY25lbUZrd9IBxwFBVV95cUxOZ04wOTFsQk1xMDVqZWFtSEhFQUdOazN0cEZ5ZnJPT0FBajA4TzE5RVViUnlsS2pnS0ZwSF9mTnB0LTRvczRJV1h5bF84WWtOMHk5dGY2d1ZSZGVwUmVkR3BPc2hqZ0puOTVrNGR1M2Q5d290RlR2cUJjREhxaW1pNDdtb1lxdDZVcHpjVVJkLWl2MzVUa2UwMlJ6VlJZOW00NjJlZ2ttU1lxbVIteXdueUM2OEx1Y1lZZTF5R0tiS1pjank1eHFR?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM2J2aG5nY2c5OWRnamc4SllvSDJ2TUlqdWFwOVgzUXYxd096MHpQaTdvTm52LUdEUk5QVzBlZVoySFpjVWk1V0Q1LTRXbHltSXJ5OWdFYnVXYmRCWHh2Ynp5T2o3Xy1yeUxwc19JVXZYQjhERldCRmhsbVlscFRlb2J6c204SXlmc0MwOE1FNUZhamVNSjNmc25iaUZkSmNTOXlkY3JjcTRWQXVibUE4Z3J2eEFNdw?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTjUzVEhKcXB0QlI2NWxKM3FYTWpjOUVESThvcjJnR3llZHBzVmJZM1BsdnQyQ1h2ckhDcXUtMG5maUM1UDlvMUFscW1ybVREQnBZVmtHQmdOUFFQQzNua0hfb2pyRHRFT1dTSVJmaHVIWmR4ZlVNNU9TS21ybms0VVZMbWdXWlVTV2VfbEhueHhzc2xyUllWWjhmRnE2Mk5jeXFpSno4bzhKekF0NzliYTctck5HYjF1LWVlRDlyWkdYRDVQ0gHKAUFVX3lxTE9IaEpOU1lkUXp5ME5FX25XWWllSTF4TFVWNHNqM21Xbkt4WE9YVkduM3J2eFRCS2FIa2MwNEhQaVZjM2c0NVEtRGZzSHZodW45akc0LWtVT1RvNDd0b3o0WWJIMWJGYWtmYXFiNUVCMHAyazZHLVpPZzZSRFFFcUVQV1hSUWE2cVhDU0d2RF9WOUFubnR4b3RmSWUzZ0FEREtMcGtFSzVsbUhnVlJsY2JHVXJaSUQ0LXpqS1AxZnhJMjQzVFhvQ1RCUWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaFcxVlhjMVoyT3RZVzZRNHE0ZTVWaktPa3F1Q2N4RE0wUUEzb2tnOTB5RGhrRVdxWm16dWV5d0U5X0t3UGI2OGFfWlZZVHhic0pRMDVCSXd1RkQyTTFPRjBDa2tNNUJoaDFEa19rVVpFbU80QmN0T25OODluNVlwMTJ3ZmJzNzF2NjlwVl9XdTM2aXhzVWRVV3ExalBfTE13QXEwc1RqQ2Iza1pzTm9kQnBWRmNhZGZoUElBRENDLXI5X1RGemlndVd30gHPAUFVX3lxTFBHanVkZmJYUXBkX2Q3YzlQR0pkRElRakZvZWJnYXpwVzJXdERDdHI1dkxWM1VoRzVDMjZyNVBQbUxBdFdQMXdJR2RfeHpnUlFKYkFMaWFoNnlzWGg3NzFHVmhfdlNrQmRlRk1UU1pqUkFfTTYtanEtMUJ1RUJCbjFkbkVva3pyQVgtVXk5cVlDd3dNRHhYM0x6MV9Ob2RWaWZaQVlLbHJuRENYVU5RUHpTMjlkOV9YaGR1ZG5zdHNTY0ZLT25INUE2NFp5dFhOUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYkpaVmRuR1dOdk5jdHo1d0tnOFJHSFRxcGlaR0YzaDBBN25PTWV2UDR3ZHNObU9mRV8wa2tHSFYxWUFiQ2VudTJmY0d1YUxhLWtRZzhMQUJYa0pZSVpoMm1WdS1PeHhIYzBMbUp5akdWcTJWdVpIeWFTc0JVTWN5MlF2cDh4MnNuS013OThubks3dmpYcDdlN2dGRlJpcHRBaEhwTjdRTzVzOUlrTGdaaWdvR3p0MlAzXzh2SW9uMmhFcnpkVTU3Q2kwMzljQldFeGtSa3lmM1l4NThtRmwxc3JyY0RodW9rRkE?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Universidad de Panamá: applicants' admission data claimed stolen",
+      "summary": "The threat-monitoring platform Vecert warned on 29 December 2026 that an actor calling itself Darkness, with a forum profile created that month, claimed to hold a file of 20,712 records of applicants for the 2027 academic year at the Universidad de Panamá, with ID numbers, dates of birth, contact details and addresses, plus copies of identity cards, school transcripts, payment receipts and photos; Vecert had seen only one redacted sample record and called the claim unverified (La Estrella de Panamá). The university said it was investigating whether the alleged leak was real and how far it went, had temporarily suspended access to the admission system involved, was in contact with CSIRT Panamá and would refer the case to the transparency and data-protection authority ANTAI (Telemetro, 30 December). It warned applicants not to pay anyone offering to speed up or guarantee admission."
+    },
+    "fr": {
+      "title": "Universidad de Panamá : vol revendiqué des données d'admission des candidats",
+      "summary": "La plateforme de veille Vecert a signalé le 29 décembre 2026 qu'un acteur se faisant appeler Darkness, dont le profil sur un forum a été créé ce mois-là, affirmait détenir un fichier de 20 712 dossiers de candidats à l'année universitaire 2027 de l'Universidad de Panamá, avec numéros d'identité, dates de naissance, coordonnées et adresses, ainsi que des copies de cartes d'identité, de relevés de notes, de reçus de paiement et des photos ; Vecert n'avait vu qu'un seul exemple caviardé et jugeait la revendication non vérifiée (La Estrella de Panamá). L'université a indiqué enquêter pour établir la réalité et l'ampleur de la fuite présumée, avoir suspendu temporairement l'accès au système d'admission concerné, être en contact avec le CSIRT Panamá et saisir l'autorité de transparence et de protection des données ANTAI (Telemetro, 30 décembre). Elle a mis en garde les candidats contre toute demande d'argent pour accélérer ou garantir une admission."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:55.426Z",
+  "createdAt": "2026-12-31T05:51:55.427Z",
+  "updatedAt": "2026-12-31T05:51:55.427Z"
+}

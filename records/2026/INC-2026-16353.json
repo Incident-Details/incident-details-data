@@ -1,0 +1,65 @@
+{
+  "id": "INC-2026-16353",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-chaos-computer-club-veranstaltungsgesellschaft",
+    "hash": "40e042daed721f920815335b98886dcd7ccde9d3e2146d7e29712fb8b3507a14"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-27",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "DE"
+  ],
+  "figures": {
+    "recordsAffected": 1949,
+    "peopleAffected": 358
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Chaos Computer Club Veranstaltungsgesellschaft"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52042",
+      "name": "Chaos Computer Club Veranstaltungsgesellschaft"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/hyperkitty",
+      "name": "Hyperkitty"
+    }
+  ],
+  "references": [
+    "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html",
+    "https://www.ccc.de/disclosure/2026-12-27-cccv-mailinglist-incident",
+    "https://www.bug.hr/sigurnost/najveci-hakerski-kongres-europe-hakiran-dvaput-u-tri-dana-65570"
+  ],
+  "texts": {
+    "en": {
+      "title": "CCCV: 1,949 emails from congress mailing-list archives published",
+      "summary": "The Chaos Computer Club Veranstaltungsgesellschaft (CCCV), organiser of the 40C3 congress, said on 28 December 2026 that an attacker had used a vulnerability in Hyperkitty, the archive interface of GNU Mailman 3, to copy about 1,949 emails from the archives of its event-organisation mailing lists between 03:30 and 06:30 on 27 December, and had then published them. Heise reported that the emails, from 40 lists and dated 2021 to 2026, include senders, subjects and full texts. The CCCV blocked access that afternoon, emailed 358 affected people on 28 December, reported the incident to the Berlin data-protection authority on 29 December and is still reviewing the emails for personal data; it advises Hyperkitty operators to block access until a fix is available."
+    },
+    "fr": {
+      "title": "CCCV : 1 949 courriels des archives de listes du congrès publiés",
+      "summary": "La Chaos Computer Club Veranstaltungsgesellschaft (CCCV), organisatrice du congrès 40C3, a indiqué le 28 décembre 2026 qu'un attaquant avait exploité une vulnérabilité de Hyperkitty, l'interface d'archives de GNU Mailman 3, pour copier environ 1 949 courriels des archives de ses listes de diffusion consacrées à l'organisation d'événements, entre 3 h 30 et 6 h 30 le 27 décembre, puis les avait publiés. Selon Heise, ces courriels, issus de 40 listes et datés de 2021 à 2026, comportent expéditeurs, objets et textes complets. La CCCV a bloqué l'accès l'après-midi même, a écrit à 358 personnes concernées le 28 décembre, a notifié l'autorité de protection des données de Berlin le 29 décembre et examine encore les courriels pour y repérer des données personnelles ; elle conseille aux exploitants de Hyperkitty d'en bloquer l'accès jusqu'à la publication d'un correctif."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:53.025Z",
+  "createdAt": "2026-12-31T05:51:53.025Z",
+  "updatedAt": "2026-12-31T05:51:53.025Z"
+}

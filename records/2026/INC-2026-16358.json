@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-16358",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-la-deferlante",
+    "hash": "9e2e8103a781c323ef0f387ab50e2309a18852f81e6a1538daf90a4b594066c1"
+  },
+  "eventKey": "chain:id-2026-12-18-opper",
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-17",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "La Déferlante"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52055",
+      "name": "La Déferlante"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51035",
+      "name": "Opper"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15390",
+      "source": "https://frenchbreaches.com/alertes/la-deferlante-cyberattaque-fuite-donnees-abonnes-my79vpxaonqrd7ur1i",
+      "createdAt": "2026-12-31T05:51:53.731Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/la-deferlante-cyberattaque-fuite-donnees-abonnes-my79vpxaonqrd7ur1i"
+  ],
+  "texts": {
+    "en": {
+      "title": "La Déferlante: subscriber data taken in the Opper attack",
+      "summary": "Feminist magazine La Déferlante told its readers by email, as FrenchBreaches reported on 28 December 2026, that the IT provider managing its subscriptions, which it names as OPPER Services in its FAQ, suffered a cyberattack between 17 and 19 December and that some readers' personal data were taken. The magazine lists names, postal and email addresses, phone numbers, subscription details and the last four digits and expiry dates of bank cards; it says full card numbers are not stored and subscriptions were not altered, and that it notified the CNIL. The number of readers affected is not known; Opper's president put the number of affected French clients at about 40, according to FrenchBreaches."
+    },
+    "fr": {
+      "title": "La Déferlante : données d'abonnés prises lors de l'attaque contre Opper",
+      "summary": "La revue féministe La Déferlante a informé ses lectrices et lecteurs par courriel, comme l'a rapporté FrenchBreaches le 28 décembre 2026, que le prestataire informatique gérant ses abonnements, qu'elle nomme OPPER Services dans sa FAQ, avait subi une cyberattaque entre le 17 et le 19 décembre et que des données personnelles d'une partie des abonnés avaient été prises. La revue cite les noms, adresses postales et électroniques, numéros de téléphone, informations d'abonnement ainsi que les quatre derniers chiffres et la date d'expiration des cartes bancaires ; elle précise que les numéros de carte complets ne sont pas conservés, que les abonnements n'ont pas été modifiés et qu'elle a notifié la CNIL. Le nombre d'abonnés touchés n'est pas connu ; le président d'Opper évoque environ 40 clients français concernés, selon FrenchBreaches."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:53.726Z",
+  "createdAt": "2026-12-31T05:51:53.727Z",
+  "updatedAt": "2026-12-31T05:51:53.727Z"
+}

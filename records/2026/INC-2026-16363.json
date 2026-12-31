@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-16363",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-takakuwa-bijutsu-insatsu",
+    "hash": "b51655d133021f43593354b7382819e756b61a2038eef4e4207b4448529f0849"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-10-10",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 15641
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Takakuwa Bijutsu Insatsu"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52060",
+      "name": "Takakuwa Bijutsu Insatsu"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194466"
+  ],
+  "texts": {
+    "en": {
+      "title": "Takakuwa Bijutsu Insatsu: Hako Meister members' data possibly leaked",
+      "summary": "Printing company Takakuwa Bijutsu Insatsu, which runs the Hako Meister packaging-supplies web shop, found on 9 December 2026 that the site may have been accessed without authorisation and took it offline that day, Security NEXT reported on 28 December. Its investigation found that some site functions had been abused by third parties on 10 and 11 October, apparently through a vulnerability in software used on the site. Personal data of an estimated 15,641 members held at the time may have leaked: names, gender, birth dates, addresses, phone numbers, emails, company names and occupations, membership and purchase details, points and internal customer notes."
+    },
+    "fr": {
+      "title": "Takakuwa Bijutsu Insatsu : fuite possible des données des membres de Hako Meister",
+      "summary": "L'imprimeur Takakuwa Bijutsu Insatsu, qui exploite la boutique en ligne d'emballages Hako Meister, a constaté le 9 décembre 2026 que le site avait pu faire l'objet d'un accès non autorisé et l'a mis hors ligne le jour même, a rapporté Security NEXT le 28 décembre. Son enquête a établi que des tiers avaient détourné certaines fonctions du site les 10 et 11 octobre, apparemment via une vulnérabilité d'un logiciel utilisé sur le site. Les données personnelles d'environ 15 641 membres enregistrés à l'époque, selon l'estimation de l'entreprise, ont pu fuiter : nom, sexe, date de naissance, adresse, téléphone, e-mail, entreprise et profession, informations d'adhésion et d'achat, points et notes internes sur les clients."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:54.459Z",
+  "createdAt": "2026-12-31T05:51:54.460Z",
+  "updatedAt": "2026-12-31T05:51:54.460Z"
+}

@@ -3,6 +3,29 @@
   "kind": "organization",
   "slug": "nate-communications",
   "name": "Nate Communications",
+  "description": "Korean Telecom Company Established 1999",
+  "externalIds": {
+    "wikidata": "Q7390664"
+  },
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-52105",
+      "source": "https://www.wikidata.org/wiki/Q7390664",
+      "createdAt": "2026-12-31T05:56:15.988Z"
+    }
+  ],
+  "registry": [
+    {
+      "registry": "wikidata",
+      "identifier": "Q7390664",
+      "legalName": "Nate Communications",
+      "country": "KR",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2026-12-31T05:56:13.781Z"
+    }
+  ],
   "createdAt": "2026-12-05T17:57:42.203Z",
-  "updatedAt": "2026-12-05T17:57:42.203Z"
+  "updatedAt": "2026-12-31T05:56:13.779Z"
 }

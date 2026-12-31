@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-16347",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-hotel-pashmina",
+    "hash": "8146c1f2538656f4321831d28a866bb5178384d389880fce1b1b7411f440bfe6"
+  },
+  "eventKey": "chain:id-2026-12-24-experience-crm",
+  "disclosedOn": "2026-12-27",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Hôtel Pashmina"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52046",
+      "name": "Hôtel Pashmina"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51961",
+      "name": "Experience CRM"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-16271",
+      "source": "https://frenchbreaches.com/alertes/hotel-pashmina-val-thorens-cyberattaque-fuite-donnees-my79z5itsft7smuh4eo",
+      "createdAt": "2026-12-31T05:51:52.272Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/hotel-pashmina-val-thorens-cyberattaque-fuite-donnees-my79z5itsft7smuh4eo",
+    "https://bonjourlafuite.eu.org/#hotel-pashmina-2026-12-28",
+    "https://frenchbreaches.com/alertes/experience-crm-piratage-hotels-fuite-reservations-arnaque-whatsapp-my1lwlsqght9ya1fssj?lng=fr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hôtel Pashmina: guests' booking data leaked at a provider",
+      "summary": "Hôtel Pashmina – Le Refuge, a five-star hotel in the Val Thorens ski resort, emailed its guests on 27 December 2026 that a computer security incident at one of its providers had caused a leak of personal data: names, email addresses, phone numbers and booking and stay details, FrenchBreaches reported. The hotel did not name the provider or say whether bank data were concerned; FrenchBreaches attributes the notice to the leak confirmed on 24 December by Experience CRM, a CRM provider for hotels. The number of guests affected is not known."
+    },
+    "fr": {
+      "title": "Hôtel Pashmina : fuite de réservations chez un prestataire",
+      "summary": "L'Hôtel Pashmina – Le Refuge, cinq étoiles de la station de Val Thorens, a informé ses clients par courriel le 27 décembre 2026 qu'un incident de sécurité informatique chez l'un de ses prestataires avait provoqué une fuite de données personnelles : noms, adresses électroniques, numéros de téléphone et informations de réservation et de séjour, a rapporté FrenchBreaches. L'hôtel n'a pas nommé le prestataire ni dit si des données bancaires étaient concernées ; FrenchBreaches attribue cette notification à la fuite confirmée le 24 décembre par Experience CRM, prestataire de gestion de la relation client pour l'hôtellerie. Le nombre de clients touchés n'est pas connu."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:52.264Z",
+  "createdAt": "2026-12-31T05:51:52.265Z",
+  "updatedAt": "2026-12-31T05:51:52.265Z"
+}

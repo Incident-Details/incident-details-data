@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-16367",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-happyou",
+    "hash": "3865954ba1ee9ea2cc2155ddb8ce2df773a18fbf57651884bdc56440d9a5bd8f"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Happyou"
+  },
+  "actorNames": [
+    "ListoFad"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52065",
+      "name": "Happyou"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01656",
+      "name": "ListoFad",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/happy-compta-une-fuite-de-donnees-menace-les-salaries-de-plusieurs-comites-dentreprise/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/happy-compta-une-fuite-de-donnees-menace-les-salaries-de-plusieurs-comites-dentreprise/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Happy-Compta: hacker posts file said to hold CSE beneficiaries' data",
+      "summary": "A hacker using the name ListoFad posted a CSV database said to contain nearly 39,000 records linked to Happy-Compta, software published by Happyou that more than 450 French works councils (CSE) use for accounting and beneficiary management, Cyberattaque.org reported on 29 December 2026. In a 21-record extract it reviewed, the outlet found names, personal and work email addresses, postal addresses, some phone numbers and internal identifiers, mostly from Normandy, but no passwords or bank details. The 39,000 figure is the hacker's; Happy-Compta had made no statement, and the origin and date of the data are unknown."
+    },
+    "fr": {
+      "title": "Happy-Compta : un pirate diffuse un fichier de bénéficiaires de CSE",
+      "summary": "Un pirate se faisant appeler ListoFad a mis en ligne une base CSV qu'il dit contenir près de 39 000 fiches liées à Happy-Compta, logiciel édité par Happyou et utilisé par plus de 450 comités sociaux et économiques (CSE) pour leur comptabilité et la gestion de leurs bénéficiaires, a rapporté Cyberattaque.org le 29 décembre 2026. Dans un extrait de 21 fiches qu'il a examiné, le site a trouvé des noms, des adresses électroniques personnelles et professionnelles, des adresses postales, quelques numéros de téléphone et des identifiants internes, surtout en Normandie, mais ni mots de passe ni coordonnées bancaires. Le chiffre de 39 000 est celui du pirate ; Happy-Compta ne s'était pas exprimé, et l'origine comme la date des données restent inconnues."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:55.152Z",
+  "createdAt": "2026-12-31T05:51:55.152Z",
+  "updatedAt": "2026-12-31T05:51:55.152Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16403",
+  "state": "published",
+  "source": {
+    "key": "rl:everest:mrhismart",
+    "hash": "df14edc612ea02d943dca1a164e170adb7333ace133ad8d804fde4a8b61a45f1"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "everest"
+  ],
+  "victim": {
+    "name": "Mr.Hi Smart+"
+  },
+  "actorNames": [
+    "Everest"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52100",
+      "name": "Mr.Hi Smart+"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00200",
+      "name": "Everest",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "everest|Mr.Hi Smart+"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/everest"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mr.Hi Smart+ ransomware attack (Everest, 2026)",
+      "summary": "Mr.Hi Smart+ was named on the Everest data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Mr.Hi Smart+ (Everest, 2026)",
+      "summary": "Mr.Hi Smart+ a été désigné sur le site de fuite (extorsion) du groupe Everest le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:34.794Z",
+  "updatedAt": "2026-12-31T05:52:34.794Z"
+}

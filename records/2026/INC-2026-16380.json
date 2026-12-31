@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16380",
+  "state": "published",
+  "source": {
+    "key": "rl:red-john:rj011takeda",
+    "hash": "9be9ac9dd884094b4d8027ca31de22e626d45f163508fe2c39a3f52af0b2de15"
+  },
+  "disclosedOn": "2026-12-30",
+  "claim": {
+    "claimedOn": "2026-12-30"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redjohn"
+  ],
+  "victim": {
+    "name": "RJ-011 Takeda"
+  },
+  "actorNames": [
+    "Red John"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52078",
+      "name": "RJ-011 Takeda"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01659",
+      "name": "Red John",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "red john|RJ-011 Takeda"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/red%20john"
+  ],
+  "texts": {
+    "en": {
+      "title": "RJ-011 Takeda ransomware attack (Red John, 2026)",
+      "summary": "RJ-011 Takeda was named on the Red John data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre RJ-011 Takeda (Red John, 2026)",
+      "summary": "RJ-011 Takeda a été désigné sur le site de fuite (extorsion) du groupe Red John le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-30T12:00:00.000Z",
+  "createdAt": "2026-12-31T05:52:32.659Z",
+  "updatedAt": "2026-12-31T05:52:32.659Z"
+}

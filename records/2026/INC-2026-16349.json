@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-16349",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-twosome-place",
+    "hash": "1082dc751f9b1a0139f8cfb1f288a7344f2a6e2078124469a6bfdc20a3489e81"
+  },
+  "eventKey": "chain:id-2026-12-07-lg-cns",
+  "disclosedOn": "2026-12-27",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "responseStatus": "ongoing",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Twosome Place"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52048",
+      "name": "Twosome Place"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49125",
+      "name": "LG CNS"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-13658",
+      "source": "https://www.boannews.com/news/articleView.html?idxno=148284",
+      "createdAt": "2026-12-31T05:51:52.550Z"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148284"
+  ],
+  "texts": {
+    "en": {
+      "title": "Twosome Place: employee HR data leaked in LG CNS breach",
+      "summary": "Coffee chain Twosome Place said in a notice on 27 December 2026 that unauthorised access to G-CSS, the support service of LG CNS, which runs its outsourced HR system, had leaked personal data of its employees and of staff at several other LG CNS clients, Boan News reported. The data includes resident registration numbers, salary and bonus records, names, dates of birth, family members' dates of birth, addresses, phone numbers, emails, employee numbers, positions, career and attendance records. Twosome Place says it asked LG CNS to explain the cause and scope and reported to KISA and the Personal Information Protection Commission; it has not given a count."
+    },
+    "fr": {
+      "title": "Twosome Place : données RH d'employés volées dans le piratage de LG CNS",
+      "summary": "La chaîne de cafés Twosome Place a indiqué dans un avis du 27 décembre 2026 qu'un accès non autorisé à G-CSS, le service de support de LG CNS, qui gère son système RH externalisé, avait entraîné la fuite de données personnelles de ses employés et de salariés de plusieurs autres clients de LG CNS, selon Boan News. Sont concernés numéros d'enregistrement de résident, relevés de salaires et primes, noms, dates de naissance, dates de naissance des proches, adresses, téléphones, e-mails, matricules, postes, parcours et pointages. Twosome Place dit avoir demandé à LG CNS d'expliquer la cause et l'étendue de l'incident et avoir alerté la KISA et la Commission de protection des informations personnelles ; elle n'a pas donné de nombre."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:52.544Z",
+  "createdAt": "2026-12-31T05:51:52.545Z",
+  "updatedAt": "2026-12-31T05:51:52.545Z"
+}

@@ -4,6 +4,29 @@
   "slug": "nintendo-of-america",
   "name": "Nintendo of America",
   "country": "US",
+  "description": "North American subsidiary of Nintendo",
+  "externalIds": {
+    "wikidata": "Q20651008"
+  },
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-49509",
+      "source": "https://www.wikidata.org/wiki/Q20651008",
+      "createdAt": "2026-12-31T06:02:02.561Z"
+    }
+  ],
+  "registry": [
+    {
+      "registry": "wikidata",
+      "identifier": "Q20651008",
+      "legalName": "Nintendo of America",
+      "country": "US",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2026-12-31T06:01:22.305Z"
+    }
+  ],
   "createdAt": "2026-11-27T23:27:20.830Z",
-  "updatedAt": "2026-11-27T23:27:20.830Z"
+  "updatedAt": "2026-12-31T06:01:22.303Z"
 }

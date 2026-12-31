@@ -1,0 +1,69 @@
+{
+  "id": "INC-2026-16356",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-huhtamaki",
+    "hash": "3bc4c226bcdb19c838e752fd29775c1fc504ff55a7fcda0b701cfb7a0be2fcd3"
+  },
+  "eventKey": "chain:id-2026-12-23-basware",
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "FI"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Huhtamaki"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-33952",
+      "name": "Huhtamaki"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51640",
+      "name": "Basware"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15952",
+      "source": "https://www.grocerytradenews.com/huhtamaki-supplier-payments/",
+      "createdAt": "2026-12-31T05:51:53.470Z"
+    }
+  ],
+  "references": [
+    "https://www.grocerytradenews.com/huhtamaki-supplier-payments/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Huhtamaki pauses supplier payments after Basware breach",
+      "summary": "Finnish packaging maker Huhtamaki said in a notice on 28 December 2026 that it had temporarily stopped paying suppliers through Basware, after the e-invoicing provider confirmed that supplier data had been exposed in an incident it reported on 21 December, Grocery Trade News reported. According to the report, the exposed information includes bank and contact details, invoices, purchase orders and platform user account details; Huhtamaki says the incident took place in the provider's systems, has been contained and that it has seen no misuse so far. It has not said how many suppliers are concerned or when payments will resume."
+    },
+    "fr": {
+      "title": "Huhtamaki suspend ses paiements fournisseurs après la fuite chez Basware",
+      "summary": "Le fabricant finlandais d'emballages Huhtamaki a indiqué dans un avis du 28 décembre 2026 avoir suspendu temporairement ses paiements aux fournisseurs passant par Basware, après que ce prestataire de facturation électronique a confirmé l'exposition de données de fournisseurs lors d'un incident signalé le 21 décembre, a rapporté Grocery Trade News. Selon cet article, les informations exposées comprennent coordonnées bancaires et de contact, factures, bons de commande et données des comptes utilisateurs de la plateforme ; Huhtamaki précise que l'incident s'est produit dans les systèmes du prestataire, qu'il a été maîtrisé et qu'aucun usage frauduleux n'a été constaté à ce stade. Le nombre de fournisseurs concernés et la date de reprise des paiements n'ont pas été communiqués."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:53.464Z",
+  "createdAt": "2026-12-31T05:51:53.465Z",
+  "updatedAt": "2026-12-31T05:51:53.465Z"
+}

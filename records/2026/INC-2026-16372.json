@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16372",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-30-ilustre-colegio-de-abogados-de-valencia",
+    "hash": "e7a9f8c10c9fd082dca47a197867b1a7faf399c720f332f8792347414ae4d198"
+  },
+  "disclosedOn": "2026-12-30",
+  "occurredOn": "2026-12-26",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "ES"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Ilustre Colegio de Abogados de Valencia"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52070",
+      "name": "Ilustre Colegio de Abogados de Valencia"
+    }
+  ],
+  "references": [
+    "https://www.escudodigital.com/ciberseguridad/ciberataque-colegio-abogados-valencia-antecedentes-penales.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Valencia Bar Association: servers breached, members' data at risk",
+      "summary": "The Valencia Bar Association (ICAV) said that its servers were accessed without authorisation on 26 December 2026, that it learned of it the next day from security alerts, and that it filed a complaint with the National Police on 28 December and informed INCIBE and the Spanish Data Protection Agency (Escudo Digital, 30 December). According to the ICAV, data of members and associates may have been exposed, including names, ID numbers, phone numbers, postal and email addresses and bank account numbers, and, for those whose documents were on the affected servers, scanned ID cards and details from criminal-record certificates; it has not confirmed that data was taken or misused, nor said how many people are affected. It revoked the compromised institutional credentials, shut down the affected servers and opened a forensic investigation."
+    },
+    "fr": {
+      "title": "Barreau de Valence : serveurs piratés, données des membres menacées",
+      "summary": "Le barreau de Valence (ICAV) a indiqué que ses serveurs avaient fait l'objet d'un accès non autorisé le 26 décembre 2026, qu'il l'avait appris le lendemain par des alertes de sécurité, et qu'il avait porté plainte auprès de la Police nationale le 28 décembre et informé l'INCIBE et l'Agence espagnole de protection des données (Escudo Digital, 30 décembre). Selon l'ICAV, des données d'avocats inscrits et d'associés ont pu être exposées : noms, numéros d'identité, téléphones, adresses postales et électroniques, numéros de compte bancaire et, pour ceux dont les documents se trouvaient sur les serveurs touchés, copies de pièces d'identité et informations d'extraits de casier judiciaire ; il n'a pas confirmé que des données aient été emportées ou utilisées, ni précisé le nombre de personnes concernées. Il a révoqué les identifiants institutionnels compromis, arrêté les serveurs touchés et ouvert une enquête forensique."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:55.605Z",
+  "createdAt": "2026-12-31T05:51:55.605Z",
+  "updatedAt": "2026-12-31T05:51:55.605Z"
+}

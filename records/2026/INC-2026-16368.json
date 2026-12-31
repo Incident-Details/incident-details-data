@@ -1,0 +1,68 @@
+{
+  "id": "INC-2026-16368",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-ripio",
+    "hash": "148a63959cfaaa4e60f401935702a0c1db430476bf68eb307dd1828fa8828ba1"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "AR"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Ripio"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52066",
+      "name": "Ripio"
+    }
+  ],
+  "references": [
+    "https://www.lanacion.com.ar/tecnologia/polemica-con-la-billetera-cripto-ripio-en-redes-por-un-incidente-informatico-informado-como-tareas-nid29122026/",
+    "https://www.criptonoticias.com/seguridad-bitcoin/ripio-conto-cnv-hackeo-omitio-usuarios/",
+    "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVE9sb2xiRWNWeHpOcnRPdFF4Y0RzenpuQWJYUmNpblBTYm9OQkpoM05wOE1aNGhPVGpJOXdfN1J5clJ3RUxoUnJiMkhPaE5PSlJ3aDY4MFdOQXppREFlQU0yVGRQUmZSVXF2Ulh3ZXNXejVMMXhLWTlrSURRWngtUjRKcS00dUl5TjJ5MW5lV2RIM182T293WnF4RVlvakNLRnNkdHRUbmw3all6Rm1tV3VtcHRxcEJUNDk1T1A3bnRDVVNreUZuYXJzMzd5Y1BTZHk4MDVkb05LbEZpd3JjQWdVLUNxdTlqLWdXOUd6anVvM3A0dTVVbXdnT0nSAZcCQVVfeXFMUFJXVnYzUkVkOXZ2ZUVzZ1RieEVUN3NucVJTNlZjYkpBbTZORFowWkQ5cjRzRjlSbV8yT0RCaG5PRVpTYWxWWUNWeVhqVTBpZWpLamhBRlRRQ19SVXdPRTl5VC1idlQ4cXBCbEJ2aFdaSUF6VTdKN284QWFXS1dzckhhWF9kSG1SUlcyc2xRaldMbFp6LUJoZEYxeERXdjZnVE1TSjlsV1p6cDMzZVdXNmhHYW5KUWNQdWhmVzlYQWtPdEpzWExKcGt1V0hTRlNMTEhjQl9GWkJmV1JLZVpWYWtSdUlVVXZSM1lFSE5acnNHNUtfcG03UEphdGZ6Z2diZnJaOEplZnIyMTY2NVFmX2dMVmhTRkJ3?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1FuNEtMU3BRX2F3RVo1SEFKMW0xbXVNWjVmTXp1dWE4N3FPd1NZVVV0cGltZ0dEZjdfc0d0SVRPMFE2RlhuSWE4ZVQyYkpNcjJxdkNTOV9EM2htUUg3U2h0bE1aYmtTaUEyNzFzSHNJQnl0aDFUZkpzSGdWaU44YUpHbmo5bHUxOThvWWh4NDJoRU9sOExMM3RndV9XWGUy?oc=5",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMzdDRlN5OExhYWFwTUt2LVlTaFJyX3dDcWx5U1RPMkRvbHN3T3ZHVHZsc0hrVzdBRFlpb3plTUd0eDhhTW1LYU02SlduZWk3U28xQk93a19tc3J1NmJXajJiMWdkTEJiM1JzcE9PUVB4Rk80VWZ0OXJKWFNPcktmaXpmR0lNd2oxYmFvMnYyV1F2bUJ3Q2V1MXJFblJaT2Q3THFzVWx6RlludVllZzN2ZmZVVVpKSmh1ZVBaT01UYXFZejhRVHpPU2hZUURlNG9NbW1RcUlpWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ29wdnNHd1lBTHFVT2xfeGs0OHVkZ3RvQno3TnNNSEJDVjRzbzJoWnBKMWo1Ukl4blgyOUFzOXEwcEZHRWxhNlgyeDN6cFh5SEhtVjZXQjIwRldyMkNqcWRLeVRiamowYU5kZ1ZIWW1PQXA0SmxrS1Nxd3ZLTVpYSWEzTUlCdnpjNTlxR240XzN4cjZ1eUJVR0pqeDV3ZjJqSFo1N0hiRWh3eFY3QVdj0gG0AUFVX3lxTFB5Y3NQZkVkRUItZVgybmxtRDc3bWg5dHJjRFI0WGxpamtlWVhSOVVrYTZyZ1dWc3NDSjhZYjZOY2VmdmpQOUNycDR1c0dSVmdRUW5pQ285WjRhQmJ6VGpWamZTN1duZkpZTVdYYlVPX2h2MGxXUHUyQjJQNHQ1V1paU3VDcHdoUlFHQzBSd0tfeEZxOHgweGZoZUdkNHMtQ2FBMkxDNWY5OEJVNFF4ZjRsSjBYbA?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdzh0TWFGRjFlUXZ5YzNESFNnbTE4WXF4ZURia0s4NlRYU283Y2FKWkNaMmNfZ0dWeE5BZjBkbHNYZDV3Rlpsekh1dTM0YkVjQ2swSGhhbV9OdDlXM2lya3dZX2x0a05hcm5uYmxoblhJRDZ3aEh5d2VDd0pDcUhMRHRZcC1NcU1CZjZmcFZMeHlqam82TWpYMjExZ182Y2ZuekpQSWZKRGRiN0hQVV9vRlJ1TC03cGfSAbwBQVVfeXFMT216bklnRWRUbHJ3akhoRV9QSm93ZmlkNzdkNGxQWjg3RVNWaERxWkZvcUZHWGdiTUNudkh3RGJwM3l6NEFLVF9BTUVyeEFDYnpsNWJPaUx0QjlRQ3RtaXhESHc2aTRGQ3E5OFRwOTZTeEtxQXE4TzlINDFnN25yd0loQkQxQnQwMmJUT3Zad3RBVFgwRy1BTkMxOXlnU2I0NVZubjBOdXpIOTdhc0ZPMDN4bk8wR3JLa2E1Y2s?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxObHRwUEJVcHItcGNhanI5RU9qYWR4aktlMElYSnZaeE1wMGpad1h2dDZwa1pOSWVxaWwwZ1NadHR4TUt4U0x5U0lWSmpCTFBWX1hRVFZMak5mYm81dmhHWVpkbjBkdDh4YW8xQzJGMFB3TzIyZ3k1eWtPRUYxWDQ2V3ZCN3VYSS1xVGRYTksxV0U0ZkJlMVAxNVd3VkVaUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUW10QUhIbEhvRlo4TGtDYVRKZmNPLVRmaGgxSW9yV01LNUZiRjdobEs5NXJMLTQ2NDZmZ0o4bU92ZExKTHU0dHR6Z1pHTFFXSXlJX09ER1JxbFV4cGhJM1BLSC1oVVdmM0tXSF9CLUV0S0V2NzlhcXlUM0ZCVkNHRVNkREI4MjBvNkt3amdYN29KMVRRVU51SDRXN3ktaVFPczQ4ZFRWTmVtUjBobVZHRTZYOXVnX1RGQ2paaU1XYk0?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmJnWDlkRlQ2SzR4UVY3a1ZTNUR5Wl9TX2VVa1pZSDR2S2Vxc2VuVFEyVlBRbFFqRWluQ1JNcDRTYzNLLWNaT1otRHJMN2tkeDI5ZW5sT0ExeWs5b0J5RThjZWpsc0gwXzBHajFuYldxYWMyVlRfbDVTTlg0dUxXYTl1Rm0yNFpqVXRXejNsd290WlhaemI0eGtxSFA4eGJhNDBCOVhrRjYyUVJSZWc1bW1vLXRTUkEtOVHSAcgBQVVfeXFMTTh4UVhWb3BwZVhtZExIUXg4QkVUbmNnN3JyS25qbEJ5eG11aW5rRWU5WU14MDJaLXZIRkhXMGhrMmhsMGZBa29NNlhBaHZEYjEydVhENzVPNzRGZkxoOXU1bUFFRVE4SGtmR1RPU242WEh0c29CNkh4UGlnbF9BbHMwR0V4YTNORlNidjBHM1gwOUQ2blBRUE5WYTAwMGgyM0E2TU1VcDFNRVRVUFNuUFVSeDV6Zk5YdVROdklyQWhEOFl0LUprOWY?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQVg3ZWdxMFB1N1djRjlaeGI3LTBhTktsbmcwcTB1SjFQS0lBNHlMZ25pWnMxRGZTZmx1b0tUNGxVVlJudmJHUjc1UTJ3a2JuQVhGa29SYVNDRWh0cXlyWlMzcU5wc0xGSUNZUWR3VXloZmpRWmJJMFU4bV9iRVBlNEw4NlVDelhqQk1BeVFGVldvbk9adUQ2UzRhLXNYNUhiOVItbFMwVlk1MVBoZTJYMlFCUTAwTENWRXhz?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVJIWWVoOEQxZlBpTDRuR213QVZMbjhickdyclc4Yk5LYVp1LXRCa2pjeWczdndrcVA1Qmg5bVpHYXBLN2RITjNPSnVqdzZiZjZhcHp4Rng0YVh6emZhMWpZMUdzMmhoSzBQdWx4RThackpqc2lVSWd5My1xQk4yU3BmVTd3d3hrQW1HdG1NUWVVcjIzS2tYZkNfWXhDTmlXbWFac3d3REdxVzh2RFZKdVVsUUw2ZVVGdGhlU2RNR3dkWlh1c3c?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORG9PVXY2eDdUaGNrZEdSanBtamRjOWNJZ2d2TlBuVDdVTzViUEpyaUFZWHVWN3RFb0JlYnpVS0tLd24walFTVldYR3NBaE9DQ2t0ODcyaVdmbGR5SjBydHlIWTJxRWFOSzZTdE9mTnFBRjd0dVpSMXZTYUpuTGZvRGw2THpPb3YxeVRSejlSdnluX2FuLXNlR05NdnZKVUdrQUlvZXhLNFZPbi1PSzl2SExyRVRxbnRJ0gG-AUFVX3lxTFB4V2F5Z1NwRkl4U0NibUJPbGtsZVlIOEVVcVpBbDc0R3JUMk9Mb3VaaThPR0NoZWUtRUkzT1c2SnM2Qkc4dHFxYms3SzYxaktHSi1QZS0zWHJfVlVmX2t2Z01JWXN1OW5QZVFqM1FpOU9uT3FTNFItOS1QSUdoQ1c3Mmd3N1JnR3h6RHdQc3pYQ1V2cmVFLUVHUC1VSjNORG9aMVlDb2RqT0ZSWmhJUWk4T3hpRVREaDNodWJ1c1E?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZm1Jcnh6aHBTTHlzV2Foa3RZZ0xOOHpMbTZEeDIySW5mWUxieGpOcEtzRHM3WFdOOWhudUNCRkk0Q3A2eklDQnRUU1owVWpyYjZsdTN4WjJJX3Qta3Npd0tFTTRqQ0pNU3dNMy01bGMwU3E3V0ZQQWNHT1JRSDZkSkxFY2VsOFQ5TUUwaVN3R25ZdHlwdXVhdGgwUmhjb1dSRzR2VXAtaHBOUWlYN1lZUjZVR1JvN20wdGxPM21wN0pxZ19FX2xGRnN1bEVSUnBCZERMTm1GZWHSAd4BQVVfeXFMTVhQYkJwR0kxQmJMXzBaclBlV284emZVMDk3SVB2MW5kb3ZncXBKdk05VC1uY053OHU4MWlaQnhhZ3NxVkdSaHluZ2NoZzJOZUV6Z1NWczhjYUJkMXpGNFFOb2pFa0lLRS1rSHJGZUIwbDhndF93RFc5Z1FwVUFtUXpsSy1ma2l1MkwxU0trUVI4OXUtcXp6d0dma2tJSUQxNU9lOS03Qy1udnhPVFVQZzdZRUVYcEhyTVZSZElBeU1IVVFzeF9vRG1pSjg5ZEQ0R28tcVZWNUNHeHhpTmN3?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRjVZYjZNejRlNlkwU2RlcTZrUnpXdnAtRkhONmJpTDFyRFZjMWtsMlRRS2hqWWg5cXhMU2F6bDBWWE5mUjltS1R5YVQxa251Z0t5OVdlNG9kam5qdXpaOENyMlNlbU5NQmNoQnd4ZjkwdWZoY3k0eF9TMmJGS2NVUU55Umk4R1M5b0xEZ0lMVFYzcWVxLVNWaVJxZHV2dG9ubnRocXRtdGVzTzdDX3lZdGNZYTNReW5tT2lzb3RMa1c0dzE4ZWNUOUZ6TDE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jb0tWM3hkN2E1QWVsdjZNQmd4cFRPSGlqRGJlR09sSHRwRkJBeGUwdDlkUTZ0YlBuVDZLSzFRd1dxMHltcTh1bGwteEs2M0t6dGlCOHl3M3g4cTM2QXc?oc=5",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc24ybjJ6WHZFU0lGQlNnSjlSTGl5UEhybWUyTm1vX0NteUs2MHVLOVVxV0s0bjRDRFA5YjFENVM4dnhtV1NwcGkxc292QUhpSlNEZ2pQQnFoY2RDRXdEQzB5TFVqQ2hDcE9EZTJlRVRvTkJCajR6UkFNeFpWaHhrQXA1WVYzaUhZQzFIZ2dTVE9PUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbjBvWGtURXNJZ3BacGowX1dfRkxCa0Iwb1dLNnE0OHVxbFpHVXlZVHdNdVVIMEMta2VpNlk4a3ZJZkRIVmNjdlUzOUZpU012RVBQSGZSVVJXQzc2OE5DVzhsMng4NVMxRGMtN1A3bmNYT0Q5Mkk2Si1XbGJEbnJSUWVXMVNCeG1UVHhyMkViMmhsWUY1VV9sem9OVFdzUFptcEhNTXJhTy1NdkdPckFWMEs3d0JtcXl4ZE1FTkM5SmJON1dfeEh3cTRlRmZTV1piR3JyOXVyQkVEemhOREVwanc5aGJkUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMllYWDlWZDdPVjBHV1BkV0Y3dG1aaFNJRGp4VFp2WTg3Qk9jN0JoQnRvQ1EtRm9Tckl6c3JURmhMU2IwRzQxSGFQc0FyeThKa2FZWm9ZcF94TkVBOFJ4cnEyU2JHa1hPMW5fX0FVYW1ia2kzVlNUa19sMk9VYzZ4NF9EWnVGbXp5RV9CbDJmUXpNS2w1dkdaQkFUVWxGY0FBd3E1b2lYRWhKT1pjTWJlUTAyYVI2RTVTSmxEV280OGs2STgzZ0VuVHhySms4emItTUHSAdcBQVVfeXFMTVNYNzdDN3I0X19pLV9zalBaLW1vWlZEd2t0Znk2OEFEZ04wVEF5VWdJTUtxRU4tSHh3ZmtkUk1RcXpDdkx6UFloM1M3ZDZJZ3dJLS1Qcy1RblBKRGNxWVVvdUFiV0NuVVNuY29MTVJSdVhyQ0l5NE1Ed1BMejN0eUhlMDB6Z1BSSy1qam5ZaDdCRnAxRnN5R2pvUUN3cktFcnZQcHR1MUNhTGZqQUJnMmtoZUx3V2dQOG9qejhkVnd0Q0g3MGRrRmtBR3MxT1ZKaUdJODRYdFk?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Ripio: crypto wallet halts withdrawals after a developer's machine is hacked",
+      "summary": "Argentine crypto wallet Ripio suspended part of its operations on 28 December 2026 citing maintenance, and on 29 December its CEO Sebastián Serrano described it as a security incident: the company said its own AI-based alert system had detected, on 27 December, unauthorised access to the computer of one of its developers, and that withdrawals were halted for more than 36 hours to protect funds before buying, selling, CVU withdrawals and QR payments resumed (La Nación). Ripio said on X that no user or company funds were lost and no personal data was accessed. CriptoNoticias reported that the attacker reached internal credentials and system configurations and that Ripio's expanded report to Argentina's securities regulator CNV that night left open the possibility that personal data had been accessed; iProUP reported that the CNV will investigate."
+    },
+    "fr": {
+      "title": "Ripio : le portefeuille crypto suspend les retraits après le piratage d'un poste de développeur",
+      "summary": "Le portefeuille de cryptomonnaies argentin Ripio a suspendu une partie de ses opérations le 28 décembre 2026 en invoquant une maintenance, puis son PDG Sebastián Serrano a parlé le 29 décembre d'un incident de sécurité : l'entreprise a indiqué que son propre système d'alerte fondé sur l'IA avait détecté, le 27 décembre, un accès non autorisé à l'ordinateur d'un de ses développeurs, et que les retraits avaient été bloqués plus de 36 heures pour protéger les fonds avant la reprise des achats, des ventes, des retraits par CVU et des paiements QR (La Nación). Ripio a affirmé sur X qu'aucun fonds des utilisateurs ou de la société n'avait été perdu et qu'aucune donnée personnelle n'avait été consultée. CriptoNoticias a rapporté que l'attaquant avait atteint des identifiants internes et des configurations de systèmes et que le rapport complémentaire remis le soir même au régulateur boursier argentin, la CNV, laissait ouverte la possibilité d'un accès à des données personnelles ; selon iProUP, la CNV va enquêter."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:55.242Z",
+  "createdAt": "2026-12-31T05:51:55.242Z",
+  "updatedAt": "2026-12-31T05:51:55.242Z"
+}

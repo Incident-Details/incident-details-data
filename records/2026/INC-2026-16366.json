@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-16366",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-brasil-bitcoin",
+    "hash": "a331b703cf8c1237999cac8278e992801c04cd1c3591313e0d9b2246ad9328c0"
+  },
+  "disclosedOn": "2026-12-29",
+  "occurredOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "BR"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Brasil Bitcoin"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52064",
+      "name": "Brasil Bitcoin"
+    }
+  ],
+  "references": [
+    "https://timesbrasil.com.br/cripto-brasil/brasil-bitcoin-suspende-acesso-a-plataforma-apos-ataque-hacker/",
+    "https://cointelegraph.com.br/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSEZuNmxwRUN0M1o3SzlEZDNIUHlsY1pKTWhNa0xlVTVRNDk2UVZKYmlkSWRXVGJ2b3R3STdlRy1RM3JHbmpQRlBXd1h6RlZUZWFhdFJkdE9DSlU3UnJkTExtQkdMN3N6SVJzVEZsV25kb1FSTDhOdkdZSDlpZW9ONXplUl9ObDJhR3ZETHJzWXBwc0s4WWY1dDZSenBCQnI3TW5oaHpwdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZlBKeV9ydWp3VW1NRVlSS2wtV2ktRzRxY25qck85M2RPMlBuTWNab292OE01RFUxRndKaUJEWUtXcXlGU0lkZ1lKcUQ2eUx3VkNCak13NGstN011dGw0VnlndDdOY1FYcGZjbHZnaU0xSEF5ckNoLTFJMGc2U0F3WGFBdDJ5T1JxRmRXSUlhcXpPWDJQR2ZRTWp5eUpUUzNwWlBVOHNnS2pqQm9YTThJUy1jSEprR2JjMTMw0gHAAUFVX3lxTE02VG44c3ZjQ00tR1N3UFVYX2hkY0JSYlk5V2JFMDdVUFZfOG9FVjBpZExYQWhmay1Ma0FDY29OVVl4Tk9YYmdyUHZUXzJnbFJ4MTVveTdnTzBMeUZzN1d1bTBBVmlKOFlvM0h3czdfYkRibENTcDU1ZDdJeUk1SS1xLTB1RGFYUHEtQWttTG9idWdVeEdIR215REsxRDZWVTlwRUxvUFJzaGtLSDhUYUxFZkhZUGg2ZUpYOW1mZDRtSA?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQzIxSzB2cGFYaXNrVEJ4WXliRWFfWms4NHZxVng3YVlBcmk0ZjdrdC1MNFE4T09lNjRuLVZ5R2ttQm43M3k4b0Jxb0NKWHZvbUlmMDJDeERETWlzV29hYjl0bl9TMjk5aGdjQzRBbHJQMkVIelhlVTBoR2RBTjdLNG1QYlhyMXlBSkczNHZaM1pkMlRfV2Q1c3VRcw?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY1ZtZWk1dlROU3FZRmlFakFjMUdHY0pjTGp3TmhqcjlaRVJKelNlT1VjaFlFQTJVM2tRalBqNVczQXZsSklYamJFQ3RxUGVxdndndnhXT0FrUmVrNjJCSGRpRnVJbHFhUXJVV1hKLWN6STFfTTlDYnJ3dDNPS0xDNF9sVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGhxdzY5MzdkQ3JrZWFBWFlrX2x4U29PM2NfYVlkaW00TlZFa0cyQ043cWt5NlllanFPbkdqNG5ramRjUnFlSE14ZlJDZy1PcDI0LUlTb0s5NmJ5ckk0SDlvekZLb0F3VTFMMVlBckFjRlBzRzBVWVRuNEo3bkdYSjNBazlLVVl6dDNwblEzaFpCcDF3M2tWMktXc9IBoAFBVV95cUxQckw5d0YyUno1N2Naa2dPeDM3ZnM1R1dpQjJVckluckdCMk1RSHNVcWp4aE9QWllUSGJkMFA3cEpRR3ZwbFcyQlR3NWlrV2JUT0tLQ01KMW91eXc0TjR0dzBVR011RjRMYl8tcWo3a1BhSEdUN190QTVENUpMZzRRWWtTd09EY0JPS01jVE1TaTFuWk4yX0xYdmU3WVNvYWdE?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbWM5N2ZpVGI3OE5hNms1d2lCWmVFT1ZDOHR6Sl9VcHpKRW9QM0gtNHBObTZDbWRnZ0lIMXpMV3MyejRpQ1JqSWI2ZDNlM0F0VFdlaUJWQV9iQzVRaTNBLWpuc19XeUV3YktkWUdHV2VpWFk5Nkg5M3RmcGtFMFFXN1ZhUk1qTHRUWXBvQg?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Brasil Bitcoin halts its exchange after a crypto-wallet incident",
+      "summary": "Brazilian crypto exchange Brasil Bitcoin said it detected a security incident affecting its crypto wallets on the morning of 29 December 2026 and cut off access to its platform as a precaution, adding that it was tracing the funds with industry partners and authorities; it has not confirmed its losses or said whether customers or personal data were affected (Times Brasil, Cointelegraph Brasil). Blockchain security firm SlowMist first flagged about US$1.83 million in unusual transfers from its hot wallets, and Scam Sniffer later estimated about US$6.7 million (around R$38 million) in suspicious outflows across 15 blockchains, nearly half on Tron; these are outside estimates of fund movements, not figures from the exchange."
+    },
+    "fr": {
+      "title": "Brasil Bitcoin suspend sa plateforme après un incident sur ses portefeuilles",
+      "summary": "La plateforme d'échange de cryptomonnaies brésilienne Brasil Bitcoin a indiqué avoir détecté le matin du 29 décembre 2026 un incident de sécurité touchant ses portefeuilles de cryptoactifs et coupé par précaution l'accès à sa plateforme, ajoutant qu'elle traçait les fonds avec des partenaires du secteur et les autorités ; elle n'a pas confirmé ses pertes ni dit si des clients ou des données personnelles étaient touchés (Times Brasil, Cointelegraph Brasil). La société de sécurité blockchain SlowMist a d'abord repéré environ 1,83 million de dollars de transferts inhabituels depuis ses portefeuilles chauds, puis Scam Sniffer a estimé à environ 6,7 millions de dollars (près de 38 millions de reais) les sorties suspectes sur 15 blockchains, dont près de la moitié sur Tron ; il s'agit d'estimations externes de mouvements de fonds, non de chiffres de la plateforme."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:55.055Z",
+  "createdAt": "2026-12-31T05:51:55.056Z",
+  "updatedAt": "2026-12-31T05:51:55.056Z"
+}

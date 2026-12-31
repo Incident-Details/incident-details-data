@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16348",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-the-prop",
+    "hash": "c99f1332845d6e08a35882935c9ff150a9f40950800839d01366941c991ba8c0"
+  },
+  "disclosedOn": "2026-12-27",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "misconfiguration",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "The Prop"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52047",
+      "name": "The Prop"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210536"
+  ],
+  "texts": {
+    "en": {
+      "title": "The Prop: prop-rental firm's customer and staff data taken",
+      "summary": "The Prop, which rents props for films, dramas, advertising and exhibitions, told customers that an outsider accessed its rental management system for about five minutes late on 21 December 2026 and sent customer data out, Daily Secu reported. It says an incomplete security setting allowed the access; contact names, production names, phone numbers, rented items, periods, amounts and memos (some with addresses) were involved, along with staff names, attendance records and rosters, but not ID, bank account or card numbers. The company says it found the intrusion on 24 December, blocked it within about 40 minutes and reported to the authorities; it has not given a count."
+    },
+    "fr": {
+      "title": "The Prop : données de clients et d'employés d'un loueur d'accessoires volées",
+      "summary": "The Prop, qui loue des accessoires pour le cinéma, les séries, la publicité et les expositions, a informé ses clients qu'un tiers avait accédé pendant environ cinq minutes, tard le 21 décembre 2026, à son système de gestion des locations et en avait extrait des données clients, selon Daily Secu. L'entreprise attribue l'accès à un paramétrage de sécurité incomplet ; noms des contacts, titres des productions, téléphones, articles loués, périodes, montants et notes (parfois avec adresse) sont concernés, ainsi que noms, pointages et plannings d'employés, mais pas de numéros d'identité, de compte bancaire ou de carte. Elle dit avoir découvert l'intrusion le 24 décembre, l'avoir bloquée en une quarantaine de minutes et l'avoir signalée aux autorités ; elle n'a pas donné de nombre."
+    }
+  },
+  "publishedAt": "2026-12-31T05:51:52.369Z",
+  "createdAt": "2026-12-31T05:51:52.369Z",
+  "updatedAt": "2026-12-31T05:51:52.369Z"
+}
