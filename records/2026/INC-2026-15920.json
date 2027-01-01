@@ -6,23 +6,34 @@
     "hash": "687a7f7f3c28f9de01d6671e6dcbb6b8a9438fd8a7cfb4a9e7ac87835b338986"
   },
   "disclosedOn": "2026-12-25",
+  "confirmedOn": "2026-12-30",
   "claim": {
-    "claimedOn": "2026-12-25"
+    "claimedOn": "2026-12-25",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-30",
+    "responseSource": "https://www.24horas.cl/actualidad/nacional/codelco-ciberataque-plataforma-sucal",
+    "checkedOn": "2027-01-01"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "information"
+  ],
+  "countries": [
+    "CL"
   ],
   "tags": [
     "ransomware",
     "leak-site",
     "ammit"
   ],
+  "harm": {
+    "disrupted": true
+  },
   "victim": {
     "name": "Workmate + ITVis"
   },
@@ -46,19 +57,21 @@
     "ransomlook": "ammit|Workmate + ITVis"
   },
   "references": [
-    "https://www.ransomlook.io/group/ammit"
+    "https://www.ransomlook.io/group/ammit",
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9xNVlsdXNvLUVvRHc4TnF2MVEzVTB2QmY5VUZMN0YzQm9KRk0zMXVKZ2dxcXFPVU5JNTJB?oc=5",
+    "https://www.24horas.cl/actualidad/nacional/codelco-ciberataque-plataforma-sucal"
   ],
   "texts": {
     "en": {
-      "title": "Workmate + ITVis ransomware attack (Ammit, 2026)",
-      "summary": "Workmate + ITVis was named on the Ammit data-leak (extortion) site on 25 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Workmate: intrusion into SUCAL contractor-accreditation platform",
+      "summary": "The Ammit extortion group listed Workmate on its leak site on 25 December 2026, as RansomLook recorded. Workmate, the Chilean company that runs SUCAL, the platform Codelco uses to accredit and track contractor workers, acknowledged an unauthorised third party's entry into the technology environment supporting SUCAL, detected on 20 December; it said it had informed Codelco and the national cybersecurity agency ANCI, which confirmed receiving reports, and was working with outside specialists to establish what was accessed (24horas, 30-31 December). Codelco said no breach of its own infrastructure had been confirmed and set up a transitional accreditation process while SUCAL is limited. A leak-tracking site reported about 59.6 GB of documents said to cover workers of Codelco and other firms, a claim not independently verified."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Workmate + ITVis (Ammit, 2026)",
-      "summary": "Workmate + ITVis a été désigné sur le site de fuite (extorsion) du groupe Ammit le 25 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Workmate : intrusion dans SUCAL, plateforme d'accréditation de sous-traitants",
+      "summary": "Le groupe d'extorsion Ammit a inscrit Workmate sur son site de fuite le 25 décembre 2026, selon le relevé de RansomLook. Workmate, société chilienne qui exploite SUCAL, la plateforme avec laquelle Codelco accrédite et suit les travailleurs de ses sous-traitants, a reconnu l'entrée non autorisée d'un tiers dans l'environnement technique de SUCAL, détectée le 20 décembre ; elle dit avoir informé Codelco et l'agence nationale de cybersécurité ANCI, qui a confirmé avoir reçu des signalements, et travailler avec des spécialistes extérieurs pour établir ce qui a été consulté (24horas, 30-31 décembre). Codelco a indiqué qu'aucune atteinte à sa propre infrastructure n'était confirmée et a mis en place un régime d'accréditation transitoire tant que SUCAL est limitée. Un site de suivi des fuites a fait état d'environ 59,6 Go de documents qui concerneraient des travailleurs de Codelco et d'autres entreprises, une revendication non vérifiée de façon indépendante."
     }
   },
   "publishedAt": "2026-12-25T12:00:00.000Z",
   "createdAt": "2026-12-26T05:51:29.066Z",
-  "updatedAt": "2026-12-26T05:51:29.066Z"
+  "updatedAt": "2027-01-01T06:30:00.000Z"
 }

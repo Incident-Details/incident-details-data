@@ -21,7 +21,7 @@
   ],
   "harm": {
     "data": "stolen",
-    "sensitivity": "basic"
+    "sensitivity": "credentials"
   },
   "victim": {
     "name": "Woongjin"
@@ -34,19 +34,20 @@
     }
   ],
   "references": [
-    "https://www.dailysecu.com/news/articleView.html?idxno=210521"
+    "https://www.dailysecu.com/news/articleView.html?idxno=210521",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210652"
   ],
   "texts": {
     "en": {
       "title": "Woongjin: current and former employees' data leaked",
-      "summary": "Woongjin, the holding company of the Woongjin group, posted an apology on 23 December 2026 saying that unlawful outside access around 10 December had leaked personal data of some current and former employees, namely names, employee numbers and, for some, company email addresses, DailySecu reported. The company isolated the server, blocked the access paths and suspicious IP addresses and reported to the authorities; it has not said how many people are affected or how the attacker got in. Group affiliates Woongjin Thinkbig and Woongjin Preedlife reported separate breaches earlier in December."
+      "summary": "Woongjin, the holding company of the Woongjin group, posted an apology on 23 December 2026 saying that unlawful outside access around 10 December had leaked personal data of some current and former employees, namely names, employee numbers and, for some, company email addresses, DailySecu reported. The company isolated the server, blocked the access paths and suspicious IP addresses and reported to the authorities; it has not said how many people are affected or how the attacker got in. On 31 December it revised the notice to add that encrypted passwords of accounts on its WPMS work system had also leaked; it reset every WPMS user's password on 30 December and asked staff to change matching passwords elsewhere (DailySecu). Group affiliates Woongjin Thinkbig and Woongjin Preedlife reported separate breaches earlier in December."
     },
     "fr": {
       "title": "Woongjin : données d'employés actuels et anciens divulguées",
-      "summary": "Woongjin, société holding du groupe du même nom, a publié le 23 décembre 2026 des excuses indiquant qu'un accès extérieur illégal vers le 10 décembre avait entraîné la fuite de données personnelles d'employés actuels et anciens, à savoir noms, matricules et, pour certains, adresses e-mail professionnelles, selon DailySecu. L'entreprise a isolé le serveur, bloqué les voies d'accès et les adresses IP suspectes et prévenu les autorités ; elle n'a précisé ni le nombre de personnes touchées ni le mode d'intrusion. Les filiales Woongjin Thinkbig et Woongjin Preedlife ont signalé d'autres intrusions plus tôt en décembre."
+      "summary": "Woongjin, société holding du groupe du même nom, a publié le 23 décembre 2026 des excuses indiquant qu'un accès extérieur illégal vers le 10 décembre avait entraîné la fuite de données personnelles d'employés actuels et anciens, à savoir noms, matricules et, pour certains, adresses e-mail professionnelles, selon DailySecu. L'entreprise a isolé le serveur, bloqué les voies d'accès et les adresses IP suspectes et prévenu les autorités ; elle n'a précisé ni le nombre de personnes touchées ni le mode d'intrusion. Le 31 décembre, elle a complété son avis : les mots de passe chiffrés des comptes de son système de travail WPMS ont aussi fuité ; elle a réinitialisé le 30 décembre les mots de passe de tous les utilisateurs de WPMS et demandé au personnel de changer les mots de passe identiques utilisés ailleurs (DailySecu). Les filiales Woongjin Thinkbig et Woongjin Preedlife ont signalé d'autres intrusions plus tôt en décembre."
     }
   },
   "publishedAt": "2026-12-30T05:54:23.845Z",
   "createdAt": "2026-12-30T05:54:23.846Z",
-  "updatedAt": "2026-12-30T05:54:23.846Z"
+  "updatedAt": "2027-01-01T06:30:00.000Z"
 }

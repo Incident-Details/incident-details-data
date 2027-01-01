@@ -6,23 +6,34 @@
     "hash": "93df05528dabfdda763d9cac0681a692572c08c539be8542cbb34f9c386c4561"
   },
   "disclosedOn": "2026-12-26",
+  "confirmedOn": "2026-12-31",
   "claim": {
-    "claimedOn": "2026-12-26"
+    "claimedOn": "2026-12-26",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-31",
+    "responseSource": "https://lasillarota.com/dinero/2026/12/31/gnp-confirma-ciberataque-y-suspende-servicios-digitales-543805.html",
+    "checkedOn": "2027-01-01"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "finance"
+  ],
+  "countries": [
+    "MX"
   ],
   "tags": [
     "ransomware",
     "leak-site",
     "exodus"
   ],
+  "harm": {
+    "disrupted": true
+  },
   "victim": {
     "name": "GNP Aseguradora mexicana"
   },
@@ -46,19 +57,24 @@
     "ransomlook": "exodus|GNP Aseguradora mexicana"
   },
   "references": [
-    "https://www.ransomlook.io/group/exodus"
+    "https://www.ransomlook.io/group/exodus",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeWpjYW1HbDNEOHNtTHhiWUQ3ek94WEZCbFV5YjlJR2hDQ05GclRWOG9IdzFEaHVZMXhYT2g0cy1RRkdKMzRYV1BvOTk5enZBTHhrbWktcWRWVFBYZ1p5OGNLTGhWT2tmOFBTWmpadnVRd0E4ckY3eTFNdWVDMWlvVXphejdfYWRjTnpPekprVk9NM2x1VkNJMEluVlhXSXplLVFBb0staU5IZTBVbkhuS2s2cXptWE0?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMl80WV9OMVZYLVEyZkh3ZjlmZ0RsRGFiTmc4RFdJNm5kTWxyOHBaNUR3ck5SRjE3eVpabXFxamNwTTdrUXJwTTZLb3FlYjE0MlN2T09CXy1ST2RYVVA4WEZMZDJrSTVZM0xsZ1VmRE9ST0s1am1PWkp0bmFpQ2EyRS13WkdVUTNPT2lpVDhuQi1VMDBZdlUyMHdjOXVRbnZpMGFPSUtlaklLSnA5NlE?oc=5",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVldXYVhSV2VFbTdHaDI4RkVEYlRzTlhqaDVoMnM1ODQ4a0ZhWWFGdm5RdDh6dU00NWxwdWdTZ2txM09hNVBDVnVWVkNVY1ZTLUE2a2d5WXJBNjFSWGRzX181SGs0Qm5PLTlCbGpvamNGTkNRM0dVeGI3R01NRGFpc1YtT2pEbWtFYVlmb1ZNSE9wcm9TMzR2eUJWVl9rNEZMUE56c1ZxTy12TmlWcmZoazc1M21Rb3dsSUh3c1pJa1NLMjBqdmdCVnUza0VPUTdRbHVvOUg3TW9lQ0cyUVJV?oc=5",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbTBoZ2pDTEd1cjBSb01WT1h3VlBfcDRKTFhidHpjcFVhMG81aUMzTGtHeHZXOW5fQmtibWZhZUJMZDVJN2gtVmd1OUNQNjhWLVlTQkM4VVNfcTRNeEpid1U3MlpPZlFXVEhXankyRF9qZktYZEVVWnJaMGJRb3JUSU1rS1dtRzRZcVVRSzZJMVcyM1dNSXk5X2lzSlB5cFMzZkFCVHJfUlFDVktac3dxNWZZMDJMeHZYbnRHbGxDOA?oc=5",
+    "https://lasillarota.com/dinero/2026/12/31/gnp-confirma-ciberataque-y-suspende-servicios-digitales-543805.html"
   ],
   "texts": {
     "en": {
-      "title": "GNP Aseguradora mexicana ransomware attack (Exodus, 2026)",
-      "summary": "GNP Aseguradora mexicana was named on the Exodus data-leak (extortion) site on 26 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "GNP Seguros confirms security incident, suspends digital services",
+      "summary": "The Exodus extortion group listed GNP, the Mexican insurer Grupo Nacional Provincial, on its leak site on 26 December 2026, as RansomLook recorded. On 31 December GNP said it had detected an information-security incident, activated containment protocols, temporarily suspended some digital services that it was restoring gradually, notified the authorities and was writing directly to customers whose information might be involved; it said bank data, account numbers, passwords and security keys were not compromised, and gave no count of people affected or detail of the data (La Silla Rota, Sin Embargo, La Tribuna). GNP did not confirm that the files Exodus claims to hold, said to include policies, invoices and internal credentials, came from its systems. The insurers' association AMIS said on 30 December that its members were operating normally."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre GNP Aseguradora mexicana (Exodus, 2026)",
-      "summary": "GNP Aseguradora mexicana a été désigné sur le site de fuite (extorsion) du groupe Exodus le 26 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "GNP Seguros confirme un incident de sécurité et suspend des services",
+      "summary": "Le groupe d'extorsion Exodus a inscrit GNP, l'assureur mexicain Grupo Nacional Provincial, sur son site de fuite le 26 décembre 2026, selon le relevé de RansomLook. Le 31 décembre, GNP a indiqué avoir détecté un incident de sécurité de l'information, activé ses protocoles de confinement, suspendu temporairement certains services numériques qu'il rétablit progressivement, prévenu les autorités et écrire directement aux clients dont les informations pourraient être concernées ; selon lui, aucune donnée bancaire, aucun numéro de compte, mot de passe ni clé de sécurité n'a été compromis, et il n'a précisé ni le nombre de personnes touchées ni la nature des données (La Silla Rota, Sin Embargo, La Tribuna). GNP n'a pas confirmé que les fichiers revendiqués par Exodus, qui comprendraient polices, factures et identifiants internes, proviennent de ses systèmes. L'association des assureurs AMIS a déclaré le 30 décembre que ses membres fonctionnaient normalement."
     }
   },
   "publishedAt": "2026-12-26T12:00:00.000Z",
   "createdAt": "2026-12-27T05:55:15.091Z",
-  "updatedAt": "2026-12-27T05:55:15.091Z"
+  "updatedAt": "2027-01-01T06:30:00.000Z"
 }
