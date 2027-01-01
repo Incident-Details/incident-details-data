@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16440",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-sodiparc",
+    "hash": "20774b015f221dbaa831d55bf0ac2a93d95a07e9e4ca901e18bce8c6cbeda498"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "extortion",
+    "motive": "financial"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Sodiparc"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52158",
+      "name": "Sodiparc"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdndNUEIwNDRrd0ZMdDAycnloUVlVOXZBbGdhN3J2ZFlNM25BZC13dkVqdGtFS09qckhBS2ZXcmlFWmtYTi1SN2xmYzNZQ2N4ekhCLUdibkZRNGJzZVNQbUU1UFlkenA1UENrTnk2c1JObWZZNkNjYWVoc2VIWV9tN2s1ZW5UU3ZoZ1pKM3lwMlZJOUJJblFpeUl2allERXpibElkRy14UkEtc3dfMzA4MFlkcGVtbTd2elEw?oc=5",
+    "https://imazpress.com/toute-l-actu/la-sodiparc-victime-d-une-cyberattaque-des-perturbations-affectent-certains-services",
+    "https://frenchbreaches.com/en/alertes/sodiparc-citalis-cyberattack-ransomware-reunion-my8jsapakvv0cqyfut"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sodiparc: ransomware-type attack on Réunion bus and parking operator",
+      "summary": "Sodiparc, which runs the Citalis bus network and the Citypark car parks around Saint-Denis on Réunion, announced on 29 December 2026 that a ransomware-type cyberattack had compromised part of its IT infrastructure (Imaz Press, FrenchBreaches). Its director said the affected systems were isolated to stop the spread, technical investigations were under way and some services could be temporarily disrupted. The company has not said whether any data was taken, and no group has claimed the attack."
+    },
+    "fr": {
+      "title": "Sodiparc : attaque de type rançongiciel contre l'exploitant de Citalis",
+      "summary": "La Sodiparc, qui exploite le réseau de bus Citalis et les parkings Citypark autour de Saint-Denis de La Réunion, a annoncé le 29 décembre 2026 qu'une cyberattaque de type rançongiciel avait compromis une partie de son infrastructure informatique (Imaz Press, FrenchBreaches). Son directeur a indiqué que les systèmes touchés avaient été isolés pour limiter la propagation, que des investigations techniques étaient en cours et que certains services pourraient être perturbés temporairement. L'entreprise n'a pas dit si des données avaient été dérobées, et aucun groupe n'a revendiqué l'attaque."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:41.750Z",
+  "createdAt": "2027-01-01T05:48:41.750Z",
+  "updatedAt": "2027-01-01T05:48:41.750Z"
+}

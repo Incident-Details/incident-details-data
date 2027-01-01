@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16436",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-landi-schweiz",
+    "hash": "d8616e648165a076895e73f98e20bb8dc71e17e7427f8b494d4c0786588ce728"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Landi Schweiz"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52152",
+      "name": "Landi Schweiz"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/landi-suisse-cyberattaque-piratage-fuite-donnees-clients-my8gytm37q4acibb9oh",
+    "https://www.swissinfo.ch/ger/nach-cyberattacke-auf-landi%3A-unbefugte-greifen-auf-daten-zu/92608873",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX3hiY3JnVEZqaUowODlzMk9RMlJvNzJqa1ZueG54eHNxUTdCWF9uUll0TFNCcFhFLXNILW90UUc0YWhaOWZkUVNfbW9qUEdDYkZrZk1JY29rZmtYU1NQWS1tNDJKWXFYVnFKY3hwUENZZWhFUHlEcF9pYjJpYl9SMVktUklzRXd6cG0tbFVFYWpEMzVBYUkzaTVENGlUUEd1VUJJcENpVHQ?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Landi Schweiz: webshop customers' email addresses accessed",
+      "summary": "Landi Schweiz, the Swiss retail chain of the agricultural group Fenaco, began notifying webshop customers by email on 29 December 2026 that unauthorised persons had accessed their email addresses after a cyberattack on its online shop (Keystone-SDA via swissinfo.ch). Landi said passwords and payment data were not affected, that it had stopped the access and closed the security gap, that outside specialists were reviewing the incident and that it had no evidence yet of misuse; it warned customers about phishing. It did not give the number of customers, the duration of the access or the flaw used, nor say whether the breach is linked to the cyberattack on Fenaco reported in early December."
+    },
+    "fr": {
+      "title": "Landi Schweiz : adresses électroniques de clients de la boutique en ligne consultées",
+      "summary": "Landi Schweiz, enseigne suisse de distribution du groupe agricole Fenaco, a commencé le 29 décembre 2026 à informer par courriel les clients de sa boutique en ligne que des personnes non autorisées avaient accédé à leurs adresses électroniques à la suite d'une cyberattaque contre ce site (Keystone-ATS via swissinfo.ch). Landi indique que les mots de passe et les données de paiement ne sont pas touchés, qu'elle a stoppé l'accès et comblé la faille, que des spécialistes externes examinent l'incident et qu'elle n'a pas encore d'indice d'utilisation abusive ; elle met ses clients en garde contre l'hameçonnage. Elle n'a précisé ni le nombre de clients, ni la durée de l'accès, ni la faille utilisée, et n'a pas dit si la fuite est liée à la cyberattaque contre Fenaco signalée début décembre."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:41.227Z",
+  "createdAt": "2027-01-01T05:48:41.228Z",
+  "updatedAt": "2027-01-01T05:48:41.228Z"
+}

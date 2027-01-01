@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16472",
+  "state": "published",
+  "source": {
+    "key": "rl:bluewhale:yur6xbell",
+    "hash": "bb6411d879b691cfffafcbdd67b8723de0346deedf22c9a614c4acbf5a9870cd"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bluewhale"
+  ],
+  "victim": {
+    "name": "yur6xbell"
+  },
+  "actorNames": [
+    "Bluewhale"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52188",
+      "name": "yur6xbell"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01442",
+      "name": "Bluewhale",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bluewhale|yur6xbell"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bluewhale"
+  ],
+  "texts": {
+    "en": {
+      "title": "yur6xbell ransomware attack (Bluewhale, 2026)",
+      "summary": "yur6xbell was named on the Bluewhale data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre yur6xbell (Bluewhale, 2026)",
+      "summary": "yur6xbell a été désigné sur le site de fuite (extorsion) du groupe Bluewhale le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:18.282Z",
+  "updatedAt": "2027-01-01T05:49:18.282Z"
+}

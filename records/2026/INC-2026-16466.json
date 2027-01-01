@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-16466",
+  "state": "published",
+  "source": {
+    "key": "rl:bluewhale:johnxxiii",
+    "hash": "2ff1935fe9a077827de6519cdae2a2b38a377b3f9f9aa34c9254c0a42faabcf4"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "IN"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bluewhale"
+  ],
+  "victim": {
+    "name": "johnxxiii.co.in"
+  },
+  "actorNames": [
+    "Bluewhale"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52182",
+      "name": "johnxxiii.co.in"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01442",
+      "name": "Bluewhale",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bluewhale|johnxxiii.co.in"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bluewhale"
+  ],
+  "texts": {
+    "en": {
+      "title": "johnxxiii.co.in ransomware attack (Bluewhale, 2026)",
+      "summary": "johnxxiii.co.in was named on the Bluewhale data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre johnxxiii.co.in (Bluewhale, 2026)",
+      "summary": "johnxxiii.co.in a été désigné sur le site de fuite (extorsion) du groupe Bluewhale le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:17.676Z",
+  "updatedAt": "2027-01-01T05:49:44.531Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16437",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-matilda-international-hospital",
+    "hash": "2a5cdb6c11ce3264f08cbb68198291c3b2d87b0fd71f88e3b285ebd0552fb2c2"
+  },
+  "disclosedOn": "2026-12-29",
+  "occurredOn": "2026-12-27",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "HK"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Matilda International Hospital"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52154",
+      "name": "Matilda International Hospital"
+    }
+  ],
+  "references": [
+    "https://databreaches.net/2026/12/29/hk-matilda-hospital-hit-by-data-breach-investigation-under-way/",
+    "https://www.info.gov.hk/gia/general/202612/29/P2026122900521.htm"
+  ],
+  "texts": {
+    "en": {
+      "title": "Matilda International Hospital: patients' data accessed without authorisation",
+      "summary": "Hong Kong's Department of Health announced on 29 December 2026 that the private Matilda International Hospital had reported unauthorised access, on 27 December, to personal data of some of its patients on the hospital's website, including names, identity card numbers and phone numbers. The hospital notified the department on 28 December and informed the police, regulators and the patients concerned; the department asked for a detailed report within four weeks and will assess whether rules for private hospitals were breached. Press reports, relayed by DataBreaches.net, say a system maintained by a third-party provider was involved and that spouses' details may also be affected. No count has been published."
+    },
+    "fr": {
+      "title": "Matilda International Hospital : accès non autorisé à des données de patients",
+      "summary": "Le département de la Santé de Hong Kong a annoncé le 29 décembre 2026 que l'hôpital privé Matilda International Hospital lui avait signalé un accès non autorisé, le 27 décembre, à des données personnelles de certains patients sur son site web, dont des noms, numéros de carte d'identité et de téléphone. L'hôpital a prévenu le département le 28 décembre ainsi que la police, les autorités compétentes et les patients concernés ; le département exige un rapport détaillé sous quatre semaines et examinera si les règles applicables aux hôpitaux privés ont été enfreintes. Selon la presse, relayée par DataBreaches.net, un système géré par un prestataire est en cause et des données de conjoints pourraient aussi être touchées. Aucun chiffre n'a été publié."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:41.402Z",
+  "createdAt": "2027-01-01T05:48:41.402Z",
+  "updatedAt": "2027-01-01T05:48:41.402Z"
+}

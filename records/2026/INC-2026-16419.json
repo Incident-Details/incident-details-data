@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16419",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-matrixcloud",
+    "hash": "8d844e0b7dfd790ca72dd572c128325e5c7d1fb78ab3ee9bd5e8123ea890809d"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-25",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "MatrixCloud"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52123",
+      "name": "MatrixCloud"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148301",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210573"
+  ],
+  "texts": {
+    "en": {
+      "title": "MatrixCloud: call-centre provider hacked, clients' callers' numbers taken",
+      "summary": "MatrixCloud, a Korean provider of cloud contact-centre software, posted a notice and apology on 28 December 2026. It said an attacker exploited a vulnerability in a web program on its server on 25 December. At about 11:36 am that day the attacker took the list of voice-callback recording file names, which contained the phone numbers of people who had called some of its client companies. The company says the leaked items are phone numbers, call identifiers and call dates, not names, addresses, call content or recordings. It reported the intrusion to KISA on 26 December, found the leak on 27 December while checking database access logs, and told the clients concerned on 28 December. It has not said how many clients or people are affected; Dongwon F&B said 5,168 of its customers' numbers leaked, DailySecu and BoanNews reported."
+    },
+    "fr": {
+      "title": "MatrixCloud : un prestataire de centres d'appels piraté, numéros d'appelants de clients volés",
+      "summary": "MatrixCloud, fournisseur coréen de logiciels de centre de contacts dans le cloud, a publié le 28 décembre 2026 un avis et des excuses. Selon lui, un attaquant a exploité une vulnérabilité d'un programme web de son serveur le 25 décembre. Vers 11 h 36 ce jour-là, l'attaquant a récupéré la liste des noms de fichiers d'enregistrement des rappels vocaux, qui contenaient les numéros de téléphone de personnes ayant appelé certaines de ses entreprises clientes. L'entreprise dit que les données divulguées sont les numéros de téléphone, les identifiants d'appel et les dates d'appel, sans noms, adresses, contenu des conversations ni enregistrements. Elle a déclaré l'intrusion à la KISA le 26 décembre, a découvert la fuite le 27 décembre en vérifiant les journaux d'accès à sa base de données et a prévenu les clients concernés le 28 décembre. Elle n'a pas dit combien de clients ou de personnes sont touchés ; Dongwon F&B a indiqué que 5 168 numéros de ses clients avaient fuité, selon DailySecu et BoanNews."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:38.708Z",
+  "createdAt": "2027-01-01T05:48:38.708Z",
+  "updatedAt": "2027-01-01T05:48:38.708Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16451",
+  "state": "published",
+  "source": {
+    "key": "rl:spirals:workwell",
+    "hash": "d1c0abeee706eee9760c00d6cd7ac417d3124605a0a601b7076e68bdd038479f"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "spirals"
+  ],
+  "victim": {
+    "name": "WorkWell"
+  },
+  "actorNames": [
+    "Spirals"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52169",
+      "name": "WorkWell"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01451",
+      "name": "Spirals",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "spirals|WorkWell"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/spirals"
+  ],
+  "texts": {
+    "en": {
+      "title": "WorkWell ransomware attack (Spirals, 2026)",
+      "summary": "WorkWell was named on the Spirals data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre WorkWell (Spirals, 2026)",
+      "summary": "WorkWell a été désigné sur le site de fuite (extorsion) du groupe Spirals le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:16.298Z",
+  "updatedAt": "2027-01-01T05:49:16.298Z"
+}

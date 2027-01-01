@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16454",
+  "state": "published",
+  "source": {
+    "key": "rl:blackledger:shopwedo",
+    "hash": "b97c6ef0d6d4bf8e46b3d1ac5c6dfb57ac87e31766386e8a1ae78a855a1fd9d6"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "blackledger"
+  ],
+  "victim": {
+    "name": "ShopWeDo"
+  },
+  "actorNames": [
+    "Blackledger"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52172",
+      "name": "ShopWeDo"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01662",
+      "name": "Blackledger",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "blackledger|ShopWeDo"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/blackledger"
+  ],
+  "texts": {
+    "en": {
+      "title": "ShopWeDo ransomware attack (Blackledger, 2026)",
+      "summary": "ShopWeDo was named on the Blackledger data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ShopWeDo (Blackledger, 2026)",
+      "summary": "ShopWeDo a été désigné sur le site de fuite (extorsion) du groupe Blackledger le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:16.568Z",
+  "updatedAt": "2027-01-01T05:49:16.568Z"
+}

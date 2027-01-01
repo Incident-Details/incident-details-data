@@ -1,0 +1,81 @@
+{
+  "id": "INC-2026-16430",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-caselle",
+    "hash": "f3845003a928802a3ec2138a9cacf305db4f89157c48be1abbb9373d6f8f60e9"
+  },
+  "disclosedOn": "2026-12-29",
+  "classification": {
+    "confidence": "reported",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Caselle"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52141",
+      "name": "Caselle"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52142",
+      "name": "City of Monmouth"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52143",
+      "name": "City of Norwalk"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52144",
+      "name": "City of Clive"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52145",
+      "name": "Village of Durand"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52146",
+      "name": "City of Woodstock"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52147",
+      "name": "Town of Westlake"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/caselle-cyberattack-utility-payments/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Caselle: cyberattack halts online utility payments in several states",
+      "summary": "Caselle, a US provider of municipal accounting and utility-billing software, took several services offline on 25 December 2026 after detecting unauthorised activity, according to the city of Norwalk, Iowa; DysruptionHub counted at least 18 municipalities and utility districts in nine states whose online payments or customer portals were disrupted. Norwalk and Clive in Iowa and Woodstock in Illinois reported unauthorised access to utility customer records, which Norwalk said may include names, service addresses, account numbers, contact details and billing histories, while Caselle found no evidence that full card or bank account numbers were accessed. Caselle itself made no public statement; by 30 December most municipalities had regained staff access, but residents still could not pay online."
+    },
+    "fr": {
+      "title": "Caselle : une cyberattaque coupe le paiement en ligne de services publics",
+      "summary": "Caselle, éditeur américain de logiciels de comptabilité et de facturation pour les collectivités, a mis hors ligne plusieurs services le 25 décembre 2026 après avoir détecté une activité non autorisée, selon la ville de Norwalk (Iowa) ; DysruptionHub a recensé au moins 18 municipalités et syndicats de services dans neuf États dont le paiement en ligne ou le portail client a été perturbé. Norwalk et Clive (Iowa) et Woodstock (Illinois) ont signalé un accès non autorisé à des dossiers de clients, qui selon Norwalk peuvent comprendre noms, adresses de desserte, numéros de compte, coordonnées et historiques de facturation ; Caselle n'a trouvé aucun indice d'accès à des numéros complets de carte ou de compte bancaire. Caselle n'a fait aucune déclaration publique ; au 30 décembre, la plupart des collectivités avaient retrouvé l'accès pour leurs agents, mais les habitants ne pouvaient toujours pas payer en ligne."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:40.517Z",
+  "createdAt": "2027-01-01T05:48:40.517Z",
+  "updatedAt": "2027-01-01T05:48:40.517Z"
+}

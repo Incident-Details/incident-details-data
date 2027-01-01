@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-16417",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-hotel-lodge-in-paris-13",
+    "hash": "2310e5039d8e18db022f49e398275e5b1f3d3484974f1341719a5f0b5be39ecb"
+  },
+  "eventKey": "chain:id-2026-12-24-experience-crm",
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Hôtel Lodge In Paris 13"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52128",
+      "name": "Hôtel Lodge In Paris 13"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51961",
+      "name": "Experience CRM"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-16271",
+      "source": "https://frenchbreaches.com/alertes/hotel-lodge-in-paris-13-fuite-donnees-experience-crm-my8q29tedfy1rwc2vil",
+      "createdAt": "2027-01-01T05:48:38.516Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#lodgein-2026-12-28",
+    "https://frenchbreaches.com/alertes/hotel-lodge-in-paris-13-fuite-donnees-experience-crm-my8q29tedfy1rwc2vil",
+    "https://frenchbreaches.com/alertes/experience-crm-piratage-hotels-fuite-reservations-arnaque-whatsapp-my1lwlsqght9ya1fssj?lng=fr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hôtel Lodge In Paris 13: guests' booking data leaked at a provider",
+      "summary": "The Hôtel Lodge In Paris 13, a 143-room three-star hotel of the Smartlodge network, emailed guests on 28 December 2026 that an IT incident at one of its providers had caused a leak of personal data: names, email addresses, phone numbers and booking and stay details (FrenchBreaches; Bonjour la fuite also lists postal addresses). It warned of scams using real booking details, advised guests to check any unusual request directly with the hotel and never to share bank validation codes, and said investigations were continuing. The hotel did not name the provider; FrenchBreaches links the incident to the breach of hotel CRM provider Experience CRM, confirmed on 24 December. The number of guests concerned was not given."
+    },
+    "fr": {
+      "title": "Hôtel Lodge In Paris 13 : fuite de données de réservation chez un prestataire",
+      "summary": "L'Hôtel Lodge In Paris 13, trois étoiles de 143 chambres du réseau Smartlodge, a informé ses clients par courriel le 28 décembre 2026 qu'un incident informatique chez l'un de ses prestataires avait provoqué une fuite de données personnelles : noms, adresses électroniques, numéros de téléphone et informations de réservation et de séjour (FrenchBreaches ; Bonjour la fuite mentionne aussi les adresses postales). Il met en garde contre des escroqueries reprenant de vraies réservations, invite à vérifier toute demande inhabituelle directement auprès de l'hôtel et à ne jamais communiquer de code de validation bancaire, et indique que les investigations se poursuivent. L'hôtel n'a pas nommé le prestataire ; FrenchBreaches rattache l'incident au piratage d'Experience CRM, éditeur de logiciels de relation client pour l'hôtellerie, confirmé le 24 décembre. Le nombre de clients concernés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:38.511Z",
+  "createdAt": "2027-01-01T05:48:38.511Z",
+  "updatedAt": "2027-01-01T05:48:38.511Z"
+}

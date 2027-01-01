@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16455",
+  "state": "published",
+  "source": {
+    "key": "rl:blackledger:rogers",
+    "hash": "65f169abec8973860af1313ab5e638bd2650643f6a8819f4085aa563f2440a30"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "blackledger"
+  ],
+  "victim": {
+    "name": "Rogers Communications"
+  },
+  "actorNames": [
+    "Blackledger"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51690",
+      "name": "Rogers Communications"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01662",
+      "name": "Blackledger",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "blackledger|rogers"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/blackledger"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rogers Communications ransomware attack (Blackledger, 2026)",
+      "summary": "Rogers Communications was named on the Blackledger data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Rogers Communications (Blackledger, 2026)",
+      "summary": "Rogers Communications a été désigné sur le site de fuite (extorsion) du groupe Blackledger le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:16.657Z",
+  "updatedAt": "2027-01-01T05:49:16.657Z"
+}

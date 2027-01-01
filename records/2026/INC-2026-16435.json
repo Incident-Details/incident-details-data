@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-16435",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-hotel-diva-opera",
+    "hash": "e87c60c816a07eefe8d007dbd29f2bfd92f8dfc3ab294789accaf12e80b72bab"
+  },
+  "eventKey": "chain:id-2026-12-24-experience-crm",
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Hôtel Diva Opéra"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52151",
+      "name": "Hôtel Diva Opéra"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51961",
+      "name": "Experience CRM"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-16271",
+      "source": "https://frenchbreaches.com/alertes/hotel-diva-opera-paris-fuite-donnees-experience-crm-my8pwhagw4x4y3ayf1s",
+      "createdAt": "2027-01-01T05:48:41.135Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#hotel-diva-opera-2026-12-29",
+    "https://frenchbreaches.com/alertes/hotel-diva-opera-paris-fuite-donnees-experience-crm-my8pwhagw4x4y3ayf1s",
+    "https://frenchbreaches.com/alertes/experience-crm-piratage-hotels-fuite-reservations-arnaque-whatsapp-my1lwlsqght9ya1fssj?lng=fr"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hôtel Diva Opéra: guests' booking data leaked at a provider",
+      "summary": "The Hôtel Diva Opéra in Paris's 9th arrondissement told guests by email, seen by FrenchBreaches on 29 December 2026, that a data leak had occurred at one of its technical providers, exposing names, email addresses, phone numbers and booking and stay details. It warned guests of scam attempts by email, SMS or WhatsApp from people posing as the hotel and asking for payment or confirmation of a stay. The hotel did not name the provider; FrenchBreaches links the leak to the breach that hotel CRM provider Experience CRM confirmed on 24 December. The number of guests affected was not given."
+    },
+    "fr": {
+      "title": "Hôtel Diva Opéra : fuite de données de réservation chez un prestataire",
+      "summary": "L'Hôtel Diva Opéra, dans le 9e arrondissement de Paris, a informé ses clients par courriel, consulté par FrenchBreaches le 29 décembre 2026, qu'une fuite de données s'était produite chez l'un de ses prestataires techniques, exposant noms, adresses électroniques, numéros de téléphone et informations de réservation et de séjour. Il les a mis en garde contre des tentatives d'escroquerie par courriel, SMS ou WhatsApp de personnes se faisant passer pour l'hôtel et réclamant un paiement ou une confirmation de séjour. L'hôtel n'a pas nommé le prestataire ; FrenchBreaches rattache la fuite au piratage confirmé le 24 décembre par Experience CRM, éditeur de logiciels de relation client pour l'hôtellerie. Le nombre de clients concernés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:41.130Z",
+  "createdAt": "2027-01-01T05:48:41.130Z",
+  "updatedAt": "2027-01-01T05:48:41.130Z"
+}

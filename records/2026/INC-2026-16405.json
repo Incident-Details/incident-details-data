@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16405",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-16-hong-kong-metropolitan-university",
+    "hash": "8e7ed16830be3716d8f1474642944c3df8e8cd0db22aa0fed83cd1f6e9bb59e4"
+  },
+  "disclosedOn": "2026-11-16",
+  "confirmedOn": "2026-11-16",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "HK"
+  ],
+  "figures": {
+    "peopleAffected": 5000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Hong Kong Metropolitan University"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52108",
+      "name": "Hong Kong Metropolitan University"
+    }
+  ],
+  "references": [
+    "https://unwire.hk/2026/12/29/hkmu-data-breach-dark-web-sale/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hkmu-data-breach-dark-web-sale",
+    "https://www.thestandard.com.hk/news/article/348626/Hong-Kong-Metropolitan-University-reports-data-breach-affecting-5000-people",
+    "https://www.thestandard.com.hk/news/article/350490/Suspected-cyberattack-at-HKMU-compromises-personal-data-of-over-670000-people"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hong Kong Metropolitan University: intrusion hits data of up to 670,000",
+      "summary": "Hong Kong Metropolitan University (HKMU) said on 16 November 2026 that it had found an intrusion into its systems on 4 November, The Standard reported. A first review found about 5,000 people affected, with names, birth dates, phone numbers, addresses, emails and tuition payment records; it said no bank account numbers were exposed. It reported to the police and the privacy commissioner (PCPD), which received the notice on 9 November and opened an investigation. On 4 December the PCPD said the data of more than 670,000 people may be involved. Later findings add ID or passport numbers, student visas, exam results and special-needs declarations. HKMU had confirmed more than 5,000 affected by early December. On 28 December a seller on a forum offered data it claimed covers about 656,000 people, including bank details and passwords, unwire.hk reported; the claim is unverified."
+    },
+    "fr": {
+      "title": "Université métropolitaine de Hong Kong : une intrusion touche jusqu'à 670 000 personnes",
+      "summary": "L'Université métropolitaine de Hong Kong (HKMU) a annoncé le 16 novembre 2026 avoir découvert le 4 novembre une intrusion dans ses systèmes, selon The Standard. Un premier examen faisait état d'environ 5 000 personnes touchées, avec noms, dates de naissance, numéros de téléphone, adresses, e-mails et historiques de frais de scolarité ; elle disait qu'aucun numéro de compte bancaire n'était exposé. Elle a porté plainte et prévenu le commissaire à la vie privée (PCPD), qui a reçu la notification le 9 novembre et ouvert une enquête. Le 4 décembre, le PCPD a indiqué que les données de plus de 670 000 personnes pouvaient être concernées. Les constats ultérieurs ajoutent numéros d'identité ou de passeport, visas étudiants, résultats d'examens et déclarations de besoins éducatifs particuliers. Début décembre, HKMU confirmait plus de 5 000 personnes touchées. Le 28 décembre, un vendeur a proposé sur un forum des données qu'il dit porter sur environ 656 000 personnes, avec coordonnées bancaires et mots de passe, selon unwire.hk ; cette affirmation n'est pas vérifiée."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:36.418Z",
+  "createdAt": "2027-01-01T05:48:36.419Z",
+  "updatedAt": "2027-01-01T05:48:36.419Z"
+}

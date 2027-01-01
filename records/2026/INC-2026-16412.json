@@ -1,0 +1,86 @@
+{
+  "id": "INC-2026-16412",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-brandt-information-services",
+    "hash": "1f11cb434de9b3880c1e8804f10ea55fb5830b9c14eebefd1509ddf3486ca91b"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "exposed",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Brandt Information Services"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52114",
+      "name": "Brandt Information Services"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52115",
+      "name": "Florida Fish and Wildlife Conservation Commission"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52116",
+      "name": "Georgia Department of Natural Resources"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52117",
+      "name": "Idaho Fish and Game"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52118",
+      "name": "North Carolina Wildlife Resources Commission"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52119",
+      "name": "Oklahoma Department of Wildlife Conservation"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52120",
+      "name": "South Carolina Department of Natural Resources"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52121",
+      "name": "Tennessee Wildlife Resources Agency"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/brandt-go-outdoors-harvest-reporting/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Brandt Information Services: intrusion hits states' Go Outdoors apps",
+      "summary": "Brandt Information Services, the Tallahassee company that runs the Go Outdoors licensing and harvest-reporting platform for US state wildlife agencies, said on 30 December 2026 that an intruder had reached parts of its systems, that it had contained the intrusion with outside specialists and that app access had been restored (DysruptionHub). Georgia's Department of Natural Resources said Brandt found the intrusion on 24-25 December; Florida's wildlife commission announced on 28 December that some customer information was compromised, and Idaho Fish and Game confirmed unauthorised access to data on its licensing site. North Carolina, Tennessee, South Carolina and Oklahoma took app functions offline for a time; Brandt has not said what data was exposed or how many people are affected."
+    },
+    "fr": {
+      "title": "Brandt Information Services : intrusion sur les applis Go Outdoors",
+      "summary": "Brandt Information Services, société de Tallahassee qui exploite la plateforme Go Outdoors de permis et de déclarations de prises pour des agences américaines de la faune, a indiqué le 30 décembre 2026 qu'un intrus avait atteint une partie de ses systèmes, qu'elle avait circonscrit l'intrusion avec des spécialistes extérieurs et que l'accès aux applications était rétabli (DysruptionHub). Selon le département des ressources naturelles de Géorgie, Brandt a découvert l'intrusion les 24 et 25 décembre ; la commission de la faune de Floride a annoncé le 28 décembre que des informations de clients avaient été compromises, et Idaho Fish and Game a confirmé un accès non autorisé aux données de son site de permis. La Caroline du Nord, le Tennessee, la Caroline du Sud et l'Oklahoma ont coupé un temps des fonctions de l'application ; Brandt n'a dit ni quelles données ont été exposées ni combien de personnes sont touchées."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:37.809Z",
+  "createdAt": "2027-01-01T05:48:37.809Z",
+  "updatedAt": "2027-01-01T05:48:37.809Z"
+}

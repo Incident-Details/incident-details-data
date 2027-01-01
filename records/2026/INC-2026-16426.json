@@ -1,0 +1,63 @@
+{
+  "id": "INC-2026-16426",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-au-fil-d-emma",
+    "hash": "43cf4b8bae25f81b6d14fec985c537d8fab5c239a32e9b610d119b0813870dae"
+  },
+  "disclosedOn": "2026-12-29",
+  "claim": {
+    "claimedOn": "2026-12-29"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "published",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Au Fil d'Emma"
+  },
+  "actorNames": [
+    "ListoFad"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52137",
+      "name": "Au Fil d'Emma"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01656",
+      "name": "ListoFad",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/au-fil-demma-une-base-de-66-000-donnees-clients-diffusee-sur-le-darkweb/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/au-fil-demma-une-base-de-66-000-donnees-clients-diffusee-sur-le-darkweb/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Au Fil d'Emma: customer file of its online shop released for free",
+      "summary": "Cyberattaque.org reported on 29 December 2026 that a hacker using the name ListoFad had released, free of charge, a CSV file presented as about 66,000 records from aufildemma.com, the online shop of the fabric and sewing retailer based in Fleury-les-Aubrais near Orléans. In a sample it examined, the site found customer IDs, titles, names, email addresses, sales amounts, account and newsletter status, consent flags and registration and last-visit dates, but no bank details, postal addresses, phone numbers or passwords; the sample's registration dates were from May 2024, so the data may come from an older extraction. The full file was not verified, duplicates mean the count is not a number of people, and Au Fil d'Emma had not commented."
+    },
+    "fr": {
+      "title": "Au Fil d'Emma : le fichier clients de sa boutique en ligne diffusé gratuitement",
+      "summary": "Cyberattaque.org a rapporté le 29 décembre 2026 qu'un pirate se faisant appeler ListoFad avait mis à disposition gratuitement un fichier CSV présenté comme contenant environ 66 000 enregistrements d'aufildemma.com, la boutique en ligne de ce vendeur de tissus et de matériel de couture installé à Fleury-les-Aubrais, près d'Orléans. Dans un échantillon qu'il a examiné, le site a relevé identifiants clients, civilités, noms, adresses électroniques, montants d'achats, statuts de compte et d'abonnement à la lettre d'information, consentements et dates d'inscription et de dernière visite, mais ni coordonnées bancaires, ni adresses postales, ni numéros de téléphone, ni mots de passe ; les dates d'inscription de l'échantillon remontent à mai 2024, si bien que les données pourraient provenir d'une extraction ancienne. Le fichier complet n'a pas été vérifié, les doublons empêchent d'y voir un nombre de personnes, et Au Fil d'Emma ne s'était pas exprimé."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:39.582Z",
+  "createdAt": "2027-01-01T05:48:39.583Z",
+  "updatedAt": "2027-01-01T05:48:39.583Z"
+}

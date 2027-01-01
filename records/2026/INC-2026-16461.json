@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16461",
+  "state": "published",
+  "source": {
+    "key": "rl:bluewhale:lawfirm",
+    "hash": "19a2631f11f5e928e448b074a9b0fabfc724b55bc008142048e2dcc1b8c23b6b"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bluewhale"
+  ],
+  "victim": {
+    "name": "Law Firm"
+  },
+  "actorNames": [
+    "Bluewhale"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52178",
+      "name": "Law Firm"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01442",
+      "name": "Bluewhale",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bluewhale|Law Firm – malacas.pt"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bluewhale"
+  ],
+  "texts": {
+    "en": {
+      "title": "Law Firm ransomware attack (Bluewhale, 2026)",
+      "summary": "Law Firm was named on the Bluewhale data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Law Firm (Bluewhale, 2026)",
+      "summary": "Law Firm a été désigné sur le site de fuite (extorsion) du groupe Bluewhale le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:17.202Z",
+  "updatedAt": "2027-01-01T05:49:17.202Z"
+}

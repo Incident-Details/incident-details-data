@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-16445",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-30-bittensor",
+    "hash": "1dd7bb7171e29104ca3e822e8f8d1527f420f687dd250788fd2ac13bb0b4e0e3"
+  },
+  "disclosedOn": "2026-12-30",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft",
+    "vector": "vulnerability-exploit",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "halted",
+    "reach": "global"
+  },
+  "victim": {
+    "name": "Bittensor"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52163",
+      "name": "Bittensor"
+    },
+    {
+      "role": "exploited-product",
+      "ref": "product/risc-zero",
+      "name": "RISC Zero"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMklsRXlPYVIxaDBpMXl2QkNMdm9XcFdwTGFHUVpxQ24wUlBLYjVHNkV2V3Foa1BheXlmN2tYbERSaS1kb2taM1RSMDRBaDdyV2JOem5uOUI5RkVBYU4yVzF1T0E2UmxRaWk5dTFJc2tsWERLZUJ3ZWpNZHJJS05rVmhWdmpxSDZrby1RaWFpTmZnNnNUdHd6Wkl5WFdESnRIWHl1aHFaRWZTRFYwS3ptUXIyby01NnJsLUxIcmpnU2doZkU?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeFpRWEw1Q0ZyR1NXbjZGQ1FiU0FBUVIyVzdhZDRsWHZBaWg2QURVTF9GdlB6VWxrZnBpenFqNDJTOFZ0ejFzNXFZSnFEV24tZklhMFVGcUdYdWNWUmJpdzN0d0VYWi04RTNzVXVudk1lNHB4UExteUZMd3hCMmtabFprQjcyYWc4NzAzdnRpVGpWdkpERXRUbw?oc=5",
+    "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bittensor halts its blockchain after unauthorised TAO transfers",
+      "summary": "Bittensor, the decentralised AI network, halted block production on 30 December 2026 after attackers made unauthorised transfers of its TAO token, a theft press reports put at about 36 to 39 million US dollars (Cointelegraph, CoinDesk, BitNotícias). Co-founder Jacob Steeves said evidence pointed to a vulnerability in RISC Zero, a third-party zero-knowledge proof component, exploited at the wallet layer rather than in Bittensor's core code; he said about 91,000 TAO had been recovered and would be returned, about 159,000 TAO had left the chain, and he pledged to reimburse affected users in TAO over the coming weeks. The TAO price fell sharply after the halt."
+    },
+    "fr": {
+      "title": "Bittensor arrête sa blockchain après des transferts de TAO non autorisés",
+      "summary": "Bittensor, réseau décentralisé d'intelligence artificielle, a interrompu la production de blocs le 30 décembre 2026 après des transferts non autorisés de son jeton TAO, un vol que la presse évalue à environ 36 à 39 millions de dollars (Cointelegraph, CoinDesk, BitNotícias). Son cofondateur Jacob Steeves a indiqué que les éléments désignaient une vulnérabilité de RISC Zero, composant tiers de preuve à divulgation nulle, exploitée au niveau des portefeuilles et non dans le code central de Bittensor ; selon lui, environ 91 000 TAO ont été récupérés et seront restitués, environ 159 000 TAO ont quitté la chaîne, et il s'est engagé à rembourser les utilisateurs touchés en TAO dans les semaines suivantes. Le cours du TAO a fortement chuté après l'arrêt."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:42.282Z",
+  "createdAt": "2027-01-01T05:48:42.282Z",
+  "updatedAt": "2027-01-01T05:48:42.282Z"
+}

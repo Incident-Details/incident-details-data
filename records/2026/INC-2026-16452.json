@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16452",
+  "state": "published",
+  "source": {
+    "key": "rl:whitearmor:thrustmaster",
+    "hash": "21a61102062c62b6234ea5e97ccc6dd2374511d978df05823a93f56ac60015d0"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "whitearmor"
+  ],
+  "victim": {
+    "name": "Thrustmaster"
+  },
+  "actorNames": [
+    "WhiteArmor"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52170",
+      "name": "Thrustmaster"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00280",
+      "name": "WhiteArmor",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "whitearmor|Thrustmaster"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/whitearmor"
+  ],
+  "texts": {
+    "en": {
+      "title": "Thrustmaster ransomware attack (WhiteArmor, 2026)",
+      "summary": "Thrustmaster was named on the WhiteArmor data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Thrustmaster (WhiteArmor, 2026)",
+      "summary": "Thrustmaster a été désigné sur le site de fuite (extorsion) du groupe WhiteArmor le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:16.385Z",
+  "updatedAt": "2027-01-01T05:49:16.385Z"
+}

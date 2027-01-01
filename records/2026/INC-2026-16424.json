@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16424",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-red-hat",
+    "hash": "6640e5e57ec41259c620d90c80760c4655907bed39f1984c19361eea734894e9"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-07",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "zero-day"
+  },
+  "sectors": [
+    "information"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Red Hat"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03641",
+      "name": "Red Hat"
+    }
+  ],
+  "references": [
+    "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+    "https://www.security.nl/posting/967838/Red+Hat+haalt+Ansible+Galaxy+offline+wegens+security-incident?channel=rss",
+    "https://lava.security/blog/ansible-galaxy-compromise",
+    "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041",
+    "https://www.ithome.com.tw/news/181739",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPV3NhRFlrZnR2czQzUnYzbmg0R0R5bkZfYmFCb1JKYXIzNHdzR1JlNHZsYklYa2N0eWE1Qy16dU5XZTZKYUg4VHZuT1JyZmZTQXZ0RTR3b1g3RmlVNnJ2bkRrVUFCdEktdzdGYUJDbGhPMUVGb3h4aExOT0N6TzlKdThJQXVmY01qbDhhaHJlVEdOcTMtcTdwOTBoWG1TLVpvM0hBbjMweE9VVkZmZFBOM0JmZ0UyeEZVbUVfYlBwWFhMUk1IdUlLcGZR?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Red Hat takes Ansible Galaxy offline after zero-day breach",
+      "summary": "Security firm Lava reported on 28 December 2026 that attackers had exploited a zero-day flaw in the production infrastructure of Ansible Galaxy, Red Hat's registry of shared automation collections, on 7 December; Lava found it on 26 December and told Red Hat, which took Galaxy offline, and the Ansible community team confirmed a security incident. According to Lava's account reported by Security.NL, the attackers used six malicious collections to obtain Galaxy API and GitHub user tokens, the production database password, an AWS key pair, application secrets and four admins' password hashes. The Ansible team said it found no sign of tampering with the production database, invalidated all sessions and Galaxy tokens, and restored the service in a limited mode."
+    },
+    "fr": {
+      "title": "Red Hat met Ansible Galaxy hors ligne après une intrusion par faille zero-day",
+      "summary": "La société de sécurité Lava a rapporté le 28 décembre 2026 que des attaquants avaient exploité le 7 décembre une faille zero-day dans l'infrastructure de production d'Ansible Galaxy, le registre de collections d'automatisation de Red Hat ; Lava l'a découvert le 26 décembre et a prévenu Red Hat, qui a mis Galaxy hors ligne, et l'équipe de la communauté Ansible a confirmé un incident de sécurité. Selon le récit de Lava repris par Security.NL, les attaquants ont utilisé six collections malveillantes pour obtenir des jetons d'API Galaxy et GitHub, le mot de passe de la base de production, une paire de clés AWS, des secrets applicatifs et les empreintes de mots de passe de quatre administrateurs. L'équipe Ansible dit n'avoir relevé aucune trace d'altération de la base, a invalidé toutes les sessions et tous les jetons Galaxy, et a rouvert le service en mode limité."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:39.400Z",
+  "createdAt": "2027-01-01T05:48:39.401Z",
+  "updatedAt": "2027-01-01T05:48:39.401Z"
+}

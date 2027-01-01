@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16453",
+  "state": "published",
+  "source": {
+    "key": "rl:kodot:medsimple",
+    "hash": "d1195aea911e574e5bf3415839ad4d61563aca453c9c3edf5fad022e2e80439b"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "kodot"
+  ],
+  "victim": {
+    "name": "medsimple.com"
+  },
+  "actorNames": [
+    "Kodot"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52171",
+      "name": "medsimple.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01658",
+      "name": "Kodot",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "kodot|medsimple.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/kodot"
+  ],
+  "texts": {
+    "en": {
+      "title": "medsimple.com ransomware attack (Kodot, 2026)",
+      "summary": "medsimple.com was named on the Kodot data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre medsimple.com (Kodot, 2026)",
+      "summary": "medsimple.com a été désigné sur le site de fuite (extorsion) du groupe Kodot le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:16.475Z",
+  "updatedAt": "2027-01-01T05:49:16.475Z"
+}

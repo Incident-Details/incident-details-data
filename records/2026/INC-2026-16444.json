@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16444",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-visma-cash",
+    "hash": "96f1592c48454aa1219ad06ca71348304661b2adc059a4118ab6acb099781006"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Visma Cash"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52162",
+      "name": "Visma Cash"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/967881/Datalek+Visma+Cash+raakt+salarisgegevens+van+Nederlanders?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "Visma Cash: payroll data of Dutch employees exposed on hacked server",
+      "summary": "Dutch payroll software firm Visma Cash said attackers took full control of a server holding unencrypted payroll data by exploiting a serious vulnerability in its web server software, Security.NL reported on 29 December 2026. For its CashLonen product the server held names, addresses, dates of birth, nationality, citizen service numbers (BSN), bank account numbers and wage data; for Microloon, the wage tax filings sent through it. The company said its logs do not show whether data was viewed or copied and that this may never be established; it has not named the vulnerability or given a number of people affected, and asked client businesses to warn their employees."
+    },
+    "fr": {
+      "title": "Visma Cash : données de paie de salariés néerlandais exposées sur un serveur piraté",
+      "summary": "L'éditeur néerlandais de logiciels de paie Visma Cash a indiqué que des attaquants avaient pris le contrôle total d'un serveur contenant des données de paie non chiffrées en exploitant une grave vulnérabilité du logiciel de serveur web, a rapporté Security.NL le 29 décembre 2026. Pour son produit CashLonen, le serveur contenait noms, adresses, dates de naissance, nationalité, numéros de service citoyen (BSN), numéros de compte bancaire et données salariales ; pour Microloon, les déclarations fiscales sur les salaires qui y transitaient. La société dit que ses journaux ne permettent pas de savoir si les données ont été consultées ou copiées ; elle n'a nommé ni la faille ni le nombre de personnes concernées, et demande aux entreprises clientes de prévenir leurs salariés."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:42.190Z",
+  "createdAt": "2027-01-01T05:48:42.190Z",
+  "updatedAt": "2027-01-01T05:48:42.190Z"
+}

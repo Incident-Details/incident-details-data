@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16414",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-e-store",
+    "hash": "39cb8300ed62bcca916ca46ea24036389222760dc01f27d45f99b726d5cabd79"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "E-Store"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52124",
+      "name": "E-Store"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261228504571.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "E-Store halts all its web-shop and hosting services after attack",
+      "summary": "BASE, the Tokyo-listed e-commerce platform company, said in a first notice filed on 28 December 2026 that its consolidated subsidiary E-Store came under attack from outside on 24 December. E-Store stopped all six of its services the same day to contain the damage: Store Tool, SiteServe, ITPARK rental server, SiteServe 2, Domain Forward and ShopServe. BASE says the investigation has since confirmed unauthorised access and found that data held by those services may have leaked. The scope is not yet known and no date for resuming the services has been set."
+    },
+    "fr": {
+      "title": "E-Store coupe tous ses services de boutique en ligne et d'hébergement après une attaque",
+      "summary": "BASE, société de plateformes de commerce en ligne cotée à Tokyo, a indiqué dans un premier avis publié le 28 décembre 2026 que sa filiale consolidée E-Store avait été attaquée depuis l'extérieur le 24 décembre. Pour limiter les dégâts, E-Store a arrêté le jour même ses six services : Store Tool, SiteServe, ITPARK rental server, SiteServe 2, Domain Forward et ShopServe. Selon BASE, l'enquête a depuis confirmé un accès non autorisé et montré que des données détenues par ces services ont pu fuiter. L'étendue de l'incident n'est pas encore connue et aucune date de reprise des services n'est fixée."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:38.071Z",
+  "createdAt": "2027-01-01T05:48:38.072Z",
+  "updatedAt": "2027-01-01T05:48:38.072Z"
+}

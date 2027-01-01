@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00002",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:volvocarretailsolutions",
+    "hash": "515ff381981485754809ce95f2d8ebc4305cd8d3bccec1b03bc760dfa9e03677"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "Volvo Car Retail Solutions"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52194",
+      "name": "Volvo Car Retail Solutions"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|Volvo Car Retail Solutions (TACDIS)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Volvo Car Retail Solutions ransomware attack (Wasp, 2027)",
+      "summary": "Volvo Car Retail Solutions was named on the Wasp data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Volvo Car Retail Solutions (Wasp, 2027)",
+      "summary": "Volvo Car Retail Solutions a été désigné sur le site de fuite (extorsion) du groupe Wasp le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:18.946Z",
+  "updatedAt": "2027-01-01T05:49:18.946Z"
+}

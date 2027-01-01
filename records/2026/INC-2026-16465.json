@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16465",
+  "state": "published",
+  "source": {
+    "key": "rl:bluewhale:github",
+    "hash": "9daff1c60947212171ba88288a494e5fdef23defcce789ee6b99f979dbeba40c"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bluewhale"
+  ],
+  "victim": {
+    "name": "GitHub"
+  },
+  "actorNames": [
+    "Bluewhale"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03275",
+      "name": "GitHub"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01442",
+      "name": "Bluewhale",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bluewhale|github\\shahnachiketdipak-coder"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bluewhale"
+  ],
+  "texts": {
+    "en": {
+      "title": "GitHub ransomware attack (Bluewhale, 2026)",
+      "summary": "GitHub was named on the Bluewhale data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre GitHub (Bluewhale, 2026)",
+      "summary": "GitHub a été désigné sur le site de fuite (extorsion) du groupe Bluewhale le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:17.576Z",
+  "updatedAt": "2027-01-01T05:49:17.576Z"
+}

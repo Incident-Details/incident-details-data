@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-16439",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-singapore-pools",
+    "hash": "fe313d74c9145296c5fb37cdc2a86c160c892fdfcc5041746e85d138911820dc"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "figures": {
+    "peopleAffected": 494000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Singapore Pools"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52157",
+      "name": "Singapore Pools"
+    }
+  ],
+  "references": [
+    "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/",
+    "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/singapore-pools-becomes-latest-victim-of-data-breach-almost-500000-customers-data-compromised",
+    "https://www.cnnindonesia.com/teknologi/20261230102505-185-1444320/singapura-kebobolan-hacker-lagi-data-setengah-juta-pemain-lotre-bocor",
+    "https://www.straitstimes.com/singapore/singapore-pools-becomes-latest-victim-of-data-breach-almost-500k-customers-data-compromised",
+    "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+  ],
+  "texts": {
+    "en": {
+      "title": "Singapore Pools: data of about 494,000 customers compromised",
+      "summary": "Singapore's betting operator Singapore Pools said on 29 December 2026 that an unauthorised party had compromised the system it uses to verify customers' identities, detected on 26 December. It said the names, identification numbers, addresses, dates of birth and nationalities of about 494,000 people who verified their identity at a branch or by video call were affected, along with about 500 supporting documents; customers who used Singpass were not. The operator said it found no evidence that betting accounts, passwords or balances were touched, suspended the onboarding system and would notify those affected by email (The Star, citing The Straits Times)."
+    },
+    "fr": {
+      "title": "Singapore Pools : données d'environ 494 000 clients compromises",
+      "summary": "L'opérateur de paris singapourien Singapore Pools a annoncé le 29 décembre 2026 qu'un tiers non autorisé avait compromis le système servant à vérifier l'identité des clients, une intrusion détectée le 26 décembre. Selon lui, les noms, numéros d'identité, adresses, dates de naissance et nationalités d'environ 494 000 personnes ayant fait vérifier leur identité en agence ou par appel vidéo sont touchés, ainsi qu'environ 500 justificatifs ; les clients passés par Singpass ne le sont pas. L'opérateur dit n'avoir trouvé aucune trace d'atteinte aux comptes de paris, mots de passe ou soldes, a suspendu le système d'inscription et préviendra les personnes concernées par e-mail (The Star, citant The Straits Times)."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:41.660Z",
+  "createdAt": "2027-01-01T05:48:41.661Z",
+  "updatedAt": "2027-01-01T05:48:41.661Z"
+}

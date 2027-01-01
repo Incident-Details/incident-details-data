@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-16463",
+  "state": "published",
+  "source": {
+    "key": "rl:bluewhale:sddpf",
+    "hash": "144e20cf767c240920d230325c2b44655bbfc238f8752566dc5ef95157ef503d"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "CN"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bluewhale"
+  ],
+  "victim": {
+    "name": "sddpf.org.cn"
+  },
+  "actorNames": [
+    "Bluewhale"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52180",
+      "name": "sddpf.org.cn"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01442",
+      "name": "Bluewhale",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bluewhale|sddpf.org.cn"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bluewhale"
+  ],
+  "texts": {
+    "en": {
+      "title": "sddpf.org.cn ransomware attack (Bluewhale, 2026)",
+      "summary": "sddpf.org.cn was named on the Bluewhale data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre sddpf.org.cn (Bluewhale, 2026)",
+      "summary": "sddpf.org.cn a été désigné sur le site de fuite (extorsion) du groupe Bluewhale le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:17.390Z",
+  "updatedAt": "2027-01-01T05:49:44.530Z"
+}

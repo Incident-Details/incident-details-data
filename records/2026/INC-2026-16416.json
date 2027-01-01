@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16416",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-goout",
+    "hash": "cfb0fcdfceb3fce57be47451a1d0b78721b5880f2371207219a9c8ec63206730"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "CZ",
+    "PL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "GoOut"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52127",
+      "name": "GoOut"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-czeska-platforme-biletowa-mozliwy-wyciek-danych-polakow"
+  ],
+  "texts": {
+    "en": {
+      "title": "GoOut: ticketing platform breached, users' hashed passwords exposed",
+      "summary": "Czech ticketing platform GoOut emailed users on 28 December 2026 that attackers had gained unauthorised access to a cloud system on 20 December by exploiting a vulnerability in its code, which it has since disabled, CyberDefence24 reported. Names, email addresses and hashed passwords may have been obtained; GoOut urged users to change their passwords, warned of phishing and said it would move to single sign-on in January. Sister site Ticketportal.cz was not affected. Polish customers were also notified; no number of users has been given."
+    },
+    "fr": {
+      "title": "GoOut : la billetterie piratée, des mots de passe hachés exposés",
+      "summary": "La plateforme tchèque de billetterie GoOut a informé ses utilisateurs par e-mail le 28 décembre 2026 que des attaquants avaient obtenu le 20 décembre un accès non autorisé à un système cloud en exploitant une vulnérabilité de son code, depuis désactivé, a rapporté CyberDefence24. Noms, adresses e-mail et mots de passe hachés ont pu être obtenus ; GoOut demande de changer de mot de passe, met en garde contre l'hameçonnage et passera à l'authentification unique en janvier. Le site Ticketportal.cz, du même propriétaire, n'est pas touché. Des clients polonais ont aussi été prévenus ; aucun nombre d'utilisateurs n'a été donné."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:38.341Z",
+  "createdAt": "2027-01-01T05:48:38.341Z",
+  "updatedAt": "2027-01-01T05:48:38.341Z"
+}

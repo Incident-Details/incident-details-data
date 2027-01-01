@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16428",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-bng-bank",
+    "hash": "01f4f31008ba4650faee807af74652302a3416e53166a6997020150c870759a5"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "BNG Bank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52139",
+      "name": "BNG Bank"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/967747/Gemeenten+kunnen+door+security-incident+bij+BNG+geen+uitkeringen+uitbetalen?channel=rss",
+    "https://www.security.nl/posting/967982/BNG+kan+door+security-incident+ook+vandaag+geen+uitkeringen+uitbetalen?channel=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "BNG Bank: security incident stops municipalities' benefit payments",
+      "summary": "Bank Nederlandse Gemeenten (BNG), the bank of Dutch local authorities, took systems offline on 28 December 2026 because of a security incident, leaving municipalities unable to enter or authorise payments through Mijn BNG, Security.NL reported on 29 and 30 December. BNG said it was investigating with outside experts whether unauthorised access took place, reported the incident to the Dutch Data Protection Authority and could not say when service would be fully restored; it began restoring Mijn BNG in phases on 30 December. Municipalities such as Oss and Raalte warned residents that benefit and subsistence payments were delayed, and the association of municipalities (VNG) said some could not pay at all."
+    },
+    "fr": {
+      "title": "BNG Bank : un incident de sécurité bloque le versement d'allocations communales",
+      "summary": "La Bank Nederlandse Gemeenten (BNG), banque des collectivités néerlandaises, a mis des systèmes hors ligne le 28 décembre 2026 à la suite d'un incident de sécurité, empêchant les communes de saisir ou d'autoriser des paiements via Mijn BNG, a rapporté Security.NL les 29 et 30 décembre. BNG dit enquêter avec des experts extérieurs pour savoir s'il y a eu un accès non autorisé, a signalé l'incident à l'autorité néerlandaise de protection des données et ne pouvait dire quand le service serait pleinement rétabli ; elle a commencé à rouvrir Mijn BNG par étapes le 30 décembre. Des communes comme Oss et Raalte ont prévenu leurs habitants de retards dans le versement des allocations, et l'association des communes (VNG) indique que certaines ne pouvaient plus rien verser."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:39.765Z",
+  "createdAt": "2027-01-01T05:48:39.765Z",
+  "updatedAt": "2027-01-01T05:48:39.765Z"
+}

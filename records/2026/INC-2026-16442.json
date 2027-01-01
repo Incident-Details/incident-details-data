@@ -1,0 +1,71 @@
+{
+  "id": "INC-2026-16442",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-tama-hotel",
+    "hash": "ff90a4b3e604961abe56d9ea3267d3a608bb83c773d7fa99a9f8782123719d39"
+  },
+  "eventKey": "chain:id-2026-12-24-experience-crm",
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "TAMA Hôtel"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52160",
+      "name": "TAMA Hôtel"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51961",
+      "name": "Experience CRM"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-16271",
+      "source": "https://frenchbreaches.com/alertes/tama-hotel-reunion-fuite-donnees-clients-experience-crm-my8p2bjeef3r9slv2z8",
+      "createdAt": "2027-01-01T05:48:42.010Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/tama-hotel-reunion-fuite-donnees-clients-experience-crm-my8p2bjeef3r9slv2z8",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWWtfYXNPQUt1YzJ1OGxPQ3hnRDRWaDJacmQ0bDBGLWhzNkZHMVFvTlhwbWE3OG91Znc4TWFabndJdTZyVlRTSkJtaXkyUWVrOE1NYTJhQ3RLSmQ4RHdObGY4RU9oRXdXYml6eHV1bkxDTTNiUEN0VVNzRmZYSzZHQVdsNWdIdVFldDJtaDJZeWRnOEJ2RXJ2cGtaVjhhenI1VUdTemswaGhJN2hTcE00?oc=5",
+    "https://frenchbreaches.com/alertes/experience-crm-piratage-hotels-fuite-reservations-arnaque-whatsapp-my1lwlsqght9ya1fssj?lng=fr"
+  ],
+  "texts": {
+    "en": {
+      "title": "TAMA Hôtel: guests' booking data leaked at a provider",
+      "summary": "TAMA Hôtel, a three-star hotel in Saint-Gilles-les-Bains on Réunion, told guests in a notice seen by FrenchBreaches on 29 December 2026 that an IT security incident at one of its technical providers had led to a leak of personal data: names, email addresses, phone numbers and booking and stay details. It warned that the data could be used for fake payment requests, apologised and said it had taken the matter up with its providers. The hotel did not name the provider or say whether bank data were involved; according to information given to FrenchBreaches, the incident is linked to the breach of hotel CRM provider Experience CRM, confirmed on 24 December. The number of guests concerned was not given."
+    },
+    "fr": {
+      "title": "TAMA Hôtel : fuite de données de réservation chez un prestataire",
+      "summary": "Le TAMA Hôtel, trois étoiles de Saint-Gilles-les-Bains à La Réunion, a informé ses clients dans une notification consultée par FrenchBreaches le 29 décembre 2026 qu'un incident de sécurité informatique chez l'un de ses prestataires techniques avait entraîné une fuite de données personnelles : noms, adresses électroniques, numéros de téléphone et informations de réservation et de séjour. Il prévient que ces données pourraient servir à de fausses demandes de paiement, présente ses excuses et dit avoir engagé des démarches auprès de ses prestataires. L'hôtel n'a pas nommé le prestataire ni précisé si des données bancaires étaient concernées ; selon les éléments communiqués à FrenchBreaches, l'incident est lié au piratage d'Experience CRM, éditeur de logiciels de relation client pour l'hôtellerie, confirmé le 24 décembre. Le nombre de clients concernés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:42.006Z",
+  "createdAt": "2027-01-01T05:48:42.006Z",
+  "updatedAt": "2027-01-01T05:48:42.006Z"
+}

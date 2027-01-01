@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00001",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:cabrinihealth",
+    "hash": "41ef30190fbf2a50247f3395046dcf8b2b88b8ef19bd6f9621db80668b835c2f"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "Cabrini Health"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52193",
+      "name": "Cabrini Health"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|Cabrini Health"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cabrini Health ransomware attack (Wasp, 2027)",
+      "summary": "Cabrini Health was named on the Wasp data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Cabrini Health (Wasp, 2027)",
+      "summary": "Cabrini Health a été désigné sur le site de fuite (extorsion) du groupe Wasp le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:18.859Z",
+  "updatedAt": "2027-01-01T05:49:18.859Z"
+}

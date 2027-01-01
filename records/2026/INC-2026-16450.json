@@ -1,0 +1,67 @@
+{
+  "id": "INC-2026-16450",
+  "state": "published",
+  "source": {
+    "key": "rl:m3rx:profileproducts",
+    "hash": "51882904b8dd08f72e6254aff4051cef48afff3ea7825873ccc1a7d96a3a81ca"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "AU"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "m3rx"
+  ],
+  "victim": {
+    "name": "profileproducts.com.au"
+  },
+  "actorNames": [
+    "M3RX"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52168",
+      "name": "profileproducts.com.au"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01417",
+      "name": "M3RX",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "m3rx|profileproducts.com.au"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/m3rx"
+  ],
+  "texts": {
+    "en": {
+      "title": "profileproducts.com.au ransomware attack (M3RX, 2026)",
+      "summary": "profileproducts.com.au was named on the M3RX data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre profileproducts.com.au (M3RX, 2026)",
+      "summary": "profileproducts.com.au a été désigné sur le site de fuite (extorsion) du groupe M3RX le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:16.210Z",
+  "updatedAt": "2027-01-01T05:49:44.530Z"
+}

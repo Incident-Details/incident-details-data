@@ -1,0 +1,48 @@
+{
+  "id": "INC-2026-16418",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-intellex-holdings",
+    "hash": "cc35bcd81fc14f1b2823c662a8aef6f45440f552a4f72ab0e5294a6eff45e7c0"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "victim": {
+    "name": "Intellex Holdings"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52129",
+      "name": "Intellex Holdings"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261228504583.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Intellex Holdings: unauthorised access causes system failure",
+      "summary": "Intellex Holdings, a Tokyo-listed real estate renovation group, said in a first notice filed on 28 December 2026 that unauthorised access had caused a system failure on some of its group's servers on 24 December, when it found anomalies in part of its network. It says it cut network connections at once to contain the damage and is working with outside experts to find the cause and the scope. So far, it says, the group's business has not been affected and no leak of personal data has been confirmed; the review continues."
+    },
+    "fr": {
+      "title": "Intellex Holdings : un accès non autorisé provoque une panne informatique",
+      "summary": "Intellex Holdings, groupe immobilier de rénovation coté à Tokyo, a indiqué dans un premier avis publié le 28 décembre 2026 qu'un accès non autorisé avait provoqué le 24 décembre une panne sur certains serveurs du groupe, jour où il a relevé des anomalies sur une partie de son réseau. Il dit avoir aussitôt coupé des connexions réseau pour limiter les dégâts et chercher la cause et l'étendue de l'incident avec des experts extérieurs. À ce stade, selon lui, les activités du groupe ne sont pas touchées et aucune fuite de données personnelles n'est confirmée ; l'examen se poursuit."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:38.618Z",
+  "createdAt": "2027-01-01T05:48:38.619Z",
+  "updatedAt": "2027-01-01T05:48:38.619Z"
+}

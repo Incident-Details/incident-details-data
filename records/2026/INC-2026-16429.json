@@ -1,0 +1,75 @@
+{
+  "id": "INC-2026-16429",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-canal-plus",
+    "hash": "7653ebce4f125e11d20f4325f05b9df564f3f69fe0442343d051f01004a2c5b4"
+  },
+  "eventKey": "chain:id-2026-12-22-isoskele",
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Canal+"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52140",
+      "name": "Canal+"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51304",
+      "name": "Isoskèle"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15603",
+      "source": "https://www.cyberattaque.org/canal-alerte-ses-abonnes-apres-une-cyberattaque/",
+      "createdAt": "2027-01-01T05:48:39.939Z"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#canal-2026-12-29",
+    "https://frenchbreaches.com/alertes/canal-plus-fuite-donnees-abonnes-isoskele-la-poste-my8v7xtqu06oalks",
+    "https://www.cyberattaque.org/canal-alerte-ses-abonnes-apres-une-cyberattaque/",
+    "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
+    "https://news.google.com/rss/articles/CBMilAJBVV95cUxQeGtpaVFaTnFtVUFkNWZVNFNveDhXaXcwUXdKZDZlbE9YbjRIRzItTUg3WWtIQTdvak1Xc0xSWW5GQ3hMc0p5UjljeC1QSUNkMFpwS25EZ0N1NnE0Q0NTUnZHLW5jbU5xNFNMQmJEWHk3akJ5UmVaU3RnVi1NMDJwdUFDU2FDNkhsXzdpeGp5NTBDVkhoNVVCbXFfTWZWYXUtUnZzLWl4VTJzZElHZC1JS0JiaEJNN1ExU3lUX0tiS251LUVraDY4S1A4Y1VoX2FEelRNdmdiT0tVWi1mSHlwQmdGTWo2NEF5UG9LZS02T05ab0tDVDgxNlMyRkx6c0xGNXlZdG9taEd0TDdRbHExMzRsRVA?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMDFQckltUFFTbEFlcjJwY05oUE9pb0VHRXU0Z3N4QjB3a0JXakpTaHpkUFpXd0lZV1p2ZG5UY21GNW43T1U3ZEdXa2tlZloxbnZhVm5tX0I2VDA0Zy1pUGg2N0gtbURwYmlyazZObm9aU1I0UWcwN1hxU2pFZkdPRk9JRFNZcFk4SmdvQWlxRUtGTU5ZVlZSNmhqbXFzTGg4b0dlU1lCOGtxWWRKRC01N2ZmenpRS0hQcU5xWlB2TUw4ZWp2UWVMdTZuN1g0TmFDUmhlckZQek54eDdrVFZpRDJZVmlYSGJrZ08xaU5Ud2JDZTZqVHhra2NrbWZLRVhJZ2FQdzluaHQ?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZjNSblVacUpTWTJGSEdLNnQ5cVZUY0pQUy11ZkhBR2hNcGdMTm5XSVhkU3UyQk1xVEdqOWdPUWV6dFNuTnBiQjBVcDNpd3loYlV2czhqbURsbWRSMDFoU1JudWtVbkpPdTVaNFdVOURpV1MwNkZrbjNrRHdHN0tYZW9JOA?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Canal+: subscribers' contact details exposed at provider Isoskèle",
+      "summary": "Canal+ told subscribers by email, reported on 29 December 2026 by Cyberattaque.org and Bonjour la fuite, that a security incident at a provider may have let unauthorised third parties reach their personal data: names, postal addresses, email addresses and phone numbers. It said bank details, account logins and passwords were not affected, that services and subscriptions were unchanged and that it had notified the CNIL. The provider is Isoskèle, the La Poste group subsidiary that updates Canal+ subscribers' contact details, whose breach was claimed by the Brain Cipher group (Cyberattaque.org, Le Monde Informatique). Canal+ has not said how many subscribers are concerned."
+    },
+    "fr": {
+      "title": "Canal+ : coordonnées d'abonnés exposées chez son prestataire Isoskèle",
+      "summary": "Canal+ a prévenu ses abonnés par courriel, comme l'ont rapporté le 29 décembre 2026 Cyberattaque.org et Bonjour la fuite, qu'un incident de sécurité chez un prestataire avait pu permettre à des tiers non autorisés d'accéder à leurs données personnelles : noms, adresses postales, adresses électroniques et numéros de téléphone. Le groupe précise que les coordonnées bancaires, les identifiants et les mots de passe ne sont pas concernés, que les services et abonnements ne changent pas et qu'il a notifié la CNIL. Le prestataire est Isoskèle, filiale du groupe La Poste chargée de mettre à jour les coordonnées des abonnés de Canal+, dont le piratage a été revendiqué par le groupe Brain Cipher (Cyberattaque.org, Le Monde Informatique). Canal+ n'a pas indiqué combien d'abonnés sont concernés."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:39.934Z",
+  "createdAt": "2027-01-01T05:48:39.935Z",
+  "updatedAt": "2027-01-01T05:48:39.935Z"
+}

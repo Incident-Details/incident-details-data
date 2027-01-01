@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16408",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-cnous",
+    "hash": "9a6c9b399abf68979b83cb6ba47da845547922a33990ac3b2717dabb7176e9a6"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "peopleAffected": 32000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Cnous"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52111",
+      "name": "Cnous"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/cyberattaque-crous-32000-etudiants-fuite-donnees-restauration-my8x5shor0g92yw86o",
+    "https://www.cyberattaque.org/cyberattaque-contre-les-crous-les-donnees-de-32-000-etudiants-derobees/",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNGJlcTdqZllkNERuVTFpZEswcnp2S2duNHFfeU9LM1NkcHJsRnZxRFU4RlYzenh5QVNNc2pTRXJYUUVPOGtGTlA1ajF5UVlFMEhKREI5RTc1dEx5WENEaVNzS0FHN0lWajZGVW5LeWZ5TnF0VzJLbVNiVkZibHl6QXYzSWJiZlFHRHk1WC1ISzFMbGY5QVVMa3VCTWFURWc2SGc?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Cnous: data of 32,000 users of Crous online food sales stolen",
+      "summary": "The Cnous, which runs France's Crous student-services network, confirmed in a statement of 23 December 2026 that an intruder had reached the online service selling Crous catering products, which its teams detected on 22 December. According to the email sent to those affected, seen by Cyberattaque.org, data of about 32,000 users were taken: names, email addresses, national student numbers (INE) and order summaries; no bank data were involved. The Cnous said it revoked access credentials, blocked the accounts and IP addresses used, suspended the online sales service, opened a technical investigation, informed the CNIL and was filing a complaint. No attacker has been named, and no link has been made with the March 2026 leak of the mesrdv.etudiant.gouv.fr platform."
+    },
+    "fr": {
+      "title": "Cnous : les données de 32 000 usagers de la vente en ligne des Crous dérobées",
+      "summary": "Le Cnous, tête du réseau des Crous, a confirmé dans un communiqué du 23 décembre 2026 qu'un intrus avait accédé au service de vente en ligne de produits de restauration des Crous, ce que ses équipes ont détecté le 22 décembre. Selon le courriel adressé aux personnes concernées, consulté par Cyberattaque.org, les données d'environ 32 000 usagers ont été dérobées : noms, adresses électroniques, numéros INE et récapitulatifs de commandes ; aucune donnée bancaire n'est en cause. Le Cnous dit avoir révoqué les identifiants d'accès, bloqué les comptes et adresses IP utilisés, suspendu le service de vente en ligne, lancé une investigation technique, informé la CNIL et engagé un dépôt de plainte. Aucun attaquant n'a été nommé, et aucun lien n'a été établi avec la fuite de mars 2026 de la plateforme mesrdv.etudiant.gouv.fr."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:36.803Z",
+  "createdAt": "2027-01-01T05:48:36.804Z",
+  "updatedAt": "2027-01-01T05:48:36.804Z"
+}

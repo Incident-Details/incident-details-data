@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16443",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-virtual-regatta",
+    "hash": "a8d4b05ad1f9901c92428a8aabe349b37d60e7b9a1a65b2270c9cca4c6bb7929"
+  },
+  "disclosedOn": "2026-12-29",
+  "occurredOn": "2026-12-27",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Virtual Regatta"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52161",
+      "name": "Virtual Regatta"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#virtual-regatta-2026-12-29",
+    "https://frenchbreaches.com/alertes/virtual-regatta-piratage-vendee-globe-fuite-donnees-joueurs-my8x11uz4gstyxhc3ct",
+    "https://www.cyberattaque.org/virtual-regatta-le-jeu-officiel-du-vendee-globe-confirme-une-cyberattaque/",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcE9lYVA2RkFqNHFqNm1mQURhbG5VUTBTXzI4cG9aNTluaUpub21BX2otYVlJRnczQzRSdGZCcng1Z1M3YTF1bDRISkc0ODNYbEpVaXdUdFlxQ2pDR25SS2hvdHZDVFdjUFVWaTkycENNaUNXMHBtRVRjV3I3LTd5U280bzlJTmVoT3RpWS1oeFo0VTJDdU9oczNjZDZfc1BvLUN4VFFR?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Virtual Regatta: sailing game's player accounts breached",
+      "summary": "Virtual Regatta, publisher of the online sailing game that is the official game of the Vendée Globe, told users by email, reported on 29 December 2026 by Cyberattaque.org and Bonjour la fuite, that an outsider had exploited several vulnerabilities to reach data of Virtual Regatta Offshore accounts from 27 December into the night of 27 to 28 December. For all affected users, email addresses, usernames, hashed passwords, country and purchase history were taken; for some, also names, dates of birth, gender, phone numbers, postal addresses, approximate location and private messages from the former forum. The company said some hashed passwords could be recovered, revoked temporary passwords that were readable in the data, closed the access used and notified the CNIL; it found no full card numbers and did not say how many players were affected."
+    },
+    "fr": {
+      "title": "Virtual Regatta : des comptes de joueurs du jeu de voile piratés",
+      "summary": "Virtual Regatta, éditeur du jeu de voile en ligne officiel du Vendée Globe, a informé ses utilisateurs par courriel, comme l'ont rapporté le 29 décembre 2026 Cyberattaque.org et Bonjour la fuite, qu'une personne extérieure avait exploité plusieurs vulnérabilités pour accéder aux données des comptes Virtual Regatta Offshore à partir du 27 décembre et jusque dans la nuit du 27 au 28. Pour tous les utilisateurs touchés, adresses électroniques, pseudonymes, mots de passe hachés, pays et historiques d'achats ont été dérobés ; pour certains, aussi noms, dates de naissance, genre, téléphones, adresses postales, localisation approximative et messages privés de l'ancien forum. L'éditeur reconnaît que certains mots de passe hachés pourraient être retrouvés, a révoqué les mots de passe temporaires lisibles dans les données, fermé l'accès utilisé et notifié la CNIL ; il n'a relevé aucun numéro de carte complet et n'a pas dit combien de joueurs sont concernés."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:42.102Z",
+  "createdAt": "2027-01-01T05:48:42.102Z",
+  "updatedAt": "2027-01-01T05:48:42.102Z"
+}

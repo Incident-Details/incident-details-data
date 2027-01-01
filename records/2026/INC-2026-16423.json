@@ -1,0 +1,58 @@
+{
+  "id": "INC-2026-16423",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-philadelphia-parking-authority",
+    "hash": "abd49ccd420cbd20412389a046183e37b1b2227a9738751a14277ce8f943d373"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "local"
+  },
+  "victim": {
+    "name": "Philadelphia Parking Authority"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52134",
+      "name": "Philadelphia Parking Authority"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-52135",
+      "name": "Duncan Solutions"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/philadelphia-parking-authority-payment-outage/?utm_source=rss",
+    "https://www.phillyvoice.com/ppa-payment-cyberattack-offline-parking-violations-duncan-solutions/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Philadelphia Parking Authority: fine payments offline after vendor halt",
+      "summary": "The Philadelphia Parking Authority (PPA) said on 28 December 2026 that motorists could not pay parking, red-light and speed-camera fines online or by phone, because its violation-management contractor Duncan Solutions had switched off payment processing over a cyber incident involving another of its clients (PhillyVoice, DysruptionHub). A PPA spokesperson said Duncan gave no sign that PPA customers' information was affected and expected service to resume on 4 January. The PPA cancelled no payment plans, added no late penalties and suspended booting during the outage; booted or impounded vehicles could still be paid for in person."
+    },
+    "fr": {
+      "title": "Philadelphia Parking Authority : paiement des amendes coupé chez son prestataire",
+      "summary": "La Philadelphia Parking Authority (PPA) a indiqué le 28 décembre 2026 que les automobilistes ne pouvaient plus payer en ligne ni par téléphone leurs amendes de stationnement, de feu rouge et de radar, son prestataire de gestion des contraventions Duncan Solutions ayant coupé le traitement des paiements à la suite d'un incident informatique touchant un autre de ses clients (PhillyVoice, DysruptionHub). Selon un porte-parole de la PPA, Duncan n'a donné aucun signe que des données de clients de la PPA soient concernées et prévoyait un rétablissement le 4 janvier. La PPA n'a annulé aucun échéancier, n'a ajouté aucune pénalité de retard et a suspendu la pose de sabots pendant la panne ; les véhicules immobilisés ou en fourrière pouvaient toujours être réglés sur place."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:39.311Z",
+  "createdAt": "2027-01-01T05:48:39.312Z",
+  "updatedAt": "2027-01-01T05:48:39.312Z"
+}

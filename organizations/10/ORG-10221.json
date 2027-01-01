@@ -3,6 +3,29 @@
   "kind": "organization",
   "slug": "northern-arizona-university",
   "name": "Northern Arizona University",
+  "description": "Public university in Flagstaff, Arizona, US",
+  "externalIds": {
+    "wikidata": "Q139901"
+  },
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-52196",
+      "source": "https://www.wikidata.org/wiki/Q139901",
+      "createdAt": "2027-01-01T05:51:02.712Z"
+    }
+  ],
+  "registry": [
+    {
+      "registry": "wikidata",
+      "identifier": "Q139901",
+      "legalName": "Northern Arizona University",
+      "country": "US",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2027-01-01T05:50:20.417Z"
+    }
+  ],
   "createdAt": "2026-11-28T16:59:12.637Z",
-  "updatedAt": "2026-11-28T16:59:12.637Z"
+  "updatedAt": "2027-01-01T05:50:20.416Z"
 }

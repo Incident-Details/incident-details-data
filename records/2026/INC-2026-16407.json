@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16407",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-04-save-the-children-korea",
+    "hash": "6e073a9c7f19582d83e7415befe85ecc8f1ee86da5c8dede081ccacebb1d3253"
+  },
+  "disclosedOn": "2026-12-04",
+  "occurredOn": "2026-12-01",
+  "confirmedOn": "2026-12-04",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Save the Children Korea"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52110",
+      "name": "Save the Children Korea"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210574"
+  ],
+  "texts": {
+    "en": {
+      "title": "Save the Children Korea: parenting-course site files taken",
+      "summary": "Save the Children runs the Positive Discipline in Everyday Parenting (PDEP) website in Korea, which offers parenting courses and instructor training. The organisation found that in the early hours of 1 December 2026 an outsider accessed some of the site's files without authorisation and transferred them, DailySecu reported on 29 December from its notices. A first notice on 4 December warned of a possible leak; a second on 21 December let users check which of their data leaked. It has not published the number of people affected, the data items or how the attacker got in. It reported the incident to the authorities and blocked the access path."
+    },
+    "fr": {
+      "title": "Save the Children Corée : fichiers dérobés sur un site de formation parentale",
+      "summary": "Save the Children gère en Corée le site Positive Discipline in Everyday Parenting (PDEP), qui propose des cours aux parents et une formation d'animateurs. L'organisation a constaté qu'aux premières heures du 1er décembre 2026 un intrus avait accédé sans autorisation à certains fichiers du site et les avait transférés, selon DailySecu, qui a consulté ses avis le 29 décembre. Un premier avis, le 4 décembre, signalait une fuite possible ; un second, le 21 décembre, permettait aux utilisateurs de vérifier quelles données les concernant avaient fuité. Elle n'a publié ni le nombre de personnes touchées, ni la liste des données, ni la manière dont l'attaquant est entré. Elle a signalé l'incident aux autorités et bloqué la voie d'accès."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:36.633Z",
+  "createdAt": "2027-01-01T05:48:36.633Z",
+  "updatedAt": "2027-01-01T05:48:36.633Z"
+}

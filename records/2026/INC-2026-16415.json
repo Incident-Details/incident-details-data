@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16415",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-faber-company",
+    "hash": "91321882565aed79ef6be5dd889cb4cc4019a7e36afed86cd75f2fafe6decd15"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-27",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Faber Company"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52126",
+      "name": "Faber Company"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261228504609.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Faber Company: Mieruca help centre breached, user data taken",
+      "summary": "Faber Company, a Tokyo-listed marketing software firm, said in a preliminary notice filed on 28 December 2026 that a third party from overseas had gained unauthorised access to the help centre of its Mieruca service on the morning of 27 December. It found the access on 28 December and shut the help centre down minutes later. The company says it saw traces that company names and email addresses of users who had searched the help centre, and the help centre's search history, were viewed and taken. It has not confirmed any access to Mieruca itself or any leak of passwords, phone numbers, or contract and billing data. It has not yet counted the people affected, and it says it will report to the Personal Information Protection Commission."
+    },
+    "fr": {
+      "title": "Faber Company : le centre d'aide de Mieruca piraté, données d'utilisateurs prises",
+      "summary": "Faber Company, éditeur de logiciels marketing coté à Tokyo, a indiqué dans un avis préliminaire publié le 28 décembre 2026 qu'un tiers opérant depuis l'étranger avait accédé sans autorisation au centre d'aide de son service Mieruca le matin du 27 décembre. L'entreprise a découvert l'accès le 28 décembre et a fermé le centre d'aide quelques minutes plus tard. Elle dit avoir relevé des traces de consultation et de récupération des noms d'entreprise et des adresses e-mail des utilisateurs ayant fait des recherches dans le centre d'aide, ainsi que de l'historique de ces recherches. Elle n'a constaté ni accès à Mieruca lui-même ni fuite de mots de passe, de numéros de téléphone ou de données de contrat et de facturation. Elle n'a pas encore chiffré les personnes concernées et dit qu'elle fera une déclaration à la Commission de protection des informations personnelles."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:38.249Z",
+  "createdAt": "2027-01-01T05:48:38.250Z",
+  "updatedAt": "2027-01-01T05:48:38.250Z"
+}

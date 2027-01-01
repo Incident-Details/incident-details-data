@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16464",
+  "state": "published",
+  "source": {
+    "key": "rl:bluewhale:populationfoundationofindiapfi",
+    "hash": "6b14058ed37057d4607d5e513474ba60fbb7b31dd3c5352d8c50bd717f4bc38c"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bluewhale"
+  ],
+  "victim": {
+    "name": "Population Foundation of India (PFI)"
+  },
+  "actorNames": [
+    "Bluewhale"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52181",
+      "name": "Population Foundation of India (PFI)"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01442",
+      "name": "Bluewhale",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bluewhale|Population Foundation of India (PFI) nrhmcommunityaction.org"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bluewhale"
+  ],
+  "texts": {
+    "en": {
+      "title": "Population Foundation of India (PFI) ransomware attack (Bluewhale, 2026)",
+      "summary": "Population Foundation of India (PFI) was named on the Bluewhale data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Population Foundation of India (PFI) (Bluewhale, 2026)",
+      "summary": "Population Foundation of India (PFI) a été désigné sur le site de fuite (extorsion) du groupe Bluewhale le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:17.483Z",
+  "updatedAt": "2027-01-01T05:49:17.483Z"
+}

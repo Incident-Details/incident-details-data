@@ -1,0 +1,62 @@
+{
+  "id": "INC-2026-16413",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-dongwon-f-b",
+    "hash": "87016249d78addba83d630444debdc8381e6439fa4a9ef63f47c0141eb79deb6"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-25",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "manufacturing"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "recordsAffected": 5168
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Dongwon F&B"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52122",
+      "name": "Dongwon F&B"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-52123",
+      "name": "MatrixCloud"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148299",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210564"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dongwon F&B: 5,168 customer phone numbers leak via call-centre vendor",
+      "summary": "Korean food maker Dongwon F&B posted a notice and apology on 28 December 2026, DailySecu reported. It said the server of MatrixCloud, the outside company that runs its customer-centre call system, had been hacked. At about 11:36 am on 25 December an attacker viewed a list of recording files containing phone numbers. Dongwon F&B learned of it from the contractor on 28 December. The leaked items are 5,168 mobile or landline numbers, with call identifiers and call dates; no leak of names, addresses, call content or recordings has been found. It will notify the customers concerned and warned of scam calls and texts that could use the call dates."
+    },
+    "fr": {
+      "title": "Dongwon F&B : 5 168 numéros de clients divulgués via un prestataire de centre d'appels",
+      "summary": "Le groupe agroalimentaire coréen Dongwon F&B a publié le 28 décembre 2026 un avis et des excuses, selon DailySecu. Il y indique que le serveur de MatrixCloud, le prestataire qui gère le système d'appels de son service client, a été piraté. Vers 11 h 36 le 25 décembre, un attaquant a consulté une liste de fichiers d'enregistrement contenant des numéros de téléphone. Dongwon F&B en a été informé par le prestataire le 28 décembre. Les données divulguées sont 5 168 numéros de mobile ou de fixe, avec les identifiants et les dates d'appel ; aucune fuite de noms, d'adresses, du contenu des conversations ou des enregistrements n'a été constatée. L'entreprise préviendra les clients concernés et met en garde contre des appels et SMS frauduleux qui pourraient s'appuyer sur les dates d'appel."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:37.981Z",
+  "createdAt": "2027-01-01T05:48:37.981Z",
+  "updatedAt": "2027-01-01T05:48:37.981Z"
+}

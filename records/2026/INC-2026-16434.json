@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16434",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-highmark",
+    "hash": "8ccbf5a79d0b68576783ac861ed17c45eda3d79441a2327ce5298f2dfac8bbfd"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Highmark"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-07702",
+      "name": "Highmark"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/highmark-provider-chat-analytics-outage/?utm_source=rss",
+    "https://www.highmark.com/newsroom/press-releases/highmark-inc--statement-on-cybersecurity-incident"
+  ],
+  "texts": {
+    "en": {
+      "title": "Highmark takes provider systems offline over a possible cyber incident",
+      "summary": "Highmark, the Pittsburgh health insurer, said on 29 December 2026 that it had taken several systems offline as a precaution while investigating a possible cyber incident; its Provider Chat and Provider Facing Analytics tools stayed down, while medical offices could still check claims and submit authorisations through the Availity portal (its statement and provider update, reported by DysruptionHub). In the same statement Highmark said it was investigating a separate intrusion into cloud software used by its employees, reached after a social-engineering attack, and had notified law enforcement. It said it would contact affected people if personal information proved compromised and gave no restoration timetable."
+    },
+    "fr": {
+      "title": "Highmark coupe des outils destinés aux soignants après un possible incident",
+      "summary": "L'assureur santé Highmark, basé à Pittsburgh, a indiqué le 29 décembre 2026 avoir mis plusieurs systèmes hors ligne par précaution pendant qu'il enquêtait sur un possible incident informatique ; ses outils Provider Chat et Provider Facing Analytics restaient coupés, les cabinets médicaux pouvant toujours suivre leurs demandes de remboursement et déposer des autorisations via le portail Availity (son communiqué et son avis aux professionnels, rapportés par DysruptionHub). Dans le même communiqué, Highmark dit enquêter sur une autre intrusion, dans un logiciel en nuage utilisé par ses salariés, obtenue par ingénierie sociale, et avoir prévenu les forces de l'ordre. Il dit qu'il contactera les personnes concernées si des données personnelles ont été compromises et n'a donné aucun calendrier de rétablissement."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:40.960Z",
+  "createdAt": "2027-01-01T05:48:40.961Z",
+  "updatedAt": "2027-01-01T05:48:40.961Z"
+}

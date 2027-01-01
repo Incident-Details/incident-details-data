@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16409",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-26-northern-arizona-university",
+    "hash": "56a47cfacbba82cadf24578977a12f794f2c24f24b5c32a671d1df2479a20ea9"
+  },
+  "disclosedOn": "2026-12-26",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-26",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Northern Arizona University"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-10221",
+      "name": "Northern Arizona University"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/northern-arizona-university-cyber-incident/?utm_source=rss",
+    "https://in.nau.edu/its/newsroom/december-24-cybersecurity-incident/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Northern Arizona University shuts its LOUIE portals after cyber incident",
+      "summary": "Northern Arizona University said a cybersecurity incident that began on 24 December 2026 led it to disable, for all users, its three PeopleSoft portals: LOUIE for students' enrolment and financial aid, LOUIE HR and LOUIE Financials (its IT services notice, first posted on 26 December, and DysruptionHub). On 28 December it said the incident had been contained, and on 30 December that a forensic investigation was continuing, with no timeline for full recovery and accommodations promised for deadlines. The university has not said how the incident happened or whether any data was accessed."
+    },
+    "fr": {
+      "title": "L'université Northern Arizona coupe ses portails LOUIE après un incident",
+      "summary": "L'université Northern Arizona a indiqué qu'un incident de cybersécurité ayant débuté le 24 décembre 2026 l'avait conduite à couper, pour tous les utilisateurs, ses trois portails PeopleSoft : LOUIE pour les inscriptions et les aides financières des étudiants, LOUIE HR et LOUIE Financials (avis de ses services informatiques, publié d'abord le 26 décembre, et DysruptionHub). Le 28 décembre, elle a dit que l'incident était circonscrit, et le 30 décembre qu'une enquête forensique se poursuivait, sans calendrier de rétablissement complet, avec des aménagements promis pour les échéances. L'université n'a dit ni comment l'incident s'est produit ni si des données ont été consultées."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:36.891Z",
+  "createdAt": "2027-01-01T05:48:36.892Z",
+  "updatedAt": "2027-01-01T05:48:36.892Z"
+}

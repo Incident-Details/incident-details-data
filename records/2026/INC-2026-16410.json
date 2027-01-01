@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16410",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-kakao-enterprise",
+    "hash": "3753a4ada46f0361e4f0f83e80324585207351a98d843e3044ffd46aa87f5a36"
+  },
+  "disclosedOn": "2026-12-27",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-27",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Kakao Enterprise"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52112",
+      "name": "Kakao Enterprise"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148307",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210575"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kakao Enterprise: Kakao Cloud admin account hijacked, user data leaked",
+      "summary": "Kakao Enterprise, which runs the Kakao Cloud service, said in a notice of 27 December 2026 that an outsider had taken over an administrator account through abnormal access at about 8:16 pm on 24 December. It later found that an unauthorised person had also reached its internal systems. Users' email addresses (IDs), user names and passwords leaked. The passwords were stored with one-way encryption, but some appear to have been decrypted, and the company reset those. It also says there are signs that access keys and secret keys used to reach cloud resources leaked, DailySecu and BoanNews reported. It has blocked the attackers' IP addresses, is revoking and replacing credentials, and reported to KISA and the Personal Information Protection Commission. It has not given the number of people or client companies affected, and no breach of client systems has been confirmed."
+    },
+    "fr": {
+      "title": "Kakao Enterprise : compte administrateur de Kakao Cloud piraté, données d'utilisateurs divulguées",
+      "summary": "Kakao Enterprise, exploitant du service Kakao Cloud, a indiqué dans un avis du 27 décembre 2026 qu'un intrus avait pris le contrôle d'un compte administrateur par un accès anormal vers 20 h 16 le 24 décembre. L'entreprise a ensuite constaté qu'une personne non autorisée avait aussi pénétré dans ses systèmes internes. Les adresses e-mail (identifiants), noms d'utilisateur et mots de passe des utilisateurs ont fuité. Les mots de passe étaient stockés avec un chiffrement à sens unique, mais certains semblent avoir été déchiffrés, et l'entreprise les a réinitialisés. Elle fait aussi état d'indices de fuite de clés d'accès et de clés secrètes servant à accéder aux ressources cloud, selon DailySecu et BoanNews. Elle a bloqué les adresses IP des attaquants, révoque et remplace les identifiants, et a fait une déclaration à la KISA et à la Commission de protection des informations personnelles. Elle n'a indiqué ni le nombre de personnes ni celui des entreprises clientes touchées, et aucune intrusion dans les systèmes des clients n'est confirmée."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:36.980Z",
+  "createdAt": "2027-01-01T05:48:36.981Z",
+  "updatedAt": "2027-01-01T05:48:36.981Z"
+}

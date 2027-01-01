@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16473",
+  "state": "published",
+  "source": {
+    "key": "rl:bluewhale:soothingspotspa",
+    "hash": "cf10e1cfc3d9ce0271ad961e9f7038ba1dbe38b4fa05904814f01ea2ace726c5"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bluewhale"
+  ],
+  "victim": {
+    "name": "soothingspotspa"
+  },
+  "actorNames": [
+    "Bluewhale"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52189",
+      "name": "soothingspotspa"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01442",
+      "name": "Bluewhale",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bluewhale|soothingspotspa"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bluewhale"
+  ],
+  "texts": {
+    "en": {
+      "title": "soothingspotspa ransomware attack (Bluewhale, 2026)",
+      "summary": "soothingspotspa was named on the Bluewhale data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre soothingspotspa (Bluewhale, 2026)",
+      "summary": "soothingspotspa a été désigné sur le site de fuite (extorsion) du groupe Bluewhale le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:18.380Z",
+  "updatedAt": "2027-01-01T05:49:18.380Z"
+}

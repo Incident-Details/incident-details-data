@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16462",
+  "state": "published",
+  "source": {
+    "key": "rl:bluewhale:oxydomcminecraftserver",
+    "hash": "99711dd66c987250b69aa56f14c3df970293fb4816fd6594cf77e62827aee17d"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bluewhale"
+  ],
+  "victim": {
+    "name": "OxydoMC - Minecraft Server"
+  },
+  "actorNames": [
+    "Bluewhale"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52179",
+      "name": "OxydoMC - Minecraft Server"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01442",
+      "name": "Bluewhale",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bluewhale|OxydoMC - Minecraft Server"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bluewhale"
+  ],
+  "texts": {
+    "en": {
+      "title": "OxydoMC - Minecraft Server ransomware attack (Bluewhale, 2026)",
+      "summary": "OxydoMC - Minecraft Server was named on the Bluewhale data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre OxydoMC - Minecraft Server (Bluewhale, 2026)",
+      "summary": "OxydoMC - Minecraft Server a été désigné sur le site de fuite (extorsion) du groupe Bluewhale le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:17.297Z",
+  "updatedAt": "2027-01-01T05:49:17.297Z"
+}

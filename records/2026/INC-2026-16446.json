@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16446",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-30-ntuc-health",
+    "hash": "f8d7341c47524255f505b63d3ab75b509c7aca94690a4a96ac82de968e5f6f86"
+  },
+  "disclosedOn": "2026-12-30",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "figures": {
+    "recordsAffected": 4000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "NTUC Health"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52164",
+      "name": "NTUC Health"
+    }
+  ],
+  "references": [
+    "https://www.straitstimes.com/singapore/ntuc-health-hit-by-cybersecurity-incident-4000-profiles-potentially-exposed",
+    "https://www.channelnewsasia.com/singapore/ntuc-health-nursing-homes-data-breach-cybersecurity-6742681",
+    "https://www.misslobang.com/article/ntuc-health-data-breach-nursing-home-visitors-dec-2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "NTUC Health: visitor system breach exposes about 4,000 profiles",
+      "summary": "NTUC Health said on 30 December 2026 that unauthorised access to the visitor management system of its six nursing homes and co-located centres, discovered on 18 December, may have exposed about 4,000 profiles of clients, visitors and staff, including names, NRIC numbers, phone numbers and dates of birth (its statement, reported by The Straits Times, CNA and MissLobang). It said the system holds no medical or financial records, took the self-registration portal offline, blocked the suspicious activity, brought in forensic specialists and notified the Ministry of Health, the Cyber Security Agency and the Personal Data Protection Commission. The count may change as the investigation continues."
+    },
+    "fr": {
+      "title": "NTUC Health : environ 4 000 profils exposés via son système d'accueil",
+      "summary": "NTUC Health a indiqué le 30 décembre 2026 qu'un accès non autorisé au système de gestion des visiteurs de ses six maisons de retraite et centres associés, découvert le 18 décembre, avait pu exposer environ 4 000 profils de résidents, visiteurs et salariés, dont noms, numéros NRIC, numéros de téléphone et dates de naissance (son communiqué, rapporté par The Straits Times, CNA et MissLobang). Selon l'organisme, le système ne contient aucun dossier médical ou financier ; il a coupé le portail d'auto-enregistrement, bloqué l'activité suspecte, fait appel à des spécialistes forensiques et prévenu le ministère de la Santé, l'Agence de cybersécurité et la Commission de protection des données personnelles. Le décompte peut évoluer avec l'enquête."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:42.371Z",
+  "createdAt": "2027-01-01T05:48:42.372Z",
+  "updatedAt": "2027-01-01T05:48:42.372Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16420",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-minkabu-the-infonoid",
+    "hash": "ae69657ef88d9da62a9250f4c0922c5963579fc89ba9fed72c81eed7645d7d09"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 280000
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Minkabu The Infonoid"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-49617",
+      "name": "Minkabu The Infonoid"
+    }
+  ],
+  "references": [
+    "https://www.release.tdnet.info/inbs/140120261228504603.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Minkabu The Infonoid: 280,000 logins leaked from FX data service",
+      "summary": "Minkabu The Infonoid said in a notice filed on 28 December 2026 that on 21 December it had found unauthorised access to a database server holding login data for part of its business financial-information service on forex margin and commodity futures trading. It says a third party viewed the server's contents. The data concerned is about 280,000 IDs and passwords, about 2,300 names and about 120 email addresses; these counts are per item and may overlap. The company says the service only displays market information and cannot trade or move money, and the leaked credentials are not bank logins. It reported to the Personal Information Protection Commission on 25 December, fixed the flaw, and asked users to change their passwords. It says this incident is separate from the earlier leak at its media services."
+    },
+    "fr": {
+      "title": "Minkabu The Infonoid : 280 000 identifiants divulgués via un service de données de change",
+      "summary": "Minkabu The Infonoid a indiqué dans un avis publié le 28 décembre 2026 avoir découvert le 21 décembre un accès non autorisé à un serveur de base de données. Ce serveur gérait les identifiants d'une partie de son service d'information financière pour entreprises, consacré au change sur marge et aux contrats à terme sur matières premières. Selon elle, un tiers a consulté le contenu du serveur : environ 280 000 identifiants et mots de passe, environ 2 300 noms et environ 120 adresses e-mail, des chiffres comptés par catégorie qui peuvent se recouper. L'entreprise précise que le service ne sert qu'à consulter des informations de marché, sans possibilité de passer des ordres ou de transférer de l'argent, et que ces identifiants ne donnent pas accès à des comptes bancaires. Elle a fait sa déclaration à la Commission de protection des informations personnelles le 25 décembre, a corrigé la faille et a demandé aux utilisateurs de changer leur mot de passe. Elle dit que cet incident est distinct de la fuite déjà signalée dans ses services médias."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:38.798Z",
+  "createdAt": "2027-01-01T05:48:38.799Z",
+  "updatedAt": "2027-01-01T05:48:38.799Z"
+}

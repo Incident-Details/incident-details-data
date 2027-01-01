@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-16432",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-endowus",
+    "hash": "fc75a434b18e990f39ad7d20a1d19049cef1b0e931e32b6d0db9863f466939ac"
+  },
+  "disclosedOn": "2026-12-29",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "SG"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Endowus"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52149",
+      "name": "Endowus"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51900",
+      "name": "Nightfall AI"
+    }
+  ],
+  "references": [
+    "https://www.straitstimes.com/singapore/endowus-hit-by-data-breach-after-security-incident-involving-third-party-vendor",
+    "https://www.channelnewsasia.com/singapore/endowus-data-breach-personal-information-funds-6740586",
+    "https://www.channelnewsasia.com/singapore/endowus-data-breach-customers-third-party-vendors-6742566"
+  ],
+  "texts": {
+    "en": {
+      "title": "Endowus: client files downloaded through vendor Nightfall's access",
+      "summary": "Singapore digital wealth adviser Endowus emailed affected clients on 29 December 2026 that an unauthorised party had used the access of its vendor Nightfall, which detects sensitive data in its internal systems, to download files from its internal document storage on 24 December. It said the breach at Nightfall also hit several of Nightfall's other clients in the region, CNA and The Straits Times reported. The files held names, emails, residency status, broker account numbers, account status, amounts invested or deposited and funding sources. Endowus says it found no sign of access to client accounts, investments or cash, and no passwords or one-time passwords were in the files. Nightfall disabled the key used; Endowus revoked all other Nightfall access and notified MAS and the PDPC. MAS said it asked Endowus to assess the impact. It has not given a number of clients affected."
+    },
+    "fr": {
+      "title": "Endowus : des fichiers clients téléchargés via l'accès du prestataire Nightfall",
+      "summary": "Le conseiller en gestion de patrimoine en ligne singapourien Endowus a écrit le 29 décembre 2026 aux clients concernés qu'un tiers non autorisé avait utilisé l'accès de son prestataire Nightfall, qui repère les données sensibles dans ses systèmes internes. Ce tiers a téléchargé le 24 décembre des fichiers de son stockage documentaire interne. Selon Endowus, la brèche chez Nightfall a aussi touché plusieurs autres clients de ce prestataire dans la région, rapportent CNA et The Straits Times. Les fichiers contenaient noms, e-mails, statut de résidence, numéros de compte de courtage, statut des comptes, montants investis ou déposés et sources de financement. Endowus dit n'avoir vu aucune trace d'accès aux comptes, placements ou liquidités des clients, et les fichiers ne contenaient ni mots de passe ni codes à usage unique. Nightfall a désactivé la clé utilisée ; Endowus a révoqué tous les autres accès de Nightfall et prévenu la MAS et la PDPC. La MAS dit lui avoir demandé d'évaluer l'impact. Aucun nombre de clients touchés n'a été donné."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:40.780Z",
+  "createdAt": "2027-01-01T05:48:40.780Z",
+  "updatedAt": "2027-01-01T05:48:40.780Z"
+}

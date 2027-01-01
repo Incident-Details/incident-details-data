@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16431",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-dunnes-stores",
+    "hash": "8258332550b1dae818399cadbe395ad92511514fdb4038242eb3fb59f0f1e4ef"
+  },
+  "disclosedOn": "2026-12-29",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "IE"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Dunnes Stores"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52148",
+      "name": "Dunnes Stores"
+    }
+  ],
+  "references": [
+    "https://www.rte.ie/news/2026/1229/1604258-dunnes-stores-data-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dunnes Stores: card details likely copied from its fashion website",
+      "summary": "Irish retailer Dunnes Stores told customers that details entered on the checkout page of its Fashion and Home website between 4.15am on 21 December and 2pm on 22 December 2026 were likely copied by an unauthorised third party, including card details, phone numbers, email addresses and order values; its grocery site was not affected (RTÉ, 29 December). A third-party supplier first reported the activity and has fixed the issue, and the investigation continues. The Data Protection Commission confirmed it is assessing Dunnes' breach notification. The number of customers affected has not been given."
+    },
+    "fr": {
+      "title": "Dunnes Stores : des données de carte probablement copiées sur son site mode",
+      "summary": "Le distributeur irlandais Dunnes Stores a prévenu ses clients que les informations saisies sur la page de paiement de son site Fashion and Home entre 4 h 15 le 21 décembre et 14 h le 22 décembre 2026 avaient probablement été copiées par un tiers non autorisé, dont les données de carte, numéros de téléphone, adresses e-mail et montants des commandes ; son site alimentaire n'est pas concerné (RTÉ, 29 décembre). Un prestataire, qui a le premier signalé l'activité, a corrigé le problème et l'enquête se poursuit. La Commission de protection des données confirme examiner la notification de Dunnes. Le nombre de clients touchés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:40.605Z",
+  "createdAt": "2027-01-01T05:48:40.606Z",
+  "updatedAt": "2027-01-01T05:48:40.606Z"
+}

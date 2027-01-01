@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16433",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-famar",
+    "hash": "37912aecf9f5dd34245dd65eed33816d6de68d7a5847081d6b40f9e927c5eac0"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "figures": {
+    "peopleAffected": 12881
+  },
+  "harm": {
+    "data": "published",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "FAMAR"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52150",
+      "name": "FAMAR"
+    }
+  ],
+  "references": [
+    "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-dane-kilkunastu-tysiecy-pacjentow-polskich-przychodni"
+  ],
+  "texts": {
+    "en": {
+      "title": "FAMAR: data of Mława clinic patients published on a hacking forum",
+      "summary": "Patient data of FAMAR, a company working closely with the Arnica clinic group in Mława, Poland, was offered on a hacking forum from 30 November 2026 and stayed downloadable for weeks, CyberDefence24 reported on 29 December. FAMAR's lawyer said one IT system was most likely breached and data disclosed, that police are investigating and the data protection office (UODO) was notified, and that names, PESEL numbers, addresses, phone numbers and possibly health data are involved. The poster claimed 13,796 records; journalists who examined the files counted 12,881 unique PESEL numbers, some linked to procedure codes, covering three outpatient sites and a care home."
+    },
+    "fr": {
+      "title": "FAMAR : données de patients de cliniques de Mława publiées sur un forum",
+      "summary": "Des données de patients de FAMAR, société étroitement liée au groupe de cliniques Arnica à Mława (Pologne), ont été proposées sur un forum de pirates à partir du 30 novembre 2026 et sont restées téléchargeables pendant des semaines, a rapporté CyberDefence24 le 29 décembre. L'avocat de FAMAR a indiqué qu'un système informatique avait très probablement été piraté et des données divulguées, que la police enquête et que l'office de protection des données (UODO) a été prévenu, et qu'il s'agit de noms, numéros PESEL, adresses, téléphones et peut-être de données de santé. L'auteur revendique 13 796 enregistrements ; les journalistes ayant examiné les fichiers ont compté 12 881 numéros PESEL uniques, parfois liés à des codes d'actes, pour trois sites de consultation et un établissement de soins."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:40.869Z",
+  "createdAt": "2027-01-01T05:48:40.870Z",
+  "updatedAt": "2027-01-01T05:48:40.870Z"
+}

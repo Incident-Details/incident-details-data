@@ -1,0 +1,61 @@
+{
+  "id": "INC-2026-16422",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-oneytrust",
+    "hash": "d79583405c56630dfa956c37fb79bd2f125cbb80408be17fd0fc3f05f768be32"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "responseStatus": "contained"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "figures": {
+    "recordsAffected": 10000
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Oneytrust"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52132",
+      "name": "Oneytrust"
+    }
+  ],
+  "references": [
+    "https://mailchi.mp/oneytrust/incident-decembre-2026-s1",
+    "https://bonjourlafuite.eu.org/#oney-trust-2026-12-29",
+    "https://frenchbreaches.com/alertes/oneytrust-piratage-fuite-donnees-transactions-clients-my8py9ethgxqtklwicr",
+    "https://www.cyberattaque.org/oneytrust-le-specialiste-francais-de-la-lutte-contre-la-fraude-victime-dun-vol-de-donnees/",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQay1LV3c2Tmp0a2I2WWZGeVUtU1dDd2R5WlAtWWxfSWdkTzhpWFR5Mnh4bjhmVWVxRU1MQ21GZ3I4aFJDb3l6M0Rra2MzakpIUzVqanBldm5mMDJvVzNBS3lKVFRFV3RHa2RMQVJhcTE3MTZfZ2UxMndhWlFyWXIzTFg2T0d5RVlRMkx1MkpxekxDRV93NGNVNGpUTUdrT0pKT2cta21FbERwX3BWREJpUzQ5TVVTc2lwUmlV?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Oneytrust: fraud-scoring transactions extracted in intrusion",
+      "summary": "Oneytrust, the online fraud-prevention and identity-checking subsidiary of Oney Bank, told its partners in a notice dated 28 December 2026 that an unauthorised third party had accessed part of its systems from 06:07 on 24 December, detected around 09:00; further attempts that night were blocked. It estimates, subject to revision, that between 10,000 and 46,000 transactions submitted for scoring were extracted (under 0.02% of its databases), with end customers' identity, contact, order and analysis data, plus portal users' names, work emails and roles and technical data including former API keys; it found no full card numbers or plaintext passwords. Transaction processing stopped for three hours and the partner portal until 28 December; Oneytrust replaced API keys, reset passwords and notified the CNIL on 25 December."
+    },
+    "fr": {
+      "title": "Oneytrust : des transactions soumises à l'analyse antifraude extraites",
+      "summary": "Oneytrust, filiale d'Oney Bank spécialisée dans la lutte contre la fraude en ligne et la vérification d'identité, a indiqué à ses partenaires dans une note du 28 décembre 2026 qu'un tiers non autorisé avait accédé à une partie de ses systèmes à partir de 6 h 07 le 24 décembre, intrusion détectée vers 9 h ; de nouvelles tentatives dans la nuit ont été bloquées. Elle estime, sous réserve de révision, que 10 000 à 46 000 transactions soumises à son analyse ont été extraites (moins de 0,02 % de ses bases), avec l'identité, les coordonnées, les informations de commande et les résultats d'analyse des clients finaux, ainsi que les noms, courriels professionnels et fonctions d'utilisateurs du portail et des données techniques dont d'anciennes clés d'API ; aucun numéro de carte complet ni mot de passe en clair n'a été relevé. Le traitement des transactions a été coupé trois heures et le portail partenaires jusqu'au 28 décembre ; Oneytrust a remplacé les clés d'API, réinitialisé les mots de passe et notifié la CNIL le 25 décembre."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:39.059Z",
+  "createdAt": "2027-01-01T05:48:39.060Z",
+  "updatedAt": "2027-01-01T05:48:39.060Z"
+}

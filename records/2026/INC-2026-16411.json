@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16411",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-37-lodge",
+    "hash": "f9ee91d7aadf6d41a4090b3d8aad083f189224c87a4d0d0016a860fa2d764d29"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "37 Lodge"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52113",
+      "name": "37 Lodge"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#hotel-37-lodge-2026-12-28",
+    "https://frenchbreaches.com/alertes/hotel-37-lodge-courbevoie-paris-fuite-donnees-reservations-my8rbhvjy0q42mn1z1q"
+  ],
+  "texts": {
+    "en": {
+      "title": "37 Lodge: guests' booking data leaked at a technical provider",
+      "summary": "37 Lodge, an aparthotel in Courbevoie near Paris La Défense, told guests that a security incident at one of its technical service providers had led to a leak of personal data: names, email addresses, phone numbers and booking and stay details (Bonjour la fuite, 28 December 2026; FrenchBreaches, 29 December). The hotel said it was following the matter with the providers concerned and warned guests of fake WhatsApp, SMS, email or phone messages using their booking details to ask for confirmations or payments. It did not name the provider, mention bank data or give the number of guests concerned."
+    },
+    "fr": {
+      "title": "37 Lodge : fuite de données de réservation chez un prestataire technique",
+      "summary": "Le 37 Lodge, appart'hôtel de Courbevoie près de Paris La Défense, a informé ses clients qu'un incident de sécurité chez l'un de ses prestataires techniques avait entraîné une fuite de données personnelles : noms, adresses électroniques, numéros de téléphone et informations de réservation et de séjour (Bonjour la fuite, 28 décembre 2026 ; FrenchBreaches, 29 décembre). L'hôtel dit suivre la situation avec les prestataires concernés et met en garde contre de faux messages par WhatsApp, SMS, courriel ou téléphone reprenant les réservations pour demander confirmations ou paiements. Il n'a ni nommé le prestataire, ni évoqué de données bancaires, ni indiqué le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:37.151Z",
+  "createdAt": "2027-01-01T05:48:37.152Z",
+  "updatedAt": "2027-01-01T05:48:37.152Z"
+}

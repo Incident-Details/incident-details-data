@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16425",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-vera-c-rubin-observatory",
+    "hash": "0f94f5fe124601456b5a0b8c6f1799d1da992f77666595956cbdce7962813c0a"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "US",
+    "CL"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Vera C. Rubin Observatory"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52136",
+      "name": "Vera C. Rubin Observatory"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/rubin-observatory-data-outage/?utm_source=rss",
+    "https://www.rubin.community/t/december-24th-cybersecurity-incident/13181"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rubin Observatory: science platform offline after cyber incident",
+      "summary": "The Vera C. Rubin Observatory said a cybersecurity incident on 24 December 2026 led it to take offline the Rubin Science Platform (data.lsst.cloud), which researchers use to query and analyse its observations, and to stop publishing new documentation; the telescope in Chile kept observing and sending alerts (its community forum notice of 28 December and DysruptionHub). Its data-management lead said the exploit did not come from a flaw in the platform's code and that compromised systems were being wiped and rebuilt; by 31 December no reopening date had been set. The observatory has not said whether any data was copied or altered."
+    },
+    "fr": {
+      "title": "Observatoire Rubin : plateforme scientifique coupée après un incident",
+      "summary": "L'observatoire Vera C. Rubin a indiqué qu'un incident de cybersécurité survenu le 24 décembre 2026 l'avait conduit à couper la Rubin Science Platform (data.lsst.cloud), qui permet aux chercheurs d'interroger et d'analyser ses observations, et à suspendre la publication de nouvelle documentation ; le télescope au Chili a continué d'observer et d'émettre ses alertes (avis sur son forum du 28 décembre et DysruptionHub). Sa responsable de la gestion des données a dit que l'attaque ne venait pas d'une faille du code de la plateforme et que les systèmes compromis étaient effacés et reconstruits ; au 31 décembre, aucune date de réouverture n'était fixée. L'observatoire n'a pas dit si des données avaient été copiées ou modifiées."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:39.489Z",
+  "createdAt": "2027-01-01T05:48:39.489Z",
+  "updatedAt": "2027-01-01T05:48:39.489Z"
+}

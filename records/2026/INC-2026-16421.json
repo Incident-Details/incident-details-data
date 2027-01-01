@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16421",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-mitsui-fudosan-realty",
+    "hash": "2c7d8265ad2882f96df28384f5bbae42f48a38faafe78a398bb8ec082875ef5c"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "recordsAffected": 733
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Mitsui Fudosan Realty"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52130",
+      "name": "Mitsui Fudosan Realty"
+    }
+  ],
+  "references": [
+    "https://www.security-next.com/194344"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mitsui Fudosan Realty: property valuation system breached, data leaked",
+      "summary": "Mitsui Fudosan Realty said that on 8 December 2026 it confirmed a breach of the property valuation system of its Mitsui no Rehouse brokerage, Security NEXT reported on 28 December. Its investigation found that files stored on the system, including personal data, had leaked. The files include 733 records of customers who asked the company or four group companies for a valuation: names, addresses, phone numbers, emails, property locations and valuations. They also hold 389 nearby sales and listing cases, 3,012 land-registry entries with owner details, 1,239 contact records of other companies and the names of 1,073 of its employees. The company stopped the server, reported to the Personal Information Protection Commission and suspended the related sales-support page."
+    },
+    "fr": {
+      "title": "Mitsui Fudosan Realty : système d'estimation immobilière piraté, données divulguées",
+      "summary": "Mitsui Fudosan Realty a indiqué avoir confirmé le 8 décembre 2026 une intrusion dans le système d'estimation immobilière de son réseau d'agences Mitsui no Rehouse, selon Security NEXT le 28 décembre. Son enquête a montré que des fichiers stockés sur ce système, dont des données personnelles, avaient fuité. Ces fichiers comprennent 733 fiches de clients ayant demandé une estimation à l'entreprise ou à quatre sociétés du groupe : noms, adresses, numéros de téléphone, e-mails, adresse des biens et montant estimé. Ils contiennent aussi 389 exemples de ventes et d'annonces voisines, 3 012 extraits du registre foncier avec des informations sur les propriétaires, 1 239 fiches de contacts d'autres entreprises et les noms de 1 073 de ses salariés. L'entreprise a arrêté le serveur, fait une déclaration à la Commission de protection des informations personnelles et suspendu la page d'aide à la vente associée."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:38.890Z",
+  "createdAt": "2027-01-01T05:48:38.890Z",
+  "updatedAt": "2027-01-01T05:48:38.890Z"
+}

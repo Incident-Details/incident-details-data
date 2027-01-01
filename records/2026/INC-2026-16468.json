@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16468",
+  "state": "published",
+  "source": {
+    "key": "rl:bluewhale:turbouniverse",
+    "hash": "fd4364cd1ae4bae425aa3479e62de38ba99fac08b94838ea65cf419d7a0a85f5"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bluewhale"
+  ],
+  "victim": {
+    "name": "turbouniverse.net"
+  },
+  "actorNames": [
+    "Bluewhale"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52184",
+      "name": "turbouniverse.net"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01442",
+      "name": "Bluewhale",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bluewhale|turbouniverse.net"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bluewhale"
+  ],
+  "texts": {
+    "en": {
+      "title": "turbouniverse.net ransomware attack (Bluewhale, 2026)",
+      "summary": "turbouniverse.net was named on the Bluewhale data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre turbouniverse.net (Bluewhale, 2026)",
+      "summary": "turbouniverse.net a été désigné sur le site de fuite (extorsion) du groupe Bluewhale le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:17.877Z",
+  "updatedAt": "2027-01-01T05:49:17.877Z"
+}

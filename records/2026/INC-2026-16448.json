@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16448",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-30-united-systems-and-software",
+    "hash": "bee9622fb422799b65265d47f05d3491f2c4da43dd03566a67cb69335021fe3f"
+  },
+  "disclosedOn": "2026-12-30",
+  "occurredOn": "2026-12-23",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "United Systems & Software"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52166",
+      "name": "United Systems & Software"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/united-systems-kentucky-utility-payments/?utm_source=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "United Systems & Software: cyber incidents disrupt utility payments",
+      "summary": "United Systems & Software, a utility-billing software company in Benton, Kentucky, confirmed that a series of cybersecurity incidents beginning on 23 December 2026 disrupted payment processing and online account access for some of its utility and municipal customers, and that it restricted access to the affected systems (its communications manager, to DysruptionHub, 30 December). The company said most services were working again with no timeline for full restoration, that it had found no sign of a customer data breach and that the incidents appeared to involve artificial intelligence, without elaborating. Several western Kentucky water providers, including Caldwell County Water District and Hopkinsville Water Environment Authority, reported payment outages in the same period."
+    },
+    "fr": {
+      "title": "United Systems & Software : des incidents perturbent le paiement des factures",
+      "summary": "United Systems & Software, éditeur de logiciels de facturation pour services publics basé à Benton (Kentucky), a confirmé qu'une série d'incidents de cybersécurité ayant commencé le 23 décembre 2026 avait perturbé le traitement des paiements et l'accès en ligne aux comptes pour une partie de ses clients, régies et municipalités, et qu'elle avait restreint l'accès aux systèmes touchés (sa responsable de la communication, à DysruptionHub, le 30 décembre). L'entreprise a dit que la plupart des services fonctionnaient de nouveau, sans calendrier de rétablissement complet, qu'elle n'avait trouvé aucun signe de violation de données clients et que les incidents semblaient impliquer l'intelligence artificielle, sans autre précision. Plusieurs distributeurs d'eau de l'ouest du Kentucky, dont le Caldwell County Water District et la Hopkinsville Water Environment Authority, ont signalé des pannes de paiement sur la même période."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:42.552Z",
+  "createdAt": "2027-01-01T05:48:42.553Z",
+  "updatedAt": "2027-01-01T05:48:42.553Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16456",
+  "state": "published",
+  "source": {
+    "key": "rl:iah647:freshedgefood",
+    "hash": "b22ce2e2ed6b7f3653fab62a3b4bf7a2ea1d5e328d8537c66a190b84874ad3df"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "iah647"
+  ],
+  "victim": {
+    "name": "freshedgefood"
+  },
+  "actorNames": [
+    "Iah647"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52173",
+      "name": "freshedgefood"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01445",
+      "name": "Iah647",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "iah647|freshedgefood"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/iah647"
+  ],
+  "texts": {
+    "en": {
+      "title": "freshedgefood ransomware attack (Iah647, 2026)",
+      "summary": "freshedgefood was named on the Iah647 data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre freshedgefood (Iah647, 2026)",
+      "summary": "freshedgefood a été désigné sur le site de fuite (extorsion) du groupe Iah647 le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:16.744Z",
+  "updatedAt": "2027-01-01T05:49:16.744Z"
+}

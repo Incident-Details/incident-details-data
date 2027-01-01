@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16406",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-11-18-government-of-bulgaria",
+    "hash": "ef2bed03cea7cb6d537e31966d4845e5e28914ce5c6ae80c5f1d983eab9a15ef"
+  },
+  "disclosedOn": "2026-11-18",
+  "confirmedOn": "2026-11-18",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "motive": "espionage"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "BG"
+  ],
+  "harm": {
+    "data": "stolen"
+  },
+  "victim": {
+    "name": "Government of Bulgaria"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52109",
+      "name": "Government of Bulgaria"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZUplaVd0MzdqUWRIZ2J6TGN0aTFBUzVvZFBrZ3FlSHFETHdzVnJweUtoYUV1TUpSVDY4T1VJaHAxNTBYODJnTDJNdDlRSVFSWEtRY3pJUlZ3X3R6ZDFad21RakpnZW83T19ZUi1ONXdNQWRLQmhUQ2YyWHFGSlNnd240S1VYVjR1SE93NUxhTkZ5WHdDUEJwUTVLM1NNTVNUaWpOU1pjYTV4bEpk?oc=5",
+    "https://securityaffairs.com/203794/intelligence/bulgaria-discovers-massive-government-breach-after-five-years-of-undetected-spying.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Bulgaria: five-year intrusion into government networks uncovered",
+      "summary": "Bulgaria's minister for innovation and digital transformation, Ivan Vassilev, announced in November 2026 that intruders had been inside government administrative networks since 2021 and had downloaded more than 130 GB of documents, about 62 million pages, from government databases; the activity was spotted in August 2026 by a new national monitoring system, the systems were isolated, the malware removed and prosecutors informed (Reuters, via Security Affairs). The minister said there was no evidence so far that citizens' personal data had been compromised, and Bulgarian National Radio reported on 28 December that no personal data had leaked. No country or group has been named as responsible."
+    },
+    "fr": {
+      "title": "Bulgarie : une intrusion de cinq ans dans les réseaux de l'État découverte",
+      "summary": "Le ministre bulgare de l'Innovation et de la Transformation numérique, Ivan Vassilev, a annoncé en novembre 2026 que des intrus se trouvaient depuis 2021 dans les réseaux administratifs de l'État et avaient téléchargé plus de 130 Go de documents, soit environ 62 millions de pages, depuis des bases de données publiques ; l'activité a été repérée en août 2026 par un nouveau système national de surveillance, les systèmes ont été isolés, le logiciel malveillant retiré et le parquet saisi (Reuters, cité par Security Affairs). Le ministre a dit n'avoir à ce stade aucune preuve d'une compromission des données personnelles des citoyens, et la radio nationale bulgare a rapporté le 28 décembre qu'aucune donnée personnelle n'avait fuité. Aucun pays ni groupe n'a été désigné comme responsable."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:36.539Z",
+  "createdAt": "2027-01-01T05:48:36.539Z",
+  "updatedAt": "2027-01-01T05:48:36.539Z"
+}

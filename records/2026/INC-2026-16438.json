@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16438",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-monoprix",
+    "hash": "899f6058826881bbcaa129727544b076d5b99601b476ec999848756973fe59d4"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Monoprix"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52155",
+      "name": "Monoprix"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#monoprix-2026-12-29",
+    "https://frenchbreaches.com/alertes/monoprix-cyberattaque-fuite-donnees-clients-fidelite-my915lpj4gxs0cn07ly",
+    "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
+    "https://www.cyberattaque.org/cyberattaque-monoprix-alerte-les-clients-de-son-programme-de-fidelite/",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdjFHekNpeFdUc2pZa2xUYVVFNzU4d0owc1Y0a09pdGkwbGxBTDFlVmJDZ3Vpd1czNnBKdnRUMDRwSHNTT1YzMFdtN0VNZWoxVExTV3pkOTN2NUFRYnlsUUhCYXdFMGQtYU9Id0p2cy1EQk9QNkF2VG8zdkJsNGpmMURkRm9KQ3pNenRRNmpWMzV4ckNMeHkwSGlub3BXWjZX?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTHJNRnk5ME5GblhjZzdHOXJRYXF1dFhuQUdOMkJ2c1FrRnJZVTVtampzTnlpaU9YY09ud0lXRDZSQV9yenpwT1NMaVlqYnI1Tzh2dTFIN0wzd2lpaE8zbXVobFNxRkNCNXBVam04ZzZMLU9veHE4b0lZbU5vX0JfdU04R2dWRTA3eTUyNGJLbVYtTTZ2Zk5zZkw0cnlVZWFSbVYyd1pBWlVtTmJUOVc1Yk5sbUJFSTJnYWdtekdYVk5UUExVTkg1M3Z6aWM1TXljZ21rcm5NUEk?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Monoprix: customers' contact and loyalty data hit in cyberattack",
+      "summary": "Monoprix, the French city-centre retailer owned by the Plesio group (formerly Casino), warned customers at the end of December 2026 of a cyberattack, saying the situation was now under control and that it had notified the CNIL (Bonjour la fuite, 29 December; Le Monde Informatique, 30 December). Names, postal and email addresses, phone numbers, dates of birth and loyalty-account information may be concerned; bank details and passwords reportedly are not. When it announced the incident Monoprix could not say how many customers might be affected, and it has not said how the attackers got in or named them."
+    },
+    "fr": {
+      "title": "Monoprix : données de contact et de fidélité de clients touchées",
+      "summary": "Monoprix, l'enseigne de centre-ville du groupe Plesio (ex-Casino), a averti ses clients fin décembre 2026 d'une cyberattaque, en assurant que la situation était désormais maîtrisée et qu'elle avait notifié la CNIL (Bonjour la fuite, 29 décembre ; Le Monde Informatique, 30 décembre). Noms, adresses postales et électroniques, numéros de téléphone, dates de naissance et informations du compte de fidélité peuvent être concernés ; les coordonnées bancaires et les mots de passe ne le seraient pas. Lors de l'annonce, Monoprix n'était pas en mesure de dire combien de clients pouvaient être touchés, et n'a ni expliqué comment les attaquants sont entrés ni nommé ceux-ci."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:41.491Z",
+  "createdAt": "2027-01-01T05:48:41.491Z",
+  "updatedAt": "2027-01-01T05:48:41.491Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16457",
+  "state": "published",
+  "source": {
+    "key": "rl:bluewhale:icomunicaticomunicat",
+    "hash": "c286c93ead3872d20887de9e2a909717de10bd8fc05e0fc1d75e86b1c8a7a513"
+  },
+  "disclosedOn": "2026-12-31",
+  "claim": {
+    "claimedOn": "2026-12-31"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "bluewhale"
+  ],
+  "victim": {
+    "name": "icomuni.cat - ICOMUNICAT"
+  },
+  "actorNames": [
+    "Bluewhale"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52174",
+      "name": "icomuni.cat - ICOMUNICAT"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01442",
+      "name": "Bluewhale",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "bluewhale|icomuni.cat - ICOMUNICAT"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/bluewhale"
+  ],
+  "texts": {
+    "en": {
+      "title": "icomuni.cat - ICOMUNICAT ransomware attack (Bluewhale, 2026)",
+      "summary": "icomuni.cat - ICOMUNICAT was named on the Bluewhale data-leak (extortion) site on 31 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre icomuni.cat - ICOMUNICAT (Bluewhale, 2026)",
+      "summary": "icomuni.cat - ICOMUNICAT a été désigné sur le site de fuite (extorsion) du groupe Bluewhale le 31 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2026-12-31T12:00:00.000Z",
+  "createdAt": "2027-01-01T05:49:16.837Z",
+  "updatedAt": "2027-01-01T05:49:16.837Z"
+}

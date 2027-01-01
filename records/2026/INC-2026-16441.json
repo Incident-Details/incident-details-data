@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-16441",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-stiftung-fur-konsumentenschutz",
+    "hash": "8fbf53246d075320adff484c92b053ca3174a34f9576cd65ba0eb0205ede0682"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Stiftung für Konsumentenschutz"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52159",
+      "name": "Stiftung für Konsumentenschutz"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/schweiz/digital/377824613-stiftung-fuer-konsumentenschutz-datenleck-im-newsletter-system"
+  ],
+  "texts": {
+    "en": {
+      "title": "Stiftung für Konsumentenschutz: newsletter subscribers' emails exposed",
+      "summary": "The Swiss consumer-protection foundation Stiftung für Konsumentenschutz said on 29 December 2026 that unknown persons had gained access, in the night to 22 December, to the system of its external newsletter provider, which it did not name (watson). The email addresses of subscribers stored there may have been affected; the foundation says no other recipient data was. It reported the incident to the Federal Data Protection and Information Commissioner (FDPIC), opened an investigation with the provider, which has added security measures, and warned recipients to expect fraudulent emails. The number of subscribers concerned was not given."
+    },
+    "fr": {
+      "title": "Stiftung für Konsumentenschutz : adresses d'abonnés à la lettre d'information exposées",
+      "summary": "La fondation suisse de protection des consommateurs Stiftung für Konsumentenschutz a annoncé le 29 décembre 2026 que des inconnus avaient accédé, dans la nuit du 21 au 22 décembre, au système de son prestataire externe de lettres d'information, qu'elle n'a pas nommé (watson). Les adresses électroniques des abonnés qui y étaient enregistrées pourraient être touchées ; selon la fondation, aucune autre donnée des destinataires ne l'est. Elle a signalé l'incident au Préposé fédéral à la protection des données et à la transparence (PFPDT), ouvert une enquête avec le prestataire, qui a renforcé sa sécurité, et averti les destinataires de possibles courriels frauduleux. Le nombre d'abonnés concernés n'a pas été indiqué."
+    }
+  },
+  "publishedAt": "2027-01-01T05:48:41.840Z",
+  "createdAt": "2027-01-01T05:48:41.840Z",
+  "updatedAt": "2027-01-01T05:48:41.840Z"
+}
