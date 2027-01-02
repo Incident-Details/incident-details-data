@@ -6,11 +6,16 @@
     "hash": "c6af0a758dbe0f45f6f3ef80fc56c804972ca112dfab59f3b0a7be4d79170255"
   },
   "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-31",
   "claim": {
-    "claimedOn": "2026-12-28"
+    "claimedOn": "2026-12-28",
+    "victimResponse": "confirmed",
+    "responseOn": "2026-12-31",
+    "responseSource": "https://www.wcb.mb.ca/?p=30768",
+    "checkedOn": "2027-01-02"
   },
   "classification": {
-    "confidence": "claimed",
+    "confidence": "confirmed",
     "impact": "extortion",
     "motive": "financial",
     "actorType": "criminal"
@@ -23,6 +28,13 @@
     "leak-site",
     "wasp"
   ],
+  "figures": {
+    "peopleAffected": 300
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
   "victim": {
     "name": "Workers Compensation Board of Manitoba"
   },
@@ -46,19 +58,23 @@
     "ransomlook": "wasp|Workers Compensation Board of Manitoba"
   },
   "references": [
-    "https://www.ransomlook.io/group/wasp"
+    "https://www.ransomlook.io/group/wasp",
+    "https://www.wcb.mb.ca/?p=30768",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2tiM1pBN3FFUS1NY2xHV20zV3NOd0h3eUQwQ1M5SVVhdzIxOU5hU1FWSkYtQlYyNGRnbEtsb0hpTWs5QnZJY0hEZzJqaGhWaEdwZWg2Ums4MHdaNllzbjFVb2VtSVNJMkVTU1J0TTNXbEZWdWI0dzB1VjdMSlBuNUZJbFc5SVFkeVNSZ004QXIwZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMS1mZGtiRkRsTjREU1VQQ0dUNUVYT2FrMXYxQ3hGSEpIQUpWU0dWMHJKYTFjRXJwZENLZXBJd3dvU001ekNXU1hnUkJKb0d2UkpEV3k5M2pLVUdGSjZYNXd5QUN5dlAtVVRDNGllWmlnRE9EMFgtakZDajduZzR2QTB4a3RfZmQyeGR2REx1LW9tTE1pU1JtTklsYVU5MDZnMU1sbVNFSlFBbGkwZUpVV0hLVGN4VEFQemZGdkhHeEpBY2RQTW9PUmN3SWMwRVlVeUhnRG5qOUlyT2Z2OGRZVVY3a2puelQzWHZIS3N5dkFWWEUtZlFSS3RyYVJXOHdMbEdrLWlQZXo2QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ1pBY2loZDhvVTNJOWNuc1VUWlRMMjBHY0NRVHJ1MGU5ZTJjQUE0eUVxbGZJX09PNEhqVjFrSWlmSmRzNS1NVGJVMTl0Zjh2dTV5THNlejNRc2YyTnJIUFJTdHZWekhHOWxkQTl3UE5kWEx0ZFFQNDV1TWlxUDlKLWQzU2Fya0U?oc=5"
   ],
   "texts": {
     "en": {
-      "title": "Workers Compensation Board of Manitoba ransomware attack (Wasp, 2026)",
-      "summary": "Workers Compensation Board of Manitoba was named on the Wasp data-leak (extortion) site on 28 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Workers Compensation Board of Manitoba: data of about 300 clients copied",
+      "summary": "Workers Compensation Board of Manitoba was named on the Wasp data-leak (extortion) site on 28 December 2026, as RansomLook recorded. The WCB has since confirmed, in a notice on its website reported by CBC on 31 December, unauthorised access to its systems that led to a privacy breach: an attacker used a phone phishing call to get into one person's workstation and installed a program that copied attachments stored on it. Some of the copied records held personal information of about 300 clients, including names, birth dates, mailing addresses, payroll and banking details, Social Insurance Numbers and health data. The WCB says the incident was contained, operations continue, it has informed the Manitoba Ombudsman, police and the Canadian Centre for Cyber Security, and it is offering credit monitoring; its notice dates the alert to 26 June without a year and does not mention the Wasp listing."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre Workers Compensation Board of Manitoba (Wasp, 2026)",
-      "summary": "Workers Compensation Board of Manitoba a été désigné sur le site de fuite (extorsion) du groupe Wasp le 28 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Workers Compensation Board of Manitoba : données d'environ 300 clients copiées",
+      "summary": "Workers Compensation Board of Manitoba a été désigné sur le site de fuite (extorsion) du groupe Wasp le 28 décembre 2026, tel que RansomLook l'a relevé. La commission des accidents du travail du Manitoba a depuis confirmé, dans un avis publié sur son site et rapporté par CBC le 31 décembre, un accès non autorisé à ses systèmes ayant entraîné une atteinte à la vie privée : un attaquant a utilisé un appel téléphonique frauduleux pour accéder au poste de travail d'une personne et y a installé un programme qui a copié les pièces jointes qui y étaient stockées. Certains des documents copiés contenaient des données personnelles d'environ 300 clients, dont noms, dates de naissance, adresses postales, informations de paie et bancaires, numéros d'assurance sociale et données de santé. La commission dit avoir circonscrit l'incident, poursuivre ses activités, avoir prévenu l'Ombudsman du Manitoba, la police et le Centre canadien pour la cybersécurité, et propose une surveillance du crédit ; son avis situe l'alerte au 26 juin sans préciser l'année et ne mentionne pas l'annonce de Wasp."
     }
   },
   "publishedAt": "2026-12-28T12:00:00.000Z",
   "createdAt": "2026-12-29T05:52:09.148Z",
-  "updatedAt": "2026-12-29T05:52:09.148Z"
+  "updatedAt": "2027-01-02T05:45:38.000Z"
 }

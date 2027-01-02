@@ -2,8 +2,8 @@
   "id": "INC-2026-16379",
   "state": "published",
   "source": {
-    "key": "rl:red-john:rj012sanofi",
-    "hash": "146b4f1a41e4f968f9de8d3071f0ea3a4e0380fcf532919768618941cecd042f"
+    "key": "id:2026-12-30-sanofi",
+    "hash": "2abc017f96248201d08551d242f45f4c404b9f69cbb0863cbe49ec454be21534"
   },
   "disclosedOn": "2026-12-30",
   "claim": {
@@ -16,7 +16,10 @@
     "actorType": "criminal"
   },
   "sectors": [
-    "unknown"
+    "manufacturing"
+  ],
+  "countries": [
+    "FR"
   ],
   "tags": [
     "ransomware",
@@ -24,7 +27,7 @@
     "redjohn"
   ],
   "victim": {
-    "name": "RJ-012 Sanofi"
+    "name": "Sanofi"
   },
   "actorNames": [
     "Red John"
@@ -32,33 +35,35 @@
   "parties": [
     {
       "role": "victim",
-      "ref": "ORG-52077",
-      "name": "RJ-012 Sanofi"
+      "ref": "ORG-52229",
+      "name": "Sanofi"
     },
     {
       "role": "actor",
       "ref": "ACT-01659",
       "name": "Red John",
-      "basis": "self-claimed"
+      "basis": "self-claimed",
+      "source": "https://frenchbreaches.com/alertes/sanofi-cyberattaque-fuite-donnees-employes-pharmacies-mya0n5wfujajknb7jp"
     }
   ],
   "crosswalk": {
     "ransomlook": "red john|RJ-012 Sanofi"
   },
   "references": [
-    "https://www.ransomlook.io/group/red%20john"
+    "https://www.ransomlook.io/group/red%20john",
+    "https://frenchbreaches.com/alertes/sanofi-cyberattaque-fuite-donnees-employes-pharmacies-mya0n5wfujajknb7jp"
   ],
   "texts": {
     "en": {
-      "title": "RJ-012 Sanofi ransomware attack (Red John, 2026)",
-      "summary": "RJ-012 Sanofi was named on the Red John data-leak (extortion) site on 30 December 2026. The record rests on the group's listing, as RansomLook recorded it."
+      "title": "Sanofi: Red John extortion group claims employee and customer data",
+      "summary": "The Red John extortion group listed French pharmaceutical group Sanofi on its leak site on 30 December 2026 under the reference RJ-012, as RansomLook recorded. According to FrenchBreaches, the group claims 24.7 MB of data, about 440,000 rows covering employees, HR files, executives, legal and compliance staff, sales representatives and hospitals and pharmacies, plus nine CRM administrator accounts, says Sanofi did not answer its contact, and threatens publication after 28 January 2027. These figures are the group's own; Sanofi has not confirmed an intrusion, and no encryption or disruption has been reported."
     },
     "fr": {
-      "title": "Attaque par rançongiciel contre RJ-012 Sanofi (Red John, 2026)",
-      "summary": "RJ-012 Sanofi a été désigné sur le site de fuite (extorsion) du groupe Red John le 30 décembre 2026. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+      "title": "Sanofi : le groupe d'extorsion Red John revendique des données de salariés et de clients",
+      "summary": "Le groupe d'extorsion Red John a inscrit le groupe pharmaceutique français Sanofi sur son site de fuite le 30 décembre 2026 sous la référence RJ-012, selon le relevé de RansomLook. D'après FrenchBreaches, le groupe revendique 24,7 Mo de données, soit environ 440 000 lignes concernant salariés, fichiers RH, dirigeants, services juridiques et conformité, représentants commerciaux et établissements de santé et pharmacies, ainsi que neuf comptes administrateurs d'un CRM, affirme que Sanofi n'a pas répondu à ses sollicitations et menace de publier après le 28 janvier 2027. Ces chiffres n'émanent que du groupe ; Sanofi n'a pas confirmé d'intrusion, et aucun chiffrement ni aucune perturbation n'ont été signalés."
     }
   },
   "publishedAt": "2026-12-30T12:00:00.000Z",
   "createdAt": "2026-12-31T05:52:32.566Z",
-  "updatedAt": "2026-12-31T05:52:32.566Z"
+  "updatedAt": "2027-01-02T05:48:48.950Z"
 }
