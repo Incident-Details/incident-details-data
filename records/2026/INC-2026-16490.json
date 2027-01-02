@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16490",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-kyobo-securities",
+    "hash": "bf90e56e657834e8e1ae47dc5c5879596813d54e0e6045ba7d4b39769f820930"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-25",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 992
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Kyobo Securities"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52210",
+      "name": "Kyobo Securities"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148280",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210565"
+  ],
+  "texts": {
+    "en": {
+      "title": "Kyobo Securities: data of 992 customers and staff leaked via website",
+      "summary": "Kyobo Securities said on 28 December 2026 that repeated connections from an outside IP address, starting at about 01:54 on 25 December, had pulled personal data through a lookup service on its website that needs no login, and that it noticed the leak at about 16:23 the same day, according to DailySecu and Boannews. The data of 992 people leaked: 857 customers, whose IDs and phone numbers were taken and for some also names, encrypted resident registration numbers, account names, addresses and emails, and 135 employees, whose names, departments, staff numbers and emails were taken. The firm blocked the IP address and the service, notified the customers and reported on 26 December to the Financial Services Commission, the Financial Supervisory Service, the Personal Information Protection Commission and KISA."
+    },
+    "fr": {
+      "title": "Kyobo Securities : données de 992 clients et salariés divulguées via son site",
+      "summary": "Kyobo Securities a indiqué le 28 décembre 2026 que des connexions répétées depuis une adresse IP extérieure, à partir de 1 h 54 environ le 25 décembre, avaient extrait des données personnelles par un service de consultation de son site accessible sans connexion, et qu'elle avait constaté la fuite vers 16 h 23 le même jour, selon DailySecu et Boannews. Les données de 992 personnes ont fuité : 857 clients, dont l'identifiant et le numéro de téléphone et, pour certains, le nom, le numéro d'enregistrement de résident chiffré, l'intitulé de compte, l'adresse et le courriel, et 135 salariés, dont le nom, le service, le matricule et le courriel. La société a bloqué l'adresse IP et le service, prévenu les clients et alerté le 26 décembre la Commission des services financiers, le Service de surveillance financière, la Commission de protection des informations personnelles et la KISA."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:46.899Z",
+  "createdAt": "2027-01-02T05:48:46.899Z",
+  "updatedAt": "2027-01-02T05:48:46.899Z"
+}

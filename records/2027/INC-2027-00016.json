@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00016",
+  "state": "published",
+  "source": {
+    "key": "rl:handsome-boy-hacking-club:municipalityofsalvador",
+    "hash": "4754e8511c3d86dcc6dfa2a36a101e113fbe4e1a63616edbe77204ab5742663b"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "handsomeboyhackingclub"
+  ],
+  "victim": {
+    "name": "Municipality of Salvador"
+  },
+  "actorNames": [
+    "Handsome Boy Hacking Club"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52247",
+      "name": "Municipality of Salvador"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01323",
+      "name": "Handsome Boy Hacking Club",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "handsome boy hacking club|Municipality of Salvador"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/handsome%20boy%20hacking%20club"
+  ],
+  "texts": {
+    "en": {
+      "title": "Municipality of Salvador ransomware attack (Handsome Boy Hacking Club, 2027)",
+      "summary": "Municipality of Salvador was named on the Handsome Boy Hacking Club data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Municipality of Salvador (Handsome Boy Hacking Club, 2027)",
+      "summary": "Municipality of Salvador a été désigné sur le site de fuite (extorsion) du groupe Handsome Boy Hacking Club le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:18.426Z",
+  "updatedAt": "2027-01-02T05:49:18.426Z"
+}

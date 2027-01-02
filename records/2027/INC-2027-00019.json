@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00019",
+  "state": "published",
+  "source": {
+    "key": "rl:redpipe:a3d8fd4bc8938ba6",
+    "hash": "df99fe47230f2adb472f2d15c1b5432fd112e19b6e8c5c5b06a9eb124706dc78"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "redpipe"
+  ],
+  "victim": {
+    "name": "A3D8FD4BC8938BA6"
+  },
+  "actorNames": [
+    "Redpipe"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52250",
+      "name": "A3D8FD4BC8938BA6"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01663",
+      "name": "Redpipe",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "redpipe|A3D8FD4BC8938BA6"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/redpipe"
+  ],
+  "texts": {
+    "en": {
+      "title": "A3D8FD4BC8938BA6 ransomware attack (Redpipe, 2027)",
+      "summary": "A3D8FD4BC8938BA6 was named on the Redpipe data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre A3D8FD4BC8938BA6 (Redpipe, 2027)",
+      "summary": "A3D8FD4BC8938BA6 a été désigné sur le site de fuite (extorsion) du groupe Redpipe le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:18.636Z",
+  "updatedAt": "2027-01-02T05:49:18.636Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16486",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-hranilnica-lon",
+    "hash": "531d61711d652612cdd0d6b46433631985c0be1fe8dc70a87f7e4ea2a6cd70d5"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "SI"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Hranilnica LON"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52206",
+      "name": "Hranilnica LON"
+    }
+  ],
+  "references": [
+    "https://www.bug.hr/sigurnost/hpb-opet-radi-a-slovenske-i-ceske-banke-gase-aplikacije-zbog-hakera-65546",
+    "https://www.bug.hr/sigurnost/hakeri-i-dalje-haraju-slovenskim-bankama-65616"
+  ],
+  "texts": {
+    "en": {
+      "title": "Hranilnica LON: online banking switched off after cyber incident",
+      "summary": "Slovenian savings bank Hranilnica LON confirmed a cybersecurity incident on 28 December 2026, saying its systems had blocked unauthorised access to banking data and that it had disabled its eLON and mLON online and mobile banking as a precaution (Bug.hr). The services came back on 30 December, with customers having to reactivate them through the Rekono identity system. LON said clients' money and data were safe; no link with the simultaneous incident at Deželna banka Slovenije has been confirmed."
+    },
+    "fr": {
+      "title": "Hranilnica LON : la banque en ligne coupée après un incident",
+      "summary": "La caisse d'épargne slovène Hranilnica LON a confirmé le 28 décembre 2026 un incident de cybersécurité, indiquant que ses systèmes avaient bloqué un accès non autorisé aux données bancaires et qu'elle avait désactivé par précaution ses services de banque en ligne et mobile eLON et mLON (Bug.hr). Ces services ont été rétablis le 30 décembre, les clients devant les réactiver via le système d'identification Rekono. LON affirme que l'argent et les données des clients sont en sécurité ; aucun lien avec l'incident simultané chez Deželna banka Slovenije n'a été confirmé."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:46.323Z",
+  "createdAt": "2027-01-02T05:48:46.323Z",
+  "updatedAt": "2027-01-02T05:48:46.323Z"
+}

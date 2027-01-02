@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-16477",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-10-09-quick",
+    "hash": "54e168fea63ff32b25f56a21c5ab2d534921d9673a6ec38f4810d0d06f61d13d"
+  },
+  "disclosedOn": "2026-10-09",
+  "confirmedOn": "2026-10-09",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-104",
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Quick"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52198",
+      "name": "Quick"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/quick-mv15tpmx67f101x6mas"
+  ],
+  "texts": {
+    "en": {
+      "title": "Quick: loyalty-programme members' data taken with a compromised key",
+      "summary": "Fast-food chain Quick informed members of its Qlub Quick loyalty programme of a security incident in October 2026, when the programme was briefly suspended, FrenchBreaches reported on 9 October. In a later email to customers, Quick said its investigation found that an attacker used a compromised access key to view and extract data hosted in the IT environment of one of its providers, which it did not name: names, email addresses, phone numbers, dates of birth, loyalty card numbers, points balances and favourite restaurants, but no passwords or bank data. Quick says it blocked the access, replaced the keys, notified the CNIL and filed a complaint, and had found no sign the data was published or sold; it has not said how many customers are affected."
+    },
+    "fr": {
+      "title": "Quick : les données des membres du programme de fidélité volées via une clé compromise",
+      "summary": "L'enseigne de restauration rapide Quick a informé les membres de son programme de fidélité Qlub Quick d'un incident de sécurité en octobre 2026, le programme ayant été brièvement suspendu, a rapporté FrenchBreaches le 9 octobre. Dans un courriel ultérieur à ses clients, Quick a expliqué que l'enquête avait établi qu'un attaquant s'était servi d'une clé d'accès compromise pour consulter et extraire des données hébergées dans l'environnement informatique d'un de ses prestataires, non nommé : noms, adresses e-mail, numéros de téléphone, dates de naissance, numéros de carte de fidélité, soldes de points et restaurants favoris, sans mots de passe ni données bancaires. Quick dit avoir bloqué l'accès, remplacé les clés, notifié la CNIL et porté plainte, et n'avoir constaté aucune diffusion ni mise en vente des données ; le nombre de clients concernés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:45.482Z",
+  "createdAt": "2027-01-02T05:48:45.483Z",
+  "updatedAt": "2027-01-02T05:48:45.483Z"
+}

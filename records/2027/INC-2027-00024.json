@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00024",
+  "state": "published",
+  "source": {
+    "key": "rl:lockbit5:tokengroup",
+    "hash": "3c587cc3b68bfe84068428baa726791e32ce2ee9dc2e32b7daa41f9261402609"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "lockbit5"
+  ],
+  "victim": {
+    "name": "tokengroup.com"
+  },
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52255",
+      "name": "tokengroup.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "lockbit5|tokengroup.com"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/lockbit5"
+  ],
+  "texts": {
+    "en": {
+      "title": "tokengroup.com ransomware attack (LockBit, 2027)",
+      "summary": "tokengroup.com was named on the LockBit data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre tokengroup.com (LockBit, 2027)",
+      "summary": "tokengroup.com a été désigné sur le site de fuite (extorsion) du groupe LockBit le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:18.981Z",
+  "updatedAt": "2027-01-02T05:49:18.981Z"
+}

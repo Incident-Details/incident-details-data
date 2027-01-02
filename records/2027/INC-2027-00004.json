@@ -1,0 +1,51 @@
+{
+  "id": "INC-2027-00004",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2027-01-01-southern-farm-bureau-life-insurance",
+    "hash": "3423fceb4d64b007734330805a52eb311c328e3eb18e4594e4cfaa815e3a1a20"
+  },
+  "disclosedOn": "2027-01-01",
+  "confirmedOn": "2027-01-01",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Southern Farm Bureau Life Insurance"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52236",
+      "name": "Southern Farm Bureau Life Insurance"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/southern-farm-bureau-life-cyber-incident/?utm_source=rss",
+    "https://sfblife.com/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Southern Farm Bureau Life takes systems offline after intrusion attempt",
+      "summary": "Southern Farm Bureau Life Insurance, based in Jackson, Mississippi, says on its website that it was alerted in the week of 14 December 2026 to suspicious activity in its technology environment, which it believes was an AI-based threat trying to reach its systems. It took systems offline on 18 December to protect customer data, called in outside experts and began a phased restoration on 28 December, with customers served by phone meanwhile; some online services were still unavailable on 1 January (DysruptionHub). The insurer says it is not aware of any customers' personal information being compromised and the investigation continues."
+    },
+    "fr": {
+      "title": "Southern Farm Bureau Life coupe ses systèmes après une tentative d'intrusion",
+      "summary": "Southern Farm Bureau Life Insurance, assureur vie basé à Jackson (Mississippi), indique sur son site avoir été alerté la semaine du 14 décembre 2026 d'une activité suspecte dans son environnement informatique, qu'il attribue à une menace fondée sur l'intelligence artificielle cherchant à atteindre ses systèmes. Il a mis ses systèmes hors ligne le 18 décembre pour protéger les données de ses clients, fait appel à des experts extérieurs et entamé un rétablissement progressif le 28 décembre, les clients étant servis par téléphone entre-temps ; certains services en ligne restaient indisponibles le 1er janvier (DysruptionHub). L'assureur dit n'avoir connaissance d'aucune compromission de données personnelles de clients et l'enquête se poursuit."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:49.586Z",
+  "createdAt": "2027-01-02T05:48:49.587Z",
+  "updatedAt": "2027-01-02T05:48:49.587Z"
+}

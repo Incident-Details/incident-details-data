@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16484",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-dezelna-banka-slovenije",
+    "hash": "160798d565cb9630968c1a84fd1bfae7ae93b0e0a152744f15b5419c813c47c1"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "SI"
+  ],
+  "harm": {
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "national"
+  },
+  "victim": {
+    "name": "Deželna banka Slovenije"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52204",
+      "name": "Deželna banka Slovenije"
+    }
+  ],
+  "references": [
+    "https://www.bug.hr/sigurnost/hpb-opet-radi-a-slovenske-i-ceske-banke-gase-aplikacije-zbog-hakera-65546",
+    "https://www.bug.hr/sigurnost/hakeri-i-dalje-haraju-slovenskim-bankama-65616"
+  ],
+  "texts": {
+    "en": {
+      "title": "Deželna banka Slovenije: cyber incident shuts online banking",
+      "summary": "Slovenian bank Deželna banka Slovenije (DBS) confirmed a cybersecurity incident on 28 December 2026, after switching off its internet and mobile banking over the preceding weekend and temporarily halting branch services, while cards and ATMs kept working (Bug.hr). By 30 December its branches and ATMs were open again but online and mobile banking were still unavailable that evening, according to RTV Slovenija as cited by Bug.hr. The bank said clients' money and data were safe; reports that it shares a software supplier with Hranilnica LON, hit at the same time, have not been confirmed as a link."
+    },
+    "fr": {
+      "title": "Deželna banka Slovenije : un incident coupe la banque en ligne",
+      "summary": "La banque slovène Deželna banka Slovenije (DBS) a confirmé le 28 décembre 2026 un incident de cybersécurité, après avoir coupé sa banque en ligne et mobile le week-end précédent et suspendu temporairement l'activité de ses agences, les cartes et distributeurs continuant de fonctionner (Bug.hr). Le 30 décembre, agences et distributeurs avaient rouvert mais la banque en ligne et mobile restait indisponible le soir, selon RTV Slovenija cité par Bug.hr. La banque affirme que l'argent et les données des clients sont en sécurité ; l'information selon laquelle elle partagerait un fournisseur de logiciels avec Hranilnica LON, touchée au même moment, n'a pas été confirmée comme un lien entre les deux incidents."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:46.160Z",
+  "createdAt": "2027-01-02T05:48:46.160Z",
+  "updatedAt": "2027-01-02T05:48:46.160Z"
+}

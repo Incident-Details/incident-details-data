@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00033",
+  "state": "published",
+  "source": {
+    "key": "rl:h4x0r-laab:sanlorenzoyacht",
+    "hash": "9b0f26e3c4c2ca99d877feb64df55855a49b6e9bf8fa6ecf55c91f09996bec14"
+  },
+  "disclosedOn": "2027-01-02",
+  "claim": {
+    "claimedOn": "2027-01-02"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "h4x0rlaab"
+  ],
+  "victim": {
+    "name": "Sanlorenzoyacht.com"
+  },
+  "actorNames": [
+    "h4x0r LAaB"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52264",
+      "name": "Sanlorenzoyacht.com"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01611",
+      "name": "h4x0r LAaB",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "h4x0r laab|Sanlorenzoyacht.com (Appdealer customer records + Staff)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/h4x0r%20laab"
+  ],
+  "texts": {
+    "en": {
+      "title": "Sanlorenzoyacht.com ransomware attack (h4x0r LAaB, 2027)",
+      "summary": "Sanlorenzoyacht.com was named on the h4x0r LAaB data-leak (extortion) site on 2 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Sanlorenzoyacht.com (h4x0r LAaB, 2027)",
+      "summary": "Sanlorenzoyacht.com a été désigné sur le site de fuite (extorsion) du groupe h4x0r LAaB le 2 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-02T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:19.670Z",
+  "updatedAt": "2027-01-02T05:49:19.670Z"
+}

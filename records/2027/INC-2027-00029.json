@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00029",
+  "state": "published",
+  "source": {
+    "key": "rl:paradox:chartwelllaw",
+    "hash": "168b2127fb58a0a794d2b2367d51d2f9b9c1e54f752679f1dc524000d289834e"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "paradox"
+  ],
+  "victim": {
+    "name": "Chartwell Law"
+  },
+  "actorNames": [
+    "Paradox"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52260",
+      "name": "Chartwell Law"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01637",
+      "name": "Paradox",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "paradox|Chartwell Law"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/paradox"
+  ],
+  "texts": {
+    "en": {
+      "title": "Chartwell Law ransomware attack (Paradox, 2027)",
+      "summary": "Chartwell Law was named on the Paradox data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Chartwell Law (Paradox, 2027)",
+      "summary": "Chartwell Law a été désigné sur le site de fuite (extorsion) du groupe Paradox le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:19.328Z",
+  "updatedAt": "2027-01-02T05:49:19.328Z"
+}

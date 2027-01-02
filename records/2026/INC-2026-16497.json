@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-16497",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-fip-syndic",
+    "hash": "245c569f586d01b56bbd6c871d121ef3606f30b349244c25a7d8c99e6007dc2a"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Foncière et Immobilière de Paris"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52217",
+      "name": "Foncière et Immobilière de Paris"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/fip-syndic-cyberattaque-fuite-donnees-my8u93zoxlncfozz"
+  ],
+  "texts": {
+    "en": {
+      "title": "FIP Syndic: co-owners' email addresses taken at its extranet software provider",
+      "summary": "Paris property manager Foncière et Immobilière de Paris (FIP Syndic) told its clients that the software publisher behind its customer extranet, which it did not name, had found an unauthorised extraction of the email addresses tied to extranet accounts; anyone who had logged in may be concerned, FrenchBreaches reported on 29 December 2026 from the notice. FIP says passwords are not stored in clear text and no sign of their extraction had been found; the publisher suspended the affected access and notified the CNIL. The notice gives no date for the incident or number of accounts, and FIP advises changing extranet passwords and checking any unusual payment or bank-detail request."
+    },
+    "fr": {
+      "title": "FIP Syndic : des adresses e-mail de copropriétaires dérobées chez l'éditeur de son extranet",
+      "summary": "Le gestionnaire immobilier parisien Foncière et Immobilière de Paris (FIP Syndic) a informé ses clients que l'éditeur du logiciel de son extranet, qu'il ne nomme pas, avait identifié une extraction non autorisée des adresses e-mail associées aux comptes de cet espace ; toute personne s'y étant connectée peut être concernée, a rapporté FrenchBreaches le 29 décembre 2026 à partir de la notification. FIP précise que les mots de passe ne sont pas stockés en clair et qu'aucun indice de leur extraction n'a été relevé ; l'éditeur a suspendu les accès concernés et notifié la CNIL. La notification ne donne ni la date de l'incident ni le nombre de comptes, et FIP conseille de changer son mot de passe et de vérifier toute demande inhabituelle de paiement ou de changement de RIB."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:47.784Z",
+  "createdAt": "2027-01-02T05:48:47.785Z",
+  "updatedAt": "2027-01-02T05:48:47.785Z"
+}

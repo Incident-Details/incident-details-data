@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16501",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-jeonbuk-state",
+    "hash": "c1e8d57ac8bda774808050a31aba9b6a0ecd4fbacdbbe475f5ecb4bbabe779d2"
+  },
+  "disclosedOn": "2026-12-29",
+  "occurredOn": "2026-12-18",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic",
+    "integrity": "altered"
+  },
+  "victim": {
+    "name": "Jeonbuk State"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52220",
+      "name": "Jeonbuk State"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210579"
+  ],
+  "texts": {
+    "en": {
+      "title": "Jeonbuk State: shared work system of nine provincial agencies breached",
+      "summary": "Jeonbuk Special Self-Governing Province said it detected unauthorised outside access on 18 December 2026 at about 20:53 to the common work system used by nine provincial public institutions, according to DailySecu citing the province's press release. The intruder reached the messenger server and queried data in memory and in the database, possibly exposing the email addresses, phone numbers and user IDs of about 500 staff, and system configuration files were found altered. The province isolated the systems, changed administrators' passwords and reported to KISA, the Ministry of the Interior and Safety and the Personal Information Protection Commission; DailySecu notes the system runs on Kakao Cloud, whose own breach was found six days later, but no link between the two has been established."
+    },
+    "fr": {
+      "title": "Province de Jeonbuk : le système partagé de neuf organismes publics piraté",
+      "summary": "La province autonome spéciale de Jeonbuk a détecté le 18 décembre 2026 vers 20 h 53 un accès extérieur non autorisé au système de travail commun de neuf organismes publics qui lui sont rattachés, selon DailySecu qui cite le communiqué de la province. L'intrus a atteint le serveur de messagerie et interrogé des données en mémoire et dans la base, exposant peut-être les adresses électroniques, numéros de téléphone et identifiants d'environ 500 agents, et des fichiers de configuration ont été trouvés modifiés. La province a isolé les systèmes, changé les mots de passe des administrateurs et alerté la KISA, le ministère de l'Intérieur et la Commission de protection des informations personnelles ; DailySecu relève que le système fonctionne sur Kakao Cloud, dont la propre intrusion a été constatée six jours plus tard, sans qu'aucun lien entre les deux ne soit établi."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:48.095Z",
+  "createdAt": "2027-01-02T05:48:48.095Z",
+  "updatedAt": "2027-01-02T05:48:48.095Z"
+}

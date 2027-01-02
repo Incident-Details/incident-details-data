@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-16479",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-24-navient",
+    "hash": "d5b481f2ea9d97b3d393b2fc14bbf628eea4dfa4593397c04c113b15daa78771"
+  },
+  "disclosedOn": "2026-12-24",
+  "claim": {
+    "claimedOn": "2026-12-24"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "US"
+  ],
+  "victim": {
+    "name": "Navient"
+  },
+  "actorNames": [
+    "Redwire"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52199",
+      "name": "Navient"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01575",
+      "name": "Redwire",
+      "basis": "self-claimed",
+      "source": "https://www.myjoyonline.com/us-student-loan-firm-navient-investigates-alleged-theft-of-1-1-million-records/"
+    }
+  ],
+  "references": [
+    "https://www.myjoyonline.com/us-student-loan-firm-navient-investigates-alleged-theft-of-1-1-million-records/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Navient investigates Redwire's claim of stolen student loan records",
+      "summary": "The extortion group Redwire claimed on its website to have taken about 1.1 million student loan records from Navient, including credit scores, balances, repayments and delinquencies, and gave the company 48 hours to respond, Reuters reported on 24-25 December 2026; the 20 sample spreadsheets it posted showed loan balances, rates and statuses but no borrower names. Navient said it had learned of an actor claiming access to confidential data, that an initial review found the information was already public and showed no sign of consumer personal data or confidential company information, and that it had informed law enforcement. Reuters could not verify the data; the count is the group's own."
+    },
+    "fr": {
+      "title": "Navient enquête sur la revendication de Redwire, prêts étudiants",
+      "summary": "Le groupe d'extorsion Redwire a affirmé sur son site avoir dérobé environ 1,1 million de dossiers de prêts étudiants à Navient, dont des scores de crédit, des soldes, des remboursements et des impayés, et lui a laissé 48 heures pour répondre, a rapporté Reuters les 24 et 25 décembre 2026 ; les 20 tableurs publiés en échantillon montraient des soldes, des taux et des statuts de prêts, sans nom d'emprunteur. Navient a dit avoir appris qu'un acteur prétendait avoir accédé à des données confidentielles, qu'un premier examen montrait que ces informations étaient déjà publiques, sans trace de données personnelles de clients ni d'informations confidentielles de l'entreprise, et qu'elle avait prévenu les forces de l'ordre. Reuters n'a pas pu vérifier les données ; le chiffre est celui du groupe."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:45.684Z",
+  "createdAt": "2027-01-02T05:48:45.685Z",
+  "updatedAt": "2027-01-02T05:48:45.685Z"
+}

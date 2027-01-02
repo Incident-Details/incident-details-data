@@ -1,0 +1,60 @@
+{
+  "id": "INC-2026-16494",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-alumni-insa-lyon",
+    "hash": "de4e7fda2e56e7355bd7e1b9860b3be210a36c15ba25a8306a374ec6a5e3ab00"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Alumni INSA Lyon"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52213",
+      "name": "Alumni INSA Lyon"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51459",
+      "name": "Eudonet"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/alumni-insa-lyon-piratage-eudonet-netanswer-fuite-donnees-my8rd2lle4b7ltcwxqn"
+  ],
+  "texts": {
+    "en": {
+      "title": "Alumni INSA Lyon: graduates' contact details exposed at provider Eudonet",
+      "summary": "Alumni INSA Lyon, the graduates' association of the Lyon engineering school INSA, told members it learned on 21 December 2026 of unauthorised access to an old support tool (Mantis) of Eudonet / NetAnswer, the provider hosting its platform, where archived support requests could contain names, email addresses and phone numbers, FrenchBreaches reported on 29 December. According to the association, Eudonet isolated and shut the tool on 19-20 December, copying or publication of the data is not confirmed, and nothing shows the association's platform, member areas or directory were compromised. It reported the breach to the CNIL on 22 December and has not said how many members are concerned."
+    },
+    "fr": {
+      "title": "Alumni INSA Lyon : des coordonnées de diplômés exposées chez le prestataire Eudonet",
+      "summary": "Alumni INSA Lyon, l'association des diplômés de l'école d'ingénieurs INSA Lyon, a indiqué à ses membres avoir appris le 21 décembre 2026 un accès non autorisé à un ancien outil de support (Mantis) d'Eudonet / NetAnswer, le prestataire qui héberge sa plateforme, dont les demandes archivées pouvaient contenir noms, adresses e-mail et numéros de téléphone, a rapporté FrenchBreaches le 29 décembre. Selon l'association, Eudonet a isolé et fermé l'outil les 19 et 20 décembre, la copie ou la publication des données n'est pas confirmée et rien n'indique que sa plateforme, les espaces membres ou l'annuaire aient été compromis. Elle a déclaré la violation à la CNIL le 22 décembre et n'a pas précisé le nombre de membres concernés."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:47.456Z",
+  "createdAt": "2027-01-02T05:48:47.457Z",
+  "updatedAt": "2027-01-02T05:48:47.457Z"
+}

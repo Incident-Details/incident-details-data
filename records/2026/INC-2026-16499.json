@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16499",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-government-office-of-the-slovak-republic",
+    "hash": "78a1e798cb755d8155512c20858103a7db67e12cbd3cd4e6b0c4f832728c5559"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "SK"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Government Office of the Slovak Republic"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52219",
+      "name": "Government Office of the Slovak Republic"
+    }
+  ],
+  "references": [
+    "https://therecord.media/slovakia-cyberattack-government-office",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZE9NelFCc3lKdlp1aVlEXy05cjAxV0Noc3daMEN0WlVVbDU3ZnVOZnpvVHRqMjExVEhYb2lPNWVkQ0YxRlU3ZHRoLU1qUlRJZ1NvMDI3SjVKQWJGdUFlcjlsa1VNVDlnS0RfVnJJLXBXZzhDNV9sY2dOU3ZSQncxd3pRdG1MZXRf?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Slovak Government Office takes services offline after cyberattack",
+      "summary": "Slovakia's Government Office, which supports the prime minister and cabinet, said late on 29 December 2026 that its information systems had been hit by a cyberattack and that it had taken some services offline as a precaution, The Record reported. The office said essential public services were unaffected, that it had strengthened security and was monitoring its network to stop the intrusion spreading, and that the methods resembled known campaigns against government bodies and critical infrastructure. It has not said which systems were hit, whether data was taken or who was responsible."
+    },
+    "fr": {
+      "title": "L'Office du gouvernement slovaque coupe des services après une cyberattaque",
+      "summary": "L'Office du gouvernement slovaque, qui assiste le Premier ministre et le cabinet, a annoncé tard le 29 décembre 2026 que ses systèmes d'information avaient subi une cyberattaque et qu'il avait mis certains services hors ligne par précaution, selon The Record. L'Office dit que les services publics essentiels ne sont pas touchés, qu'il a renforcé sa sécurité et surveille son réseau pour empêcher l'intrusion de s'étendre, et que les méthodes ressemblent à celles de campagnes connues contre des administrations et des infrastructures critiques. Il n'a précisé ni les systèmes visés, ni si des données ont été dérobées, ni l'auteur."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:47.942Z",
+  "createdAt": "2027-01-02T05:48:47.943Z",
+  "updatedAt": "2027-01-02T05:48:47.943Z"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "INC-2027-00027",
+  "state": "published",
+  "source": {
+    "key": "rl:kodot:gouv",
+    "hash": "f8bf71398771a468e5bd328fd15f75f3b3185db23ea461996c519081ad1fc9fe"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "kodot"
+  ],
+  "victim": {
+    "name": "gouv.fr"
+  },
+  "actorNames": [
+    "Kodot"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52258",
+      "name": "gouv.fr"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01658",
+      "name": "Kodot",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "kodot|*****.gouv.fr"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/kodot"
+  ],
+  "texts": {
+    "en": {
+      "title": "gouv.fr ransomware attack (Kodot, 2027)",
+      "summary": "gouv.fr was named on the Kodot data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre gouv.fr (Kodot, 2027)",
+      "summary": "gouv.fr a été désigné sur le site de fuite (extorsion) du groupe Kodot le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:19.190Z",
+  "updatedAt": "2027-01-02T05:49:44.808Z"
+}

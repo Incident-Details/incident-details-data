@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00030",
+  "state": "published",
+  "source": {
+    "key": "rl:payload:springer",
+    "hash": "8c01118fbaa4cb321e5abb4c35111d4840e680f685ed9907efc275b45436e92f"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "payload"
+  ],
+  "victim": {
+    "name": "Springer GmbH"
+  },
+  "actorNames": [
+    "Payload"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52261",
+      "name": "Springer GmbH"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01398",
+      "name": "Payload",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "payload|Springer GmbH"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/payload"
+  ],
+  "texts": {
+    "en": {
+      "title": "Springer GmbH ransomware attack (Payload, 2027)",
+      "summary": "Springer GmbH was named on the Payload data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Springer GmbH (Payload, 2027)",
+      "summary": "Springer GmbH a été désigné sur le site de fuite (extorsion) du groupe Payload le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:19.413Z",
+  "updatedAt": "2027-01-02T05:49:19.413Z"
+}

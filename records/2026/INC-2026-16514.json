@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-16514",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-31-virginia-department-of-social-services",
+    "hash": "4a572aba0e916fc9b0dc71f36a58393647404280ea7c859c624d3746f3b770e5"
+  },
+  "disclosedOn": "2026-12-31",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-31",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial",
+    "disrupted": true,
+    "service": "degraded",
+    "reach": "regional"
+  },
+  "victim": {
+    "name": "Virginia Department of Social Services"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52235",
+      "name": "Virginia Department of Social Services"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/virginia-cyber-state-of-emergency-social-services/?utm_source=rss",
+    "https://www.dss.virginia.gov/security/",
+    "https://www.governor.virginia.gov/media/governorvirginiagov/governor-of-virginia/pdf/eo/eo-27-declaration-of-a-state-of-emergency-due-to-escalating-cyber-threats.pdf"
+  ],
+  "texts": {
+    "en": {
+      "title": "Virginia Department of Social Services: EBT card data accessed",
+      "summary": "The Virginia Department of Social Services (VDSS) said a cyberattack affected several of its systems and applications and that SNAP EBT card information and personal information of some Virginians were accessed; it is still working out which records and is notifying affected SNAP participants by email and post (VDSS security page, updated 1 January 2027). Most systems are back, others return in phases, and January TANF cash benefits are paid one day late. Governor Abigail Spanberger declared a state of emergency on 31 December (Executive Order 27), citing attacks on state systems on 24 and 25 December and calling up the National Guard, DysruptionHub reported; no count or attacker has been given."
+    },
+    "fr": {
+      "title": "Services sociaux de Virginie : données de cartes EBT consultées",
+      "summary": "Le département des services sociaux de Virginie (VDSS) a indiqué qu'une cyberattaque avait touché plusieurs de ses systèmes et applications et que des informations de cartes EBT du programme SNAP ainsi que des données personnelles de certains Virginiens avaient été consultées ; il cherche encore à établir quels dossiers sont concernés et prévient les bénéficiaires touchés par courriel et par courrier (page sécurité du VDSS, mise à jour le 1er janvier 2027). La plupart des systèmes sont rétablis, les autres reviennent par étapes, et les aides en espèces TANF de janvier sont versées avec un jour de retard. La gouverneure Abigail Spanberger a déclaré l'état d'urgence le 31 décembre (décret 27), en invoquant des attaques contre des systèmes de l'État les 24 et 25 décembre et en mobilisant la Garde nationale, selon DysruptionHub ; aucun nombre ni auteur n'a été communiqué."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:49.508Z",
+  "createdAt": "2027-01-02T05:48:49.508Z",
+  "updatedAt": "2027-01-02T05:48:49.508Z"
+}

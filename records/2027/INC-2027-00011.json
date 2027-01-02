@@ -1,0 +1,67 @@
+{
+  "id": "INC-2027-00011",
+  "state": "published",
+  "source": {
+    "key": "rl:blackledger:cevalogistics",
+    "hash": "87965d865bb8ea5d7296b2cdcda371520abee0688ecfe3b53862a7a4cb82c2c0"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "transportation"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "blackledger"
+  ],
+  "victim": {
+    "name": "CEVA Logistics"
+  },
+  "actorNames": [
+    "Blackledger"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-03405",
+      "name": "CEVA Logistics"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01662",
+      "name": "Blackledger",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "blackledger|CEVA Logistics"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/blackledger"
+  ],
+  "texts": {
+    "en": {
+      "title": "CEVA Logistics ransomware attack (Blackledger, 2027)",
+      "summary": "CEVA Logistics was named on the Blackledger data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre CEVA Logistics (Blackledger, 2027)",
+      "summary": "CEVA Logistics a été désigné sur le site de fuite (extorsion) du groupe Blackledger le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:18.079Z",
+  "updatedAt": "2027-01-02T05:49:44.805Z"
+}

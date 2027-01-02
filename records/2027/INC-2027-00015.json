@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00015",
+  "state": "published",
+  "source": {
+    "key": "rl:handsome-boy-hacking-club:fusionconnect",
+    "hash": "707e998935459123211a2fef9c076550f85dc15d6a4ffe1d048fbaef42a352db"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "handsomeboyhackingclub"
+  ],
+  "victim": {
+    "name": "FusionConnect"
+  },
+  "actorNames": [
+    "Handsome Boy Hacking Club"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52246",
+      "name": "FusionConnect"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01323",
+      "name": "Handsome Boy Hacking Club",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "handsome boy hacking club|FusionConnect"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/handsome%20boy%20hacking%20club"
+  ],
+  "texts": {
+    "en": {
+      "title": "FusionConnect ransomware attack (Handsome Boy Hacking Club, 2027)",
+      "summary": "FusionConnect was named on the Handsome Boy Hacking Club data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre FusionConnect (Handsome Boy Hacking Club, 2027)",
+      "summary": "FusionConnect a été désigné sur le site de fuite (extorsion) du groupe Handsome Boy Hacking Club le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:18.357Z",
+  "updatedAt": "2027-01-02T05:49:18.357Z"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "INC-2026-16503",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-30-baylor-scott-and-white-health",
+    "hash": "a6bf6f5d6da3e4c01894a2a0b64234077589011a74de548c7cad23589beb2922"
+  },
+  "disclosedOn": "2026-12-30",
+  "occurredOn": "2026-11-07",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "countries": [
+    "US"
+  ],
+  "figures": {
+    "peopleAffected": 7972996
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "special"
+  },
+  "victim": {
+    "name": "Baylor Scott & White Health"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52222",
+      "name": "Baylor Scott & White Health"
+    }
+  ],
+  "references": [
+    "https://www.hipaajournal.com/baylor-scott-white-health-data-breach/",
+    "https://www.cbsnews.com/texas/news/baylor-scott-white-data-breach-12-30-2026/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Baylor Scott & White Health: data of nearly 8 million Texans taken",
+      "summary": "Baylor Scott & White Health, the largest non-profit health system in Texas, reported to the Texas attorney general a breach affecting 7,972,996 Texas residents, HIPAA Journal and CBS Texas reported on 30 December 2026. It said an unauthorised third party accessed some of its computer systems between 7 and 11 November 2026 and took data, detected on 11 November; names, dates of birth, gender, race, ethnicity, contact details and Social Security numbers were involved, varying by person. The health system said its electronic health records were not accessed and patient care was not affected. A total of about 8.78 million including other states comes from a breach tracker and is not confirmed; no group has claimed the attack."
+    },
+    "fr": {
+      "title": "Baylor Scott & White Health : données de près de 8 millions de Texans volées",
+      "summary": "Baylor Scott & White Health, premier réseau hospitalier à but non lucratif du Texas, a déclaré au procureur général du Texas une violation touchant 7 972 996 habitants de l'État, ont rapporté HIPAA Journal et CBS Texas le 30 décembre 2026. Il indique qu'un tiers non autorisé a accédé à certains de ses systèmes informatiques entre le 7 et le 11 novembre 2026 et en a extrait des données, intrusion détectée le 11 novembre ; noms, dates de naissance, sexe, origine, coordonnées et numéros de sécurité sociale sont concernés, selon les personnes. Le réseau affirme que les dossiers médicaux électroniques n'ont pas été consultés et que les soins n'ont pas été touchés. Un total d'environ 8,78 millions de personnes, autres États compris, provient d'un site de suivi des fuites et n'est pas confirmé ; aucun groupe n'a revendiqué l'attaque."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:48.248Z",
+  "createdAt": "2027-01-02T05:48:48.248Z",
+  "updatedAt": "2027-01-02T05:48:48.248Z"
+}

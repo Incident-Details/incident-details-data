@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16502",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-latroupe",
+    "hash": "18cc1a84d955a1be2669e631ae1077e8873a954802de514a8a472f7f7e8d4747"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "accommodation-food"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Latroupe"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52221",
+      "name": "Latroupe"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#latroupe-2026-12-29",
+    "https://bonjourlafuite.eu.org/img/latroupe.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Latroupe: guests' booking data hit in attack on a technology provider",
+      "summary": "Hostel operator Latroupe told guests by email that one of its technology providers, which it did not name, had suffered a cyberattack on one of its servers that may have reached data linked to their bookings: names, email addresses, phone numbers and other contact details, booking numbers, arrival and departure dates and the establishment. Latroupe says the provider blocked access to the server once the incident was detected and that bookings stand, and warns that some guests have already received fraudulent WhatsApp messages citing their booking and asking for payment or card details. The notice, published by Bonjour la fuite on 29 December 2026, gives no date for the attack or number of guests affected."
+    },
+    "fr": {
+      "title": "Latroupe : des données de réservation touchées chez un prestataire technique",
+      "summary": "L'exploitant d'auberges de jeunesse Latroupe a informé ses clients par e-mail que l'un de ses prestataires technologiques, qu'il ne nomme pas, avait subi une cyberattaque visant l'un de ses serveurs et susceptible d'avoir touché des données liées à leur réservation : nom, prénom, adresse e-mail, numéro de téléphone et autres coordonnées, numéro de réservation, dates d'arrivée et de départ et établissement. Latroupe précise que le prestataire a bloqué l'accès au serveur dès la détection de l'incident et que les réservations sont maintenues, et signale que des clients ont déjà reçu sur WhatsApp des messages frauduleux mentionnant leur réservation et réclamant un paiement ou leurs coordonnées bancaires. La notification, publiée par Bonjour la fuite le 29 décembre 2026, ne donne ni la date de l'attaque ni le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:48.173Z",
+  "createdAt": "2027-01-02T05:48:48.173Z",
+  "updatedAt": "2027-01-02T05:48:48.173Z"
+}

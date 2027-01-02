@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-16487",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-icade-promotion",
+    "hash": "605a5faa90acba948b88e97bc77d03df95fea4d4b1af1e3c45a90792843158e2"
+  },
+  "eventKey": "chain:id-2026-12-24-kaliti",
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "real-estate"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Icade Promotion"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52207",
+      "name": "Icade Promotion"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-51671",
+      "name": "Kaliti"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15972",
+      "source": "https://frenchbreaches.com/alertes/icade-promotion-piratage-kaliti-fuite-donnees-immobilier-my8r8rswywkz1nmwya",
+      "createdAt": "2027-01-02T05:48:46.480Z"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/icade-promotion-piratage-kaliti-fuite-donnees-immobilier-my8r8rswywkz1nmwya"
+  ],
+  "texts": {
+    "en": {
+      "title": "Icade Promotion: home buyers' Kaliti logins copied at the provider",
+      "summary": "Property developer Icade Promotion emailed clients on 28 December 2026 that an unauthorised person had accessed a database of Kaliti, the platform it uses for new-home handovers and defect follow-up, and extracted part of it: email addresses, Kaliti login identifiers, passwords in encrypted form and possibly session tokens, FrenchBreaches reported. According to the notice, Kaliti detected the intrusion on the evening of 21 December and cut access within the hour; Icade says financial data, identity documents and sensitive data are not involved, and asks users to change their password. The number of clients affected has not been given."
+    },
+    "fr": {
+      "title": "Icade Promotion : des identifiants Kaliti d'acquéreurs copiés chez le prestataire",
+      "summary": "Le promoteur immobilier Icade Promotion a écrit à ses clients le 28 décembre 2026 qu'une personne non autorisée avait accédé à une base de données de Kaliti, la plateforme qu'il utilise pour la livraison des logements neufs et le suivi des réserves, et en avait extrait une partie : adresses e-mail, identifiants Kaliti, mots de passe sous forme chiffrée et peut-être des jetons de session, a rapporté FrenchBreaches. Selon la notification, Kaliti a détecté l'intrusion le 21 décembre au soir et coupé l'accès dans l'heure ; Icade précise que les données financières, les pièces d'identité et les données sensibles ne sont pas concernées et invite les utilisateurs à changer leur mot de passe. Le nombre de clients touchés n'a pas été communiqué."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:46.475Z",
+  "createdAt": "2027-01-02T05:48:46.476Z",
+  "updatedAt": "2027-01-02T05:48:46.476Z"
+}

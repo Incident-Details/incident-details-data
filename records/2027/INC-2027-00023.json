@@ -1,0 +1,67 @@
+{
+  "id": "INC-2027-00023",
+  "state": "published",
+  "source": {
+    "key": "rl:lockbit5:posteitaliane",
+    "hash": "ebedb248a1df9d0f0cacbe7986cac53c320dd0eb6aef8f3e9f2c8a06095d0276"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "IT"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "lockbit5"
+  ],
+  "victim": {
+    "name": "posteitaliane.it"
+  },
+  "actorNames": [
+    "LockBit"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52254",
+      "name": "posteitaliane.it"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00135",
+      "name": "LockBit",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "lockbit5|posteitaliane.it"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/lockbit5"
+  ],
+  "texts": {
+    "en": {
+      "title": "posteitaliane.it ransomware attack (LockBit, 2027)",
+      "summary": "posteitaliane.it was named on the LockBit data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre posteitaliane.it (LockBit, 2027)",
+      "summary": "posteitaliane.it a été désigné sur le site de fuite (extorsion) du groupe LockBit le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:18.912Z",
+  "updatedAt": "2027-01-02T05:49:44.807Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00037",
+  "state": "published",
+  "source": {
+    "key": "rl:the-gentlemen:movementmortgage",
+    "hash": "695d64a843f141273384731d54d607e155bcf24df3e2d9804418b2d71f06173c"
+  },
+  "disclosedOn": "2027-01-02",
+  "claim": {
+    "claimedOn": "2027-01-02"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "thegentlemen"
+  ],
+  "victim": {
+    "name": "Movement Mortgage"
+  },
+  "actorNames": [
+    "The Gentlemen"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-04860",
+      "name": "Movement Mortgage"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-00237",
+      "name": "The Gentlemen",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "the gentlemen|Movement Mortgage"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/the%20gentlemen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Movement Mortgage ransomware attack (TheGentlemen, 2027)",
+      "summary": "Movement Mortgage was named on the TheGentlemen data-leak (extortion) site on 2 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Movement Mortgage (TheGentlemen, 2027)",
+      "summary": "Movement Mortgage a été désigné sur le site de fuite (extorsion) du groupe TheGentlemen le 2 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-02T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:20.006Z",
+  "updatedAt": "2027-01-02T05:49:20.006Z"
+}

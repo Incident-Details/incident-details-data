@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16504",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-30-dr-max",
+    "hash": "9ed81883017180acd53a13a948201fad92aea18974110d2c41477829a7eda064"
+  },
+  "disclosedOn": "2026-12-30",
+  "occurredOn": "2026-12-28",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "RO"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Dr.Max"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52223",
+      "name": "Dr.Max"
+    }
+  ],
+  "references": [
+    "https://hotnews.ro/cel-mai-mare-lant-farmaceutic-din-romania-atacat-cibernetic-mesajul-transmis-de-companie-clientilor-2446016"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dr.Max Romania: customer and order data accessed",
+      "summary": "Dr.Max, Romania's largest pharmacy chain, emailed customers on the evening of 30 December 2026 that unauthorised outsiders had got into its systems during the night of 28 to 29 December and were shut out around midday on 29 December (HotNews). The company said customer data, orders, shopping-cart contents and discount information were accessed, but, on a preliminary assessment, not personal numeric codes, passwords or payment data; it revoked the key used to get in and corrected a protection setting. Dr.Max notified the national cybersecurity directorate (DNSC) and the data protection authority (ANSPDCP), warned of scams citing real orders, and gave no number of customers affected."
+    },
+    "fr": {
+      "title": "Dr.Max Roumanie : données de clients et de commandes consultées",
+      "summary": "Dr.Max, première chaîne de pharmacies de Roumanie, a écrit à ses clients le soir du 30 décembre 2026 que des personnes extérieures non autorisées s'étaient introduites dans ses systèmes dans la nuit du 28 au 29 décembre et en avaient été écartées vers midi le 29 (HotNews). Selon l'entreprise, des données de clients, des commandes, le contenu de paniers et des informations de remises ont été consultés, mais pas, d'après une première évaluation, les codes numériques personnels, mots de passe ni données de paiement ; elle a révoqué la clé utilisée pour l'intrusion et corrigé un paramètre de protection. Dr.Max a prévenu la direction nationale de cybersécurité (DNSC) et l'autorité de protection des données (ANSPDCP), met en garde contre des escroqueries citant de vraies commandes et n'a pas donné le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:48.329Z",
+  "createdAt": "2027-01-02T05:48:48.329Z",
+  "updatedAt": "2027-01-02T05:48:48.329Z"
+}

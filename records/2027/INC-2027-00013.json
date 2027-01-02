@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00013",
+  "state": "published",
+  "source": {
+    "key": "rl:eclipse:rishabhinstruments",
+    "hash": "712ad30c418c4c396d3f84a5f49bf3b9bbcb3a4d1a2eed7af81063dfe0d0d3ce"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "eclipse"
+  ],
+  "victim": {
+    "name": "Rishabh Instruments Pvt"
+  },
+  "actorNames": [
+    "Eclipse"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52244",
+      "name": "Rishabh Instruments Pvt"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01444",
+      "name": "Eclipse",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "eclipse|Rishabh Instruments Pvt"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/eclipse"
+  ],
+  "texts": {
+    "en": {
+      "title": "Rishabh Instruments Pvt ransomware attack (Eclipse, 2027)",
+      "summary": "Rishabh Instruments Pvt was named on the Eclipse data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Rishabh Instruments Pvt (Eclipse, 2027)",
+      "summary": "Rishabh Instruments Pvt a été désigné sur le site de fuite (extorsion) du groupe Eclipse le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:18.217Z",
+  "updatedAt": "2027-01-02T05:49:18.217Z"
+}

@@ -1,0 +1,53 @@
+{
+  "id": "INC-2026-16495",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-audiophonics",
+    "hash": "587a5413e3ae2f81e32b11b9c1641167c2c87873eb9c68c4daf744be5d192aa0"
+  },
+  "disclosedOn": "2026-12-29",
+  "occurredOn": "2026-12-21",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Audiophonics"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52214",
+      "name": "Audiophonics"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#audiophonics-2026-12-29",
+    "https://bonjourlafuite.eu.org/img/audiophonics.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "Audiophonics: online audio shop intrusion copies customer data",
+      "summary": "French online audio equipment retailer Audiophonics told customers by email that its web shop was intruded on 21 December 2026 and that some personal data was copied: names, titles, email addresses, sign-up dates, newsletter subscriptions and, for buyers, order histories with products, amounts, dates and payment method. It says addresses, phone numbers, dates of birth, company details and messages to customer service were exposed without any copy being found, and that for card payments only the first six and last four digits and the expiry date were accessible, while full card numbers and security codes never reach it. The notice, published by Bonjour la fuite on 29 December, gives no number of customers affected."
+    },
+    "fr": {
+      "title": "Audiophonics : intrusion sur la boutique en ligne, des données clients copiées",
+      "summary": "Le site français de vente de matériel audio Audiophonics a informé ses clients par e-mail que sa boutique en ligne avait subi une intrusion le 21 décembre 2026 et que certaines données personnelles avaient été copiées : nom, prénom, civilité, adresse e-mail, date d'inscription, abonnement à la lettre d'information et, pour les acheteurs, historique des commandes (produits, montants, dates, mode de paiement). Selon l'entreprise, les adresses, téléphones, dates de naissance, informations de société et messages au service client ont été exposés sans copie constatée, et pour les paiements par carte seuls les six premiers et quatre derniers chiffres ainsi que la date d'expiration étaient accessibles, le numéro complet et le cryptogramme ne lui parvenant jamais. La notification, publiée par Bonjour la fuite le 29 décembre, ne donne pas le nombre de clients concernés."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:47.545Z",
+  "createdAt": "2027-01-02T05:48:47.545Z",
+  "updatedAt": "2027-01-02T05:48:47.545Z"
+}

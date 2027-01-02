@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00026",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:axasigorta",
+    "hash": "448f047bfa40388592e28d208f1734e45456189c9de38ccbe4d6cbb88098444a"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "AXA Sigorta"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52257",
+      "name": "AXA Sigorta"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|AXA Sigorta"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "AXA Sigorta ransomware attack (Wasp, 2027)",
+      "summary": "AXA Sigorta was named on the Wasp data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre AXA Sigorta (Wasp, 2027)",
+      "summary": "AXA Sigorta a été désigné sur le site de fuite (extorsion) du groupe Wasp le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:19.121Z",
+  "updatedAt": "2027-01-02T05:49:19.121Z"
+}

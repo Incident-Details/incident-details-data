@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00012",
+  "state": "published",
+  "source": {
+    "key": "rl:eclipse:yti",
+    "hash": "9ea04ec8a63d99fd09c48af041868458185e53f0ff764acfe73e464729d7b3fa"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "eclipse"
+  ],
+  "victim": {
+    "name": "YTI"
+  },
+  "actorNames": [
+    "Eclipse"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52243",
+      "name": "YTI"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01444",
+      "name": "Eclipse",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "eclipse|YTI"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/eclipse"
+  ],
+  "texts": {
+    "en": {
+      "title": "YTI ransomware attack (Eclipse, 2027)",
+      "summary": "YTI was named on the Eclipse data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre YTI (Eclipse, 2027)",
+      "summary": "YTI a été désigné sur le site de fuite (extorsion) du groupe Eclipse le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:18.148Z",
+  "updatedAt": "2027-01-02T05:49:18.148Z"
+}

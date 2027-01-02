@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00007",
+  "state": "published",
+  "source": {
+    "key": "rl:osiris2026:carringtoncollegesgroup",
+    "hash": "fec7248dc40fcafd2c8f52fcf8419110718fb91ddacdac0c8a6a7862c55f9e2c"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "osiris2026"
+  ],
+  "victim": {
+    "name": "Carrington Colleges Group"
+  },
+  "actorNames": [
+    "Osiris"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52239",
+      "name": "Carrington Colleges Group"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01389",
+      "name": "Osiris",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "osiris2026|Carrington Colleges Group"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/osiris2026"
+  ],
+  "texts": {
+    "en": {
+      "title": "Carrington Colleges Group ransomware attack (Osiris, 2027)",
+      "summary": "Carrington Colleges Group was named on the Osiris data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Carrington Colleges Group (Osiris, 2027)",
+      "summary": "Carrington Colleges Group a été désigné sur le site de fuite (extorsion) du groupe Osiris le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:17.801Z",
+  "updatedAt": "2027-01-02T05:49:17.801Z"
+}

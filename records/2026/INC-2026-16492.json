@@ -1,0 +1,70 @@
+{
+  "id": "INC-2026-16492",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-mindlogic",
+    "hash": "fb6b73b1d6c5a36483b86be41c92a5eed7fdd6ac1de2ddb76d7c5917052c8b34"
+  },
+  "eventKey": "chain:id-2026-12-25-naver-cloud",
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-22",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Mindlogic"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52212",
+      "name": "Mindlogic"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-49570",
+      "name": "NAVER Cloud"
+    }
+  ],
+  "links": [
+    {
+      "type": "downstream-of",
+      "to": "INC-2026-15886",
+      "source": "https://www.dailysecu.com/news/articleView.html?idxno=210558",
+      "createdAt": "2027-01-02T05:48:47.207Z"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210558"
+  ],
+  "texts": {
+    "en": {
+      "title": "Mindlogic: university AI platform's cloud credentials exposed at Naver Cloud",
+      "summary": "Mindlogic, which supplies a multi-LLM generative AI service to more than 100 Korean universities, was notified by Naver Cloud on 24 December 2026 that authentication data and credentials stored in its Kubernetes cluster's configuration store, along with email addresses and mobile numbers, had been exposed in the 22 December breach of Naver Cloud's public-sector Kubernetes service, according to DailySecu, which obtained the notice. Mindlogic acknowledged the notice, replaced its cloud integration key that night and rotated core credentials by the early hours of 25 December. It said its review of logs found no leak of members' personal data or AI chat records, which are held in a separate internal database."
+    },
+    "fr": {
+      "title": "Mindlogic : identifiants cloud d'une plateforme d'IA universitaire exposés chez Naver Cloud",
+      "summary": "Mindlogic, qui fournit un service d'IA générative multi-modèles à plus de 100 universités coréennes, a été prévenue par Naver Cloud le 24 décembre 2026 que des données d'authentification et des identifiants conservés dans le magasin de configuration de son cluster Kubernetes, ainsi que des adresses électroniques et numéros de portable, avaient été exposés lors de l'intrusion du 22 décembre dans le service Kubernetes de Naver Cloud pour le secteur public, selon DailySecu, qui a obtenu la notification. Mindlogic a pris acte de l'avis, remplacé sa clé d'intégration cloud le soir même et renouvelé ses principaux identifiants dans la nuit du 25 décembre. Elle a dit que l'examen de ses journaux ne montrait aucune fuite des données personnelles des membres ni des conversations avec l'IA, conservées dans une base interne distincte."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:47.201Z",
+  "createdAt": "2027-01-02T05:48:47.202Z",
+  "updatedAt": "2027-01-02T05:48:47.202Z"
+}

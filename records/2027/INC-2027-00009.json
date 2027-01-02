@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00009",
+  "state": "published",
+  "source": {
+    "key": "rl:blackledger:easyship",
+    "hash": "d18ff2bf32d452f60b7135b6df184c1125049ebb502b03cd13d1c34bbacd1c4b"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "blackledger"
+  ],
+  "victim": {
+    "name": "EasyShip"
+  },
+  "actorNames": [
+    "Blackledger"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52241",
+      "name": "EasyShip"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01662",
+      "name": "Blackledger",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "blackledger|EasyShip"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/blackledger"
+  ],
+  "texts": {
+    "en": {
+      "title": "EasyShip ransomware attack (Blackledger, 2027)",
+      "summary": "EasyShip was named on the Blackledger data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre EasyShip (Blackledger, 2027)",
+      "summary": "EasyShip a été désigné sur le site de fuite (extorsion) du groupe Blackledger le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:17.940Z",
+  "updatedAt": "2027-01-02T05:49:17.940Z"
+}

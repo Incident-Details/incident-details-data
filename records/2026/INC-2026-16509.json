@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16509",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-30-mieterinnen-und-mieterverband-deutschschweiz",
+    "hash": "c8b3b42fb1e911335267dd5cebe5f636781ddb42c704db40c3e3e88950cb23c2"
+  },
+  "disclosedOn": "2026-12-30",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "other-services"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Mieterinnen- und Mieterverband Deutschschweiz"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52228",
+      "name": "Mieterinnen- und Mieterverband Deutschschweiz"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/schweiz/digital/950065255-cyberangriff-auf-den-mieterverband-auch-iban-nummern-gestohlen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Swiss tenants' association MV: members' data and IBANs stolen",
+      "summary": "The Mieterinnen- und Mieterverband Deutschschweiz (MV), the Zurich-based umbrella body of German-speaking Switzerland's tenants' associations, reported on 30 December 2026 that unknown persons had gained access to its systems overnight and stolen personal data (watson). According to the association, names, addresses, email addresses, phone numbers, membership details and IBAN numbers recorded since 2023 were taken, donors' data included, while online account passwords and legal-advice files were not affected as far as it knows. The MV said it had reported the incident to the Federal Data Protection and Information Commissioner, that no more data was leaving its systems, and warned members of fraud attempts; it gave no number of people affected."
+    },
+    "fr": {
+      "title": "Association suisse de locataires MV : données et IBAN de membres volés",
+      "summary": "Le Mieterinnen- und Mieterverband Deutschschweiz (MV), l'organisation faîtière zurichoise des associations de locataires de Suisse alémanique, a annoncé le 30 décembre 2026 que des inconnus avaient accédé à ses systèmes pendant la nuit et dérobé des données personnelles (watson). Selon l'association, les noms, adresses, adresses électroniques, numéros de téléphone, informations d'adhésion et numéros IBAN enregistrés depuis 2023 ont été volés, y compris ceux de donateurs, tandis que les mots de passe des comptes en ligne et les dossiers de conseil juridique ne seraient pas touchés en l'état de ses connaissances. Le MV dit avoir signalé l'incident au Préposé fédéral à la protection des données et à la transparence, qu'aucune donnée ne sort plus de ses systèmes, et met ses membres en garde contre des tentatives de fraude ; il n'a pas donné de nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:48.747Z",
+  "createdAt": "2027-01-02T05:48:48.747Z",
+  "updatedAt": "2027-01-02T05:48:48.747Z"
+}

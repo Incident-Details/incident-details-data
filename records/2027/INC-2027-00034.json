@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00034",
+  "state": "published",
+  "source": {
+    "key": "rl:h4x0r-laab:y",
+    "hash": "d683f990dae19eb76fd422d31d9a9a37147596d776ff255181f348775111f4b4"
+  },
+  "disclosedOn": "2027-01-02",
+  "claim": {
+    "claimedOn": "2027-01-02"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "h4x0rlaab"
+  ],
+  "victim": {
+    "name": "Y.CO"
+  },
+  "actorNames": [
+    "h4x0r LAaB"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52265",
+      "name": "Y.CO"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01611",
+      "name": "h4x0r LAaB",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "h4x0r laab|Y.CO (moodboard PII + gated inventory exposure)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/h4x0r%20laab"
+  ],
+  "texts": {
+    "en": {
+      "title": "Y.CO ransomware attack (h4x0r LAaB, 2027)",
+      "summary": "Y.CO was named on the h4x0r LAaB data-leak (extortion) site on 2 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Y.CO (h4x0r LAaB, 2027)",
+      "summary": "Y.CO a été désigné sur le site de fuite (extorsion) du groupe h4x0r LAaB le 2 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-02T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:19.759Z",
+  "updatedAt": "2027-01-02T05:49:19.759Z"
+}

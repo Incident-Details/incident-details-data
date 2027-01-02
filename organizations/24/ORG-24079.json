@@ -3,6 +3,29 @@
   "kind": "organization",
   "slug": "harvard-university",
   "name": "Harvard University",
+  "description": "Private university in Cambridge, Massachusetts",
+  "externalIds": {
+    "wikidata": "Q13371"
+  },
+  "relations": [
+    {
+      "type": "subsidiary-of",
+      "to": "ORG-06963",
+      "source": "https://www.wikidata.org/wiki/Q13371",
+      "createdAt": "2027-01-02T05:50:10.280Z"
+    }
+  ],
+  "registry": [
+    {
+      "registry": "wikidata",
+      "identifier": "Q13371",
+      "legalName": "Harvard University",
+      "country": "US",
+      "status": "accepted",
+      "note": "same name, same country, only item",
+      "checkedAt": "2027-01-02T05:50:08.189Z"
+    }
+  ],
   "createdAt": "2026-12-01T13:32:02.977Z",
-  "updatedAt": "2026-12-01T13:32:02.977Z"
+  "updatedAt": "2027-01-02T05:50:08.187Z"
 }

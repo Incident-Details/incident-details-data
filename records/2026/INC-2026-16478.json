@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16478",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-23-japan-football-association",
+    "hash": "a3d6041c97d25ca5538ab7258a07fe24cd687813054d3a6330a7210e46ca8d77"
+  },
+  "disclosedOn": "2026-12-23",
+  "confirmedOn": "2026-12-23",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "vulnerability-exploit"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Japan Football Association"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-51146",
+      "name": "Japan Football Association"
+    }
+  ],
+  "references": [
+    "https://www.jfa.jp/news/00037203/",
+    "https://scan.netsecurity.ne.jp/article/2026/12/29/57191.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Japan Football Association: shared server breached, press and coach data leaked",
+      "summary": "The Japan Football Association said on 23 December 2026 that on 9 December it found a third party had exploited a vulnerability in a server hosting several of its services: the press-only JFA Media Channel, the e-learning service for registered coaches, a closed referee-materials site and a retired content-management tool. It confirmed the leak of email addresses, some with hashed passwords, of 10 Media Channel applicants, 193 referee registration numbers, 4 coach registration numbers, 4 group email addresses including a vendor's, and 3 email addresses from the CMS tool; the email addresses and hashed passwords of about 4,200 registered Media Channel users may also have been exposed. The JFA shut the server down, keeps the Media Channel offline and reported the incident to the Personal Information Protection Commission; this is separate from the October attack on its JFA Passport app."
+    },
+    "fr": {
+      "title": "Fédération japonaise de football : un serveur partagé piraté, données de presse et d'entraîneurs divulguées",
+      "summary": "La Fédération japonaise de football (JFA) a indiqué le 23 décembre 2026 avoir constaté le 9 décembre qu'un tiers avait exploité une vulnérabilité d'un serveur hébergeant plusieurs de ses services : le JFA Media Channel réservé à la presse, la formation en ligne des entraîneurs agréés, un site de supports pour arbitres fermé et un ancien outil de gestion de contenu. Elle a confirmé la fuite des adresses électroniques, parfois accompagnées de mots de passe hachés, de 10 demandeurs d'accès au Media Channel, de 193 numéros d'arbitres, de 4 numéros d'entraîneurs, de 4 adresses de groupe dont celle d'un prestataire et de 3 adresses issues de l'outil de gestion ; les adresses et mots de passe hachés d'environ 4 200 utilisateurs inscrits au Media Channel ont pu aussi être exposés. La JFA a arrêté le serveur, maintient le Media Channel hors ligne et a déclaré l'incident à la Commission de protection des informations personnelles ; cet incident est distinct de l'attaque d'octobre contre son application JFA Passport."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:45.598Z",
+  "createdAt": "2027-01-02T05:48:45.598Z",
+  "updatedAt": "2027-01-02T05:48:45.598Z"
+}

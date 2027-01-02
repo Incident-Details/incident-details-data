@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00010",
+  "state": "published",
+  "source": {
+    "key": "rl:blackledger:dachser",
+    "hash": "a8784091a67db5a617b508490870c1ca6c824e63ea7521d7d371b5cc7d677a5b"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "blackledger"
+  ],
+  "victim": {
+    "name": "Dachser"
+  },
+  "actorNames": [
+    "Blackledger"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52242",
+      "name": "Dachser"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01662",
+      "name": "Blackledger",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "blackledger|Dachser"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/blackledger"
+  ],
+  "texts": {
+    "en": {
+      "title": "Dachser ransomware attack (Blackledger, 2027)",
+      "summary": "Dachser was named on the Blackledger data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre Dachser (Blackledger, 2027)",
+      "summary": "Dachser a été désigné sur le site de fuite (extorsion) du groupe Blackledger le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:18.012Z",
+  "updatedAt": "2027-01-02T05:49:18.012Z"
+}

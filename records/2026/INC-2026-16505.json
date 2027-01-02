@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16505",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-30-efteling",
+    "hash": "5e2c359293eb711957e883f48d33ccc49f9fc56be13a94a4ce3947eda313d0a7"
+  },
+  "disclosedOn": "2026-12-30",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "NL"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Efteling"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52224",
+      "name": "Efteling"
+    }
+  ],
+  "references": [
+    "https://www.security.nl/posting/968010/Efteling+getroffen+door+datalek%2C+persoonsgegevens+bezoekers+gestolen?channel=rss",
+    "https://www.efteling.com/en/press/important-information-about-a-data-breach/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Efteling: ticket buyers' and contacts' personal data copied",
+      "summary": "Dutch theme park Efteling announced on 30 December 2026 that unauthorised people had got into part of its systems and copied personal data, which it discovered on 21 December and shut off at once (its statement; Security.NL). The data, which varies per person, covers guests who bought tickets and employees or business contacts invited to meetings or events: names, initials, addresses and email addresses and, according to its questions and answers, phone numbers; passwords, payment details and recent bookings are not involved. Efteling reported the breach to the Dutch Data Protection Authority, notified those affected by email, said it saw no sign of misuse so far and gave no number of people affected."
+    },
+    "fr": {
+      "title": "Efteling : des données personnelles d'acheteurs de billets et de contacts copiées",
+      "summary": "Le parc d'attractions néerlandais Efteling a annoncé le 30 décembre 2026 que des personnes non autorisées avaient pénétré une partie de ses systèmes et copié des données personnelles, ce qu'il a découvert le 21 décembre avant de couper aussitôt l'accès (son communiqué ; Security.NL). Ces données, variables selon les personnes, concernent des visiteurs ayant acheté des billets ainsi que des salariés ou contacts professionnels invités à des réunions ou événements : noms, initiales, adresses et adresses électroniques et, selon sa foire aux questions, numéros de téléphone ; mots de passe, données de paiement et réservations récentes ne sont pas concernés. Efteling a notifié l'autorité néerlandaise de protection des données, prévenu les personnes touchées par courriel, dit n'avoir constaté aucun signe d'utilisation abusive à ce stade et n'a pas donné le nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:48.413Z",
+  "createdAt": "2027-01-02T05:48:48.413Z",
+  "updatedAt": "2027-01-02T05:48:48.413Z"
+}

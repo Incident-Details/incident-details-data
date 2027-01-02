@@ -1,0 +1,59 @@
+{
+  "id": "INC-2026-16488",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-japan-external-trade-organization",
+    "hash": "c206645229b0f27900584ff659a8521e477e1cdb6ca712cdae62f56165d343b9"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-20",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "JP"
+  ],
+  "figures": {
+    "peopleAffected": 29122
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Japan External Trade Organization"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50958",
+      "name": "Japan External Trade Organization"
+    }
+  ],
+  "references": [
+    "https://www.dailysecu.com/news/articleView.html?idxno=210560"
+  ],
+  "texts": {
+    "en": {
+      "title": "JETRO: survey contractor hacked, data of 29,122 people and 6,358 firms leaked",
+      "summary": "The Japan External Trade Organization (JETRO) announced on 28 December 2026 that the server of an outside contractor running its 2026 survey of Japanese companies operating abroad had been accessed without authorisation on 20 and 21 December, according to DailySecu. The personal data of 29,122 people leaked, including contact names, job titles, email addresses, phone numbers and survey-site login passwords, along with the answers of 6,358 companies covering sales size, company and factory addresses, staff numbers, parent companies and products. JETRO did not name the contractor; the incident is distinct from the breach of its customer-details page disclosed on 10 December."
+    },
+    "fr": {
+      "title": "JETRO : un sous-traitant d'enquête piraté, données de 29 122 personnes et 6 358 entreprises",
+      "summary": "L'Organisation japonaise du commerce extérieur (JETRO) a annoncé le 28 décembre 2026 que le serveur d'un prestataire chargé de son enquête 2026 sur les entreprises japonaises implantées à l'étranger avait fait l'objet d'accès non autorisés les 20 et 21 décembre, selon DailySecu. Les données personnelles de 29 122 personnes ont fuité, dont les noms des interlocuteurs, leurs fonctions, adresses électroniques, numéros de téléphone et mots de passe du site d'enquête, ainsi que les réponses de 6 358 entreprises : chiffre d'affaires, adresses des sièges et usines, effectifs, maisons mères et produits. JETRO n'a pas nommé le prestataire ; l'incident est distinct de l'intrusion dans sa page de gestion des coordonnées clients révélée le 10 décembre."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:46.643Z",
+  "createdAt": "2027-01-02T05:48:46.643Z",
+  "updatedAt": "2027-01-02T05:48:46.643Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16482",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-27-twimmo",
+    "hash": "aae1bfe549e0badc482c528c98f2505912c66919defbc0b2ae3b0d85305d41ea"
+  },
+  "disclosedOn": "2026-12-27",
+  "claim": {
+    "claimedOn": "2026-12-27"
+  },
+  "classification": {
+    "confidence": "reported",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Twimmo"
+  },
+  "actorNames": [
+    "Chimera"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52202",
+      "name": "Twimmo"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01273",
+      "name": "Chimera",
+      "basis": "self-claimed",
+      "source": "https://www.cyberattaque.org/twimmo-12-million-de-donnees-immobilieres-en-fuite/"
+    }
+  ],
+  "references": [
+    "https://www.cyberattaque.org/twimmo-12-million-de-donnees-immobilieres-en-fuite/",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeXFqUlRISWF3WGFLbWdHZk9maFF0ZHYyRHJaME5kcHF4N3YyVktubWNhVUs5TmtVMXZ4bndESDZxeFhOY0FXYTlpNTM4cmFURU16NmhQQm1kSWRhSE1EOUowUEdYckx2SWFhMlp2b3UxWU1CNkJOdlp3dkNfZDRGMHg1ZUJEcHc?oc=5"
+  ],
+  "texts": {
+    "en": {
+      "title": "Twimmo: real-estate software data offered for sale on a forum",
+      "summary": "A criminal using the name Chimera offered for sale on PwnForums on 27 December 2026 a database attributed to Twimmo, an Antibes-based publisher of software and websites for estate agents, claiming about 1.2 million records, hundreds of thousands of phone numbers and email addresses and some 2,000 documents. Cyberattaque.org, which examined a sample of about 1,000 records released with the claim, found owners' and buyers' contact details, confidential property files with prices, mandates and internal notes, and activity logs up to November 2026, and identified several agencies using the software. As of 28 December Twimmo had made no public statement; the claimed volumes, the cause and the number of people affected are unconfirmed."
+    },
+    "fr": {
+      "title": "Twimmo : des données d'un éditeur de logiciels immobiliers mises en vente",
+      "summary": "Un cybercriminel se faisant appeler Chimera a mis en vente sur PwnForums le 27 décembre 2026 une base de données qu'il attribue à Twimmo, éditeur antibois de logiciels et de sites pour agences immobilières, en revendiquant environ 1,2 million d'enregistrements, des centaines de milliers de numéros de téléphone et d'adresses e-mail et quelque 2 000 documents. Cyberattaque.org, qui a examiné un échantillon d'environ 1 000 enregistrements diffusé avec la revendication, y a trouvé des coordonnées de propriétaires et d'acquéreurs, des fiches de biens confidentielles avec prix, mandats et notes internes, et des journaux d'activité allant jusqu'à novembre 2026, et a identifié plusieurs agences utilisatrices du logiciel. Au 28 décembre, Twimmo ne s'était pas exprimé publiquement ; les volumes revendiqués, la cause et le nombre de personnes touchées ne sont pas confirmés."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:45.929Z",
+  "createdAt": "2027-01-02T05:48:45.930Z",
+  "updatedAt": "2027-01-02T05:48:45.930Z"
+}

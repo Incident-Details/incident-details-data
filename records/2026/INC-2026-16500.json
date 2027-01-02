@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16500",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-harvard-university",
+    "hash": "b404e0fe2d609a6b6d6996823ece6dcc44a5dc60eb98e3d9e560acd81b027c45"
+  },
+  "disclosedOn": "2026-12-29",
+  "occurredOn": "2026-12-22",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "disruption"
+  },
+  "sectors": [
+    "education"
+  ],
+  "countries": [
+    "US"
+  ],
+  "harm": {
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Harvard University"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-24079",
+      "name": "Harvard University"
+    }
+  ],
+  "references": [
+    "https://dysruptionhub.com/harvard-research-computing-cyberattack/?utm_source=rss",
+    "https://www.thecrimson.com/article/2026/12/29/harvard-research-shutdown-cybersecurity/"
+  ],
+  "texts": {
+    "en": {
+      "title": "Harvard takes research computing and Dataverse offline",
+      "summary": "Harvard took its Dataverse research data repository offline on 22 December 2026 and disabled the FAS Research Computing account portal and about a dozen research sites over the next two days; Research Computing reported unauthorised password-reset and brute-force login attempts that locked users out of file systems and other services, and said it found no signs of compromise, The Harvard Crimson reported on 29 December. A university spokesperson said the systems were taken offline as a precaution during the winter recess. Dataverse reopened read-only by 29 December, with fuller restoration expected from the week of 4 January (DysruptionHub); no data loss has been reported."
+    },
+    "fr": {
+      "title": "Harvard coupe ses services de calcul scientifique et Dataverse",
+      "summary": "Harvard a mis hors ligne son entrepôt de données de recherche Dataverse le 22 décembre 2026, puis désactivé le portail de comptes de FAS Research Computing et une douzaine de sites de recherche dans les deux jours suivants ; Research Computing a signalé des tentatives non autorisées de réinitialisation de mots de passe et de connexion par force brute qui ont bloqué l'accès des utilisateurs aux systèmes de fichiers et à d'autres services, et dit n'avoir trouvé aucun signe de compromission, selon The Harvard Crimson du 29 décembre. Un porte-parole de l'université a expliqué que les systèmes avaient été coupés par précaution pendant les vacances d'hiver. Dataverse a rouvert en lecture seule le 29 décembre, un rétablissement plus large étant attendu à partir de la semaine du 4 janvier (DysruptionHub) ; aucune perte de données n'a été signalée."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:48.019Z",
+  "createdAt": "2027-01-02T05:48:48.019Z",
+  "updatedAt": "2027-01-02T05:48:48.019Z"
+}

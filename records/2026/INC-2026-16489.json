@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16489",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-kddi-france",
+    "hash": "9a011024c5bc9f5fbdddbe60a1a11018a938dd929685298de3caf5dca1cd4f42"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-25",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "KDDI France"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52209",
+      "name": "KDDI France"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#kddi-france-2026-12-25",
+    "https://bonjourlafuite.eu.org/img/kddi-france.png",
+    "https://frenchbreaches.com/alertes/kddi-france-cyberattaque-piratage-donnees-connexion-clients-my8r7l4t7inw1zr44rn"
+  ],
+  "texts": {
+    "en": {
+      "title": "KDDI France: intruder gains admin rights and copies password hashes",
+      "summary": "KDDI France, the Paris-based cloud, hosting and cybersecurity subsidiary of Japan's KDDI, told its business customers in a data-breach notice dated 28 December 2026 that an unauthorised party reached its pre-production environment and on 25 December briefly held administrator rights over its main production domain, its main virtualisation platform and its backup server. The company says the password hashes and authentication secrets of every account in that domain were copied, including those of customer users with access to its platforms, as was the database of its support-ticket tool holding messages exchanged with customers; passwords were not obtained in clear text, and exfiltration outside its systems had not been established but could not be ruled out. It has not given a number of people or records affected (notice published by Bonjour la fuite and reported by FrenchBreaches)."
+    },
+    "fr": {
+      "title": "KDDI France : un intrus obtient des droits d'administrateur et copie des empreintes de mots de passe",
+      "summary": "KDDI France, filiale parisienne du japonais KDDI spécialisée dans le cloud, l'hébergement et la cybersécurité, a indiqué à ses clients professionnels dans une notification de violation de données datée du 28 décembre 2026 qu'un tiers non autorisé avait pénétré son environnement de préproduction puis, le 25 décembre, détenu temporairement des droits d'administrateur sur son domaine principal de production, sa principale plateforme de virtualisation et son serveur de sauvegarde. L'entreprise affirme que les empreintes de mots de passe et les secrets d'authentification de tous les comptes de ce domaine ont été copiés, y compris ceux des utilisateurs clients ayant accès à ses plateformes, ainsi que la base de son outil de tickets de support contenant les échanges avec les clients ; les mots de passe n'ont pas été obtenus en clair, et une exfiltration hors de ses systèmes n'était pas établie mais ne pouvait être exclue. Aucun nombre de personnes ou d'enregistrements n'a été communiqué (notification publiée par Bonjour la fuite et relayée par FrenchBreaches)."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:46.720Z",
+  "createdAt": "2027-01-02T05:48:46.721Z",
+  "updatedAt": "2027-01-02T05:48:46.721Z"
+}

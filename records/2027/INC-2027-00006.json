@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00006",
+  "state": "published",
+  "source": {
+    "key": "rl:wasp:apihealthcare",
+    "hash": "0002937fe27f0574b4a684e32c63a8de3f4aa3c3d6bfebe025381f72bdbb456b"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "healthcare"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "wasp"
+  ],
+  "victim": {
+    "name": "API Healthcare"
+  },
+  "actorNames": [
+    "Wasp"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52238",
+      "name": "API Healthcare"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01654",
+      "name": "Wasp",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "wasp|API Healthcare (Symplr)"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/wasp"
+  ],
+  "texts": {
+    "en": {
+      "title": "API Healthcare ransomware attack (Wasp, 2027)",
+      "summary": "API Healthcare was named on the Wasp data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre API Healthcare (Wasp, 2027)",
+      "summary": "API Healthcare a été désigné sur le site de fuite (extorsion) du groupe Wasp le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:17.732Z",
+  "updatedAt": "2027-01-02T05:49:17.732Z"
+}

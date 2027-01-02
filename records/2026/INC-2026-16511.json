@@ -1,0 +1,55 @@
+{
+  "id": "INC-2026-16511",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-30-telekom-payments",
+    "hash": "897a46843a45839f61076e645642e8f58b5039f3beb6caefab95d02e2715d176"
+  },
+  "disclosedOn": "2026-12-30",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "GR"
+  ],
+  "figures": {
+    "peopleAffected": 275
+  },
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Telekom Payments"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52231",
+      "name": "Telekom Payments"
+    }
+  ],
+  "references": [
+    "https://www.insider.gr/epiheiriseis/438659/kybernoepithesi-stin-telekom-payments"
+  ],
+  "texts": {
+    "en": {
+      "title": "Telekom Payments: data of 275 people accessed, Payzy Pro misused",
+      "summary": "Telekom Payments, the electronic money institution of Greece's OTE group, said that on 24 December 2026 third parties gained unauthorised access to one of its systems and reached limited personal details of 275 people (its statement, reported by insider.gr on 30 December). Unauthorised transactions were made on the Payzy Pro accounts of 10 of them, with no financial loss to those customers, and no full card number or digital-wallet password was accessed, according to the company. It said it reported the incident to the competent authorities and contacted every affected customer directly."
+    },
+    "fr": {
+      "title": "Telekom Payments : données de 275 personnes consultées, comptes Payzy Pro détournés",
+      "summary": "Telekom Payments, l'établissement de monnaie électronique du groupe grec OTE, a indiqué que le 24 décembre 2026 des tiers avaient obtenu un accès non autorisé à l'un de ses systèmes et atteint des données personnelles limitées de 275 personnes (son communiqué, rapporté par insider.gr le 30 décembre). Des transactions non autorisées ont été effectuées sur les comptes Payzy Pro de 10 d'entre elles, sans perte financière pour ces clients, et aucun numéro de carte complet ni mot de passe de portefeuille numérique n'a été consulté, selon l'entreprise. Elle dit avoir signalé l'incident aux autorités compétentes et contacté directement chaque client concerné."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:49.125Z",
+  "createdAt": "2027-01-02T05:48:49.126Z",
+  "updatedAt": "2027-01-02T05:48:49.126Z"
+}

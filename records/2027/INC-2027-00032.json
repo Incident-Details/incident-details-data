@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00032",
+  "state": "published",
+  "source": {
+    "key": "rl:payload:isogroupe",
+    "hash": "27874f94c46d22a0e84ca85607060fe87edf39598e47cb885ce3b787389eca7e"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "payload"
+  ],
+  "victim": {
+    "name": "ISOGROUPE"
+  },
+  "actorNames": [
+    "Payload"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52263",
+      "name": "ISOGROUPE"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01398",
+      "name": "Payload",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "payload|ISOGROUPE"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/payload"
+  ],
+  "texts": {
+    "en": {
+      "title": "ISOGROUPE ransomware attack (Payload, 2027)",
+      "summary": "ISOGROUPE was named on the Payload data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre ISOGROUPE (Payload, 2027)",
+      "summary": "ISOGROUPE a été désigné sur le site de fuite (extorsion) du groupe Payload le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:19.585Z",
+  "updatedAt": "2027-01-02T05:49:19.585Z"
+}

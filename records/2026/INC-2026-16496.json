@@ -1,0 +1,57 @@
+{
+  "id": "INC-2026-16496",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-autoplanning",
+    "hash": "516c7fc5c71bfbc6e31ea04e4bd2d1a8f7d58c05d328ef1ed63efcd57f211fef"
+  },
+  "disclosedOn": "2026-12-29",
+  "occurredOn": "2026-10-28",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "FR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Autoplanning"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52215",
+      "name": "Autoplanning"
+    },
+    {
+      "role": "affected",
+      "ref": "ORG-52216",
+      "name": "CT34 Contrôle technique Jacou"
+    }
+  ],
+  "references": [
+    "https://frenchbreaches.com/alertes/autoplanning-piratage-controle-technique-plaques-immatriculation-my8ra688ltkzb1of4pp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Autoplanning: booking platform breach exposes motorists' plates and contacts",
+      "summary": "Autoplanning, a French online appointment-booking platform used by vehicle inspection centres, notified customers of the CT34 inspection centre in Jacou (Hérault) that a security incident on its platform on 28 October 2026 led to unauthorised access to personal data tied to bookings, FrenchBreaches reported on 29 December. The data identified includes names, email addresses, phone numbers, appointment dates and times and vehicle registration plates; Autoplanning says payment data is not involved, as it has no access to transactions between motorists and centres. It has not said how many motorists or whether other centres using the platform are affected."
+    },
+    "fr": {
+      "title": "Autoplanning : piratage d'une plateforme de rendez-vous, plaques et coordonnées exposées",
+      "summary": "Autoplanning, plateforme française de prise de rendez-vous en ligne utilisée par des centres de contrôle technique, a informé des clients du centre CT34 de Jacou (Hérault) qu'un incident de sécurité survenu sur sa plateforme le 28 octobre 2026 avait entraîné un accès non autorisé à des données personnelles liées aux réservations, a rapporté FrenchBreaches le 29 décembre. Les données identifiées comprennent noms, prénoms, adresses e-mail, numéros de téléphone, dates et heures de rendez-vous et plaques d'immatriculation ; Autoplanning précise que les données de paiement ne sont pas concernées, n'ayant pas accès aux transactions entre automobilistes et centres. Elle n'a indiqué ni le nombre d'automobilistes concernés ni si d'autres centres utilisant la plateforme sont touchés."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:47.706Z",
+  "createdAt": "2027-01-02T05:48:47.706Z",
+  "updatedAt": "2027-01-02T05:48:47.706Z"
+}

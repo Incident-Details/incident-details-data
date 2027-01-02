@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16513",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-31-prisma-medios-de-pago",
+    "hash": "d7e9417e241c03e5129f200e753b0c0a16aade8d248657c1ad621bcf63af3304"
+  },
+  "disclosedOn": "2026-12-31",
+  "confirmedOn": "2026-12-31",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "AR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "Prisma Medios de Pago"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52234",
+      "name": "Prisma Medios de Pago"
+    }
+  ],
+  "references": [
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd2pqXzhONVo2bWUzR1dNQU5Gd0FfYktuN2FUQTNXTU8zNnRPV09KeXhWa3V4ckxSVFR6VkpQT2gxY0xOZzZ1eUJoY0F6Rnd1N0xTclY3X0NxMGRDLUk3OHI2dWlqaHpVTG5uaUNTdjhTMWRZZG9pcldRQkZQNVd2R3NKaXJHeVN4cHZSMVAyYW1oWWtZblo0cFIzOEFRckV1Wkx0XzF0WkJSWS1zZHJzRmFkTW41dEpyanNuZGxzR010MTjSAcgBQVVfeXFMUFVLeS1pMEhJRmkydS1Sc01YYUowcUNKTTNsa0JfQlZKdlFYYUd2VEsyLW9adDRfc2N0SUxNOXhsSG1CNV9mRmdrZGhFeHZYakl6bnQ3T3F3MTNpRkhpdXJ4S3lnTmQzZzdqTnFmMFJYTDNJdks5ektRSWhya0F5TjJENXJJR0xGWkp0d211ZHd2Ri1yZ1ZScGJpT0o4bGFfMVk5eWFuWEZraVBac1AyaFJsZ0dfVTgwU1luWVUyS1FWa2lUNVJNUVM?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTE9nbDlIXzJmVDhqdmJteHlrTFlTX0Q5WExMYXJYaUxUbE5zNkd0RXE1eDhmQ0JuTC1DeUc2dV82Y0FOUy1hd0ptRi1pVy1uVDROOE9qY1ZFZXhaNUNIcmdodG1USjJhcWtOVy03ZVJUaVJ1R2h5MDBlbUw5ZWtEbm51V0RBbi02Qk9hckhhVzRmTXNRVjlBamYtZFRpaTNHZUY2bHkzVW43NmZSNjBwd0Nsa2RoNTl2?oc=5",
+    "https://www.iprofesional.com/finanzas/473898-hackeo-a-prisma-bancos-afectados-y-que-deben-hacer-los-clientes-con-sus-tarjetas",
+    "https://www.perfil.com/sociedad/hackearon-a-prisma-y-bloquearon-las-compras-online-con-miles-de-tarjetas-avMiL0t47kGp"
+  ],
+  "texts": {
+    "en": {
+      "title": "Prisma Medios de Pago: card data compromised, banks block cards",
+      "summary": "Prisma Medios de Pago, the Argentine processor of Visa, Mastercard and American Express cards (owned by Visa since February 2026, according to iProfesional), acknowledged on 31 December 2026 that unauthorised access to its systems had compromised information on some cards, and said it was working with the issuing banks and security teams (Perfil). It notified the central bank (BCRA) on 30 December and told banks which cards were at risk; Banco Nación, Santander, Banco Provincia and ICBC among others restricted those cards, mainly for online purchases, and began replacing them. Prisma has given no count or list of data fields; sector sources cited by the press put the number of cards near one million, a figure not officially confirmed, and iProfesional reported that card numbers and the details needed for online payments were exposed."
+    },
+    "fr": {
+      "title": "Prisma Medios de Pago : données de cartes compromises, cartes bloquées",
+      "summary": "Prisma Medios de Pago, processeur argentin des cartes Visa, Mastercard et American Express (propriété de Visa depuis février 2026, selon iProfesional), a reconnu le 31 décembre 2026 qu'un accès non autorisé à ses systèmes avait compromis des informations sur certaines cartes, et dit travailler avec les banques émettrices et des équipes de sécurité (Perfil). Elle a prévenu la banque centrale (BCRA) le 30 décembre et indiqué aux banques quelles cartes étaient exposées ; Banco Nación, Santander, Banco Provincia et ICBC, entre autres, ont restreint ces cartes, surtout pour les achats en ligne, et commencé à les remplacer. Prisma n'a donné ni nombre ni liste des données concernées ; des sources du secteur citées par la presse évoquent près d'un million de cartes, chiffre non confirmé officiellement, et iProfesional indique que les numéros de carte et les éléments nécessaires aux paiements en ligne ont été exposés."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:49.365Z",
+  "createdAt": "2027-01-02T05:48:49.365Z",
+  "updatedAt": "2027-01-02T05:48:49.365Z"
+}

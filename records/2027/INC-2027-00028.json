@@ -1,0 +1,67 @@
+{
+  "id": "INC-2027-00028",
+  "state": "published",
+  "source": {
+    "key": "rl:kodot:rupp",
+    "hash": "246ed364c342cf3e165d1eccbb8350e9093634a516192022d6ebca35fc9f37f4"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "countries": [
+    "KH"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "kodot"
+  ],
+  "victim": {
+    "name": "rupp.edu.kh"
+  },
+  "actorNames": [
+    "Kodot"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52259",
+      "name": "rupp.edu.kh"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01658",
+      "name": "Kodot",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "kodot|rupp.edu.kh"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/kodot"
+  ],
+  "texts": {
+    "en": {
+      "title": "rupp.edu.kh ransomware attack (Kodot, 2027)",
+      "summary": "rupp.edu.kh was named on the Kodot data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre rupp.edu.kh (Kodot, 2027)",
+      "summary": "rupp.edu.kh a été désigné sur le site de fuite (extorsion) du groupe Kodot le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:19.259Z",
+  "updatedAt": "2027-01-02T05:49:44.809Z"
+}

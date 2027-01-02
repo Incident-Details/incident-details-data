@@ -1,0 +1,64 @@
+{
+  "id": "INC-2026-16483",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-bgf-retail",
+    "hash": "819b7677f697a9af518b363c197ab339d51441d7169d7b262c8d82ab9987055c"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft",
+    "vector": "supply-chain",
+    "causes": [
+      "ICE-401"
+    ]
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "figures": {
+    "peopleAffected": 48469
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "BGF Retail"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-50004",
+      "name": "BGF Retail"
+    },
+    {
+      "role": "third-party",
+      "ref": "ORG-52203",
+      "name": "Wesop"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148285",
+    "https://www.dailysecu.com/news/articleView.html?idxno=210596"
+  ],
+  "texts": {
+    "en": {
+      "title": "BGF Retail: data of 48,469 CU store owners and staff leaked at Wesop",
+      "summary": "BGF Retail, operator of the CU convenience-store chain, said on 28 December 2026 that the server of its CU School store-management app, developed and run by the contractor Wesop, had been breached, leaking the data of 33,122 store owners, 15,317 store workers and 30 training administrators, according to Boannews and DailySecu. The data includes names, mobile numbers, member numbers, encrypted passwords, store names and addresses, and for some workers pay, work dates and insurance status; 1,690 people's data was not masked. Wesop detected the intrusion on 22 December and suspended the service. This is separate from the breach of the CU customer-centre system disclosed on 11 December."
+    },
+    "fr": {
+      "title": "BGF Retail : données de 48 469 gérants et employés CU divulguées chez Wesop",
+      "summary": "BGF Retail, exploitant de la chaîne de supérettes CU, a indiqué le 28 décembre 2026 que le serveur de son application de gestion de magasins CU School, développée et exploitée par le prestataire Wesop, avait été piraté, entraînant la fuite des données de 33 122 gérants, 15 317 employés de magasin et 30 responsables de formation, selon Boannews et DailySecu. Il s'agit des noms, numéros de portable, numéros de membre, mots de passe chiffrés, noms et adresses des magasins et, pour certains employés, du salaire, des dates de travail et de l'affiliation aux assurances sociales ; les données de 1 690 personnes n'étaient pas masquées. Wesop a détecté l'intrusion le 22 décembre et suspendu le service. L'incident est distinct de l'intrusion dans le système du service client CU révélée le 11 décembre."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:46.077Z",
+  "createdAt": "2027-01-02T05:48:46.077Z",
+  "updatedAt": "2027-01-02T05:48:46.077Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16507",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-30-magic-pass",
+    "hash": "8e8af29a8fbffc15a402b9ef5c15074aa8fb20d34fc628ee6dfefd9c2b5cbe12"
+  },
+  "disclosedOn": "2026-12-30",
+  "occurredOn": "2026-12-28",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "arts-entertainment"
+  ],
+  "countries": [
+    "CH"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Magic Pass"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52226",
+      "name": "Magic Pass"
+    }
+  ],
+  "references": [
+    "https://www.watson.ch/wirtschaft/schweiz/465560396-magic-pass-von-cyberangriff-betroffen"
+  ],
+  "texts": {
+    "en": {
+      "title": "Magic Pass: ski-pass customers' contact data accessed",
+      "summary": "Magic Pass, the Swiss cooperative behind a multi-resort ski and lift season pass, told customers in a letter sent on 30 December 2026 that outsiders had gained access to its data during the night of 28 to 29 December (watson). Depending on how each customer used the service, names, salutations, email addresses, phone numbers and delivery and billing addresses may have been taken; the cooperative said birth dates, pass numbers, QR codes, passwords and payment details were not affected and that it stores no card or bank details. It said the flaws used had been fixed, the authorities informed and passes kept working, and warned of phishing by email, text, phone or post; no number of people affected was given."
+    },
+    "fr": {
+      "title": "Magic Pass : les coordonnées de clients de l'abonnement de ski consultées",
+      "summary": "Magic Pass, la coopérative suisse qui gère un abonnement de ski et de remontées valable dans de nombreuses stations, a informé ses clients par une lettre envoyée le 30 décembre 2026 que des tiers avaient accédé à ses données dans la nuit du 28 au 29 décembre (watson). Selon l'usage de chacun, les noms, civilités, adresses électroniques, numéros de téléphone et adresses de livraison et de facturation ont pu être dérobés ; la coopérative affirme que les dates de naissance, numéros d'abonnement, codes QR, mots de passe et données de paiement ne sont pas touchés, et qu'elle ne conserve aucune donnée de carte ou bancaire. Elle dit avoir corrigé les failles exploitées, informé les autorités et que les abonnements restent valables, et met en garde contre l'hameçonnage par courriel, SMS, téléphone ou courrier ; aucun nombre de personnes touchées n'a été donné."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:48.578Z",
+  "createdAt": "2027-01-02T05:48:48.578Z",
+  "updatedAt": "2027-01-02T05:48:48.578Z"
+}

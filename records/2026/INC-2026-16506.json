@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16506",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-30-holm-bank",
+    "hash": "1676118b489367f3020149895f2f60cfe59cb486af623c32ac7f06c6a99426a7"
+  },
+  "disclosedOn": "2026-12-30",
+  "occurredOn": "2026-12-27",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "financial-theft"
+  },
+  "sectors": [
+    "finance"
+  ],
+  "countries": [
+    "EE"
+  ],
+  "harm": {
+    "data": "exposed",
+    "disrupted": true
+  },
+  "victim": {
+    "name": "Holm Bank"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52225",
+      "name": "Holm Bank"
+    }
+  ],
+  "references": [
+    "https://www.err.ee/1610237215/kuberrunnaku-tottu-paasesid-kurjategijad-ligi-holm-panga-kliendiandmetele"
+  ],
+  "texts": {
+    "en": {
+      "title": "Holm Bank: client data accessed, fraudulent card transactions",
+      "summary": "Estonian lender Holm Bank officially confirmed on 30 December 2026 that it had been hit by a cyberattack, after clients had had trouble logging in and using their cards since Sunday 27 December and had been told on 29 December that their cards would be replaced (ERR). The bank said attackers reached some client data, which varied by client and whose full extent it was still establishing, and that unauthorised transactions were made with clients' credit cards; it restricted self-service access, suspended card use and said clients' money was never at risk. Holm, which has about 50,000 clients, notified the Financial Supervision Authority and the Data Protection Inspectorate and has not said how many clients were affected."
+    },
+    "fr": {
+      "title": "Holm Bank : données de clients consultées et transactions frauduleuses par carte",
+      "summary": "L'établissement de crédit estonien Holm Bank a officiellement confirmé le 30 décembre 2026 avoir été victime d'une cyberattaque, alors que ses clients avaient du mal à se connecter et à utiliser leurs cartes depuis le dimanche 27 décembre et avaient appris le 29 que leurs cartes seraient remplacées (ERR). La banque indique que les attaquants ont eu accès à une partie des données de clients, variables selon les personnes et dont elle évaluait encore l'ampleur, et que des transactions non autorisées ont été effectuées avec des cartes de crédit de clients ; elle a restreint l'accès aux services en libre-service, suspendu l'usage des cartes et affirme que l'argent des clients n'a jamais été menacé. Holm, qui compte environ 50 000 clients, a prévenu l'autorité de surveillance financière et l'inspection de la protection des données, sans dire combien de clients sont touchés."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:48.496Z",
+  "createdAt": "2027-01-02T05:48:48.496Z",
+  "updatedAt": "2027-01-02T05:48:48.496Z"
+}

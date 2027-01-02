@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16485",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-eland-world",
+    "hash": "bc207fd55b45692d966b1596c02f68d3960a20d95f692e6783d2cd125a6618b4"
+  },
+  "disclosedOn": "2026-12-28",
+  "occurredOn": "2026-12-24",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "exposure"
+  },
+  "sectors": [
+    "retail"
+  ],
+  "countries": [
+    "KR"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Eland World"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52205",
+      "name": "Eland World"
+    }
+  ],
+  "references": [
+    "https://www.boannews.com/news/articleView.html?idxno=148286"
+  ],
+  "texts": {
+    "en": {
+      "title": "Eland World: E-Land Mall customer chatbot hacked",
+      "summary": "Eland World said on 28 December 2026 that its E-Land Mall shopping platform's customer-enquiry chatbot had been accessed from outside without authorisation on the morning of 24 December, and that some customers' personal data, such as member numbers and IDs, may have been viewed, according to Boannews. The company has not determined which data or how many customers are concerned. It shut the chatbot down, is taking security measures and warned customers against calls, texts and emails impersonating it."
+    },
+    "fr": {
+      "title": "Eland World : le chatbot client d'E-Land Mall piraté",
+      "summary": "Eland World a indiqué le 28 décembre 2026 que le chatbot de questions clients de sa plateforme d'achat E-Land Mall avait fait l'objet d'un accès extérieur non autorisé le matin du 24 décembre et que des données personnelles de certains clients, comme leur numéro de membre et leur identifiant, avaient pu être consultées, selon Boannews. L'entreprise n'a pas encore établi quelles données ni combien de clients sont concernés. Elle a coupé le chatbot, prend des mesures de sécurité et a mis ses clients en garde contre les appels, SMS et courriels se faisant passer pour elle."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:46.243Z",
+  "createdAt": "2027-01-02T05:48:46.243Z",
+  "updatedAt": "2027-01-02T05:48:46.243Z"
+}

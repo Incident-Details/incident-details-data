@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16498",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-29-fundingbox",
+    "hash": "2e5a7abb4a7dc12200a18068e78900e060ee48cba9a24e3ab61a4a063c98bd9e"
+  },
+  "disclosedOn": "2026-12-29",
+  "confirmedOn": "2026-12-29",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "professional-services"
+  ],
+  "countries": [
+    "PL"
+  ],
+  "harm": {
+    "data": "exposed",
+    "sensitivity": "financial"
+  },
+  "victim": {
+    "name": "FundingBox"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52218",
+      "name": "FundingBox"
+    }
+  ],
+  "references": [
+    "https://bonjourlafuite.eu.org/#fundingbox-2026-12-29",
+    "https://bonjourlafuite.eu.org/img/fundingbox.png"
+  ],
+  "texts": {
+    "en": {
+      "title": "FundingBox: unauthorised access to systems holding experts' tax and bank data",
+      "summary": "FundingBox Accelerator, a Warsaw-based company that runs innovation and funding programmes, notified the people whose data it holds under Article 34 of the GDPR that unidentified persons breached its security and may have accessed some of its IT systems; it says it became aware of the breach on 25 November 2026 and blocked the access that day, but cannot rule out that data was read or copied. The data potentially involved includes names, contact details, date and place of birth, parents' first names, nationality, tax identification numbers, tax residence declarations, bank account numbers, LinkedIn and expert profiles. FundingBox says it shut down the affected tools, changed database credentials and reported the breach to Poland's data protection authority, UODO; the notice, published by Bonjour la fuite on 29 December, gives no number of people affected."
+    },
+    "fr": {
+      "title": "FundingBox : accès non autorisé à des systèmes contenant données fiscales et bancaires",
+      "summary": "FundingBox Accelerator, société varsovienne qui gère des programmes d'innovation et de financement, a notifié aux personnes concernées, au titre de l'article 34 du RGPD, que des personnes non identifiées avaient contourné ses mesures de sécurité et pu accéder à certains de ses systèmes informatiques ; elle dit avoir découvert la violation le 25 novembre 2026 et bloqué l'accès le jour même, sans pouvoir exclure que des données aient été lues ou copiées. Les données potentiellement touchées comprennent noms, coordonnées, date et lieu de naissance, prénoms des parents, nationalité, numéro d'identification fiscale, déclarations de résidence fiscale, numéro de compte bancaire, profils LinkedIn et d'expert. FundingBox indique avoir fermé les outils concernés, changé les identifiants de ses bases et signalé la violation à l'autorité polonaise de protection des données (UODO) ; la notification, publiée par Bonjour la fuite le 29 décembre, ne précise pas le nombre de personnes concernées."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:47.862Z",
+  "createdAt": "2027-01-02T05:48:47.862Z",
+  "updatedAt": "2027-01-02T05:48:47.862Z"
+}

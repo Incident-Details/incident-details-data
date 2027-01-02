@@ -1,0 +1,54 @@
+{
+  "id": "INC-2026-16491",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-28-leaked-cx",
+    "hash": "192fe1b962121afb9618649a22090650309edfe78f3727d45bcc5ae323ce6c6c"
+  },
+  "disclosedOn": "2026-12-28",
+  "confirmedOn": "2026-12-28",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "information"
+  ],
+  "countries": [
+    "CX"
+  ],
+  "figures": {
+    "recordsAffected": 325296
+  },
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "credentials"
+  },
+  "victim": {
+    "name": "Leaked.cx"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52211",
+      "name": "Leaked.cx"
+    }
+  ],
+  "references": [
+    "https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html"
+  ],
+  "texts": {
+    "en": {
+      "title": "Leaked.cx shuts down after its full database is copied",
+      "summary": "Leaked.cx, a one-person forum and marketplace for unreleased music, closed for good after its whole database was copied overnight on 26-27 December 2026; its owner's closure notice of 28 December admitted security updates had been neglected, said the copy could not be recovered and told users to treat everything they had entered as public, Security Affairs reported. The owner had disclosed an earlier attack on the forum software on 22 December. Ransomnews, which examined a copy, counted 325,296 accounts with 268,529 password hashes, about 1.18 million private messages, payment records, two-factor secrets for some accounts and service credentials; the attacker is not known."
+    },
+    "fr": {
+      "title": "Leaked.cx ferme après la copie de toute sa base de données",
+      "summary": "Leaked.cx, forum et place de marché de musique inédite tenus par une seule personne, a fermé définitivement après la copie de l'ensemble de sa base de données dans la nuit du 26 au 27 décembre 2026 ; dans son avis de fermeture du 28 décembre, le propriétaire a reconnu avoir négligé les mises à jour de sécurité, dit que la copie ne pouvait être récupérée et invité les membres à considérer tout ce qu'ils avaient saisi comme public, selon Security Affairs. Il avait signalé une première attaque contre le logiciel du forum le 22 décembre. Ransomnews, qui a examiné une copie, a compté 325 296 comptes dont 268 529 empreintes de mots de passe, environ 1,18 million de messages privés, des données de paiement, des secrets de double authentification pour certains comptes et des identifiants de services ; l'auteur n'est pas connu."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:47.032Z",
+  "createdAt": "2027-01-02T05:48:47.033Z",
+  "updatedAt": "2027-01-02T05:49:44.804Z"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "INC-2026-16510",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-30-stadt-bregenz",
+    "hash": "92f4a40a421661878901a4d93c8bf9d2c7f498aaf31ec846c8357e7d393d1489"
+  },
+  "disclosedOn": "2026-12-30",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "public-administration"
+  ],
+  "countries": [
+    "AT"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Stadt Bregenz"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52230",
+      "name": "Stadt Bregenz"
+    }
+  ],
+  "references": [
+    "https://www.derstandard.at/story/3000000356378/stadt-bregenz-opfer-eines-cyberangriffs?ref=rss"
+  ],
+  "texts": {
+    "en": {
+      "title": "City of Bregenz: newsletter subscribers' email addresses leaked",
+      "summary": "The city of Bregenz, capital of the Austrian state of Vorarlberg, reported a security incident on 30 December 2026 in which, by its own account, the email addresses of people subscribed to its newsletters, including the culture department's newsletter, were taken (Der Standard). Several companies and other recipients then received phishing emails trying to obtain their bank details. The city warned of fraudulent messages, said it never asks for passwords or payment details by email, and gave no number of addresses affected or detail of how the attack happened."
+    },
+    "fr": {
+      "title": "Ville de Bregenz : les adresses électroniques des abonnés aux lettres d'information ont fuité",
+      "summary": "La ville de Bregenz, chef-lieu du Land autrichien du Vorarlberg, a signalé le 30 décembre 2026 un incident de sécurité au cours duquel, selon elle, les adresses électroniques des abonnés à ses lettres d'information, dont celle du service culturel, ont été dérobées (Der Standard). Plusieurs entreprises et d'autres destinataires ont ensuite reçu des courriels d'hameçonnage cherchant à obtenir leurs coordonnées bancaires. La ville a mis en garde contre ces messages frauduleux, rappelé qu'elle ne demande jamais de mot de passe ni de données de paiement par courriel, et n'a donné ni le nombre d'adresses concernées ni le déroulé de l'attaque."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:49.042Z",
+  "createdAt": "2027-01-02T05:48:49.043Z",
+  "updatedAt": "2027-01-02T05:48:49.043Z"
+}

@@ -1,0 +1,52 @@
+{
+  "id": "INC-2026-16508",
+  "state": "published",
+  "indexable": true,
+  "source": {
+    "key": "id:2026-12-30-makalius",
+    "hash": "cff2a0ec90c6cfdf0efdb2b3659d25b604ed3f7d50322ad44941478130e65169"
+  },
+  "disclosedOn": "2026-12-30",
+  "occurredOn": "2026-12-22",
+  "confirmedOn": "2026-12-30",
+  "classification": {
+    "confidence": "confirmed",
+    "impact": "data-theft"
+  },
+  "sectors": [
+    "administrative-services"
+  ],
+  "countries": [
+    "LT"
+  ],
+  "harm": {
+    "data": "stolen",
+    "sensitivity": "basic"
+  },
+  "victim": {
+    "name": "Makalius"
+  },
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52227",
+      "name": "Makalius"
+    }
+  ],
+  "references": [
+    "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3160244/kelioniu-agentura-makalius-patyre-kibernetine-ataka-nutekejo-klientu-duomenys"
+  ],
+  "texts": {
+    "en": {
+      "title": "Makalius: travel agency's customer and booking data stolen",
+      "summary": "Lithuanian travel agency Makalius said that on 22 and 23 December 2026 outsiders broke into its information system and downloaded the data stored there; it began investigating after customers reported scam messages sent in its name (LRT, 30 December). According to the company, travellers' and companions' names, dates of birth, the booker's phone number and email, trip details, prices and payments, gift-voucher orders, enquiry forms, reviews and order emails were exposed, but not personal ID codes, identity documents, card numbers or e-banking logins. Makalius notified the State Data Protection Inspectorate, the National Cyber Security Centre and the police, warned customers of convincing scams, and was still establishing how many people were affected."
+    },
+    "fr": {
+      "title": "Makalius : données de clients et de réservations de l'agence de voyages volées",
+      "summary": "L'agence de voyages lituanienne Makalius a indiqué que les 22 et 23 décembre 2026 des tiers s'étaient introduits dans son système d'information et avaient téléchargé les données qui s'y trouvaient ; elle a ouvert une enquête après que des clients ont signalé des messages frauduleux envoyés en son nom (LRT, 30 décembre). Selon l'entreprise, les noms et dates de naissance des voyageurs et de leurs accompagnants, le téléphone et l'adresse électronique de la personne ayant réservé, le détail des voyages, leurs prix et paiements, les commandes de bons cadeaux, les formulaires de demande, les avis et les courriels de commande ont été exposés, mais pas les codes d'identification personnels, pièces d'identité, numéros de carte ni identifiants de banque en ligne. Makalius a prévenu l'inspection nationale de la protection des données, le Centre national de cybersécurité et la police, met ses clients en garde contre des escroqueries crédibles et cherchait encore à établir le nombre de personnes touchées."
+    }
+  },
+  "publishedAt": "2027-01-02T05:48:48.660Z",
+  "createdAt": "2027-01-02T05:48:48.661Z",
+  "updatedAt": "2027-01-02T05:48:48.661Z"
+}

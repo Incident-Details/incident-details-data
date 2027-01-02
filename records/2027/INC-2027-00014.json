@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00014",
+  "state": "published",
+  "source": {
+    "key": "rl:handsome-boy-hacking-club:williamblair",
+    "hash": "8a5e77c92cd760521755eca66e1d7c809eaee175a22d59244f701e3b2dac6237"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "handsomeboyhackingclub"
+  ],
+  "victim": {
+    "name": "William Blair & Company"
+  },
+  "actorNames": [
+    "Handsome Boy Hacking Club"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52245",
+      "name": "William Blair & Company"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01323",
+      "name": "Handsome Boy Hacking Club",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "handsome boy hacking club|William Blair & Company"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/handsome%20boy%20hacking%20club"
+  ],
+  "texts": {
+    "en": {
+      "title": "William Blair & Company ransomware attack (Handsome Boy Hacking Club, 2027)",
+      "summary": "William Blair & Company was named on the Handsome Boy Hacking Club data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre William Blair & Company (Handsome Boy Hacking Club, 2027)",
+      "summary": "William Blair & Company a été désigné sur le site de fuite (extorsion) du groupe Handsome Boy Hacking Club le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:18.288Z",
+  "updatedAt": "2027-01-02T05:49:18.288Z"
+}

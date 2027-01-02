@@ -1,0 +1,64 @@
+{
+  "id": "INC-2027-00031",
+  "state": "published",
+  "source": {
+    "key": "rl:payload:rumpstrahlanlagen",
+    "hash": "724445dd15ef83be0dbb6cb405c0dd8bf481948bb64ff39452a47c06e67aac8c"
+  },
+  "disclosedOn": "2027-01-01",
+  "claim": {
+    "claimedOn": "2027-01-01"
+  },
+  "classification": {
+    "confidence": "claimed",
+    "impact": "extortion",
+    "motive": "financial",
+    "actorType": "criminal"
+  },
+  "sectors": [
+    "unknown"
+  ],
+  "tags": [
+    "ransomware",
+    "leak-site",
+    "payload"
+  ],
+  "victim": {
+    "name": "RUMP STRAHLANLAGEN GmbH & Co. KG"
+  },
+  "actorNames": [
+    "Payload"
+  ],
+  "parties": [
+    {
+      "role": "victim",
+      "ref": "ORG-52262",
+      "name": "RUMP STRAHLANLAGEN GmbH & Co. KG"
+    },
+    {
+      "role": "actor",
+      "ref": "ACT-01398",
+      "name": "Payload",
+      "basis": "self-claimed"
+    }
+  ],
+  "crosswalk": {
+    "ransomlook": "payload|RUMP STRAHLANLAGEN GmbH & Co. KG"
+  },
+  "references": [
+    "https://www.ransomlook.io/group/payload"
+  ],
+  "texts": {
+    "en": {
+      "title": "RUMP STRAHLANLAGEN GmbH & Co. KG ransomware attack (Payload, 2027)",
+      "summary": "RUMP STRAHLANLAGEN GmbH & Co. KG was named on the Payload data-leak (extortion) site on 1 January 2027. The record rests on the group's listing, as RansomLook recorded it."
+    },
+    "fr": {
+      "title": "Attaque par rançongiciel contre RUMP STRAHLANLAGEN GmbH & Co. KG (Payload, 2027)",
+      "summary": "RUMP STRAHLANLAGEN GmbH & Co. KG a été désigné sur le site de fuite (extorsion) du groupe Payload le 1 janvier 2027. L’enregistrement repose sur l’annonce du groupe, telle que RansomLook l’a relevée."
+    }
+  },
+  "publishedAt": "2027-01-01T12:00:00.000Z",
+  "createdAt": "2027-01-02T05:49:19.500Z",
+  "updatedAt": "2027-01-02T05:49:19.500Z"
+}
